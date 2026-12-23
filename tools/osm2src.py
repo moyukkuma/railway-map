@@ -51,6 +51,20 @@ def status(t):
         if q in RAIL and r is None: return q,s
 def color(c): return c if c and re.fullmatch('#[0-9a-fA-F]{6}',c) else None
 # 1周目：路線のリレーション（路線名・色・運営会社）
+# src/cities.json に街の一覧がある地域では、街をまたいで同じ「1号線」が混ざらないように、路線の名前を「街|種類|番号」にする
+_f=ROOT+'/src/cities.json';CT=json.load(open(_f)).get(A.id) if os.path.exists(_f) else None;RC={}
+if CT:
+    W1={}
+    for o in osmium.FileProcessor(A.pbf,osmium.osm.RELATION):
+        if o.tags.get('type')=='route' and o.tags.get('route') in('subway','light_rail','tram','monorail','funicular'):
+            for m in [m.ref for m in o.members if m.type=='w'][:40:4]: W1.setdefault(m,[]).append(o.id)
+    for o in osmium.FileProcessor(A.pbf,osmium.osm.NODE|osmium.osm.WAY).with_locations():
+        if o.is_way() and o.id in W1:
+            q=next(((n.lon,n.lat) for n in o.nodes if n.location.valid()),None)
+            if q and inside(*q):
+                for r in W1[o.id]:
+                    z=min(((math.hypot((q[0]-c[1])*math.cos(math.radians(q[1])),q[1]-c[2]),c[0]) for c in CT if math.hypot((q[0]-c[1])*math.cos(math.radians(q[1])),q[1]-c[2])<c[3]),default=None)
+                    if z: RC.setdefault(r,z[1])
 rel={};SV=collections.defaultdict(list);RS=collections.defaultdict(list);NEED=set();SI={}
 for o in osmium.FileProcessor(A.pbf,osmium.osm.RELATION):
     t=dict(o.tags)
@@ -59,8 +73,9 @@ for o in osmium.FileProcessor(A.pbf,osmium.osm.RELATION):
     if t.get('type')!='route' or pr is None or not nm(t): continue
     # 方向ごとに分かれた系統は「：」「→」などの前だけを使って1本にまとめる
     n=re.split(r'\s*(?:[:：]|→|=>|⇒|[(（])',nm(t))[0].strip() or nm(t)
+    if CT and pr==2 and (o.id in RC or t.get('ref')) and t['route']!='funicular': n=f"{RC.get(o.id,'')}|{t['route']}|{t.get('ref') or n}"
     if A.routes and pr==2:
-        SI.setdefault(n,(2,n,color(t.get('colour')),t.get('operator:'+A.lang) or t.get('operator'),alt(t),t['route']))
+        SI.setdefault(n,(2,n,color(t.get('colour')),t.get('operator:'+A.lang) or t.get('operator'),dict(alt(t),**(dict(native=n) if '|' in n else {})),t['route']))
         if not SI[n][2] and color(t.get('colour')): SI[n]=SI[n][:2]+(color(t['colour']),)+SI[n][3:]
         q=[m.ref for m in o.members if m.type=='n' and m.role.startswith('stop')];q and RS[n].append(q);NEED.update(q)
         for m in o.members:

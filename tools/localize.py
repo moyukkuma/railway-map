@@ -159,7 +159,7 @@ def apply(root,region,ls):
         if un and CL: L=dict(L,paths=[p for p in L['paths'] if CL.contains(LineString(p['coords']).interpolate(.5,normalized=True))])
         dead=L['status']=='abolished'
         e=G.setdefault((n,dead),dict(L,name=n,paths=[],branches=[],_s={},_n=[],_o=[]))
-        e['paths']+=L['paths'];un or k in e['_n'] or e['_n'].append(k)
+        e['paths']+=L['paths'];un or k.split('|')[-1] in e['_n'] or e['_n'].append(k.split('|')[-1])
         for x in L['operator'].split('、'): x and x not in e['_o'] and e['_o'].append(x)
         e.setdefault('_st',[]).append(L['status'])
         for t in('trunk','hsr'):

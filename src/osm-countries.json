@@ -466,5 +466,33 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "ch": {
+  "name": "スイス",
+  "url": "https://download.geofabrik.de/europe/switzerland-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ua": {
+  "name": "ウクライナ",
+  "url": "https://download.geofabrik.de/europe/ukraine-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "tr": {
+  "name": "トルコ",
+  "url": "https://download.geofabrik.de/europe/turkey-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "fr": {
+  "name": "フランス",
+  "url": "https://download.geofabrik.de/europe/france-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
  }
 }

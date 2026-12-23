@@ -174,6 +174,13 @@ OSMに名前なしで登録されている廃線は、`tools/unnamed_1〜4` で�
 
 - `tools/make_lu_overrides.py` に駅名と線の表があります。
 
+## フランス・スイス・ウクライナ・トルコ
+
+- 書き出しは `python3 tools/make_eu_overrides.py fr ch ua tr`。駅の並びで切り分ける線（スイス・ウクライナ）は `src/eu-lines.txt`、OSM の名前で決まる線は `src/eu-named.txt` です。フランスの「Ligne de X à Y」は「X〜Y線」と自動で付けています。
+- 地下鉄・路面電車は `src/cities.json` の街ごとに分け、路線の名前を「街|種類|番号」にして取り込みます（`tools/osm2src.py`）。
+- 駅名の読みは `tools/eu_kana.py`。フランス語・ドイツ語は espeak-ng の発音記号から作るので、`pip install espeakng-loader phonemizer` が要ります。
+- クリミアはウクライナに入れています。戦争で止まった線は、OSM の登録のままです。
+
 ## 日本の構想線
 
 - 東京湾横断モノレール、日韓トンネル、第二青函トンネルのような「構想だけの線」は `tools/make_jp_concepts.py` の表から書き出しています。位置はおおよそです。

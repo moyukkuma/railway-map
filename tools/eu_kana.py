@@ -1,0 +1,229 @@
+"""フランス語・ドイツ語・イタリア語・トルコ語・ウクライナ語の地名をカタカナにする。
+フランス語とドイツ語は espeak-ng の発音記号（pip install espeakng-loader phonemizer）から作り、よく知られた地名は表 X で直す。"""
+import re,json,os
+def _t(s): return dict(x.split('=',1) for x in s.replace('\n','').split('|') if '=' in x)
+COL='a i u e o y'.split()
+ROW={k:dict(zip(COL,v.split())) for k,v in {'':'ア イ ウ エ オ ユ','k':'カ キ ク ケ コ キュ','g':'ガ ギ グ ゲ ゴ ギュ','s':'サ シ ス セ ソ シュ','z':'ザ ジ ズ ゼ ゾ ジュ','t':'タ ティ トゥ テ ト テュ','d':'ダ ディ ドゥ デ ド デュ','n':'ナ ニ ヌ ネ ノ ニュ','h':'ハ ヒ フ ヘ ホ ヒュ','p':'パ ピ プ ペ ポ ピュ','b':'バ ビ ブ ベ ボ ビュ','f':'ファ フィ フ フェ フォ フュ','v':'ヴァ ヴィ ヴ ヴェ ヴォ ヴュ','m':'マ ミ ム メ モ ミュ','l':'ラ リ ル レ ロ リュ','r':'ラ リ ル レ ロ リュ','S':'シャ シ シュ シェ ショ シュ','Z':'ジャ ジ ジュ ジェ ジョ ジュ','C':'チャ チ チュ チェ チョ チュ','c':'ツァ ツィ ツ ツェ ツォ ツュ','j':'ヤ イ ユ イェ ヨ ユ','w':'ワ ウィ ウ ウェ ウォ ウュ','N':'ニャ ニ ニュ ニェ ニョ ニュ','K':'クヴァ クヴィ クヴ クヴェ クヴォ クヴュ'}.items()}
+END={'k':'ク','g':'グ','s':'ス','z':'ズ','t':'ト','d':'ド','n':'ン','h':'フ','p':'プ','b':'ブ','f':'フ','v':'ヴ','m':'ム','l':'ル','r':'ル','S':'シュ','Z':'ジュ','C':'チ','c':'ツ','j':'イ','w':'ウ','N':'ニュ','G':'ング','Y':'シ','Q':'ツィ'}
+YOU={'キ':'キ','ギ':'ギ','ニ':'ニ','ヒ':'ヒ','ピ':'ピ','ビ':'ビ','ミ':'ミ','リ':'リ','シ':'シ','ジ':'ジ','チ':'チ'}
+def syl(L,lang):
+    """[(子音か母音,…)] → カナ。母音は (a,長い,鼻音)"""
+    o='';i=0;n=len(L)
+    while i<n:
+        c=L[i]
+        if isinstance(c,tuple):
+            o+=ROW[''][c[0]]+('ン' if c[2] else 'ー' if c[1] else '');i+=1;continue
+        x=L[i+1] if i+1<n else None
+        if isinstance(x,tuple):
+            if c=='j' and o and i and not isinstance(L[i-1],tuple) and L[i-1] in 'kgnhpbmlrszSZCtdfv': pass
+            z=ROW[c][x[0]] if c in ROW else 'ンガ ンギ ング ンゲ ンゴ ンギュ'.split()[COL.index(x[0])] if c=='G' else END.get(c,'')+ROW[''][x[0]]
+            o+=z+('ン' if x[2] else 'ー' if x[1] else '');i+=2;continue
+        if x=='j' and i+2<n and isinstance(L[i+2],tuple) and c in ROW:
+            v=L[i+2];b=ROW[c]['i']
+            if c=='c': b='ツ'
+            if len(b)==1 and v[0] in 'auoy': z=b+{'a':'ャ','u':'ュ','o':'ョ','y':'ュ'}[v[0]]
+            else: z=b+{'a':'ア','u':'ュ','o':'オ','y':'ュ','e':'エ','i':''}[v[0]]
+            o+=z+('ン' if v[2] else 'ー' if v[1] else '');i+=3;continue
+        if x=='w' and i+2<n and isinstance(L[i+2],tuple) and c in ROW:
+            v=L[i+2];o+=(ROW[c]['u'] if c in 'kgszSZc' or v[0]!='a' else ROW[c]['o'])+{'a':'ワ','i':'イ','e':'ウェ','o':'ウォ','u':'ー','y':'ー'}[v[0]]+('ン' if v[2] else 'ー' if v[1] else '');i+=3;continue
+        if c=='m' and x in('p','b'): o+='ン'
+        elif c=='r' and lang=='fr' and x is None: o+='ール' if i and isinstance(L[i-1],tuple) and not L[i-1][2] else 'ル'
+        elif c=='j' and lang=='fr' and o.endswith('イ'): o+='ユ'
+        elif c=='j' and lang=='fr': o+='イユ' if x is None else 'イ'
+        elif c==x and c in 'nm': o+='ン'
+        elif c==x and c in 'lr': pass
+        elif c==x: o+='ッ'
+        else: o+=END.get(c,'')
+        i+=1
+    return o
+def ipa(s,lang,sp=''):
+    s=re.sub(r"[ˈˌ̪̩ʔ\-‿ʲ̃]|\(.*?\)",lambda m:'~' if m[0]=='̃' else '',s);L=[];i=0
+    s=s.replace('aɪ','ai').replace('aʊ','au').replace('ɔø','oi').replace('ɔʏ','oi').replace('tʃ','C').replace('dʒ','Z').replace('ts','c').replace('pf','pf').replace('kv','K')
+    if lang=='de': s=re.sub('([aeiouyøɛɔɪʊœəɑʏ]ː?)[ɜɐ]ː?(?![aeiouyøɛɔɪʊœəɑʏ])',r'\1r',s);s=re.sub('[ɐɜ]ː?','ɑː',s)
+    M={'a':'a','ɑ':'a','ɐ':'a','æ':'a','ʌ':'a','e':'e','ɛ':'e','i':'i','ɪ':'i','o':'o','ɔ':'o','ɒ':'o','u':'u','ʊ':'u','y':'y','ʏ':'y','ø':'u' if lang=='fr' else 'e','œ':'u' if lang=='fr' else 'e','ə':'u' if lang=='fr' else 'e','ɜ':'a'}
+    Q={'ʁ':'r','ɾ':'r','r':'r','ʃ':'S','ʒ':'Z','ɲ':'N','ç':'h','x':'x','χ':'x','ŋ':'G','ɡ':'g'}
+    while i<len(s):
+        c=s[i];nx=s[i+1:i+2]
+        if c=='ɥ': L.append(('y',0,0));i+=1;continue
+        if c in M:
+            v='a' if nx=='~' and c in 'ɛœɑ' else M[c];l=nx in('ː','ˑ');L.append((v,int(l),int(nx=='~')));i+=1+(l or nx=='~');continue
+        c=Q.get(c,c)
+        if c=='x' or c=='h' and not(re.match('[aeiouyøɛɔɪʊœəɑʏɐ]',nx or '-')):
+            p=L[-1] if L and isinstance(L[-1],tuple) else None
+            h=('i' if s[i]=='ç' else p[0] if p else 'a');h='u' if h=='y' else h
+            if s[i]!='ç' and p and not p[1] and not(len(L)>1 and isinstance(L[-2],tuple)): L.append('q')
+            L.append(ROW['h'][h] if s[i]!='ç' or p is None else ROW['h']['i']);i+=1;continue
+        if c in ROW or c in END: L.append(c)
+        i+=1
+    if lang=='de':   # 短い母音のあとの語末の p t k は小さい「ッ」
+        if len(L)>1 and L[-1] in list('ptkc') and isinstance(L[-2],tuple) and not L[-2][1] and not(len(L)>2 and isinstance(L[-3],tuple)): L.insert(-1,'q')
+    if lang=='fr' and len(L)>2 and L[-1] in list('ptk') and isinstance(L[-2],tuple) and not L[-2][2]: L.insert(-1,'q')
+    if lang=='de' and sp:   # つづりの nn mm tt ck pp を写す
+        for a,pat in(('n','nn?(?!g)'),('m','mm?'),('t','(?<!s)(?<!sch)tt?h?(?!z)'),('k','ck|kk?'),('p','pp?(?!h|f)'),('s','')):
+            if not pat: continue
+            u=[len(m[0])>1 and m[0][:2] not in('th',) for m in re.finditer(pat,sp.lower())];v=[i for i,c in enumerate(L) if c==a]
+            if len(u)==len(v):
+                for i,g in sorted(zip(v,u),reverse=True):
+                    if g and i+1<len(L) and isinstance(L[i+1],tuple) and i and isinstance(L[i-1],tuple): L.insert(i,a if a in 'nm' else 'q')
+    o='';b=[]
+    for x in L+[None]:
+        if x is None or isinstance(x,str) and (x=='q' or ord(x[0])>0x3000):
+            o+=syl(b,lang);b=[];o+='' if x is None else 'ッ' if x=='q' else x
+        else: b.append(x)
+    return o
+def g2p(w):
+    '''espeak が英語などとまちがえた語だけに使う、つづりからのフランス語の発音'''
+    w=w.lower().replace("'",'')
+    for a,b in(('(?<=[aeiouyé])(s)(?=[aeiouyé])','z'),('ç','s'),('ph','f'),('th','t'),('sch','ʃ'),('ch','ʃ'),('gn','ɲ'),('qu','k'),('gu(?=[eiyé])','ɡ'),('c(?=[eiyéè])','s'),('c','k'),('g(?=[eiyéè])','ʒ'),('j','ʒ'),('(?<=[aeé])ill(?=e?s?$|[aeiou])','j'),('ouille|ouil','uj'),('eaux?$|aux?$','o'),('eau|au','o'),('oin','wɛ̃'),('ou','u'),('oi','wa'),('(ain|ein|aim|in|im|yn|ym)(?![aeiouynmé])','ɛ̃'),('(an|am|en|em)(?![aeiouynmé])','ɑ̃'),('(on|om)(?![aeiouynmé])','ɔ̃'),('(un|um)(?![aeiouynmé])','œ̃'),('ay(?=.)','ɛj'),('ai|ei|ay|ey','ɛ'),('eu|œu','ø'),('(er|ez|et)$','e'),('(?<=[^aeiouyéèɛøɑɔœ])es?$',''),('(?<=[iuyéɛø])es?$',''),('e(?=([bdfklmnprstvz])\\1|[kflrs][bdfklmnpstvz])','ɛ'),('(?<=.)(ts|ds|t|d|s|x|p|z)$',''),('(ts|ds|t|d|s|x|p)$',''),('u','Y'),('y(?=[aeio])','j'),('i(?=[aeoéɛ])','j'),('y','i'),('Y','y'),('[éèêë]','e'),('[âà]','a'),('[ô]','o'),('[îï]','i'),('[ûü]','y'),('e(?!̃)','ə') if 0 else ('h',''),('x','ks'),(r'([bdfklmnprstz])\\1',r'\\1'),('r','ʁ'),('w','v')): w=re.sub(a,b,w)
+    return w
+CF='/tmp/eu_ipa.json';CA=json.load(open(CF)) if os.path.exists(CF) else {}
+def preload(ws,lang):
+    ws=sorted({w for w in ws if lang+w not in CA})
+    if not ws: return
+    import espeakng_loader
+    from phonemizer.backend.espeak.wrapper import EspeakWrapper as E
+    from phonemizer.backend import EspeakBackend as B
+    E.set_library(espeakng_loader.get_library_path());E.set_data_path(espeakng_loader.get_data_path())
+    for w,p in zip(ws,B({'fr':'fr-fr','de':'de'}[lang],with_stress=False,language_switch='keep-flags').phonemize(ws,strip=True)): CA[lang+w]=p if '(' not in p else g2p(w) if lang=='fr' else re.sub(r'\(.*?\)','',p)
+    json.dump(CA,open(CF,'w'),ensure_ascii=False)
+def it(w):
+    w=w.lower();w=re.sub('[àá]','a',w);w=re.sub('[èé]','e',w);w=re.sub('[ìí]','i',w);w=re.sub('[òó]','o',w);w=re.sub('[ùú]','u',w)
+    for a,b in(('cch(?=[ie])','kk'),('ch(?=[ie])','k'),('gh(?=[ie])','g'),('sci(?=[aou])','S'),('sc(?=[ie])','S'),('cci(?=[aou])','CC'),('cc(?=[ie])','CC'),('ci(?=[aou])','C'),('c(?=[ie])','C'),('ggi(?=[aou])','ZZ'),('gg(?=[ie])','ZZ'),('gi(?=[aou])','Z'),('g(?=[ie])','Z'),('gn','N'),('gli(?=[aou])','lj'),('gli','li'),('qu','kw'),('zz','cc_'),('z','c_'),('c(?!_)','k'),('_',''),('h',''),('x','ks')): w=re.sub(a,b,w)
+    return syl([(c,0,0) if c in COL else c for c in w if c in COL or c in ROW],'it')
+def tr(w):
+    w=w.replace('İ','i').replace('I','ı').lower().replace('â','a').replace('î','i').replace('û','u')
+    w=re.sub('ğ(?=[^aeıioöuü]|$)','_',w);w=w.replace('ğ','');w=re.sub('([kg])ö',r'\1Jo',w)
+    L=[]
+    for i,c in enumerate(w):
+        if c=='_' and L and isinstance(L[-1],tuple): L[-1]=(L[-1][0],1,0);continue
+        v={'a':'a','e':'e','ı':'u','i':'i','o':'o','ö':'o','u':'u','ü':'y'}.get(c)
+        if v: L.append((v,0,0));continue
+        c={'c':'Z','ç':'C','ş':'S','j':'Z','y':'j'}.get(c,c)
+        if c=='J': c='j'
+        if c in ROW: L.append(c)
+    return re.sub('シユ$','シュ',syl(L,'tr'))
+UV={'а':'a','о':'o','у':'u','е':'e','и':'i','і':'i','є':'je','ї':'ji','ю':'ju','я':'ja'};UC={'б':'b','в':'v','г':'h','ґ':'g','д':'d','ж':'Z','з':'z','к':'k','л':'l','м':'m','н':'n','п':'p','р':'r','с':'s','т':'t','ф':'f','х':'h','ц':'c','ч':'C','ш':'S','й':'j','щ':'SC'}
+def ua(w):
+    w=w.lower().replace("'",'').replace('’','').replace('ʼ','');w=w.replace('ы','и').replace('э','е').replace('ё','йо');w=re.sub('ий$','ії',w);w=w.replace('ії','I');o='';L=[]
+    w=re.sub('стськ','ськ',w);n=len(w);i=0
+    while i<n:
+        c=w[i];x=w[i+1:i+2]
+        if c=='I': L.append(('i',1,0))
+        elif c in UV:
+            z=UV[c]
+            if len(z)>1: (L.append('j') if not(z=='ji') else 0)
+            L.append((z[-1],0,0))
+        elif c=='в' and (not x or x not in 'аоуеиіїєюяI') : L.append(('u',0,0)) if L else L.append('v')
+        elif c=='ь': 
+            if L and L[-1] in('l','n','t','d','s','c','r','z') and x=='о': L.append('j')
+            elif L and L[-1]=='s' : L[-1]='Y'
+            elif L and L[-1]=='c' and x: L[-1]='Q'
+            elif L and L[-1]=='l' and not x: pass
+            elif L and L[-1]=='n' and not x: L.append(('i',0,0))
+        else:
+            for y in UC.get(c,''): L.append(y)
+        i+=1
+    for i,c in enumerate(L):   # н + 子音はン、同じ子音は縮める
+        pass
+    return syl(L,'ua')
+XF=_t('''Paris=パリ|Lyon=リヨン|Marseille=マルセイユ|Lille=リール|Bordeaux=ボルドー|Toulouse=トゥールーズ|Nice=ニース|Nantes=ナント|Strasbourg=ストラスブール|Rennes=レンヌ|Reims=ランス|Metz=メス|Nancy=ナンシー|Dijon=ディジョン|Grenoble=グルノーブル|Montpellier=モンペリエ|Nîmes=ニーム|Avignon=アヴィニョン|Perpignan=ペルピニャン|Tours=トゥール|Orléans=オルレアン|Le Mans=ル・マン|Mans=マン|Angers=アンジェ|Brest=ブレスト|Quimper=カンペール|Lorient=ロリアン|Vannes=ヴァンヌ|Caen=カーン|Rouen=ルーアン|Havre=アーヴル|Cherbourg=シェルブール|Amiens=アミアン|Calais=カレー|Dunkerque=ダンケルク|Boulogne=ブーローニュ|Limoges=リモージュ|Clermont=クレルモン|Ferrand=フェラン|Mulhouse=ミュルーズ|Colmar=コルマール|Besançon=ブザンソン|Belfort=ベルフォール|Annecy=アヌシー|Chambéry=シャンベリ|Aix=エクス|Bains=バン|Versailles=ヴェルサイユ|Cannes=カンヌ|Antibes=アンティーブ|Menton=マントン|Vintimille=ヴェンティミーリア|Ventimiglia=ヴェンティミーリア|Monaco=モナコ|Lourdes=ルルド|Pau=ポー|Bayonne=バイヨンヌ|Biarritz=ビアリッツ|Hendaye=アンダイ|Irun=イルン|Dax=ダクス|Tarbes=タルブ|Carcassonne=カルカソンヌ|Narbonne=ナルボンヌ|Béziers=ベジエ|Sète=セート|Agde=アグド|Arles=アルル|Tarascon=タラスコン|Orange=オランジュ|Valence=ヴァランス|Vienne=ヴィエンヌ|Genève=ジュネーヴ|Lausanne=ローザンヌ|Neuchâtel=ヌーシャテル|Fribourg=フリブール|Sion=シオン|Sierre=シエール|Montreux=モントルー|Vevey=ヴヴェイ|Nyon=ニヨン|Aigle=エーグル|Martigny=マルティニ|Vallorbe=ヴァロルブ|Poitiers=ポワティエ|Rochelle=ロシェル|La=ラ|Le=ル|Les=レ|la=ラ|le=ル|les=レ|de=ド|du=デュ|des=デ|en=アン|et=エ|sur=シュル|sous=スー|aux=オー|au=オー|à=ア|lès=レ|lez=レ|Saint=サン|St=サン|Sainte=サント|Ste=サント|Mont=モン|Bourg=ブール|Bresse=ブレス|Laye=レー|Modane=モダーヌ|Culoz=キュロズ|Chamonix=シャモニー|Blanc=ブラン|Briançon=ブリアンソン|Gap=ギャップ|Digne=ディーニュ|Toulon=トゥーロン|Hyères=イエール|Fréjus=フレジュス|Ajaccio=アジャクシオ|Bastia=バスティア|Calvi=カルヴィ|Corte=コルテ|Laon=ラン|Soissons=ソワソン|Compiègne=コンピエーニュ|Beauvais=ボーヴェ|Creil=クレイユ|Troyes=トロワ|Chaumont=ショーモン|Vesoul=ヴズール|Épinal=エピナル|Auxerre=オーセール|Nevers=ヌヴェール|Bourges=ブールジュ|Vierzon=ヴィエルゾン|Châteauroux=シャトールー|Chartres=シャルトル|Dreux=ドルー|Évreux=エヴルー|Lisieux=リジュー|Deauville=ドーヴィル|Trouville=トルーヴィル|Dieppe=ディエップ|Granville=グランヴィル|Dinan=ディナン|Malo=マロ|Brieuc=ブリユー|Roscoff=ロスコフ|Morlaix=モルレー|Carhaix=カレ|Auray=オーレー|Quiberon=キブロン|Redon=ルドン|Nazaire=ナゼール|Croisic=クロワジック|Pornic=ポルニック|Sables=サーブル|Olonne=オロンヌ|Roche=ロシュ|Yon=ヨン|Royan=ロワイヤン|Angoulême=アングレーム|Périgueux=ペリグー|Brive=ブリーヴ|Cahors=カオール|Montauban=モントーバン|Agen=アジャン|Arcachon=アルカション|Rodez=ロデーズ|Millau=ミヨー|Albi=アルビ|Castres=カストル|Foix=フォワ|Aurillac=オーリヤック|Neussargues=ヌサルグ|Mende=マンド|Alès=アレス|Étienne=エティエンヌ|Etienne=エティエンヌ|Roanne=ロアンヌ|Vichy=ヴィシー|Moulins=ムーラン|Montluçon=モンリュソン|Mâcon=マコン|Chalon=シャロン|Saône=ソーヌ|Beaune=ボーヌ|Loire=ロワール|Marne=マルヌ|Seine=セーヌ|Oise=オワーズ|Rhône=ローヌ|Isère=イゼール|Creusot=クルーゾ|TGV=TGV|Thionville=ティオンヴィル|Verdun=ヴェルダン|Charleville=シャルルヴィル|Mézières=メジエール|Sedan=スダン|Givet=ジヴェ|Hirson=イルソン|Quentin=カンタン|Cambrai=カンブレー|Valenciennes=ヴァランシエンヌ|Lens=ランス（パ・ド・カレー）|Arras=アラス|Douai=ドゥエ|Béthune=ベテューヌ|Hazebrouck=アズブルック|Tourcoing=トゥルコアン|Roubaix=ルーベ|Mouscron=ムスクロン|Tournai=トゥルネー|Opéra=オペラ|Nation=ナシオン|République=レピュブリック|Bastille=バスティーユ|Châtelet=シャトレ|Halles=アル|Défense=デファンス|Orly=オルリー|Charles=シャルル|Gaulle=ゴール|Montparnasse=モンパルナス|Lazare=ラザール|Denis=ドニ|Denys=ドニ|Germain=ジェルマン|Cloud=クルー|Disneyland=ディズニーランド|Trocadéro=トロカデロ|Louvre=ルーヴル|Invalides=アンヴァリッド|Élysées=エリゼ|Champs=シャン|Champ=シャン|Mars=マルス|Eiffel=エッフェル|Tour=トゥール|Austerlitz=オステルリッツ|Italie=イタリー|Est=エスト|Ouest=ウエスト|Nord=ノール|Sud=シュド|Centre=サントル|Ville=ヴィル|Gare=駅|gare=駅|(SNCF)=|SNCF=|Gares=駅|Pont=ポン|Port=ポール|Porte=ポルト|Place=プラス|Rue=リュ|Avenue=アヴニュ|Boulevard=ブルヴァール|Hôpital=病院|Université=大学|Aéroport=空港|Campus=キャンパス|CHU=大学病院|Hôtel=オテル|Mairie=市役所|Stade=スタジアム|Lycée=高校|Cimetière=墓地|Musée=博物館|Triage=操車場|triage=操車場|Voyageurs=旅客駅|Marchandises=貨物駅|Frontière=国境|frontière=国境|Bif=分岐|Bifurcation=分岐|bifurcation=分岐|Embranchement=分岐|Vieux=ヴュー|Nouvelle=ヌーヴェル|Villeneuve=ヴィルヌーヴ|Georges=ジョルジュ|Michel=ミシェル|Pierre=ピエール|Jean=ジャン|Martin=マルタン|Louis=ルイ|Jacques=ジャック|Paul=ポール|Nicolas=ニコラ|Laurent=ローラン|Maurice=モーリス|Vincent=ヴァンサン|Marie=マリー|Claire=クレール|Bernard=ベルナール|Hugo=ユーゴー|Victor=ヴィクトル|Pyrénées=ピレネー|Alpes=アルプ|Bretagne=ブルターニュ|Turin=トリノ|Luchon=リュション|Bigorre=ビゴール|Puigcerda=プッチサルダー|Bourgoin=ブルゴワン|Moret=モレ|Fontainebleau=フォンテーヌブロー|Avon=アヴォン|Melun=ムラン|Meaux=モー|Mantes=マント|Jolie=ジョリー|Pontoise=ポントワーズ|Rambouillet=ランブイエ|Étampes=エタンプ|Juvisy=ジュヴィジー|Evry=エヴリー|Évry=エヴリー|Fayet=ファイエ|Gervais=ジェルヴェ|Moritz=モーリッツ|Bouveret=ブヴレ|Coni=クーネオ|Figueres=フィゲラス|Barcelone=バルセロナ|Bâle=バーゼル|Basel=バーゼル|Kehl=ケール|Fos=フォス|Pyrimont=ピリモン|Montmartre=モンマルトル|Sacré=サクレ|Cœur=クール|Grau=グロー|Roi=ロワ|Sixt=シクスト|Carnon=カルノン|Vias=ヴィアス|Condom=コンドン|Auch=オーシュ|Uzès=ユゼス|Apt=アプト|Metzeral=メッツラル|Aurès=オーレス|km=km''')
+XD=_t('''Bern=ベルン|Basel=バーゼル|Zürich=チューリッヒ|Luzern=ルツェルン|Winterthur=ヴィンタートゥール|Gallen=ガレン|Chur=クール|Davos=ダヴォス|Klosters=クロスタース|Moritz=モーリッツ|St.=ザンクト・|St=ザンクト|Sankt=ザンクト|Pontresina=ポントレジーナ|Samedan=サメーダン|Tirano=ティラーノ|Poschiavo=ポスキアーヴォ|Interlaken=インターラーケン|Grindelwald=グリンデルワルト|Lauterbrunnen=ラウターブルンネン|Wengen=ヴェンゲン|Mürren=ミューレン|Kleine=クライネ|Scheidegg=シャイデック|Jungfraujoch=ユングフラウヨッホ|Eigergletscher=アイガーグレッチャー|Zermatt=ツェルマット|Gornergrat=ゴルナーグラート|Visp=フィスプ|Brig=ブリーク|Andermatt=アンデルマット|Göschenen=ゲシェネン|Airolo=アイロロ|Disentis/Mustér=ディセンティス|Disentis=ディセンティス|Mustér=ミュステール|Ilanz=イランツ|Thusis=トゥージス|Filisur=フィリズール|Bergün=ベルギューン|Bravuogn=ブラヴォーン|Preda=プレダ|Scuol=シュクオール|Tarasp=タラスプ|Zernez=ツェルネッツ|Arosa=アローザ|Landquart=ラントクアルト|Sargans=ザルガンス|Buchs=ブックス|Rorschach=ロールシャッハ|Schaffhausen=シャフハウゼン|Konstanz=コンスタンツ|Kreuzlingen=クロイツリンゲン|Romanshorn=ロマンスホルン|Olten=オルテン|Aarau=アーラウ|Aarburg=アールブルク|Baden=バーデン|Brugg=ブルック|Biel=ビール|Biel/Bienne=ビール／ビエンヌ|Solothurn=ゾロトゥルン|Burgdorf=ブルクドルフ|Thun=トゥーン|Spiez=シュピーツ|Kandersteg=カンデルシュテーク|Frutigen=フルティゲン|Goppenstein=ゴッペンシュタイン|Gstaad=グシュタード|Zweisimmen=ツヴァイジンメン|Lenk=レンク|Zug=ツーク|Schwyz=シュヴィーツ|Arth=アルト|Goldau=ゴルダウ|Rigi=リギ|Pilatus=ピラトゥス|Kulm=クルム|Vitznau=フィッツナウ|Engelberg=エンゲルベルク|Brünig=ブリューニク|Meiringen=マイリンゲン|Brienz=ブリエンツ|Rothorn=ロートホルン|Glarus=グラールス|Linthal=リンタール|Rapperswil=ラッパースヴィル|Einsiedeln=アインジーデルン|Pfäffikon=プフェフィコン|Appenzell=アッペンツェル|Säntis=ゼンティス|Uetliberg=ユトリベルク|Bahnhof=駅|Bhf=駅|Hauptbahnhof=中央駅|HB=中央駅|Hbf=中央駅|SBB=SBB駅|RhB=レーティッシュ鉄道|Flughafen=空港|Universität=大学|Spital=病院|Friedhof=墓地|Stadion=スタジアム|Gemeindehaus=役場|Rathaus=市庁舎|Schulhaus=学校|Schule=学校|Post=郵便局|Kirche=教会|Museum=博物館|Zoo=動物園|Messe=見本市会場|Depot=車庫|Talstation=ふもと駅|Bergstation=山上駅|Mittelstation=中間駅|See=湖|am=アム|an=アン|der=デア|im=イム|in=イン|bei=バイ|ob=オプ|und=・|Güterbahnhof=貨物駅|Rangierbahnhof=操車場|Nord=北|Süd=南|Ost=東|West=西|Paradeplatz=パラーデプラッツ|Bellevue=ベルヴュー|Central=ツェントラール|Rhein=ライン|Neuhausen=ノイハウゼン|Rheinfall=ラインの滝|Waldenburg=ヴァルデンブルク|Liestal=リースタール|Realp=レアルプ|Oberwald=オーバーヴァルト|Furka=フルカ|Gletsch=グレッチュ|Fiesch=フィーシュ|Täsch=テッシュ|Randa=ランダ|Diavolezza=ディアヴォレッツァ|Ospizio=オスピツィオ|Bernina=ベルニナ|Alp=アルプ|Grüm=グリュム|Brusio=ブルージオ|Susch=スーシュ|Ardez=アルデッツ|Punt=プント|Muragl=ムラーユ|Surlej=スルレイ''')
+XI=_t('''Lugano=ルガーノ|Bellinzona=ベッリンツォーナ|Locarno=ロカルノ|Chiasso=キアッソ|Mendrisio=メンドリジオ|Stazione=駅|FFS=|San=サン|S.=サン|Monte=モンテ|Domodossola=ドモドッソラ|Como=コモ|Milano=ミラノ|Airolo=アイロロ|Generoso=ジェネローゾ|Brè=ブレ|Salvatore=サルヴァトーレ|Paradiso=パラディーゾ''')
+XT=_t('''İstanbul=イスタンブール|Istanbul=イスタンブール|Ankara=アンカラ|İzmir=イズミル|Izmir=イズミル|Bursa=ブルサ|Antalya=アンタルヤ|Konya=コンヤ|Adana=アダナ|Mersin=メルスィン|Kayseri=カイセリ|Sivas=スィヴァス|Samsun=サムスン|Eskişehir=エスキシェヒル|Afyonkarahisar=アフィヨンカラヒサール|Afyon=アフィヨン|Denizli=デニズリ|Edirne=エディルネ|Kapıkule=カプクレ|Halkalı=ハルカル|Sirkeci=シルケジ|Haydarpaşa=ハイダルパシャ|Taksim=タクスィム|Kadıköy=カドゥキョイ|Üsküdar=ユスキュダル|Gebze=ゲブゼ|İzmit=イズミット|Pendik=ペンディク|Erzurum=エルズルム|Erzincan=エルズィンジャン|Kars=カルス|Van=ヴァン|Tatvan=タトヴァン|Diyarbakır=ディヤルバクル|Kurtalan=クルタラン|Malatya=マラティヤ|Elazığ=エラズー|Gaziantep=ガズィアンテプ|Şanlıurfa=シャンルウルファ|Mardin=マルディン|Nusaybin=ヌサイビン|İskenderun=イスケンデルン|Zonguldak=ゾングルダク|Karabük=カラビュク|Kütahya=キュタヒヤ|Balıkesir=バルケスィル|Bandırma=バンドゥルマ|Manisa=マニサ|Uşak=ウシャク|Selçuk=セルチュク|Aydın=アイドゥン|Isparta=ウスパルタ|Burdur=ブルドゥル|Eğirdir=エイルディル|Trabzon=トラブゾン|Kocaeli=コジャエリ|Sakarya=サカリヤ|Çanakkale=チャナッカレ|Kapıköy=カプキョイ|Galata=ガラタ|Köprüsü=橋|Eminönü=エミニョニュ|Beyoğlu=ベイオール|Tünel=テュネル|Sultanahmet=スルタンアフメット|Kapalıçarşı=グランドバザール|Üniversite=大学|Üniversitesi=大学|Universitesi=大学|Hastane=病院|Hastanesi=病院|Şehir=市立|Eğitim=研修|Araştırma=研究|Havalimanı=空港|Havaalanı=空港|Gar=駅|Garı=駅|İstasyon=駅|İstasyonu=駅|Otogar=バスターミナル|Otogarı=バスターミナル|Terminal=ターミナル|Belediye=市役所|Belediyesi=市役所|Meydan=広場|Meydanı=広場|Merkez=中央|Stadyum=スタジアム|Stadyumu=スタジアム|Stadı=スタジアム|Cami=モスク|Camii=モスク|Lise=高校|Lisesi=高校|Okulu=学校|Okul=学校|Park=公園|Parkı=公園|Müze=博物館|Müzesi=博物館|Caddesi=通り|Cad.=通り|Mahallesi=地区|Sanayi=工業団地|Sitesi=団地|OSB=工業団地|Adliye=裁判所|Adliyesi=裁判所|Adalet=司法|Sarayı=宮殿|Valilik=県庁|Kampüs=キャンパス|Kampüsü=キャンパス|Fakültesi=学部|Tıp=医|Fuar=見本市会場|Hal=市場|Liman=港|Limanı=港|Mezarlığı=墓地|Müselles=三角線|Eski=旧|Yeni=イェニ|Kuzey=北|Güney=南|Doğu=東|Batı=西|ve=・|Lojistik=物流|Köy=キョイ|Atatürk=アタテュルク|Cumhuriyet=ジュムフリイェト|Millet=ミッレト|Bahçesi=庭園|Kültür=文化|Merkezi=センター|Spor=スポーツ|Salonu=ホール|Metro=地下鉄駅|İskele=桟橋|Hat=線|YHT=高速鉄道駅|AVM=ショッピングセンター|Büyükşehir=大都市|Tersane=造船所|Kale=城|Durak=停留所|Şehir Hastanesi=市立病院|km=km''')
+XU=_t('''вул=通り|Вул=通り|Вул.=通り|Пл.=広場|Пл=広場|пл=広場|Парк=公園|Перемоги=ペレモヒ（勝利）|Незалежності=ネザレジュノスティ（独立）|Київ=キーウ|Київська=キーウスカ|Львів=リヴィウ|Одеса=オデーサ|Харків=ハルキウ|Дніпро=ドニプロ|Запоріжжя=ザポリージャ|Донецьк=ドネツィク|Луганськ=ルハンシク|Полтава=ポルタヴァ|Кременчук=クレメンチュク|Чернігів=チェルニヒウ|Чернівці=チェルニウツィー|Івано=イヴァノ|Франківськ=フランキウスク|Тернопіль=テルノーピリ|Хмельницький=フメリニツキー|Хмельницького=フメリニツキー|Вінниця=ヴィーンヌィツャ|Житомир=ジトーミル|Рівне=リウネ|Луцьк=ルツク|Ковель=コーヴェリ|Ужгород=ウージュホロド|Мукачево=ムカチェヴォ|Мукачеве=ムカチェヴォ|Чоп=チョプ|Суми=スームィ|Конотоп=コノトプ|Черкаси=チェルカースィ|Кропивницький=クロピウニツキー|Миколаїв=ミコライウ|Херсон=ヘルソン|Маріуполь=マリウポリ|Бердянськ=ベルジャンシク|Мелітополь=メリトポリ|Сімферополь=シンフェロポリ|Севастополь=セヴァストポリ|Керч=ケルチ|Євпаторія=エウパトリヤ|Феодосія=フェオドシヤ|Джанкой=ジャンコイ|Кривий=クリヴィー|Ріг=リフ|Жмеринка=ジュメルィンカ|Козятин=コジャティン|Фастів=ファスチウ|Знам'янка=ズナミャンカ|Знам’янка=ズナミャンカ|Лозова=ロゾヴァ|Краматорськ=クラマトルスク|Слов'янськ=スロヴャンスク|Слов’янськ=スロヴャンスク|Покровськ=ポクロウスク|Авдіївка=アウジーイウカ|Бахмут=バフムート|Чорнобиль=チョルノービリ|Прип'ять=プリピャチ|Янів=ヤニウ|Коростень=コロステン|Сарни=サルヌィ|Стрий=ストリイ|Самбір=サンビル|Рахів=ラーヒウ|Коломия=コロムィヤ|Ізмаїл=イズマイール|Рені=レニ|Бориспіль=ボリスピリ|Дарниця=ダルヌィツャ|Кам'янське=カミャンスケ|Умань=ウーマニ|Біла=ビーラ|Церква=ツェールクヴァ|Головний=中央駅|Головна=中央駅|Пасажирський=旅客駅|Пасажирська=旅客駅|Пас.=旅客駅|Пас=旅客駅|Товарний=貨物駅|Товарна=貨物駅|Вантажний=貨物駅|Вантажна=貨物駅|Сортувальний=操車場|Сортувальна=操車場|Сорт.=操車場|Північний=北|Північна=北|Південний=南|Південна=南|Західний=西|Західна=西|Східний=東|Східна=東|Центральний=中央|Центральна=中央|Центр=中心|Порт=港|вокзал=駅|Вокзал=駅|Залізничний=鉄道|Автовокзал=バスターミナル|Автостанція=バスターミナル|Аеропорт=空港|вулиця=通り|Вулиця=通り|вул.=通り|проспект=大通り|Проспект=大通り|просп.=大通り|пр.=大通り|площа=広場|Площа=広場|пл.=広場|Майдан=広場|бульвар=並木通り|Бульвар=並木通り|провулок=小路|парк=公園|Парк=公園|лікарня=病院|Лікарня=病院|Поліклініка=診療所|поліклініка=診療所|школа=学校|Школа=学校|завод=工場|Завод=工場|заводу=工場|Університет=大学|університет=大学|Інститут=研究所|інститут=研究所|Депо=車庫|депо=車庫|Стадіон=スタジアム|стадіон=スタジアム|Ринок=市場|ринок=市場|Музей=博物館|Театр=劇場|театр=劇場|Цирк=サーカス|Міст=橋|міст=橋|Метро=地下鉄駅|метро=地下鉄駅|Станція=|станція=|ст.=|ст.м.=地下鉄駅|м.=|Набережна=川岸|Кладовище=墓地|кладовище=墓地|Церква=教会|Пост=信号所|пост=信号所|Блок-пост=信号所|Блокпост=信号所|блок-пост=信号所|Роз'їзд=信号場|роз'їзд=信号場|Роз’їзд=信号場|Рзд.=信号場|рзд.=信号場|Рзд=信号場|рзд=信号場|імені=|ім.=|Новий=ノーヴィ|Нова=ノヴァ|Нове=ノーヴェ|Старий=スタリー|Старе=スタレ|Стара=スタラ|Великий=ヴェリキー|Велика=ヴェリカ|Великі=ヴェリキ|та=・|і=・|на=ナ|І=1|ІІ=2|ІІІ=3|I=1|II=2|III=3''')
+TL='通り 大通り 並木通り 広場 公園 駅 地下鉄駅 中央駅 学校 工場 病院 橋 バスターミナル 停留所 小路 市場 港 空港 大学 スタジアム 墓地 教会'.split()
+def _join(o):
+    o=[x for x in o if x]
+    if len(o)>1 and o[0] in TL and not re.fullmatch(r'\d+',o[1]): o=o[1:]+[o[0]]
+    if len(o)>1 and o[-1] in TL: return _join2(o[:-1])+o[-1]
+    return _join2(o)
+def _join2(o):
+    s=''
+    for x in o:
+        if x: s+=('・' if s and not s.endswith('・') else '')+x
+    return s.strip('・') or None
+VW='aeiouyâàéèêëîïôöûüœæh'
+def fr(q):
+    q=q.replace('’',"'");m=re.match(r"(?i)(?:ancienne?|ex) (?:gare|station|halte|arrêt)(?: de la| de| du| des| d')?\s*(.*)",q)
+    if m: return (m[1].strip(' .-') and fr(m[1]) or '')+'（旧駅）' if m[1] else '旧駅'
+    o=[];W=[w for w in re.split(r"[\s\-–—/_,.:;()\[\]]+",q) if w]
+    if len(W)>1 and W[0] in('Gare','gare'): W=W[1:];W=W[1:] if W and W[0] in('de','du','des') else W;W=W+['駅'] if W else ['Gare']
+    for i,w in enumerate(W):
+        if w=='駅': o.append(w);continue
+        if w in XF: o.append(XF[w]);continue
+        if re.fullmatch(r"[\dA-Z&+°]+",w) and (len(w)<4 or re.search(r'\d',w)): o.append(w);continue
+        c=w.capitalize() if w.isupper() else w
+        if c in XF: o.append(XF[c]);continue
+        m=re.match(r"^([dDlLsS])'(.+)$",c)
+        p=None
+        if m and m[2] in XF:
+            r=XF[m[2]];p={'d':{'ア':'ダ','イ':'ディ','エ':'デ','オ':'ド','ウ':'ドゥ'},'l':{'ア':'ラ','イ':'リ','エ':'レ','オ':'ロ','ウ':'ル'}}.get(m[1].lower(),{}).get(r[0]);p=p+r[1:] if p else r
+        if not p:
+            z=CA.get('fr'+c)
+            if z is None: preload([c],'fr');z=CA['fr'+c]
+            if i and W[i-1] in('Saint','St') and c[0].lower() in 'aeiouyéèêâœ' : z='t'+z
+            p=ipa(z,'fr')
+        o.append(p or w)
+    s=_join(o);return s and re.sub('サン・(?=[タティテト])','サン',s) if re.search("Saint-[AEIOUYÉÈÊÂŒ]",q) else s
+def de(q):
+    o=[]
+    for w in [w for w in re.split(r"[\s\-–—_,():]+",q) if w]:
+        if w in XD or w+'.' in XD: o.append(XD.get(w,XD.get(w+'.')));continue
+        for y in w.split('/'):
+            y=y.strip('.')
+            if not y: continue
+            if y in XD: o.append(XD[y]);continue
+            if re.fullmatch(r"[\dA-Z&+]+",y): o.append(y);continue
+            t='';b=y
+            for a,k in(('strasse','シュトラーセ'),('straße','シュトラーセ'),('platz','プラッツ'),('bahnhof','駅'),('brücke','ブリュッケ'),('matte','マッテ'),('gasse','ガッセ'),('weg','ヴェーク'),('spital','病院'),('schulhaus','学校'),('kirche','教会'),('friedhof','墓地'),('wil','ヴィル'),('ikon','イコン'),('stadt','シュタット'),('dorf','ドルフ'),('berg','ベルク'),('burg','ブルク'),('tal','タール'),('wald','ヴァルト'),('feld','フェルト'),('bach','バッハ'),('ach','アッハ'),('au','アウ')):
+                if b.endswith(a) and len(b)>len(a)+2: t=k;b=b[:-len(a)];break
+            if t:
+                if b in XD: p=XD[b]+t
+                else:
+                    if 'de'+b not in CA: preload([b],'de')
+                    p=(ipa(CA['de'+b]+{'イコン':'ikɔn','アッハ':'ax','アウ':'aʊ'}[t],'de',b+{'イコン':'ikon','アッハ':'ach','アウ':'au'}[t]) if t in('イコン','アッハ','アウ') else ipa(CA['de'+b],'de',b)+t)
+            else:
+                if 'de'+y not in CA: preload([y],'de')
+                p=ipa(CA['de'+y],'de',y)
+            o.append(p or y)
+    return _join(o)
+def simple(q,X,f,rx):
+    q=re.sub(r'\s*\(.*?\)\s*|[«»"“”]',' ',q).strip()
+    m=re.fullmatch(r'(?:О\.?\s?п\.?\s*|Платформа\s+|Пл\.?\s*|Роз.?їзд\s+|Блок-пост\s+|Пост\s+|[Рр]зд\.?\s*)?(\d+)(?:-?й)?\s*(?:км|km|Км|КМ)\.?.*',q)
+    if m: return m[1]+'km地点'
+    o=[]
+    for w in re.split(r'[\s\-–—/,→]+',q):
+        z=X.get(w,X.get(w.capitalize() if w.isupper() and len(w)>4 else w))
+        if z is None: z=X.get(w.strip('.№:;'))
+        w=w.strip('.№:;')
+        if z is not None: o.append(z);continue
+        if not w: continue
+        if re.search(rx,w):
+            m=re.match(r"^(\d+)-?[а-яії]{1,3}$",w)
+            if m: o.append('第'+m[1])
+            elif re.fullmatch(r"[A-ZÇĞİÖŞÜ]{2,4}|[A-Z]\d*[A-Z]?",w) and X is XT: o.append(w)
+            else: z=re.sub(r"\d",'',w);o.append(f(z)+''.join(re.findall(r'\d+',w)))
+        elif re.search(r'[\dA-Za-z]',w): o.append(w)
+    return _join(o)
+def turkish(q): return simple(q,XT,tr,'[A-Za-zÇĞİÖŞÜçğıöşü]')
+def ukr(q):
+    if not re.search('[А-Яа-яІЇЄієї]',q): return fr(q) if 0 else None
+    return simple(q,XU,ua,'[А-Яа-яІЇЄҐієїґ]')
+def ital(q):
+    return _join([XI[w] if w in XI else it(w) if re.search('[a-z]',w.lower()) else w for w in re.split(r"[\s\-–/,()]+",q) if w])
+def swiss(q,ll):
+    x,y=ll
+    if y<46.5 and 8.4<x<9.25 and not(y>46.47): return ital(q)
+    if x<7.0 or y<46.4 and x<7.55 or x<7.47 and 47.2<y<47.4 or re.search("[éèêàçœâôîÉ]|^(Le|La|Les|Saint|Gare|Chez|Pont|Bois) ",q) and x<7.6: 
+        if not re.search('strasse|platz|dorf|wil$|ingen$',q): return fr(q)
+    return de(q)
+if __name__=='__main__':
+    import random,sys
+    random.seed(int(sys.argv[2]) if len(sys.argv)>2 else 3);R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'
+    for r in sys.argv[1].split(','):
+        S={(s.get('native') or s['name']):s['ll'] for L in json.load(open(R+f'regions/{r}.osm.json')) for b in L['branches'] for s in b['stations']}
+        if r in('ch','fr'):
+            w={x.capitalize() if x.isupper() else x for q in S for x in re.split(r"[\s\-–—/_,.:;()\[\]]+",q.replace('’',"'")) if x};preload(w,'fr');r=='ch' and preload(w,'de')
+        f={'ch':swiss,'fr':lambda q,l:fr(q),'tr':lambda q,l:turkish(q),'ua':lambda q,l:ukr(q)}[r]
+        for q in random.sample(sorted(S),min(90,len(S))): print(q,'=',f(q,S[q]),end=' | ')
+        print()
