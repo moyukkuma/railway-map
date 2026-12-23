@@ -1,0 +1,6818 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"東海岸鉄道ECRL（コタバル〜ゴンバック）": {
+"name": "東海岸鉄道ECRL（コタバル〜ゴンバック）",
+"color": "#c0232c",
+"text": "マレー半島の東の海ぞいのコタバルから、クアラトレンガヌ、クアンタンを通り、山をぬけてクアラルンプールの北のゴンバックへ向かう新しい線です。中国の会社が造りました。2026年12月12日に、最初の523km（16駅）が開業しました。特急で約4時間です。電車は最高時速160kmです。",
+"src": [
+[
+"Business Today（2026年12月）",
+"https://www.businesstoday.com.my/2026/12/04/prime-minister-to-officiate-launch-of-ecrl-on-dec-12/"
+],
+[
+"RaillyNews（2026年12月）",
+"https://raillynews.com/2026/12/malaysia-ecrl-gombak-kota-bharu-passenger-services-port-klang-phase-two/"
+]
+],
+"future": "西のゴンバック〜ポートクランは工事中で、2028年1月の開業をめざしています。全線で665kmになります。"
+},
+"サバ州立鉄道（コタキナバル〜ビューフォート〜テノム）": {
+"name": "サバ州立鉄道（コタキナバル〜ビューフォート〜テノム）",
+"color": "#2a6aa0",
+"text": "ボルネオ島にある唯一の公共の鉄道です。サバ州のコタキナバルのタンジュンアルから、ビューフォートを通り、パダス川の谷をさかのぼってテノムへ向かう、約134kmの線です。1896年に、イギリスの北ボルネオ会社が工事を始めました。",
+"src": [
+[
+"Sabah State Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Sabah_State_Railway"
+]
+]
+},
+"KLIAエクスプレス・トランジット（空港線）": {
+"name": "KLIAエクスプレス・トランジット（空港線）",
+"color": "#6a2a8a",
+"text": "KLセントラルとクアラルンプール国際空港を、最高時速160kmで結ぶ線です。2002年4月に開業しました。直通のエクスプレスは28分で着きます。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"MRTプトラジャヤ線（クアラルンプール）": {
+"name": "MRTプトラジャヤ線（クアラルンプール）",
+"color": "#d8a800",
+"text": "クアラルンプールの地下を通り、行政の街プトラジャヤへ走る線です。2022年6月に一部が、2023年3月に全線が開業しました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"MRTカジャン線（クアラルンプール）": {
+"name": "MRTカジャン線（クアラルンプール）",
+"color": "#0a7a3a",
+"text": "クアラルンプールで最初のMRTで、2016年12月に一部が、2017年7月に全線が開業しました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"LRTクラナジャヤ線（クアラルンプール）": {
+"name": "LRTクラナジャヤ線（クアラルンプール）",
+"color": "#d0225a",
+"text": "双子の高いビルのペトロナスツインタワー（KLCC）を通る、自動運転の線です。1998年9月に開業しました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"LRTシャーアラム線（クアラルンプール）": {
+"name": "LRTシャーアラム線（クアラルンプール）",
+"color": "#5aa0d0",
+"text": "バンダルウタマから、シャーアラム、クランを通ってジョハンスティアへ向かう線です。何度も延期され、2026年6月29日に開業しました。",
+"src": [
+[
+"Shah Alam line - Wikipedia",
+"https://en.wikipedia.org/wiki/Shah_Alam_line"
+]
+],
+"future": "まだ開いていない5つの駅は、2031年ごろに加わる予定です。"
+},
+"LRTスリプタリン線（クアラルンプール）": {
+"name": "LRTスリプタリン線（クアラルンプール）",
+"color": "#8a2a1a",
+"text": "スントゥルティムルからプトラハイツへ走る線です。1998年に開業し、2016年にいまの形になりました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"LRTアンパン線（クアラルンプール）": {
+"name": "LRTアンパン線（クアラルンプール）",
+"color": "#e07a1a",
+"text": "1996年12月に開業した、マレーシアで最初のLRTです。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"KLモノレール（クアラルンプール）": {
+"name": "KLモノレール（クアラルンプール）",
+"color": "#7ab51d",
+"text": "KLセントラルから、繁華街のブキットビンタンを通ってティティワンサへ走るモノレールです。2003年8月31日に開業しました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"ペナンLRTムティアラ線（建設中）": {
+"name": "ペナンLRTムティアラ線（建設中）",
+"color": "#1a8a8a",
+"text": "ペナン島の空港の側から、世界遺産の街ジョージタウン、海をこえて本土のペナンセントラルへ向かう線です。2025年に工事が始まりました。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Malaysia Rail Map 2026",
+"https://rummah.my/explore/rail"
+]
+],
+"future": "2026年6月の時点で、全体の約9%まで進んでいます。"
+},
+"RTSリンク（ジョホールバル〜シンガポール・建設中）": {
+"name": "RTSリンク（ジョホールバル〜シンガポール・建設中）",
+"color": "#0a8a6a",
+"text": "ジョホールバルのブキットチャガーと、シンガポールのウッドランズノースを約5分で結ぶ、長さ約4kmの国境をこえる電車です。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Woodlands North MRT station - Wikipedia",
+"https://en.wikipedia.org/wiki/Woodlands_North_MRT_station"
+]
+],
+"future": "2027年2月に開業する予定です。"
+},
+"クアラルンプールMRT環状線・高速鉄道の駅（計画）": {
+"name": "クアラルンプールMRT環状線・高速鉄道の駅（計画）",
+"color": "#7a4fb0",
+"text": "クアラルンプールのまわりを1周する、長さ約51kmのMRT環状線（MRT3）と、シンガポールへの高速鉄道の計画のうち、登録されている部分です。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+]
+]
+},
+"ペナンヒル鉄道（ケーブルカー）": {
+"name": "ペナンヒル鉄道（ケーブルカー）",
+"color": "#a03a3a",
+"text": "ペナン島の山ペナンヒルへ登るケーブルカーです。1923年に開業し、2011年に新しい車両に変わりました。",
+"src": [
+[
+"Penang Hill Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Penang_Hill_Railway"
+]
+]
+},
+"クアラルンプール空港の中の電車（エアロトレイン）": {
+"name": "クアラルンプール空港の中の電車（エアロトレイン）",
+"color": "#6a8aa0",
+"text": "空港の本館とサテライトを結ぶ自動運転の電車です。1998年に走り始め、2023年に故障で止まりましたが、2025年7月に新しい車両で再開しました。"
+},
+"マラッカ・プトラジャヤのモノレール跡": {
+"name": "マラッカ・プトラジャヤのモノレール跡",
+"color": "#7a7a9a",
+"text": "マラッカの川ぞいを短いあいだ走ったモノレールと、プトラジャヤで工事が途中で止まったモノレールの跡です。"
+},
+"ポートクラン西港線": {
+"name": "ポートクラン西港線",
+"color": "#6a7a8a",
+"text": "ポートクランから、西の新しい港へ向かう貨物線です。"
+},
+"観光用の乗り物・小さな鉄道（マレーシア）": {
+"name": "観光用の乗り物・小さな鉄道（マレーシア）",
+"color": "#8a7ab0",
+"text": "遊園地や寺、丘の上などの、観光用の小さな乗り物をまとめたものです。"
+},
+"駅や車庫の中の線（KTM）": {
+"name": "駅や車庫の中の線（KTM）",
+"color": "#8a96a0",
+"text": "KTMの駅や車庫の中の線、工場などへの短い線をまとめたものです。"
+},
+"KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）": {
+"name": "KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "タイとの国境のパダンベサールから、イポー、クアラルンプール、グマスを通って、シンガポールの向かいのジョホールバルへ、マレー半島の西側を縦につらぬく幹線です。電化と複線化が北から進み、2014年に北の区間が、2025年にはグマス〜ジョホールバルが新しくなって、電車の特急ETSが端から端まで走れるようになりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+],
+[
+"KTM West Coast railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/KTM_West_Coast_railway_line"
+]
+]
+},
+"KTMバターワース支線": {
+"name": "KTMバターワース支線",
+"color": "#3a6ab0",
+"text": "西海岸線のブキットメルタジャムから、ペナン島への船が出るバターワースへ向かう支線です。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"KTMポートクラン線": {
+"name": "KTMポートクラン線",
+"color": "#d0342c",
+"text": "クアラルンプールから、マレーシアで最大の港のポートクランへ向かう線です。1886年にクランまで開業した、クアラルンプールで最初の鉄道です。いまは通勤電車のKTMコミューターが走ります。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"KTMバトゥケーブス支線": {
+"name": "KTMバトゥケーブス支線",
+"color": "#d0342c",
+"text": "クアラルンプールの北、大きな洞窟の中のヒンドゥー教の寺院で知られるバトゥケーブスへ向かう支線です。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"KTMスバン空港支線（スカイパーク線）": {
+"name": "KTMスバン空港支線（スカイパーク線）",
+"color": "#b0702a",
+"text": "スバンジャヤから、昔の国際空港のスバン空港へ向かう支線です。もとは飛行機の燃料を運ぶ貨物線でした。2018年に旅客列車が走り始めましたが、2023年に止まりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"KTM東海岸線（グマス〜クアラリピス〜トゥンパット）": {
+"name": "KTM東海岸線（グマス〜クアラリピス〜トゥンパット）",
+"color": "#2a7a3a",
+"text": "グマスから、マレー半島の真ん中の森をぬけて、東の海の側のトゥンパットへ向かう、長さ約530kmの線です。「ジャングル鉄道」とも呼ばれます。1931年に全線がつながりました。第二次世界大戦のとき、日本軍が線路の一部を外して泰緬鉄道へ運び、直ったのは戦後です。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"スンガイゴーロク連絡線（パシルマス〜ランタウパンジャン）": {
+"name": "スンガイゴーロク連絡線（パシルマス〜ランタウパンジャン）",
+"color": "#6a8a3a",
+"text": "パシルマスから、タイとの国境のランタウパンジャンへ向かい、橋でタイのスンガイコーロクにつながる線です。いまは旅客列車が走っていません。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"タンジュンプルパス港線": {
+"name": "タンジュンプルパス港線",
+"color": "#6a6a7a",
+"text": "ジョホールバルの近くから、コンテナの大きな港タンジュンプルパスへ向かう貨物線です。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"パシルグダン港線": {
+"name": "パシルグダン港線",
+"color": "#7a6a5a",
+"text": "クンパスバルから、パシルグダン港へ向かう貨物線です。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"ポートディクソン線": {
+"name": "ポートディクソン線",
+"color": "#a05a3a",
+"text": "スレンバンから、海辺のポートディクソンへ向かった線です。1891年に開業しました。旅客列車は1970年代に、貨物列車は2009年になくなりました。線路は一部に残っています。",
+"src": [
+[
+"Malaysia Traveller（マレーシアの廃線の旅）",
+"https://www.malaysia-traveller.com/Great-Malaysian-Railway-Journeys.html"
+],
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"タンピン〜マラッカ線": {
+"name": "タンピン〜マラッカ線",
+"color": "#8a3a6a",
+"text": "タンピンから、世界遺産の港町マラッカへ向かった線です。1905年ごろに開業しました。第二次世界大戦のとき、日本軍が泰緬鉄道に使うためにレールを外し、戦後も直されませんでした。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"テロッアンソン線（タパーロード〜テルッインタン）": {
+"name": "テロッアンソン線（タパーロード〜テルッインタン）",
+"color": "#7a4a2a",
+"text": "タパーロードから、川の港町テルッインタン（昔のテロッアンソン）へ向かった、約30kmの線です。1894年9月17日、開業したばかりのこの線で、列車が野生の象にぶつかって脱線したと伝えられています。1991年に廃止されました。",
+"src": [
+[
+"New Straits Times（鉄道の昔話）",
+"https://www.nst.com.my/amp/news/nation/2021/06/698091/glimpse-our-rich-railway-past"
+],
+[
+"Malaysia Traveller（マレーシアの廃線の旅）",
+"https://www.malaysia-traveller.com/Great-Malaysian-Railway-Journeys.html"
+]
+]
+},
+"イポー〜トロノー線": {
+"name": "イポー〜トロノー線",
+"color": "#8a6a2a",
+"text": "イポーから、すずの鉱山の町トロノーへ向かった線です。20世紀の初めに開業し、第二次世界大戦のころになくなったとみられます。"
+},
+"クラン〜クアラスランゴール線": {
+"name": "クラン〜クアラスランゴール線",
+"color": "#6a5a8a",
+"text": "クランから海ぞいを北へ、カパルを通ってクアラスランゴールの方へ向かった線の跡です。1930年代に廃止されたとみられます。"
+},
+"バハウ〜クアラピラー線": {
+"name": "バハウ〜クアラピラー線",
+"color": "#5a7a4a",
+"text": "東海岸線のバハウから、クアラピラーへ向かった支線の跡です。第二次世界大戦のころに廃止されたとみられます。"
+},
+"ポートウェルド線（マレーシアで最初の鉄道）": {
+"name": "ポートウェルド線（マレーシアで最初の鉄道）",
+"color": "#b02a2a",
+"text": "すずの町タイピンから、海の港ポートウェルド（いまのクアラスペタン）へすずを運んだ、約13kmの線です。1885年6月1日に開業した、マレーシアで最初の鉄道です。1972年に廃止されました。跡の一部だけが登録されています。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"クルテ〜クアンタン港線": {
+"name": "クルテ〜クアンタン港線",
+"color": "#6a7a3a",
+"text": "石油の基地のあるクルテから、クアンタン港へ、石油から作る製品を運ぶために2000年代に造られた、ほかの線とつながらない貨物線です。いまは使われていません。"
+},
+"ERL": {
+"name": "KLIAエクスプレス・トランジット（空港線）",
+"color": "#6a2a8a",
+"text": "KLセントラルとクアラルンプール国際空港を、最高時速160kmで結ぶ線です。2002年4月に開業しました。直通のエクスプレスは28分で着きます。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"East Coast Rail Link": {
+"name": "東海岸鉄道ECRL（コタバル〜ゴンバック）",
+"color": "#c0232c",
+"text": "マレー半島の東の海ぞいのコタバルから、クアラトレンガヌ、クアンタンを通り、山をぬけてクアラルンプールの北のゴンバックへ向かう新しい線です。中国の会社が造りました。2026年12月12日に、最初の523km（16駅）が開業しました。特急で約4時間です。電車は最高時速160kmです。",
+"src": [
+[
+"Business Today（2026年12月）",
+"https://www.businesstoday.com.my/2026/12/04/prime-minister-to-officiate-launch-of-ecrl-on-dec-12/"
+],
+[
+"RaillyNews（2026年12月）",
+"https://raillynews.com/2026/12/malaysia-ecrl-gombak-kota-bharu-passenger-services-port-klang-phase-two/"
+]
+],
+"future": "西のゴンバック〜ポートクランは工事中で、2028年1月の開業をめざしています。全線で665kmになります。"
+},
+"Ekspres Rakyat Timuran (Tumpat → JB Sentral)": {
+"name": "KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "タイとの国境のパダンベサールから、イポー、クアラルンプール、グマスを通って、シンガポールの向かいのジョホールバルへ、マレー半島の西側を縦につらぬく幹線です。電化と複線化が北から進み、2014年に北の区間が、2025年にはグマス〜ジョホールバルが新しくなって、電車の特急ETSが端から端まで走れるようになりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+],
+[
+"KTM West Coast railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/KTM_West_Coast_railway_line"
+]
+]
+},
+"KLIA Transit": {
+"name": "KLIAエクスプレス・トランジット（空港線）",
+"color": "#6a2a8a",
+"text": "KLセントラルとクアラルンプール国際空港を、最高時速160kmで結ぶ線です。2002年4月に開業しました。直通のエクスプレスは28分で着きます。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"KTM": {
+"name": "駅や車庫の中の線（KTM）",
+"color": "#8a96a0",
+"text": "KTMの駅や車庫の中の線、工場などへの短い線をまとめたものです。"
+},
+"KTM Laluan kereta api Pantai Barat": {
+"name": "KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "タイとの国境のパダンベサールから、イポー、クアラルンプール、グマスを通って、シンガポールの向かいのジョホールバルへ、マレー半島の西側を縦につらぬく幹線です。電化と複線化が北から進み、2014年に北の区間が、2025年にはグマス〜ジョホールバルが新しくなって、電車の特急ETSが端から端まで走れるようになりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+],
+[
+"KTM West Coast railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/KTM_West_Coast_railway_line"
+]
+]
+},
+"KTM Laluan kereta api Pantai Timur (Gemas ↔ Tumpat)": {
+"name": "KTM東海岸線（グマス〜クアラリピス〜トゥンパット）",
+"color": "#2a7a3a",
+"text": "グマスから、マレー半島の真ん中の森をぬけて、東の海の側のトゥンパットへ向かう、長さ約530kmの線です。「ジャングル鉄道」とも呼ばれます。1931年に全線がつながりました。第二次世界大戦のとき、日本軍が線路の一部を外して泰緬鉄道へ運び、直ったのは戦後です。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"KTM Pasir Gudang branch": {
+"name": "パシルグダン港線",
+"color": "#7a6a5a",
+"text": "クンパスバルから、パシルグダン港へ向かう貨物線です。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"Kerteh-Kuantan Port Line": {
+"name": "クルテ〜クアンタン港線",
+"color": "#6a7a3a",
+"text": "石油の基地のあるクルテから、クアンタン港へ、石油から作る製品を運ぶために2000年代に造られた、ほかの線とつながらない貨物線です。いまは使われていません。"
+},
+"Laluan Keretapi Barat Sabah": {
+"name": "サバ州立鉄道（コタキナバル〜ビューフォート〜テノム）",
+"color": "#2a6aa0",
+"text": "ボルネオ島にある唯一の公共の鉄道です。サバ州のコタキナバルのタンジュンアルから、ビューフォートを通り、パダス川の谷をさかのぼってテノムへ向かう、約134kmの線です。1896年に、イギリスの北ボルネオ会社が工事を始めました。",
+"src": [
+[
+"Sabah State Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Sabah_State_Railway"
+]
+]
+},
+"Perai River Swing Bridge": {
+"name": "KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "タイとの国境のパダンベサールから、イポー、クアラルンプール、グマスを通って、シンガポールの向かいのジョホールバルへ、マレー半島の西側を縦につらぬく幹線です。電化と複線化が北から進み、2014年に北の区間が、2025年にはグマス〜ジョホールバルが新しくなって、電車の特急ETSが端から端まで走れるようになりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+],
+[
+"KTM West Coast railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/KTM_West_Coast_railway_line"
+]
+]
+},
+"Terowong Kuantan": {
+"name": "KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "タイとの国境のパダンベサールから、イポー、クアラルンプール、グマスを通って、シンガポールの向かいのジョホールバルへ、マレー半島の西側を縦につらぬく幹線です。電化と複線化が北から進み、2014年に北の区間が、2025年にはグマス〜ジョホールバルが新しくなって、電車の特急ETSが端から端まで走れるようになりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+],
+[
+"KTM West Coast railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/KTM_West_Coast_railway_line"
+]
+]
+},
+"สายชุมทางหาดใหญ่–ปาดังเบซาร์": {
+"name": "KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "タイとの国境のパダンベサールから、イポー、クアラルンプール、グマスを通って、シンガポールの向かいのジョホールバルへ、マレー半島の西側を縦につらぬく幹線です。電化と複線化が北から進み、2014年に北の区間が、2025年にはグマス〜ジョホールバルが新しくなって、電車の特急ETSが端から端まで走れるようになりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+],
+[
+"KTM West Coast railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/KTM_West_Coast_railway_line"
+]
+]
+},
+"APM": {
+"name": "クアラルンプール空港の中の電車（エアロトレイン）",
+"color": "#6a8aa0",
+"text": "空港の本館とサテライトを結ぶ自動運転の電車です。1998年に走り始め、2023年に故障で止まりましたが、2025年7月に新しい車両で再開しました。"
+},
+"Ampang Line": {
+"name": "LRTアンパン線（クアラルンプール）",
+"color": "#e07a1a",
+"text": "1996年12月に開業した、マレーシアで最初のLRTです。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"Ampang and Sri Petaling Lines": {
+"name": "LRTスリプタリン線（クアラルンプール）",
+"color": "#8a2a1a",
+"text": "スントゥルティムルからプトラハイツへ走る線です。1998年に開業し、2016年にいまの形になりました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"Bahau - Kuala Pilah Former Railway Line": {
+"name": "バハウ〜クアラピラー線",
+"color": "#5a7a4a",
+"text": "東海岸線のバハウから、クアラピラーへ向かった支線の跡です。第二次世界大戦のころに廃止されたとみられます。"
+},
+"Bukit Malawati tram": {
+"name": "観光用の乗り物・小さな鉄道（マレーシア）",
+"color": "#8a7ab0",
+"text": "遊園地や寺、丘の上などの、観光用の小さな乗り物をまとめたものです。"
+},
+"ECRL (Kuantan Port Spurline)": {
+"name": "東海岸鉄道ECRL（コタバル〜ゴンバック）",
+"color": "#c0232c",
+"text": "マレー半島の東の海ぞいのコタバルから、クアラトレンガヌ、クアンタンを通り、山をぬけてクアラルンプールの北のゴンバックへ向かう新しい線です。中国の会社が造りました。2026年12月12日に、最初の523km（16駅）が開業しました。特急で約4時間です。電車は最高時速160kmです。",
+"src": [
+[
+"Business Today（2026年12月）",
+"https://www.businesstoday.com.my/2026/12/04/prime-minister-to-officiate-launch-of-ecrl-on-dec-12/"
+],
+[
+"RaillyNews（2026年12月）",
+"https://raillynews.com/2026/12/malaysia-ecrl-gombak-kota-bharu-passenger-services-port-klang-phase-two/"
+]
+],
+"future": "西のゴンバック〜ポートクランは工事中で、2028年1月の開業をめざしています。全線で665kmになります。"
+},
+"Former Teluk Intan railway line": {
+"name": "テロッアンソン線（タパーロード〜テルッインタン）",
+"color": "#7a4a2a",
+"text": "タパーロードから、川の港町テルッインタン（昔のテロッアンソン）へ向かった、約30kmの線です。1894年9月17日、開業したばかりのこの線で、列車が野生の象にぶつかって脱線したと伝えられています。1991年に廃止されました。",
+"src": [
+[
+"New Straits Times（鉄道の昔話）",
+"https://www.nst.com.my/amp/news/nation/2021/06/698091/glimpse-our-rich-railway-past"
+],
+[
+"Malaysia Traveller（マレーシアの廃線の旅）",
+"https://www.malaysia-traveller.com/Great-Malaysian-Railway-Journeys.html"
+]
+]
+},
+"Former Teluk Intan raiway line": {
+"name": "テロッアンソン線（タパーロード〜テルッインタン）",
+"color": "#7a4a2a",
+"text": "タパーロードから、川の港町テルッインタン（昔のテロッアンソン）へ向かった、約30kmの線です。1894年9月17日、開業したばかりのこの線で、列車が野生の象にぶつかって脱線したと伝えられています。1991年に廃止されました。",
+"src": [
+[
+"New Straits Times（鉄道の昔話）",
+"https://www.nst.com.my/amp/news/nation/2021/06/698091/glimpse-our-rich-railway-past"
+],
+[
+"Malaysia Traveller（マレーシアの廃線の旅）",
+"https://www.malaysia-traveller.com/Great-Malaysian-Railway-Journeys.html"
+]
+]
+},
+"Ipoh-Falim-Teronoh Line": {
+"name": "イポー〜トロノー線",
+"color": "#8a6a2a",
+"text": "イポーから、すずの鉱山の町トロノーへ向かった線です。20世紀の初めに開業し、第二次世界大戦のころになくなったとみられます。"
+},
+"Ipoh-Falim-Teronoh line": {
+"name": "イポー〜トロノー線",
+"color": "#8a6a2a",
+"text": "イポーから、すずの鉱山の町トロノーへ向かった線です。20世紀の初めに開業し、第二次世界大戦のころになくなったとみられます。"
+},
+"Jambatan Kereta Api Lama": {
+"name": "KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "タイとの国境のパダンベサールから、イポー、クアラルンプール、グマスを通って、シンガポールの向かいのジョホールバルへ、マレー半島の西側を縦につらぬく幹線です。電化と複線化が北から進み、2014年に北の区間が、2025年にはグマス〜ジョホールバルが新しくなって、電車の特急ETSが端から端まで走れるようになりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+],
+[
+"KTM West Coast railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/KTM_West_Coast_railway_line"
+]
+]
+},
+"Jejak Warisan Kereta Api": {
+"name": "観光用の乗り物・小さな鉄道（マレーシア）",
+"color": "#8a7ab0",
+"text": "遊園地や寺、丘の上などの、観光用の小さな乗り物をまとめたものです。"
+},
+"Johor Bahru–Singapore Rapid Transit System / Sistem Transit Aliran Johor Bahru–Singapura": {
+"name": "RTSリンク（ジョホールバル〜シンガポール・建設中）",
+"color": "#0a8a6a",
+"text": "ジョホールバルのブキットチャガーと、シンガポールのウッドランズノースを約5分で結ぶ、長さ約4kmの国境をこえる電車です。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Woodlands North MRT station - Wikipedia",
+"https://en.wikipedia.org/wiki/Woodlands_North_MRT_station"
+]
+],
+"future": "2027年2月に開業する予定です。"
+},
+"KL Monorail": {
+"name": "KLモノレール（クアラルンプール）",
+"color": "#7ab51d",
+"text": "KLセントラルから、繁華街のブキットビンタンを通ってティティワンサへ走るモノレールです。2003年8月31日に開業しました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"KLIA Aerotrain: Terminal 1 (Main Building) => Terminal 1 (Satellite Building)": {
+"name": "クアラルンプール空港の中の電車（エアロトレイン）",
+"color": "#6a8aa0",
+"text": "空港の本館とサテライトを結ぶ自動運転の電車です。1998年に走り始め、2023年に故障で止まりましたが、2025年7月に新しい車両で再開しました。"
+},
+"Laluan Monorel KL (KL Sentral → Titiwangsa)": {
+"name": "KLモノレール（クアラルンプール）",
+"color": "#7ab51d",
+"text": "KLセントラルから、繁華街のブキットビンタンを通ってティティワンサへ走るモノレールです。2003年8月31日に開業しました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"Kapar": {
+"name": "東海岸鉄道ECRL（コタバル〜ゴンバック）",
+"color": "#c0232c",
+"text": "マレー半島の東の海ぞいのコタバルから、クアラトレンガヌ、クアンタンを通り、山をぬけてクアラルンプールの北のゴンバックへ向かう新しい線です。中国の会社が造りました。2026年12月12日に、最初の523km（16駅）が開業しました。特急で約4時間です。電車は最高時速160kmです。",
+"src": [
+[
+"Business Today（2026年12月）",
+"https://www.businesstoday.com.my/2026/12/04/prime-minister-to-officiate-launch-of-ecrl-on-dec-12/"
+],
+[
+"RaillyNews（2026年12月）",
+"https://raillynews.com/2026/12/malaysia-ecrl-gombak-kota-bharu-passenger-services-port-klang-phase-two/"
+]
+],
+"future": "西のゴンバック〜ポートクランは工事中で、2028年1月の開業をめざしています。全線で665kmになります。"
+},
+"Kek Lok Si Funicular": {
+"name": "観光用の乗り物・小さな鉄道（マレーシア）",
+"color": "#8a7ab0",
+"text": "遊園地や寺、丘の上などの、観光用の小さな乗り物をまとめたものです。"
+},
+"Kereta Api Bukit Bendera": {
+"name": "ペナンヒル鉄道（ケーブルカー）",
+"color": "#a03a3a",
+"text": "ペナン島の山ペナンヒルへ登るケーブルカーです。1923年に開業し、2011年に新しい車両に変わりました。",
+"src": [
+[
+"Penang Hill Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Penang_Hill_Railway"
+]
+]
+},
+"Kerteh–Kuantan Port Railway Line": {
+"name": "クルテ〜クアンタン港線",
+"color": "#6a7a3a",
+"text": "石油の基地のあるクルテから、クアンタン港へ、石油から作る製品を運ぶために2000年代に造られた、ほかの線とつながらない貨物線です。いまは使われていません。"
+},
+"LRT 3": {
+"name": "LRTシャーアラム線（クアラルンプール）",
+"color": "#5aa0d0",
+"text": "バンダルウタマから、シャーアラム、クランを通ってジョハンスティアへ向かう線です。何度も延期され、2026年6月29日に開業しました。",
+"src": [
+[
+"Shah Alam line - Wikipedia",
+"https://en.wikipedia.org/wiki/Shah_Alam_line"
+]
+],
+"future": "まだ開いていない5つの駅は、2031年ごろに加わる予定です。"
+},
+"LRT Laluan Mutiara": {
+"name": "ペナンLRTムティアラ線（建設中）",
+"color": "#1a8a8a",
+"text": "ペナン島の空港の側から、世界遺産の街ジョージタウン、海をこえて本土のペナンセントラルへ向かう線です。2025年に工事が始まりました。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Malaysia Rail Map 2026",
+"https://rummah.my/explore/rail"
+]
+],
+"future": "2026年6月の時点で、全体の約9%まで進んでいます。"
+},
+"LRT Laluan Mutiara Sambungan Penang Sentral": {
+"name": "ペナンLRTムティアラ線（建設中）",
+"color": "#1a8a8a",
+"text": "ペナン島の空港の側から、世界遺産の街ジョージタウン、海をこえて本土のペナンセントラルへ向かう線です。2025年に工事が始まりました。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Malaysia Rail Map 2026",
+"https://rummah.my/explore/rail"
+]
+],
+"future": "2026年6月の時点で、全体の約9%まで進んでいます。"
+},
+"Laluan Kajang (Kwasa Damansara → Kajang)": {
+"name": "MRTカジャン線（クアラルンプール）",
+"color": "#0a7a3a",
+"text": "クアラルンプールで最初のMRTで、2016年12月に一部が、2017年7月に全線が開業しました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"Laluan Kelana Jaya (Gombak → Putra Heights)": {
+"name": "LRTクラナジャヤ線（クアラルンプール）",
+"color": "#d0225a",
+"text": "双子の高いビルのペトロナスツインタワー（KLCC）を通る、自動運転の線です。1998年9月に開業しました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"Laluan Kereta Api Lama": {
+"name": "KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "タイとの国境のパダンベサールから、イポー、クアラルンプール、グマスを通って、シンガポールの向かいのジョホールバルへ、マレー半島の西側を縦につらぬく幹線です。電化と複線化が北から進み、2014年に北の区間が、2025年にはグマス〜ジョホールバルが新しくなって、電車の特急ETSが端から端まで走れるようになりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+],
+[
+"KTM West Coast railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/KTM_West_Coast_railway_line"
+]
+]
+},
+"Laluan Putrajaya (Putrajaya Sentral → Kwasa Damansara)": {
+"name": "MRTプトラジャヤ線（クアラルンプール）",
+"color": "#d8a800",
+"text": "クアラルンプールの地下を通り、行政の街プトラジャヤへ走る線です。2022年6月に一部が、2023年3月に全線が開業しました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"Laluan Putrajaya": {
+"name": "MRTプトラジャヤ線（クアラルンプール）",
+"color": "#d8a800",
+"text": "クアラルンプールの地下を通り、行政の街プトラジャヤへ走る線です。2022年6月に一部が、2023年3月に全線が開業しました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"MRT 3 Circle Line": {
+"name": "クアラルンプールMRT環状線・高速鉄道の駅（計画）",
+"color": "#7a4fb0",
+"text": "クアラルンプールのまわりを1周する、長さ約51kmのMRT環状線（MRT3）と、シンガポールへの高速鉄道の計画のうち、登録されている部分です。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+]
+]
+},
+"Melaka FMR Railway": {
+"name": "タンピン〜マラッカ線",
+"color": "#8a3a6a",
+"text": "タンピンから、世界遺産の港町マラッカへ向かった線です。1905年ごろに開業しました。第二次世界大戦のとき、日本軍が泰緬鉄道に使うためにレールを外し、戦後も直されませんでした。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"Melaka Monorail": {
+"name": "マラッカ・プトラジャヤのモノレール跡",
+"color": "#7a7a9a",
+"text": "マラッカの川ぞいを短いあいだ走ったモノレールと、プトラジャヤで工事が途中で止まったモノレールの跡です。"
+},
+"Pelabuhan Klang - West Port": {
+"name": "ポートクラン西港線",
+"color": "#6a7a8a",
+"text": "ポートクランから、西の新しい港へ向かう貨物線です。"
+},
+"Penang Hill Railway": {
+"name": "ペナンヒル鉄道（ケーブルカー）",
+"color": "#a03a3a",
+"text": "ペナン島の山ペナンヒルへ登るケーブルカーです。1923年に開業し、2011年に新しい車両に変わりました。",
+"src": [
+[
+"Penang Hill Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Penang_Hill_Railway"
+]
+]
+},
+"Port Klang - West Port": {
+"name": "ポートクラン西港線",
+"color": "#6a7a8a",
+"text": "ポートクランから、西の新しい港へ向かう貨物線です。"
+},
+"Putrajaya Monorail Tunnel": {
+"name": "マラッカ・プトラジャヤのモノレール跡",
+"color": "#7a7a9a",
+"text": "マラッカの川ぞいを短いあいだ走ったモノレールと、プトラジャヤで工事が途中で止まったモノレールの跡です。"
+},
+"Sabah State Railway": {
+"name": "サバ州立鉄道（コタキナバル〜ビューフォート〜テノム）",
+"color": "#2a6aa0",
+"text": "ボルネオ島にある唯一の公共の鉄道です。サバ州のコタキナバルのタンジュンアルから、ビューフォートを通り、パダス川の谷をさかのぼってテノムへ向かう、約134kmの線です。1896年に、イギリスの北ボルネオ会社が工事を始めました。",
+"src": [
+[
+"Sabah State Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Sabah_State_Railway"
+]
+]
+},
+"Shah Alam Line (Johan Setia --> Bandar Utama)": {
+"name": "LRTシャーアラム線（クアラルンプール）",
+"color": "#5aa0d0",
+"text": "バンダルウタマから、シャーアラム、クランを通ってジョハンスティアへ向かう線です。何度も延期され、2026年6月29日に開業しました。",
+"src": [
+[
+"Shah Alam line - Wikipedia",
+"https://en.wikipedia.org/wiki/Shah_Alam_line"
+]
+],
+"future": "まだ開いていない5つの駅は、2031年ごろに加わる予定です。"
+},
+"Shuttle Selatan (Pasir Gudang → Kempas Baru)": {
+"name": "KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "タイとの国境のパダンベサールから、イポー、クアラルンプール、グマスを通って、シンガポールの向かいのジョホールバルへ、マレー半島の西側を縦につらぬく幹線です。電化と複線化が北から進み、2014年に北の区間が、2025年にはグマス〜ジョホールバルが新しくなって、電車の特急ETSが端から端まで走れるようになりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+],
+[
+"KTM West Coast railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/KTM_West_Coast_railway_line"
+]
+]
+},
+"Shuttle Timuran (Kuala Lipis → Tumpat)": {
+"name": "KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "タイとの国境のパダンベサールから、イポー、クアラルンプール、グマスを通って、シンガポールの向かいのジョホールバルへ、マレー半島の西側を縦につらぬく幹線です。電化と複線化が北から進み、2014年に北の区間が、2025年にはグマス〜ジョホールバルが新しくなって、電車の特急ETSが端から端まで走れるようになりました。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+],
+[
+"KTM West Coast railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/KTM_West_Coast_railway_line"
+]
+]
+},
+"Skyglide": {
+"name": "観光用の乗り物・小さな鉄道（マレーシア）",
+"color": "#8a7ab0",
+"text": "遊園地や寺、丘の上などの、観光用の小さな乗り物をまとめたものです。"
+},
+"Spacewalk": {
+"name": "観光用の乗り物・小さな鉄道（マレーシア）",
+"color": "#8a7ab0",
+"text": "遊園地や寺、丘の上などの、観光用の小さな乗り物をまとめたものです。"
+},
+"Sri Petaling Line": {
+"name": "LRTスリプタリン線（クアラルンプール）",
+"color": "#8a2a1a",
+"text": "スントゥルティムルからプトラハイツへ走る線です。1998年に開業し、2016年にいまの形になりました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"Tampin - Melaka Former Line": {
+"name": "タンピン〜マラッカ線",
+"color": "#8a3a6a",
+"text": "タンピンから、世界遺産の港町マラッカへ向かった線です。1905年ごろに開業しました。第二次世界大戦のとき、日本軍が泰緬鉄道に使うためにレールを外し、戦後も直されませんでした。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"Tampin - Melaka former line": {
+"name": "タンピン〜マラッカ線",
+"color": "#8a3a6a",
+"text": "タンピンから、世界遺産の港町マラッカへ向かった線です。1905年ごろに開業しました。第二次世界大戦のとき、日本軍が泰緬鉄道に使うためにレールを外し、戦後も直されませんでした。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+]
+},
+"Teluk Intan- Tapah Road Abandoned Railway": {
+"name": "テロッアンソン線（タパーロード〜テルッインタン）",
+"color": "#7a4a2a",
+"text": "タパーロードから、川の港町テルッインタン（昔のテロッアンソン）へ向かった、約30kmの線です。1894年9月17日、開業したばかりのこの線で、列車が野生の象にぶつかって脱線したと伝えられています。1991年に廃止されました。",
+"src": [
+[
+"New Straits Times（鉄道の昔話）",
+"https://www.nst.com.my/amp/news/nation/2021/06/698091/glimpse-our-rich-railway-past"
+],
+[
+"Malaysia Traveller（マレーシアの廃線の旅）",
+"https://www.malaysia-traveller.com/Great-Malaysian-Railway-Journeys.html"
+]
+]
+},
+"Teluk Intan- Tapah Road Abanoned Railway": {
+"name": "テロッアンソン線（タパーロード〜テルッインタン）",
+"color": "#7a4a2a",
+"text": "タパーロードから、川の港町テルッインタン（昔のテロッアンソン）へ向かった、約30kmの線です。1894年9月17日、開業したばかりのこの線で、列車が野生の象にぶつかって脱線したと伝えられています。1991年に廃止されました。",
+"src": [
+[
+"New Straits Times（鉄道の昔話）",
+"https://www.nst.com.my/amp/news/nation/2021/06/698091/glimpse-our-rich-railway-past"
+],
+[
+"Malaysia Traveller（マレーシアの廃線の旅）",
+"https://www.malaysia-traveller.com/Great-Malaysian-Railway-Journeys.html"
+]
+]
+},
+"Teluk Intan- Tapah Road Former Rail Line": {
+"name": "テロッアンソン線（タパーロード〜テルッインタン）",
+"color": "#7a4a2a",
+"text": "タパーロードから、川の港町テルッインタン（昔のテロッアンソン）へ向かった、約30kmの線です。1894年9月17日、開業したばかりのこの線で、列車が野生の象にぶつかって脱線したと伝えられています。1991年に廃止されました。",
+"src": [
+[
+"New Straits Times（鉄道の昔話）",
+"https://www.nst.com.my/amp/news/nation/2021/06/698091/glimpse-our-rich-railway-past"
+],
+[
+"Malaysia Traveller（マレーシアの廃線の旅）",
+"https://www.malaysia-traveller.com/Great-Malaysian-Railway-Journeys.html"
+]
+]
+},
+"Terowong Serendah 2": {
+"name": "東海岸鉄道ECRL（コタバル〜ゴンバック）",
+"color": "#c0232c",
+"text": "マレー半島の東の海ぞいのコタバルから、クアラトレンガヌ、クアンタンを通り、山をぬけてクアラルンプールの北のゴンバックへ向かう新しい線です。中国の会社が造りました。2026年12月12日に、最初の523km（16駅）が開業しました。特急で約4時間です。電車は最高時速160kmです。",
+"src": [
+[
+"Business Today（2026年12月）",
+"https://www.businesstoday.com.my/2026/12/04/prime-minister-to-officiate-launch-of-ecrl-on-dec-12/"
+],
+[
+"RaillyNews（2026年12月）",
+"https://raillynews.com/2026/12/malaysia-ecrl-gombak-kota-bharu-passenger-services-port-klang-phase-two/"
+]
+],
+"future": "西のゴンバック〜ポートクランは工事中で、2028年1月の開業をめざしています。全線で665kmになります。"
+},
+"Laluan Ampang (Sentul Timur → Ampang)": {
+"name": "LRTアンパン線（クアラルンプール）",
+"color": "#e07a1a",
+"text": "1996年12月に開業した、マレーシアで最初のLRTです。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+},
+"Laluan Sri Petaling (Sentul Timur → Putra Heights)": {
+"name": "LRTスリプタリン線（クアラルンプール）",
+"color": "#8a2a1a",
+"text": "スントゥルティムルからプトラハイツへ走る線です。1998年に開業し、2016年にいまの形になりました。",
+"src": [
+[
+"Rail transport in Malaysia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malaysia"
+]
+]
+}
+},
+"stations": {
+"KJ15 KL Sentral": {
+"name": "KJ15・KL・セントラル"
+},
+"KJ16 Bangsar": {
+"name": "バンサー"
+},
+"KB02 Seputeh": {
+"name": "セプテ"
+},
+"KB03 Salak Selatan": {
+"name": "サラック・スラタン"
+},
+"KB04 Bandar Tasik Selatan": {
+"name": "バンダル・タシック・スラタン"
+},
+"SP16 Sungai Besi": {
+"name": "スンガイ・ブシ"
+},
+"KB05 Serdang": {
+"name": "スルダン"
+},
+"ERL Putrajaya/Cyberjaya": {
+"name": "プトラジャヤ・サイバージャヤ"
+},
+"PY41 Putrajaya Sentral": {
+"name": "プトラジャヤ・セントラル"
+},
+"ERL Salak Tinggi": {
+"name": "ERL・サラック・ティンギ"
+},
+"KLIA T1": {
+"name": "KLIA第1ターミナル"
+},
+"KLIA T2": {
+"name": "KLIA第2ターミナル"
+},
+"Kota Bharu": {
+"name": "コタバル"
+},
+"Pasir Puteh": {
+"name": "パシルプテ"
+},
+"Jerteh": {
+"name": "ジュルテ"
+},
+"Bandar Permaisuri": {
+"name": "バンダル・プルマイスリ"
+},
+"Kuala Terengganu": {
+"name": "クアラトレンガヌ"
+},
+"Dungun": {
+"name": "ドゥングン"
+},
+"Kemasik": {
+"name": "クマシック"
+},
+"Bentong": {
+"name": "ベントン"
+},
+"Chukai": {
+"name": "チュカイ"
+},
+"KotaSAS": {
+"name": "コタSAS"
+},
+"Kuantan Port City": {
+"name": "クアンタン・ポートシティ"
+},
+"Maran": {
+"name": "マラン"
+},
+"Paya Besar": {
+"name": "パヤ・ブサール"
+},
+"Temerloh": {
+"name": "トゥムルロー"
+},
+"Terminal Bersepadu Gombak": {
+"name": "ゴンバック（TBG）"
+},
+"Bekok": {
+"name": "ベコック"
+},
+"Bukit Chagar": {
+"name": "ブキットチャガー"
+},
+"Gemas": {
+"name": "グマス"
+},
+"Genuang": {
+"name": "ゲヌアン"
+},
+"Johor Bahru Sentral": {
+"name": "ジョホールバル・セントラル"
+},
+"Kempas Baru": {
+"name": "ケンパス・バル"
+},
+"Kulai": {
+"name": "クライ"
+},
+"Labis": {
+"name": "ラビス"
+},
+"Layang-Layang": {
+"name": "ラヤン・ラヤン"
+},
+"Mengkibol": {
+"name": "メンキボル"
+},
+"Rengam": {
+"name": "レンガム"
+},
+"Segamat": {
+"name": "セガマット"
+},
+"Stesen Operasi Bekok": {
+"name": "ベコック信号場"
+},
+"Kluang": {
+"name": "クルアン"
+},
+"Paloh": {
+"name": "パロ"
+},
+"Rompin": {
+"name": "ロンピン"
+},
+"Bahau": {
+"name": "バハウ"
+},
+"Kemayan": {
+"name": "クマヤン"
+},
+"Mengkuang": {
+"name": "メンクアン"
+},
+"Triang": {
+"name": "トリアン"
+},
+"Mengkarak": {
+"name": "メンカラック"
+},
+"Mentakab": {
+"name": "メンタカブ"
+},
+"Kerdau": {
+"name": "ケルダウ"
+},
+"Kuala Krau": {
+"name": "クアラ・クラウ"
+},
+"Jenderak": {
+"name": "ジェンデラック"
+},
+"Jeransang": {
+"name": "ジェランサン"
+},
+"Jerantut": {
+"name": "ジェラントゥット"
+},
+"Kuala Tembeling": {
+"name": "クアラ・トゥンベリン"
+},
+"Mela": {
+"name": "メラ"
+},
+"Sungai Lik": {
+"name": "スンガイ・リック"
+},
+"Kerambit": {
+"name": "ケランビット"
+},
+"Batu Sembilan": {
+"name": "バトゥ・センビラン"
+},
+"Kuala Lipis": {
+"name": "クアラリピス"
+},
+"Padang Tengku": {
+"name": "パダン・トゥンク"
+},
+"Telang": {
+"name": "テラン"
+},
+"Bukit Betong": {
+"name": "ブキット・ベトン"
+},
+"Kampung Berkam": {
+"name": "カンポン・ベルカム"
+},
+"Dura": {
+"name": "ドゥラ"
+},
+"Aur Gading": {
+"name": "アウル・ガディン"
+},
+"Chegar Perah": {
+"name": "チェガル・ペラ"
+},
+"Sungai Temau": {
+"name": "スンガイ・テマウ"
+},
+"Sungai Yu": {
+"name": "スンガイ・ユー"
+},
+"Kubang Rusa": {
+"name": "クバンルサ"
+},
+"Teluk Gunung": {
+"name": "テルック・グヌン"
+},
+"Merapoh": {
+"name": "メラポ"
+},
+"Mentara Baru": {
+"name": "メンタラ・バル"
+},
+"Lepan Tupai": {
+"name": "レパン・トゥパイ"
+},
+"Chin Teck": {
+"name": "チンテック"
+},
+"Gua Musang": {
+"name": "グアムサン"
+},
+"Pan Malayan": {
+"name": "パンマラヤン"
+},
+"Sungai Koyan": {
+"name": "スンガイ・コヤン"
+},
+"Kampung Sungai Serian": {
+"name": "カンポン・スンガイ・セリアン"
+},
+"Sungai Serian": {
+"name": "スンガイ・セリアン"
+},
+"Limau Kasturi": {
+"name": "リマウ・カストゥリ"
+},
+"Bertam Baru": {
+"name": "ベルタム・バル"
+},
+"Bertam": {
+"name": "ベルタム"
+},
+"Jerek Baru": {
+"name": "ジェレック・バル"
+},
+"Sungai Tasin": {
+"name": "スンガイ・タシン"
+},
+"Sri Bintang": {
+"name": "スリ・ビンタン"
+},
+"Sri Mahligai": {
+"name": "スリ・マーリガイ"
+},
+"Sri Jaya": {
+"name": "スリジャヤ"
+},
+"Kemubu": {
+"name": "ケンブ"
+},
+"Dabong": {
+"name": "ダボン"
+},
+"Chicha Tinggi": {
+"name": "チチャ・ティンギ"
+},
+"Kampung (Slow) Machang": {
+"name": "カンポン・マチャン"
+},
+"Kampung Machang": {
+"name": "カンポン・マチャン"
+},
+"Pasir Mas": {
+"name": "パシルマス"
+},
+"To' Uban": {
+"name": "トウバン"
+},
+"Kuala Gris": {
+"name": "クアラ・グリス"
+},
+"Bukit Panau": {
+"name": "ブキット・パナウ"
+},
+"Sungai Keladi": {
+"name": "スンガイ・ケラディ"
+},
+"Tanah Merah": {
+"name": "タナメラ"
+},
+"Temangan": {
+"name": "テマンガン"
+},
+"Bukit Abu": {
+"name": "ブキット・アブ"
+},
+"Kampung Baru Bukit Abu": {
+"name": "カンポン・バル・ブキット・アブ"
+},
+"Ulu Temiang": {
+"name": "ウル・テミアン"
+},
+"Kampung Baru Sungai Mengkuang": {
+"name": "カンポン・バル・スンガイ・メンクアン"
+},
+"Bunut Susu": {
+"name": "ブヌット・スス"
+},
+"Kampung Kok Pasir": {
+"name": "カンポン・コック・パシル"
+},
+"Kuala Krai": {
+"name": "クアラ・クライ"
+},
+"Pahi": {
+"name": "パヒ"
+},
+"Sungai Nal": {
+"name": "スンガイ・ナル"
+},
+"Tumpat": {
+"name": "トゥンパット"
+},
+"Wakaf Bharu": {
+"name": "ワカフバル"
+},
+"KB01 Mid Valley": {
+"name": "ミド・ヴァルレイ"
+},
+"Anak Bukit": {
+"name": "アナック・ブキット"
+},
+"Arau": {
+"name": "アラウ"
+},
+"Bukit Ketri": {
+"name": "ブキット・ケットリ"
+},
+"Bukit Tengah": {
+"name": "ブキット・トゥンガ"
+},
+"Butterworth": {
+"name": "バターワース"
+},
+"Gurun": {
+"name": "グルン"
+},
+"Kobah": {
+"name": "コバ"
+},
+"Kodiang": {
+"name": "コディアン"
+},
+"Padang Besar": {
+"name": "パダンベサール"
+},
+"Tasek Gelugor": {
+"name": "タセク・グルゴー"
+},
+"Alor Setar": {
+"name": "アロースター"
+},
+"Sungai Petani": {
+"name": "スンガイ・ペタニ"
+},
+"Bukit Mertajam": {
+"name": "ブキット・メルタジャム"
+},
+"Simpang Ampat": {
+"name": "シンパン・アンパット"
+},
+"Nibong Tebal": {
+"name": "ニボン・テバル"
+},
+"Parit Buntar": {
+"name": "パリット・ブンタル"
+},
+"Bagan Serai": {
+"name": "バガン・セライ"
+},
+"Kamunting": {
+"name": "カムンティン"
+},
+"Taiping": {
+"name": "タイピン"
+},
+"Padang Rengas": {
+"name": "パダン・レンガス"
+},
+"Kuala Kangsar": {
+"name": "クアラ・カンサル"
+},
+"Sungai Siput": {
+"name": "スンガイ・シプット"
+},
+"Rantau Panjang": {
+"name": "ランタウ・パンジャン"
+},
+"Tasek": {
+"name": "タセック"
+},
+"Ipoh": {
+"name": "イポー"
+},
+"Lahat": {
+"name": "ラハット"
+},
+"Batu Gajah": {
+"name": "バトゥ・ガジャ"
+},
+"Kota Baharu": {
+"name": "コタバル"
+},
+"Kampar": {
+"name": "カンパル"
+},
+"Tapah Road": {
+"name": "タパロアド"
+},
+"Sungkai": {
+"name": "スンカイ"
+},
+"Slim River": {
+"name": "スリムリバー"
+},
+"Behrang": {
+"name": "ベラン"
+},
+"KA15 Tanjung Malim": {
+"name": "タンジュンマリム"
+},
+"Batang Melaka": {
+"name": "バタン・メラカ"
+},
+"KA02 Kuala Lumpur": {
+"name": "クアラルンプール"
+},
+"KA05A Segambut Utara": {
+"name": "セガンブット・ウタラ"
+},
+"KB06A Kajang 2": {
+"name": "カジャン2"
+},
+"KB11 Labu": {
+"name": "ラブ"
+},
+"KB15 Sungai Gadut": {
+"name": "スンガイ・ガドゥッ"
+},
+"KB16 Rembau": {
+"name": "レンバウ"
+},
+"KC02 Batu Kentonmen": {
+"name": "バトゥ・ケントンメン"
+},
+"KC03 Kampung Batu": {
+"name": "カンポン・バトゥ"
+},
+"KC04 Taman Wahyu": {
+"name": "タマンワユ"
+},
+"KD01 Abdullah Hukum": {
+"name": "アブドゥラ・フクム"
+},
+"KD04 Petaling": {
+"name": "プタリン"
+},
+"KD05 Jalan Templer": {
+"name": "ジャラン・テンプラー"
+},
+"KD07 Seri Setia": {
+"name": "スリ・セティア"
+},
+"KD13 Bukit Badak": {
+"name": "ブキット・バダック"
+},
+"KD16 Teluk Gadong": {
+"name": "テルック・ガドン"
+},
+"KD17 Kampung Raja Uda": {
+"name": "カンポン・ラジャ・ウダ"
+},
+"KD18 Jalan Kastam": {
+"name": "ジャラン・カスタム"
+},
+"KG35 Kajang": {
+"name": "カジャン"
+},
+"KJ28 Subang Jaya": {
+"name": "スバン・ジャヤ"
+},
+"PY04 Sungai Buloh": {
+"name": "スンガイ・ブロ"
+},
+"KB17 Pulau Sebang/Tampin": {
+"name": "プラウスバン・タンピン"
+},
+"PY13 Kampung Batu": {
+"name": "カンポン・バトゥ"
+},
+"Senawang": {
+"name": "セナワン"
+},
+"Stesen KTMB Klang (KD14)": {
+"name": "クラン"
+},
+"KB07 UKM": {
+"name": "UKM（国民大学）"
+},
+"KJ17 Abdullah Hukum": {
+"name": "アブドゥラ・フクム"
+},
+"KD02 Angkasapuri": {
+"name": "アンカサプリ"
+},
+"KB06 Kajang": {
+"name": "カジャン"
+},
+"KD06 Kampung Dato Harun": {
+"name": "カンポン・ダトー・ハルン"
+},
+"KA14 Kuala Kubu Bharu": {
+"name": "クアラクブバル"
+},
+"KA09 Kuang": {
+"name": "クアン"
+},
+"KA06 Kepong": {
+"name": "クポン"
+},
+"KD14 Klang": {
+"name": "クラン"
+},
+"KA07 Kepong Sentral": {
+"name": "クポン・セントラル"
+},
+"KD11 Shah Alam": {
+"name": "シャー・アラム"
+},
+"KA05 Segambut": {
+"name": "セガンブット"
+},
+"KD08 Setia Jaya": {
+"name": "セティア・ジャヤ"
+},
+"KD09 Subang Jaya": {
+"name": "スバン・ジャヤ"
+},
+"KA11 Serendah": {
+"name": "セレンダ"
+},
+"KB13 Seremban": {
+"name": "スレンバン"
+},
+"KA08 Sungai Buloh": {
+"name": "スンガイ・ブロ"
+},
+"KC01 Sentul": {
+"name": "セントゥル"
+},
+"KB12 Tiroi": {
+"name": "ティロイ"
+},
+"KD15 Teluk Pulai": {
+"name": "テルック・プライ"
+},
+"KB10 Nilai": {
+"name": "ニライ"
+},
+"KA12 Batang Kali": {
+"name": "バタンカリ"
+},
+"KB09 Batang Benar": {
+"name": "バタン・ベナル"
+},
+"KC05 Batu Caves": {
+"name": "バトゥケーブス"
+},
+"KD10 Batu Tiga": {
+"name": "バトゥ・ティガ"
+},
+"KB08 Bangi": {
+"name": "バンギ"
+},
+"KA03 Bank Negara": {
+"name": "バンク・ネガラ"
+},
+"KD12 Padang Jawa": {
+"name": "パダン・ジャワ"
+},
+"KD03 Pantai Dalam": {
+"name": "パンタイ・ダラム"
+},
+"KA04 Putra": {
+"name": "プットラ"
+},
+"KD19 Pelabuhan Klang": {
+"name": "ポートクラン"
+},
+"KA13 Rasa": {
+"name": "ラサ"
+},
+"KA10 Rawang": {
+"name": "ラワン"
+},
+"Pasir Gudang": {
+"name": "パシル・グダン"
+},
+"Cherating": {
+"name": "チェラティン"
+},
+"Sembulan": {
+"name": "センブラン"
+},
+"Putatan": {
+"name": "プタタン"
+},
+"Kinarut": {
+"name": "キナルット"
+},
+"Kawang": {
+"name": "カワン"
+},
+"Papar": {
+"name": "パパル"
+},
+"Kimanis": {
+"name": "キマニス"
+},
+"Bongawan": {
+"name": "ボンガワン"
+},
+"Membakut": {
+"name": "メンバクット"
+},
+"Lumat Centre": {
+"name": "ルマット"
+},
+"Beaufort": {
+"name": "ビューフォート"
+},
+"Saliwangan": {
+"name": "サリワンガン"
+},
+"Halogilat": {
+"name": "ハロギラット"
+},
+"Rayoh": {
+"name": "ラヨ"
+},
+"Pangi": {
+"name": "パンギ"
+},
+"Tenom": {
+"name": "テノム"
+},
+"AG18 Ampang": {
+"name": "アンパン"
+},
+"AG11 SP11 Chan Sow Lin": {
+"name": "チャン・ソウリン"
+},
+"AG1 SP1 Sentul Timur": {
+"name": "セントゥル・ティムル"
+},
+"Bandar Serendah": {
+"name": "バンダル・セレンダ"
+},
+"AG3 SP3 Titiwangsa": {
+"name": "ティティワンサ"
+},
+"KLIA Terminal 1 (Main Building)": {
+"name": "KLIA 本館"
+},
+"KLIA Terminal 1 (Satellite Building)": {
+"name": "KLIA サテライト"
+},
+"KL Sentral (Monorail)": {
+"name": "KLセントラル"
+},
+"Tun Sambanthan": {
+"name": "トゥン・サンバンタン"
+},
+"Maharajalela": {
+"name": "マハラジャレラ"
+},
+"MR4 Hang Tuah": {
+"name": "ハントゥア"
+},
+"Imbi": {
+"name": "インビ"
+},
+"Bukit Bintang (Monorail)": {
+"name": "ブキット・ビンタン"
+},
+"Raja Chulan": {
+"name": "ラジャ・チュラン"
+},
+"Bukit Nanas": {
+"name": "ブキット・ナナス"
+},
+"Medan Tuanku": {
+"name": "メダン・トゥアンク"
+},
+"Chow Kit": {
+"name": "チョウキット"
+},
+"Titiwangsa": {
+"name": "ティティワンサ"
+},
+"KTM Kuning Selatan": {
+"name": "クニン・スラタン"
+},
+"Tenang": {
+"name": "テナン"
+},
+"Chamek": {
+"name": "チャメック"
+},
+"Stesen Bawah Bukit Bendera": {
+"name": "ペナンヒル山麓"
+},
+"Viaduct Station": {
+"name": "高架橋"
+},
+"Bandar Utama": {
+"name": "バンダル・ウタマ"
+},
+"Johan Setia": {
+"name": "ジョハン・セティア"
+},
+"PSR-A": {
+"name": "シリコンアイランドA"
+},
+"Permatang Damar Laut": {
+"name": "ペルマタン・ダマル・ラウット"
+},
+"Penang International Airport": {
+"name": "ペナン国際空港"
+},
+"Sungai Tiram": {
+"name": "スンガイ・ティラム"
+},
+"FIZ South": {
+"name": "自由工業地区南"
+},
+"FIZ North": {
+"name": "自由工業地区北"
+},
+"Jalan Tengah": {
+"name": "ジャラン・トゥンガ"
+},
+"SPICE": {
+"name": "SPICE"
+},
+"Bukit Jambul": {
+"name": "ブキット・ジャンブル"
+},
+"Sungai Nibong": {
+"name": "スンガイ・ニボン"
+},
+"Sungai Dua": {
+"name": "スンガイ・ドゥア"
+},
+"Batu Uban": {
+"name": "バトゥ・ウバン"
+},
+"Jalan Universiti": {
+"name": "ジャラン・ユニバーシティ"
+},
+"Gelugor": {
+"name": "グルゴー"
+},
+"Penang Waterfront": {
+"name": "ペナン・ウォーターフロント"
+},
+"East Jelutong": {
+"name": "イースト・ジュルトン"
+},
+"Sungai Pinang": {
+"name": "スンガイ・ピナン"
+},
+"Bandar Sri Pinang": {
+"name": "バンダル・スリ・ピナン"
+},
+"Macallum": {
+"name": "マッカラム"
+},
+"KOMTAR": {
+"name": "コムタ"
+},
+"Jalan Bagan Luar": {
+"name": "ジャラン・バガン・ルアル"
+},
+"Penang Sentral": {
+"name": "ペナン・セントラル"
+},
+"Kwasa Damansara": {
+"name": "クワサ・ダマンサラ"
+},
+"Kwasa Sentral": {
+"name": "クワサ・セントラル"
+},
+"Kota Damansara": {
+"name": "コタ・ダマンサラ"
+},
+"Surian": {
+"name": "スリアン"
+},
+"Mutiara Damansara": {
+"name": "ムティアラ・ダマンサラ"
+},
+"Taman Tun Dr Ismail": {
+"name": "タマン・トゥン・ドクター・イスマイル"
+},
+"Phileo Damansara": {
+"name": "フィレオ・ダマンサラ"
+},
+"Pusat Bandar Damansara": {
+"name": "プサット・バンダル・ダマンサラ"
+},
+"Semantan": {
+"name": "セマンタン"
+},
+"Muzium Negara": {
+"name": "ムジウム・ヌガラ（国立博物館）"
+},
+"Pasar Seni": {
+"name": "パサルセニ"
+},
+"Merdeka": {
+"name": "ムルデカ"
+},
+"Bukit Bintang (KG)": {
+"name": "ブキット・ビンタン"
+},
+"Tun Razak Exchange (KG)": {
+"name": "トゥンラザク・エクスチェンジ"
+},
+"Cochrane": {
+"name": "コクレーン"
+},
+"Maluri": {
+"name": "マルリ"
+},
+"Taman Pertama": {
+"name": "タマン・プルタマ"
+},
+"Taman Midah": {
+"name": "タマンミダ"
+},
+"Taman Mutiara": {
+"name": "タマン・ムティアラ"
+},
+"Taman Connaught": {
+"name": "タマン・コンノート"
+},
+"Taman Suntex": {
+"name": "タマン・サンテックス"
+},
+"Sri Raya": {
+"name": "スリラヤ"
+},
+"Bandar Tun Hussein Onn": {
+"name": "バンダル・トゥン・フセイン・オン"
+},
+"Batu 11 Cheras": {
+"name": "バトゥ11チェラス"
+},
+"Bukit Dukung": {
+"name": "ブキット・ドゥクン"
+},
+"Sungai Jernih": {
+"name": "スンガイ・ジェルニ"
+},
+"Stadium Kajang": {
+"name": "スタジアム・カジャン"
+},
+"Kajang (KG)": {
+"name": "カジャン"
+},
+"Gombak": {
+"name": "ゴンバック"
+},
+"KJ2 Taman Melati": {
+"name": "タマン・ムラティ"
+},
+"Wangsa Maju": {
+"name": "ワンサ・マジュ"
+},
+"Sri Rampai": {
+"name": "スリ・ランパイ"
+},
+"Setiawangsa": {
+"name": "セティアワンサ"
+},
+"Jelatek": {
+"name": "ジェラテック"
+},
+"Dato' Keramat": {
+"name": "ダトー・ケラマット"
+},
+"Damai": {
+"name": "ダマイ"
+},
+"Ampang Park": {
+"name": "アンパン・パーク"
+},
+"KJ10 KLCC": {
+"name": "KLCC"
+},
+"Kampung Baru": {
+"name": "カンポン・バル"
+},
+"Dang Wangi": {
+"name": "ダンワンギ"
+},
+"Masjid Jamek": {
+"name": "マスジッド・ジャメ"
+},
+"KL Sentral (KJ)": {
+"name": "KLセントラル"
+},
+"Bangsar": {
+"name": "バンサー"
+},
+"Abdullah Hukum": {
+"name": "アブドゥラ・フクム"
+},
+"Kerinchi": {
+"name": "クリンチ"
+},
+"Universiti": {
+"name": "ユニバーシティ"
+},
+"Taman Jaya": {
+"name": "タマン・ジャヤ"
+},
+"Asia Jaya": {
+"name": "アジア・ジャヤ"
+},
+"Taman Paramount": {
+"name": "タマン・パラマウント"
+},
+"Taman Bahagia": {
+"name": "タマン・バハギア"
+},
+"Kelana Jaya": {
+"name": "クラナ・ジャヤ"
+},
+"Lembah Subang": {
+"name": "レンバ・スバン"
+},
+"Ara Damansara": {
+"name": "アラ・ダマンサラ"
+},
+"Glenmarie": {
+"name": "グレンマリー"
+},
+"Subang Jaya (LRT)": {
+"name": "スバン・ジャヤ"
+},
+"SS15": {
+"name": "SS15"
+},
+"SS18": {
+"name": "SS18"
+},
+"USJ7": {
+"name": "USJ7"
+},
+"Taipan": {
+"name": "タイパン"
+},
+"Wawasan": {
+"name": "ワワサン"
+},
+"USJ21": {
+"name": "USJ21"
+},
+"Alam Megah": {
+"name": "アラムメガ"
+},
+"Subang Alam": {
+"name": "スバン・アラム"
+},
+"Putra Heights": {
+"name": "プットラ・ハイツ"
+},
+"Putrajaya Sentral": {
+"name": "プトラジャヤ・セントラル"
+},
+"Cyberjaya City Centre": {
+"name": "サイバージャヤ・シティ・センター"
+},
+"Cyberjaya Utara": {
+"name": "サイバージャヤ・ウタラ"
+},
+"16 Sierra": {
+"name": "16シエラ"
+},
+"Putra Permai": {
+"name": "プットラ・ペルマイ"
+},
+"Taman Equine": {
+"name": "タマン・エクイン"
+},
+"UPM": {
+"name": "UPM（プトラ大学）"
+},
+"Serdang Jaya": {
+"name": "スルダン・ジャヤ"
+},
+"Serdang Raya Selatan": {
+"name": "スルダン・ラヤ・スラタン"
+},
+"Serdang Raya Utara": {
+"name": "スルダン・ラヤ・ウタラ"
+},
+"Sungai Besi": {
+"name": "スンガイ・ブシ"
+},
+"Taman Naga Emas": {
+"name": "タマン・ナガ・エマス"
+},
+"Kuchai": {
+"name": "クチャイ"
+},
+"Chan Sow Lin": {
+"name": "チャン・ソウリン"
+},
+"Tun Razak Exchange (PY)": {
+"name": "トゥンラザク・エクスチェンジ"
+},
+"Conlay": {
+"name": "コンレイ"
+},
+"Persiaran KLCC": {
+"name": "プルシアランKLCC"
+},
+"Raja Uda": {
+"name": "ラジャウダ"
+},
+"Hospital Kuala Lumpur": {
+"name": "クアラルンプール病院"
+},
+"Titiwangsa (MRT)": {
+"name": "ティティワンサ"
+},
+"Sentul Barat": {
+"name": "セントゥル・バラット"
+},
+"Jalan Ipoh": {
+"name": "ジャラン・イポ"
+},
+"Kentonmen": {
+"name": "ケントンメン"
+},
+"Kampung Batu (PY)": {
+"name": "カンポン・バトゥ"
+},
+"Sri Delima": {
+"name": "スリデリマ"
+},
+"Jinjang": {
+"name": "ジンジャン"
+},
+"Kepong Baru": {
+"name": "クポンバル"
+},
+"Metro Prima": {
+"name": "メトロ・プリマ"
+},
+"Sri Damansara Timur": {
+"name": "スリ・ダマンサラ・ティムル"
+},
+"Sri Damansara Sentral": {
+"name": "スリ・ダマンサラ・セントラル"
+},
+"Sri Damansara Barat": {
+"name": "スリ・ダマンサラ・バラット"
+},
+"Damansara Damai": {
+"name": "ダマンサラ・ダマイ"
+},
+"Kampung Selamat": {
+"name": "カンポン・セラマット"
+},
+"Claremont Station": {
+"name": "クレアモント"
+},
+"Middle Station": {
+"name": "中間駅"
+},
+"Lower Tunnel Station": {
+"name": "トンネル下"
+},
+"Upper Tunnel Station": {
+"name": "トンネル上"
+},
+"Upper Station": {
+"name": "山頂"
+},
+"Pulau Indah": {
+"name": "プラウ・インダ"
+},
+"Melalap": {
+"name": "ムララップ"
+},
+"Bandar Bukit Tinggi": {
+"name": "バンダル・ブキット・ティンギ"
+},
+"Klang Jaya": {
+"name": "クラン・ジャヤ"
+},
+"Seri Andalas": {
+"name": "スリ・アンダラス"
+},
+"Taman Selatan": {
+"name": "タマン・スラタン"
+},
+"Jambatan Kota": {
+"name": "ジャンバタン・コタ"
+},
+"Jalan Meru": {
+"name": "ジャラン・メル"
+},
+"Pasar Klang": {
+"name": "パサル・クラン"
+},
+"Bandar Baru Klang": {
+"name": "バンダル・バル・クラン"
+},
+"Seksyen 7 Shah Alam": {
+"name": "セクション7・シャーアラム"
+},
+"UiTM Shah Alam": {
+"name": "UiTM・シャーアラム"
+},
+"Dato' Menteri": {
+"name": "ダトー・メンテリ"
+},
+"Stadium Shah Alam": {
+"name": "スタジアム・シャーアラム"
+},
+"Kerjaya": {
+"name": "クルジャヤ"
+},
+"Glenmarie 2": {
+"name": "グレンマリー2"
+},
+"Subang": {
+"name": "スバン"
+},
+"Damansara Idaman": {
+"name": "ダマンサラ・イダマン"
+},
+"BU11": {
+"name": "BU11"
+},
+"Kayu Ara": {
+"name": "カユアラ"
+},
+"Manek Urai": {
+"name": "マネック・ウライ"
+},
+"SP31 KJ37 Putra Heights": {
+"name": "プットラ・ハイツ"
+},
+"Former Alor Gajah railway station": {
+"name": "旧アロー・ガジャ"
+},
+"Sentul Timur": {
+"name": "セントゥル・ティムル"
+},
+"Sentul": {
+"name": "セントゥル"
+},
+"AG4 SP4 PWTC": {
+"name": "PWTC"
+},
+"Sultan Ismail": {
+"name": "スルタン・イスマイル"
+},
+"Bandaraya": {
+"name": "バンダラヤ"
+},
+"Masjid Jamek (AG SP)": {
+"name": "マスジッド・ジャメ"
+},
+"Plaza Rakyat": {
+"name": "プラザ・ラクヤット"
+},
+"AG9 SP9 Hang Tuah": {
+"name": "ハントゥア"
+},
+"AG10 SP10 Pudu": {
+"name": "プドゥ"
+},
+"Miharja": {
+"name": "ミハルジャ"
+},
+"Pandan Jaya": {
+"name": "パンダン・ジャヤ"
+},
+"Pandan Indah": {
+"name": "パンダン・インダ"
+},
+"Cempaka": {
+"name": "チェンパカ"
+},
+"Cahaya": {
+"name": "チャハヤ"
+},
+"Ampang": {
+"name": "アンパン"
+},
+"Cheras": {
+"name": "チェラス"
+},
+"Salak Selatan": {
+"name": "サラック・スラタン"
+},
+"Bandar Tun Razak": {
+"name": "バンダル・トゥン・ラザック"
+},
+"Bandar Tasik Selatan": {
+"name": "バンダル・タシック・スラタン"
+},
+"Bukit Jalil": {
+"name": "ブキット・ジャリル"
+},
+"Sri Petaling": {
+"name": "スリ・プタリン"
+},
+"Awan Besar": {
+"name": "アワン・ブサール"
+},
+"Muhibbah": {
+"name": "ムヒバー"
+},
+"Alam Sutera": {
+"name": "アラム・ステラ"
+},
+"Kinrara BK5": {
+"name": "キンララBK5"
+},
+"IOI Puchong Jaya": {
+"name": "IOIプチョン・ジャヤ"
+},
+"Pusat Bandar Puchong": {
+"name": "プサット・バンダル・プチョン"
+},
+"Taman Perindustrian Puchong": {
+"name": "タマン・ペリンドゥストリアン・プチョン"
+},
+"Bandar Puteri": {
+"name": "バンダル・プテリ"
+},
+"Puchong Perdana": {
+"name": "プチョン・プルダナ"
+},
+"Puchong Prima": {
+"name": "プチョン・プリマ"
+},
+"KG24 Taman Midah": {
+"name": "タマンミダ"
+},
+"PY27 Kuchai": {
+"name": "クチャイ"
+},
+"MR11 Titiwangsa": {
+"name": "ティティワンサ"
+}
+},
+"drop": [
+"Turntable"
+],
+"addRaw": [
+{
+"name": "ジョホール木製鉄道",
+"operator": "ジョホール王国",
+"color": "#8a5a2a",
+"status": "abolished",
+"text": "レールも枕木も木でできていた、とても珍しい鉄道です。1869年に、ジョホールバルから北西のグヌンプライの山へ向けて造られ始めましたが、木がシロアリに食われるなどして、10kmほどで終わりました。線と駅の位置はおおよそです。",
+"src": [
+[
+"Johore Wooden Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Johore_Wooden_Railway"
+]
+],
+"stations": [
+[
+"ジョホールバル",
+[
+103.757,
+1.456
+]
+],
+[
+"グヌンプライの方面",
+[
+103.68,
+1.5
+]
+]
+]
+},
+{
+"name": "サラワク鉄道（クチン）",
+"operator": "サラワク王国",
+"color": "#5a6a3a",
+"status": "abolished",
+"text": "白人の王ブルック家が治めたサラワク王国の都クチンから、南へ約16kmを走った、線路の幅1mの小さな鉄道です。1915年ごろに開業し、1931年に旅客列車がなくなりました。線と駅の位置はおおよそです。",
+"stations": [
+[
+"クチン",
+[
+110.343,
+1.559
+]
+],
+[
+"3マイル",
+[
+110.33,
+1.517
+]
+],
+[
+"7マイル",
+[
+110.33,
+1.465
+]
+],
+[
+"10マイル",
+[
+110.33,
+1.42
+]
+]
+]
+},
+{
+"name": "ペナンの路面電車",
+"operator": "ジョージタウン市",
+"color": "#a03a3a",
+"status": "abolished",
+"text": "ペナン島のジョージタウンを、1880年代に蒸気の車で始まり、1906年ごろから電車で走りました。1936年に廃止され、トロリーバスに変わりました。地図では、桟橋からアイルイタムへの線だけを描いています。線と駅の位置はおおよそです。",
+"stations": [
+[
+"ウェルド桟橋",
+[
+100.3435,
+5.4145
+]
+],
+[
+"マガジン通り",
+[
+100.3305,
+5.4145
+]
+],
+[
+"アイルイタム",
+[
+100.2785,
+5.4015
+]
+]
+]
+},
+{
+"name": "クアラルンプール〜シンガポール高速鉄道（計画）",
+"operator": "",
+"color": "#7a2a9a",
+"status": "planned",
+"text": "クアラルンプールとシンガポールを約90分で結ぶ、長さ約350kmの高速鉄道の計画です。2016年に両国が合意しましたが、2021年1月に取りやめになりました。いまは、民間のお金で造る形で復活を考えています。線と駅の位置はおおよそです。",
+"src": [
+[
+"Kuala Lumpur–Singapore high-speed rail - Wikipedia",
+"https://en.wikipedia.org/wiki/Kuala_Lumpur%E2%80%93Singapore_high-speed_rail"
+]
+],
+"stations": [
+[
+"バンダルマレーシア",
+[
+101.702,
+3.107
+]
+],
+[
+"セパン・プトラジャヤ",
+[
+101.72,
+2.9
+]
+],
+[
+"スレンバン",
+[
+101.86,
+2.68
+]
+],
+[
+"マラッカ（アイルクロー）",
+[
+102.28,
+2.27
+]
+],
+[
+"ムアル",
+[
+102.62,
+2.07
+]
+],
+[
+"バトゥパハ",
+[
+102.93,
+1.88
+]
+],
+[
+"イスカンダルプトリ",
+[
+103.63,
+1.43
+]
+],
+[
+"ジュロンイースト",
+[
+103.742,
+1.333
+]
+]
+]
+}
+],
+"addStations": {},
+"split": [
+{
+"match": "名前の登録がない計画・建設中の線（マレーシア）",
+"box": [
+101.6,
+3.05,
+101.8,
+3.3
+],
+"name": "クアラルンプールMRT環状線・高速鉄道の駅（計画）"
+},
+{
+"match": "名前の登録がない廃線（マレーシア）",
+"box": [
+100.6,
+4.83,
+100.735,
+4.856
+],
+"name": "ポートウェルド線（マレーシアで最初の鉄道）"
+}
+],
+"assign": [
+{
+"match": "KTM|Ekspres.*|Shuttle.*|名前の登録がない(鉄道|廃線|引込線・専用線)（マレーシア）|Kerteh.*|Teluk Intan.*|Tampin.*",
+"lines": [
+[
+"KTM西海岸線（パダンベサール〜クアラルンプール〜ジョホールバル）",
+[
+[
+100.3204,
+6.6615
+],
+[
+100.303,
+6.6506
+],
+[
+100.295,
+6.6476
+],
+[
+100.2701,
+6.6291
+],
+[
+100.266,
+6.6233
+],
+[
+100.2633,
+6.6067
+],
+[
+100.2621,
+6.5811
+],
+[
+100.2591,
+6.5704
+],
+[
+100.26,
+6.5421
+],
+[
+100.2534,
+6.5023
+],
+[
+100.2541,
+6.4735
+],
+[
+100.2787,
+6.4032
+],
+[
+100.3442,
+6.3146
+],
+[
+100.3692,
+6.1935
+],
+[
+100.3772,
+6.1794
+],
+[
+100.3784,
+6.1742
+],
+[
+100.3804,
+6.1377
+],
+[
+100.3669,
+6.107
+],
+[
+100.3669,
+6.1031
+],
+[
+100.4584,
+5.9403
+],
+[
+100.4767,
+5.8921
+],
+[
+100.477,
+5.8369
+],
+[
+100.4792,
+5.8114
+],
+[
+100.483,
+5.7957
+],
+[
+100.5024,
+5.7526
+],
+[
+100.5144,
+5.7203
+],
+[
+100.5087,
+5.6968
+],
+[
+100.496,
+5.677
+],
+[
+100.4892,
+5.6376
+],
+[
+100.4968,
+5.6168
+],
+[
+100.493,
+5.5937
+],
+[
+100.5004,
+5.5487
+],
+[
+100.5076,
+5.5225
+],
+[
+100.5077,
+5.5186
+],
+[
+100.4962,
+5.4754
+],
+[
+100.4965,
+5.4653
+],
+[
+100.4891,
+5.4372
+],
+[
+100.4774,
+5.4177
+],
+[
+100.4731,
+5.4064
+],
+[
+100.4669,
+5.3589
+],
+[
+100.4654,
+5.3558
+],
+[
+100.4698,
+5.3419
+],
+[
+100.4706,
+5.3224
+],
+[
+100.483,
+5.2945
+],
+[
+100.4786,
+5.2784
+],
+[
+100.4918,
+5.218
+],
+[
+100.4907,
+5.2115
+],
+[
+100.4796,
+5.1893
+],
+[
+100.4799,
+5.158
+],
+[
+100.4945,
+5.091
+],
+[
+100.5291,
+5.0254
+],
+[
+100.5324,
+5.0216
+],
+[
+100.5374,
+5.019
+],
+[
+100.543,
+5.0185
+],
+[
+100.5475,
+5.0197
+],
+[
+100.5816,
+5.0424
+],
+[
+100.5928,
+5.0451
+],
+[
+100.6492,
+5.0417
+],
+[
+100.6601,
+5.0392
+],
+[
+100.6951,
+5.0389
+],
+[
+100.7104,
+5.0336
+],
+[
+100.7292,
+5.0157
+],
+[
+100.7343,
+5.0067
+],
+[
+100.7355,
+5.0007
+],
+[
+100.733,
+4.9812
+],
+[
+100.7263,
+4.961
+],
+[
+100.7166,
+4.9237
+],
+[
+100.7207,
+4.8833
+],
+[
+100.727,
+4.8672
+],
+[
+100.7317,
+4.8629
+],
+[
+100.7344,
+4.8578
+],
+[
+100.7337,
+4.8548
+],
+[
+100.7293,
+4.8489
+],
+[
+100.7281,
+4.8368
+],
+[
+100.7379,
+4.8245
+],
+[
+100.7422,
+4.8076
+],
+[
+100.7455,
+4.802
+],
+[
+100.7632,
+4.7877
+],
+[
+100.8019,
+4.7763
+],
+[
+100.8343,
+4.7762
+],
+[
+100.8496,
+4.7795
+],
+[
+100.8641,
+4.7767
+],
+[
+100.8737,
+4.7723
+],
+[
+100.8828,
+4.7711
+],
+[
+100.8991,
+4.7734
+],
+[
+100.9061,
+4.7773
+],
+[
+100.9284,
+4.7747
+],
+[
+100.9348,
+4.7787
+],
+[
+100.9364,
+4.7922
+],
+[
+100.939,
+4.7986
+],
+[
+100.9497,
+4.8095
+],
+[
+100.9516,
+4.8153
+],
+[
+100.952,
+4.8275
+],
+[
+100.955,
+4.8329
+],
+[
+100.9592,
+4.8358
+],
+[
+100.9701,
+4.8401
+],
+[
+100.996,
+4.8455
+],
+[
+101.0159,
+4.8388
+],
+[
+101.0247,
+4.8298
+],
+[
+101.0349,
+4.8235
+],
+[
+101.0401,
+4.823
+],
+[
+101.0486,
+4.8261
+],
+[
+101.056,
+4.8259
+],
+[
+101.0643,
+4.8229
+],
+[
+101.0745,
+4.8165
+],
+[
+101.0822,
+4.8067
+],
+[
+101.0896,
+4.8
+],
+[
+101.1034,
+4.777
+],
+[
+101.1121,
+4.7689
+],
+[
+101.1212,
+4.747
+],
+[
+101.123,
+4.7155
+],
+[
+101.1262,
+4.71
+],
+[
+101.1352,
+4.7024
+],
+[
+101.1394,
+4.6967
+],
+[
+101.1416,
+4.6896
+],
+[
+101.1412,
+4.6833
+],
+[
+101.138,
+4.6758
+],
+[
+101.0946,
+4.6187
+],
+[
+101.0906,
+4.6116
+],
+[
+101.0875,
+4.6099
+],
+[
+101.0803,
+4.6102
+],
+[
+101.0728,
+4.603
+],
+[
+101.073,
+4.5976
+],
+[
+101.0704,
+4.5863
+],
+[
+101.0553,
+4.5514
+],
+[
+101.042,
+4.4809
+],
+[
+101.043,
+4.4711
+],
+[
+101.0593,
+4.4382
+],
+[
+101.088,
+4.3865
+],
+[
+101.1444,
+4.31
+],
+[
+101.1581,
+4.2991
+],
+[
+101.1603,
+4.2961
+],
+[
+101.1635,
+4.2881
+],
+[
+101.1646,
+4.28
+],
+[
+101.1683,
+4.2736
+],
+[
+101.1687,
+4.2654
+],
+[
+101.1752,
+4.2512
+],
+[
+101.177,
+4.232
+],
+[
+101.1858,
+4.1857
+],
+[
+101.1896,
+4.178
+],
+[
+101.1887,
+4.1684
+],
+[
+101.1901,
+4.1629
+],
+[
+101.2081,
+4.1416
+],
+[
+101.2386,
+4.1228
+],
+[
+101.2505,
+4.1113
+],
+[
+101.2619,
+4.106
+],
+[
+101.2678,
+4.1006
+],
+[
+101.2722,
+4.0821
+],
+[
+101.2842,
+4.051
+],
+[
+101.2853,
+4.0345
+],
+[
+101.291,
+4.0186
+],
+[
+101.3052,
+4.0014
+],
+[
+101.3166,
+3.9712
+],
+[
+101.3305,
+3.948
+],
+[
+101.338,
+3.9398
+],
+[
+101.3475,
+3.9101
+],
+[
+101.3511,
+3.9059
+],
+[
+101.3598,
+3.9002
+],
+[
+101.3651,
+3.894
+],
+[
+101.377,
+3.8879
+],
+[
+101.3803,
+3.8842
+],
+[
+101.3818,
+3.8767
+],
+[
+101.3774,
+3.8643
+],
+[
+101.3804,
+3.8532
+],
+[
+101.3904,
+3.8453
+],
+[
+101.4045,
+3.8237
+],
+[
+101.4233,
+3.8017
+],
+[
+101.4318,
+3.7938
+],
+[
+101.4351,
+3.7854
+],
+[
+101.4359,
+3.7625
+],
+[
+101.4374,
+3.7579
+],
+[
+101.4451,
+3.751
+],
+[
+101.454,
+3.7401
+],
+[
+101.4578,
+3.729
+],
+[
+101.4677,
+3.7235
+],
+[
+101.4745,
+3.7166
+],
+[
+101.4824,
+3.7139
+],
+[
+101.4951,
+3.7065
+],
+[
+101.5258,
+3.6777
+],
+[
+101.5396,
+3.6583
+],
+[
+101.553,
+3.6464
+],
+[
+101.5619,
+3.6333
+],
+[
+101.5724,
+3.6209
+],
+[
+101.5868,
+3.609
+],
+[
+101.592,
+3.6016
+],
+[
+101.6027,
+3.5972
+],
+[
+101.6117,
+3.5844
+],
+[
+101.6138,
+3.5746
+],
+[
+101.6175,
+3.5697
+],
+[
+101.6243,
+3.5644
+],
+[
+101.6358,
+3.5594
+],
+[
+101.6385,
+3.5568
+],
+[
+101.6395,
+3.5482
+],
+[
+101.6301,
+3.5281
+],
+[
+101.6287,
+3.5183
+],
+[
+101.6324,
+3.5112
+],
+[
+101.6354,
+3.4925
+],
+[
+101.6396,
+3.4823
+],
+[
+101.6373,
+3.4653
+],
+[
+101.6398,
+3.4531
+],
+[
+101.6367,
+3.4381
+],
+[
+101.6248,
+3.4213
+],
+[
+101.628,
+3.4072
+],
+[
+101.6276,
+3.3915
+],
+[
+101.6252,
+3.3868
+],
+[
+101.6065,
+3.3688
+],
+[
+101.5924,
+3.3641
+],
+[
+101.5837,
+3.3627
+],
+[
+101.5765,
+3.3632
+],
+[
+101.572,
+3.3594
+],
+[
+101.5727,
+3.3373
+],
+[
+101.569,
+3.3292
+],
+[
+101.5748,
+3.3195
+],
+[
+101.575,
+3.2961
+],
+[
+101.5726,
+3.2905
+],
+[
+101.5624,
+3.2771
+],
+[
+101.5586,
+3.2654
+],
+[
+101.5551,
+3.2594
+],
+[
+101.5548,
+3.2536
+],
+[
+101.5604,
+3.2438
+],
+[
+101.5594,
+3.2329
+],
+[
+101.5615,
+3.2259
+],
+[
+101.5766,
+3.2075
+],
+[
+101.594,
+3.2006
+],
+[
+101.6006,
+3.2011
+],
+[
+101.6059,
+3.1995
+],
+[
+101.6109,
+3.201
+],
+[
+101.6185,
+3.2081
+],
+[
+101.6311,
+3.2081
+],
+[
+101.6419,
+3.1979
+],
+[
+101.658,
+3.1907
+],
+[
+101.6675,
+3.1838
+],
+[
+101.6732,
+3.1819
+],
+[
+101.6789,
+3.178
+],
+[
+101.6839,
+3.173
+],
+[
+101.6864,
+3.1684
+],
+[
+101.6912,
+3.1652
+],
+[
+101.6937,
+3.1567
+],
+[
+101.6906,
+3.1497
+],
+[
+101.6939,
+3.1428
+],
+[
+101.6934,
+3.1387
+],
+[
+101.6831,
+3.132
+],
+[
+101.6788,
+3.1265
+],
+[
+101.6781,
+3.1231
+],
+[
+101.6807,
+3.1142
+],
+[
+101.6884,
+3.1118
+],
+[
+101.7084,
+3.0958
+],
+[
+101.71,
+3.0937
+],
+[
+101.7111,
+3.0871
+],
+[
+101.7157,
+3.084
+],
+[
+101.715,
+3.0796
+],
+[
+101.71,
+3.0749
+],
+[
+101.7087,
+3.0709
+],
+[
+101.7066,
+3.0484
+],
+[
+101.7091,
+3.0321
+],
+[
+101.7132,
+3.0283
+],
+[
+101.7188,
+3.0185
+],
+[
+101.723,
+3.0146
+],
+[
+101.7276,
+3.0059
+],
+[
+101.7336,
+3.0034
+],
+[
+101.7442,
+2.9936
+],
+[
+101.7613,
+2.9907
+],
+[
+101.7649,
+2.9916
+],
+[
+101.7703,
+2.9955
+],
+[
+101.774,
+2.9959
+],
+[
+101.7885,
+2.9899
+],
+[
+101.7902,
+2.9882
+],
+[
+101.7903,
+2.9684
+],
+[
+101.7929,
+2.958
+],
+[
+101.7861,
+2.9426
+],
+[
+101.7872,
+2.9403
+],
+[
+101.7943,
+2.9341
+],
+[
+101.7938,
+2.9274
+],
+[
+101.7959,
+2.9234
+],
+[
+101.7969,
+2.9162
+],
+[
+101.7943,
+2.9082
+],
+[
+101.7869,
+2.905
+],
+[
+101.7848,
+2.899
+],
+[
+101.8014,
+2.8861
+],
+[
+101.8087,
+2.8844
+],
+[
+101.8156,
+2.8783
+],
+[
+101.8249,
+2.8442
+],
+[
+101.8282,
+2.8391
+],
+[
+101.8257,
+2.8266
+],
+[
+101.814,
+2.8152
+],
+[
+101.8098,
+2.8132
+],
+[
+101.7964,
+2.7972
+],
+[
+101.7963,
+2.7932
+],
+[
+101.8057,
+2.767
+],
+[
+101.812,
+2.7593
+],
+[
+101.8158,
+2.7571
+],
+[
+101.8818,
+2.7386
+],
+[
+101.892,
+2.741
+],
+[
+101.9015,
+2.7277
+],
+[
+101.9046,
+2.7256
+],
+[
+101.916,
+2.7255
+],
+[
+101.921,
+2.7232
+],
+[
+101.9253,
+2.7242
+],
+[
+101.9396,
+2.7195
+],
+[
+101.9502,
+2.7122
+],
+[
+101.9552,
+2.7037
+],
+[
+101.9697,
+2.6951
+],
+[
+101.9765,
+2.6794
+],
+[
+101.9843,
+2.6728
+],
+[
+101.9895,
+2.6702
+],
+[
+101.9976,
+2.6593
+],
+[
+102.008,
+2.6547
+],
+[
+102.0141,
+2.6555
+],
+[
+102.0241,
+2.6537
+],
+[
+102.0406,
+2.6374
+],
+[
+102.0578,
+2.6345
+],
+[
+102.073,
+2.6253
+],
+[
+102.0832,
+2.6122
+],
+[
+102.1085,
+2.5701
+],
+[
+102.1279,
+2.5575
+],
+[
+102.1646,
+2.5265
+],
+[
+102.1784,
+2.4925
+],
+[
+102.1833,
+2.4585
+],
+[
+102.1853,
+2.4551
+],
+[
+102.1895,
+2.4525
+],
+[
+102.1946,
+2.4523
+],
+[
+102.1988,
+2.4545
+],
+[
+102.2054,
+2.4673
+],
+[
+102.2119,
+2.4702
+],
+[
+102.2362,
+2.4596
+],
+[
+102.2629,
+2.4591
+],
+[
+102.2697,
+2.4577
+],
+[
+102.2768,
+2.4586
+],
+[
+102.3145,
+2.4539
+],
+[
+102.3699,
+2.4629
+],
+[
+102.3851,
+2.4611
+],
+[
+102.4018,
+2.4646
+],
+[
+102.4188,
+2.4754
+],
+[
+102.4344,
+2.4794
+],
+[
+102.4449,
+2.4924
+],
+[
+102.4498,
+2.4966
+],
+[
+102.4665,
+2.5004
+],
+[
+102.4804,
+2.5069
+],
+[
+102.4882,
+2.5136
+],
+[
+102.4976,
+2.5332
+],
+[
+102.5191,
+2.5587
+],
+[
+102.552,
+2.5744
+],
+[
+102.5598,
+2.5805
+],
+[
+102.5839,
+2.5832
+],
+[
+102.5872,
+2.5816
+],
+[
+102.5914,
+2.5765
+],
+[
+102.5989,
+2.5755
+],
+[
+102.6107,
+2.5789
+],
+[
+102.6104,
+2.5798
+],
+[
+102.6107,
+2.5789
+],
+[
+102.6235,
+2.5821
+],
+[
+102.6506,
+2.5853
+],
+[
+102.6615,
+2.5836
+],
+[
+102.6896,
+2.5838
+],
+[
+102.7198,
+2.5781
+],
+[
+102.7299,
+2.5694
+],
+[
+102.7528,
+2.5564
+],
+[
+102.7646,
+2.5483
+],
+[
+102.7721,
+2.5373
+],
+[
+102.7823,
+2.5326
+],
+[
+102.7994,
+2.5181
+],
+[
+102.807,
+2.5158
+],
+[
+102.8108,
+2.5096
+],
+[
+102.8166,
+2.5046
+],
+[
+102.8449,
+2.4901
+],
+[
+102.8562,
+2.4881
+],
+[
+102.8683,
+2.4911
+],
+[
+102.8798,
+2.4897
+],
+[
+102.8927,
+2.4853
+],
+[
+102.9068,
+2.4747
+],
+[
+102.9245,
+2.4715
+],
+[
+102.9435,
+2.472
+],
+[
+102.9611,
+2.4629
+],
+[
+102.9786,
+2.4503
+],
+[
+102.9916,
+2.4388
+],
+[
+103.0101,
+2.4036
+],
+[
+103.0122,
+2.3927
+],
+[
+103.0169,
+2.3855
+],
+[
+103.0547,
+2.3577
+],
+[
+103.0639,
+2.3468
+],
+[
+103.1048,
+2.3182
+],
+[
+103.1162,
+2.3143
+],
+[
+103.1201,
+2.3113
+],
+[
+103.1433,
+2.2727
+],
+[
+103.1511,
+2.2547
+],
+[
+103.1506,
+2.2435
+],
+[
+103.1521,
+2.2391
+],
+[
+103.1796,
+2.2011
+],
+[
+103.1957,
+2.1853
+],
+[
+103.2125,
+2.1802
+],
+[
+103.2159,
+2.178
+],
+[
+103.2247,
+2.1672
+],
+[
+103.2285,
+2.1547
+],
+[
+103.2374,
+2.1443
+],
+[
+103.2419,
+2.1412
+],
+[
+103.2547,
+2.1368
+],
+[
+103.2591,
+2.1329
+],
+[
+103.2641,
+2.114
+],
+[
+103.2703,
+2.1063
+],
+[
+103.2739,
+2.0979
+],
+[
+103.2851,
+2.0868
+],
+[
+103.3134,
+2.0457
+],
+[
+103.3269,
+1.9908
+],
+[
+103.3449,
+1.9522
+],
+[
+103.3637,
+1.9299
+],
+[
+103.3756,
+1.9219
+],
+[
+103.3839,
+1.9099
+],
+[
+103.3969,
+1.8976
+],
+[
+103.4082,
+1.8757
+],
+[
+103.4175,
+1.8517
+],
+[
+103.4447,
+1.8316
+],
+[
+103.4586,
+1.8229
+],
+[
+103.4702,
+1.8183
+],
+[
+103.4903,
+1.8002
+],
+[
+103.4923,
+1.7964
+],
+[
+103.4971,
+1.7639
+],
+[
+103.5075,
+1.7481
+],
+[
+103.5108,
+1.735
+],
+[
+103.5213,
+1.719
+],
+[
+103.5448,
+1.7049
+],
+[
+103.5604,
+1.6913
+],
+[
+103.5715,
+1.6846
+],
+[
+103.5945,
+1.666
+],
+[
+103.6041,
+1.6617
+],
+[
+103.6072,
+1.6591
+],
+[
+103.6143,
+1.6503
+],
+[
+103.6454,
+1.622
+],
+[
+103.6476,
+1.6156
+],
+[
+103.6487,
+1.6002
+],
+[
+103.6502,
+1.5952
+],
+[
+103.6533,
+1.5909
+],
+[
+103.6676,
+1.5785
+],
+[
+103.6723,
+1.5702
+],
+[
+103.6778,
+1.5673
+],
+[
+103.6864,
+1.5653
+],
+[
+103.6922,
+1.5616
+],
+[
+103.6952,
+1.554
+],
+[
+103.7026,
+1.5419
+],
+[
+103.7069,
+1.5398
+],
+[
+103.7141,
+1.5403
+],
+[
+103.7331,
+1.5307
+],
+[
+103.7432,
+1.5127
+],
+[
+103.7569,
+1.4926
+],
+[
+103.7551,
+1.4768
+],
+[
+103.7642,
+1.4624
+]
+]
+],
+[
+"KTMバターワース支線",
+[
+[
+100.4679,
+5.3678
+],
+[
+100.4666,
+5.3584
+],
+[
+100.4648,
+5.3571
+],
+[
+100.4565,
+5.3648
+],
+[
+100.4461,
+5.3666
+],
+[
+100.4415,
+5.3669
+],
+[
+100.4319,
+5.3627
+],
+[
+100.427,
+5.3625
+],
+[
+100.4045,
+5.3712
+],
+[
+100.3731,
+5.3876
+],
+[
+100.3683,
+5.3923
+]
+]
+],
+[
+"KTMポートクラン線",
+[
+[
+101.6858,
+3.1339
+],
+[
+101.6826,
+3.1314
+],
+[
+101.6727,
+3.1179
+],
+[
+101.6745,
+3.1091
+],
+[
+101.6702,
+3.0967
+],
+[
+101.6697,
+3.0892
+],
+[
+101.6683,
+3.0877
+],
+[
+101.6502,
+3.0819
+],
+[
+101.628,
+3.085
+],
+[
+101.6014,
+3.0827
+],
+[
+101.5864,
+3.0847
+],
+[
+101.5815,
+3.0822
+],
+[
+101.5735,
+3.081
+],
+[
+101.5695,
+3.0763
+],
+[
+101.5617,
+3.0767
+],
+[
+101.5541,
+3.0731
+],
+[
+101.5483,
+3.0656
+],
+[
+101.5429,
+3.0616
+],
+[
+101.5088,
+3.0516
+],
+[
+101.4786,
+3.0523
+],
+[
+101.4737,
+3.0489
+],
+[
+101.474,
+3.0432
+],
+[
+101.4699,
+3.0355
+],
+[
+101.4667,
+3.0335
+],
+[
+101.4576,
+3.0353
+],
+[
+101.451,
+3.0427
+],
+[
+101.4437,
+3.0465
+],
+[
+101.4397,
+3.0466
+],
+[
+101.4366,
+3.0449
+],
+[
+101.392,
+3.0034
+],
+[
+101.3908,
+3.001
+],
+[
+101.3928,
+2.998
+]
+]
+],
+[
+"KTMバトゥケーブス支線",
+[
+[
+101.6898,
+3.1713
+],
+[
+101.685,
+3.1724
+],
+[
+101.6853,
+3.1704
+],
+[
+101.6848,
+3.1725
+],
+[
+101.6899,
+3.1871
+],
+[
+101.6722,
+3.2104
+],
+[
+101.673,
+3.2284
+],
+[
+101.6812,
+3.237
+]
+]
+],
+[
+"KTMスバン空港支線（スカイパーク線）",
+[
+[
+101.5883,
+3.0847
+],
+[
+101.5844,
+3.0837
+],
+[
+101.5791,
+3.0911
+],
+[
+101.5755,
+3.0895
+],
+[
+101.577,
+3.0815
+],
+[
+101.571,
+3.0842
+],
+[
+101.5679,
+3.0902
+],
+[
+101.5674,
+3.1068
+],
+[
+101.5648,
+3.1125
+],
+[
+101.5674,
+3.1173
+],
+[
+101.5684,
+3.1302
+],
+[
+101.5662,
+3.1324
+],
+[
+101.5575,
+3.1326
+]
+]
+],
+[
+"KTM東海岸線（グマス〜クアラリピス〜トゥンパット）",
+[
+[
+102.6124,
+2.58
+],
+[
+102.6083,
+2.5783
+],
+[
+102.6051,
+2.5786
+],
+[
+102.5999,
+2.5829
+],
+[
+102.5971,
+2.5874
+],
+[
+102.5909,
+2.6122
+],
+[
+102.5948,
+2.6273
+],
+[
+102.5849,
+2.6442
+],
+[
+102.5757,
+2.6477
+],
+[
+102.57,
+2.6532
+],
+[
+102.5672,
+2.6585
+],
+[
+102.555,
+2.6701
+],
+[
+102.5457,
+2.6721
+],
+[
+102.5359,
+2.6813
+],
+[
+102.5284,
+2.6841
+],
+[
+102.5225,
+2.6879
+],
+[
+102.5143,
+2.7003
+],
+[
+102.5058,
+2.7045
+],
+[
+102.5027,
+2.7105
+],
+[
+102.4962,
+2.7175
+],
+[
+102.4919,
+2.7267
+],
+[
+102.485,
+2.7326
+],
+[
+102.4782,
+2.7468
+],
+[
+102.4715,
+2.7525
+],
+[
+102.4681,
+2.7661
+],
+[
+102.4647,
+2.7722
+],
+[
+102.4596,
+2.7774
+],
+[
+102.4514,
+2.7841
+],
+[
+102.4336,
+2.7892
+],
+[
+102.3975,
+2.8166
+],
+[
+102.3812,
+2.8623
+],
+[
+102.3806,
+2.8863
+],
+[
+102.3852,
+2.9
+],
+[
+102.3857,
+2.9113
+],
+[
+102.3917,
+2.9157
+],
+[
+102.3942,
+2.9194
+],
+[
+102.3976,
+2.9532
+],
+[
+102.401,
+2.9634
+],
+[
+102.3989,
+2.9724
+],
+[
+102.3902,
+2.9854
+],
+[
+102.3896,
+2.9938
+],
+[
+102.3821,
+3.0015
+],
+[
+102.3796,
+3.0231
+],
+[
+102.3803,
+3.0312
+],
+[
+102.3764,
+3.0423
+],
+[
+102.3704,
+3.0506
+],
+[
+102.3715,
+3.0795
+],
+[
+102.3736,
+3.0919
+],
+[
+102.3727,
+3.0973
+],
+[
+102.3751,
+3.1036
+],
+[
+102.3744,
+3.1146
+],
+[
+102.3686,
+3.1308
+],
+[
+102.3746,
+3.148
+],
+[
+102.3795,
+3.1541
+],
+[
+102.3903,
+3.161
+],
+[
+102.391,
+3.1679
+],
+[
+102.3935,
+3.1729
+],
+[
+102.3967,
+3.1876
+],
+[
+102.4018,
+3.1952
+],
+[
+102.4085,
+3.1985
+],
+[
+102.4106,
+3.201
+],
+[
+102.412,
+3.2101
+],
+[
+102.4093,
+3.2174
+],
+[
+102.4136,
+3.2283
+],
+[
+102.4103,
+3.2397
+],
+[
+102.4164,
+3.2736
+],
+[
+102.4163,
+3.278
+],
+[
+102.428,
+3.2993
+],
+[
+102.4223,
+3.3168
+],
+[
+102.4192,
+3.3385
+],
+[
+102.4135,
+3.3462
+],
+[
+102.4103,
+3.3481
+],
+[
+102.3942,
+3.3508
+],
+[
+102.3857,
+3.3631
+],
+[
+102.3757,
+3.3645
+],
+[
+102.3683,
+3.3713
+],
+[
+102.3582,
+3.3739
+],
+[
+102.3553,
+3.376
+],
+[
+102.3502,
+3.3958
+],
+[
+102.345,
+3.4074
+],
+[
+102.3443,
+3.4159
+],
+[
+102.3406,
+3.422
+],
+[
+102.3383,
+3.4348
+],
+[
+102.3395,
+3.4432
+],
+[
+102.339,
+3.4483
+],
+[
+102.3424,
+3.4554
+],
+[
+102.3418,
+3.4646
+],
+[
+102.3461,
+3.4718
+],
+[
+102.3438,
+3.4802
+],
+[
+102.3429,
+3.4923
+],
+[
+102.343,
+3.4995
+],
+[
+102.3469,
+3.5062
+],
+[
+102.3457,
+3.52
+],
+[
+102.3481,
+3.5284
+],
+[
+102.3536,
+3.5334
+],
+[
+102.357,
+3.5386
+],
+[
+102.3619,
+3.5521
+],
+[
+102.3658,
+3.5568
+],
+[
+102.3754,
+3.6179
+],
+[
+102.3805,
+3.6316
+],
+[
+102.3821,
+3.643
+],
+[
+102.375,
+3.6701
+],
+[
+102.3754,
+3.6831
+],
+[
+102.3731,
+3.7014
+],
+[
+102.3654,
+3.7127
+],
+[
+102.3657,
+3.7194
+],
+[
+102.3616,
+3.7437
+],
+[
+102.3616,
+3.7521
+],
+[
+102.3585,
+3.7601
+],
+[
+102.36,
+3.8009
+],
+[
+102.3591,
+3.8054
+],
+[
+102.3608,
+3.8214
+],
+[
+102.3626,
+3.8271
+],
+[
+102.362,
+3.854
+],
+[
+102.3654,
+3.881
+],
+[
+102.3619,
+3.8911
+],
+[
+102.3631,
+3.897
+],
+[
+102.363,
+3.908
+],
+[
+102.3598,
+3.9143
+],
+[
+102.3575,
+3.9382
+],
+[
+102.345,
+3.9695
+],
+[
+102.3402,
+3.9759
+],
+[
+102.332,
+3.9916
+],
+[
+102.321,
+4.0008
+],
+[
+102.3197,
+4.0059
+],
+[
+102.322,
+4.0153
+],
+[
+102.3191,
+4.0239
+],
+[
+102.32,
+4.0308
+],
+[
+102.3178,
+4.0386
+],
+[
+102.3119,
+4.047
+],
+[
+102.3104,
+4.0543
+],
+[
+102.3083,
+4.058
+],
+[
+102.2765,
+4.0743
+],
+[
+102.2559,
+4.0778
+],
+[
+102.2476,
+4.0775
+],
+[
+102.238,
+4.0831
+],
+[
+102.2326,
+4.0838
+],
+[
+102.2225,
+4.0877
+],
+[
+102.2151,
+4.0864
+],
+[
+102.2093,
+4.0896
+],
+[
+102.2041,
+4.0956
+],
+[
+102.1991,
+4.1059
+],
+[
+102.1997,
+4.1223
+],
+[
+102.1977,
+4.1319
+],
+[
+102.1899,
+4.1425
+],
+[
+102.1884,
+4.1472
+],
+[
+102.182,
+4.1526
+],
+[
+102.1702,
+4.1582
+],
+[
+102.1698,
+4.1671
+],
+[
+102.1683,
+4.1719
+],
+[
+102.1656,
+4.1743
+],
+[
+102.1594,
+4.1745
+],
+[
+102.1536,
+4.1722
+],
+[
+102.1509,
+4.1726
+],
+[
+102.1412,
+4.1871
+],
+[
+102.1372,
+4.1892
+],
+[
+102.1338,
+4.1882
+],
+[
+102.1302,
+4.1829
+],
+[
+102.1234,
+4.1792
+],
+[
+102.1116,
+4.1825
+],
+[
+102.1062,
+4.1811
+],
+[
+102.0979,
+4.1814
+],
+[
+102.0899,
+4.1748
+],
+[
+102.0856,
+4.1737
+],
+[
+102.077,
+4.1784
+],
+[
+102.0653,
+4.1783
+],
+[
+102.0576,
+4.1829
+],
+[
+102.0483,
+4.1915
+],
+[
+102.0417,
+4.1955
+],
+[
+102.0387,
+4.2002
+],
+[
+102.032,
+4.2013
+],
+[
+102.0233,
+4.2074
+],
+[
+102.0112,
+4.2238
+],
+[
+101.9764,
+4.2385
+],
+[
+101.9685,
+4.2462
+],
+[
+101.9568,
+4.2487
+],
+[
+101.9404,
+4.2486
+],
+[
+101.9309,
+4.2513
+],
+[
+101.9255,
+4.2563
+],
+[
+101.9259,
+4.2624
+],
+[
+101.9198,
+4.2812
+],
+[
+101.9195,
+4.2863
+],
+[
+101.9222,
+4.2929
+],
+[
+101.9212,
+4.3049
+],
+[
+101.919,
+4.3129
+],
+[
+101.9194,
+4.3258
+],
+[
+101.9165,
+4.3469
+],
+[
+101.922,
+4.3595
+],
+[
+101.9248,
+4.3706
+],
+[
+101.9213,
+4.3978
+],
+[
+101.9339,
+4.4271
+],
+[
+101.9349,
+4.4319
+],
+[
+101.9401,
+4.4398
+],
+[
+101.9385,
+4.453
+],
+[
+101.9361,
+4.4607
+],
+[
+101.9318,
+4.4658
+],
+[
+101.9316,
+4.4693
+],
+[
+101.9392,
+4.4826
+],
+[
+101.9545,
+4.501
+],
+[
+101.9564,
+4.5079
+],
+[
+101.9625,
+4.5106
+],
+[
+101.9686,
+4.5196
+],
+[
+101.9765,
+4.5223
+],
+[
+101.9812,
+4.5313
+],
+[
+101.98,
+4.5428
+],
+[
+101.9854,
+4.5572
+],
+[
+101.9876,
+4.5677
+],
+[
+101.9878,
+4.5802
+],
+[
+101.9844,
+4.5877
+],
+[
+101.9849,
+4.6063
+],
+[
+101.9974,
+4.6578
+],
+[
+102.0034,
+4.6885
+],
+[
+102.0036,
+4.7049
+],
+[
+102.0021,
+4.718
+],
+[
+102.0097,
+4.7259
+],
+[
+102.0147,
+4.7584
+],
+[
+102.0112,
+4.7829
+],
+[
+102.0138,
+4.7929
+],
+[
+102.0136,
+4.7989
+],
+[
+102.0168,
+4.8066
+],
+[
+102.0144,
+4.8168
+],
+[
+102.0087,
+4.8256
+],
+[
+102.0079,
+4.8328
+],
+[
+102.006,
+4.8348
+],
+[
+101.989,
+4.8398
+],
+[
+101.9845,
+4.8434
+],
+[
+101.9815,
+4.8487
+],
+[
+101.9726,
+4.8544
+],
+[
+101.9682,
+4.8608
+],
+[
+101.9649,
+4.8694
+],
+[
+101.9651,
+4.8729
+],
+[
+101.9677,
+4.8815
+],
+[
+101.9716,
+4.8875
+],
+[
+101.9712,
+4.8982
+],
+[
+101.9784,
+4.9155
+],
+[
+101.9801,
+4.9261
+],
+[
+101.9839,
+4.9282
+],
+[
+101.9907,
+4.9254
+],
+[
+101.9959,
+4.9258
+],
+[
+102.0014,
+4.9302
+],
+[
+102.005,
+4.9373
+],
+[
+102.0054,
+4.9492
+],
+[
+102.0133,
+4.9723
+],
+[
+102.0156,
+4.9882
+],
+[
+102.0245,
+5.0065
+],
+[
+102.0253,
+5.0109
+],
+[
+102.0295,
+5.0136
+],
+[
+102.0311,
+5.0202
+],
+[
+102.0407,
+5.0258
+],
+[
+102.0466,
+5.0319
+],
+[
+102.0544,
+5.0362
+],
+[
+102.0567,
+5.0418
+],
+[
+102.0616,
+5.0452
+],
+[
+102.0634,
+5.0487
+],
+[
+102.0682,
+5.0527
+],
+[
+102.0693,
+5.0678
+],
+[
+102.0682,
+5.0735
+],
+[
+102.0697,
+5.0807
+],
+[
+102.0729,
+5.0873
+],
+[
+102.0725,
+5.1118
+],
+[
+102.0664,
+5.1154
+],
+[
+102.0596,
+5.1239
+],
+[
+102.054,
+5.1344
+],
+[
+102.0478,
+5.1387
+],
+[
+102.0432,
+5.1537
+],
+[
+102.0383,
+5.1609
+],
+[
+102.0363,
+5.1705
+],
+[
+102.032,
+5.1729
+],
+[
+102.0243,
+5.1729
+],
+[
+102.0174,
+5.1701
+],
+[
+102.0112,
+5.1727
+],
+[
+102.0093,
+5.175
+],
+[
+102.0112,
+5.1827
+],
+[
+102.0108,
+5.1878
+],
+[
+102.0143,
+5.1985
+],
+[
+102.0092,
+5.2396
+],
+[
+102.0104,
+5.2533
+],
+[
+102.0094,
+5.2705
+],
+[
+102.0055,
+5.2894
+],
+[
+102.0074,
+5.2914
+],
+[
+102.012,
+5.2896
+],
+[
+102.0171,
+5.2913
+],
+[
+102.0225,
+5.3044
+],
+[
+102.0197,
+5.3258
+],
+[
+102.0078,
+5.3607
+],
+[
+102.0087,
+5.3729
+],
+[
+102.0112,
+5.3786
+],
+[
+102.0166,
+5.3797
+],
+[
+102.0188,
+5.3782
+],
+[
+102.0239,
+5.3691
+],
+[
+102.0285,
+5.3688
+],
+[
+102.0307,
+5.3711
+],
+[
+102.0325,
+5.3791
+],
+[
+102.0433,
+5.389
+],
+[
+102.0505,
+5.3931
+],
+[
+102.0562,
+5.3929
+],
+[
+102.0611,
+5.3906
+],
+[
+102.0755,
+5.3897
+],
+[
+102.0776,
+5.3877
+],
+[
+102.0896,
+5.3643
+],
+[
+102.1064,
+5.3586
+],
+[
+102.1163,
+5.3512
+],
+[
+102.12,
+5.3327
+],
+[
+102.1246,
+5.3245
+],
+[
+102.129,
+5.3203
+],
+[
+102.1409,
+5.3148
+],
+[
+102.1468,
+5.3075
+],
+[
+102.1537,
+5.3063
+],
+[
+102.1636,
+5.312
+],
+[
+102.177,
+5.3164
+],
+[
+102.1866,
+5.3266
+],
+[
+102.1907,
+5.3279
+],
+[
+102.1953,
+5.3259
+],
+[
+102.1981,
+5.3261
+],
+[
+102.2087,
+5.3346
+],
+[
+102.216,
+5.3354
+],
+[
+102.2191,
+5.3373
+],
+[
+102.2253,
+5.3558
+],
+[
+102.2267,
+5.3684
+],
+[
+102.234,
+5.3783
+],
+[
+102.232,
+5.3875
+],
+[
+102.2312,
+5.4078
+],
+[
+102.2394,
+5.4181
+],
+[
+102.2362,
+5.4312
+],
+[
+102.236,
+5.4368
+],
+[
+102.2309,
+5.4431
+],
+[
+102.2311,
+5.4512
+],
+[
+102.2281,
+5.4557
+],
+[
+102.2272,
+5.4619
+],
+[
+102.2192,
+5.4788
+],
+[
+102.2157,
+5.4955
+],
+[
+102.2105,
+5.5072
+],
+[
+102.2083,
+5.5187
+],
+[
+102.1957,
+5.5456
+],
+[
+102.1948,
+5.5543
+],
+[
+102.1864,
+5.5697
+],
+[
+102.1855,
+5.5798
+],
+[
+102.1837,
+5.5847
+],
+[
+102.1771,
+5.5922
+],
+[
+102.1747,
+5.6022
+],
+[
+102.1693,
+5.6068
+],
+[
+102.1607,
+5.6361
+],
+[
+102.1569,
+5.6574
+],
+[
+102.157,
+5.673
+],
+[
+102.1521,
+5.6878
+],
+[
+102.1519,
+5.7046
+],
+[
+102.1619,
+5.7339
+],
+[
+102.1554,
+5.7584
+],
+[
+102.1535,
+5.7603
+],
+[
+102.142,
+5.7648
+],
+[
+102.1396,
+5.7685
+],
+[
+102.143,
+5.777
+],
+[
+102.1591,
+5.9065
+],
+[
+102.1443,
+5.9618
+],
+[
+102.1399,
+6.0137
+],
+[
+102.1395,
+6.037
+],
+[
+102.1565,
+6.0697
+],
+[
+102.1728,
+6.0928
+],
+[
+102.1858,
+6.1059
+],
+[
+102.2252,
+6.1392
+],
+[
+102.2296,
+6.1507
+],
+[
+102.2285,
+6.1541
+],
+[
+102.2243,
+6.1569
+],
+[
+102.1962,
+6.1672
+],
+[
+102.1929,
+6.173
+],
+[
+102.1682,
+6.1937
+],
+[
+102.1676,
+6.2006
+]
+]
+],
+[
+"スンガイゴーロク連絡線（パシルマス〜ランタウパンジャン）",
+[
+[
+102.1394,
+6.0356
+],
+[
+102.1405,
+6.0391
+],
+[
+102.1372,
+6.0365
+],
+[
+102.0566,
+6.0262
+],
+[
+102.0279,
+6.0291
+],
+[
+102.0142,
+6.0234
+],
+[
+101.9805,
+6.0202
+],
+[
+101.9756,
+6.0225
+]
+]
+],
+[
+"タンジュンプルパス港線",
+[
+[
+103.6711,
+1.5655
+],
+[
+103.6641,
+1.5464
+],
+[
+103.6653,
+1.5428
+],
+[
+103.6737,
+1.5328
+],
+[
+103.6766,
+1.5262
+],
+[
+103.6773,
+1.5214
+],
+[
+103.6761,
+1.518
+],
+[
+103.6576,
+1.5027
+],
+[
+103.6398,
+1.4821
+],
+[
+103.6088,
+1.4786
+],
+[
+103.6036,
+1.4756
+],
+[
+103.6015,
+1.4706
+],
+[
+103.6033,
+1.4562
+],
+[
+103.6027,
+1.452
+],
+[
+103.5762,
+1.4203
+],
+[
+103.5733,
+1.4083
+],
+[
+103.5739,
+1.3953
+],
+[
+103.5729,
+1.3915
+],
+[
+103.5684,
+1.3873
+],
+[
+103.5483,
+1.3832
+],
+[
+103.5462,
+1.3814
+],
+[
+103.5501,
+1.3646
+]
+]
+],
+[
+"パシルグダン港線",
+[
+[
+103.7188,
+1.5379
+],
+[
+103.7256,
+1.5333
+],
+[
+103.7293,
+1.5329
+],
+[
+103.7419,
+1.534
+],
+[
+103.7632,
+1.5426
+],
+[
+103.7915,
+1.5383
+],
+[
+103.8083,
+1.5299
+],
+[
+103.8338,
+1.5111
+],
+[
+103.8617,
+1.5019
+],
+[
+103.9192,
+1.4916
+],
+[
+103.9281,
+1.4812
+],
+[
+103.9297,
+1.477
+],
+[
+103.9295,
+1.4524
+],
+[
+103.922,
+1.4449
+]
+]
+],
+[
+"ポートディクソン線",
+[
+[
+101.9438,
+2.7165
+],
+[
+101.9432,
+2.717
+],
+[
+101.9503,
+2.7117
+],
+[
+101.9482,
+2.7043
+],
+[
+101.9408,
+2.7011
+],
+[
+101.9336,
+2.6935
+],
+[
+101.9271,
+2.6833
+],
+[
+101.9206,
+2.676
+],
+[
+101.9166,
+2.655
+],
+[
+101.9182,
+2.6481
+],
+[
+101.9204,
+2.6449
+],
+[
+101.9364,
+2.6351
+],
+[
+101.9387,
+2.6317
+],
+[
+101.9384,
+2.6261
+],
+[
+101.9278,
+2.6121
+],
+[
+101.9127,
+2.5925
+],
+[
+101.8918,
+2.5753
+],
+[
+101.8765,
+2.5531
+],
+[
+101.8597,
+2.5256
+],
+[
+101.8555,
+2.5213
+],
+[
+101.8482,
+2.5182
+],
+[
+101.8357,
+2.5191
+],
+[
+101.8261,
+2.5222
+],
+[
+101.8147,
+2.5293
+],
+[
+101.81,
+2.5273
+],
+[
+101.7956,
+2.5252
+],
+[
+101.7945,
+2.5236
+],
+[
+101.7953,
+2.5214
+]
+]
+],
+[
+"タンピン〜マラッカ線",
+[
+[
+102.2307,
+2.4611
+],
+[
+102.2328,
+2.4599
+],
+[
+102.2512,
+2.4284
+],
+[
+102.252,
+2.4201
+],
+[
+102.2467,
+2.4037
+],
+[
+102.2345,
+2.3912
+],
+[
+102.2322,
+2.3849
+],
+[
+102.223,
+2.379
+],
+[
+102.2191,
+2.3729
+],
+[
+102.2187,
+2.3696
+],
+[
+102.2247,
+2.3587
+],
+[
+102.2517,
+2.3442
+],
+[
+102.2548,
+2.3411
+],
+[
+102.2587,
+2.3303
+],
+[
+102.2572,
+2.3203
+],
+[
+102.258,
+2.3133
+],
+[
+102.2639,
+2.3014
+],
+[
+102.2558,
+2.2805
+],
+[
+102.2508,
+2.2503
+],
+[
+102.2426,
+2.2374
+],
+[
+102.2405,
+2.2191
+],
+[
+102.2422,
+2.2123
+],
+[
+102.2479,
+2.2017
+]
+]
+],
+[
+"テロッアンソン線（タパーロード〜テルッインタン）",
+[
+[
+101.1887,
+4.1679
+],
+[
+101.1869,
+4.1583
+],
+[
+101.1575,
+4.1305
+],
+[
+101.125,
+4.0755
+],
+[
+101.1111,
+4.0585
+],
+[
+101.0835,
+4.0368
+],
+[
+101.0393,
+4.0214
+],
+[
+101.0333,
+4.0174
+],
+[
+101.0245,
+4.0198
+],
+[
+101.0191,
+4.0125
+],
+[
+101.0144,
+4.0104
+]
+]
+],
+[
+"イポー〜トロノー線",
+[
+[
+101.0639,
+4.5839
+],
+[
+101.0607,
+4.5762
+],
+[
+101.0454,
+4.5624
+],
+[
+101.0447,
+4.5525
+],
+[
+101.0414,
+4.5432
+],
+[
+101.0359,
+4.5387
+],
+[
+101.0306,
+4.527
+],
+[
+101.0305,
+4.5167
+],
+[
+101.0249,
+4.51
+],
+[
+101.0159,
+4.5068
+],
+[
+101.0119,
+4.5026
+],
+[
+101.0036,
+4.4811
+],
+[
+100.9974,
+4.4776
+],
+[
+100.9961,
+4.4664
+],
+[
+100.9966,
+4.4513
+],
+[
+100.9994,
+4.4398
+],
+[
+100.9979,
+4.4307
+],
+[
+100.9935,
+4.423
+],
+[
+100.9843,
+4.4216
+],
+[
+100.9829,
+4.4192
+]
+]
+],
+[
+"クラン〜クアラスランゴール線",
+[
+[
+101.3776,
+3.0942
+],
+[
+101.3691,
+3.097
+],
+[
+101.3665,
+3.1008
+],
+[
+101.3651,
+3.1153
+],
+[
+101.3662,
+3.1223
+],
+[
+101.3721,
+3.1311
+],
+[
+101.371,
+3.1361
+],
+[
+101.3432,
+3.1463
+],
+[
+101.3217,
+3.169
+],
+[
+101.3192,
+3.1835
+],
+[
+101.3206,
+3.2225
+],
+[
+101.3182,
+3.2444
+],
+[
+101.3022,
+3.2819
+],
+[
+101.2956,
+3.3044
+],
+[
+101.2659,
+3.3288
+]
+]
+],
+[
+"バハウ〜クアラピラー線",
+[
+[
+102.3729,
+2.8039
+],
+[
+102.2735,
+2.7765
+],
+[
+102.2671,
+2.7766
+],
+[
+102.2596,
+2.7636
+],
+[
+102.2536,
+2.7579
+]
+]
+],
+[
+"クルテ〜クアンタン港線",
+[
+[
+103.4374,
+4.5733
+],
+[
+103.4434,
+4.5427
+],
+[
+103.4434,
+4.5376
+],
+[
+103.4413,
+4.5322
+],
+[
+103.4244,
+4.506
+],
+[
+103.4218,
+4.4846
+],
+[
+103.414,
+4.474
+],
+[
+103.4093,
+4.4584
+],
+[
+103.4094,
+4.4521
+],
+[
+103.4144,
+4.4357
+],
+[
+103.4154,
+4.405
+],
+[
+103.3955,
+4.3529
+],
+[
+103.3942,
+4.3095
+],
+[
+103.3871,
+4.2585
+],
+[
+103.3823,
+4.2444
+],
+[
+103.3808,
+4.2324
+],
+[
+103.3805,
+4.2246
+],
+[
+103.3824,
+4.2096
+],
+[
+103.3813,
+4.1963
+],
+[
+103.3639,
+4.081
+],
+[
+103.3877,
+3.9948
+],
+[
+103.3905,
+3.9921
+],
+[
+103.4009,
+3.9893
+],
+[
+103.4077,
+3.9849
+],
+[
+103.4092,
+3.9832
+],
+[
+103.4118,
+3.9742
+]
+]
+]
+]
+}
+]
+}

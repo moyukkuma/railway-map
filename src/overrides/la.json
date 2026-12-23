@@ -1,0 +1,264 @@
+{
+"script": "en",
+"native": "ラオス語の表記",
+"clipShrink": 0,
+"lines": {
+"中国ラオス鉄道（ビエンチャン〜ボーテン）": {
+"name": "中国ラオス鉄道（ビエンチャン〜ボーテン）",
+"color": "#c0232c",
+"text": "首都ビエンチャンから、バンビエン、世界遺産の古都ルアンパバーンを通って、中国との国境のボーテンへ向かう、長さ約420kmの電化された線です。中国の技術で造られ、2021年12月3日に開業しました。2023年4月からは、中国の昆明まで直通の旅客列車も走っています。山が多く、線の半分近くがトンネルです。",
+"src": [
+[
+"Boten–Vientiane railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Boten%E2%80%93Vientiane_railway"
+],
+[
+"Southeast Asia Railways Report（2026年）",
+"https://futuresoutheastasia.com/southeast-asia-railways-report-2026/"
+]
+]
+},
+"タイ・ラオス線（ノーンカーイ〜ビエンチャン）": {
+"name": "タイ・ラオス線（ノーンカーイ〜ビエンチャン）",
+"color": "#8a5a1a",
+"text": "メコン川の友好橋をこえて、タイのノーンカーイとラオスを結ぶ、線路の幅1mの線です。タナレーン駅までが2009年に、ビエンチャンの街に近いカムサワート駅までが2023〜24年に開業しました。いまはバンコクからの夜行列車も着きます。",
+"src": [
+[
+"Khamsavath railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Khamsavath_railway_station"
+],
+[
+"Thanaleng railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Thanaleng_railway_station"
+]
+]
+},
+"タイ中国高速鉄道（ノーンカーイ〜ビエンチャン・計画）": {
+"name": "タイ中国高速鉄道（ノーンカーイ〜ビエンチャン・計画）",
+"color": "#c02a5a",
+"text": "タイの高速鉄道を、メコン川の新しい橋をこえてビエンチャンの中国ラオス鉄道へつなぐ計画です。"
+},
+"タンアップ〜ターケーク鉄道の造りかけの跡": {
+"name": "タンアップ〜ターケーク鉄道の造りかけの跡",
+"color": "#6a6a4a",
+"text": "フランスが1920〜30年代に、ベトナムのタンアップから山をこえてメコン川のターケークへ造ろうとした鉄道の跡とみられます。お金が足りずに工事が止まり、列車は走りませんでした。"
+},
+"สายหนองคาย–เวียงจันทน์": {
+"name": "タイ・ラオス線（ノーンカーイ〜ビエンチャン）",
+"color": "#8a5a1a",
+"text": "メコン川の友好橋をこえて、タイのノーンカーイとラオスを結ぶ、線路の幅1mの線です。タナレーン駅までが2009年に、ビエンチャンの街に近いカムサワート駅までが2023〜24年に開業しました。いまはバンコクからの夜行列車も着きます。",
+"src": [
+[
+"Khamsavath railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Khamsavath_railway_station"
+],
+[
+"Thanaleng railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Thanaleng_railway_station"
+]
+]
+},
+"ທາງລົດໄຟ ລາວ-ຈີນ": {
+"name": "中国ラオス鉄道（ビエンチャン〜ボーテン）",
+"color": "#c0232c",
+"text": "首都ビエンチャンから、バンビエン、世界遺産の古都ルアンパバーンを通って、中国との国境のボーテンへ向かう、長さ約420kmの電化された線です。中国の技術で造られ、2021年12月3日に開業しました。2023年4月からは、中国の昆明まで直通の旅客列車も走っています。山が多く、線の半分近くがトンネルです。",
+"src": [
+[
+"Boten–Vientiane railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Boten%E2%80%93Vientiane_railway"
+],
+[
+"Southeast Asia Railways Report（2026年）",
+"https://futuresoutheastasia.com/southeast-asia-railways-report-2026/"
+]
+]
+},
+"Nong Khai – Vientiane High-speed Railway": {
+"name": "タイ中国高速鉄道（ノーンカーイ〜ビエンチャン・計画）",
+"color": "#c02a5a",
+"text": "タイの高速鉄道を、メコン川の新しい橋をこえてビエンチャンの中国ラオス鉄道へつなぐ計画です。"
+}
+},
+"stations": {
+"ທ່ານາແລ້ງ": {
+"name": "タナレーン"
+},
+"ຄໍາສະຫວາດ": {
+"name": "カムサワート"
+},
+"ວຽງຈັນ": {
+"name": "ビエンチャン"
+},
+"ວຽງຈັນເໜືອ": {
+"name": "ビエンチャン北"
+},
+"ໂພນສູງ": {
+"name": "ポンスーン"
+},
+"ໂພນໂຮງ": {
+"name": "ポンホーン"
+},
+"ວັງຄີ": {
+"name": "ワンキー"
+},
+"ວັງວຽງ": {
+"name": "バンビエン"
+},
+"ພາຕັ້ງ": {
+"name": "パータン"
+},
+"ກາສີ": {
+"name": "カーシー"
+},
+"ພູຄູນ": {
+"name": "プークーン"
+},
+"ຊຽງເງີນ": {
+"name": "シエングン"
+},
+"ຫຼວງພະບາງ": {
+"name": "ルアンパバーン"
+},
+"ຫ້ວຍຫານ": {
+"name": "フアイハーン"
+},
+"ເມືອງງາ": {
+"name": "ムアンガー"
+},
+"ນາຄອກ": {
+"name": "ナーコーク"
+},
+"ເມືອງໄຊ": {
+"name": "ムアンサイ"
+},
+"ນາທອງ": {
+"name": "ナートーン"
+},
+"ນາໝໍ້": {
+"name": "ナーモー"
+},
+"ນາເຕີຍ": {
+"name": "ナートゥーイ"
+},
+"ບໍ່ເຕັນ 磨丁": {
+"name": "ボーテン"
+}
+},
+"drop": [],
+"addRaw": [
+{
+"name": "コーン島の鉄道（デット島〜コーン島）",
+"operator": "フランス領インドシナの鉄道",
+"color": "#7a4a2a",
+"status": "abolished",
+"text": "ラオスで最初の鉄道です。メコン川の大きな滝で船が通れないため、フランスが1890年代に、滝の横の島に船と荷物を運ぶ線路を造りました。のちに2つの島を結ぶ橋ができて約7kmになり、1940年代に使われなくなりました。橋と機関車が残っています。線と駅の位置はおおよそです。",
+"src": [
+[
+"Don Det–Don Khon railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Don_Det%E2%80%93Don_Khon_railway"
+],
+[
+"Boten–Vientiane railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Boten%E2%80%93Vientiane_railway"
+]
+],
+"stations": [
+[
+"デット島の船着き場",
+[
+105.916,
+13.983
+]
+],
+[
+"デット島〜コーン島の橋",
+[
+105.919,
+13.961
+]
+],
+[
+"コーン島の南の船着き場",
+[
+105.93,
+13.92
+]
+]
+]
+},
+{
+"name": "ビエンチャン〜ブンアン鉄道（計画）",
+"operator": "",
+"color": "#2a7a8a",
+"status": "planned",
+"text": "海のないラオスから、ベトナムの海の港ブンアンへ出るための、長さ約550kmの線の計画です。ラオスの側は約450kmです。2026年3月に、国境に近いターケーク〜ムーザー峠の147kmを造る契約が結ばれました。線と駅の位置はおおよそです。",
+"src": [
+[
+"Vientiane–Vũng Áng railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Vientiane%E2%80%93V%C5%A9ng_%C3%81ng_railway"
+],
+[
+"Southeast Asia Railways Report（2026年）",
+"https://futuresoutheastasia.com/southeast-asia-railways-report-2026/"
+]
+],
+"stations": [
+[
+"ビエンチャン",
+[
+102.72,
+17.98
+]
+],
+[
+"パークサン",
+[
+103.66,
+18.4
+]
+],
+[
+"ターケーク",
+[
+104.83,
+17.41
+]
+],
+[
+"マハーサイ",
+[
+105.2,
+17.42
+]
+],
+[
+"ムーザー峠（国境）",
+[
+105.77,
+17.67
+]
+],
+[
+"ブンアン（ベトナム）",
+[
+106.4,
+18.08
+]
+]
+]
+}
+],
+"addStations": {},
+"split": [
+{
+"match": "名前の登録がない廃線（ラオス）",
+"box": [
+104.7,
+17.3,
+105.8,
+17.8
+],
+"name": "タンアップ〜ターケーク鉄道の造りかけの跡"
+}
+]
+}

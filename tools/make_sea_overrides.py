@@ -264,7 +264,9 @@ def make(r):
         for b in l['branches']:
             for s in b['stations']:
                 k=s.get('native') or s['name'];k0=re.sub(r'^(North|South)bound - LRT-1 ','',k).replace('(10th) ','');q=re.sub(r'^(Ga|Trạm dừng tránh tàu|Trạm|Station)\s+','',re.sub(r'\s*\(.*\)$|\s+(MRT|LRT|PNR|railway|[Ss]tation|[Ss]topover).*$','',k0));q=re.sub(r'^(Ga|ga)\s+','',q);q=k if r in('kh','th') else q;j=K(q) if r in('kh','th') or not re.search('[ぁ-んァ-ン一-龥]',q) else q;n0+=1;n1+=bool(j);S[k]=dict(name=j or q)
-    json.dump(dict(script='en',native=NT,clipShrink=0,lines=L,stations=S,drop=[],dropStations=sorted(k for k in S if re.match(r'S\d',k)),addRaw=RAW),open(R+f'overrides/{r}.json','w'),ensure_ascii=False,indent=0)
+    XN={'Ecopark':'エコパーク','Global Gate':'グローバルゲート','Ocean Park Đông':'オーシャンパーク東','Times City':'タイムズシティ','Vinhomes Ocean Park':'ビンホームズ・オーシャンパーク'}
+    for k,v in S.items(): v['name']=XN.get(v['name'],v['name'])
+    json.dump(dict(script='en',native=NT,clipShrink=0,lines=L,stations=S,drop=[],dropStations=sorted(k for k in S if re.match(r'S\d',k) or re.fullmatch(r'(Ga )?S\d+|/',S[k]['name'].strip()) or not re.search(r'\w',k)),addRaw=RAW),open(R+f'overrides/{r}.json','w'),ensure_ascii=False,indent=0)
     print(r,'駅',f'{n1}/{n0}','表にない線',miss)
     print(' / '.join(f"{k}={v['name']}" for k,v in list(S.items())[::max(1,len(S)//70)]))
 if __name__=='__main__':

@@ -1938,11 +1938,41 @@
 "Suối Kiết": {
 "name": "スオイキエット"
 },
+"Gia Huynh": {
+"name": "ザーフイン"
+},
+"Trản Táo": {
+"name": "チャンタオ"
+},
+"Gia Ray": {
+"name": "ザーライ"
+},
+"Bảo Chánh": {
+"name": "バオチャイン"
+},
+"Long Khánh": {
+"name": "ロンカイン"
+},
+"Dầu Giây": {
+"name": "ザウザイ"
+},
+"Trung Hoà": {
+"name": "チュンホア"
+},
+"Trảng Bom": {
+"name": "チャンボム"
+},
+"Hố Nai": {
+"name": "ホナイ"
+},
 "Biên Hòa": {
 "name": "ビエンホア"
 },
 "Bình Triệu": {
 "name": "ビンチエウ"
+},
+"Dĩ An": {
+"name": "ジアン"
 },
 "Gò Vấp": {
 "name": "ゴヴァップ"
@@ -2124,6 +2154,9 @@
 "Ga S10": {
 "name": "S10"
 },
+"Bến Thành": {
+"name": "ベンタイン"
+},
 "Tân Xuân": {
 "name": "タンスアン"
 },
@@ -2176,19 +2209,19 @@
 "name": "ズオンサ"
 },
 "Ecopark": {
-"name": "Ecopark"
+"name": "エコパーク"
 },
 "Giáp Hải": {
 "name": "ザップハイ"
 },
 "Ocean Park Đông": {
-"name": "Ocean Park Đông"
+"name": "オーシャンパーク東"
 },
 "Thuận Tốn": {
 "name": "トゥアントン"
 },
 "Vinhomes Ocean Park": {
-"name": "Vinhomes Ocean Park"
+"name": "ビンホームズ・オーシャンパーク"
 },
 "Xuân Đỗ": {
 "name": "スアンド"
@@ -2206,7 +2239,7 @@
 "name": "ザートゥイ"
 },
 "Global Gate": {
-"name": "Global Gate"
+"name": "グローバルゲート"
 },
 "Lâm Hạ": {
 "name": "ラムハ"
@@ -2224,7 +2257,7 @@
 "name": "ヴィントゥイ"
 },
 "Times City": {
-"name": "Times City"
+"name": "タイムズシティ"
 },
 "Vĩnh Hoàng": {
 "name": "ヴィンホアン"
@@ -2438,13 +2471,14 @@
 },
 "Nhà Hát Thành Phố": {
 "name": "ニャハットタインフォー"
-},
-"Bến Thành": {
-"name": "ベンタイン"
 }
 },
 "drop": [],
 "dropStations": [
+"Ga S10",
+"Ga S16",
+"Ga S17",
+"Ga S19",
 "S2.01",
 "S2.07",
 "S2.32",

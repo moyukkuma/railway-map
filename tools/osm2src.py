@@ -10,7 +10,7 @@ from shapely.prepared import prep
 from shapely.ops import linemerge
 ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument('pbf');ap.add_argument('--id',required=True,help='地域id（英小文字。例: kr）');ap.add_argument('--name',required=True,help='画面に出す名前（例: 韓国）')
-ap.add_argument('--lang',default='ja',help='優先する言語（既定: ja。無ければ現地名）');ap.add_argument('--area',help='この wikidata 番号か名前の行政区域の中だけを取り込む（例: Q15174）');ap.add_argument('--routes',action='store_true',help='地下鉄・ライトレール・路面電車を運転系統（route リレーション）ごとの路線にし、停車順を使う');ap.add_argument('--spurs',action='store_true',help='引込線・専用線（service=spur）も貨物線として取り込む');ap.add_argument('--trunk-only',action='store_true',help='幹線と高速鉄道だけにする')
+ap.add_argument('--area-stations',action='store_true',help='点でなく建物や敷地の形で登録されている駅も取り込む');ap.add_argument('--lang',default='ja',help='優先する言語（既定: ja。無ければ現地名）');ap.add_argument('--area',help='この wikidata 番号か名前の行政区域の中だけを取り込む（例: Q15174）');ap.add_argument('--routes',action='store_true',help='地下鉄・ライトレール・路面電車を運転系統（route リレーション）ごとの路線にし、停車順を使う');ap.add_argument('--spurs',action='store_true',help='引込線・専用線（service=spur）も貨物線として取り込む');ap.add_argument('--trunk-only',action='store_true',help='幹線と高速鉄道だけにする')
 A=ap.parse_args()
 if not re.fullmatch('[a-z][a-z0-9-]*',A.id): sys.exit('--id は英小文字・数字・ハイフンで指定してください')
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -75,11 +75,16 @@ for o in osmium.FileProcessor(A.pbf,osmium.osm.NODE|osmium.osm.WAY).with_locatio
     if o.is_node() and o.id in NEED: NP[o.id]=(o.location.lon,o.location.lat,dict(o.tags))
     if not o.tags: continue
     t=dict(o.tags)
-    if o.is_node():
+    if o.is_node() or A.area_stations and (t.get('railway') in('station','halt') or any(t.get(x+':railway')=='station' or t.get('railway')==x and t.get(x)=='station' for x in('construction','proposed'))):
+        if o.is_node(): X,Y=o.location.lon,o.location.lat
+        else:
+            q=[(n.lon,n.lat) for n in o.nodes if n.location.valid()]
+            if not q: continue
+            X,Y=(min(a for a,_ in q)+max(a for a,_ in q))/2,(min(b for _,b in q)+max(b for _,b in q))/2
         r=t.get('railway');dead=next((t.get(k+':railway') for k in('disused','abandoned','razed','demolished','historic') if t.get(k+':railway') in('station','halt','tram_stop')),None)
         fut=None if r in('station','halt','tram_stop') or dead else next((z for k,z in(('construction','construction'),('proposed','planned'),('planned','planned')) if t.get(k+':railway') in('station','halt','tram_stop') or r==k and t.get(k) in('station','halt','tram_stop')),None)   # 建設中・計画の駅
-        if (r in('station','halt','tram_stop') or dead or fut) and nm(t) and t.get('station')!='miniature' and inside(o.location.lon,o.location.lat):
-            ST.append((o.location.lon,o.location.lat,nm(t),fut or ('abolished' if dead and r not in('station','halt','tram_stop') else 'active'),3 if (r or dead)=='tram_stop' else 2,t.get('train')=='yes' or bool(t.get('uic_ref')),alt(t)))
+        if (r in('station','halt','tram_stop') or dead or fut) and nm(t) and t.get('station')!='miniature' and inside(X,Y):
+            ST.append((X,Y,nm(t),fut or ('abolished' if dead and r not in('station','halt','tram_stop') else 'active'),3 if (r or dead)=='tram_stop' else 2,t.get('train')=='yes' or bool(t.get('uic_ref')),dict(alt(t),**({} if o.is_node() else dict(_w=1)))))
         continue
     k=status(t)
     if not k or t.get('service') in('yard','siding','crossover') or t.get('service')=='spur' and not(A.spurs and k[0] in('rail','narrow_gauge')) or t.get('usage')=='tourism' and t.get('railway')=='miniature': continue
@@ -110,14 +115,18 @@ for k,e in G.items():
 def dist(p,a,b):
     f=math.cos(math.radians(p[1]));ax,ay,bx,by=(a[0]-p[0])*f,a[1]-p[1],(b[0]-p[0])*f,b[1]-p[1];dx,dy=bx-ax,by-ay;q=dx*dx+dy*dy
     u=0 if not q else max(0,min(1,-(ax*dx+ay*dy)/q));return math.hypot(ax+u*dx,ay+u*dy)*111320
+key=lambda q:re.sub(r'^[A-Z]{2}\d+ ','',q[6].get('en') or q[2]).lower()
+if A.area_stations:   # 点と形の両方で登録されている駅は、点のほうを使う
+    P_=[q for q in ST if '_w' not in q[6]];ST=P_+[q for q in ST if '_w' in q[6] and not any(abs(q[0]-z[0])<.005 and abs(q[1]-z[1])<.005 and key(q)==key(z) and q[3]==z[3] for z in P_)]
 SL=collections.defaultdict(dict)
 for x,y,n,s,r,big,al in ST:
+    lim=300 if al.pop('_w',0) else 150
     near={}
     for i in(-1,0,1):
         for j in(-1,0,1):
             for a,b,k in grid.get((int(x//C)+i,int(y//C)+j),()):
                 d=dist((x,y),a,b)
-                if d<150 and d<near.get(k,999): near[k]=d
+                if d<lim and d<near.get(k,999): near[k]=d
     if s in('construction','planned'): near={k:d for k,d in near.items() if k[2]=='p'}
     m=min(near.values(),default=0)
     for k,d in near.items():

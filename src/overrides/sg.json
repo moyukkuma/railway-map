@@ -1,0 +1,1440 @@
+{
+"script": "en",
+"native": "英語の表記",
+"clipShrink": 0,
+"lines": {
+"MRT東西線": {
+"name": "MRT東西線",
+"color": "#009645",
+"text": "西のトゥアスリンクから、都心を通って東のパシルリスへ走る線です。タナメラからチャンギ空港への支線があります。1987年12月に最初の区間が開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"MRT南北線": {
+"name": "MRT南北線",
+"color": "#d42e12",
+"text": "シンガポールで最初に開業したMRTです。1987年11月7日にトアパヨ〜ヨーチューカンが走り始めました。いまは、ジュロンイーストから北をまわって南のマリーナサウスピアへ走ります。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"MRT北東線": {
+"name": "MRT北東線",
+"color": "#9900aa",
+"text": "ハーバーフロントから、チャイナタウンを通って北東のプンゴルへ走る線です。2003年6月に開業しました。世界でも早い時期の、運転士のいない本格的な地下鉄です。2024年12月にプンゴルコーストまで延びました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"MRT環状線": {
+"name": "MRT環状線",
+"color": "#fa9e0d",
+"text": "街のまわりを走る線です。2009年5月に最初の区間が開業しました。2026年7月12日に、最後に残っていたケッペル、カントンメント、プリンスエドワードロードの3駅ができて、輪がつながりました。",
+"src": [
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+]
+]
+},
+"MRTダウンタウン線": {
+"name": "MRTダウンタウン線",
+"color": "#005ec4",
+"text": "北西のブキパンジャンから、都心を通って東のエキスポへ走る線です。2013年12月に最初の区間が開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+],
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+]
+],
+"future": "2026年12月26日に、エキスポからシーリン、スンゲイベドックまで延びる予定です。"
+},
+"MRTトムソン・イーストコースト線": {
+"name": "MRTトムソン・イーストコースト線",
+"color": "#9d5b25",
+"text": "北のウッドランズノースから、オーチャード、マリーナベイを通って、東の海ぞいのベイショアへ走る線です。2020年1月に最初の区間が開業しました。",
+"src": [
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+],
+[
+"Thomson–East Coast Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Thomson%E2%80%93East_Coast_Line"
+]
+],
+"future": "2026年12月26日に、ベイショアからスンゲイベドックまで延びる予定です。"
+},
+"MRTジュロン・リージョン線（建設中）": {
+"name": "MRTジュロン・リージョン線（建設中）",
+"color": "#0099aa",
+"text": "西の住宅地や工業地帯、南洋理工大学を結ぶ、高架の線です。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Jurong Region Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Jurong_Region_Line"
+]
+],
+"future": "最初の区間は2028年の半ばに開業する予定です。"
+},
+"MRTクロスアイランド線（建設中）": {
+"name": "MRTクロスアイランド線（建設中）",
+"color": "#97c616",
+"text": "島を東西に横切る、長さ50kmをこえる線です。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+],
+"future": "最初の区間は2030年に開業する予定です。"
+},
+"LRTブキパンジャン線": {
+"name": "LRTブキパンジャン線",
+"color": "#718573",
+"text": "団地の中を走る、シンガポールで最初のLRTです。1999年11月に開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"LRTセンカン線": {
+"name": "LRTセンカン線",
+"color": "#718573",
+"text": "センカンの団地をまわる、運転士のいない小さな電車です。2003年1月に開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"LRTプンゴル線": {
+"name": "LRTプンゴル線",
+"color": "#718573",
+"text": "プンゴルの団地をまわる、運転士のいない小さな電車です。2005年1月に開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"チャンギ空港スカイトレイン": {
+"name": "チャンギ空港スカイトレイン",
+"color": "#6a8aa0",
+"text": "チャンギ空港のターミナルの間を走る、無料の自動運転の電車です。"
+},
+"セントーサ・エクスプレス": {
+"name": "セントーサ・エクスプレス",
+"color": "#c05a9a",
+"text": "ビボシティから、遊園地やビーチのあるセントーサ島へ渡るモノレールです。2007年1月に開業しました。日本の日立製です。"
+},
+"セントーサ島の昔のモノレール": {
+"name": "セントーサ島の昔のモノレール",
+"color": "#a07a9a",
+"text": "セントーサ島を1周していたモノレールの跡です。1982年に開業し、2005年に廃止されました。"
+},
+"RTSリンク（ジョホールバル〜シンガポール・建設中）": {
+"name": "RTSリンク（ジョホールバル〜シンガポール・建設中）",
+"color": "#0a8a6a",
+"text": "シンガポールのウッドランズノースと、マレーシアのジョホールバルを約5分で結ぶ、国境をこえる電車です。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Woodlands North MRT station - Wikipedia",
+"https://en.wikipedia.org/wiki/Woodlands_North_MRT_station"
+]
+],
+"future": "2027年2月に開業する予定です。"
+},
+"KTMジュロン線（廃線）": {
+"name": "KTMジュロン線（廃線）",
+"color": "#7a6a3a",
+"text": "ブキティマから、新しくできたジュロン工業団地と港へ向かった、長さ約19kmの貨物線です。1966年3月4日に開業し、1990年代の半ばに廃止されました。クレメンティの森の中などに、線路や橋が残っています。",
+"src": [
+[
+"Jurong railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Jurong_railway_line"
+],
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+]
+},
+"KTMマレー鉄道の廃線（タンジョンパガー〜ウッドランズ）": {
+"name": "KTMマレー鉄道の廃線（タンジョンパガー〜ウッドランズ）",
+"color": "#8a3a2a",
+"text": "マレー鉄道が、国境のウッドランズから島を南北に通って、都心のタンジョンパガー駅へ走っていた線です。1903年に開業し、1932年にいまの形になりました。長い話し合いのすえ、2011年6月30日を最後にウッドランズから南が廃止されました。跡の約24kmは、緑の散歩道「レールコリドー」になっています。",
+"src": [
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+]
+},
+"KTMシャトル・トゥブラウ（ウッドランズ〜ジョホールバル）": {
+"name": "KTMシャトル・トゥブラウ（ウッドランズ〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "ウッドランズの検問所から、国境の堤（コーズウェイ）を渡ってジョホールバルへ行く、約5分の列車です。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+],
+"future": "RTSリンクが開業したあと、なくなる予定です。"
+},
+"KTM": {
+"name": "KTMシャトル・トゥブラウ（ウッドランズ〜ジョホールバル）",
+"color": "#1a3f8a",
+"text": "ウッドランズの検問所から、国境の堤（コーズウェイ）を渡ってジョホールバルへ行く、約5分の列車です。",
+"src": [
+[
+"Keretapi Tanah Melayu - Wikipedia",
+"https://en.wikipedia.org/wiki/Keretapi_Tanah_Melayu"
+]
+],
+"future": "RTSリンクが開業したあと、なくなる予定です。"
+},
+"Bukit Panjang LRT": {
+"name": "LRTブキパンジャン線",
+"color": "#718573",
+"text": "団地の中を走る、シンガポールで最初のLRTです。1999年11月に開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"CCL Turnback Tunnel": {
+"name": "MRT環状線",
+"color": "#fa9e0d",
+"text": "街のまわりを走る線です。2009年5月に最初の区間が開業しました。2026年7月12日に、最後に残っていたケッペル、カントンメント、プリンスエドワードロードの3駅ができて、輪がつながりました。",
+"src": [
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+]
+]
+},
+"Changi East Depot": {
+"name": "MRT東西線",
+"color": "#009645",
+"text": "西のトゥアスリンクから、都心を通って東のパシルリスへ走る線です。タナメラからチャンギ空港への支線があります。1987年12月に最初の区間が開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"Cross Island Line (CRL)": {
+"name": "MRTクロスアイランド線（建設中）",
+"color": "#97c616",
+"text": "島を東西に横切る、長さ50kmをこえる線です。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+],
+"future": "最初の区間は2030年に開業する予定です。"
+},
+"Downtown Line": {
+"name": "MRTダウンタウン線",
+"color": "#005ec4",
+"text": "北西のブキパンジャンから、都心を通って東のエキスポへ走る線です。2013年12月に最初の区間が開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+],
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+]
+],
+"future": "2026年12月26日に、エキスポからシーリン、スンゲイベドックまで延びる予定です。"
+},
+"Downtown Line (DT)": {
+"name": "MRTダウンタウン線",
+"color": "#005ec4",
+"text": "北西のブキパンジャンから、都心を通って東のエキスポへ走る線です。2013年12月に最初の区間が開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+],
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+]
+],
+"future": "2026年12月26日に、エキスポからシーリン、スンゲイベドックまで延びる予定です。"
+},
+"East West Line": {
+"name": "MRT東西線",
+"color": "#009645",
+"text": "西のトゥアスリンクから、都心を通って東のパシルリスへ走る線です。タナメラからチャンギ空港への支線があります。1987年12月に最初の区間が開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"Former KTM Central Jurong Spur": {
+"name": "KTMジュロン線（廃線）",
+"color": "#7a6a3a",
+"text": "ブキティマから、新しくできたジュロン工業団地と港へ向かった、長さ約19kmの貨物線です。1966年3月4日に開業し、1990年代の半ばに廃止されました。クレメンティの森の中などに、線路や橋が残っています。",
+"src": [
+[
+"Jurong railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Jurong_railway_line"
+],
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+]
+},
+"Former KTM Eastern Jurong Spur": {
+"name": "KTMジュロン線（廃線）",
+"color": "#7a6a3a",
+"text": "ブキティマから、新しくできたジュロン工業団地と港へ向かった、長さ約19kmの貨物線です。1966年3月4日に開業し、1990年代の半ばに廃止されました。クレメンティの森の中などに、線路や橋が残っています。",
+"src": [
+[
+"Jurong railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Jurong_railway_line"
+],
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+]
+},
+"Former KTM Jurong Spur": {
+"name": "KTMジュロン線（廃線）",
+"color": "#7a6a3a",
+"text": "ブキティマから、新しくできたジュロン工業団地と港へ向かった、長さ約19kmの貨物線です。1966年3月4日に開業し、1990年代の半ばに廃止されました。クレメンティの森の中などに、線路や橋が残っています。",
+"src": [
+[
+"Jurong railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Jurong_railway_line"
+],
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+]
+},
+"Former KTM Western Jurong Spur": {
+"name": "KTMジュロン線（廃線）",
+"color": "#7a6a3a",
+"text": "ブキティマから、新しくできたジュロン工業団地と港へ向かった、長さ約19kmの貨物線です。1966年3月4日に開業し、1990年代の半ばに廃止されました。クレメンティの森の中などに、線路や橋が残っています。",
+"src": [
+[
+"Jurong railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Jurong_railway_line"
+],
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+]
+},
+"Johor Bahru–Singapore Rapid Transit System / Sistem Transit Aliran Johor Bahru–Singapura": {
+"name": "RTSリンク（ジョホールバル〜シンガポール・建設中）",
+"color": "#0a8a6a",
+"text": "シンガポールのウッドランズノースと、マレーシアのジョホールバルを約5分で結ぶ、国境をこえる電車です。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Woodlands North MRT station - Wikipedia",
+"https://en.wikipedia.org/wiki/Woodlands_North_MRT_station"
+]
+],
+"future": "2027年2月に開業する予定です。"
+},
+"Jurong Region Line (JRL)": {
+"name": "MRTジュロン・リージョン線（建設中）",
+"color": "#0099aa",
+"text": "西の住宅地や工業地帯、南洋理工大学を結ぶ、高架の線です。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Jurong Region Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Jurong_Region_Line"
+]
+],
+"future": "最初の区間は2028年の半ばに開業する予定です。"
+},
+"LRT Bukit Panjang Line A": {
+"name": "LRTブキパンジャン線",
+"color": "#718573",
+"text": "団地の中を走る、シンガポールで最初のLRTです。1999年11月に開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"LRT Bukit Panjang Line B": {
+"name": "LRTブキパンジャン線",
+"color": "#718573",
+"text": "団地の中を走る、シンガポールで最初のLRTです。1999年11月に開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"LRT Punggol Line (East Loop ↻)": {
+"name": "LRTプンゴル線",
+"color": "#718573",
+"text": "プンゴルの団地をまわる、運転士のいない小さな電車です。2005年1月に開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"LRT Sengkang Line (West Loop ↻)": {
+"name": "LRTセンカン線",
+"color": "#718573",
+"text": "センカンの団地をまわる、運転士のいない小さな電車です。2003年1月に開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"MRT Circle Line (Anticlockwise Loop ↺)": {
+"name": "MRT環状線",
+"color": "#fa9e0d",
+"text": "街のまわりを走る線です。2009年5月に最初の区間が開業しました。2026年7月12日に、最後に残っていたケッペル、カントンメント、プリンスエドワードロードの3駅ができて、輪がつながりました。",
+"src": [
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+]
+]
+},
+"MRT Downtown Line (Bukit Panjang → Expo)": {
+"name": "MRTダウンタウン線",
+"color": "#005ec4",
+"text": "北西のブキパンジャンから、都心を通って東のエキスポへ走る線です。2013年12月に最初の区間が開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+],
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+]
+],
+"future": "2026年12月26日に、エキスポからシーリン、スンゲイベドックまで延びる予定です。"
+},
+"MRT Downtown Line": {
+"name": "MRTダウンタウン線",
+"color": "#005ec4",
+"text": "北西のブキパンジャンから、都心を通って東のエキスポへ走る線です。2013年12月に最初の区間が開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+],
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+]
+],
+"future": "2026年12月26日に、エキスポからシーリン、スンゲイベドックまで延びる予定です。"
+},
+"MRT East-West Line (Tuas Link → Pasir Ris)": {
+"name": "MRT東西線",
+"color": "#009645",
+"text": "西のトゥアスリンクから、都心を通って東のパシルリスへ走る線です。タナメラからチャンギ空港への支線があります。1987年12月に最初の区間が開業しました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"MRT North East Line (Harbourfront → Punggol Coast)": {
+"name": "MRT北東線",
+"color": "#9900aa",
+"text": "ハーバーフロントから、チャイナタウンを通って北東のプンゴルへ走る線です。2003年6月に開業しました。世界でも早い時期の、運転士のいない本格的な地下鉄です。2024年12月にプンゴルコーストまで延びました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"MRT North-South Line (Marina South Pier → Jurong East)": {
+"name": "MRT南北線",
+"color": "#d42e12",
+"text": "シンガポールで最初に開業したMRTです。1987年11月7日にトアパヨ〜ヨーチューカンが走り始めました。いまは、ジュロンイーストから北をまわって南のマリーナサウスピアへ走ります。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"MRT Thomson–East Coast Line (Woodlands North → Bayshore)": {
+"name": "MRTトムソン・イーストコースト線",
+"color": "#9d5b25",
+"text": "北のウッドランズノースから、オーチャード、マリーナベイを通って、東の海ぞいのベイショアへ走る線です。2020年1月に最初の区間が開業しました。",
+"src": [
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+],
+[
+"Thomson–East Coast Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Thomson%E2%80%93East_Coast_Line"
+]
+],
+"future": "2026年12月26日に、ベイショアからスンゲイベドックまで延びる予定です。"
+},
+"Maju Camp Tunnel": {
+"name": "KTMジュロン線（廃線）",
+"color": "#7a6a3a",
+"text": "ブキティマから、新しくできたジュロン工業団地と港へ向かった、長さ約19kmの貨物線です。1966年3月4日に開業し、1990年代の半ばに廃止されました。クレメンティの森の中などに、線路や橋が残っています。",
+"src": [
+[
+"Jurong railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Jurong_railway_line"
+],
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+]
+},
+"North East Line": {
+"name": "MRT北東線",
+"color": "#9900aa",
+"text": "ハーバーフロントから、チャイナタウンを通って北東のプンゴルへ走る線です。2003年6月に開業しました。世界でも早い時期の、運転士のいない本格的な地下鉄です。2024年12月にプンゴルコーストまで延びました。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"North South Line (NS)": {
+"name": "MRT南北線",
+"color": "#d42e12",
+"text": "シンガポールで最初に開業したMRTです。1987年11月7日にトアパヨ〜ヨーチューカンが走り始めました。いまは、ジュロンイーストから北をまわって南のマリーナサウスピアへ走ります。",
+"src": [
+[
+"Mass Rapid Transit (Singapore) - Wikipedia",
+"https://en.wikipedia.org/wiki/Mass_Rapid_Transit_(Singapore)"
+]
+]
+},
+"Old Sentosa Monorail": {
+"name": "セントーサ島の昔のモノレール",
+"color": "#a07a9a",
+"text": "セントーサ島を1周していたモノレールの跡です。1982年に開業し、2005年に廃止されました。"
+},
+"Overgrown Rail Corridor": {
+"name": "KTMマレー鉄道の廃線（タンジョンパガー〜ウッドランズ）",
+"color": "#8a3a2a",
+"text": "マレー鉄道が、国境のウッドランズから島を南北に通って、都心のタンジョンパガー駅へ走っていた線です。1903年に開業し、1932年にいまの形になりました。長い話し合いのすえ、2011年6月30日を最後にウッドランズから南が廃止されました。跡の約24kmは、緑の散歩道「レールコリドー」になっています。",
+"src": [
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+]
+},
+"Rail Corridor": {
+"name": "KTMマレー鉄道の廃線（タンジョンパガー〜ウッドランズ）",
+"color": "#8a3a2a",
+"text": "マレー鉄道が、国境のウッドランズから島を南北に通って、都心のタンジョンパガー駅へ走っていた線です。1903年に開業し、1932年にいまの形になりました。長い話し合いのすえ、2011年6月30日を最後にウッドランズから南が廃止されました。跡の約24kmは、緑の散歩道「レールコリドー」になっています。",
+"src": [
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+]
+},
+"Sentosa Express": {
+"name": "セントーサ・エクスプレス",
+"color": "#c05a9a",
+"text": "ビボシティから、遊園地やビーチのあるセントーサ島へ渡るモノレールです。2007年1月に開業しました。日本の日立製です。"
+},
+"Skytrain: B <-> C (Landside)": {
+"name": "チャンギ空港スカイトレイン",
+"color": "#6a8aa0",
+"text": "チャンギ空港のターミナルの間を走る、無料の自動運転の電車です。"
+},
+"Thomson-East Coast Line Extension": {
+"name": "MRTトムソン・イーストコースト線",
+"color": "#9d5b25",
+"text": "北のウッドランズノースから、オーチャード、マリーナベイを通って、東の海ぞいのベイショアへ走る線です。2020年1月に最初の区間が開業しました。",
+"src": [
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+],
+[
+"Thomson–East Coast Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Thomson%E2%80%93East_Coast_Line"
+]
+],
+"future": "2026年12月26日に、ベイショアからスンゲイベドックまで延びる予定です。"
+},
+"Thomson–East Coast Line": {
+"name": "MRTトムソン・イーストコースト線",
+"color": "#9d5b25",
+"text": "北のウッドランズノースから、オーチャード、マリーナベイを通って、東の海ぞいのベイショアへ走る線です。2020年1月に最初の区間が開業しました。",
+"src": [
+[
+"Land Transport Guru（2026年のまとめ）",
+"https://landtransportguru.net/2026-year-in-review/"
+],
+[
+"Thomson–East Coast Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Thomson%E2%80%93East_Coast_Line"
+]
+],
+"future": "2026年12月26日に、ベイショアからスンゲイベドックまで延びる予定です。"
+},
+"名前の登録がない廃線（シンガポール）": {
+"name": "KTMマレー鉄道の廃線（タンジョンパガー〜ウッドランズ）",
+"color": "#8a3a2a",
+"text": "マレー鉄道が、国境のウッドランズから島を南北に通って、都心のタンジョンパガー駅へ走っていた線です。1903年に開業し、1932年にいまの形になりました。長い話し合いのすえ、2011年6月30日を最後にウッドランズから南が廃止されました。跡の約24kmは、緑の散歩道「レールコリドー」になっています。",
+"src": [
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+]
+}
+},
+"stations": {
+"Woodlands Train Checkpoint": {
+"name": "ウッドランズ検問所駅"
+},
+"Choa Chu Kang": {
+"name": "チョア・チュー・カン"
+},
+"Changi Terminal 5": {
+"name": "チャンギ・ターミナル5"
+},
+"Aviation Park": {
+"name": "アビエーション・パーク"
+},
+"Loyang": {
+"name": "ロヤン"
+},
+"Pasir Ris East": {
+"name": "パシル・リス・イースト"
+},
+"Pasir Ris": {
+"name": "パシル・リス"
+},
+"Elias": {
+"name": "エライアス"
+},
+"Tampines North": {
+"name": "タンピネス・ノース"
+},
+"Riviera": {
+"name": "リビエラ"
+},
+"Defu": {
+"name": "デフ"
+},
+"Punggol": {
+"name": "プンゴル"
+},
+"Serangoon North": {
+"name": "セラングーン・ノース"
+},
+"Tavistock": {
+"name": "タビストック"
+},
+"Teck Ghee": {
+"name": "テック・ギー"
+},
+"Bright Hill": {
+"name": "ブライト・ヒル"
+},
+"Turf City": {
+"name": "ターフ・シティ"
+},
+"King Albert Park": {
+"name": "キング・アルバート・パーク"
+},
+"Maju": {
+"name": "マジュ"
+},
+"Clementi": {
+"name": "クレメンティ"
+},
+"West Coast": {
+"name": "ウェスト・コースト"
+},
+"Jurong Lake District": {
+"name": "ジュロン・レイク・ディストリクト"
+},
+"Sungei Kadut": {
+"name": "スンゲイ・カドゥッ"
+},
+"Expo": {
+"name": "エキスポ"
+},
+"Sungei Bedok": {
+"name": "スンゲイ・ベドック"
+},
+"Woodlands North": {
+"name": "ウッドランズ・ノース"
+},
+"Woodlands North RTS": {
+"name": "ウッドランズ・ノース"
+},
+"Peng Kang Hill": {
+"name": "ペン・カン・ヒル"
+},
+"Nanyang Crescent": {
+"name": "南洋クレセント"
+},
+"Nanyang Gateway": {
+"name": "南洋ゲートウェイ"
+},
+"Tawas": {
+"name": "タワス"
+},
+"Gek Poh": {
+"name": "ゲッ・ポー"
+},
+"Bahar Junction": {
+"name": "バハル・ジャンクション"
+},
+"Jurong Hill": {
+"name": "ジュロン・ヒル"
+},
+"Jurong Pier": {
+"name": "ジュロン・ピア"
+},
+"Tukang": {
+"name": "トゥカン"
+},
+"Enterprise": {
+"name": "エンタープライズ"
+},
+"Jurong West": {
+"name": "ジュロン・ウェスト"
+},
+"Corporation": {
+"name": "コーポレーション"
+},
+"Jurong East": {
+"name": "ジュロン・イースト"
+},
+"Jurong Town Hall": {
+"name": "ジュロン・タウン・ホール"
+},
+"Pandan Reservoir": {
+"name": "パンダン貯水池"
+},
+"Hong Kah": {
+"name": "ホン・カー"
+},
+"Toh Guan": {
+"name": "トー・グアン"
+},
+"Bukit Batok West": {
+"name": "ブキ・バト・ウェスト"
+},
+"Tengah Park": {
+"name": "トゥンガー・パーク"
+},
+"Tengah Plantation": {
+"name": "トゥンガー・プランテーション"
+},
+"Tengah": {
+"name": "トゥンガー"
+},
+"Choa Chu Kang West": {
+"name": "チョア・チュー・カン・ウェスト"
+},
+"South View": {
+"name": "サウス・ビュー"
+},
+"Keat Hong": {
+"name": "キート・ホン"
+},
+"Teck Whye": {
+"name": "テック・ワイ"
+},
+"Phoenix": {
+"name": "フェニックス"
+},
+"Bukit Panjang": {
+"name": "ブキ・パンジャン"
+},
+"Senja": {
+"name": "センジャ"
+},
+"Jelapang": {
+"name": "ジェラパン"
+},
+"Segar": {
+"name": "セガー"
+},
+"Fajar": {
+"name": "ファジャー"
+},
+"Bangkit": {
+"name": "バンキッ"
+},
+"Pending": {
+"name": "ペンディン"
+},
+"Petir": {
+"name": "ペティル"
+},
+"Damai": {
+"name": "ダマイ"
+},
+"Oasis": {
+"name": "オアシス"
+},
+"Kadaloor": {
+"name": "カダロール"
+},
+"Coral Edge": {
+"name": "コーラル・エッジ"
+},
+"Meridian": {
+"name": "メリディアン"
+},
+"Cove": {
+"name": "コーブ"
+},
+"Soo Teck": {
+"name": "スー・テック"
+},
+"Sumang": {
+"name": "スマン"
+},
+"Nibong": {
+"name": "ニボン"
+},
+"Samudera": {
+"name": "サムデラ"
+},
+"Punggol Point": {
+"name": "プンゴル・ポイント"
+},
+"Teck Lee": {
+"name": "テック・リー"
+},
+"Sam Kee": {
+"name": "サム・キー"
+},
+"Sengkang - West Loop Clockwise": {
+"name": "センカン"
+},
+"Renjong": {
+"name": "レンジョン"
+},
+"Tongkang": {
+"name": "トンカン"
+},
+"Layar": {
+"name": "ラヤー"
+},
+"Fernvale": {
+"name": "ファーンベール"
+},
+"Thanggam": {
+"name": "タンガム"
+},
+"Kupang": {
+"name": "クパン"
+},
+"Farmway": {
+"name": "ファームウェイ"
+},
+"Cheng Lim": {
+"name": "チェン・リム"
+},
+"Sengkang - West Loop Anticlockwise": {
+"name": "センカン"
+},
+"Ranggung": {
+"name": "ランガン"
+},
+"Kangkar": {
+"name": "カンカー"
+},
+"Bakau": {
+"name": "バカウ"
+},
+"Rumbia": {
+"name": "ルンビア"
+},
+"Compassvale": {
+"name": "コンパスベール"
+},
+"Sengkang - East Loop Clockwise": {
+"name": "センカン"
+},
+"Sengkang - East Loop Anticlockwise": {
+"name": "センカン"
+},
+"Prince Edward Road": {
+"name": "プリンス・エドワード・ロード"
+},
+"Cantonment": {
+"name": "カントンメント"
+},
+"Keppel": {
+"name": "ケッペル"
+},
+"HarbourFront": {
+"name": "ハーバーフロント"
+},
+"Telok Blangah": {
+"name": "テロッ・ブランガー"
+},
+"Labrador Park": {
+"name": "ラブラドール・パーク"
+},
+"Pasir Panjang": {
+"name": "パシル・パンジャン"
+},
+"Haw Par Villa": {
+"name": "ハウ・パー・ヴィラ"
+},
+"Kent Ridge": {
+"name": "ケント・リッジ"
+},
+"one-north": {
+"name": "ワンノース"
+},
+"Buona Vista": {
+"name": "ブオナ・ビスタ"
+},
+"Holland Village": {
+"name": "ホランド・ビレッジ"
+},
+"Farrer Road": {
+"name": "ファーラー・ロード"
+},
+"Botanic Gardens": {
+"name": "ボタニック・ガーデン"
+},
+"Caldecott": {
+"name": "カルデコット"
+},
+"Marymount": {
+"name": "メリーマウント"
+},
+"Bishan": {
+"name": "ビシャン"
+},
+"Lorong Chuan": {
+"name": "ロロン・チュアン"
+},
+"Serangoon": {
+"name": "セラングーン"
+},
+"Bartley": {
+"name": "バートリー"
+},
+"Tai Seng": {
+"name": "タイ・セン"
+},
+"MacPherson": {
+"name": "マクファーソン"
+},
+"Paya Lebar": {
+"name": "パヤ・レバ"
+},
+"Dakota": {
+"name": "ダコタ"
+},
+"Mountbatten": {
+"name": "マウントバッテン"
+},
+"Stadium": {
+"name": "スタジアム"
+},
+"Nicoll Highway": {
+"name": "ニコル・ハイウェイ"
+},
+"Promenade": {
+"name": "プロムナード"
+},
+"Esplanade": {
+"name": "エスプラネード"
+},
+"Bras Basah": {
+"name": "ブラス・バサー"
+},
+"Dhoby Ghaut": {
+"name": "ドービー・ゴート"
+},
+"Marina Bay": {
+"name": "マリーナ・ベイ"
+},
+"Bayfront": {
+"name": "ベイフロント"
+},
+"Cashew": {
+"name": "カシュー"
+},
+"Hillview": {
+"name": "ヒルビュー"
+},
+"Hume": {
+"name": "ヒューム"
+},
+"Beauty World": {
+"name": "ビューティー・ワールド"
+},
+"Sixth Avenue": {
+"name": "シックス・アベニュー"
+},
+"Tan Kah Kee": {
+"name": "タン・カー・キー"
+},
+"Stevens": {
+"name": "スティーブンス"
+},
+"Newton": {
+"name": "ニュートン"
+},
+"Little India": {
+"name": "リトル・インディア"
+},
+"Rochor": {
+"name": "ローチョー"
+},
+"Bugis": {
+"name": "ブギス"
+},
+"Downtown": {
+"name": "ダウンタウン"
+},
+"Telok Ayer": {
+"name": "テロック・アヤ"
+},
+"Chinatown": {
+"name": "チャイナタウン"
+},
+"Fort Canning": {
+"name": "フォート・カニング"
+},
+"Bencoolen": {
+"name": "ベンクーレン"
+},
+"Jalan Besar": {
+"name": "ジャラン・ブサール"
+},
+"Bendemeer": {
+"name": "ベンデミーア"
+},
+"Geylang Bahru": {
+"name": "ゲイラン・バルー"
+},
+"Mattar": {
+"name": "マター"
+},
+"Ubi": {
+"name": "ウビ"
+},
+"Kaki Bukit": {
+"name": "カキ・ブキ"
+},
+"Bedok North": {
+"name": "ベドック・ノース"
+},
+"Bedok Reservoir": {
+"name": "ベドック貯水池"
+},
+"Tampines West": {
+"name": "タンピネス・ウェスト"
+},
+"Tampines (DT32)": {
+"name": "タンピネス"
+},
+"Tampines East": {
+"name": "タンピネス・イースト"
+},
+"Upper Changi": {
+"name": "アッパー・チャンギ"
+},
+"Tuas Link": {
+"name": "トゥアス・リンク"
+},
+"Tuas West Road": {
+"name": "トゥアス・ウェスト・ロード"
+},
+"Tuas Crescent": {
+"name": "トゥアス・クレセント"
+},
+"Gul Circle": {
+"name": "ガル・サークル"
+},
+"Joo Koon": {
+"name": "ジュー・クーン"
+},
+"Pioneer": {
+"name": "パイオニア"
+},
+"Boon Lay": {
+"name": "ブーン・レイ"
+},
+"Lakeside": {
+"name": "レイクサイド"
+},
+"Chinese Garden": {
+"name": "チャイニーズ・ガーデン"
+},
+"Dover": {
+"name": "ドーバー"
+},
+"Commonwealth": {
+"name": "コモンウェルス"
+},
+"Queenstown": {
+"name": "クイーンズタウン"
+},
+"Redhill": {
+"name": "レッドヒル"
+},
+"Tiong Bahru": {
+"name": "チョン・バル"
+},
+"Outram Park": {
+"name": "アウトラム・パーク"
+},
+"Tanjong Pagar": {
+"name": "タンジョン・パガー"
+},
+"Raffles Place": {
+"name": "ラッフルズ・プレイス"
+},
+"City Hall": {
+"name": "シティ・ホール"
+},
+"Lavender": {
+"name": "ラベンダー"
+},
+"Kallang": {
+"name": "カラン"
+},
+"Aljunied": {
+"name": "アルジュニード"
+},
+"Eunos": {
+"name": "ユーノス"
+},
+"Kembangan": {
+"name": "ケンバンガン"
+},
+"Bedok": {
+"name": "ベドック"
+},
+"Tanah Merah": {
+"name": "タナ・メラ"
+},
+"Simei": {
+"name": "シメイ"
+},
+"Tampines": {
+"name": "タンピネス"
+},
+"Tampines (EW2)": {
+"name": "タンピネス"
+},
+"Changi Airport": {
+"name": "チャンギ空港"
+},
+"Clarke Quay": {
+"name": "クラーク・キー"
+},
+"Farrer Park": {
+"name": "ファーラー・パーク"
+},
+"Boon Keng": {
+"name": "ブーン・ケン"
+},
+"Potong Pasir": {
+"name": "ポトン・パシル"
+},
+"Woodleigh": {
+"name": "ウッドレイ"
+},
+"Kovan": {
+"name": "コバン"
+},
+"Hougang": {
+"name": "ホウガン"
+},
+"Buangkok": {
+"name": "ブアンコック"
+},
+"Sengkang": {
+"name": "センカン"
+},
+"Punggol Coast": {
+"name": "プンゴル・コースト"
+},
+"Marina South Pier": {
+"name": "マリーナ・サウス・ピア"
+},
+"Somerset": {
+"name": "サマセット"
+},
+"Orchard": {
+"name": "オーチャード"
+},
+"Novena": {
+"name": "ノベナ"
+},
+"Toa Payoh": {
+"name": "トア・パヨ"
+},
+"Braddell": {
+"name": "ブラッデル"
+},
+"Ang Mo Kio": {
+"name": "アン・モ・キオ"
+},
+"Yio Chu Kang": {
+"name": "イオ・チュー・カン"
+},
+"Khatib": {
+"name": "カティブ"
+},
+"Yishun": {
+"name": "イーシュン"
+},
+"Canberra": {
+"name": "キャンベラ"
+},
+"Sembawang": {
+"name": "センバワン"
+},
+"Admiralty": {
+"name": "アドミラルティ"
+},
+"Woodlands": {
+"name": "ウッドランズ"
+},
+"Marsiling": {
+"name": "マルシリン"
+},
+"Kranji": {
+"name": "クランジ"
+},
+"Yew Tee": {
+"name": "ユー・ティー"
+},
+"Bukit Gombak": {
+"name": "ブキ・ゴンバ"
+},
+"Bukit Batok": {
+"name": "ブキ・バト"
+},
+"Woodlands South": {
+"name": "ウッドランズ・サウス"
+},
+"Springleaf": {
+"name": "スプリングリーフ"
+},
+"Lentor": {
+"name": "レンター"
+},
+"Mayflower": {
+"name": "メイフラワー"
+},
+"Upper Thomson": {
+"name": "アッパー・トムソン"
+},
+"Napier": {
+"name": "ネーピア"
+},
+"Orchard Boulevard": {
+"name": "オーチャード・ブールバード"
+},
+"Great World": {
+"name": "グレート・ワールド"
+},
+"Havelock": {
+"name": "ハブロック"
+},
+"Maxwell": {
+"name": "マックスウェル"
+},
+"Shenton Way": {
+"name": "シェントン・ウェイ"
+},
+"Gardens by the Bay": {
+"name": "ガーデンズ・バイ・ザ・ベイ"
+},
+"Tanjong Rhu": {
+"name": "タンジョン・ルー"
+},
+"Katong Park": {
+"name": "カトン・パーク"
+},
+"Tanjong Katong": {
+"name": "タンジョン・カトン"
+},
+"Marine Parade": {
+"name": "マリン・パレード"
+},
+"Marine Terrace": {
+"name": "マリン・テラス"
+},
+"Siglap": {
+"name": "シグラップ"
+},
+"Bayshore": {
+"name": "ベイショア"
+},
+"VivoCity": {
+"name": "ビボシティ"
+},
+"Resorts World": {
+"name": "リゾート・ワールド"
+},
+"Imbiah": {
+"name": "インビア"
+},
+"Beach": {
+"name": "ビーチ"
+},
+"C": {
+"name": "ターミナルC"
+},
+"B": {
+"name": "ターミナルB"
+},
+"E": {
+"name": "ターミナルE"
+},
+"D": {
+"name": "ターミナルD"
+},
+"A (Airside)": {
+"name": "A（制限エリア）"
+},
+"F (Airside)": {
+"name": "F（制限エリア）"
+},
+"A South (Airside)": {
+"name": "A南（制限エリア）"
+},
+"Bedok South": {
+"name": "ベドック・サウス"
+},
+"Mandai railway station": {
+"name": "旧マンダイ駅"
+},
+"Bukit Panjang railway station": {
+"name": "旧ブキ・パンジャン駅"
+}
+},
+"drop": [
+"Down Loop Up",
+"Down Main Up",
+"Siding"
+],
+"addRaw": [
+{
+"name": "シンガポール〜クランジ鉄道の旧線（タンクロード〜ブキティマ）",
+"operator": "シンガポール政府鉄道",
+"color": "#6a4a8a",
+"status": "abolished",
+"text": "1903年1月1日に開業した、シンガポールで最初の鉄道の都心の側です。タンクロードの駅から、ニュートン、クルーニーを通ってブキティマへ走りました。1932年にタンジョンパガー駅への新しい線ができて廃止されました。線と駅の位置はおおよそです。",
+"src": [
+[
+"シンガポール国立図書館（鉄道の歴史）",
+"https://eresources.nlb.gov.sg/infopedia/articles/SIP_953_2005-01-25.html"
+]
+],
+"stations": [
+[
+"タンクロード（シンガポール駅）",
+[
+103.8425,
+1.2935
+]
+],
+[
+"ニュートン",
+[
+103.8385,
+1.312
+]
+],
+[
+"クルーニー",
+[
+103.814,
+1.3185
+]
+],
+[
+"ブキティマ",
+[
+103.783,
+1.335
+]
+]
+]
+}
+],
+"addStations": {}
+}

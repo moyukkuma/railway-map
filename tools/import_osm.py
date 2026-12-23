@@ -13,7 +13,7 @@ for i,c in C.items():
     if os.path.exists(f'{R}/src/regions/{i}.osm.json') and i!=re_: continue
     f=os.path.join(CACHE,c['url'].rsplit('/',1)[1])   # 同じ切り出しを何度もダウンロードしない
     if not os.path.exists(f): get(c['url'],f)
-    subprocess.run([sys.executable,R+'/tools/osm2src.py',f,'--id',i,'--name',c['name'],*(['--trunk-only'] if c.get('trunkOnly') else []),*(['--spurs'] if c.get('spurs') else []),*(['--routes'] if c.get('routes') else []),*(['--area',c['area']] if c.get('area') else [])],check=True)
+    subprocess.run([sys.executable,R+'/tools/osm2src.py',f,'--id',i,'--name',c['name'],*(['--trunk-only'] if c.get('trunkOnly') else []),*(['--spurs'] if c.get('spurs') else []),*(['--area-stations'] if c.get('areaStations') else []),*(['--routes'] if c.get('routes') else []),*(['--area',c['area']] if c.get('area') else [])],check=True)
 
 F=json.load(open(R+'/src/osm-freight.json')) if os.path.exists(R+'/src/osm-freight.json') else {}
 for i,c in F.items():

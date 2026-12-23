@@ -62,6 +62,34 @@ def apply(root,region,ls):
                 m=LineString(q['coords']).interpolate(.5,normalized=True);pp[min(gs,key=lambda g:min((l.distance(m) for l in g[2]),default=9))[0]].append(q)
             for n,bs,_ in gs: pp[n] and new.append(dict(L,name=n,native=n,han=None,paths=pp[n],branches=bs))
         ls=new
+    for r in O.get('assign',[]):   # 名前のない長い線のまとまりを、見本の線（名前と座標）のいちばん近いものごとに切り分ける
+        from shapely.strtree import STRtree
+        ref=[LineString(c) for _,c in r['lines']];nm=[n for n,_ in r['lines']];tol=r.get('tol',.02);TT=STRtree(ref);new=[]
+        def who(q):
+            z=sorted((ref[i].distance(q),i) for i in TT.query(q.buffer(tol)));z=[x for x in z if x[0]<tol]
+            return min(i for v,i in z if v<z[0][0]+.0006) if z else None
+        for L in ls:
+            if not re.fullmatch(r['match'],L.get('native') or L['name']): new.append(L);continue
+            H={}
+            for p in L['paths']:
+                c=p['coords'];runs=[]
+                for u,w in zip(c,c[1:]):
+                    k=who(Point((u[0]+w[0])/2,(u[1]+w[1])/2))
+                    if runs and runs[-1][0]==k: runs[-1][1].append(w)
+                    else: runs.append([k,[u,w]])
+                m=[]
+                for k,q in runs:   # 1kmに満たない切れ端は前の線に入れる
+                    if m and (m[-1][0]==k or sum(d(a,b) for a,b in zip(q,q[1:]))<.009): m[-1][1]+=q[1:]
+                    else: m.append([k,q])
+                if len(m)>1 and sum(d(a,b) for a,b in zip(m[0][1],m[0][1][1:]))<.009: m[1][1]=m[0][1]+m[1][1][1:];m=m[1:]
+                for k,q in m: H.setdefault(k,[]).append(dict(p,coords=q))
+            st={}
+            for b in L['branches']:
+                for x in b['stations']: st.setdefault(who(Point(x['ll'])),[]).append(x)
+            for k,ps in H.items():
+                br=[dict(title='駅',stations=st[k])] if st.get(k) else []
+                new.append(dict(L,paths=ps,branches=br) if k is None else dict(L,name=nm[k],native=nm[k],han=None,paths=ps,branches=br))
+        ls=new
     for r in O.get('split',[]):   # 名前のない線のまとまりから、場所で分かるものを取り出して名前を付ける
         new=[]
         for L in ls:
@@ -94,7 +122,8 @@ def apply(root,region,ls):
         for L in ls:
             if (L.get('native') or L['name'])!=n: continue
             g=MultiLineString([p['coords'] for p in L['paths']]);b=[]
-            for x,ll in q:
+            for x,ll,*z in q:
+                if z and z[0]!=L['status']: continue
                 c=g.interpolate(g.project(Point(ll)));dd=d(ll,(c.x,c.y))*111
                 if dd>4: print('駅が線から遠い',n,x,round(dd,1));continue
                 b.append(dict(name=x,native=x,ll=[round(c.x,5),round(c.y,5)],status=L['status'],rank=2))

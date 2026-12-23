@@ -991,6 +991,9 @@
 "Candelaria": {
 "name": "カンデラリア"
 },
+"Lucena City": {
+"name": "ルセナ・シティ"
+},
 "Lucena": {
 "name": "ルセナ"
 },
@@ -1006,6 +1009,15 @@
 "Tagkawayan": {
 "name": "タグカワヤン"
 },
+"Del Gallego": {
+"name": "デル・ガリェゴ"
+},
+"Ragay": {
+"name": "ラガイ"
+},
+"Lupi": {
+"name": "ルピ"
+},
 "Lupi Nuevo / Tapi": {
 "name": "ルピ・ヌエボ"
 },
@@ -1015,20 +1027,53 @@
 "Azucena": {
 "name": "アスセナ"
 },
+"Sipocot": {
+"name": "シポコット"
+},
+"Libmanan": {
+"name": "リブマナン"
+},
+"Libmanan PNR Station": {
+"name": "リブマナン"
+},
 "Rongos": {
 "name": "ロンゴス"
 },
 "Mambulo Viejo": {
 "name": "マンブロ・ビエホ"
 },
+"Pamplona": {
+"name": "パンプロナ"
+},
 "Burabod": {
 "name": "ブラボド"
+},
+"Naga": {
+"name": "ナガ"
+},
+"Pili": {
+"name": "ピリ"
 },
 "Baao": {
 "name": "バアオ"
 },
+"Iriga": {
+"name": "イリガ"
+},
 "Polangui": {
 "name": "ポランギ"
+},
+"Ligao": {
+"name": "リガオ"
+},
+"Travesia Guinobatan": {
+"name": "トラベシア・ギノバタン"
+},
+"Daraga": {
+"name": "ダラガ"
+},
+"Legazpi": {
+"name": "レガスピ"
 },
 "Batasan": {
 "name": "バタサン"
@@ -1117,6 +1162,24 @@
 "Dr. Santos": {
 "name": "ドクター・サントス"
 },
+"North Triangle Common Station": {
+"name": "ノース・トライアングル・コモン"
+},
+"Las Piñas Station": {
+"name": "ラス・ピニャス"
+},
+"Niog": {
+"name": "ニオグ"
+},
+"Niog Station": {
+"name": "ニオグ"
+},
+"Talaba": {
+"name": "タラバ"
+},
+"Zapote": {
+"name": "サポテ"
+},
 "Antipolo": {
 "name": "アンティポロ"
 },
@@ -1156,14 +1219,65 @@
 "Recto": {
 "name": "レクト"
 },
-"Shaw Boulevard": {
-"name": "ショー・ブールバード"
+"Pier 4": {
+"name": "ピア・4"
 },
-"Sacred Heart": {
-"name": "セイクリッド・ハート"
+"Divisoria": {
+"name": "ディビソリア"
+},
+"EDSA Balintawak": {
+"name": "エドサ・バリンタワク"
+},
+"Baesa Station": {
+"name": "バエサ"
+},
+"Tullahan Road": {
+"name": "トゥリャハン・ロード"
+},
+"Talipapa": {
+"name": "タリパパ"
 },
 "Mindanao Avenue": {
 "name": "ミンダナオ・アヴェニュー"
+},
+"Bagbag": {
+"name": "バグバグ"
+},
+"Rockville Avenue": {
+"name": "ロククビリェ・アヴェニュー"
+},
+"SM Novaliches": {
+"name": "SM・ノバリチェス"
+},
+"Villareal": {
+"name": "ビリャレアル"
+},
+"General Ruiz": {
+"name": "ジェネラル・ルイス"
+},
+"Commonwealth": {
+"name": "コモンウェアルット"
+},
+"San Diego Drive": {
+"name": "サン・ディエゴ・ドライブ"
+},
+"Ipil": {
+"name": "イピル"
+},
+"Camarin": {
+"name": "カマリン"
+},
+"Langit Road": {
+"name": "ランギット・ロード"
+},
+"Shaw Boulevard": {
+"name": "ショー・ブールバード"
+},
+"Taft Avenue": {
+"name": "タフト・アヴェニュー"
+},
+"Sacred Heart": {
+"name": "セイクリッド・ハート"
 },
 "Regalado Avenue": {
 "name": "レガラド・アヴェニュー"
@@ -1185,6 +1299,9 @@
 },
 "NAIA Terminal 3": {
 "name": "NAIA・ターミナル・3"
+},
+"Nichols": {
+"name": "ニコルス"
 },
 "Senate-DepEd": {
 "name": "上院・教育省"
@@ -1219,11 +1336,26 @@
 "East Valenzuela": {
 "name": "イースト・バレンスエラ"
 },
+"Santo Tomas": {
+"name": "サント・トマス"
+},
 "Alabang": {
 "name": "アラバン"
 },
+"Apalit": {
+"name": "アパリット"
+},
 "Asistio (10th) Avenue": {
 "name": "アシスティオ・アヴェニュー"
+},
+"Balagtas": {
+"name": "バラグタス"
+},
+"Biñan": {
+"name": "ビニャン"
+},
+"Bocaue": {
+"name": "ボカウエ"
 },
 "C-3 Road": {
 "name": "C・3・ロード"
@@ -1231,11 +1363,38 @@
 "Cabuyao": {
 "name": "カブヤオ"
 },
+"Calumpit": {
+"name": "カルンピット"
+},
+"España": {
+"name": "エスパニャ"
+},
+"España Station": {
+"name": "エスパニャ"
+},
+"Guiguinto": {
+"name": "ギギント"
+},
+"Gulod": {
+"name": "グロド"
+},
 "Laon Laan": {
 "name": "ラオン・ラアン"
 },
-"Nichols": {
-"name": "ニコルス"
+"Malolos": {
+"name": "マロロス"
+},
+"Mamatid": {
+"name": "ママティド"
+},
+"Marilao": {
+"name": "マリラオ"
+},
+"Meycauayan": {
+"name": "メイカウアヤン"
+},
+"Muntinlupa": {
+"name": "ムンティンルパ"
 },
 "Pacita Main Gate": {
 "name": "パシタ・マイン・ゲート"
@@ -1249,7 +1408,13 @@
 "San Fernando, Pampanga": {
 "name": "サン・フェルナンド"
 },
+"San Pedro": {
+"name": "サン・ペドロ"
+},
 "Santa Mesa": {
+"name": "サンタ・メサ"
+},
+"Santa Mesa Station": {
 "name": "サンタ・メサ"
 },
 "Santa Rosa": {
@@ -1258,32 +1423,38 @@
 "Solis": {
 "name": "ソリス"
 },
+"Valenzuela": {
+"name": "バレンスエラ"
+},
+"New Clark City Station": {
+"name": "ニュー・クラーク・シティ"
+},
 "Aringay": {
 "name": "アリンガイ"
+},
+"Batangas City": {
+"name": "バタンガス・シティ"
 },
 "Carmona": {
 "name": "カルモナ"
 },
-"San Pedro": {
-"name": "サン・ペドロ"
-},
 "Damortis": {
 "name": "ダモルティス"
 },
-"Santo Tomas": {
-"name": "サント・トマス"
-},
 "Bayambang": {
 "name": "バヤンバン"
+},
+"Dela Rosa": {
+"name": "デラ・ロサ"
+},
+"Pasay Road": {
+"name": "パサイ・ロード"
 },
 "San Andres": {
 "name": "サン・アンドレス"
 },
 "Golden City 1": {
 "name": "ゴールデン・シティ・1"
-},
-"Biñan": {
-"name": "ビニャン"
 },
 "GMA Kamuning": {
 "name": "GMA・カムニン"
@@ -1306,9 +1477,6 @@
 "Magallanes": {
 "name": "マガリャネス"
 },
-"Taft Avenue": {
-"name": "タフト・アヴェニュー"
-},
 "Bauang": {
 "name": "バウアン"
 },
@@ -1323,7 +1491,9 @@
 }
 },
 "drop": [],
-"dropStations": [],
+"dropStations": [
+"/"
+],
 "addRaw": [
 {
 "name": "セブ鉄道（ダナオ〜セブ〜アルガオ）",

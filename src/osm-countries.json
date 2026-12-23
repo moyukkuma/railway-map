@@ -256,13 +256,15 @@
   "name": "ベトナム",
   "url": "https://download.geofabrik.de/asia/vietnam-latest.osm.pbf",
   "spurs": true,
-  "routes": true
+  "routes": true,
+  "areaStations": true
  },
  "ph": {
   "name": "フィリピン",
   "url": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf",
   "spurs": true,
-  "routes": true
+  "routes": true,
+  "areaStations": true
  },
  "kh": {
   "name": "カンボジア",
@@ -275,5 +277,33 @@
   "url": "https://download.geofabrik.de/asia/thailand-latest.osm.pbf",
   "spurs": true,
   "routes": true
+ },
+ "la": {
+  "name": "ラオス",
+  "url": "https://download.geofabrik.de/asia/laos-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "mm": {
+  "name": "ミャンマー",
+  "url": "https://download.geofabrik.de/asia/myanmar-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "my": {
+  "name": "マレーシア",
+  "url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "sg": {
+  "name": "シンガポール",
+  "url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
  }
 }
