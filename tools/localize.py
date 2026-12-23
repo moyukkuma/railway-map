@@ -92,7 +92,7 @@ def apply(root,region,ls):
         for b in L['branches']:
             for s in b['stations']:
                 if (s.get('native') or s['name']) in O.get('dropStations',[]): continue
-                if L['status'] in('construction','planned') and s['status']=='active': s=dict(s,_tie=1)
+                if (s.get('native') or s['name']) in v.get('notHere',[]): continue   # すぐ近くを通るだけの駅
                 # 地下鉄・路面電車の駅が、すぐそばを通る鉄道の駅に混ざらないようにする
                 if not city(L) and any(d(s['ll'],q)<.006 for q in CITY.get(s.get('native') or s['name'],())): continue
                 s=sta(s,k)

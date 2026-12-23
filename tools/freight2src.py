@@ -42,7 +42,7 @@ for w in D['ways']:
     if raw and NO.search(raw) and not fo: continue
     f=w['u'] in('freight','industrial','military') or w['m']=='freight' or bool(raw and FR.search(raw))
     if n in OV['replace']: rep[OV['replace'][n]].append(w);continue
-    if fo: pass
+    if fo: st='abolished' if dead else 'freight'
     elif not dead:
         if raw and not FR.search(raw) and w['u'] in('main','branch','','tourism','test') : 
             if raw not in OV['keep']: continue

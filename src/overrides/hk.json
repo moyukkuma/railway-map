@@ -1269,6 +1269,8 @@
   "港鐵市區綫 MTR Urban Lines"
  ],
  "ops": {
+  "广州地铁集团有限公司": "深圳市地鉄集団",
+  "广州地铁运营集团有限公司": "深圳市地鉄集団",
   "香港鐵路有限公司 MTR Corporation Limited": "香港鉄路（MTR）",
   "香港鐵路有限公司 MTR Corporation": "香港鉄路（MTR）",
   "香港電車有限公司 Hongkong Tramways, Limited": "香港電車",
