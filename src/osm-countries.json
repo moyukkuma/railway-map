@@ -88,7 +88,6 @@
   "name": "上海市",
   "url": "https://download.geofabrik.de/asia/china/shanghai/shanghai-latest.osm.pbf",
   "spurs": true,
-  "routes": true,
-  "hold": true
+  "routes": true
  }
 }
