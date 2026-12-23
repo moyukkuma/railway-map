@@ -45,6 +45,7 @@ feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set
 for d in('data','tiles'): shutil.rmtree(OUT+d,ignore_errors=True);os.makedirs(OUT+d)
 TS={t['id'] for t in cfg['tilesets']};RG=[r['id'] for r in cfg['regions']]
 files=sorted([f for f in glob.glob(SRC+'regions/*.json') if os.path.basename(f).split('.')[0] not in HOLD],key=lambda f:RG.index(os.path.basename(f).split('.')[0]) if os.path.basename(f).split('.')[0] in RG else sys.exit(f'config.json の regions に無い地域です: {f}'))
+JT=dict(l.rstrip('\n').split('|',1) for l in open(SRC+'jp-text.txt') if l.strip() and l[0]!='#') if os.path.exists(SRC+'jp-text.txt') else {}   # 日本の路線の説明の書き足し
 for f in files:
     region,ts=os.path.basename(f)[:-5].split('.')
     if ts not in TS: sys.exit(f'config.json の tilesets に無い種類です: {f}')
@@ -54,6 +55,8 @@ for f in files:
     for i,L in enumerate(ls):
         if not all(isinstance(x,dict) and 'text' in x for x in L.get('future') or []): sys.exit('future は {when,text} の並びにしてください: '+L['name'])
         if L['id'] in ids: sys.exit('路線idが重複しています: '+L['id'])
+        if L['id'] in JT:
+            t=L.get('summary') or '';i=t.find('（ラインカラー');i=len(t) if i<0 else i;L['summary']=t[:i]+JT[L['id']]+t[i:]
         ids.add(L['id']);bb=[180,90,-180,-90];tr=1 if L.get('trunk') else 0;brt=L['kind']=='brt'
         for s,a,cs in merged(L['paths']):
             for x,y in cs: bb=[min(bb[0],x),min(bb[1],y),max(bb[2],x),max(bb[3],y)]
