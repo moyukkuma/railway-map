@@ -33,5 +33,27 @@
   "url": "https://download.geofabrik.de/asia/china/fujian/fujian-latest.osm.pbf",
   "spurs": true,
   "routes": true
+ },
+ "ln": {
+  "name": "遼寧省",
+  "url": "https://download.geofabrik.de/asia/china/liaoning/liaoning-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "area": "Q43934"
+ },
+ "jl": {
+  "name": "吉林省",
+  "url": "https://download.geofabrik.de/asia/china/jilin/jilin-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "hold": true,
+  "area": "Q45208"
+ },
+ "hl": {
+  "name": "黒竜江省",
+  "url": "https://download.geofabrik.de/asia/china/heilongjiang/heilongjiang-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "hold": true
  }
 }
