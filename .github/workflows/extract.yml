@@ -19,4 +19,4 @@ jobs:
           done
           ls -la extract
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add extract; git commit -m "作業用の抜き出し"; git push
+          git add -f extract/*.osm.pbf; git commit -m "作業用の抜き出し"; git push
