@@ -52,7 +52,6 @@
   "name": "黒竜江省",
   "url": "https://download.geofabrik.de/asia/china/heilongjiang/heilongjiang-latest.osm.pbf",
   "spurs": true,
-  "routes": true,
-  "hold": true
+  "routes": true
  }
 }
