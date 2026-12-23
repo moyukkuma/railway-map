@@ -14,7 +14,7 @@ const KINDS=[['a','現役'],['f','貨物線'],['x','廃線'],['p','計画・建�
 const BASES=[['osm','地図'],['photo','衛星・航空写真'],['y1974','1974〜78年の写真'],['y1961','1961〜69年の写真'],['y1945','1945〜50年の写真'],['plain','白地図']];
 const GSI='<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>',EOX='<a href="https://cloudless.eox.at">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)';
 const store={get(k){try{return localStorage.getItem('railmap.'+k)}catch(_){return null}},set(k,v){try{localStorage.setItem('railmap.'+k,v)}catch(_){}}};
-let over=new Set(store.get('over')??'bn'),I,map,base=store.get('base')||'osm',on=new Set(store.get('on2')??'afxpb'),curLine='',lines=[],byId=new Map(),panel='',ofm;
+let over=new Set(store.get('over2')??'bna'),I,map,base=store.get('base')||'osm',on=new Set(store.get('on2')??'afxpb'),curLine='',lines=[],byId=new Map(),panel='',ofm;
 if(!BASES.some(b=>b[0]===base))base='osm';
 const V=()=>'?v='+encodeURIComponent(I.built),cache=new Map();
 function getJSON(u){if(!cache.has(u)){const p=fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.json()});p.catch(()=>cache.delete(u));cache.set(u,p)}return cache.get(u)}
@@ -56,6 +56,12 @@ function borders(b){
   b.sources.ne=b.sources.ne||{type:'geojson',data:new URL('borders.json'+V(),location.href).href,attribution:'<a href="https://www.naturalearthdata.com/">Natural Earth</a>'};
   b.labels.push({id:'cn',type:'symbol',source:'ne',maxzoom:8,filter:['all',['==',['geometry-type'],'Point'],['<=',['get','z'],['+',['zoom'],1.2]]],layout:{'text-field':['get','n'],'text-font':FONT,'text-size':['interpolate',['linear'],['zoom'],2,['-',15,['get','r']],6,['-',22,['get','r']]],'text-letter-spacing':.12,'text-max-width':9,'symbol-sort-key':['get','r'],'text-padding':4},
    paint:{'text-color':dark?'#fff':'#5d4b66','text-halo-color':dark?'#000':'#fff','text-halo-width':1.8}});
+ }
+ if(over.has('a')||over.has('c')){
+  b.sources.pl={type:'geojson',data:new URL('places.json'+V(),location.href).href,attribution:'<a href="https://www.naturalearthdata.com/">Natural Earth</a>'};
+  const t=(k,size,color,extra,paint)=>({id:'pl-'+k,type:'symbol',source:'pl',filter:['all',['==',['get','t'],k],['<=',['get','z'],['zoom']]],layout:{'text-field':['get','n'],'text-font':FONT,'text-size':size,'text-max-width':8,'text-padding':5,'symbol-sort-key':['get','z'],...extra},paint:{'text-color':color,'text-halo-color':dark?'#000':'#fff','text-halo-width':1.6,...paint}});
+  if(over.has('c'))b.labels.unshift(t('c',['interpolate',['linear'],['zoom'],4,['case',['has','k'],13,11],10,['case',['has','k'],17,15]],dark?'#fff':'#3b4a48',{'text-offset':[0,.1]}));
+  if(over.has('a'))b.labels.unshift({...t('a',['interpolate',['linear'],['zoom'],4,11,8,15],dark?'#bfe3ff':'#8a6d3b',{'text-letter-spacing':.18},{'text-opacity':.92}),maxzoom:10});
  }
 }
 const pm=f=>'pmtiles://'+new URL(f+V(),location.href).href;
@@ -108,7 +114,7 @@ const REG=id=>I.regions.find(r=>r.id===id)||{name:id,country:''};
 
 function samp(st){return `<svg width="46" height="14" viewBox="0 0 46 14">${STYLE[st].map(([c,w,d,r])=>c&&st!=='hsr'&&!['reused','dedicated','construction'].includes(st)?'':`<path d="M3 7H43" stroke="${c?'var(--bg)':'var(--sub)'}" stroke-width="${w}"${d?` stroke-dasharray="${d}"`:''}${r?' stroke-linecap="round"':''}/>`).join('')}</svg>`}
 function pLayers(){open(`<h2>地図と線の種類</h2><h3>背景</h3><div class="chips">${BASES.map(([k,t])=>`<button type="button" data-base="${k}" aria-pressed="${k===base}">${t}</button>`).join('')}</div>
- <h3>写真と白地図に重ねるもの</h3><div class="chips">${[['b','国境線'],['n','国名']].map(([k,t])=>`<button type="button" data-over="${k}" aria-pressed="${over.has(k)}">${t}</button>`).join('')}</div><p class="small" style="margin-top:8px">点線は、国どうしの話し合いが決着していない境目や停戦の線です。国境の引き方は元データ（Natural Earth・OpenStreetMap）によるもので、特定の主張を支持するものではありません。</p>
+ <h3>写真と白地図に重ねるもの</h3><div class="chips">${[['b','国境線'],['n','国名'],['a','地域名（県・州・省）'],['c','都市名']].map(([k,t])=>`<button type="button" data-over="${k}" aria-pressed="${over.has(k)}">${t}</button>`).join('')}</div><p class="small" style="margin-top:8px">点線は、国どうしの話し合いが決着していない境目や停戦の線です。国境の引き方は元データ（Natural Earth・OpenStreetMap）によるもので、特定の主張を支持するものではありません。</p>
  <p class="small" style="margin-top:8px">昔の写真は日本だけで、写真が残っている所を拡大すると出ます。</p>
  <h3>表示する線</h3><div class="chips">${KINDS.map(([k,t])=>`<button type="button" data-on="${k}" aria-pressed="${on.has(k)}">${t}</button>`).join('')}</div>
  <h3>線の見分け方</h3><ul class="key">${I.legend.map(([s,t])=>`<li>${samp(s)}${esc(t)}</li>`).join('')}</ul><p class="small">線の形が種類、色が路線です。韓国と北朝鮮の駅のカタカナの読みは、ハングルから自動で変換した目安です。広い範囲を見ているあいだは幹線だけを描き、拡大すると私鉄・廃線・駅が出ます。経路が推定の線は少し薄く描いています。</p>
@@ -183,7 +189,7 @@ function click(e){
 $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
  if(D.line)select(D.line);
  else if(D.base){base=D.base;store.set('base',base);restyle();pLayers()}
- else if(D.over){over.has(D.over)?over.delete(D.over):over.add(D.over);store.set('over',[...over].join(''));restyle();b.setAttribute('aria-pressed',over.has(D.over))}
+ else if(D.over){over.has(D.over)?over.delete(D.over):over.add(D.over);store.set('over2',[...over].join(''));restyle();b.setAttribute('aria-pressed',over.has(D.over))}
  else if(D.on){on.has(D.on)?on.delete(D.on):on.add(D.on);store.set('on2',[...on].join(''));restyle();b.setAttribute('aria-pressed',on.has(D.on))}
  else if(D.view){size(false);fit(I.views.find(v=>v[0]===D.view)[2])}
  else if(D.st){const s=JSON.parse(D.st);station(s[0],[s[1],s[2]],s[5].split(',')).then(()=>map.easeTo({center:[s[1],s[2]],zoom:Math.max(map.getZoom(),13),padding:pad()}))}
