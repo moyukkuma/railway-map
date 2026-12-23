@@ -81,6 +81,15 @@ def apply(root,region,ls):
             z=[p for p in L['paths'] if not hit(mid(p).x,mid(p).y)]
             if z: new.append(dict(L,paths=z,branches=[dict(b,stations=[s for s in b['stations'] if not hit(*s['ll'])]) for b in L['branches']]))
         ls=new
+    f2=f'{root}/src/overrides/{region}.auto.json'   # 名前のない廃線の割り当て（tools/unnamed_1〜4 が作る）。線の真ん中の点で見分ける
+    if os.path.exists(f2):
+        A=json.load(open(f2));LO={**LO,**{a['name']+'#':{k:v for k,v in a.items() if k!='points'} for a in A}};at={tuple(q):a['name']+'#' for a in A for q in a['points']};new=[]
+        for L in ls:
+            if '登録がない廃線' not in L['name']: new.append(L);continue
+            H={}
+            for p in L['paths']: c=p['coords'][len(p['coords'])//2];H.setdefault(at.get((round(c[0],5),round(c[1],5))),[]).append(p)
+            for n,ps in H.items(): new.append(dict(L,paths=ps) if n is None else dict(L,name=n,native=n,han=None,paths=ps,branches=[]))
+        ls=new
     for n,q in O.get('addStations',{}).items():   # 線はあるが駅の登録がない廃線に、町の位置をもとに駅を足す（線の上のいちばん近い点に置く）
         for L in ls:
             if (L.get('native') or L['name'])!=n: continue
@@ -112,7 +121,7 @@ def apply(root,region,ls):
         for t in('trunk','hsr'):
             if L.get(t): e[t]=True
         if v.get('color'): e.update(color=v['color'],colorSource='custom')
-        for a in('text','nickname','wiki','src','future','operator'):
+        for a in('text','nickname','wiki','src','future','operator','more'):
             if v.get(a): e[a]=[dict(when='予定',text=v[a])] if a=='future' and isinstance(v[a],str) else v[a]
         if L.get('route'):   # 運転系統の停車順がある路線は、その順番のまま使う
             many=v.get('branch')
@@ -159,6 +168,7 @@ def apply(root,region,ls):
         t=e.pop('text','');w=e.pop('wiki',[]) or [];src=e.pop('src',[]) or []
         if un: t={'廃線':'OpenStreetMapに名前なしで登録されている廃線をまとめたものです。','狭軌':'OpenStreetMapに名前なしで登録されている狭軌の線をまとめたものです。鉱山などの専用線が多く含まれます。'}.get('廃線' if '廃線' in n else '狭軌' if '狭軌' in n else '','OpenStreetMapに名前なしで登録されている線をまとめたものです。工場や鉱山への専用線、駅の側線などを含みます。')
         elif dead and alive: t=f'{n}のうち、いまは使われていない区間です。'+t
+        m=e.pop('more','');t=t+('' if t.endswith('。') or not t else '。')+m if m else t
         e['summary']=t+('' if t.endswith('。') or not t else '。')+('' if dead or n.startswith('雲山線') or '地下鉄' in n or '路面電車' in n else O.get('note',''))
         if not e['summary']: e['summary']='OpenStreetMapから取り込んだ線です。' if not dead else 'OpenStreetMapで廃線として登録されている線です。廃止の時期は分かっていません。'
         x=sorted((k for k in nat if HG.search(k)),key=lambda k:(k[:1] in '구옛(' ,len(k)))[:2 if len(nat)<3 else 1]
