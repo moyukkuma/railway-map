@@ -112,6 +112,7 @@ def apply(root,region,ls):
         if v.get('status')=='unbuilt': L=dict(L,status='unbuilt',paths=[dict(p,status='unbuilt') for p in L['paths']],branches=[dict(b,stations=[dict(x,status='unbuilt') for x in b['stations']]) for b in L['branches']])
         if v.get('status') or un and O.get('unnamed') and L['status']=='active' and '地下鉄' not in L['name'] and 'レール' not in L['name'] and '路面電車' not in L['name']:   # 旅客列車のない線を貨物線にする
             z=v.get('status') or O['unnamed'];L=dict(L,status=z if L['status']=='active' else L['status'],paths=[dict(p,status=z) if p['status']=='active' else p for p in L['paths']]);L.pop('trunk',None)
+            if z=='construction': L['branches']=[dict(b,stations=[dict(x,status=z) if x['status']=='active' else x for x in b['stations']]) for b in L['branches']]
         if un and CL: L=dict(L,paths=[p for p in L['paths'] if CL.contains(LineString(p['coords']).interpolate(.5,normalized=True))])
         dead=L['status']=='abolished'
         e=G.setdefault((n,dead),dict(L,name=n,paths=[],branches=[],_s={},_n=[],_o=[]))

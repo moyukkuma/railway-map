@@ -2,11 +2,19 @@
 import pickle,json,os,math,re,sys,collections,opencc
 os.chdir('/home/claude/repo');sys.path.insert(0,'tools');import localize
 s2t=opencc.OpenCC('s2t')
-UK=len(sys.argv)>1 and sys.argv[1]=='uk'
-o=pickle.load(open('/tmp/un/uk.pkl' if UK else '/tmp/un/out2.pkl','rb'))
+UK=len(sys.argv)>1
+o=pickle.load(open(f'/tmp/un/{sys.argv[1]}.pkl' if UK else '/tmp/un/out2.pkl','rb'))
 for x in o: x.setdefault('pa',[]);x.setdefault('pb',[])
+PL={}
+if UK and sys.argv[1]!='uk':   # 駅が遠いときに使う町の名前
+    import osmium;from make_uk_overrides import kana as ek;from make_sea_overrides import vkana,pkana
+    for r,f,K in(('irl','ireland-and-northern-ireland',ek),('vn','vietnam',vkana),('ph','philippines',pkana)):
+        PL[r]=[(q.location.lon,q.location.lat,q.tags.get('name:en') if r=='irl' and q.tags.get('name:en') else q.tags['name'],K) for q in osmium.FileProcessor(f'/home/claude/w/{f}-place.osm.pbf',osmium.osm.NODE) if q.tags.get('name') and (r!='irl' or q.tags.get('place')!='suburb')]
+    def town(r,p):
+        q=min(PL[r],key=lambda t:math.hypot((t[0]-p[0])*math.cos(math.radians(p[1])),t[1]-p[1]));d=math.hypot((q[0]-p[0])*math.cos(math.radians(p[1])),q[1]-p[1])*111
+        return (q[3](q[2]) or q[2]) if d<12 else None
 PR=dict(bj='北京',tj='天津',he='河北省',sx='山西省',nw='内モンゴル西部',nm='内モンゴル東部',ln='遼寧省',jl='吉林省',hl='黒竜江省',sh='上海',js='江蘇省',zj='浙江省',ah='安徽省',fj='福建省',jx='江西省',sd='山東省',ha='河南省',hb='湖北省',hn='湖南省',gd='広東省',gx='広西',hi='海南省',cq='重慶',sc='四川省',gz='貴州省',yn='雲南省',xz='チベット',sn='陝西省',gs='甘粛省',qh='青海省',nx='寧夏',xj='新疆')
-if UK: PR=dict(eng='イングランド',sct='スコットランド',wls='ウェールズ',nir='北アイルランド')
+if UK: PR=dict(eng='イングランド',sct='スコットランド',wls='ウェールズ',nir='北アイルランド',irl='アイルランド',vn='ベトナム',ph='フィリピン')
 def J(n):
     n=re.sub('[^一-龥].*$','',n.strip());n=re.sub('(街道|社区|林场)$','',n)
     return localize.jn(s2t.convert(n)).translate(str.maketrans('獨鄉裏勻晉','独郷里匀晋'))
@@ -16,6 +24,7 @@ def place(st,pl):
     return J(c[0][1]) if c else re.sub('（.*','',st[0]) if st[1]<15 else None
 def loc(x):
     a,b=place(x['na'],x['pa']),place(x['nb'],x['pb'])
+    if PL: a=a if a and x['na'][1]<4 else town(x['r'],x['a']) or a;b=b if b and x['nb'][1]<4 else town(x['r'],x['b']) or b
     if not a and not b: return None
     if not a or not b or a==b: return f'{a or b}の近く'
     if UK and x['km']>2.2*x['span']+2: return f'{a}・{b}の近く'
@@ -36,6 +45,18 @@ SK=[W('昆一鉄路 - Wikipedia','https://zh.wikipedia.org/zh-cn/%E6%98%86%E4%B8
 YS='禹州と、焼き物の町の神垕を結んだ、線路の幅76cmの貨物線です。許昌〜郸城の小さな鉄道（禹郸鉄路）を延ばす形で、1972年に造られました。石炭などを運び、2009年ごろに止まりました（2008年とする記録もあります）。'
 SY=[W('許昌網（小さな鉄道の歴史）','http://www.21xc.com/content/202104/02/c478662.html'),W('河南の狭軌鉄道の記録','http://www.360doc.com/content/23/1217/10/80938719_1107846670.shtml')]
 # 地域, 範囲[西,南,東,北], 名前, 色, 説明, 出典
+DL='タップチャム〜ダラット線（ダラットの登山鉄道）';NM_='北本線（マニラ〜ダグパン〜サンフェルナンド・PNR）';BG='ボード・ナ・モナの泥炭の鉄道';CL='キャヴァン・アンド・リートリム鉄道';SG='ネグロス島の砂糖工場の鉄道'
+WQ=[]
+for r_,b_,n_,c_,t_ in (('vn',[108.4,11.5,109,12.0],DL,None,None),('ph',[120.25,16.3,120.5,17.0],NM_,None,None),('ph',[120.3,15.85,120.46,16.25],NM_,None,None),('ph',[121.0,13.7,121.2,14.02],'バタンガス線',None,None),
+('ph',[120.5,15.44,121.05,16.0],'タルラックの東の支線（サンホセ線・サンキンティン線）','#5a6a2a','北本線のタルラックやパニキのあたりから東へ分かれ、米どころのサンホセやサンキンティンの方へ向かった線とみられます。'),
+('ph',[121.22,14.1,121.5,14.35],'サンタクルス・パグサンハン線（ラグナ湖の南）','#3a7a6a','カレッジのあたりから、ラグナ湖の南の岸を通って、サンタクルスや、滝で知られるパグサンハンの方へ向かった線とみられます。'),
+('ph',[122.5,10.7,123.2,11.6],SG,'#9a7a2a','ネグロス島のまわりで、サトウキビを工場へ運んだ小さな鉄道の跡とみられます。'),
+('irl',[-10.1,53.2,-9.0,53.55],'クリフデン線（ゴールウェイ〜クリフデン）','#7a4a6a','ゴールウェイから、湖と山の美しいコネマラを通って大西洋の町クリフデンへ向かった線です。1895年に開業し、1935年に廃止されました。跡は「コネマラ・グリーンウェイ」という道にする工事が進んでいます。'),
+('irl',[-9.95,54.05,-9.4,54.25],BG,None,None),('irl',[-7.85,52.55,-7.55,52.75],BG,None,None),
+('irl',[-7.17,52.26,-6.5,52.5],'ニューロス線（ウォーターフォード〜ニューロス〜マクマイン）','#4a7a5a','ウォーターフォードから、川の港町ニューロスを通って、ダブリン〜ロスレア線へつながった線です。1963年に旅客列車がなくなりました。'),
+('irl',[-9.1,53.7,-8.5,54.2],'西部鉄道回廊（リムリック〜ゴールウェイ〜スライゴー）',None,None),('irl',[-8.0,52.05,-7.3,52.25],'ウォーターフォード〜マロー線',None,None),('irl',[-10.35,51.88,-9.7,52.13],'ヴァレンティア・ハーバー線',None,None),
+('irl',[-8.2,54.0,-7.6,54.15],CL,None,None),('irl',[-7.95,53.83,-7.75,54.05],CL,None,None),('irl',[-7.26,54.05,-6.6,54.2],'ダンドーク〜クローンズ〜エニスキレン線','#5a5a9a','ダンドークからクローンズを通ってエニスキレンへ、アイルランドの北を横切った線です。いまの国境を何度もまたいでいました。1957年に、北アイルランド側の決定でほとんどが廃止されました。'),
+('irl',[-7.47,53.7,-7.3,54.02],'キャヴァン支線',None,None),('irl',[-8.3,54.45,-8.1,54.52],'エニスキレン・バンドラン鉄道',None,None)): WQ.append((r_,b_,n_,c_,t_,[]))
 M=[('gs',[102.6,36.95,103.2,37.65],'蘭新線の旧線（烏鞘嶺ごえ）','#a0502b',WS,SW),
 ('xj',[93.6,41.4,95.1,42.7],'蘭新線の旧線（紅柳河〜煙墩）','#a0502b',XJ,SX),
 ('fj',[117.9,26.75,118.3,27.05],'建西森林鉄路','#4a7a3a',JX,SJ),
@@ -57,7 +78,7 @@ M=[('gs',[102.6,36.95,103.2,37.65],'蘭新線の旧線（烏鞘嶺ごえ）','#a
 HN=lambda h:'浙贛線' if ('浙贛' in h and '滬昆線' in h and '湘黔' not in h) else '湘黔・貴昆線' if '湘黔線' in h else '滬杭線' if '滬杭甬' in h else re.sub('（.*','',h)
 import io,contextlib
 HERE={}
-for r in PR:
+for r in {x['r'] for x in o}:
     with contextlib.redirect_stdout(io.StringIO()): HERE[r]={L['name'] for L in localize.apply('.',r,json.load(open(f'src/regions/{r}.osm.json'))) if UK or L['status'] in('active','freight')}
     if UK: HERE[r]|={n.replace('（廃止区間）','') for n in HERE[r]}
 G={};stat=collections.Counter()
@@ -65,8 +86,8 @@ def put(r,n,x,**k):
     g=G.setdefault((r,n),dict(k,name=n,xs=[]));g['xs'].append(x)
 for x in o:
     r=x['r'];m=x['paths'][len(x['paths'])//2]
-    e=next((e for e in M if e[0]==r and e[1][0]<=m[0]<=e[1][2] and e[1][1]<=m[1]<=e[1][3]),None)
-    if e and not(spur(x) and r not in('ha','hi','he','gs','xj')): put(r,e[2],x,kind='m',color=e[3],text=e[4],src=e[5]);stat['資料か場所で特定']+=x['km'];continue
+    e=next((e for e in M+WQ if e[0]==r and e[1][0]<=m[0]<=e[1][2] and e[1][1]<=m[1]<=e[1][3]),None)
+    if e and not(spur(x) and r not in('ha','hi','he','gs','xj','irl','vn','ph')): put(r,e[2],x,kind='m',color=e[3],text=e[4],src=e[5]);stat['資料か場所で特定']+=x['km'];continue
     if x['host'] and not spur(x):
         h=x['host']
         if '跡' in h or '旧線' in h: put(r,h,x,kind='m',color=None,text=None,src=None);stat['旧線']+=x['km'];continue

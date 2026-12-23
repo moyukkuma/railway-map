@@ -190,8 +190,8 @@
 "text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
 },
 "Castleblayney, Keady & Armagh Railway": {
-"name": "Castleblayney・キーディ・アーマー鉄道",
-"color": "#7a4a7a",
+"name": "カースルブレイニー・キーディ・アーマー鉄道",
+"color": "#3a7a6a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -298,8 +298,8 @@
 ]
 },
 "GNR Cavan & Clones Branch": {
-"name": "GNR Cavan・Clones 支線",
-"color": "#7a6a2a",
+"name": "キャヴァン・クローンズ支線",
+"color": "#8a5a3a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -310,8 +310,8 @@
 "nickname": "GNR Cavan & Clones Branch"
 },
 "GNR Cookstown Branch": {
-"name": "GNR クックスタウン支線",
-"color": "#5a5a8a",
+"name": "クックスタウン支線",
+"color": "#3a5a6a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -339,7 +339,7 @@
 "nickname": "Glenanne -Loughgilly Tramway"
 },
 "Great Northern Railway (Ireland)": {
-"name": "グレート・ノーザン鉄道",
+"name": "グレート・ノーザン鉄道 (Ireland",
 "color": "#3a7a6a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
@@ -347,12 +347,11 @@
 "Beeching cuts - Wikipedia",
 "https://en.wikipedia.org/wiki/Beeching_cuts"
 ]
-],
-"nickname": "Great Northern Railway (Ireland)"
+]
 },
 "Great Northern Railway (Ireland) - (Scarva & Banbridge branch)": {
-"name": "グレート・ノーザン鉄道（Scarva・バンブリッジ支線）",
-"color": "#9a6a3a",
+"name": "グレート・ノーザン鉄道 (Scarva・バンブリッジ支線",
+"color": "#3a7a6a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -448,8 +447,8 @@
 "nickname": "Londonderry and Enniskillen Railway"
 },
 "Londonderry and Lough Swilly Railway": {
-"name": "ロンドンデリー・Lough Swilly 鉄道",
-"color": "#3a5a6a",
+"name": "ロンドンデリー・ロッホ・スウィリー鉄道",
+"color": "#8a4a5a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -508,8 +507,8 @@
 "text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
 },
 "Sligo, Leitrim and Northern Counties Railway": {
-"name": "スライゴー・Leitrim・ノーザン・カウンティーズ鉄道",
-"color": "#3a5a6a",
+"name": "スライゴー・リートリム・ノーザン・カウンティーズ鉄道",
+"color": "#8a4a5a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -929,7 +928,7 @@
 "name": "バンドラン・ジャンクション"
 },
 "Strabane": {
-"name": "Strabane"
+"name": "ストラバン"
 },
 "Fintona Junction": {
 "name": "Fintona Junction"
@@ -974,7 +973,7 @@
 "name": "Ballygowan halt"
 },
 "Leitrim": {
-"name": "Leitrim"
+"name": "リートリム"
 },
 "Magheraberg": {
 "name": "Magheraberg"

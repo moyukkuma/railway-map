@@ -11,6 +11,10 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SRC=ROOT+'/src/
 cfg=json.load(open(SRC+'config.json'));SHARD=40
 J=lambda o,p:(os.makedirs(os.path.dirname(p),exist_ok=True),json.dump(o,open(p,'w'),ensure_ascii=False,separators=(',',':')))
 rd=lambda p:[round(p[0],5),round(p[1],5)]
+def LP(L):   # 建設中・計画の区間の長さ(km)。長い線は、引いた地図でも出す
+    if '_lp' not in LPC.setdefault(L['id'],{}): LPC[L['id']]['_lp']=sum((((a[0]-b[0])*.85)**2+(a[1]-b[1])**2)**.5*111 for p in L['paths'] if p['status'] in('construction','planned') for a,b in zip(p['coords'],p['coords'][1:]))
+    return LPC[L['id']]['_lp']
+LPC={}
 GROUP=dict(active='a',hsr='a',freight='f',suspended='a',former='a',dedicated='b',road='b',reused='b',abolished='x',construction='p',planned='p',unbuilt='p')
 def merged(paths):
     """同じ種類の細切れの線をつなぐ（破線の乱れと路線名の途切れを防ぐ）"""
@@ -57,7 +61,7 @@ for f in files:
             pr=dict(id=L['id'],n=L['name'].replace('（廃止区間）',''),s='hsr' if L.get('hsr') and s=='active' else s,c=L['color'],g=g,t=tr)
             if a: pr['a']=1
             if '登録がない' in L['name']: pr['u']=1
-            feats[ts]['lines'].append(dict(type='Feature',properties=pr,tippecanoe=dict(minzoom=2 if tr and s!='abolished' else 5),geometry=dict(type='LineString',coordinates=cs)))
+            feats[ts]['lines'].append(dict(type='Feature',properties=pr,tippecanoe=dict(minzoom=2 if tr and s!='abolished' else 3 if s in('construction','planned') and LP(L)>150 else 5),geometry=dict(type='LineString',coordinates=cs)))
         n=i//SHARD;D={k:v for k,v in L.items() if k not in('paths','trunk')};D['bbox']=[round(v,4) for v in bb]
         for b in D.get('branches',[]):
             for s in b['stations']: s['ll']=rd(s['ll'])

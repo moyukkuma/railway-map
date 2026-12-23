@@ -937,9 +937,8 @@
 "nickname": "Mayflower Line"
 },
 "Methley Junction to Whitwood Junction Curve (Castleford)": {
-"name": "Methley ジャンクション〜Whitwood ジャンクションの短絡線（カースルフォード）",
-"color": "#4a6a8a",
-"nickname": "Methley Junction to Whitwood Junction Curve (Castleford)"
+"name": "Methley ジャンクション〜Whitwood ジャンクション Curve (Castleford",
+"color": "#3a5a6a"
 },
 "Mid-Kent Line": {
 "name": "ミッド・ケント線",
@@ -1891,8 +1890,8 @@
 "text": "短い廃線をまとめたものです。"
 },
 "Alexandra Park Branch (GER)": {
-"name": "アレクサンドラ・パーク支線（GER）",
-"color": "#8a5a3a",
+"name": "アレクサンドラ・パーク支線 (GER",
+"color": "#8a4a5a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -2660,9 +2659,8 @@
 "text": "短い線をまとめたものです。"
 },
 "Bakerloo Line extension (planned, safeguarded route)": {
-"name": "ベーカールー線 extension",
-"color": "#8a4a5a",
-"nickname": "Bakerloo Line extension (planned, safeguarded route)"
+"name": "ベーカールー線 extension (planned・safeguarded ルート",
+"color": "#8a5a3a"
 },
 "Bakerloo line": {
 "name": "ロンドン地下鉄 ベーカールー線",
@@ -3676,7 +3674,7 @@
 "nickname": "Boars Head to Adlington Branch"
 },
 "Bodmin & Wadebridge Railway (Wenfordbridge Branch)": {
-"name": "ボドミン・ウェイドブリッジ鉄道（Wenfordbridge 支線）",
+"name": "ボドミン・ウェイドブリッジ鉄道 (Wenfordbridge 支線",
 "color": "#7a6a2a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
@@ -6371,16 +6369,15 @@
 "text": "短い廃線をまとめたものです。"
 },
 "Cramlington Colliery Railway (Dudley Branch)": {
-"name": "Cramlington 炭鉱鉄道（ダドリー支線）",
-"color": "#5a7a4a",
+"name": "Cramlington Colliery鉄道 (Dudley 支線",
+"color": "#4a7a8a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
 "Beeching cuts - Wikipedia",
 "https://en.wikipedia.org/wiki/Beeching_cuts"
 ]
-],
-"nickname": "Cramlington Colliery Railway (Dudley Branch)"
+]
 },
 "Cramlington Colliery Railway (East Hartford Branch)": {
 "name": "工場・炭鉱・港の短い線（イングランド）",
@@ -10829,8 +10826,8 @@
 "text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
 },
 "Horsham & Guildford Direct Railway (LBSC)": {
-"name": "ホーシャム・ギルドフォード直通鉄道（LBSC）",
-"color": "#8a5a3a",
+"name": "ホーシャム・ギルドフォード・ダイレクト鉄道 (LBSC",
+"color": "#3a7a6a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -14844,14 +14841,12 @@
 "text": "短い線をまとめたものです。"
 },
 "Northern Line (High Barnet Branch)": {
-"name": "ノーザン線（ハイ・バーネット支線）",
-"color": "#4a7a8a",
-"nickname": "Northern Line (High Barnet Branch)"
+"name": "ノーザン線 (High・バーネット支線",
+"color": "#3a7a6a"
 },
 "Northern Line (Mill Hill East Branch)": {
-"name": "ノーザン線（ミル・ヒル・イースト支線）",
-"color": "#8a4a5a",
-"nickname": "Northern Line (Mill Hill East Branch)"
+"name": "ノーザン線 (Mill・ヒル・イースト支線",
+"color": "#3a7a6a"
 },
 "Northern line": {
 "name": "ロンドン地下鉄 ノーザン線",
@@ -15574,8 +15569,8 @@
 "nickname": "Philips Park and Ashburys Branch"
 },
 "Phoenix Branch": {
-"name": "Phoenix 支線",
-"color": "#7a6a2a",
+"name": "フェニックス支線",
+"color": "#4a7a8a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -15596,9 +15591,8 @@
 "text": "短い廃線をまとめたものです。"
 },
 "Piccadilly Line (Heathrow Branch)": {
-"name": "ピカデリー線（ヒースロー支線）",
-"color": "#3a7a6a",
-"nickname": "Piccadilly Line (Heathrow Branch)"
+"name": "ピカデリー線 (Heathrow 支線",
+"color": "#7a4a7a"
 },
 "Piccadilly Line (Heathrow T4 Loop)": {
 "name": "短絡線・駅の中の線（イングランド）",
@@ -18054,8 +18048,8 @@
 "text": "短い廃線をまとめたものです。"
 },
 "South Hetton Railway (Pesspool Branch)": {
-"name": "サウス Hetton 鉄道（Pesspool 支線）",
-"color": "#7a4a7a",
+"name": "サウス Hetton鉄道 (Pesspool 支線",
+"color": "#3a7a6a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -19472,8 +19466,8 @@
 "nickname": "Thames Haven Branch"
 },
 "Thames Junction Branch (LB&SCR)": {
-"name": "テムズ・ジャンクション支線（LB&SCR）",
-"color": "#5a5a8a",
+"name": "テムズ・ジャンクション支線 (LB&SCR",
+"color": "#9a6a3a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
@@ -20619,9 +20613,8 @@
 "nickname": "Waterhouses Branch"
 },
 "Waterhouses Branch (Leek Brook Junction to Caldon Low)": {
-"name": "ウォーターハウジズ支線（リーク・ブルック・ジャンクション〜コールドン・ロウ）",
-"color": "#4a6a8a",
-"nickname": "Waterhouses Branch (Leek Brook Junction to Caldon Low)"
+"name": "ウォーターハウジズ支線 (Leek・ブルック・ジャンクション〜コールドン・ロウ",
+"color": "#3a5a6a"
 },
 "Watering Island Jetty Line": {
 "name": "短い廃線（イングランド）",
@@ -21397,16 +21390,15 @@
 "nickname": "Wilton ICI Branch"
 },
 "Wilts, Somerset and Weymouth Railway (Devizes Branch)": {
-"name": "ウィルトシャー・サマセット・ウェイマス鉄道（ディヴァイゼズ支線）",
-"color": "#7a4a7a",
+"name": "ウィルトシャー・サマセット・ウェイマス鉄道 (Devizes 支線",
+"color": "#3a5a6a",
 "text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
 "src": [
 [
 "Beeching cuts - Wikipedia",
 "https://en.wikipedia.org/wiki/Beeching_cuts"
 ]
-],
-"nickname": "Wilts, Somerset and Weymouth Railway (Devizes Branch)"
+]
 },
 "Wimberry Branch": {
 "name": "短い廃線（イングランド）",
@@ -28420,7 +28412,7 @@
 "name": "Cross Hands Halt"
 },
 "New Passage Halt": {
-"name": "New Passage Halt"
+"name": "ニュー・パッセージ停留所"
 },
 "Chittening Platform": {
 "name": "Chittening Platform"
@@ -35407,7 +35399,7 @@
 "name": "Cinderhill"
 },
 "Phoenix Park": {
-"name": "Phoenix Park"
+"name": "フェニックス・パーク"
 },
 "Ryeford": {
 "name": "Ryeford"
@@ -35476,10 +35468,10 @@
 "name": "オールド・オーク・レーン停留所"
 },
 "New Passage Pier": {
-"name": "New Passage Pier"
+"name": "ニュー・パッセージ・ピア"
 },
 "New Passage": {
-"name": "New Passage"
+"name": "ニュー・パッセージ"
 },
 "Newbiggin-by-the-Sea": {
 "name": "Newbiggin-by-the-Sea"
@@ -37735,7 +37727,7 @@
 "name": "Cavendish"
 },
 "Clare": {
-"name": "Clare"
+"name": "クレア"
 },
 "Glemsford": {
 "name": "Glemsford"

@@ -2,8 +2,8 @@ import sys,json,math,io,contextlib,pickle;sys.path.insert(0,'/home/claude/repo/t
 from shapely.geometry import LineString,MultiLineString,Point
 from shapely.ops import unary_union
 import os;os.chdir('/home/claude/repo')
-UK=len(sys.argv)>1 and sys.argv[1]=='uk';OUTF='/tmp/un/uk.pkl' if UK else '/tmp/un/out.pkl'
-CN='eng sct wls nir'.split() if UK else 'bj tj he sx nw nm ln jl hl sh js zj ah fj jx sd ha hb hn gd gx hi cq sc gz yn xz sn gs qh nx xj'.split()
+G0=sys.argv[1] if len(sys.argv)>1 else '';UK=bool(G0);OUTF=f'/tmp/un/{G0}.pkl' if UK else '/tmp/un/out.pkl'   # 引数 uk か、irl,vn,ph のような地域の並び。なしは中国
+CN=('eng sct wls nir'.split() if G0=='uk' else G0.split(',')) if UK else 'bj tj he sx nw nm ln jl hl sh js zj ah fj jx sd ha hb hn gd gx hi cq sc gz yn xz sn gs qh nx xj'.split()
 km=lambda c:sum(math.hypot((p[0]-q[0])*math.cos(math.radians(p[1])),p[1]-q[1])*111.32 for p,q in zip(c,c[1:]))
 D={}
 for r in CN:

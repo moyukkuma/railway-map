@@ -17,8 +17,9 @@ def kana(s,strict=True):
     for x in o:
         e=bool(re.match('[A-Za-z0-9]',x));r+=('・' if r and not(e or p) and not re.search('^(空港|大学|病院|停留所)$',x) else ' ' if r and (e or p) else '')+x;p=e
     return r
-TY=[(r'Main Line$','本線'),(r'Light Railway( Company)?$','軽便鉄道'),(r'Narrow Gauge Railway$','狭軌鉄道'),(r'Suburban Railway$','近郊鉄道'),(r'Union Railway$','連合鉄道'),(r'Military Railway$','軍用鉄道'),(r'Quarry (Railway|Tramway|Line)$','採石場の鉄道'),(r'Quarry Branch( Line)?$','採石場の支線'),(r'Colliery (Railway|Line|Tramway)$','炭鉱鉄道'),(r'Colliery Branch( Line)?$','炭鉱の支線'),(r'(Colliery|Collieries)$','炭鉱の線'),(r'Mineral (Railway|Line|Branch|Tramway)$','鉱山鉄道'),(r'Ironstone Railway$','鉄鉱山の鉄道'),(r'Joint Railway$','共同鉄道'),(r'Joint Line$','共同線'),(r'Direct Railway$','直通鉄道'),(r'Branch Railway$','支線'),(r'(Goods|Freight) (Branch|Line)( Line)?$','貨物線'),(r'Branch( Line)?$','支線'),(r'(Railway )?(Path|Walkway|Trail)$','線の跡の道'),(r'(Wagonway|Waggonway)$','馬車軌道'),(r'(Tramway|Tramroad)$','軌道'),(r'Extension( Railway| Line)?$','延長線'),(r'Loop( Line)?$','ループ線'),(r'Relief Line$','の緩行線'),(r'Avoiding Line$','の迂回線'),(r'(Curve|Chord|Spur|Link|Link Line|Line Link)$','の短絡線'),(r'(Sidings?|Loops)$','の側線'),(r'Test Track$','試験線'),(r'(Railway|Railroad)( Company)?$','鉄道'),(r'Lines?$','線'),(r'Canal$','運河の軌道')]
+TY=[(r'Main Line$','本線'),(r'Light Railway( Company)?$','軽便鉄道'),(r'Narrow Gauge Railway$','狭軌鉄道'),(r'Suburban Railway$','近郊鉄道'),(r'Union Railway$','連合鉄道'),(r'Military Railway$','軍用鉄道'),(r'Quarry (Railway|Tramway|Line)$','採石場の鉄道'),(r'Quarry Branch( Line)?$','採石場の支線'),(r'Colliery (Railway|Line|Tramway)$','炭鉱鉄道'),(r'Colliery Branch( Line)?$','炭鉱の支線'),(r'(Colliery|Collieries)$','炭鉱の線'),(r'Mineral (Railway|Line|Branch|Tramway)$','鉱山鉄道'),(r'Ironstone Railway$','鉄鉱山の鉄道'),(r'Joint Railway$','共同鉄道'),(r'Joint Line$','共同線'),(r'Direct Railway$','直通鉄道'),(r'Branch Railway$','支線'),(r'(Goods|Freight) (Branch|Line)( Line)?$','貨物線'),(r'Branch( Line)?$','支線'),(r'(Railway )?(Path|Walkway|Trail|Greenway|Railway Walk)$','線の跡の道'),(r'(Wagonway|Waggonway)$','馬車軌道'),(r'(Tramway|Tramroad)$','軌道'),(r'Extension( Railway| Line)?$','延長線'),(r'Loop( Line)?$','ループ線'),(r'Relief Line$','の緩行線'),(r'Avoiding Line$','の迂回線'),(r'(Curve|Chord|Spur|Link|Link Line|Line Link)$','の短絡線'),(r'(Sidings?|Loops)$','の側線'),(r'Test Track$','試験線'),(r'(Railway|Railroad)( Company)?$','鉄道'),(r'Lines?$','線'),(r'Canal$','運河の軌道')]
 def line(n):
+    n=re.sub(r'^(GS ?& ?WR?|G\.S\. & W\.Railway,|GSWR|MGWR|M\.G\.W\.R|M&GW|GNR|GN|Great Southern and Western( Railway)?|IÉ)\s+(?=\S)','',n).strip('() ')
     n=re.sub(r'^(NEM\d|MGE|SRS [\d.]+|Strategic Rail Route \d+)\s*:?\s*','',n);n=re.sub(r'\s*\((trackage|Goods Line|[^)]*(Via Arrival|planned)[^)]*)\)|\s*[Tt]rackage$|\bM&GN$','',n).strip();n=re.sub(r'^(Dart [ABC]) - ','',n);n=n.replace(' And ',' and ').replace('Trackage','').strip();n=re.sub(r'\bJn\b|\bJcn\b|\bJuction\b','Junction',n)
     n=re.sub(r'\s*\((Ireland|Leicester|Sutton|North Fife|Proof House Junction)\)','',n);n=re.sub(r'(Railway) [-–] ',r'\1 ',n)
     ex='';m=re.search(r'\s*\(([^)]+)\)\s*$',n)
@@ -145,8 +146,48 @@ tube('Bakerloo line','ベーカールー線','#b36305','1906年に開業しま�
 ('Larne Line','ラーン線','#8a5a3a','ベルファストから港町のラーンへ向かう線です。'),('Bangor Line','バンガー線','#8a3a5a','ベルファストから海辺のバンガーへ向かう線です。1865年に全線が開業しました。'),('Portrush Branch','ポートラッシュ支線','#3a8a8a','コールレーンから行楽地のポートラッシュへ向かう線です。'),
 ('Londonderry and Enniskillen Railway','ロンドンデリー・アンド・エニスキレン鉄道','#6a4a7a','デリーからオマーを通ってエニスキレンへ向かった線です。1850年代に開業し、1957〜1965年に廃止されました。'),
 ('Belfast and County Down Railway','ベルファスト・アンド・カウンティ・ダウン鉄道','#7a2a3a','ベルファストからダウンパトリックやニューカッスルへ向かった鉄道です。バンガー線を残して、1950年に廃止されました。')]
+# アイルランド共和国だけの線
+IT=W('アイルランド鉄道保存協会（鉄道の歴史）','https://steamtrainsireland.com/museum-tickets/learning/irish-railway-history');NG=WP('List of narrow-gauge railways in Ireland','List_of_narrow-gauge_railways_in_Ireland');IRT=W('Irish Times（2026年11月）','https://www.irishtimes.com/ireland/2026/11/14/western-railway-investment-can-transform-economy-and-housing-in-west-of-ireland/')
+MI=[('IÉ Dublin [–-] Cork|(Up|Down|Relief) (Fast|Slow|Main).*|Osberstown.*|Dan Donovan Tunnel|Mallow Viaduct','ダブリン〜コーク本線','#1a6a3a','ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。'),
+('Great Northern Railway Main Line','ダブリン〜ベルファスト本線（アイルランド側）','#2a5a9a','ダブリンのコノリー駅から、ドロヘダ、ダンドークを通って北アイルランドのベルファストへ向かう幹線です。国境をこえる特急「エンタープライズ」が走ります。ドロヘダでは、1855年に完成したボイン高架橋を渡ります。'),
+('Dublin-Mullingar|Sligo Line','ダブリン〜スライゴー線','#4a7a2a','ダブリンから、マリンガー、ロングフォードを通って、北西の港町スライゴーへ向かう線です。1862年に全線が開業しました。'),
+('Dublin–Rosslare railway line|Bray Hd.*','ダブリン〜ロスレア線','#2a7a8a','ダブリンから、海辺のブレイ、ウェックスフォードを通って、船の港のロスレアへ向かう線です。ブレイの先では、海のがけにそって走ります。'),
+('Mayo Line','メイヨー線（アスローン〜ウェストポート）','#6a6a2a','アスローンから、西の海辺のウェストポートへ向かう線です。'),('Ballina Branch','バリナ支線',None,None),
+('Athlone Branch','ポーターリントン〜アスローン線',None,None),
+('Waterford and Limerick Railway','リムリック・ジャンクション〜ウォーターフォード線','#7a5a2a','リムリックとウォーターフォードを結ぶ、列車の少ない線です。1854年に全線が開業しました。'),
+('South Kerry Line','マロー〜トラリー線（ケリー線）','#5a7a4a','マローから、国立公園のある観光地キラーニーを通ってトラリーへ向かう線です。1859年に全線が開業しました。'),
+('Western Railway Corridor','西部鉄道回廊（リムリック〜ゴールウェイ〜スライゴー）','#a0502b','アイルランドの西を南北に結ぶ線です。もとはリムリックからスライゴーまでの約240kmを、1859〜1895年に少しずつ造りました。1960〜70年代に列車がなくなりましたが、エニス〜アセンライは2010年3月に復活しました。',[WP('Western Railway Corridor','Western_Railway_Corridor'),W('RTÉ（2026年12月）','https://www.rte.ie/news/regional/2026/1201/1601366-athenry-claremorris-rail-line/'),IRT],'アセンライ〜テューアム〜クレアモリスの約50kmも復活させることになりました。本体の工事は2028年に始まり、2030年か2031年に列車を走らせる目標です。'),
+('Foynes Branch','フォインズ支線（リムリック〜フォインズ港）','#8a4a2a','リムリックからシャノン川の港フォインズへ向かう線です。2001年ごろから列車がなくなっていましたが、貨物列車のために造り直しました。',[IRT],'試運転をしていて、2027年の初めに貨物の線として開業する見込みです。','construction'),
+('Limerick - Ballybrophy railway line|Ballybrophy Line','リムリック〜バリブロフィ線',None,'ニーナ、ロスクレイを通る、列車の少ない線です。'),
+('Cobh Line|IÉ Cork [–-] Cobh','コーク〜コーヴ線','#3a7a7a','コークから港町のコーヴへ向かう線です。昔のコーヴ（クイーンズタウン）は、1912年にタイタニック号が最後に寄った港です。'),
+('Youghal Line','コーク〜ミドルトン〜ヨール線','#5a8a6a','1963年に定期の旅客列車がなくなった線です。グラウンソーン〜ミドルトンは2009年7月に復活し、その先のヨールまでは歩く道になりました。'),
+('Dublin Area Rapid Transit.*','DART（ダブリン近郊電車）','#3a9a3a','ダブリン湾にそって、北のホウスやマラハイドから、都心を通って南のブレイ、グレイストーンズへ走る電車です。1984年7月に開業しました。ピアース〜ダン・レアリーは、1834年12月17日に開業したアイルランドで最初の鉄道（ダブリン・キングズタウン鉄道）の道すじです。',[WP('Dublin and Kingstown Railway','Dublin_and_Kingstown_Railway'),W('アイルランド国鉄 Rail2050','https://www.irishrail.ie/_kontent/d2e85689-fbf9-010a-a02e-587ed94b5032/9fefc785-3b4c-49ff-8752-a384973d0e71/Rail2050.pdf')],'メイヌースやキルデア、ドロヘダの方へ電車を広げる「DART+」の計画が進んでいます。'),
+('Dublin & South East Railway \\(Harcourt St. Branch\\)','ハーコート・ストリート線（廃線）','#7a2a5a','ダブリンの街の南を走った線です。1854年7月に開業し、1958年12月31日に廃止されました。45年ほどたって、跡の一部をルアスのグリーン線が走るようになりました。',[WP('Harcourt Street railway line','Harcourt_Street_railway_line')]),
+('Luas Green Line.*|Luas Cross City','ルアス グリーン線（ダブリンの路面電車）','#1a9a4a','2004年6月に開業した、ダブリンの新しい路面電車です。南側は、1958年に廃止されたハーコート・ストリート線の跡を走ります。2017年12月に、都心を通ってブルームブリッジまで延びました。',[WP('Harcourt Street railway line','Harcourt_Street_railway_line')]),
+('Luas Red Line.*','ルアス レッド線（ダブリンの路面電車）','#d0302a','2004年9月に開業しました。都心のコノリー駅や港から、西のタラトへ向かいます。'),
+('Luas Finglas','ルアス フィングラス延長線（計画）','#1a9a4a','グリーン線を、ブルームブリッジから北のフィングラスへ延ばす計画です。'),
+('Metrolink','メトロリンク（ダブリンの地下鉄・計画）','#7a4ab0','ダブリンの都心から空港を通って北のソーズへ向かう、アイルランドで最初の地下鉄の計画です。'),
+('Proposed Navan Rail Line.*|Future Dublin to Navan Rail Line','ナヴァン延長線（計画）','#8a8a4a','いまの終点のM3パークウェイから、ナヴァンまで線路を延ばす計画です。昔の線は1963年に廃止されました。',[WP('M3 Parkway railway station','M3_Parkway_railway_station'),W('IrishCycle（2026年11月）','https://irishcycle.com/2026/11/12/navan-railway-reopening-plan-goes-to-second-round-of-public-consultation/comment-page-1/')],'2030〜2035年の完成をめざし、2026年の秋に2回目の意見の募集をしました。'),
+('Limerick Greenway|North Kerry Line','ノース・ケリー線（リムリック〜トラリー）','#8a5a2a','リムリックから、リストウェルを通ってトラリーへ向かった、長さ約113kmの線です。1880年12月に全線が開業し、1963年に旅客列車、1978年2月に貨物列車がなくなりました。跡は「リムリック・グリーンウェイ」などの、自転車と歩く人の道になっています。',[WP('Limerick–Tralee railway line','Limerick%E2%80%93Tralee_railway_line')]),
+('Lartigue Monorail','ラルティーグ・モノレール（リストウェル〜バリバニオン）','#b04a1a','三角の台の上の1本のレールに、車両をまたがせて走らせた、とても変わった蒸気機関車のモノレールです。1888年に開業し、リストウェルからバリバニオンまで約14kmを走りましたが、1924年に廃止されました。いまはリストウェルで、短い区間を復元したものが走っています。',[IT,NG]),
+('West Clare Railway.*','ウェスト・クレア鉄道','#4a6a2a','エニスから大西洋の海辺のキルラッシュ、キルキーへ向かった、線路の幅914mmの鉄道です。1887年に開業し、1961年1月に廃止されました。アイルランドで最後まで残った、公共の狭い線路の鉄道でした。遅れることを歌にされたことでも知られます。',[IT,NG]),
+('Tralee (and|&|to) Dingle Light (Railway|Eailway)|Tralee and Blennerville.*','トラリー・アンド・ディングル軽便鉄道','#7a3a2a','トラリーから、山をこえて西の端の港町ディングルへ向かった、約51kmの狭い線路の鉄道です。1891年に開業し、1953年に廃止されました。',[NG]),
+('Schull and Skibbereen Railway','スカル・アンド・スキバリーン鉄道','#5a4a7a','南西の海辺を走った、約25kmの狭い線路の鉄道です。1886年に開業し、1947年に廃止されました。',[NG]),
+('Cavan & Leitrim Railway','キャヴァン・アンド・リートリム鉄道','#6a7a3a','ドロモッドから、アリグナの炭鉱の方へ走った狭い線路の鉄道です。1887年に開業し、1959年に廃止されました。ドロモッドの駅で、短い保存鉄道が動いています。',[NG]),
+('Letterkenny and Burtonport Extension Railway|Owencarrow Viaduct','レターケニー〜バートンポート線','#2a6a7a','ドニゴールの山と荒れ地を通って、西の端の漁港バートンポートへ向かった狭い線路の鉄道です。1903年に開業し、1940年代に廃止されました。1925年1月には、オーウェンカロウ高架橋で列車が強い風に吹き落とされる事故がありました。',[NG]),
+('Londonderry and Lough Swilly Railway','ロンドンデリー・アンド・ロッホ・スウィリー鉄道','#3a5a8a','デリーから、バンクラナやレターケニーへ走った鉄道です。1953年に廃止されたあとも、会社は2014年までバスを走らせていました。'),
+('Donegal .*|Finn Valley Railway|Strabane and Letterkenny Railway','ドニゴール鉄道（狭い線路の鉄道）','#a03a3a','ドニゴール県の街や港を結んだ、線路の幅914mmの鉄道の網です。早くからディーゼルカーを使ったことで知られます。1959年の終わりに、最後の区間が廃止されました。',[NG]),
+('Westport Achill Railway','アキル支線（ウェストポート〜アキル）','#4a5a8a','ウェストポートからアキル島の手前まで、大西洋の海辺を走った線です。1895年に全線が開業し、1937年に廃止されました。跡は「グレート・ウェスタン・グリーンウェイ」という人気の道になっています。'),
+('South Wexford Line|Barrow (Bridge|Viaduct)|Fishguard & Rosslare Railway','南ウェックスフォード線（ロスレア〜ウォーターフォード）','#7a4a3a','船の港のロスレアとウォーターフォードを結ぶために、1906年に開業した線です。長さ約650mのバロー橋を渡ります。2010年9月に旅客列車がなくなりました。',[W('アイルランド国鉄 Rail2050','https://www.irishrail.ie/_kontent/d2e85689-fbf9-010a-a02e-587ed94b5032/9fefc785-3b4c-49ff-8752-a384973d0e71/Rail2050.pdf')],'復活させる案があります。'),
+('Farranfore–Valentia Harbour line','ヴァレンティア・ハーバー線','#3a7a5a','ケリー県の山と海の間を走り、ヨーロッパで最も西の駅といわれたヴァレンティア・ハーバーへ向かった線です。1893年に開業し、1960年に廃止されました。海の上のグリーシュ高架橋が残っています。'),
+('Cork, Bandon, and South Coast Railway|Bantry (Branch|Hill.*|Pier Branch)|CB & SCR.*|Clonakilty Branch|Baltimore Extension.*|Timoleague.*|Gogginshill Tunnel|Halfway Viaduct','コーク・バンドン・アンド・サウス・コースト鉄道','#8a7a2a','コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。',[WP('History of rail transport in Ireland','History_of_rail_transport_in_Ireland')]),
+('Waterford Greenway|Waterford–Mallow railway line|Waterford - Mallow|Waterford (and|&) Suir Valley Railway','ウォーターフォード〜マロー線','#4a8a4a','ウォーターフォードから、ダンガーヴァン、ファーモイを通ってマローへ向かった線です。1967年に廃止されました。東側の約46kmは「ウォーターフォード・グリーンウェイ」という道になり、一部を狭い線路の保存鉄道が走ります。'),
+('L&NWR - Dundalk, Newry and Greenore Branch','ダンドーク〜ニューリー〜グリーノア線','#5a6a8a','港のグリーノアへ、イギリスの鉄道会社が造った線です。イギリスのホリーヘッドへ船が出ていました。1951年に廃止されました。'),('Old Arigna.*|Arigna Valley.*','アリグナ炭鉱の線',None,None),('Tinahely old rail.*','ティナヒリーの線の跡の道',None,None),('Dublin and Kingstown.*','DART（ダブリン近郊電車）',None,None),
+('Bo?rd na M[óo]na.*','ボード・ナ・モナの泥炭の鉄道','#7a5a2a','アイルランドの真ん中に広がる湿原で、燃料の泥炭を発電所などへ運んだ、線路の幅914mmの小さな鉄道です。'),
+('Guinness Brewery.*','ギネスビール工場の鉄道（ダブリン）','#3a2a1a','ダブリンのギネスのビール工場の中を走った、線路の幅56cmの小さな鉄道です。'),
+('Midland Great Western Railway Main Line','ミッドランド・グレート・ウェスタン鉄道 本線（マリンガー〜アスローン）','#5a5a8a','ダブリンとゴールウェイを結んだ昔の幹線です。マリンガー〜アスローンは1987年に旅客列車がなくなり、いまは自転車の道が通っています。')]
 PAL='#4a6a8a #6a7a3a #8a5a3a #5a5a8a #3a7a6a #8a4a5a #7a6a2a #4a7a8a #7a4a7a #5a7a4a #9a6a3a #3a5a6a'.split()
-NM=dict(eng='イングランド',sct='スコットランド',wls='ウェールズ',nir='北アイルランド')
+NM=dict(eng='イングランド',sct='スコットランド',wls='ウェールズ',nir='北アイルランド',irl='アイルランド')
 def make(r):
     A=json.load(open(R+f'regions/{r}.osm.json'));L={};S={};n0=n1=0
     names={}
@@ -155,7 +196,7 @@ def make(r):
         names.setdefault(l.get('native') or l['name'],[]).append(l)
     for k,ls in names.items():
         nm=ls[0]['name'] if ls[0].get('route') or not re.match('NEM|MGE',k) else k;st={l['status'] for l in ls};al='active' in st;len_=sum(km(p['coords']) for l in ls for p in l['paths']);v=None;key=nm if ls[0].get('route') else k
-        for m in M:
+        for m in(MI if r=='irl' else M):
             p=m[0]
             if p.endswith('#a'):
                 if not al: continue
@@ -167,7 +208,8 @@ def make(r):
                 if m[2]: v['color']=m[2]
                 if m[3]: v['text']=m[3]
                 if len(m)>4 and m[4]: v['src']=m[4]
-                if len(m)>5: v['future']=m[5]
+                if len(m)>5 and m[5]: v['future']=m[5]
+                if len(m)>6: v['status']=m[6]
                 break
         v=v or {};v.setdefault('name',line(nm))
         if 'color' not in v: v['color']=PAL[int(hashlib.md5(v['name'].encode()).hexdigest(),16)%len(PAL)]
@@ -176,12 +218,13 @@ def make(r):
             d=st=={'abolished'};c=st<= {'construction','planned'}
             if re.search('Sidings?|Siding|Depot|Yard|Works|Power Station|Colliery|Quarry|Dock|Mine|Factory|Terminal|Freight|Goods|Colliery|Collieries|Pit|Wharf',nm) or st=={'freight'}: v=dict(name=f'工場・炭鉱・港の短い線（{NM[r]}）',color='#7a6a6a',text='工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。')
             elif c: v=dict(name=f'そのほかの建設中・計画中の線（{NM[r]}）',color='#8a8a9a',text='建設中や計画中の短い線をまとめたものです。')
-            elif re.search('Curve|Chord|Spur|Loop|Link|Junction|Jn|Flyover|Viaduct|Tunnel|Bridge|Platform|Up |Down |Relief|Slow|Fast|Line \\d',nm): v=dict(name=f'短絡線・駅の中の線（{NM[r]}）',color='#8a96a0',text='幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。')
+            elif re.search('Curve|Chord|Spur|Loop|Link|Junction|Jn|Flyover|Viaduct|Tunnel|Bridge|Platform|^UB[ACW]|Underbridge|Up |Down |Relief|Slow|Fast|Line \\d',nm): v=dict(name=f'短絡線・駅の中の線（{NM[r]}）',color='#8a96a0',text='幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。')
             elif re.search('Miniature|Museum|Zoo|Park|Garden|Heritage|Pier|Cliff|Lift|Funicular|Tramway',nm) and al: v=dict(name=f'観光用の小さな鉄道（{NM[r]}）',color='#8a7ab0',text='公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。')
             else: v=dict(name=f'短い廃線（{NM[r]}）' if d else f'そのほかの短い線（{NM[r]}）',color='#8a7a5a' if d else '#8a96a0',text='短い廃線をまとめたものです。' if d else '短い線をまとめたものです。')
         if 'text' not in v:
             j=v['name'];nk=len(re.findall('[A-Za-z]{3}',j))
-            if st=={'abolished'}: v['text']='廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。';v['src']=[BE]
+            if st=={'abolished'} and r=='irl': v['text']='廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。'
+            elif st=={'abolished'}: v['text']='廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。';v['src']=[BE]
             elif st=={'freight'}: v['text']='貨物列車のための線です。'
         if not re.search('[（(].*[A-Za-z]{3}',v['name']) and nm not in v['name'] and not v['name'].startswith(('工場・','短','そのほか','観光用')): v['nickname']=nm
         L[key]=v
@@ -190,6 +233,7 @@ def make(r):
         for b in l['branches']:
             for s in b['stations']:
                 k=s.get('native') or s['name'];base=re.sub(r'\s*\(.*\)$|\s+(railway )?[Ss]tation$','',k);j=kana(base);n0+=1;n1+=bool(j);S[k]=dict(name=j or base)
+    if r=='irl': L['名前の登録がない狭軌の鉄道（アイルランド）']=dict(name='ボード・ナ・モナの泥炭の鉄道',color='#7a5a2a',text='アイルランドの真ん中に広がる湿原で、燃料の泥炭（ピート）を発電所や工場へ運ぶ、線路の幅914mmの小さな鉄道です。発電所が泥炭を使わなくなり、2020年代の初めに大きな採掘が終わって、少しずつ外されています。地図では、データに残っている線路を描いています。')
     json.dump(dict(script='en',native='英語の表記',clipShrink=0,lines=L,stations=S,drop=[]),open(R+f'overrides/{r}.json','w'),ensure_ascii=False,indent=0)
     print(r,len(L),'駅のカタカナ',f'{n1}/{n0}')
 if __name__=='__main__':

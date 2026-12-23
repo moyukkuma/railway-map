@@ -1,0 +1,1421 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"PNR Metro Commuter Line": {
+"name": "南本線（マニラ〜レガスピ・PNR）",
+"color": "#b05a1a",
+"text": "マニラから南のビコル地方のレガスピへ向かう、線路の幅1,067mmの線です。1938年にレガスピまで全線がつながりました。富士山のような形のマヨン山のふもとまで、寝台列車も走りました。台風の被害や橋の流失がくり返し起こり、直通の列車は2012年ごろから止まっています。",
+"src": [
+[
+"Philippine National Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Philippine_National_Railways"
+],
+[
+"Rail transportation in the Greater Manila Area - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_Greater_Manila_Area"
+]
+],
+"future": "マニラの近くの通勤列車は、新しい南北通勤鉄道を造るため2024年に止まりました。地図では線路のある所を現役の色で描いていますが、列車が走るのはビコル地方などの一部だけです。"
+},
+"PNR North Main Line": {
+"name": "北本線（マニラ〜ダグパン〜サンフェルナンド・PNR）",
+"color": "#8a2b2b",
+"text": "マニラから北へ向かった、フィリピンで最初の鉄道です。1892年11月24日に、マニラ〜ダグパンの195kmが開業しました。のちにサンフェルナンド（ラ・ウニオン州）などへ延びました。1980年代に北の端から廃止が進み、1983年にダグパンより北、1988年にタルラックより北、1997年までに残りも止まりました。",
+"src": [
+[
+"List of Philippine National Railways stations - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_Philippine_National_Railways_stations"
+],
+[
+"Inquirer（フィリピンの鉄道の歴史）",
+"https://newsinfo.inquirer.net/984438/in-the-know-history-of-railroads-in-ph/amp"
+]
+],
+"future": "マニラ〜クラークの区間は、南北通勤鉄道として造り直しています。"
+},
+"PNR South Main Line: Manila → Legazpi": {
+"name": "南本線（マニラ〜レガスピ・PNR）",
+"color": "#b05a1a",
+"text": "マニラから南のビコル地方のレガスピへ向かう、線路の幅1,067mmの線です。1938年にレガスピまで全線がつながりました。富士山のような形のマヨン山のふもとまで、寝台列車も走りました。台風の被害や橋の流失がくり返し起こり、直通の列車は2012年ごろから止まっています。",
+"src": [
+[
+"Philippine National Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Philippine_National_Railways"
+],
+[
+"Rail transportation in the Greater Manila Area - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_Greater_Manila_Area"
+]
+],
+"future": "マニラの近くの通勤列車は、新しい南北通勤鉄道を造るため2024年に止まりました。地図では線路のある所を現役の色で描いていますが、列車が走るのはビコル地方などの一部だけです。"
+},
+"PNR South Main Line": {
+"name": "南本線（マニラ〜レガスピ・PNR）",
+"color": "#b05a1a",
+"text": "マニラから南のビコル地方のレガスピへ向かう、線路の幅1,067mmの線です。1938年にレガスピまで全線がつながりました。富士山のような形のマヨン山のふもとまで、寝台列車も走りました。台風の被害や橋の流失がくり返し起こり、直通の列車は2012年ごろから止まっています。",
+"src": [
+[
+"Philippine National Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Philippine_National_Railways"
+],
+[
+"Rail transportation in the Greater Manila Area - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_Greater_Manila_Area"
+]
+],
+"future": "マニラの近くの通勤列車は、新しい南北通勤鉄道を造るため2024年に止まりました。地図では線路のある所を現役の色で描いていますが、列車が走るのはビコル地方などの一部だけです。"
+},
+"Abandoned Cagayan Valley Railway Extension Project": {
+"name": "カガヤン・バレー延長線（未成線）",
+"color": "#7a5a8a",
+"text": "サンホセから北へ、カガヤン・バレーへ向かうはずだった線です。1960年代に工事をしましたが、列車が走ることはありませんでした。",
+"status": "unbuilt"
+},
+"Abandoned PNR Matnog Extension": {
+"name": "マトノグ延長線（未成線）",
+"color": "#7a5a8a",
+"text": "ルソン島の南の端のマトノグ港まで、鉄道を延ばすはずだった線です。完成しませんでした。",
+"status": "unbuilt"
+},
+"Bacnotan Line": {
+"name": "北本線（マニラ〜ダグパン〜サンフェルナンド・PNR）",
+"color": "#8a2b2b",
+"text": "マニラから北へ向かった、フィリピンで最初の鉄道です。1892年11月24日に、マニラ〜ダグパンの195kmが開業しました。のちにサンフェルナンド（ラ・ウニオン州）などへ延びました。1980年代に北の端から廃止が進み、1983年にダグパンより北、1988年にタルラックより北、1997年までに残りも止まりました。",
+"src": [
+[
+"List of Philippine National Railways stations - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_Philippine_National_Railways_stations"
+],
+[
+"Inquirer（フィリピンの鉄道の歴史）",
+"https://newsinfo.inquirer.net/984438/in-the-know-history-of-railroads-in-ph/amp"
+]
+],
+"future": "マニラ〜クラークの区間は、南北通勤鉄道として造り直しています。"
+},
+"Bais Industrial Line": {
+"name": "バイスの砂糖工場の鉄道（ネグロス島）",
+"color": "#9a7a2a",
+"text": "ネグロス島のバイスで、サトウキビを工場へ運ぶ小さな鉄道です。1910年代の終わりに始まりました。"
+},
+"Batasan": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"Cabuyao Railway": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Calamba - Batangas Railway": {
+"name": "バタンガス線",
+"color": "#3a7a8a",
+"text": "カランバから南の港町バタンガスへ向かった線です。",
+"future": "復活させる計画があります。"
+},
+"Calinog Sugar Mill Branch Line": {
+"name": "砂糖工場などへの支線",
+"color": "#7a7a5a",
+"text": "砂糖の工場や精米所へ入る支線の跡をまとめたものです。"
+},
+"Clark International Airport Station": {
+"name": "そのほかの建設中・計画中の線（フィリピン）",
+"color": "#8a8a9a",
+"text": "建設中や計画中の短い線をまとめたものです。"
+},
+"Shoe Avenue": {
+"name": "アンティポロ線・パシグ線（マニラの東）",
+"color": "#5a6a9a",
+"text": "マニラから東へ、お参りの人が集まる教会のあるアンティポロや、パシグの方へ向かった線です。一部は道路になっています。"
+},
+"Daang Bakal": {
+"name": "アンティポロ線・パシグ線（マニラの東）",
+"color": "#5a6a9a",
+"text": "マニラから東へ、お参りの人が集まる教会のあるアンティポロや、パシグの方へ向かった線です。一部は道路になっています。"
+},
+"Denong Palacol Street": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Daang Bakal Road": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Don Antonio": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"Doña Carmen": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"LRT Line 1": {
+"name": "マニラLRT 1号線",
+"color": "#0a8a3a",
+"text": "1984年12月に開業した、東南アジアで最初の高架の電車（LRT）です。2024年11月16日に、南のドクター・サントスまで延びました。",
+"src": [
+[
+"Build! Build! Build! - Wikipedia",
+"https://en.wikipedia.org/wiki/Build!_Build!_Build!"
+],
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+]
+],
+"future": "カビテ州までさらに延ばす工事の計画があります。"
+},
+"LRT Line 2: Antipolo to Recto": {
+"name": "マニラLRT 2号線",
+"color": "#7a3a9a",
+"text": "レクトから東のアンティポロへ走る線です。2003年に開業し、2021年7月にアンティポロまで延びました。日本製の大きな電車が走ります。"
+},
+"LRT Line 2": {
+"name": "マニラLRT 2号線",
+"color": "#7a3a9a",
+"text": "レクトから東のアンティポロへ走る線です。2003年に開業し、2021年7月にアンティポロまで延びました。日本製の大きな電車が走ります。"
+},
+"LRTA Line 2 West Extension": {
+"name": "マニラの都市鉄道の計画線",
+"color": "#7a8aa0",
+"text": "マニラの都市鉄道の、計画されている線や延長をまとめたものです。"
+},
+"MERALCO Pasig Line": {
+"name": "アンティポロ線・パシグ線（マニラの東）",
+"color": "#5a6a9a",
+"text": "マニラから東へ、お参りの人が集まる教会のあるアンティポロや、パシグの方へ向かった線です。一部は道路になっています。"
+},
+"MRR Antipolo Line": {
+"name": "アンティポロ線・パシグ線（マニラの東）",
+"color": "#5a6a9a",
+"text": "マニラから東へ、お参りの人が集まる教会のあるアンティポロや、パシグの方へ向かった線です。一部は道路になっています。"
+},
+"Nawasa Road": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"MRR Naic Line": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"MRR/PNR Arayat Line": {
+"name": "アラヤット線",
+"color": "#5a7a5a",
+"text": "サンフェルナンドの近くから、アラヤットの方へ向かった支線です。"
+},
+"MRR/PNR Arayat Line;Guiguinto-Cabanatuan Branch Line": {
+"name": "アラヤット線",
+"color": "#5a7a5a",
+"text": "サンフェルナンドの近くから、アラヤットの方へ向かった支線です。"
+},
+"MRT Line 11": {
+"name": "マニラの都市鉄道の計画線",
+"color": "#7a8aa0",
+"text": "マニラの都市鉄道の、計画されている線や延長をまとめたものです。"
+},
+"MRT Line 3": {
+"name": "マニラMRT 3号線",
+"color": "#d0a01a",
+"text": "大きな環状道路のエドサ通りの上を走る線です。1999年12月に開業しました。日本の会社が、直す工事をしました。"
+},
+"MRT Line 7": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"MRT Line 7 P2a": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"Manggahan": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"Manila Railroad Company Naic Line": {
+"name": "ナイク線（カビテ州）",
+"color": "#8a4a6a",
+"text": "マニラの南から、カビテ州のナイクへ向かった線です。1930年代に廃止されました。"
+},
+"Masuso Springs Branch Line": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Metro Manila Subway": {
+"name": "マニラ首都圏地下鉄（建設中）",
+"color": "#1a4ab0",
+"text": "フィリピンで最初の本格的な地下鉄です。長さ33km、17駅で、日本の協力で造っています。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+]
+],
+"future": "一部を2028年に開業し、2031年の終わりに全体を完成させる目標です。",
+"status": "construction"
+},
+"Mindanao Avenue": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"Mindanao Railway Phase 1": {
+"name": "ミンダナオ鉄道（計画）",
+"color": "#6a8a5a",
+"text": "ミンダナオ島を回る鉄道の計画です。最初の区間はダバオの近くです。"
+},
+"Mindanao Railway Phase 3": {
+"name": "ミンダナオ鉄道（計画）",
+"color": "#6a8a5a",
+"text": "ミンダナオ島を回る鉄道の計画です。最初の区間はダバオの近くです。"
+},
+"Naga Wye": {
+"name": "南本線（マニラ〜レガスピ・PNR）",
+"color": "#b05a1a",
+"text": "マニラから南のビコル地方のレガスピへ向かう、線路の幅1,067mmの線です。1938年にレガスピまで全線がつながりました。富士山のような形のマヨン山のふもとまで、寝台列車も走りました。台風の被害や橋の流失がくり返し起こり、直通の列車は2012年ごろから止まっています。",
+"src": [
+[
+"Philippine National Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Philippine_National_Railways"
+],
+[
+"Rail transportation in the Greater Manila Area - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_Greater_Manila_Area"
+]
+],
+"future": "マニラの近くの通勤列車は、新しい南北通勤鉄道を造るため2024年に止まりました。地図では線路のある所を現役の色で描いていますが、列車が走るのはビコル地方などの一部だけです。"
+},
+"North Avenue": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"North-South Commuter Railway": {
+"name": "南北通勤鉄道（NSCR・建設中）",
+"color": "#a0302a",
+"text": "北のクラーク空港から、マニラを通って南のカランバまで147kmを結ぶ、新しい高架の鉄道です。昔の北本線・南本線の場所を使い、日本の協力で造っています。",
+"src": [
+[
+"Future Southeast Asia（東南アジアの鉄道・2026年）",
+"https://futuresoutheastasia.com/southeast-asia-railways-report-2026/"
+],
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+]
+],
+"future": "最初のマランダイ（バレンズエラ）〜マロロスは、2027年の終わりに開業する予定です。"
+},
+"North–South Commuter Railway": {
+"name": "南北通勤鉄道（NSCR・建設中）",
+"color": "#a0302a",
+"text": "北のクラーク空港から、マニラを通って南のカランバまで147kmを結ぶ、新しい高架の鉄道です。昔の北本線・南本線の場所を使い、日本の協力で造っています。",
+"src": [
+[
+"Future Southeast Asia（東南アジアの鉄道・2026年）",
+"https://futuresoutheastasia.com/southeast-asia-railways-report-2026/"
+],
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+]
+],
+"future": "最初のマランダイ（バレンズエラ）〜マロロスは、2027年の終わりに開業する予定です。"
+},
+"Old Alignment": {
+"name": "北本線（マニラ〜ダグパン〜サンフェルナンド・PNR）",
+"color": "#8a2b2b",
+"text": "マニラから北へ向かった、フィリピンで最初の鉄道です。1892年11月24日に、マニラ〜ダグパンの195kmが開業しました。のちにサンフェルナンド（ラ・ウニオン州）などへ延びました。1980年代に北の端から廃止が進み、1983年にダグパンより北、1988年にタルラックより北、1997年までに残りも止まりました。",
+"src": [
+[
+"List of Philippine National Railways stations - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_Philippine_National_Railways_stations"
+],
+[
+"Inquirer（フィリピンの鉄道の歴史）",
+"https://newsinfo.inquirer.net/984438/in-the-know-history-of-railroads-in-ph/amp"
+]
+],
+"future": "マニラ〜クラークの区間は、南北通勤鉄道として造り直しています。"
+},
+"Old ILCO Logging Railroad": {
+"name": "ILCOの木材の鉄道",
+"color": "#4a7a3a",
+"text": "木材の会社が、山から丸太を運び出すために造った鉄道の跡です。"
+},
+"Old ILCO Logging Railway": {
+"name": "ILCOの木材の鉄道",
+"color": "#4a7a3a",
+"text": "木材の会社が、山から丸太を運び出すために造った鉄道の跡です。"
+},
+"Old PNR Aringay-Baguio Line": {
+"name": "アリンガイ〜バギオ線（未成線）",
+"color": "#7a5a8a",
+"text": "海の近くのアリンガイから、高原の避暑地バギオへ登るはずだった線です。1910年代にトンネルなどを造りましたが、第一次世界大戦のころに中止されました。",
+"status": "unbuilt"
+},
+"Old PNR Manila Freight Line": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Old railway": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"PASUDECO Freight Line": {
+"name": "砂糖工場などへの支線",
+"color": "#7a7a5a",
+"text": "砂糖の工場や精米所へ入る支線の跡をまとめたものです。"
+},
+"Renelisan": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"PNR": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"PNR Asin Tunnel 1": {
+"name": "アリンガイ〜バギオ線（未成線）",
+"color": "#7a5a8a",
+"text": "海の近くのアリンガイから、高原の避暑地バギオへ登るはずだった線です。1910年代にトンネルなどを造りましたが、第一次世界大戦のころに中止されました。",
+"status": "unbuilt"
+},
+"PNR Asin Tunnel 2": {
+"name": "アリンガイ〜バギオ線（未成線）",
+"color": "#7a5a8a",
+"text": "海の近くのアリンガイから、高原の避暑地バギオへ登るはずだった線です。1910年代にトンネルなどを造りましたが、第一次世界大戦のころに中止されました。",
+"status": "unbuilt"
+},
+"PNR Batangas Line": {
+"name": "バタンガス線",
+"color": "#3a7a8a",
+"text": "カランバから南の港町バタンガスへ向かった線です。",
+"future": "復活させる計画があります。"
+},
+"PNR Batangas Line Bauan Branch Line": {
+"name": "バタンガス線",
+"color": "#3a7a8a",
+"text": "カランバから南の港町バタンガスへ向かった線です。",
+"future": "復活させる計画があります。"
+},
+"PNR Cabanatuan Branch Line": {
+"name": "カバナトゥアン支線",
+"color": "#6a7a2a",
+"text": "北本線から東へ分かれて、米どころのカバナトゥアンへ向かった線です。"
+},
+"PNR Cagayan Valley Railway Extension": {
+"name": "カガヤン・バレー延長線（未成線）",
+"color": "#7a5a8a",
+"text": "サンホセから北へ、カガヤン・バレーへ向かうはずだった線です。1960年代に工事をしましたが、列車が走ることはありませんでした。",
+"status": "unbuilt"
+},
+"PNR Calumpit Spur Line": {
+"name": "砂糖工場などへの支線",
+"color": "#7a7a5a",
+"text": "砂糖の工場や精米所へ入る支線の跡をまとめたものです。"
+},
+"PNR Cambaog Spur Line": {
+"name": "砂糖工場などへの支線",
+"color": "#7a7a5a",
+"text": "砂糖の工場や精米所へ入る支線の跡をまとめたものです。"
+},
+"PNR Carmona Branch Line": {
+"name": "カルモナ支線",
+"color": "#7a7a2a",
+"text": "サンペドロからカルモナへ向かった短い支線です。1970年代に、引っ越した人たちの通勤のために造られました。"
+},
+"PNR Cojuangco Spur Line": {
+"name": "砂糖工場などへの支線",
+"color": "#7a7a5a",
+"text": "砂糖の工場や精米所へ入る支線の跡をまとめたものです。"
+},
+"PNR Comun Wye": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"PNR Hondagua Port Wye": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"PNR Legazpi Wye": {
+"name": "南本線（マニラ〜レガスピ・PNR）",
+"color": "#b05a1a",
+"text": "マニラから南のビコル地方のレガスピへ向かう、線路の幅1,067mmの線です。1938年にレガスピまで全線がつながりました。富士山のような形のマヨン山のふもとまで、寝台列車も走りました。台風の被害や橋の流失がくり返し起こり、直通の列車は2012年ごろから止まっています。",
+"src": [
+[
+"Philippine National Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Philippine_National_Railways"
+],
+[
+"Rail transportation in the Greater Manila Area - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_Greater_Manila_Area"
+]
+],
+"future": "マニラの近くの通勤列車は、新しい南北通勤鉄道を造るため2024年に止まりました。地図では線路のある所を現役の色で描いていますが、列車が走るのはビコル地方などの一部だけです。"
+},
+"PNR Main Line North": {
+"name": "北本線（マニラ〜ダグパン〜サンフェルナンド・PNR）",
+"color": "#8a2b2b",
+"text": "マニラから北へ向かった、フィリピンで最初の鉄道です。1892年11月24日に、マニラ〜ダグパンの195kmが開業しました。のちにサンフェルナンド（ラ・ウニオン州）などへ延びました。1980年代に北の端から廃止が進み、1983年にダグパンより北、1988年にタルラックより北、1997年までに残りも止まりました。",
+"src": [
+[
+"List of Philippine National Railways stations - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_Philippine_National_Railways_stations"
+],
+[
+"Inquirer（フィリピンの鉄道の歴史）",
+"https://newsinfo.inquirer.net/984438/in-the-know-history-of-railroads-in-ph/amp"
+]
+],
+"future": "マニラ〜クラークの区間は、南北通勤鉄道として造り直しています。"
+},
+"PNR Malvar-San Pablo Spur Line": {
+"name": "マルバール〜サンパブロ線",
+"color": "#6a5a8a",
+"text": "バタンガス州のマルバールとサンパブロを結んだ線です。"
+},
+"PNR Manila Freight Line": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"PNR Metro North Commuter Line": {
+"name": "北本線（マニラ〜ダグパン〜サンフェルナンド・PNR）",
+"color": "#8a2b2b",
+"text": "マニラから北へ向かった、フィリピンで最初の鉄道です。1892年11月24日に、マニラ〜ダグパンの195kmが開業しました。のちにサンフェルナンド（ラ・ウニオン州）などへ延びました。1980年代に北の端から廃止が進み、1983年にダグパンより北、1988年にタルラックより北、1997年までに残りも止まりました。",
+"src": [
+[
+"List of Philippine National Railways stations - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_Philippine_National_Railways_stations"
+],
+[
+"Inquirer（フィリピンの鉄道の歴史）",
+"https://newsinfo.inquirer.net/984438/in-the-know-history-of-railroads-in-ph/amp"
+]
+],
+"future": "マニラ〜クラークの区間は、南北通勤鉄道として造り直しています。"
+},
+"PNR Naic Line": {
+"name": "ナイク線（カビテ州）",
+"color": "#8a4a6a",
+"text": "マニラの南から、カビテ州のナイクへ向かった線です。1930年代に廃止されました。"
+},
+"PNR North East Long Haul": {
+"name": "北東長距離鉄道（計画）",
+"color": "#8a8a4a",
+"text": "マニラの北から、カバナトゥアンを通ってカガヤン・バレーへ向かう計画です。"
+},
+"PNR North-South Commuter Railway": {
+"name": "南北通勤鉄道（NSCR・建設中）",
+"color": "#a0302a",
+"text": "北のクラーク空港から、マニラを通って南のカランバまで147kmを結ぶ、新しい高架の鉄道です。昔の北本線・南本線の場所を使い、日本の協力で造っています。",
+"src": [
+[
+"Future Southeast Asia（東南アジアの鉄道・2026年）",
+"https://futuresoutheastasia.com/southeast-asia-railways-report-2026/"
+],
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+]
+],
+"future": "最初のマランダイ（バレンズエラ）〜マロロスは、2027年の終わりに開業する予定です。"
+},
+"PNR Plaridel Spur Line": {
+"name": "砂糖工場などへの支線",
+"color": "#7a7a5a",
+"text": "砂糖の工場や精米所へ入る支線の跡をまとめたものです。"
+},
+"PNR Ragay Branch Line": {
+"name": "南本線（マニラ〜レガスピ・PNR）",
+"color": "#b05a1a",
+"text": "マニラから南のビコル地方のレガスピへ向かう、線路の幅1,067mmの線です。1938年にレガスピまで全線がつながりました。富士山のような形のマヨン山のふもとまで、寝台列車も走りました。台風の被害や橋の流失がくり返し起こり、直通の列車は2012年ごろから止まっています。",
+"src": [
+[
+"Philippine National Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Philippine_National_Railways"
+],
+[
+"Rail transportation in the Greater Manila Area - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_Greater_Manila_Area"
+]
+],
+"future": "マニラの近くの通勤列車は、新しい南北通勤鉄道を造るため2024年に止まりました。地図では線路のある所を現役の色で描いていますが、列車が走るのはビコル地方などの一部だけです。"
+},
+"PNR Saluysoy Spur": {
+"name": "砂糖工場などへの支線",
+"color": "#7a7a5a",
+"text": "砂糖の工場や精米所へ入る支線の跡をまとめたものです。"
+},
+"PNR San Fernando Junction": {
+"name": "北本線（マニラ〜ダグパン〜サンフェルナンド・PNR）",
+"color": "#8a2b2b",
+"text": "マニラから北へ向かった、フィリピンで最初の鉄道です。1892年11月24日に、マニラ〜ダグパンの195kmが開業しました。のちにサンフェルナンド（ラ・ウニオン州）などへ延びました。1980年代に北の端から廃止が進み、1983年にダグパンより北、1988年にタルラックより北、1997年までに残りも止まりました。",
+"src": [
+[
+"List of Philippine National Railways stations - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_Philippine_National_Railways_stations"
+],
+[
+"Inquirer（フィリピンの鉄道の歴史）",
+"https://newsinfo.inquirer.net/984438/in-the-know-history-of-railroads-in-ph/amp"
+]
+],
+"future": "マニラ〜クラークの区間は、南北通勤鉄道として造り直しています。"
+},
+"PNR San Fernando Spur Line": {
+"name": "北本線（マニラ〜ダグパン〜サンフェルナンド・PNR）",
+"color": "#8a2b2b",
+"text": "マニラから北へ向かった、フィリピンで最初の鉄道です。1892年11月24日に、マニラ〜ダグパンの195kmが開業しました。のちにサンフェルナンド（ラ・ウニオン州）などへ延びました。1980年代に北の端から廃止が進み、1983年にダグパンより北、1988年にタルラックより北、1997年までに残りも止まりました。",
+"src": [
+[
+"List of Philippine National Railways stations - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_Philippine_National_Railways_stations"
+],
+[
+"Inquirer（フィリピンの鉄道の歴史）",
+"https://newsinfo.inquirer.net/984438/in-the-know-history-of-railroads-in-ph/amp"
+]
+],
+"future": "マニラ〜クラークの区間は、南北通勤鉄道として造り直しています。"
+},
+"PNR Sandico Wye": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"PNR Santibañez Line": {
+"name": "北本線（マニラ〜ダグパン〜サンフェルナンド・PNR）",
+"color": "#8a2b2b",
+"text": "マニラから北へ向かった、フィリピンで最初の鉄道です。1892年11月24日に、マニラ〜ダグパンの195kmが開業しました。のちにサンフェルナンド（ラ・ウニオン州）などへ延びました。1980年代に北の端から廃止が進み、1983年にダグパンより北、1988年にタルラックより北、1997年までに残りも止まりました。",
+"src": [
+[
+"List of Philippine National Railways stations - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_Philippine_National_Railways_stations"
+],
+[
+"Inquirer（フィリピンの鉄道の歴史）",
+"https://newsinfo.inquirer.net/984438/in-the-know-history-of-railroads-in-ph/amp"
+]
+],
+"future": "マニラ〜クラークの区間は、南北通勤鉄道として造り直しています。"
+},
+"PNR South Long Haul": {
+"name": "南長距離鉄道（計画）",
+"color": "#8a8a4a",
+"text": "カランバからビコル地方へ、新しい線路を造り直す計画です。"
+},
+"PNR Tabaco Line": {
+"name": "タバコ線",
+"color": "#8a6a3a",
+"text": "レガスピの近くから、マヨン山のふもとを通って港町のタバコへ向かった線です。"
+},
+"PNR del Carmen Branch Line": {
+"name": "砂糖工場などへの支線",
+"color": "#7a7a5a",
+"text": "砂糖の工場や精米所へ入る支線の跡をまとめたものです。"
+},
+"Panay Railway": {
+"name": "パナイ鉄道（イロイロ〜ロハス）",
+"color": "#2a7a4a",
+"text": "パナイ島のイロイロとロハスを結んだ、長さ117kmの鉄道です。アメリカの会社が造り、1907年に開業しました。1980年代の中ごろに営業をやめました。線路の跡に、多くの家が建っています。",
+"src": [
+[
+"Inquirer（フィリピンの鉄道の歴史）",
+"https://newsinfo.inquirer.net/984438/in-the-know-history-of-railroads-in-ph/amp"
+],
+[
+"Panay Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Panay_Railways"
+]
+],
+"future": "復活させる計画があります。"
+},
+"Philippine National Railway": {
+"name": "南本線（マニラ〜レガスピ・PNR）",
+"color": "#b05a1a",
+"text": "マニラから南のビコル地方のレガスピへ向かう、線路の幅1,067mmの線です。1938年にレガスピまで全線がつながりました。富士山のような形のマヨン山のふもとまで、寝台列車も走りました。台風の被害や橋の流失がくり返し起こり、直通の列車は2012年ごろから止まっています。",
+"src": [
+[
+"Philippine National Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Philippine_National_Railways"
+],
+[
+"Rail transportation in the Greater Manila Area - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_Greater_Manila_Area"
+]
+],
+"future": "マニラの近くの通勤列車は、新しい南北通勤鉄道を造るため2024年に止まりました。地図では線路のある所を現役の色で描いていますが、列車が走るのはビコル地方などの一部だけです。"
+},
+"Philippine National Railways": {
+"name": "南本線（マニラ〜レガスピ・PNR）",
+"color": "#b05a1a",
+"text": "マニラから南のビコル地方のレガスピへ向かう、線路の幅1,067mmの線です。1938年にレガスピまで全線がつながりました。富士山のような形のマヨン山のふもとまで、寝台列車も走りました。台風の被害や橋の流失がくり返し起こり、直通の列車は2012年ごろから止まっています。",
+"src": [
+[
+"Philippine National Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Philippine_National_Railways"
+],
+[
+"Rail transportation in the Greater Manila Area - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_Greater_Manila_Area"
+]
+],
+"future": "マニラの近くの通勤列車は、新しい南北通勤鉄道を造るため2024年に止まりました。地図では線路のある所を現役の色で描いていますが、列車が走るのはビコル地方などの一部だけです。"
+},
+"Port Ragay Line": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Proposed Las Piñas Station - 2025 Location": {
+"name": "そのほかの建設中・計画中の線（フィリピン）",
+"color": "#8a8a9a",
+"text": "建設中や計画中の短い線をまとめたものです。"
+},
+"Quezon Memorial Circle": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"Quirino": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"Regalado Avenue": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"South Main Line": {
+"name": "南本線（マニラ〜レガスピ・PNR）",
+"color": "#b05a1a",
+"text": "マニラから南のビコル地方のレガスピへ向かう、線路の幅1,067mmの線です。1938年にレガスピまで全線がつながりました。富士山のような形のマヨン山のふもとまで、寝台列車も走りました。台風の被害や橋の流失がくり返し起こり、直通の列車は2012年ごろから止まっています。",
+"src": [
+[
+"Philippine National Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Philippine_National_Railways"
+],
+[
+"Rail transportation in the Greater Manila Area - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_Greater_Manila_Area"
+]
+],
+"future": "マニラの近くの通勤列車は、新しい南北通勤鉄道を造るため2024年に止まりました。地図では線路のある所を現役の色で描いていますが、列車が走るのはビコル地方などの一部だけです。"
+},
+"Subic-Clark Railway": {
+"name": "スービック〜クラーク鉄道（計画）",
+"color": "#6a8a9a",
+"text": "スービック湾の港とクラークを結ぶ貨物の鉄道の計画です。いまは、マニラやバタンガスまで延ばす計画になっています。",
+"src": [
+[
+"Build! Build! Build! - Wikipedia",
+"https://en.wikipedia.org/wiki/Build!_Build!_Build!"
+]
+]
+},
+"TGI Express": {
+"name": "南本線（マニラ〜レガスピ・PNR）",
+"color": "#b05a1a",
+"text": "マニラから南のビコル地方のレガスピへ向かう、線路の幅1,067mmの線です。1938年にレガスピまで全線がつながりました。富士山のような形のマヨン山のふもとまで、寝台列車も走りました。台風の被害や橋の流失がくり返し起こり、直通の列車は2012年ごろから止まっています。",
+"src": [
+[
+"Philippine National Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Philippine_National_Railways"
+],
+[
+"Rail transportation in the Greater Manila Area - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_Greater_Manila_Area"
+]
+],
+"future": "マニラの近くの通勤列車は、新しい南北通勤鉄道を造るため2024年に止まりました。地図では線路のある所を現役の色で描いていますが、列車が走るのはビコル地方などの一部だけです。"
+},
+"Tabaco Line": {
+"name": "タバコ線",
+"color": "#8a6a3a",
+"text": "レガスピの近くから、マヨン山のふもとを通って港町のタバコへ向かった線です。"
+},
+"Tandang Sora": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"GSIS Road": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Tramo": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"University Avenue": {
+"name": "マニラMRT 7号線（建設中）",
+"color": "#c0302a",
+"text": "ケソン市のノース・アヴェニューから、北のサンホセ・デル・モンテへ向かう、24kmの線です。OpenStreetMapには線路ができた区間が現役として登録されていますが、まだ開業していません。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Philstar（2026年1月）",
+"https://www.philstar.com/nation/2026/01/25/2503357/mrt-7-pnr-commuter-project-may-open-2027"
+]
+],
+"future": "2027年6月に一部が開業し、2028年に全線が完成する予定です。",
+"status": "construction"
+},
+"Unknown Local Branch Track": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Unknown PNR Aloneros Branch Line": {
+"name": "短い廃線（フィリピン）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"MRT Line 3: North Avenue → Taft Avenue": {
+"name": "マニラMRT 3号線",
+"color": "#d0a01a",
+"text": "大きな環状道路のエドサ通りの上を走る線です。1999年12月に開業しました。日本の会社が、直す工事をしました。"
+},
+"マニラMRT 3号線": {
+"name": "マニラMRT 3号線",
+"color": "#d0a01a",
+"text": "大きな環状道路のエドサ通りの上を走る線です。1999年12月に開業しました。日本の会社が、直す工事をしました。"
+}
+},
+"stations": {
+"Tutuban": {
+"name": "トゥトゥバン"
+},
+"Caloocan": {
+"name": "カロオカン"
+},
+"Caloocan PNR Station": {
+"name": "カロオカン"
+},
+"Governor Pascual": {
+"name": "ガバナー・パスクアル"
+},
+"Calamba": {
+"name": "カランバ"
+},
+"College": {
+"name": "カレッジ"
+},
+"IRRI": {
+"name": "IRRI"
+},
+"Los Baños": {
+"name": "ロス・バニョス"
+},
+"Masili": {
+"name": "マシリ"
+},
+"Pansol": {
+"name": "パンソル"
+},
+"San Pablo": {
+"name": "サン・パブロ"
+},
+"Tiaong": {
+"name": "ティアオン"
+},
+"Candelaria": {
+"name": "カンデラリア"
+},
+"Lucena": {
+"name": "ルセナ"
+},
+"Agdangan": {
+"name": "アグダンガン"
+},
+"Gumaca": {
+"name": "グマカ"
+},
+"Hondagua": {
+"name": "ホンダグア"
+},
+"Tagkawayan": {
+"name": "タグカワヤン"
+},
+"Lupi Nuevo / Tapi": {
+"name": "ルピ・ヌエボ"
+},
+"Malaguico": {
+"name": "マラギコ"
+},
+"Azucena": {
+"name": "アスセナ"
+},
+"Rongos": {
+"name": "ロンゴス"
+},
+"Mambulo Viejo": {
+"name": "マンブロ・ビエホ"
+},
+"Burabod": {
+"name": "ブラボド"
+},
+"Baao": {
+"name": "バアオ"
+},
+"Polangui": {
+"name": "ポランギ"
+},
+"Batasan": {
+"name": "バタサン"
+},
+"Don Antonio": {
+"name": "ドン・アントニオ"
+},
+"Doña Carmen": {
+"name": "ドニャ・カルメン"
+},
+"Fernando Poe Jr.": {
+"name": "フェルナンド・ポエ・ジュニア"
+},
+"Balintawak": {
+"name": "バリンタワク"
+},
+"Yamaha Monumento": {
+"name": "ヤマハ・モニュメント"
+},
+"5th Avenue": {
+"name": "5番・アヴェニュー"
+},
+"R. Papa": {
+"name": "R・パパ"
+},
+"Abad Santos": {
+"name": "アバド・サントス"
+},
+"Blumentritt": {
+"name": "ブルーメントリット"
+},
+"Tayuman": {
+"name": "タユマン"
+},
+"Bambang": {
+"name": "バンバン"
+},
+"Doroteo Jose": {
+"name": "ドロテオ・ホセ"
+},
+"Carriedo": {
+"name": "カリエド"
+},
+"Northbound - LRT-1 Central Terminal Station": {
+"name": "セントラル・ターミナル"
+},
+"Southbound - LRT-1 Central Terminal Station": {
+"name": "セントラル・ターミナル"
+},
+"/": {
+"name": "/"
+},
+"Pedro Gil": {
+"name": "ペドロ・ギル"
+},
+"Quirino": {
+"name": "キリノ"
+},
+"Vito Cruz": {
+"name": "ビト・クルス"
+},
+"Gil Puyat": {
+"name": "ギル・プヤット"
+},
+"Libertad": {
+"name": "リベルタッド"
+},
+"EDSA": {
+"name": "エドサ"
+},
+"Baclaran": {
+"name": "バクララン"
+},
+"Redemptorist–Aseana": {
+"name": "レデンプトリスット・アセアナ"
+},
+"MIA Road": {
+"name": "MIA・ロード"
+},
+"PITX": {
+"name": "PITX"
+},
+"Ninoy Aquino Avenue": {
+"name": "ニノイ・アキノ・アヴェニュー"
+},
+"Dr. Santos": {
+"name": "ドクター・サントス"
+},
+"Antipolo": {
+"name": "アンティポロ"
+},
+"Marikina-Pasig": {
+"name": "マリキナ・パシグ"
+},
+"Santolan": {
+"name": "サントラン"
+},
+"Katipunan": {
+"name": "カティプナン"
+},
+"Anonas": {
+"name": "アノナス"
+},
+"Araneta Center - Cubao": {
+"name": "アラネタ・センター・クバオ"
+},
+"Betty Go-Belmonte": {
+"name": "ベティ・ゴ・ベルモンテ"
+},
+"Gilmore": {
+"name": "ギルモア"
+},
+"J. Ruiz": {
+"name": "J・ルイス"
+},
+"V. Mapa": {
+"name": "V・マパ"
+},
+"Pureza": {
+"name": "プレサ"
+},
+"Legarda": {
+"name": "レガルダ"
+},
+"Recto": {
+"name": "レクト"
+},
+"Shaw Boulevard": {
+"name": "ショー・ブールバード"
+},
+"Sacred Heart": {
+"name": "セイクリッド・ハート"
+},
+"Mindanao Avenue": {
+"name": "ミンダナオ・アヴェニュー"
+},
+"Regalado Avenue": {
+"name": "レガラド・アヴェニュー"
+},
+"Manggahan": {
+"name": "マンガハン"
+},
+"Tandang Sora": {
+"name": "タンダン・ソラ"
+},
+"University Avenue": {
+"name": "大学・アヴェニュー"
+},
+"Bicutan": {
+"name": "ビクタン"
+},
+"FTI": {
+"name": "FTI"
+},
+"NAIA Terminal 3": {
+"name": "NAIA・ターミナル・3"
+},
+"Senate-DepEd": {
+"name": "上院・教育省"
+},
+"Lawton Avenue": {
+"name": "ロートン・アヴェニュー"
+},
+"Bonifacio Global City": {
+"name": "ボニファシオ・グローバル・シティ"
+},
+"Kalayaan Avenue": {
+"name": "カラヤアン・アヴェニュー"
+},
+"Ortigas": {
+"name": "オルティガス"
+},
+"Camp Aguinaldo": {
+"name": "キャンプ・アギナルド"
+},
+"East Avenue": {
+"name": "イースト・アヴェニュー"
+},
+"Quezon Avenue": {
+"name": "ケソン・アヴェニュー"
+},
+"North Avenue": {
+"name": "ノース・アヴェニュー"
+},
+"Quirino Highway": {
+"name": "キリノ・ハイウェイ"
+},
+"East Valenzuela": {
+"name": "イースト・バレンスエラ"
+},
+"Alabang": {
+"name": "アラバン"
+},
+"Asistio (10th) Avenue": {
+"name": "アシスティオ・アヴェニュー"
+},
+"C-3 Road": {
+"name": "C・3・ロード"
+},
+"Cabuyao": {
+"name": "カブヤオ"
+},
+"Laon Laan": {
+"name": "ラオン・ラアン"
+},
+"Nichols": {
+"name": "ニコルス"
+},
+"Pacita Main Gate": {
+"name": "パシタ・マイン・ゲート"
+},
+"Paco": {
+"name": "パコ"
+},
+"Pandacan": {
+"name": "パンダカン"
+},
+"San Fernando, Pampanga": {
+"name": "サン・フェルナンド"
+},
+"Santa Mesa": {
+"name": "サンタ・メサ"
+},
+"Santa Rosa": {
+"name": "サンタ・ロサ"
+},
+"Solis": {
+"name": "ソリス"
+},
+"Aringay": {
+"name": "アリンガイ"
+},
+"Carmona": {
+"name": "カルモナ"
+},
+"San Pedro": {
+"name": "サン・ペドロ"
+},
+"Damortis": {
+"name": "ダモルティス"
+},
+"Santo Tomas": {
+"name": "サント・トマス"
+},
+"Bayambang": {
+"name": "バヤンバン"
+},
+"San Andres": {
+"name": "サン・アンドレス"
+},
+"Golden City 1": {
+"name": "ゴールデン・シティ・1"
+},
+"Biñan": {
+"name": "ビニャン"
+},
+"GMA Kamuning": {
+"name": "GMA・カムニン"
+},
+"Santolan-Annapolis": {
+"name": "サントラン・アナポリス"
+},
+"Boni": {
+"name": "ボニ"
+},
+"Guadalupe": {
+"name": "グアダルペ"
+},
+"Buendia": {
+"name": "ブエンディア"
+},
+"Ayala": {
+"name": "アヤラ"
+},
+"Magallanes": {
+"name": "マガリャネス"
+},
+"Taft Avenue": {
+"name": "タフト・アヴェニュー"
+},
+"Bauang": {
+"name": "バウアン"
+},
+"Bautista": {
+"name": "バウティスタ"
+},
+"Calumbaya": {
+"name": "カルンバヤ"
+},
+"Sapdaan": {
+"name": "サプダアン"
+}
+},
+"drop": [],
+"dropStations": [],
+"addRaw": [
+{
+"name": "セブ鉄道（ダナオ〜セブ〜アルガオ）",
+"operator": "フィリピン鉄道会社",
+"color": "#a0602a",
+"status": "abolished",
+"text": "セブ島の東の海辺を、北のダナオから南のアルガオまで約92km走った鉄道です。パナイ鉄道と同じアメリカの会社が造り、1900年代の終わりに開業しました。第二次世界大戦の1942年に止まり、復活しませんでした。線と駅の位置はおおよそです。",
+"src": [
+[
+"The Philippine Railway System（ResearchGate）",
+"https://researchgate.net/profile/Glenn-Orbon/publication/319263143_The_Philippine_Railway_System/links/599eea63aca272dff134fa0a/The-Philippine-Railway-System.pdf"
+]
+],
+"stations": [
+[
+"ダナオ",
+[
+124.025,
+10.522
+]
+],
+[
+"コンポステラ",
+[
+124.008,
+10.455
+]
+],
+[
+"リロアン",
+[
+123.998,
+10.4
+]
+],
+[
+"マンダウエ",
+[
+123.942,
+10.325
+]
+],
+[
+"セブ",
+[
+123.9,
+10.294
+]
+],
+[
+"タリサイ",
+[
+123.848,
+10.245
+]
+],
+[
+"ナガ",
+[
+123.757,
+10.209
+]
+],
+[
+"サンフェルナンド",
+[
+123.708,
+10.163
+]
+],
+[
+"カルカル",
+[
+123.64,
+10.105
+]
+],
+[
+"シボンガ",
+[
+123.617,
+10.018
+]
+],
+[
+"アルガオ",
+[
+123.607,
+9.88
+]
+]
+]
+}
+]
+}

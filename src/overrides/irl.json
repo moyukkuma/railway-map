@@ -1,0 +1,3201 @@
+{
+"script": "en",
+"native": "英語の表記",
+"clipShrink": 0,
+"lines": {
+"Athenry Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Athlone Branch": {
+"name": "ポーターリントン〜アスローン線",
+"color": "#8a4a5a",
+"nickname": "Athlone Branch"
+},
+"Bagnalstown viaduct": {
+"name": "そのほかの短い線（アイルランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Ballinasloe Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Ballyhale Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Ballyhaunis Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Banteer Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Boyle Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Carrick-on-Shannon Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Castlerea Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Clara Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Claremorris Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Clonnydonnin Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Cobh Line": {
+"name": "コーク〜コーヴ線",
+"color": "#3a7a7a",
+"text": "コークから港町のコーヴへ向かう線です。昔のコーヴ（クイーンズタウン）は、1912年にタイタニック号が最後に寄った港です。",
+"nickname": "Cobh Line"
+},
+"Down Fast": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "Down Fast"
+},
+"Down Loop Platform 1": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Down Main": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "Down Main"
+},
+"Down Slow": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "Down Slow"
+},
+"Dromod Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Drumkeen Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Dublin Area Rapid Transit (DART)": {
+"name": "DART（ダブリン近郊電車）",
+"color": "#3a9a3a",
+"text": "ダブリン湾にそって、北のホウスやマラハイドから、都心を通って南のブレイ、グレイストーンズへ走る電車です。1984年7月に開業しました。ピアース〜ダン・レアリーは、1834年12月17日に開業したアイルランドで最初の鉄道（ダブリン・キングズタウン鉄道）の道すじです。",
+"src": [
+[
+"Dublin and Kingstown Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Dublin_and_Kingstown_Railway"
+],
+[
+"アイルランド国鉄 Rail2050",
+"https://www.irishrail.ie/_kontent/d2e85689-fbf9-010a-a02e-587ed94b5032/9fefc785-3b4c-49ff-8752-a384973d0e71/Rail2050.pdf"
+]
+],
+"future": "メイヌースやキルデア、ドロヘダの方へ電車を広げる「DART+」の計画が進んでいます。",
+"nickname": "Dublin Area Rapid Transit"
+},
+"Dublin Loop Line": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Dublin-Mullingar": {
+"name": "ダブリン〜スライゴー線",
+"color": "#4a7a2a",
+"text": "ダブリンから、マリンガー、ロングフォードを通って、北西の港町スライゴーへ向かう線です。1862年に全線が開業しました。",
+"nickname": "Dublin-Mullingar"
+},
+"Dublin–Rosslare railway line": {
+"name": "ダブリン〜ロスレア線",
+"color": "#2a7a8a",
+"text": "ダブリンから、海辺のブレイ、ウェックスフォードを通って、船の港のロスレアへ向かう線です。ブレイの先では、海のがけにそって走ります。",
+"nickname": "Dublin–Rosslare railway line"
+},
+"Edgeworthstown Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Enfield Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Farranfore Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"GSWR North Wall Branch": {
+"name": "ノース Wall 支線",
+"color": "#5a5a8a",
+"nickname": "GSWR North Wall Branch"
+},
+"Galway Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Geashill Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Glasnevin Junction": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Great Northern Railway Main Line": {
+"name": "ダブリン〜ベルファスト本線（アイルランド側）",
+"color": "#2a5a9a",
+"text": "ダブリンのコノリー駅から、ドロヘダ、ダンドークを通って北アイルランドのベルファストへ向かう幹線です。国境をこえる特急「エンタープライズ」が走ります。ドロヘダでは、1855年に完成したボイン高架橋を渡ります。",
+"nickname": "Great Northern Railway Main Line"
+},
+"IÉ Cork – Cobh": {
+"name": "コーク〜コーヴ線",
+"color": "#3a7a7a",
+"text": "コークから港町のコーヴへ向かう線です。昔のコーヴ（クイーンズタウン）は、1912年にタイタニック号が最後に寄った港です。",
+"nickname": "IÉ Cork – Cobh"
+},
+"IÉ Dublin - Cork": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "IÉ Dublin - Cork"
+},
+"IÉ Dublin – Cork": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "IÉ Dublin – Cork"
+},
+"Killucan Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Knockcroghery Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Lavistown Curve": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Limerick Junction Direct Curve": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Limerick Junction Pocket Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Lough Atalia Viaduct": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Mallow Viaduct": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "Mallow Viaduct"
+},
+"Mayo Line": {
+"name": "メイヨー線（アスローン〜ウェストポート）",
+"color": "#6a6a2a",
+"text": "アスローンから、西の海辺のウェストポートへ向かう線です。",
+"nickname": "Mayo Line"
+},
+"Midland Great Western Railway Main Line": {
+"name": "ミッドランド・グレート・ウェスタン鉄道 本線（マリンガー〜アスローン）",
+"color": "#5a5a8a",
+"text": "ダブリンとゴールウェイを結んだ昔の幹線です。マリンガー〜アスローンは1987年に旅客列車がなくなり、いまは自転車の道が通っています。",
+"nickname": "Midland Great Western Railway Main Line"
+},
+"Millstreet Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"North Kerry Line": {
+"name": "ノース・ケリー線（リムリック〜トラリー）",
+"color": "#8a5a2a",
+"text": "リムリックから、リストウェルを通ってトラリーへ向かった、長さ約113kmの線です。1880年12月に全線が開業し、1963年に旅客列車、1978年2月に貨物列車がなくなりました。跡は「リムリック・グリーンウェイ」などの、自転車と歩く人の道になっています。",
+"src": [
+[
+"Limerick–Tralee railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Limerick%E2%80%93Tralee_railway_line"
+]
+],
+"nickname": "North Kerry Line"
+},
+"Osberstown Underbridge": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "Osberstown Underbridge"
+},
+"Rathmore Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Relief Main": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "Relief Main"
+},
+"Roscommon Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Sligo Line": {
+"name": "ダブリン〜スライゴー線",
+"color": "#4a7a2a",
+"text": "ダブリンから、マリンガー、ロングフォードを通って、北西の港町スライゴーへ向かう線です。1862年に全線が開業しました。",
+"nickname": "Sligo Line"
+},
+"South Kerry Line": {
+"name": "マロー〜トラリー線（ケリー線）",
+"color": "#5a7a4a",
+"text": "マローから、国立公園のある観光地キラーニーを通ってトラリーへ向かう線です。1859年に全線が開業しました。",
+"nickname": "South Kerry Line"
+},
+"UBA84": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC301": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC319": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC320": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC322": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC331": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC334": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC336": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC339": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC342": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC350": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC373": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC380": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC384": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC390": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC393": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC396": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC400": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC401": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC402": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBC406": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW102": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW103": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW104": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW105": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW107": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW67": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW68": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW69": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW82": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW86": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"UBW96": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Up Fast": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "Up Fast"
+},
+"Up Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Up Main": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "Up Main"
+},
+"Up Slow": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "Up Slow"
+},
+"Woodlawn Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Youghal Line": {
+"name": "コーク〜ミドルトン〜ヨール線",
+"color": "#5a8a6a",
+"text": "1963年に定期の旅客列車がなくなった線です。グラウンソーン〜ミドルトンは2009年7月に復活し、その先のヨールまでは歩く道になりました。",
+"nickname": "Youghal Line"
+},
+"18\" Narrow Gauge Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Alexandra Road Tramway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Allman's Tramway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ardee Branch": {
+"name": "アーディー支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Ardee Branch"
+},
+"Ardnacrusha Siding": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Arigna Valley Extension": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Athboy Branch Railway": {
+"name": "アスボイ支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Athboy Branch Railway"
+},
+"BT Return 18\" SM Rail": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ballaghaderreen branch line": {
+"name": "バラハデリーン支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Ballaghaderreen branch line"
+},
+"Ballina Branch": {
+"name": "バリナ支線",
+"color": "#8a5a3a",
+"nickname": "Ballina Branch"
+},
+"Station Road": {
+"name": "Ballinrobe〜クレアモリス鉄道",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Ballinrobe to Claremorris Railway"
+},
+"Ballybay and Cootehill": {
+"name": "バリベイ・クートヒル",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Ballybay and Cootehill"
+},
+"Ballybay and Cootehill Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ballybrophy Line": {
+"name": "リムリック〜バリブロフィ線",
+"text": "ニーナ、ロスクレイを通る、列車の少ない線です。",
+"color": "#7a6a2a",
+"nickname": "Ballybrophy Line"
+},
+"Ballymote loop": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Baltimore Extension Railway": {
+"name": "コーク・バンドン・アンド・サウス・コースト鉄道",
+"color": "#8a7a2a",
+"text": "コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。",
+"src": [
+[
+"History of rail transport in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Ireland"
+]
+],
+"nickname": "Baltimore Extension Railway"
+},
+"Banagher & Clara Branch": {
+"name": "バナハー・クララ支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Banagher & Clara Branch"
+},
+"Bantry Branch": {
+"name": "コーク・バンドン・アンド・サウス・コースト鉄道",
+"color": "#8a7a2a",
+"text": "コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。",
+"src": [
+[
+"History of rail transport in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Ireland"
+]
+],
+"nickname": "Bantry Branch"
+},
+"Bantry Hill Top Approach": {
+"name": "コーク・バンドン・アンド・サウス・コースト鉄道",
+"color": "#8a7a2a",
+"text": "コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。",
+"src": [
+[
+"History of rail transport in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Ireland"
+]
+],
+"nickname": "Bantry Hill Top Approach"
+},
+"Bantry Pier Branch": {
+"name": "コーク・バンドン・アンド・サウス・コースト鉄道",
+"color": "#8a7a2a",
+"text": "コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。",
+"src": [
+[
+"History of rail transport in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Ireland"
+]
+],
+"nickname": "Bantry Pier Branch"
+},
+"Barrow Bridge": {
+"name": "南ウェックスフォード線（ロスレア〜ウォーターフォード）",
+"color": "#7a4a3a",
+"text": "船の港のロスレアとウォーターフォードを結ぶために、1906年に開業した線です。長さ約650mのバロー橋を渡ります。2010年9月に旅客列車がなくなりました。",
+"src": [
+[
+"アイルランド国鉄 Rail2050",
+"https://www.irishrail.ie/_kontent/d2e85689-fbf9-010a-a02e-587ed94b5032/9fefc785-3b4c-49ff-8752-a384973d0e71/Rail2050.pdf"
+]
+],
+"future": "復活させる案があります。",
+"nickname": "Barrow Bridge"
+},
+"Barrow Viaduct": {
+"name": "南ウェックスフォード線（ロスレア〜ウォーターフォード）",
+"color": "#7a4a3a",
+"text": "船の港のロスレアとウォーターフォードを結ぶために、1906年に開業した線です。長さ約650mのバロー橋を渡ります。2010年9月に旅客列車がなくなりました。",
+"src": [
+[
+"アイルランド国鉄 Rail2050",
+"https://www.irishrail.ie/_kontent/d2e85689-fbf9-010a-a02e-587ed94b5032/9fefc785-3b4c-49ff-8752-a384973d0e71/Rail2050.pdf"
+]
+],
+"future": "復活させる案があります。",
+"nickname": "Barrow Viaduct"
+},
+"Beamish Siding": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Bord Na Móna Peat Railway": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Bord na Mona Bridge": {
+"name": "ボード・ナ・モナの泥炭の鉄道",
+"color": "#7a5a2a",
+"text": "アイルランドの真ん中に広がる湿原で、燃料の泥炭を発電所などへ運んだ、線路の幅914mmの小さな鉄道です。",
+"nickname": "Bord na Mona Bridge"
+},
+"Bord na Móna Lifting Bridge": {
+"name": "ボード・ナ・モナの泥炭の鉄道",
+"color": "#7a5a2a",
+"text": "アイルランドの真ん中に広がる湿原で、燃料の泥炭を発電所などへ運んだ、線路の幅914mmの小さな鉄道です。",
+"nickname": "Bord na Móna Lifting Bridge"
+},
+"Bray Enniskerry proposed line (1840's)": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bride's Glen Viaduct": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"CB & SCR Kinsale Branch": {
+"name": "コーク・バンドン・アンド・サウス・コースト鉄道",
+"color": "#8a7a2a",
+"text": "コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。",
+"src": [
+[
+"History of rail transport in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Ireland"
+]
+],
+"nickname": "CB & SCR Kinsale Branch"
+},
+"Carlow Sugar Factory Siding": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Carrickmacross": {
+"name": "キャリックマクロス",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Carrickmacross"
+},
+"Castlebar loop": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Castleblayney, Keady & Armagh Railway": {
+"name": "カースルブレイニー・キーディ・アーマー鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Castleblayney, Keady & Armagh Railway"
+},
+"Castlemungret Branch": {
+"name": "Castlemungret 支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Castlemungret Branch"
+},
+"Cavan & Leitrim Railway": {
+"name": "キャヴァン・アンド・リートリム鉄道",
+"color": "#6a7a3a",
+"text": "ドロモッドから、アリグナの炭鉱の方へ走った狭い線路の鉄道です。1887年に開業し、1959年に廃止されました。ドロモッドの駅で、短い保存鉄道が動いています。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Cavan & Leitrim Railway"
+},
+"Charleville and Patrickswell Branch": {
+"name": "チャールヴィル・パトリックスウェル支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Charleville and Patrickswell Branch"
+},
+"Clonakilty Branch": {
+"name": "コーク・バンドン・アンド・サウス・コースト鉄道",
+"color": "#8a7a2a",
+"text": "コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。",
+"src": [
+[
+"History of rail transport in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Ireland"
+]
+],
+"nickname": "Clonakilty Branch"
+},
+"Clonmel Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Clyde Cutting": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cork & Macroom Railway": {
+"name": "コーク・マクルーム鉄道",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Cork & Macroom Railway"
+},
+"Brian Boru Bridge": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cork Electric Tramways and Lighting Company": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cork Milling Company Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cork and Macroom Direct Railway": {
+"name": "コーク・マクルーム直通鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Cork and Macroom Direct Railway"
+},
+"Cork and Muskerry Light Railway": {
+"name": "コーク・マスケリー軽便鉄道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Cork and Muskerry Light Railway"
+},
+"Cork, Bandon, and South Coast Railway": {
+"name": "コーク・バンドン・アンド・サウス・コースト鉄道",
+"color": "#8a7a2a",
+"text": "コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。",
+"src": [
+[
+"History of rail transport in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Ireland"
+]
+],
+"nickname": "Cork, Bandon, and South Coast Railway"
+},
+"Old Crosshaven Railway Path": {
+"name": "コーク・Blackrock・パッセージ鉄道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Cork, Blackrock and Passage Railway"
+},
+"Cork-Youghal": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dan Donovan Tunnel": {
+"name": "ダブリン〜コーク本線",
+"color": "#1a6a3a",
+"text": "ダブリンのヒューストン駅から、リムリック・ジャンクション、マローを通ってコークへ向かう、アイルランドの中心になる幹線です。1849年にコークまで開業しました。線路の幅は1,600mmで、アイルランドならではの広い線路です。",
+"nickname": "Dan Donovan Tunnel"
+},
+"Donegal - Killybegs Branch": {
+"name": "ドニゴール鉄道（狭い線路の鉄道）",
+"color": "#a03a3a",
+"text": "ドニゴール県の街や港を結んだ、線路の幅914mmの鉄道の網です。早くからディーゼルカーを使ったことで知られます。1959年の終わりに、最後の区間が廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Donegal - Killybegs Branch"
+},
+"Donegal Light Railway (Stranorlar and Glenties Branch)": {
+"name": "ドニゴール鉄道（狭い線路の鉄道）",
+"color": "#a03a3a",
+"text": "ドニゴール県の街や港を結んだ、線路の幅914mmの鉄道の網です。早くからディーゼルカーを使ったことで知られます。1959年の終わりに、最後の区間が廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Donegal Light Railway (Stranorlar and Glenties Branch)"
+},
+"Donegal Railway": {
+"name": "ドニゴール鉄道（狭い線路の鉄道）",
+"color": "#a03a3a",
+"text": "ドニゴール県の街や港を結んだ、線路の幅914mmの鉄道の網です。早くからディーゼルカーを使ったことで知られます。1959年の終わりに、最後の区間が廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Donegal Railway"
+},
+"Donegal Railway (Ballyshannon Extension)": {
+"name": "ドニゴール鉄道（狭い線路の鉄道）",
+"color": "#a03a3a",
+"text": "ドニゴール県の街や港を結んだ、線路の幅914mmの鉄道の網です。早くからディーゼルカーを使ったことで知られます。1959年の終わりに、最後の区間が廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Donegal Railway (Ballyshannon Extension)"
+},
+"Dublin & South East Railway (Harcourt St. Branch)": {
+"name": "ハーコート・ストリート線（廃線）",
+"color": "#7a2a5a",
+"text": "ダブリンの街の南を走った線です。1854年7月に開業し、1958年12月31日に廃止されました。45年ほどたって、跡の一部をルアスのグリーン線が走るようになりました。",
+"src": [
+[
+"Harcourt Street railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Harcourt_Street_railway_line"
+]
+],
+"nickname": "Dublin & South East Railway (Harcourt St. Branch)"
+},
+"Dublin & South East Railway (Kingstown and Bray Branch)": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dublin and South Coast Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dublin and South East Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dublin and South Easter Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dublin and Southeast Railway (Kingstown and Bray Branch)": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dublin and Southeastern Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"East Wall Branch": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Ennis Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Enniskillen and Bundoran Railway": {
+"name": "エニスキレン・バンドラン鉄道",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Enniskillen and Bundoran Railway"
+},
+"Farn Mill Siding": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Farranfore–Valentia Harbour line": {
+"name": "ヴァレンティア・ハーバー線",
+"color": "#3a7a5a",
+"text": "ケリー県の山と海の間を走り、ヨーロッパで最も西の駅といわれたヴァレンティア・ハーバーへ向かった線です。1893年に開業し、1960年に廃止されました。海の上のグリーシュ高架橋が残っています。",
+"nickname": "Farranfore–Valentia Harbour line"
+},
+"Fenit Branch": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Fermoy & Mitchelstown Light Railway": {
+"name": "ファーモイ・ミッチェルズタウン軽便鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Fermoy & Mitchelstown Light Railway"
+},
+"Fermoy Old Railway Viaduct": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Finn Valley Railway": {
+"name": "ドニゴール鉄道（狭い線路の鉄道）",
+"color": "#a03a3a",
+"text": "ドニゴール県の街や港を結んだ、線路の幅914mmの鉄道の網です。早くからディーゼルカーを使ったことで知られます。1959年の終わりに、最後の区間が廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Finn Valley Railway"
+},
+"Fintown Railway": {
+"name": "Fintown 鉄道",
+"color": "#3a7a6a",
+"nickname": "Fintown Railway"
+},
+"Fishguard & Rosslare Railway": {
+"name": "南ウェックスフォード線（ロスレア〜ウォーターフォード）",
+"color": "#7a4a3a",
+"text": "船の港のロスレアとウォーターフォードを結ぶために、1906年に開業した線です。長さ約650mのバロー橋を渡ります。2010年9月に旅客列車がなくなりました。",
+"src": [
+[
+"アイルランド国鉄 Rail2050",
+"https://www.irishrail.ie/_kontent/d2e85689-fbf9-010a-a02e-587ed94b5032/9fefc785-3b4c-49ff-8752-a384973d0e71/Rail2050.pdf"
+]
+],
+"future": "復活させる案があります。",
+"nickname": "Fishguard & Rosslare Railway"
+},
+"Former Mail Train Siding": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Foynes Branch": {
+"name": "フォインズ支線（リムリック〜フォインズ港）",
+"color": "#8a4a2a",
+"text": "リムリックからシャノン川の港フォインズへ向かう線です。2001年ごろから列車がなくなっていましたが、貨物列車のために造り直しました。",
+"src": [
+[
+"Irish Times（2026年11月）",
+"https://www.irishtimes.com/ireland/2026/11/14/western-railway-investment-can-transform-economy-and-housing-in-west-of-ireland/"
+]
+],
+"future": "試運転をしていて、2027年の初めに貨物の線として開業する見込みです。",
+"status": "construction",
+"nickname": "Foynes Branch"
+},
+"Future Dublin to Navan Rail Line": {
+"name": "ナヴァン延長線（計画）",
+"color": "#8a8a4a",
+"text": "いまの終点のM3パークウェイから、ナヴァンまで線路を延ばす計画です。昔の線は1963年に廃止されました。",
+"src": [
+[
+"M3 Parkway railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/M3_Parkway_railway_station"
+],
+[
+"IrishCycle（2026年11月）",
+"https://irishcycle.com/2026/11/12/navan-railway-reopening-plan-goes-to-second-round-of-public-consultation/comment-page-1/"
+]
+],
+"future": "2030〜2035年の完成をめざし、2026年の秋に2回目の意見の募集をしました。",
+"nickname": "Future Dublin to Navan Rail Line"
+},
+"G.S. & W.Railway, Palace East Branch": {
+"name": "パレス・イースト支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "G.S. & W.Railway, Palace East Branch"
+},
+"GN Oldcastle, Kells and Navan Branch": {
+"name": "オールドカースル・ケルズ・ナヴァン支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GN Oldcastle, Kells and Navan Branch"
+},
+"GNR": {
+"name": "GNR",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。"
+},
+"GNR (Portadown and Cavan Branch)": {
+"name": "ポータダウン・キャヴァン支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GNR (Portadown and Cavan Branch)"
+},
+"GNR Cavan & Clones Branch": {
+"name": "キャヴァン・クローンズ支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GNR Cavan & Clones Branch"
+},
+"GNR Cavan & Leitrim Branch": {
+"name": "キャヴァン・リートリム支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GNR Cavan & Leitrim Branch"
+},
+"GNR Navan Branch": {
+"name": "ナヴァン支線",
+"color": "#8a4a5a",
+"nickname": "GNR Navan Branch"
+},
+"GNR Portadown & Cavan Branch": {
+"name": "ポータダウン・キャヴァン支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GNR Portadown & Cavan Branch"
+},
+"GS & WR Limerick - Sligo Branch": {
+"name": "リムリック〜スライゴー支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GS & WR Limerick - Sligo Branch"
+},
+"GS&W Birr Branch": {
+"name": "バー支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GS&W Birr Branch"
+},
+"GS&W Waterford & Maryborough Branch": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"GS&WR Banagher Branch": {
+"name": "バナハー支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GS&WR Banagher Branch"
+},
+"GS&WR Fermoy Branch": {
+"name": "ファーモイ支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GS&WR Fermoy Branch"
+},
+"GS&WR Kanturk and Newmarket Branch": {
+"name": "カンターク・ニューマーケット支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GS&WR Kanturk and Newmarket Branch"
+},
+"GS&WR Killaloe Branch": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"GS&WR Mountmellick Branch": {
+"name": "マウントメリック支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GS&WR Mountmellick Branch"
+},
+"GS&WR Palace East Branch": {
+"name": "パレス・イースト支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GS&WR Palace East Branch"
+},
+"GS&WR Waterford and Maryborough Branch": {
+"name": "ウォーターフォード・メアリーバラ支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GS&WR Waterford and Maryborough Branch"
+},
+"GSWR Castleisland Branch": {
+"name": "カースルアイランド支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "GSWR Castleisland Branch"
+},
+"Gogginshill Tunnel": {
+"name": "コーク・バンドン・アンド・サウス・コースト鉄道",
+"color": "#8a7a2a",
+"text": "コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。",
+"src": [
+[
+"History of rail transport in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Ireland"
+]
+],
+"nickname": "Gogginshill Tunnel"
+},
+"Gort Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Great Northern Railway (Ireland)": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Great Southern & Western Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Great Southern and Western Railway Tullow Branch": {
+"name": "タロー支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Great Southern and Western Railway Tullow Branch"
+},
+"Great Southern and Western Tullow Branch": {
+"name": "タロー支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Great Southern and Western Tullow Branch"
+},
+"Great Southern and Western Tullow Spur": {
+"name": "タローの短絡線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Great Southern and Western Tullow Spur"
+},
+"Guinness Brewery Railway": {
+"name": "ギネスビール工場の鉄道（ダブリン）",
+"color": "#3a2a1a",
+"text": "ダブリンのギネスのビール工場の中を走った、線路の幅56cmの小さな鉄道です。",
+"nickname": "Guinness Brewery Railway"
+},
+"Guinness Brewery Tramways": {
+"name": "ギネスビール工場の鉄道（ダブリン）",
+"color": "#3a2a1a",
+"text": "ダブリンのギネスのビール工場の中を走った、線路の幅56cmの小さな鉄道です。",
+"nickname": "Guinness Brewery Tramways"
+},
+"Halfway Viaduct": {
+"name": "コーク・バンドン・アンド・サウス・コースト鉄道",
+"color": "#8a7a2a",
+"text": "コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。",
+"src": [
+[
+"History of rail transport in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Ireland"
+]
+],
+"nickname": "Halfway Viaduct"
+},
+"Headford and Kenmare Branch": {
+"name": "ヘッドフォード・ケンメア支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Headford and Kenmare Branch"
+},
+"Kilcummer Viaduct": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Kilcummney Bridge": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Kilmastulla Shale Siding": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Kilpatrick Tunnel": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Boyne Valley to Lakelands Greenway": {
+"name": "Kingscourt 支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Kingscourt Branch"
+},
+"L&NWR - Dundalk, Newry and Greenore Branch": {
+"name": "ダンドーク〜ニューリー〜グリーノア線",
+"color": "#5a6a8a",
+"text": "港のグリーノアへ、イギリスの鉄道会社が造った線です。イギリスのホリーヘッドへ船が出ていました。1951年に廃止されました。",
+"nickname": "L&NWR - Dundalk, Newry and Greenore Branch"
+},
+"Lake Loop (proposed)": {
+"name": "そのほかの建設中・計画中の線（アイルランド）",
+"color": "#8a8a9a",
+"text": "建設中や計画中の短い線をまとめたものです。"
+},
+"Lartigue Monorail": {
+"name": "ラルティーグ・モノレール（リストウェル〜バリバニオン）",
+"color": "#b04a1a",
+"text": "三角の台の上の1本のレールに、車両をまたがせて走らせた、とても変わった蒸気機関車のモノレールです。1888年に開業し、リストウェルからバリバニオンまで約14kmを走りましたが、1924年に廃止されました。いまはリストウェルで、短い区間を復元したものが走っています。",
+"src": [
+[
+"アイルランド鉄道保存協会（鉄道の歴史）",
+"https://steamtrainsireland.com/museum-tickets/learning/irish-railway-history"
+],
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Lartigue Monorail"
+},
+"Letterkenny and Burtonport Extension Railway": {
+"name": "レターケニー〜バートンポート線",
+"color": "#2a6a7a",
+"text": "ドニゴールの山と荒れ地を通って、西の端の漁港バートンポートへ向かった狭い線路の鉄道です。1903年に開業し、1940年代に廃止されました。1925年1月には、オーウェンカロウ高架橋で列車が強い風に吹き落とされる事故がありました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Letterkenny and Burtonport Extension Railway"
+},
+"Limerick - Ballybrophy railway line": {
+"name": "リムリック〜バリブロフィ線",
+"text": "ニーナ、ロスクレイを通る、列車の少ない線です。",
+"color": "#7a6a2a",
+"nickname": "Limerick - Ballybrophy railway line"
+},
+"Limerick-Charleville": {
+"name": "リムリック〜チャールヴィル",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Limerick-Charleville"
+},
+"Londonderry and Enniskillen Railway": {
+"name": "ロンドンデリー・エニスキレン鉄道",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Londonderry and Enniskillen Railway"
+},
+"Londonderry and Lough Swilly Railway": {
+"name": "ロンドンデリー・アンド・ロッホ・スウィリー鉄道",
+"color": "#3a5a8a",
+"text": "デリーから、バンクラナやレターケニーへ走った鉄道です。1953年に廃止されたあとも、会社は2014年までバスを走らせていました。",
+"nickname": "Londonderry and Lough Swilly Railway"
+},
+"Loughrea to Attymon Light Railway": {
+"name": "ロッホレイ〜アティモン軽便鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Loughrea to Attymon Light Railway"
+},
+"Luas Cross City": {
+"name": "ルアス グリーン線（ダブリンの路面電車）",
+"color": "#1a9a4a",
+"text": "2004年6月に開業した、ダブリンの新しい路面電車です。南側は、1958年に廃止されたハーコート・ストリート線の跡を走ります。2017年12月に、都心を通ってブルームブリッジまで延びました。",
+"src": [
+[
+"Harcourt Street railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Harcourt_Street_railway_line"
+]
+],
+"nickname": "Luas Cross City"
+},
+"Luas Finglas": {
+"name": "ルアス フィングラス延長線（計画）",
+"color": "#1a9a4a",
+"text": "グリーン線を、ブルームブリッジから北のフィングラスへ延ばす計画です。",
+"nickname": "Luas Finglas"
+},
+"Luas Green Line": {
+"name": "ルアス グリーン線（ダブリンの路面電車）",
+"color": "#1a9a4a",
+"text": "2004年6月に開業した、ダブリンの新しい路面電車です。南側は、1958年に廃止されたハーコート・ストリート線の跡を走ります。2017年12月に、都心を通ってブルームブリッジまで延びました。",
+"src": [
+[
+"Harcourt Street railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Harcourt_Street_railway_line"
+]
+],
+"nickname": "Luas Green Line"
+},
+"Luas Green Line: Brides Glen => Broombridge": {
+"name": "ルアス グリーン線（ダブリンの路面電車）",
+"color": "#1a9a4a",
+"text": "2004年6月に開業した、ダブリンの新しい路面電車です。南側は、1958年に廃止されたハーコート・ストリート線の跡を走ります。2017年12月に、都心を通ってブルームブリッジまで延びました。",
+"src": [
+[
+"Harcourt Street railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Harcourt_Street_railway_line"
+]
+],
+"nickname": "Luas Green Line"
+},
+"Luas Green Line to Red Line Connection": {
+"name": "ルアス グリーン線（ダブリンの路面電車）",
+"color": "#1a9a4a",
+"text": "2004年6月に開業した、ダブリンの新しい路面電車です。南側は、1958年に廃止されたハーコート・ストリート線の跡を走ります。2017年12月に、都心を通ってブルームブリッジまで延びました。",
+"src": [
+[
+"Harcourt Street railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Harcourt_Street_railway_line"
+]
+],
+"nickname": "Luas Green Line to Red Line Connection"
+},
+"Luas Red Line": {
+"name": "ルアス レッド線（ダブリンの路面電車）",
+"color": "#d0302a",
+"text": "2004年9月に開業しました。都心のコノリー駅や港から、西のタラトへ向かいます。",
+"nickname": "Luas Red Line"
+},
+"Luas Red Line: Connolly => Tallaght": {
+"name": "ルアス レッド線（ダブリンの路面電車）",
+"color": "#d0302a",
+"text": "2004年9月に開業しました。都心のコノリー駅や港から、西のタラトへ向かいます。",
+"nickname": "Luas Red Line"
+},
+"Luas Red Line (Original Alignment)": {
+"name": "ルアス レッド線（ダブリンの路面電車）",
+"color": "#d0302a",
+"text": "2004年9月に開業しました。都心のコノリー駅や港から、西のタラトへ向かいます。",
+"nickname": "Luas Red Line (Original Alignment)"
+},
+"Luas Red Line to Green Line Connection": {
+"name": "ルアス レッド線（ダブリンの路面電車）",
+"color": "#d0302a",
+"text": "2004年9月に開業しました。都心のコノリー駅や港から、西のタラトへ向かいます。",
+"nickname": "Luas Red Line to Green Line Connection"
+},
+"M&GW Edenderry Branch": {
+"name": "イーデンデリー支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "M&GW Edenderry Branch"
+},
+"M&GW Laragh Branch": {
+"name": "ララ支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "M&GW Laragh Branch"
+},
+"M.G.W.R (Athboy Branch)": {
+"name": "アスボイ支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "M.G.W.R (Athboy Branch)"
+},
+"MGWR Cavan Branch": {
+"name": "キャヴァン支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "MGWR Cavan Branch"
+},
+"MGWR Killeshandra Branch": {
+"name": "キレシャンドラ支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "MGWR Killeshandra Branch"
+},
+"MGWR Laragh Branch": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"MGWR Navan Line": {
+"name": "ナヴァン線",
+"color": "#3a5a6a",
+"nickname": "MGWR Navan Line"
+},
+"MGWR North Wall Branch": {
+"name": "ノース Wall 支線",
+"color": "#5a5a8a",
+"nickname": "MGWR North Wall Branch"
+},
+"MGWR trackbed": {
+"name": "そのほかの短い線（アイルランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Railway Walk": {
+"name": "メイヨー線（アスローン〜ウェストポート）",
+"color": "#6a6a2a",
+"text": "アスローンから、西の海辺のウェストポートへ向かう線です。",
+"nickname": "Mayo Line"
+},
+"Metal Bridge": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Metrolink": {
+"name": "メトロリンク（ダブリンの地下鉄・計画）",
+"color": "#7a4ab0",
+"text": "ダブリンの都心から空港を通って北のソーズへ向かう、アイルランドで最初の地下鉄の計画です。",
+"nickname": "Metrolink"
+},
+"Mount Elliot Tunnel": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Narrow Gauge Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Nelson's Pillar - Howth": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Newcomen Curve": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Limerick Greenway": {
+"name": "ノース・ケリー線（リムリック〜トラリー）",
+"color": "#8a5a2a",
+"text": "リムリックから、リストウェルを通ってトラリーへ向かった、長さ約113kmの線です。1880年12月に全線が開業し、1963年に旅客列車、1978年2月に貨物列車がなくなりました。跡は「リムリック・グリーンウェイ」などの、自転車と歩く人の道になっています。",
+"src": [
+[
+"Limerick–Tralee railway line - Wikipedia",
+"https://en.wikipedia.org/wiki/Limerick%E2%80%93Tralee_railway_line"
+]
+],
+"nickname": "North Kerry Line"
+},
+"Miner's Way": {
+"name": "アリグナ炭鉱の線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Old Arigna Valley Extension Railway Line"
+},
+"Old Sligo, Leitrim and Northern Counties Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Old Tramway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Oranmore Loop": {
+"name": "そのほかの建設中・計画中の線（アイルランド）",
+"color": "#8a8a9a",
+"text": "建設中や計画中の短い線をまとめたものです。"
+},
+"Owencarrow Viaduct": {
+"name": "レターケニー〜バートンポート線",
+"color": "#2a6a7a",
+"text": "ドニゴールの山と荒れ地を通って、西の端の漁港バートンポートへ向かった狭い線路の鉄道です。1903年に開業し、1940年代に廃止されました。1925年1月には、オーウェンカロウ高架橋で列車が強い風に吹き落とされる事故がありました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Owencarrow Viaduct"
+},
+"Proposed Navan Rail Line": {
+"name": "ナヴァン延長線（計画）",
+"color": "#8a8a4a",
+"text": "いまの終点のM3パークウェイから、ナヴァンまで線路を延ばす計画です。昔の線は1963年に廃止されました。",
+"src": [
+[
+"M3 Parkway railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/M3_Parkway_railway_station"
+],
+[
+"IrishCycle（2026年11月）",
+"https://irishcycle.com/2026/11/12/navan-railway-reopening-plan-goes-to-second-round-of-public-consultation/comment-page-1/"
+]
+],
+"future": "2030〜2035年の完成をめざし、2026年の秋に2回目の意見の募集をしました。",
+"nickname": "Proposed Navan Rail Line"
+},
+"Proposed Navan Rail Line (2026)": {
+"name": "ナヴァン延長線（計画）",
+"color": "#8a8a4a",
+"text": "いまの終点のM3パークウェイから、ナヴァンまで線路を延ばす計画です。昔の線は1963年に廃止されました。",
+"src": [
+[
+"M3 Parkway railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/M3_Parkway_railway_station"
+],
+[
+"IrishCycle（2026年11月）",
+"https://irishcycle.com/2026/11/12/navan-railway-reopening-plan-goes-to-second-round-of-public-consultation/comment-page-1/"
+]
+],
+"future": "2030〜2035年の完成をめざし、2026年の秋に2回目の意見の募集をしました。",
+"nickname": "Proposed Navan Rail Line (2026)"
+},
+"Roofchrome Siding": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Schull and Skibbereen Railway": {
+"name": "スカル・アンド・スキバリーン鉄道",
+"color": "#5a4a7a",
+"text": "南西の海辺を走った、約25kmの狭い線路の鉄道です。1886年に開業し、1947年に廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Schull and Skibbereen Railway"
+},
+"Shannonvale Siding": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Silvermines Branch": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Skibbereen Station (Closed)": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Sligo Quay Branch": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Sligo, Leitrim and Northern Counties Railway": {
+"name": "スライゴー・リートリム・ノーザン・カウンティーズ鉄道",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Sligo, Leitrim and Northern Counties Railway"
+},
+"Snow Hill Tunnel": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"South Wexford Line": {
+"name": "南ウェックスフォード線（ロスレア〜ウォーターフォード）",
+"color": "#7a4a3a",
+"text": "船の港のロスレアとウォーターフォードを結ぶために、1906年に開業した線です。長さ約650mのバロー橋を渡ります。2010年9月に旅客列車がなくなりました。",
+"src": [
+[
+"アイルランド国鉄 Rail2050",
+"https://www.irishrail.ie/_kontent/d2e85689-fbf9-010a-a02e-587ed94b5032/9fefc785-3b4c-49ff-8752-a384973d0e71/Rail2050.pdf"
+]
+],
+"future": "復活させる案があります。",
+"nickname": "South Wexford Line"
+},
+"Strabane and Letterkenny Railway": {
+"name": "ドニゴール鉄道（狭い線路の鉄道）",
+"color": "#a03a3a",
+"text": "ドニゴール県の街や港を結んだ、線路の幅914mmの鉄道の網です。早くからディーゼルカーを使ったことで知られます。1959年の終わりに、最後の区間が廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Strabane and Letterkenny Railway"
+},
+"Stradbally Woodland Railway": {
+"name": "そのほかの短い線（アイルランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"The Parsonstown and Portumna Bridge Railway": {
+"name": "ザ・パーソンズタウン・ポータムナ・ブリッジ鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "The Parsonstown and Portumna Bridge Railway"
+},
+"Thurles to Clonmel Line (GS&WR)": {
+"name": "サーレス〜クロンメル線 (GS&WR",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Thurles to Clonmel Line (GS&WR)"
+},
+"Timoleague & Courtmacsherry Extension Light Railway": {
+"name": "コーク・バンドン・アンド・サウス・コースト鉄道",
+"color": "#8a7a2a",
+"text": "コークから西へ、バンドン、バントリー、スキバリーンなどへ延びていた、約150kmの鉄道です。1961年3月に全線が廃止されました。",
+"src": [
+[
+"History of rail transport in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Ireland"
+]
+],
+"nickname": "Timoleague & Courtmacsherry Extension Light Railway"
+},
+"Tinahely old rail trail": {
+"name": "ティナヒリーの線の跡の道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Tinahely old rail trail"
+},
+"Tinahely old rail trail walking path": {
+"name": "ティナヒリーの線の跡の道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Tinahely old rail trail walking path"
+},
+"Tipperary Loop": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Tralee & Dingle Light Railway": {
+"name": "トラリー・アンド・ディングル軽便鉄道",
+"color": "#7a3a2a",
+"text": "トラリーから、山をこえて西の端の港町ディングルへ向かった、約51kmの狭い線路の鉄道です。1891年に開業し、1953年に廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Tralee & Dingle Light Railway"
+},
+"Tralee and Blennerville Steam Railway": {
+"name": "トラリー・アンド・ディングル軽便鉄道",
+"color": "#7a3a2a",
+"text": "トラリーから、山をこえて西の端の港町ディングルへ向かった、約51kmの狭い線路の鉄道です。1891年に開業し、1953年に廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Tralee and Blennerville Steam Railway"
+},
+"Tralee and Dingle Light Eailway": {
+"name": "トラリー・アンド・ディングル軽便鉄道",
+"color": "#7a3a2a",
+"text": "トラリーから、山をこえて西の端の港町ディングルへ向かった、約51kmの狭い線路の鉄道です。1891年に開業し、1953年に廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Tralee and Dingle Light Eailway"
+},
+"Tralee and Dingle Light Railway": {
+"name": "トラリー・アンド・ディングル軽便鉄道",
+"color": "#7a3a2a",
+"text": "トラリーから、山をこえて西の端の港町ディングルへ向かった、約51kmの狭い線路の鉄道です。1891年に開業し、1953年に廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Tralee and Dingle Light Railway"
+},
+"Tralee to Dingle Light Railway": {
+"name": "トラリー・アンド・ディングル軽便鉄道",
+"color": "#7a3a2a",
+"text": "トラリーから、山をこえて西の端の港町ディングルへ向かった、約51kmの狭い線路の鉄道です。1891年に開業し、1953年に廃止されました。",
+"src": [
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "Tralee to Dingle Light Railway"
+},
+"Tramway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Traverser": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Waterfall Station Bridge": {
+"name": "短絡線・駅の中の線（アイルランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Waterford & Suir Valley Railway": {
+"name": "ウォーターフォード〜マロー線",
+"color": "#4a8a4a",
+"text": "ウォーターフォードから、ダンガーヴァン、ファーモイを通ってマローへ向かった線です。1967年に廃止されました。東側の約46kmは「ウォーターフォード・グリーンウェイ」という道になり、一部を狭い線路の保存鉄道が走ります。",
+"nickname": "Waterford & Suir Valley Railway"
+},
+"Waterford & Tramore Railway": {
+"name": "短い廃線（アイルランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Waterford Greenway": {
+"name": "ウォーターフォード〜マロー線",
+"color": "#4a8a4a",
+"text": "ウォーターフォードから、ダンガーヴァン、ファーモイを通ってマローへ向かった線です。1967年に廃止されました。東側の約46kmは「ウォーターフォード・グリーンウェイ」という道になり、一部を狭い線路の保存鉄道が走ります。",
+"nickname": "Waterford - Dungarvan"
+},
+"Waterford - Mallow": {
+"name": "ウォーターフォード〜マロー線",
+"color": "#4a8a4a",
+"text": "ウォーターフォードから、ダンガーヴァン、ファーモイを通ってマローへ向かった線です。1967年に廃止されました。東側の約46kmは「ウォーターフォード・グリーンウェイ」という道になり、一部を狭い線路の保存鉄道が走ります。",
+"nickname": "Waterford - Mallow"
+},
+"Waterford and Limerick Railway": {
+"name": "リムリック・ジャンクション〜ウォーターフォード線",
+"color": "#7a5a2a",
+"text": "リムリックとウォーターフォードを結ぶ、列車の少ない線です。1854年に全線が開業しました。",
+"nickname": "Waterford and Limerick Railway"
+},
+"Waterford and Suir Valley Railway": {
+"name": "ウォーターフォード〜マロー線",
+"color": "#4a8a4a",
+"text": "ウォーターフォードから、ダンガーヴァン、ファーモイを通ってマローへ向かった線です。1967年に廃止されました。東側の約46kmは「ウォーターフォード・グリーンウェイ」という道になり、一部を狭い線路の保存鉄道が走ります。",
+"nickname": "Waterford and Suir Valley Railway"
+},
+"Waterford and Tramore Railway": {
+"name": "ウォーターフォード・トラモア鉄道",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。アイルランドでは、1930年代と、1950〜60年代に多くの線が廃止されました。",
+"nickname": "Waterford and Tramore Railway"
+},
+"Waterford–Mallow railway line": {
+"name": "ウォーターフォード〜マロー線",
+"color": "#4a8a4a",
+"text": "ウォーターフォードから、ダンガーヴァン、ファーモイを通ってマローへ向かった線です。1967年に廃止されました。東側の約46kmは「ウォーターフォード・グリーンウェイ」という道になり、一部を狭い線路の保存鉄道が走ります。",
+"nickname": "Waterford–Mallow railway line"
+},
+"Webb's Mill Siding": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"West Clare Railway": {
+"name": "ウェスト・クレア鉄道",
+"color": "#4a6a2a",
+"text": "エニスから大西洋の海辺のキルラッシュ、キルキーへ向かった、線路の幅914mmの鉄道です。1887年に開業し、1961年1月に廃止されました。アイルランドで最後まで残った、公共の狭い線路の鉄道でした。遅れることを歌にされたことでも知られます。",
+"src": [
+[
+"アイルランド鉄道保存協会（鉄道の歴史）",
+"https://steamtrainsireland.com/museum-tickets/learning/irish-railway-history"
+],
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "West Clare Railway"
+},
+"West Clare Railway (abandoned)": {
+"name": "ウェスト・クレア鉄道",
+"color": "#4a6a2a",
+"text": "エニスから大西洋の海辺のキルラッシュ、キルキーへ向かった、線路の幅914mmの鉄道です。1887年に開業し、1961年1月に廃止されました。アイルランドで最後まで残った、公共の狭い線路の鉄道でした。遅れることを歌にされたことでも知られます。",
+"src": [
+[
+"アイルランド鉄道保存協会（鉄道の歴史）",
+"https://steamtrainsireland.com/museum-tickets/learning/irish-railway-history"
+],
+[
+"List of narrow-gauge railways in Ireland - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_narrow-gauge_railways_in_Ireland"
+]
+],
+"nickname": "West Clare Railway (abandoned)"
+},
+"Western Railway Corridor": {
+"name": "西部鉄道回廊（リムリック〜ゴールウェイ〜スライゴー）",
+"color": "#a0502b",
+"text": "アイルランドの西を南北に結ぶ線です。もとはリムリックからスライゴーまでの約240kmを、1859〜1895年に少しずつ造りました。1960〜70年代に列車がなくなりましたが、エニス〜アセンライは2010年3月に復活しました。",
+"src": [
+[
+"Western Railway Corridor - Wikipedia",
+"https://en.wikipedia.org/wiki/Western_Railway_Corridor"
+],
+[
+"RTÉ（2026年12月）",
+"https://www.rte.ie/news/regional/2026/1201/1601366-athenry-claremorris-rail-line/"
+],
+[
+"Irish Times（2026年11月）",
+"https://www.irishtimes.com/ireland/2026/11/14/western-railway-investment-can-transform-economy-and-housing-in-west-of-ireland/"
+]
+],
+"future": "アセンライ〜テューアム〜クレアモリスの約50kmも復活させることになりました。本体の工事は2028年に始まり、2030年か2031年に列車を走らせる目標です。",
+"nickname": "Western Railway Corridor"
+},
+"Westport Achill Railway": {
+"name": "アキル支線（ウェストポート〜アキル）",
+"color": "#4a5a8a",
+"text": "ウェストポートからアキル島の手前まで、大西洋の海辺を走った線です。1895年に全線が開業し、1937年に廃止されました。跡は「グレート・ウェスタン・グリーンウェイ」という人気の道になっています。",
+"nickname": "Westport Achill Railway"
+},
+"Whitestone Quarry Tramway": {
+"name": "工場・炭鉱・港の短い線（アイルランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"名前の登録がない狭軌の鉄道（アイルランド）": {
+"name": "ボード・ナ・モナの泥炭の鉄道",
+"color": "#7a5a2a",
+"text": "アイルランドの真ん中に広がる湿原で、燃料の泥炭（ピート）を発電所や工場へ運ぶ、線路の幅914mmの小さな鉄道です。発電所が泥炭を使わなくなり、2020年代の初めに大きな採掘が終わって、少しずつ外されています。地図では、データに残っている線路を描いています。"
+}
+},
+"stations": {
+"Geashill": {
+"name": "Geashill"
+},
+"Tullamore": {
+"name": "タラモア"
+},
+"Clara": {
+"name": "クララ"
+},
+"Clonnydonnin": {
+"name": "Clonnydonnin"
+},
+"Athlone": {
+"name": "アスローン"
+},
+"Ballinasloe": {
+"name": "バリナスロー"
+},
+"Ballyhale": {
+"name": "Ballyhale"
+},
+"Ballyhaunis": {
+"name": "Ballyhaunis"
+},
+"Banteer": {
+"name": "バンティア"
+},
+"Boyle": {
+"name": "ボイル"
+},
+"Castlerea": {
+"name": "カースルレー"
+},
+"Claremorris": {
+"name": "クレアモリス"
+},
+"Littleisland": {
+"name": "Littleisland"
+},
+"Glounthaune": {
+"name": "Glounthaune"
+},
+"Fota": {
+"name": "Fota"
+},
+"Fota Wildlife Park Train pickup point": {
+"name": "Fota Wildlife Park Train pickup point"
+},
+"Carrigaloe": {
+"name": "Carrigaloe"
+},
+"Rushbrooke": {
+"name": "Rushbrooke"
+},
+"Cobh": {
+"name": "コーヴ"
+},
+"Cherry Orchard & Park West": {
+"name": "Cherry Orchard & Park West"
+},
+"Park West and Cherry Orchard": {
+"name": "Park West and Cherry Orchard"
+},
+"Clondalkin & Fonthill": {
+"name": "Clondalkin & Fonthill"
+},
+"Kishoge": {
+"name": "Kishoge"
+},
+"Adamstown": {
+"name": "Adamstown"
+},
+"Hazelhatch and Celbridge": {
+"name": "Hazelhatch and Celbridge"
+},
+"Rosslare Strand": {
+"name": "Rosslare Strand"
+},
+"Rathdrum": {
+"name": "Rathdrum"
+},
+"Gorey": {
+"name": "ゴーリー"
+},
+"Dromod": {
+"name": "ドロモッド"
+},
+"Dromkeen": {
+"name": "Dromkeen"
+},
+"Clontarf": {
+"name": "Clontarf"
+},
+"Clontarf Road": {
+"name": "Clontarf Road"
+},
+"Killester": {
+"name": "Killester"
+},
+"Malahide": {
+"name": "マラハイド"
+},
+"Portmarnock": {
+"name": "Portmarnock"
+},
+"Dublin Connolly": {
+"name": "ダブリン・コノリー"
+},
+"Tara Street": {
+"name": "タラ・ストリート"
+},
+"Dublin Pearse": {
+"name": "ダブリン・ピアース"
+},
+"Grand Canal Dock": {
+"name": "Grand Canal Dock"
+},
+"Lansdowne Road": {
+"name": "Lansdowne Road"
+},
+"Harmonstown": {
+"name": "Harmonstown"
+},
+"Sandymount": {
+"name": "Sandymount"
+},
+"Raheny": {
+"name": "Raheny"
+},
+"Sydney Parade": {
+"name": "Sydney Parade"
+},
+"Kilbarrack": {
+"name": "Kilbarrack"
+},
+"Clongriffin": {
+"name": "Clongriffin"
+},
+"Howth Junction and Donaghmede": {
+"name": "Howth Junction and Donaghmede"
+},
+"Merrion": {
+"name": "Merrion"
+},
+"Booterstown": {
+"name": "Booterstown"
+},
+"Blackrock": {
+"name": "Blackrock"
+},
+"Seapoint": {
+"name": "Seapoint"
+},
+"Salthill and Monkstown": {
+"name": "Salthill and Monkstown"
+},
+"Bayside": {
+"name": "Bayside"
+},
+"Sutton": {
+"name": "サットン"
+},
+"Dún Laoghaire Mallin": {
+"name": "Dún Laoghaire Mallin"
+},
+"Howth": {
+"name": "ホウス"
+},
+"Sandycove and Glasthule": {
+"name": "Sandycove and Glasthule"
+},
+"Glenageary": {
+"name": "Glenageary"
+},
+"Dalkey": {
+"name": "ドーキー"
+},
+"Killiney": {
+"name": "キライニー"
+},
+"Shankill": {
+"name": "Shankill"
+},
+"Woodbrook": {
+"name": "Woodbrook"
+},
+"Bray Daly": {
+"name": "Bray Daly"
+},
+"Greystones": {
+"name": "グレイストーンズ"
+},
+"Ashtown": {
+"name": "Ashtown"
+},
+"Broombridge": {
+"name": "ブルームブリッジ"
+},
+"Castleknock": {
+"name": "Castleknock"
+},
+"Clonsilla": {
+"name": "クロンシラ"
+},
+"Coolmine": {
+"name": "Coolmine"
+},
+"Leixlip Confey": {
+"name": "Leixlip Confey"
+},
+"Leixlip Louisa Bridge": {
+"name": "Leixlip Louisa Bridge"
+},
+"Lucan North": {
+"name": "Lucan North"
+},
+"Maynooth": {
+"name": "メイヌース"
+},
+"Navan Road Parkway": {
+"name": "ナヴァン・ロード・パークウェイ"
+},
+"Pelletstown": {
+"name": "Pelletstown"
+},
+"Kilcock": {
+"name": "Kilcock"
+},
+"Ferns Lock": {
+"name": "Ferns Lock"
+},
+"Enfield": {
+"name": "エンフィールド"
+},
+"Moyvalley": {
+"name": "Moyvalley"
+},
+"Hill of Down": {
+"name": "ヒル・オブ・ダウン"
+},
+"Killucan": {
+"name": "Killucan"
+},
+"Athenry": {
+"name": "アセンライ"
+},
+"Athlone Midland": {
+"name": "アスローン・ミッドランド"
+},
+"Attymon": {
+"name": "アティモン"
+},
+"Carrowduff": {
+"name": "Carrowduff"
+},
+"Oranmore": {
+"name": "Oranmore"
+},
+"Woodlawn": {
+"name": "Woodlawn"
+},
+"Rosslare Europort": {
+"name": "Rosslare Europort"
+},
+"Kilrane": {
+"name": "Kilrane"
+},
+"Wexford O'Hanrahan": {
+"name": "Wexford O'Hanrahan"
+},
+"Killurin": {
+"name": "Killurin"
+},
+"Edermine Ferry": {
+"name": "Edermine Ferry"
+},
+"Enniscorthy": {
+"name": "エニスコーシー"
+},
+"Ferns": {
+"name": "Ferns"
+},
+"Camolin": {
+"name": "Camolin"
+},
+"Inch": {
+"name": "Inch"
+},
+"Arklow": {
+"name": "アークロー"
+},
+"Avoca": {
+"name": "Avoca"
+},
+"Glenealy": {
+"name": "Glenealy"
+},
+"Rathnew": {
+"name": "Rathnew"
+},
+"Wicklow": {
+"name": "ウィックロー"
+},
+"Killoughter": {
+"name": "Killoughter"
+},
+"Newcastle": {
+"name": "ニューカッスル"
+},
+"Kilcoole": {
+"name": "Kilcoole"
+},
+"Edgeworthstown": {
+"name": "Edgeworthstown"
+},
+"Farranfore": {
+"name": "ファランフォア"
+},
+"Drumcondra": {
+"name": "Drumcondra"
+},
+"Balbriggan": {
+"name": "バルブリガン"
+},
+"Bettystown": {
+"name": "Bettystown"
+},
+"Donabate": {
+"name": "Donabate"
+},
+"Drogheda MacBride": {
+"name": "Drogheda MacBride"
+},
+"Gormanston": {
+"name": "Gormanston"
+},
+"Laytown": {
+"name": "Laytown"
+},
+"Mosney": {
+"name": "Mosney"
+},
+"Rush & Lusk": {
+"name": "Rush & Lusk"
+},
+"Skerries": {
+"name": "スケリーズ"
+},
+"Dunleer": {
+"name": "Dunleer"
+},
+"Castlebellingham": {
+"name": "Castlebellingham"
+},
+"Dundalk Clarke": {
+"name": "Dundalk Clarke"
+},
+"Mountpleasant": {
+"name": "Mountpleasant"
+},
+"Cork Kent": {
+"name": "コーク・ケント"
+},
+"Newbridge": {
+"name": "ニューブリッジ"
+},
+"Kildare": {
+"name": "キルデア"
+},
+"Monasterevin": {
+"name": "Monasterevin"
+},
+"Portarlington": {
+"name": "ポーターリントン"
+},
+"Portlaoise": {
+"name": "ポートリーシュ"
+},
+"Mountrath & Castletown": {
+"name": "Mountrath & Castletown"
+},
+"Ballybrophy": {
+"name": "バリブロフィ"
+},
+"Lisduff": {
+"name": "Lisduff"
+},
+"Templemore": {
+"name": "Templemore"
+},
+"Thurles": {
+"name": "サーレス"
+},
+"Dundrum": {
+"name": "Dundrum"
+},
+"Limerick Junction": {
+"name": "リムリック・ジャンクション"
+},
+"Emly": {
+"name": "Emly"
+},
+"Knocklong": {
+"name": "Knocklong"
+},
+"Kilmallock": {
+"name": "Kilmallock"
+},
+"Charleville": {
+"name": "チャールヴィル"
+},
+"Blarney": {
+"name": "Blarney"
+},
+"Buttevant": {
+"name": "Buttevant"
+},
+"Mallow": {
+"name": "マロー"
+},
+"Mourne Abbey": {
+"name": "Mourne Abbey"
+},
+"Rathduff": {
+"name": "Rathduff"
+},
+"Knockcroghery": {
+"name": "Knockcroghery"
+},
+"Kiltoom": {
+"name": "Kiltoom"
+},
+"Ballymurry": {
+"name": "Ballymurry"
+},
+"Roscommon": {
+"name": "ロスコモン"
+},
+"Donamon": {
+"name": "Donamon"
+},
+"Ballymoe": {
+"name": "Ballymoe"
+},
+"Ballinlough": {
+"name": "Ballinlough"
+},
+"Bekan": {
+"name": "Bekan"
+},
+"Balla": {
+"name": "Balla"
+},
+"Manulla Junction": {
+"name": "Manulla Junction"
+},
+"Castlebar": {
+"name": "カースルバー"
+},
+"Islandeady": {
+"name": "Islandeady"
+},
+"Westport": {
+"name": "ウェストポート"
+},
+"Galway Ceannt": {
+"name": "Galway Ceannt"
+},
+"Millstreet": {
+"name": "ミルストリート"
+},
+"Limerick Colbert": {
+"name": "Limerick Colbert"
+},
+"Rathmore": {
+"name": "ラスモア"
+},
+"Sligo Mac Diarmada": {
+"name": "Sligo Mac Diarmada"
+},
+"Ballysodare": {
+"name": "Ballysodare"
+},
+"Collooney": {
+"name": "コルーニー"
+},
+"Ballymote": {
+"name": "バリモート"
+},
+"Carrick-on-Shannon": {
+"name": "Carrick-on-Shannon"
+},
+"Drumsna": {
+"name": "Drumsna"
+},
+"Newtown Forbes": {
+"name": "Newtown Forbes"
+},
+"Clonhugh": {
+"name": "Clonhugh"
+},
+"Longford": {
+"name": "ロングフォード"
+},
+"Mullingar": {
+"name": "マリンガー"
+},
+"Multyfarnham": {
+"name": "Multyfarnham"
+},
+"Street & Rathowen": {
+"name": "Street & Rathowen"
+},
+"Lombardstown": {
+"name": "Lombardstown"
+},
+"Rathcool": {
+"name": "Rathcool"
+},
+"Headford Junction": {
+"name": "ヘッドフォード・ジャンクション"
+},
+"Ballybrack": {
+"name": "Ballybrack"
+},
+"Fitzgerald": {
+"name": "Fitzgerald"
+},
+"Tralee Casement": {
+"name": "Tralee Casement"
+},
+"Carrigtwohill": {
+"name": "Carrigtwohill"
+},
+"Midleton": {
+"name": "ミドルトン"
+},
+"Dromin Junction": {
+"name": "Dromin Junction"
+},
+"Ballina": {
+"name": "バリナ"
+},
+"Foxford": {
+"name": "Foxford"
+},
+"Ballyvary": {
+"name": "Ballyvary"
+},
+"Hollymount": {
+"name": "Hollymount"
+},
+"Ballinrobe": {
+"name": "Ballinrobe"
+},
+"Birdhill": {
+"name": "Birdhill"
+},
+"Roscrea": {
+"name": "ロスクレイ"
+},
+"Creagh": {
+"name": "Creagh"
+},
+"Baltimore": {
+"name": "ボルティモア"
+},
+"Aughaville": {
+"name": "Aughaville"
+},
+"Durrus Road": {
+"name": "Durrus Road"
+},
+"Bantry Town": {
+"name": "バントリー・タウン"
+},
+"Bantry Hill Top": {
+"name": "Bantry Hill Top"
+},
+"Bantry Pier": {
+"name": "バントリー・ピア"
+},
+"Kinsale Junction": {
+"name": "キンセール・ジャンクション"
+},
+"Ballymartle": {
+"name": "Ballymartle"
+},
+"Farrangalway": {
+"name": "Farrangalway"
+},
+"Kinsale": {
+"name": "キンセール"
+},
+"Clonakilty Junction": {
+"name": "クロナキルティ・ジャンクション"
+},
+"Ballinascarthy": {
+"name": "Ballinascarthy"
+},
+"Clonakilty": {
+"name": "クロナキルティ"
+},
+"Clonmel": {
+"name": "クロンメル"
+},
+"Cork Albert Quay": {
+"name": "Cork Albert Quay"
+},
+"Cork Albert Street Station": {
+"name": "Cork Albert Street"
+},
+"Cork Victoria Road Station": {
+"name": "コーク・ヴィクトリア・ロード"
+},
+"Peake": {
+"name": "Peake"
+},
+"Ballinhassig": {
+"name": "Ballinhassig"
+},
+"Upton & Innishannon": {
+"name": "Upton & Innishannon"
+},
+"Waterfall": {
+"name": "Waterfall"
+},
+"Innishannon": {
+"name": "Innishannon"
+},
+"Bandon": {
+"name": "バンドン"
+},
+"Bandon West": {
+"name": "バンドン・ウェスト"
+},
+"Desert": {
+"name": "Desert"
+},
+"Ballineen and Enniskeane": {
+"name": "Ballineen and Enniskeane"
+},
+"Manch": {
+"name": "Manch"
+},
+"Dunmanway": {
+"name": "Dunmanway"
+},
+"Drimoleague Junction": {
+"name": "Drimoleague Junction"
+},
+"Madore": {
+"name": "Madore"
+},
+"Skibbereen": {
+"name": "スキバリーン"
+},
+"Glenbrook Station": {
+"name": "Glenbrook"
+},
+"Passage Station": {
+"name": "パッセージ"
+},
+"Monkstown Station": {
+"name": "Monkstown"
+},
+"Raffeen Halt": {
+"name": "Raffeen Halt"
+},
+"Rochestown Station": {
+"name": "Rochestown"
+},
+"Blackrock Station": {
+"name": "Blackrock"
+},
+"Show Ground Halt": {
+"name": "Show Ground Halt"
+},
+"Carrigaline Station": {
+"name": "Carrigaline"
+},
+"Crosshaven Station": {
+"name": "クロスヘイヴン"
+},
+"Summerhill": {
+"name": "Summerhill"
+},
+"Kylemore": {
+"name": "Kylemore"
+},
+"Ennis": {
+"name": "エニス"
+},
+"Molahiffe": {
+"name": "Molahiffe"
+},
+"Fenit": {
+"name": "フェニット"
+},
+"Fintown Railway": {
+"name": "Fintown Railway"
+},
+"Askeaton": {
+"name": "Askeaton"
+},
+"Adare": {
+"name": "Adare"
+},
+"Kilgobbin": {
+"name": "Kilgobbin"
+},
+"Patrickswell": {
+"name": "パトリックスウェル"
+},
+"Kells": {
+"name": "ケルズ"
+},
+"Ballybeg": {
+"name": "Ballybeg"
+},
+"Navan": {
+"name": "ナヴァン"
+},
+"Navan Junction": {
+"name": "ナヴァン・ジャンクション"
+},
+"Beauparc": {
+"name": "Beauparc"
+},
+"Duleek": {
+"name": "Duleek"
+},
+"Ballyhooley": {
+"name": "Ballyhooley"
+},
+"Castleisland": {
+"name": "カースルアイランド"
+},
+"Gort": {
+"name": "Gort"
+},
+"Ardee": {
+"name": "アーディー"
+},
+"Colbinstown": {
+"name": "Colbinstown"
+},
+"Tullow": {
+"name": "タロー"
+},
+"Morley's Bridge": {
+"name": "Morley's Bridge"
+},
+"Gibbstown": {
+"name": "Gibbstown"
+},
+"Wilkinstown": {
+"name": "Wilkinstown"
+},
+"Castletown": {
+"name": "Castletown"
+},
+"Nobber": {
+"name": "Nobber"
+},
+"Kilmainham Wood": {
+"name": "Kilmainham Wood"
+},
+"Greenore": {
+"name": "グリーノア"
+},
+"Cloughjordan": {
+"name": "Cloughjordan"
+},
+"Shallee": {
+"name": "Shallee"
+},
+"Castleconnell": {
+"name": "Castleconnell"
+},
+"Lisnagry": {
+"name": "Lisnagry"
+},
+"Rosstemple": {
+"name": "Rosstemple"
+},
+"Porthall": {
+"name": "Porthall"
+},
+"Saint Johnston": {
+"name": "Saint Johnston"
+},
+"Carrigans": {
+"name": "Carrigans"
+},
+"Parnell": {
+"name": "Parnell"
+},
+"Bride's Glen": {
+"name": "Bride's Glen"
+},
+"Cherrywood": {
+"name": "Cherrywood"
+},
+"Laughanstown": {
+"name": "Laughanstown"
+},
+"Carrickmines": {
+"name": "Carrickmines"
+},
+"Ballyogan Wood": {
+"name": "Ballyogan Wood"
+},
+"Leopardstown Valley": {
+"name": "Leopardstown Valley"
+},
+"The Gallops": {
+"name": "The Gallops"
+},
+"Glencairn": {
+"name": "Glencairn"
+},
+"Central Park": {
+"name": "セントラル・パーク"
+},
+"Sandyford": {
+"name": "Sandyford"
+},
+"Stillorgan": {
+"name": "Stillorgan"
+},
+"Kilmacud": {
+"name": "Kilmacud"
+},
+"Balally": {
+"name": "Balally"
+},
+"Windy Arbour": {
+"name": "Windy Arbour"
+},
+"Milltown": {
+"name": "Milltown"
+},
+"Cowper": {
+"name": "Cowper"
+},
+"Beechwood": {
+"name": "Beechwood"
+},
+"Ranelagh": {
+"name": "Ranelagh"
+},
+"Charlemont": {
+"name": "Charlemont"
+},
+"Harcourt": {
+"name": "ハーコート"
+},
+"St. Stephen's Green": {
+"name": "St. Stephen's Green"
+},
+"Dawson": {
+"name": "Dawson"
+},
+"Westmoreland": {
+"name": "Westmoreland"
+},
+"O'Connell - GPO": {
+"name": "O'Connell - GPO"
+},
+"O'Connell Upper": {
+"name": "O'Connell Upper"
+},
+"Dominick": {
+"name": "Dominick"
+},
+"Broadstone - University": {
+"name": "ブロードストーン大学"
+},
+"Grangegorman": {
+"name": "Grangegorman"
+},
+"Phibsborough": {
+"name": "Phibsborough"
+},
+"Cabra": {
+"name": "Cabra"
+},
+"Marlborough": {
+"name": "マールバラ"
+},
+"Trinity": {
+"name": "Trinity"
+},
+"Saggart": {
+"name": "Saggart"
+},
+"Fortunestown Tram Stop": {
+"name": "Fortunestown Tram Stop"
+},
+"Fortunestown": {
+"name": "Fortunestown"
+},
+"Citywest Campus": {
+"name": "Citywest Campus"
+},
+"Cheeverstown": {
+"name": "Cheeverstown"
+},
+"Fettercairn": {
+"name": "Fettercairn"
+},
+"Belgard": {
+"name": "Belgard"
+},
+"Kingswood": {
+"name": "Kingswood"
+},
+"Red Cow": {
+"name": "Red Cow"
+},
+"Bluebell": {
+"name": "ブルーベル"
+},
+"Blackhorse": {
+"name": "ブラックホース"
+},
+"Drimnagh": {
+"name": "Drimnagh"
+},
+"Goldenbridge": {
+"name": "Goldenbridge"
+},
+"Suir Road": {
+"name": "シュア・ロード"
+},
+"Rialto": {
+"name": "Rialto"
+},
+"Fatima": {
+"name": "Fatima"
+},
+"James's": {
+"name": "James's"
+},
+"Heuston": {
+"name": "ヒューストン"
+},
+"Museum": {
+"name": "Museum"
+},
+"Smithfield": {
+"name": "Smithfield"
+},
+"Four Courts": {
+"name": "Four Courts"
+},
+"Jervis": {
+"name": "Jervis"
+},
+"Abbey Street": {
+"name": "アビー・ストリート"
+},
+"Busáras": {
+"name": "Busáras"
+},
+"George's Dock": {
+"name": "George's Dock"
+},
+"Mayor Square - NCI": {
+"name": "Mayor Square - NCI"
+},
+"Spencer Dock": {
+"name": "Spencer Dock"
+},
+"The Point": {
+"name": "The Point"
+},
+"Connolly": {
+"name": "コノリー"
+},
+"Cookstown": {
+"name": "クックスタウン"
+},
+"Hospital": {
+"name": "病院"
+},
+"Tallaght": {
+"name": "タラト"
+},
+"Edenderry": {
+"name": "イーデンデリー"
+},
+"Athboy": {
+"name": "アスボイ"
+},
+"Inny Junction": {
+"name": "Inny Junction"
+},
+"M3 Parkway": {
+"name": "M3 Parkway"
+},
+"Dunboyne": {
+"name": "ダンボイン"
+},
+"Hansfield": {
+"name": "Hansfield"
+},
+"Batterstown": {
+"name": "Batterstown"
+},
+"Drumree": {
+"name": "Drumree"
+},
+"Kilmessan Junction": {
+"name": "Kilmessan Junction"
+},
+"Docklands": {
+"name": "Docklands"
+},
+"Maam Cross": {
+"name": "Maam Cross"
+},
+"Westport Quay": {
+"name": "ウェストポート・キー"
+},
+"Dublin Broadstone": {
+"name": "ダブリン・ブロードストーン"
+},
+"Liffey Junction": {
+"name": "Liffey Junction"
+},
+"Streamstown Junction": {
+"name": "Streamstown Junction"
+},
+"Moate": {
+"name": "Moate"
+},
+"Ardagh": {
+"name": "Ardagh"
+},
+"Barnagh": {
+"name": "Barnagh"
+},
+"Newcastle West": {
+"name": "ニューカッスル・ウェスト"
+},
+"Rathkeale": {
+"name": "Rathkeale"
+},
+"Devon Road": {
+"name": "デヴォン・ロード"
+},
+"Abbeyfeale": {
+"name": "Abbeyfeale"
+},
+"Kilmorna": {
+"name": "Kilmorna"
+},
+"Listowel": {
+"name": "リストウェル"
+},
+"Abbeydorney": {
+"name": "Abbeydorney"
+},
+"Newcourt": {
+"name": "Newcourt"
+},
+"Church Cross": {
+"name": "チャーチ・クロス"
+},
+"Holyhill": {
+"name": "Holyhill"
+},
+"Kilcoe": {
+"name": "Kilcoe"
+},
+"Crooked Bridge": {
+"name": "Crooked Bridge"
+},
+"Ballydehob": {
+"name": "Ballydehob"
+},
+"Schull": {
+"name": "スカル"
+},
+"Woodlands": {
+"name": "Woodlands"
+},
+"Waterford Plunkett": {
+"name": "Waterford Plunkett"
+},
+"Campile": {
+"name": "Campile"
+},
+"Ballycullane": {
+"name": "Ballycullane"
+},
+"Wellingtonbridge": {
+"name": "Wellingtonbridge"
+},
+"Bridgetown": {
+"name": "Bridgetown"
+},
+"Killinick": {
+"name": "Killinick"
+},
+"Stradbally": {
+"name": "Stradbally"
+},
+"Skeaf": {
+"name": "Skeaf"
+},
+"Timoleague": {
+"name": "Timoleague"
+},
+"Courtmacsherry": {
+"name": "コートマクシェリー"
+},
+"Shillelagh Station": {
+"name": "Shillelagh"
+},
+"Tipperary": {
+"name": "Tipperary"
+},
+"Annascaul": {
+"name": "Annascaul"
+},
+"Waterford (Manor Street)": {
+"name": "ウォーターフォード"
+},
+"Boher": {
+"name": "Boher"
+},
+"Pallas": {
+"name": "Pallas"
+},
+"Oola": {
+"name": "Oola"
+},
+"Bansha": {
+"name": "Bansha"
+},
+"Cahir": {
+"name": "Cahir"
+},
+"Kilsheelan": {
+"name": "Kilsheelan"
+},
+"Carrick-on-Suir": {
+"name": "キャリック・オン・シュア"
+},
+"Fiddown and Portlaw": {
+"name": "Fiddown and Portlaw"
+},
+"Grange": {
+"name": "グレンジ"
+},
+"Kilmeadan": {
+"name": "Kilmeadan"
+},
+"Mount Congreve Gardens": {
+"name": "Mount Congreve Gardens"
+},
+"Bilberry": {
+"name": "Bilberry"
+},
+"Waterford South": {
+"name": "ウォーターフォード・サウス"
+},
+"Doonbeg": {
+"name": "Doonbeg"
+},
+"Moyasta": {
+"name": "Moyasta"
+},
+"Longpavement": {
+"name": "Longpavement"
+},
+"Cratloe": {
+"name": "Cratloe"
+},
+"Sixmilebridge": {
+"name": "Sixmilebridge"
+},
+"Ballycar & Newmarket": {
+"name": "Ballycar & Newmarket"
+},
+"Ardsollus & Quin": {
+"name": "Ardsollus & Quin"
+},
+"Clare Castle": {
+"name": "クレア・カースル"
+},
+"Crusheen": {
+"name": "Crusheen"
+},
+"Tubber": {
+"name": "Tubber"
+},
+"Ardrahan": {
+"name": "Ardrahan"
+},
+"Craughwell": {
+"name": "Craughwell"
+},
+"Ballyglunin": {
+"name": "Ballyglunin"
+},
+"Tuam": {
+"name": "テューアム"
+},
+"Ballindine": {
+"name": "Ballindine"
+},
+"Claremorris South": {
+"name": "クレアモリス・サウス"
+},
+"Newport": {
+"name": "ニューポート"
+},
+"Mulranny": {
+"name": "Mulranny"
+},
+"Achill": {
+"name": "アキル"
+},
+"Youghal": {
+"name": "ヨール"
+},
+"Killeagh": {
+"name": "Killeagh"
+},
+"Mogeely": {
+"name": "Mogeely"
+},
+"Ardfert": {
+"name": "Ardfert"
+},
+"Collooney South": {
+"name": "コルーニー・サウス"
+},
+"Foynes": {
+"name": "フォインズ"
+},
+"Kilfenora": {
+"name": "Kilfenora"
+},
+"Killala": {
+"name": "Killala"
+},
+"Lixnaw": {
+"name": "Lixnaw"
+},
+"Capwell Station": {
+"name": "Capwell"
+},
+"Cashel": {
+"name": "Cashel"
+},
+"Curragh": {
+"name": "Curragh"
+},
+"Kilmacthomas": {
+"name": "Kilmacthomas"
+},
+"Kingscourt": {
+"name": "Kingscourt"
+},
+"Woodenbridge": {
+"name": "Woodenbridge"
+},
+"Mulchheap": {
+"name": "Mulchheap"
+},
+"Westport House": {
+"name": "ウェストポート・ハウス"
+},
+"Steam Train Express": {
+"name": "Steam Train Express"
+},
+"Kilkenny MacDonagh": {
+"name": "Kilkenny MacDonagh"
+},
+"Athy": {
+"name": "アサイ"
+},
+"Mageney": {
+"name": "Mageney"
+},
+"Sallins and Naas": {
+"name": "Sallins and Naas"
+},
+"Straffan": {
+"name": "Straffan"
+},
+"Carlow": {
+"name": "カーロウ"
+},
+"Dublin Heuston": {
+"name": "ダブリン・ヒューストン"
+},
+"Milford": {
+"name": "ミルフォード"
+},
+"Muine Bheag": {
+"name": "Muine Bheag"
+},
+"Bennetsbridge": {
+"name": "Bennetsbridge"
+},
+"Thomastown": {
+"name": "Thomastown"
+},
+"Killarney": {
+"name": "キラーニー"
+},
+"Mullinavat": {
+"name": "Mullinavat"
+},
+"Kilmacow": {
+"name": "Kilmacow"
+}
+},
+"drop": []
+}

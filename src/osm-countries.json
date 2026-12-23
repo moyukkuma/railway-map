@@ -245,5 +245,23 @@
   "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf",
   "spurs": true,
   "routes": true
+ },
+ "irl": {
+  "name": "アイルランド共和国",
+  "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "vn": {
+  "name": "ベトナム",
+  "url": "https://download.geofabrik.de/asia/vietnam-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "ph": {
+  "name": "フィリピン",
+  "url": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
  }
 }
