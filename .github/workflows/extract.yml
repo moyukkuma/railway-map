@@ -13,9 +13,9 @@ jobs:
       - run: |
           sudo apt-get update -q && sudo apt-get install -yq osmium-tool
           mkdir -p extract
-          for r in liaoning jilin heilongjiang; do
+          for r in inner-mongolia; do
             curl -4 -fsSL --retry 6 --retry-delay 15 --retry-all-errors -A "railway-map import (github.com/moyukkuma/railway-map)" -o $r.pbf https://download.geofabrik.de/asia/china/$r/$r-latest.osm.pbf
-            osmium tags-filter -O -o extract/$r.osm.pbf $r.pbf nwr/railway r/wikidata=Q43934,Q45208,Q19206 nwr/disused:railway nwr/abandoned:railway nwr/razed:railway nwr/construction:railway nwr/proposed:railway nwr/public_transport=stop_position,station r/route=railway,tracks,subway,light_rail,tram,monorail,funicular,train
+            osmium tags-filter -O -o extract/$r.osm.pbf $r.pbf nwr/railway "r/name=呼伦贝尔市*,兴安盟*,通辽市*,赤峰市*" nwr/disused:railway nwr/abandoned:railway nwr/razed:railway nwr/construction:railway nwr/proposed:railway nwr/public_transport=stop_position,station r/route=railway,tracks,subway,light_rail,tram,monorail,funicular,train
           done
           ls -la extract
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
