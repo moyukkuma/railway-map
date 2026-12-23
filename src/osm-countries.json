@@ -119,5 +119,107 @@
   "url": "https://download.geofabrik.de/asia/china/hainan/hainan-latest.osm.pbf",
   "spurs": true,
   "routes": true
+ },
+ "ha": {
+  "name": "河南省",
+  "url": "https://download.geofabrik.de/asia/china/henan/henan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "hb": {
+  "name": "湖北省",
+  "url": "https://download.geofabrik.de/asia/china/hubei/hubei-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "hn": {
+  "name": "湖南省",
+  "url": "https://download.geofabrik.de/asia/china/hunan/hunan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "ah": {
+  "name": "安徽省",
+  "url": "https://download.geofabrik.de/asia/china/anhui/anhui-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "jx": {
+  "name": "江西省",
+  "url": "https://download.geofabrik.de/asia/china/jiangxi/jiangxi-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "sx": {
+  "name": "山西省",
+  "url": "https://download.geofabrik.de/asia/china/shanxi/shanxi-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "sn": {
+  "name": "陝西省",
+  "url": "https://download.geofabrik.de/asia/china/shaanxi/shaanxi-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "sc": {
+  "name": "四川省",
+  "url": "https://download.geofabrik.de/asia/china/sichuan/sichuan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "cq": {
+  "name": "重慶市",
+  "url": "https://download.geofabrik.de/asia/china/chongqing/chongqing-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "gz": {
+  "name": "貴州省",
+  "url": "https://download.geofabrik.de/asia/china/guizhou/guizhou-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "yn": {
+  "name": "雲南省",
+  "url": "https://download.geofabrik.de/asia/china/yunnan/yunnan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "gs": {
+  "name": "甘粛省",
+  "url": "https://download.geofabrik.de/asia/china/gansu/gansu-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "nx": {
+  "name": "寧夏",
+  "url": "https://download.geofabrik.de/asia/china/ningxia/ningxia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "qh": {
+  "name": "青海省",
+  "url": "https://download.geofabrik.de/asia/china/qinghai/qinghai-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "xj": {
+  "name": "新疆",
+  "url": "https://download.geofabrik.de/asia/china/xinjiang/xinjiang-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "xz": {
+  "name": "チベット",
+  "url": "https://download.geofabrik.de/asia/china/tibet/tibet-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "nw": {
+  "name": "内モンゴル西部",
+  "url": "https://download.geofabrik.de/asia/china/inner-mongolia/inner-mongolia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
  }
 }

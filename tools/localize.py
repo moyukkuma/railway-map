@@ -41,7 +41,7 @@ def apply(root,region,ls):
             q=re.search('[(（]([^)）]+)',s['name']);q=q[1] if q else s['name'];own=jn(re.sub('駅$','',q))
         old=v.get('old') if not v.get('on') or line in v['on'] else None;n=v.get('name') or own or han.get(k) or (jn(s['name']) if not HG.search(s['name']) else k)
         if HG.search(n): n=kana(re.sub(r'\(.*?\)|역$','',n).strip()) or n
-        if O.get('script')=='zh': n=re.sub(r'(駅|站)?[（(](在建|建設中|規劃中|規画中|計画中|预留|予留|封閉改造中|待建|暂定|暫定|建设中|未開通)[)）]$','',n)
+        if O.get('script')=='zh': n=re.sub(r'\s*[/]?\s*[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff\ufb50-\ufdff\ufe70-\ufeff\u0f00-\u0fff\u1800-\u18af\u200b-\u200f].*$','',n) or n;n=re.sub(r'\s*(駅|站)?[（(](廃止|廃棄|在建|予留|預留|建設中|規劃中|規画中|計画中|预留|予留|封閉改造中|待建|暂定|暫定|建设中|未開通)[)）]$','',n)
         r=dict(name=n,ll=s['ll'],status='abolished' if '폐지' in k else s['status'],rank=v.get('rank',s['rank']),_k=k)
         y=kana(re.sub(r'\(.*?\)|역$','',k).strip())
         if y and HG.search(k) and y!=n and O.get('script')!='zh': r['kana']=y
