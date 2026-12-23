@@ -3,7 +3,7 @@
  lines   : 現地名 → name / color / text / wiki / nickname      stations: 現地名 → name / old（昔の駅名）/ rank
  drop    : 消す路線（隣の国の線など）                           add     : 駅と駅を結んで概略で描き足す線"""
 import json,math,os,re,hashlib
-from shapely.geometry import LineString,shape
+from shapely.geometry import LineString,MultiLineString,Point,shape
 from shapely.prepared import prep
 Z='豐臺灣鐵萬華龍雙園圍區來歸會關驛廣縣澤溪鷄嶺櫻樓樹醫藥學實寶國圓當處號蘆舊體鹽麥黃點齊莊勝勞榮橫樂權歡歷歲氣沒淺淨滿潛濱濕瀧燒狀畫疊發眞稱經續總綠緣縱聲聽腦臟藝虛蟲觀譯證變讓賣輕邊郞鄕錢鎭鑄鑛隨靈靜顯餘驗髮鷗齒德惠內兩冷劍勸嚴圖團壓增壽奧寬對專將尙屬峯峽巖帶廢廳應戰拂收數斷晚條步淸溫爲甁產硏碎禮祕靑兒隱曺煕溏眾敎舘強靈瀋韓澁營舍佛莖藏衞戶曆黑爐豫寢煉壤穩濟假彌盡龜榮擴'
 J='豊台湾鉄万華龍双園囲区来帰会関駅広県沢渓鶏嶺桜楼樹医薬学実宝国円当処号蘆旧体塩麦黄点斉荘勝労栄横楽権歓歴歳気没浅浄満潜浜湿滝焼状画畳発真称経続総緑縁縦声聴脳臓芸虚虫観訳証変譲売軽辺郎郷銭鎮鋳鉱随霊静顕余験髪鴎歯徳恵内両冷剣勧厳図団圧増寿奥寛対専将尚属峰峡巌帯廃庁応戦払収数断晩条歩清温為瓶産研砕礼秘青児隠曹熙溏衆教館強霊瀋韓渋営舎仏茎蔵衛戸暦黒炉予寝錬壌穏済仮弥尽亀栄拡'
@@ -76,6 +76,7 @@ def apply(root,region,ls):
         if not e['paths']: continue
         if dead and alive and not un: e['name']=n+'（廃止区間）';e.pop('trunk',None)
         ss=order([s for s in e.pop('_s').values() if not(un and s['_k'] in named)])
+        g=MultiLineString([p['coords'] for p in e['paths']]);ss=[s for s in ss if g.distance(Point(s['ll']))<.01]   # 線から離れた駅は除く
         for s in ss: s.pop('_k')
         nat=e.pop('_n');e['operator']='朝鮮鉄道省' if region=='kp' and not dead and not un and e['kind']=='rail' and '地下鉄' not in n and '路面電車' not in n and 'ケーブル' not in n and 'モノレール' not in n else '、'.join(x for x in e['_o'] if not HG.search(x));e.pop('_o')
         t=e.pop('text','');w=e.pop('wiki',[]) or []

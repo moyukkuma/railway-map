@@ -1,3 +1,11 @@
 {
- "kp": {"name": "北朝鮮", "url": "https://download.geofabrik.de/asia/north-korea/north-korea-latest.osm.pbf"}
+ "kp": {
+  "name": "北朝鮮",
+  "url": "https://download.geofabrik.de/asia/north-korea/north-korea-latest.osm.pbf"
+ },
+ "kr": {
+  "name": "韓国",
+  "url": "https://download.geofabrik.de/asia/south-korea/south-korea-latest.osm.pbf",
+  "hold": true
+ }
 }

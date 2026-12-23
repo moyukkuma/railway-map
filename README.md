@@ -57,6 +57,7 @@ MapLibre GL JS と PMTiles で作っていて、サーバーのプログラム�
 
 - URL は Geofabrik の各国ページにある `.osm.pbf` のリンクを使います。
 - 鉄道の多い国は `"trunkOnly": true` を付けると幹線だけになります。
+- `"hold": true` を付けた国は、取り込むだけでサイトには出しません（日本語名などの準備用）。
 - 最新のデータに更新するときは、Actions の「OSM取り込み」を国idを指定して実行します。
 - 切り出しデータに隣の国が混ざるときは、`src/clip/<id>.geojson` に国の範囲（Polygon / MultiPolygon）を置きます。
 - 日本語名・昔の駅名・歴史は `src/overrides/<id>.json` に書きます。取り込み直しても消えません。

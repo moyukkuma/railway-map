@@ -34,10 +34,12 @@ def stations(lines):
                 if L['id'] not in m['ids']: m['ids'].append(L['id'])
                 if m['st'] is None or pr.get(s['status'],0)>pr.get(m['st'],0): m['st']=s['status'];m['label']=s.get('label') or m['label'];m['c']=L['color']
     return out
+_h=SRC+'osm-countries.json';HOLD={k for k,v in json.load(open(_h)).items() if v.get('hold')} if os.path.exists(_h) else set()   # 準備中の国は公開しない
+cfg['regions']=[r for r in cfg['regions'] if r['id'] not in HOLD];cfg['viewGroups']=[g for g in cfg['viewGroups'] if not set(g[1])&HOLD]
 feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set();allst=[];tot=collections.Counter()
 for d in('data','tiles'): shutil.rmtree(OUT+d,ignore_errors=True);os.makedirs(OUT+d)
 TS={t['id'] for t in cfg['tilesets']};RG=[r['id'] for r in cfg['regions']]
-files=sorted(glob.glob(SRC+'regions/*.json'),key=lambda f:RG.index(os.path.basename(f).split('.')[0]) if os.path.basename(f).split('.')[0] in RG else sys.exit(f'config.json の regions に無い地域です: {f}'))
+files=sorted([f for f in glob.glob(SRC+'regions/*.json') if os.path.basename(f).split('.')[0] not in HOLD],key=lambda f:RG.index(os.path.basename(f).split('.')[0]) if os.path.basename(f).split('.')[0] in RG else sys.exit(f'config.json の regions に無い地域です: {f}'))
 for f in files:
     region,ts=os.path.basename(f)[:-5].split('.')
     if ts not in TS: sys.exit(f'config.json の tilesets に無い種類です: {f}')
