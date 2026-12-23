@@ -81,6 +81,15 @@ def apply(root,region,ls):
             z=[p for p in L['paths'] if not hit(mid(p).x,mid(p).y)]
             if z: new.append(dict(L,paths=z,branches=[dict(b,stations=[s for s in b['stations'] if not hit(*s['ll'])]) for b in L['branches']]))
         ls=new
+    for n,q in O.get('addStations',{}).items():   # 線はあるが駅の登録がない廃線に、町の位置をもとに駅を足す（線の上のいちばん近い点に置く）
+        for L in ls:
+            if (L.get('native') or L['name'])!=n: continue
+            g=MultiLineString([p['coords'] for p in L['paths']]);b=[]
+            for x,ll in q:
+                c=g.interpolate(g.project(Point(ll)));dd=d(ll,(c.x,c.y))*111
+                if dd>4: print('駅が線から遠い',n,x,round(dd,1));continue
+                b.append(dict(name=x,native=x,ll=[round(c.x,5),round(c.y,5)],status=L['status'],rank=2))
+            L['branches']=L['branches'] or [dict(title='駅',stations=[])];L['branches'][0]=dict(L['branches'][0],stations=L['branches'][0]['stations']+b)
     G={}
     for L in ls:
         k=L.get('native') or L['name']
