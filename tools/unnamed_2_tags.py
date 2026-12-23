@@ -1,8 +1,9 @@
 import osmium,glob,math,pickle,json,collections
 from shapely.geometry import LineString,Point
 from shapely.strtree import STRtree
-o=pickle.load(open('/tmp/un/out.pkl','rb'));G=[];M=[]
-for f in sorted(glob.glob('/home/claude/pbf/*.osm.pbf')):
+import sys
+UK=len(sys.argv)>1 and sys.argv[1]=='uk';F='/tmp/un/uk.pkl' if UK else '/tmp/un/out.pkl';o=pickle.load(open(F,'rb'));G=[];M=[]
+for f in sorted(glob.glob('/home/claude/uk/*.osm.pbf' if UK else '/home/claude/pbf/*.osm.pbf')):
     if 'place' in f: continue
     for w in osmium.FileProcessor(f).with_locations():
         if not w.is_way(): continue
@@ -21,4 +22,4 @@ for x in o:
             for k in keep:
                 if M[i].get(k): C.setdefault(k,collections.Counter())[M[i][k][:50]]+=1
     x['tags']={k:dict(v.most_common(2)) for k,v in C.items()}
-pickle.dump(o,open('/tmp/un/out.pkl','wb'))
+pickle.dump(o,open(F,'wb'))

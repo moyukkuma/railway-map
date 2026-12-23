@@ -2,7 +2,8 @@ import sys,json,math,io,contextlib,pickle;sys.path.insert(0,'/home/claude/repo/t
 from shapely.geometry import LineString,MultiLineString,Point
 from shapely.ops import unary_union
 import os;os.chdir('/home/claude/repo')
-CN='bj tj he sx nw nm ln jl hl sh js zj ah fj jx sd ha hb hn gd gx hi cq sc gz yn xz sn gs qh nx xj'.split()
+UK=len(sys.argv)>1 and sys.argv[1]=='uk';OUTF='/tmp/un/uk.pkl' if UK else '/tmp/un/out.pkl'
+CN='eng sct wls nir'.split() if UK else 'bj tj he sx nw nm ln jl hl sh js zj ah fj jx sd ha hb hn gd gx hi cq sc gz yn xz sn gs qh nx xj'.split()
 km=lambda c:sum(math.hypot((p[0]-q[0])*math.cos(math.radians(p[1])),p[1]-q[1])*111.32 for p,q in zip(c,c[1:]))
 D={}
 for r in CN:
@@ -11,7 +12,7 @@ S=[(s['name'],s['ll'],s['status'],L['name'],r) for r in CN for L in D[r] if '地
 H=[]
 for r in CN:
     for L in D[r]:
-        if '登録がない' in L['name'] or any(w in L['name'] for w in('地下鉄','地鉄','トラム','路面電車','高速線','客運専線','客専','都市間','連絡線','専用線','車庫','観光','小さな','そのほか','市内','軌道','モノレール','リニア')): continue
+        if '登録がない' in L['name'] or any(w in L['name'] for w in('地下鉄','地鉄','短い','短絡線','工場・','メトロ','ハイスピード','トラム','路面電車','高速線','客運専線','客専','都市間','連絡線','専用線','車庫','観光','小さな','そのほか','市内','軌道','モノレール','リニア')): continue
         P=[p['coords'] for p in L['paths'] if p['status'] in('active','freight','abolished') and not p.get('approx')]
         if P: H.append((L['name'].replace('（廃止区間）',''),MultiLineString(P),sum(map(km,P)),r,L['status']))
 from shapely.strtree import STRtree
@@ -33,4 +34,4 @@ for r in CN:
         one=sorted([c for c in cand if min(c[0],c[1])<1.6],key=lambda c:min(c[0],c[1]))
         na,nb=near(a),near(b)
         out.append(dict(r=r,km=round(k,1),span=round(span,1),a=[round(v,3) for v in a],b=[round(v,3) for v in b],na=(na[0],round(math.dist(na[1],a)*100,1)),nb=(nb[0],round(math.dist(nb[1],b)*100,1)),host=best[0][3] if best else None,one=one[0][3] if one else None,paths=[[round(v,5) for v in c[len(c)//2]] for c in m],n=len(m)))
-pickle.dump(out,open('/tmp/un/out.pkl','wb'))
+pickle.dump(out,open(OUTF,'wb'))

@@ -221,5 +221,29 @@
   "url": "https://download.geofabrik.de/asia/china/inner-mongolia/inner-mongolia-latest.osm.pbf",
   "spurs": true,
   "routes": true
+ },
+ "eng": {
+  "name": "イングランド",
+  "url": "https://download.geofabrik.de/europe/great-britain/england-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "sct": {
+  "name": "スコットランド",
+  "url": "https://download.geofabrik.de/europe/great-britain/scotland-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "wls": {
+  "name": "ウェールズ",
+  "url": "https://download.geofabrik.de/europe/great-britain/wales-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "nir": {
+  "name": "北アイルランド",
+  "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
  }
 }

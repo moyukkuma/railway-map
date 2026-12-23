@@ -1,0 +1,5810 @@
+{
+"script": "en",
+"native": "英語の表記",
+"clipShrink": 0,
+"lines": {
+"Cambrian Line": {
+"name": "カンブリア線",
+"color": "#6a7a2a",
+"text": "シュルーズベリーから、ウェールズの中を通って海辺のアベリストウィスやプルヘリへ向かう線です。バーマスでは、木の橋で河口を渡ります。",
+"nickname": "Cambrian Line"
+},
+"Gloucester to Newport Line": {
+"name": "南ウェールズ本線",
+"color": "#a03a2a",
+"text": "ブリストルの近くから、1886年に開業したセヴァーン・トンネルで川をくぐり、カーディフ、スウォンジーへ向かう幹線です。",
+"nickname": "Gloucester to Newport Line"
+},
+"Hereford Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Maesteg Line": {
+"name": "マイステグ線",
+"color": "#8a4a5a",
+"nickname": "Maesteg Line"
+},
+"Milford Haven Branch": {
+"name": "ミルフォード・ヘイブン支線",
+"color": "#5a7a4a",
+"nickname": "Milford Haven Branch"
+},
+"North Wales Coast Line": {
+"name": "北ウェールズ海岸線",
+"color": "#2a6a8a",
+"text": "クルーやチェスターから、ウェールズの北の海辺を通ってホリーヘッドへ向かう線です。ホリーヘッドからはダブリン行きの船が出ます。",
+"nickname": "North Wales Coast Line"
+},
+"Rheilffordd y Cambrian / Cambrian Line": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Shrewsbury to Chester Line": {
+"name": "シュルーズベリー〜チェスター線",
+"color": "#3a5a6a",
+"nickname": "Shrewsbury to Chester Line"
+},
+"South Wales Main Line": {
+"name": "南ウェールズ本線",
+"color": "#a03a2a",
+"text": "ブリストルの近くから、1886年に開業したセヴァーン・トンネルで川をくぐり、カーディフ、スウォンジーへ向かう幹線です。",
+"nickname": "South Wales Main Line"
+},
+"Welsh Marches Line": {
+"name": "ウェルシュ・マーチズ線",
+"color": "#5a5a8a",
+"text": "ニューポートから、ヘレフォード、シュルーズベリーを通る、ウェールズとの境に近い線です。",
+"nickname": "Welsh Marches Line"
+},
+"West Wales Line": {
+"name": "ウェスト・ウェールズ線",
+"color": "#5a7a4a",
+"nickname": "West Wales Line"
+},
+"8-6 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A1 Garrett Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A2 Garrett Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A2T Victoria Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A3 Garrett Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A3A Bonc Moses Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A3T Pen Diphwys Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A4 Garrett Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A4A California Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A4B Harriet Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A4T Mills Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A5 Garrett Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A5A Sinc Twll Clawdd Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A5A Sinc Twll ClawddLevel": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A5B Sinc Penrhydd Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A5T Penrhydd Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A6 Garrett Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A6A Penrhydd Bach Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A6B Twll Dwndwr Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A6C Abbysinia Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A6D Tophet Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A6T Swallow Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A7A Bonc Roller Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A7T Twll Mwg Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A8 Garrett Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A8A Lernion Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A8T Aberdaron Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A9 Garrett Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"A9T Llangristolius Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Aberavon Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Abercanaid Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Abercarn Colliery Siding": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Aberdare Junction": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Aberdovey Harbour Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Abergavenny South Curve": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Aberllefenni Quarry tramway": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Abernant Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Aberthaw Power Station": {
+"name": "Aberthaw パワー・ステーション",
+"color": "#7a6a2a",
+"nickname": "Aberthaw Power Station"
+},
+"Aberthaw Power Station Loop": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Aberystwyth Branch": {
+"name": "アベリストウィス支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Aberystwyth Branch"
+},
+"Aberystwyth Cliff Railway": {
+"name": "観光用の小さな鉄道（ウェールズ）",
+"color": "#8a7ab0",
+"text": "公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。"
+},
+"Anglesey Aluminium Metals Ltd Sidings": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Anglesey Central Railway": {
+"name": "アングルシー・セントラル鉄道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Anglesey Central Railway"
+},
+"Ashburnham Tinplate Works": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Asheton Smith Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"B Trwnc Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Back Vein Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bala Lake Railway": {
+"name": "バラ・レイク鉄道",
+"color": "#8a5a3a",
+"nickname": "Bala Lake Railway"
+},
+"Bala and Festiniog Railway": {
+"name": "バラ・フェスティニオグ鉄道",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bala and Festiniog Railway"
+},
+"Bangor and Caernarfon Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bangor and Caernarvon Branch": {
+"name": "バンガー・カーナーヴォン支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bangor and Caernarvon Branch"
+},
+"Bangor to Bethesda Branch": {
+"name": "バンガー〜ベセスダ支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bangor to Bethesda Branch"
+},
+"Bargoed Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Bargoed and Pant Line": {
+"name": "Bargoed・Pant 線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bargoed and Pant Line"
+},
+"Barmouth Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Barry Docks High Level Lines": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Barry Docks Railway": {
+"name": "バリー・ドックス鉄道",
+"color": "#5a7a4a",
+"nickname": "Barry Docks Railway"
+},
+"Barry Island Branch": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Barry Pier Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Taff Trail": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bassaleg Junction and Rhymney Line": {
+"name": "Bassaleg ジャンクション・リムニー線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bassaleg Junction and Rhymney Line"
+},
+"Beaufort and Ebbw Vale High Level Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bidston to Wrexham Line": {
+"name": "ビズトン〜レクサム線",
+"color": "#7a6a2a",
+"nickname": "Bidston to Wrexham Line"
+},
+"Bird-In-Hand Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Black Park Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Blaenrhondda Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bonville Court Colliery": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Borderlands Line": {
+"name": "ボーダーランズ線",
+"color": "#8a5a3a",
+"nickname": "Borderlands Line"
+},
+"Brecon Forest Tramroad": {
+"name": "ブレコン・フォレスト軌道",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Brecon Forest Tramroad"
+},
+"Brecon Mountain Railway": {
+"name": "ブレコン・マウンテン鉄道",
+"color": "#5a5a8a",
+"nickname": "Brecon Mountain Railway"
+},
+"Brecon and Dowlais Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Brecon and Merthyr Tydfil Junction Railway": {
+"name": "ブレコン・マーサー・ティドフィル・ジャンクション鉄道",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Brecon and Merthyr Tydfil Junction Railway"
+},
+"Brecon and Merthyr Tydfil Junction Railway (Torpantau Tunnel)": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Bridge Closed": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Bridgend and Abergwynfi Line": {
+"name": "ブリジェンド・Abergwynfi 線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bridgend and Abergwynfi Line"
+},
+"Brymbo Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bryn Yr Owen Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bryngwyn Branch": {
+"name": "Bryngwyn 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bryngwyn Branch"
+},
+"Brynmawr and Blaenavon Line": {
+"name": "Brynmawr・ブレナヴォン線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Brynmawr and Blaenavon Line"
+},
+"Brynmawr and Blaenavon Railway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Brynmawr and Nantyglo Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Brynmenyn Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Buckley Branch": {
+"name": "Buckley 支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Buckley Branch"
+},
+"Buckley Railway": {
+"name": "Buckley 鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Buckley Railway"
+},
+"Builth Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Bute Dock Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Bwllfa Dare Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C1 Braich Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C10 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C10T Llangristolius Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C1B Bonc Fawr Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C1T New York Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C2 Braich Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C2A Bonc Moses Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C2T Pen Diphwys Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C3 Braich Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C3A California Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C3T Bonclsaf Braich Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C4 Braich Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C4A Dyffryn Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C4B Sinc Bach Braich Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C4C Bonc Refail Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C4T Bonc Roller Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C5 Braich Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C5A Albion Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C5B Pen Garrett Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C5T Australia Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C6 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C6T Egypt Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C7 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C7T Panwys Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C8 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C8T Lernion Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C9 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"C9T Aberclaron Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cadoxton and Trehafod Line": {
+"name": "Cadoxton・Trehafod 線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cadoxton and Trehafod Line"
+},
+"Caelliau Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Caernarvon to Llanberis Line": {
+"name": "カーナーヴォン〜スランベリス線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Caernarvon to Llanberis Line"
+},
+"Caernarvonshire Line": {
+"name": "カーナーヴォンシャー線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Caernarvonshire Line"
+},
+"Caerphilly Branch": {
+"name": "ケアフィリー支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Caerphilly Branch"
+},
+"Caerphilly Branch Down Loop Line": {
+"name": "ケアフィリー支線 ダウンループ線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Caerphilly Branch Down Loop Line"
+},
+"Caerphilly and Pontypridd Line": {
+"name": "ケアフィリー・ポンティプリズ線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Caerphilly and Pontypridd Line"
+},
+"Caerwent Branch": {
+"name": "Caerwent 支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Caerwent Branch"
+},
+"Cardiff Bay Branch": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Cardiff Central to Barry Island Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cardiff City Line": {
+"name": "カーディフ・シティ線",
+"color": "#8a4a5a",
+"nickname": "Cardiff City Line"
+},
+"Cardiff East Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cardiff Railway": {
+"name": "カーディフ鉄道",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cardiff Railway"
+},
+"Cardiff Railway Company": {
+"name": "カーディフ鉄道",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cardiff Railway Company"
+},
+"Cardiff Valley Line": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Cardiff and Merthyr Line": {
+"name": "カーディフ・マーサー線",
+"color": "#4a7a8a",
+"nickname": "Cardiff and Merthyr Line"
+},
+"Cardiff and Ogmore Branch": {
+"name": "カーディフ・オグモア支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cardiff and Ogmore Branch"
+},
+"Cardiff and Rhymney Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Carmarthen and Cardigan Railway": {
+"name": "カーマーゼン・カーディガン鉄道",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Carmarthen and Cardigan Railway"
+},
+"Carmarthen to Aberystwyth Line": {
+"name": "カーマーゼン〜アベリストウィス線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Carmarthen to Aberystwyth Line"
+},
+"Carway Siding": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Castle Works": {
+"name": "カースル Works",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Castle Works"
+},
+"Cefn Glas Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Chester and Connah's Quay Curve": {
+"name": "チェスター・Connah's キーの短絡線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Chester and Connah's Quay Curve"
+},
+"Chester to Mold Line": {
+"name": "チェスター〜モルド線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Chester to Mold Line"
+},
+"Cilcychwyn Mine Tramway": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"City Line": {
+"name": "シティ線",
+"color": "#4a6a8a",
+"nickname": "City Line"
+},
+"Clogau Mine Incline": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Clydach Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Clyn-hebog Colliery": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Cogan Junction to Penarth": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Coil Unloading": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Coleford Railway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Coleford, Monmouth, Usk & Pontypool Railway": {
+"name": "コールフォード・モンマス・アスク・ポンティプール鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Coleford, Monmouth, Usk & Pontypool Railway"
+},
+"Coleford, Monmouth, Usk and Pontypool Railway": {
+"name": "コールフォード・モンマス・アスク・ポンティプール鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Coleford, Monmouth, Usk and Pontypool Railway"
+},
+"Common Branch": {
+"name": "コモン支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Common Branch"
+},
+"Common Branch Loop Line": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Conwy Valley Line": {
+"name": "コンウィ・バレー線",
+"color": "#8a5a3a",
+"nickname": "Conwy Valley Line"
+},
+"Cook Tramway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Corris Railway": {
+"name": "コリス鉄道",
+"color": "#7a6a2a",
+"nickname": "Corris Railway"
+},
+"Corris Railway (disused)": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Corris Railway Southern Extension phase 1": {
+"name": "そのほかの建設中・計画中の線（ウェールズ）",
+"color": "#8a8a9a",
+"text": "建設中や計画中の短い線をまとめたものです。"
+},
+"Corris Railway Southern Extension phase 2": {
+"name": "そのほかの建設中・計画中の線（ウェールズ）",
+"color": "#8a8a9a",
+"text": "建設中や計画中の短い線をまとめたものです。"
+},
+"Crewe North and Holyhead Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Criggion Branch": {
+"name": "Criggion 支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Criggion Branch"
+},
+"Croesor Quarry Incline": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Croesor Tramway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Crumlin Viaduct": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Cwm Dwyfor Mine Tramway": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Cwmbran Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cwmcarn Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cwmffrwd Branch": {
+"name": "Cwmffrwd 支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cwmffrwd Branch"
+},
+"Cwmffrwdoer Branch": {
+"name": "Cwmffrwdoer 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cwmffrwdoer Branch"
+},
+"Cwmmawr Branch": {
+"name": "Cwmmawr 支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cwmmawr Branch"
+},
+"Cwmnantddu Branch": {
+"name": "Cwmnantddu 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cwmnantddu Branch"
+},
+"Cymmer Viaduct": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Dare Valley Branch": {
+"name": "Dare バレー支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dare Valley Branch"
+},
+"Death Bridge": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Dee Marsh East Junction to Dee Marsh North Junction": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Dee Marsh East Junction to Dee Marsh West Junction": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Deeside Tramway": {
+"name": "ディーサイド軌道",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Deeside Tramway"
+},
+"Denbigh Branch": {
+"name": "デンビー支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Denbigh Branch"
+},
+"Denbigh, Ruthin and Corwen Railway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dinas Mawddwy Light Railway": {
+"name": "Dinas Mawddwy 軽便鉄道",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dinas Mawddwy Light Railway"
+},
+"Disused Tramway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Disused quarry incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dowlais Railway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dowlais Steel Works Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Down Barry": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Down Hereford Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Down Service Line": {
+"name": "ダウン Service 線",
+"color": "#3a5a6a",
+"text": "貨物列車のための線です。",
+"nickname": "Down Service Line"
+},
+"Dynevor Junction to Cardonnel East Junction": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"East Usk Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ebbw Vale Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ebbw Vale Mechanical Link": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Ebbw Valley Line": {
+"name": "エブー・バレー線",
+"color": "#6a7a3a",
+"nickname": "Ebbw Valley Line"
+},
+"Elan Valley Railway": {
+"name": "エラン・バレー鉄道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Elan Valley Railway"
+},
+"Ely Valley Branch": {
+"name": "イーリー・バレー支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Ely Valley Branch"
+},
+"Energlyn Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Enid Level": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Fairbourne Railway": {
+"name": "Fairbourne 鉄道",
+"color": "#9a6a3a",
+"nickname": "Fairbourne Railway"
+},
+"Ffestiniog Railway": {
+"name": "フェスティニオグ鉄道",
+"color": "#8a5a1a",
+"text": "スレート（石の板）を山から港へ運ぶために1836年に開業した、線路の幅約60cmの鉄道です。いまは観光の蒸気機関車が走ります。",
+"nickname": "Ffestiniog Railway"
+},
+"Ffos Y Go Colliery Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Ffridd Incline, 1st pitch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ffridd Incline, 4th pitch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ffridd incline, 2nd pitch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ffridd incline, 3rd pitch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ffrwd Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Fishguard Branch": {
+"name": "フィッシュガード支線",
+"color": "#3a7a6a",
+"nickname": "Fishguard Branch"
+},
+"Fishguard Harbour Lines": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Floor 2 Tramway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Fochriw Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Fochriw Colliery Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Foel Wen Mine Tramway": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Foel Wen Mine Tramway Incline": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Ford Works Goods Line": {
+"name": "フォード Works 貨物線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Ford Works Goods Line"
+},
+"Fords Factory Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Foryd Bridge": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Foryd Pier Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Freystrop Colliery Railway": {
+"name": "Freystrop 炭鉱鉄道",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Freystrop Colliery Railway"
+},
+"Fron Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Frongoch Quarry Tramway": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Furnace Tops Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Gaer Branch": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Garnant Branch": {
+"name": "Garnant 支線",
+"color": "#9a6a3a",
+"text": "貨物列車のための線です。",
+"nickname": "Garnant Branch"
+},
+"Garndiffaith Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Garw Valley Railway": {
+"name": "Garw バレー鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Garw Valley Railway"
+},
+"Gelli Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Gelligroes Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Genwen Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Glascoed ROF Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Glebelands Miniature Railway": {
+"name": "観光用の小さな鉄道（ウェールズ）",
+"color": "#8a7ab0",
+"text": "公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。"
+},
+"Glyn Railway": {
+"name": "Glyn 鉄道",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Glyn Railway"
+},
+"Glyn Valley Tramway": {
+"name": "Glyn バレー軌道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Glyn Valley Tramway"
+},
+"Gobowen and Nantmawr Quarry Branch": {
+"name": "ゴボーウェン・ナントマウル採石場の支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Gobowen and Nantmawr Quarry Branch"
+},
+"Gorseddau Tramway": {
+"name": "Gorseddau 軌道",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Gorseddau Tramway"
+},
+"Great Orme Tramway": {
+"name": "観光用の小さな鉄道（ウェールズ）",
+"color": "#8a7ab0",
+"text": "公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。"
+},
+"Great Orme Tramway (Lower Section)": {
+"name": "観光用の小さな鉄道（ウェールズ）",
+"color": "#8a7ab0",
+"text": "公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。"
+},
+"Great Western Railway (Moat Lane & Brecon Section)": {
+"name": "グレート・ウェスタン鉄道（モート・レーン・ブレコン・区間）",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Great Western Railway (Moat Lane & Brecon Section)"
+},
+"Gwaun Cae Gurwen Branch": {
+"name": "Gwaun Cae Gurwen 支線",
+"color": "#6a7a3a",
+"text": "貨物列車のための線です。",
+"nickname": "Gwaun Cae Gurwen Branch"
+},
+"Gwaun-Cae-Gurwen Colliery": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Gwendraeth Valleys Railway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Gwersyllt Colliery": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Hafotty Tramway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Hall's Tramroad": {
+"name": "Hall's 軌道",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Hall's Tramroad"
+},
+"Halls Siding": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Heads of the Valleys Line": {
+"name": "Heads オブ・ザ・バレーズ線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Heads of the Valleys Line"
+},
+"Heart of Wales Line": {
+"name": "ハート・オブ・ウェールズ線",
+"color": "#7a6a3a",
+"text": "スウォンジーとシュルーズベリーを、ウェールズの山の中を通って結ぶ、列車の少ない線です。",
+"nickname": "Heart of Wales Line"
+},
+"Hendre Ddu Tramway": {
+"name": "Hendre Ddu 軌道",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Hendre Ddu Tramway"
+},
+"Hendreforgan Branch": {
+"name": "Hendreforgan 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Hendreforgan Branch"
+},
+"Hendy Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Hengoed Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Hereford, Hay & Brecon": {
+"name": "ヘレフォード・ヘイ・ブレコン",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Hereford, Hay & Brecon"
+},
+"Holywell Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Incline": {
+"name": "Incline",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+]
+},
+"Incline (dis.)": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Incline (disused)": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Incline Tramway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Inclined Slideway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Incomplete B Twrnc Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ivor Iron Works": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Jack Steele Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Jersey Marine Loop": {
+"name": "Jersey Marine ループ線",
+"color": "#3a7a6a",
+"nickname": "Jersey Marine Loop"
+},
+"Kerry Branch": {
+"name": "Kerry 支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kerry Branch"
+},
+"Kidwelly Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Kingsmoor Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Kinmel Camp Railway": {
+"name": "Kinmel キャンプ鉄道",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kinmel Camp Railway"
+},
+"Lake Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Lampeter, Aberayron and New Quay Light Railway": {
+"name": "ランピター・アベライロン・ニュー・キー軽便鉄道",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lampeter, Aberayron and New Quay Light Railway"
+},
+"Leominster and Kington Railway": {
+"name": "レミンスター・キントン鉄道",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Leominster and Kington Railway"
+},
+"Limestone Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Llanberis Lake Railway": {
+"name": "スランベリス・レイク鉄道",
+"color": "#7a6a2a",
+"nickname": "Llanberis Lake Railway"
+},
+"Llandaff Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Llandeilo Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Llandilo and Carmarthen Line": {
+"name": "ランディロ・カーマーゼン線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Llandilo and Carmarthen Line"
+},
+"Llandudno Junction to Llandudno": {
+"name": "ランディドノ・ジャンクション〜ランディドノ",
+"color": "#4a6a8a",
+"nickname": "Llandudno Junction to Llandudno"
+},
+"Llanelli & Mynydd Mawr Railway": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Llanelly Railway": {
+"name": "Llanelly 鉄道",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Llanelly Railway"
+},
+"Llanelly and Mynydd Mawr Railway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Llanelly to Llandillo Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Llanfyllin Line": {
+"name": "Llanfyllin 線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Llanfyllin Line"
+},
+"Llangollen Railway": {
+"name": "ランゴスレン鉄道",
+"color": "#5a7a4a",
+"nickname": "Llangollen Railway"
+},
+"Llangurig Branch": {
+"name": "Llangurig 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Llangurig Branch"
+},
+"Llangynwyd Viaduct": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Llanhilleth Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Llanidloes and Newtown Railway": {
+"name": "Llanidloes・ニュータウン鉄道",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Llanidloes and Newtown Railway"
+},
+"Llantrisant Branch": {
+"name": "ラントリサント支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Llantrisant Branch"
+},
+"Llantrisant No. 1 Branch": {
+"name": "ラントリサント No. 1 支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Llantrisant No. 1 Branch"
+},
+"Llechfan Garden Railway": {
+"name": "観光用の小さな鉄道（ウェールズ）",
+"color": "#8a7ab0",
+"text": "公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。"
+},
+"Llwyncelyn Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Llynfi Goods Loop": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Long Tip Tramway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Long Tip Tramway Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Machen Quarry to Park Junction": {
+"name": "Machen Quarry〜パーク・ジャンクション",
+"color": "#5a5a8a",
+"nickname": "Machen Quarry to Park Junction"
+},
+"Maerdy Branch": {
+"name": "Maerdy 支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Maerdy Branch"
+},
+"Maesycwmmer Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Main 6-1 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Main Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Margam Moors Junction": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Merthyr Branch": {
+"name": "マーサー支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Merthyr Branch"
+},
+"Merthyr Extension Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Merthyr Goods Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Merthyr Line - Aberdare Branch": {
+"name": "マーサー線〜アバデア支線",
+"color": "#9a6a3a",
+"nickname": "Merthyr Line - Aberdare Branch"
+},
+"Merthyr Tredegar and Abergavenny Line": {
+"name": "マーサー・トレデガー・アバーガヴェニー線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Merthyr Tredegar and Abergavenny Line"
+},
+"Merthyr Vale Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Merthyr and Abergavenny Railway": {
+"name": "マーサー・アバーガヴェニー鉄道",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Merthyr and Abergavenny Railway"
+},
+"Milfraen Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Mine Incline": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Mine Incline (disused)": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Mine Tramway": {
+"name": "Mine 軌道",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Mine Tramway"
+},
+"Moat Lane & Brecon Section": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Moat Lane Junction to Talyllyn": {
+"name": "モート・レーン・ジャンクション〜タリスリン",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Moat Lane Junction to Talyllyn"
+},
+"Moelfryn Quarry Incline": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Mold and Denbigh Junction Railway": {
+"name": "モルド・デンビー・ジャンクション鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Mold and Denbigh Junction Railway"
+},
+"Mold and Tryddyn Branch": {
+"name": "モルド・Tryddyn 支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Mold and Tryddyn Branch"
+},
+"Mold to Denbigh Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Monmouth Troy Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Monmouthshire Eastern Valleys Line": {
+"name": "モンマスシャー・イースタン・バレーズ線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Monmouthshire Eastern Valleys Line"
+},
+"Cefn Coed Viaduct": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Morlais Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Morriston Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Mountain Branch": {
+"name": "マウンテン支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Mountain Branch"
+},
+"Mwyndy Branch": {
+"name": "Mwyndy 支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Mwyndy Branch"
+},
+"Nantlle Tramway": {
+"name": "Nantlle 軌道",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Nantlle Tramway"
+},
+"Narberth Road and Maenclochog Railway": {
+"name": "Narberth ロード・Maenclochog 鉄道",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Narberth Road and Maenclochog Railway"
+},
+"Neath and Brecon Line": {
+"name": "ニース・ブレコン線",
+"color": "#4a7a8a",
+"nickname": "Neath and Brecon Line"
+},
+"Nelson Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Nettlefolds Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Newlands Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Newport Low Level Loop": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Newport Monmouthshire Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Newport-Brecon line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Nine Mile Point Branch": {
+"name": "Nine マイル Point 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Nine Mile Point Branch"
+},
+"North Pembrokeshire & Fishguard Railway": {
+"name": "ノース・ペンブルックシャー・フィッシュガード鉄道",
+"color": "#5a7a4a",
+"nickname": "North Pembrokeshire & Fishguard Railway"
+},
+"North Wales Mineral Railway": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Oakwood Park Railway": {
+"name": "観光用の小さな鉄道（ウェールズ）",
+"color": "#8a7ab0",
+"text": "公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。"
+},
+"Octel Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ogmore Branch": {
+"name": "オグモア支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Ogmore Branch"
+},
+"Ogmore Vale Extension Line": {
+"name": "オグモア・ヴェール延長線",
+"color": "#4a7a8a",
+"nickname": "Ogmore Vale Extension Line"
+},
+"Ogmore Vale Extension Railway": {
+"name": "オグモア・ヴェール延長線",
+"color": "#4a7a8a",
+"nickname": "Ogmore Vale Extension Railway"
+},
+"Old C2 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Old C3 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Old Carway Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Old Diffwys Mine Tramway": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Old Forge Siding": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Old Moelwyn Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Old Tramway": {
+"name": "オールド軌道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Old Tramway"
+},
+"Old Tramway Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"PBSSR": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Padarn Railway": {
+"name": "パダルン鉄道",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Padarn Railway"
+},
+"Pandora Mine Tramway": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Pant Brick Works Sidings": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Pant-yr-Ochain Miniature Railway": {
+"name": "観光用の小さな鉄道（ウェールズ）",
+"color": "#8a7ab0",
+"text": "公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。"
+},
+"Panteg Goods Lines": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Park Junction to Ebbw Junction": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Park Siding": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Pembroke Dock Branch": {
+"name": "ペンブローク・ドック支線",
+"color": "#7a4a7a",
+"nickname": "Pembroke Dock Branch"
+},
+"Pen-cae-drain Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Pen-y-bont Brick and Tiles Works": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Penallta Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Penar Branch": {
+"name": "Penar 支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Penar Branch"
+},
+"Penarth Branch": {
+"name": "ペナース支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Penarth Branch"
+},
+"Penarth Curve": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Penarth Harbour Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Penclawdd Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Pencoed Branch": {
+"name": "Pencoed 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Pencoed Branch"
+},
+"Pengam Sidings": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Penrhos Branch": {
+"name": "Penrhos 支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Penrhos Branch"
+},
+"Penrhos Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Penrhyn Quarry Railway": {
+"name": "ペンリン採石場の鉄道",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Penrhyn Quarry Railway"
+},
+"Pistill Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Plas Madoc Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Plas Madoc Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Platform Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Point of Ayr Colliery Lines": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Ponciau Branch": {
+"name": "Ponciau 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Ponciau Branch"
+},
+"Pontardawe Branch": {
+"name": "Pontardawe 支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Pontardawe Branch"
+},
+"Pontcysyllte Branch": {
+"name": "Pontcysyllte 支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Pontcysyllte Branch"
+},
+"Pontsarn": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Pontsticill Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Pontycymmer Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Pontypool & Blaenavon Railway": {
+"name": "ポンティプール・ブレナヴォン鉄道",
+"color": "#5a5a8a",
+"nickname": "Pontypool & Blaenavon Railway"
+},
+"Pontypool Road Middle Junction to North Junction": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Pontypool Road South Junction to Coedygric Junction": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Pontypool Road West Junction to South Junction": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Port Penrhyn Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Port Talbot Docks Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Port Talbot to Pontyrhyll Line": {
+"name": "ポート Talbot〜Pontyrhyll 線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Port Talbot to Pontyrhyll Line"
+},
+"Porthcawl Branch": {
+"name": "ポースカウル支線",
+"color": "#4a6a8a",
+"nickname": "Porthcawl Branch"
+},
+"Powell Dyrffryn Sidings": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Prestatyn and Cwm Branch": {
+"name": "Prestatyn・Cwm 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Prestatyn and Cwm Branch"
+},
+"Prince of Wales Quarry Tramway": {
+"name": "Prince オブ・ウェールズ採石場の鉄道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Prince of Wales Quarry Tramway"
+},
+"Pwll-y-pant Viaduct": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Quakers Yard Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Quakers Yard and Merthyr Line": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Quarry Incline": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Quarry Tramway": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Queen Street South Junction to Cardiff Bay": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Ratgoed Tramway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Red Wharf Bay Branch Line": {
+"name": "レッド・ワーフ・ベイ支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Red Wharf Bay Branch Line"
+},
+"Redbrook Incline Bridge": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Remains of 5-1 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Rheilffordd Dyffryn Teifi (Teifi Valley Railway)": {
+"name": "Rheilffordd Dyffryn Teifi（Teifi バレー鉄道）",
+"color": "#8a4a5a"
+},
+"Rheilffordd Gwili (Gwili Railway)": {
+"name": "Rheilffordd Gwili（Gwili 鉄道）",
+"color": "#7a6a2a"
+},
+"Rheilffordd Llyn Tegid": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Rhiw Valley Light Railway": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Rhiwbach No.1 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Rhiwbach No.2 Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Rhondda Line": {
+"name": "ロンダ線",
+"color": "#8a5a3a",
+"nickname": "Rhondda Line"
+},
+"Rhondda Tunnel": {
+"name": "ロンダ・トンネル",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Rhondda Tunnel"
+},
+"Rhondda and Swansea Bay Line": {
+"name": "ロンダ・スウォンジー・ベイ線",
+"color": "#7a4a7a",
+"nickname": "Rhondda and Swansea Bay Line"
+},
+"Rhos Branch": {
+"name": "Rhos 支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Rhos Branch"
+},
+"Rhos Clogwyn Quarry Incline": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Rhos Colliery": {
+"name": "Rhos 炭鉱の線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Rhos Colliery"
+},
+"Rhosydd Quarry Incline": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Rhyl Miniature Railway": {
+"name": "リル Miniature 鉄道",
+"color": "#8a4a5a",
+"nickname": "Rhyl Miniature Railway"
+},
+"Rhymney Line": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Rhymney Valley Line": {
+"name": "リムニー・バレー線",
+"color": "#7a4a7a",
+"nickname": "Rhymney Valley Line"
+},
+"Rhymney and Nantybwch Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Roath Branch": {
+"name": "Roath 支線",
+"color": "#3a5a6a",
+"nickname": "Roath Branch"
+},
+"Roath Dock Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Robeston branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Rock Siding": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Ross and Monmouth Railway": {
+"name": "ロス・モンマス鉄道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Ross and Monmouth Railway"
+},
+"Ruabon and Barmouth Line": {
+"name": "ルアボン・バーマス線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Ruabon and Barmouth Line"
+},
+"Ruabon and Barmouth Line (Disused)": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ruthin Lime Siding": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Senghenydd Branch": {
+"name": "Senghenydd 支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Senghenydd Branch"
+},
+"Shotton Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Shrewsbury and Aberystwyth Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Sirhowy Valley Line": {
+"name": "Sirhowy バレー線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Sirhowy Valley Line"
+},
+"Six Pit Junction/Swansea Valley Junction": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Snowdon Mountain Railway": {
+"name": "スノードン登山鉄道",
+"color": "#3a5a3a",
+"text": "ウェールズで最も高いスノードン山（1,085m）の頂上の近くまで登る、イギリスでただ一つの歯車を使う登山鉄道です。1896年に開業しました。",
+"nickname": "Snowdon Mountain Railway"
+},
+"South Wales Mineral Junction Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"South Wales Mineral Railway": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"South Wales Railway - Carmarthen Branch": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Stonefield to Splott Junction": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Sudbrook Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Swansea Avoiding Line": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Swansea District Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Swansea District Railway": {
+"name": "スウォンジー・ディストリクト鉄道",
+"color": "#4a7a8a",
+"nickname": "Swansea District Railway"
+},
+"Swansea High Street Branch": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Swansea Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Swansea Vale Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Taff Bargoed Branch": {
+"name": "タフ Bargoed 支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Taff Bargoed Branch"
+},
+"Taff Vale Extension": {
+"name": "タフ・ヴェール延長線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Taff Vale Extension"
+},
+"Tai Muriau Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Talyllyn": {
+"name": "タリスリン鉄道",
+"color": "#6a4a2a",
+"text": "スレートを運ぶために1865年に開業しました。1951年に、ボランティアが引きついで走らせる、世界で最初の保存鉄道になりました。",
+"nickname": "Talyllyn"
+},
+"Talyllyn Railway": {
+"name": "タリスリン鉄道",
+"color": "#6a4a2a",
+"text": "スレートを運ぶために1865年に開業しました。1951年に、ボランティアが引きついで走らせる、世界で最初の保存鉄道になりました。",
+"nickname": "Talyllyn Railway"
+},
+"Talywain Branch": {
+"name": "Talywain 支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Talywain Branch"
+},
+"Talywain Old Siding": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Tan Y Grisiau Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Tanat Valley Railway": {
+"name": "タナット・バレー鉄道",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Tanat Valley Railway"
+},
+"Teifi Valley Line": {
+"name": "Teifi バレー線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Teifi Valley Line"
+},
+"Templeton Station (disused site)": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Tintern Wireworks Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Tondu Iron Works": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Tondu North Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Tramroad Bridge": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Tramway": {
+"name": "Tramway",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+]
+},
+"Tramway Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Tre-Aman Sidings": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Trecwn Branch": {
+"name": "Trecwn 支線",
+"color": "#3a5a6a",
+"nickname": "Trecwn Branch"
+},
+"Treferig Branch": {
+"name": "Treferig 支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Treferig Branch"
+},
+"Treherbert Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Trosnant Junction Line": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Twll Coch Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Tycoch Loop": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Tynygraig Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Up Barry Relief": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Up Service Line": {
+"name": "アップ Service 線",
+"color": "#6a7a3a",
+"text": "貨物列車のための線です。",
+"nickname": "Up Service Line"
+},
+"Uskmouth Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Uskmouth branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Uskmouth to East Usk Junction": {
+"name": "Uskmouth〜イースト・アスク・ジャンクション",
+"color": "#4a7a8a",
+"nickname": "Uskmouth to East Usk Junction"
+},
+"Vale of Clwyd Railway": {
+"name": "ヴェール・オブ・クルイド鉄道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Vale of Clwyd Railway"
+},
+"Vale of Glamorgan Line": {
+"name": "ヴェール・オブ・グラモーガン線",
+"color": "#7a6a2a",
+"nickname": "Vale of Glamorgan Line"
+},
+"Vale of Neath Line": {
+"name": "ヴェール・オブ・ニース線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Vale of Neath Line"
+},
+"Vale of Neath Railway": {
+"name": "ヴェール・オブ・ニース鉄道",
+"color": "#3a7a6a",
+"nickname": "Vale of Neath Railway"
+},
+"Vale of Rheidol Railway": {
+"name": "ライドル渓谷鉄道",
+"color": "#7a5a2a",
+"text": "アベリストウィスから山の中のデヴィルズ・ブリッジへ向かう、線路の幅約60cmの保存鉄道です。1902年に開業しました。",
+"nickname": "Vale of Rheidol Railway"
+},
+"Van Branch": {
+"name": "Van 支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Van Branch"
+},
+"Varteg Hill Colliery": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Varteg Hill Colliery Branch": {
+"name": "Varteg ヒル炭鉱の支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Varteg Hill Colliery Branch"
+},
+"Village Tramway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Vivian Incline": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Vivian Quarry Incline": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Walnut Tree Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Waterston Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Waterston branch": {
+"name": "Waterston 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Waterston branch"
+},
+"Welsh Highland Heritage Railway": {
+"name": "観光用の小さな鉄道（ウェールズ）",
+"color": "#8a7ab0",
+"text": "公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。"
+},
+"Welsh Highland Railway": {
+"name": "ウェルシュ・ハイランド鉄道",
+"color": "#8a2a2a",
+"text": "カーナーヴォンからスノードン山のふもとを通ってポースマドッグまで約40kmを走る、イギリスで最も長い保存鉄道です。線路の幅は約60cmです。1937年に止まりましたが、2011年に全線が復活しました。",
+"nickname": "Welsh Highland Railway"
+},
+"Welshpool & Llanfair Light Railway": {
+"name": "そのほかの短い線（ウェールズ）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Welshpool And Llanfair Light Railway": {
+"name": "ウェルシュプール・ランヴァイル軽便鉄道",
+"color": "#9a6a3a",
+"nickname": "Welshpool And Llanfair Light Railway"
+},
+"Welshpool and Llanfair Light Railway": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Wenvoe Tunnel": {
+"name": "短絡線・駅の中の線（ウェールズ）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Western Valleys Line": {
+"name": "ウェスタン・バレーズ線",
+"color": "#9a6a3a",
+"nickname": "Western Valleys Line"
+},
+"Westminster Colliery Branch": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Whitchurch & Aberystwyth": {
+"name": "ウィットチャーチ・アベリストウィス",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Whitchurch & Aberystwyth"
+},
+"Whitland & Cardigan Railway": {
+"name": "ウィットランド・カーディガン鉄道",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Whitland & Cardigan Railway"
+},
+"Whitworth Branch": {
+"name": "Whitworth 支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Whitworth Branch"
+},
+"Wrexham Central and Bidston Line": {
+"name": "レクサム・セントラル・ビズトン線",
+"color": "#5a5a8a",
+"nickname": "Wrexham Central and Bidston Line"
+},
+"Wrexham and Ellesmere Railway": {
+"name": "レクサム・エルズミア鉄道",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Wrexham and Ellesmere Railway"
+},
+"Wrexham and Minera Line": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Wrysgan Quarry Incline": {
+"name": "工場・炭鉱・港の短い線（ウェールズ）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Wye Valley Line": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Wye Valley Railway": {
+"name": "ワイ・バレー鉄道",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Wye Valley Railway"
+},
+"Y Ddol Incline": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Yspitty Branch": {
+"name": "短い廃線（ウェールズ）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ystradgynlais Branch": {
+"name": "アストラドガンライス支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Ystradgynlais Branch"
+}
+},
+"stations": {
+"Aberystwyth": {
+"name": "アベリストウィス"
+},
+"Vale of Rheidol": {
+"name": "ヴェール・オブ・ライドル"
+},
+"Llanbadarn": {
+"name": "Llanbadarn"
+},
+"Bow Street": {
+"name": "ボウ・ストリート"
+},
+"Llandre": {
+"name": "Llandre"
+},
+"Borth": {
+"name": "Borth"
+},
+"Abererch": {
+"name": "Abererch"
+},
+"Pwllheli": {
+"name": "プルヘリ"
+},
+"Afon Wen": {
+"name": "Afon Wen"
+},
+"Penychain": {
+"name": "Penychain"
+},
+"Tonfanau": {
+"name": "Tonfanau"
+},
+"Tywyn": {
+"name": "タウィン"
+},
+"Tywyn Wharf": {
+"name": "タウィン・ワーフ"
+},
+"Aberdyfi": {
+"name": "Aberdyfi"
+},
+"Llangelynin": {
+"name": "Llangelynin"
+},
+"Ynyslas": {
+"name": "Ynyslas"
+},
+"Criccieth": {
+"name": "Criccieth"
+},
+"Black Rock Halt": {
+"name": "ブラック・ロック停留所"
+},
+"Llwyngwril": {
+"name": "Llwyngwril"
+},
+"Dyffryn Ardudwy": {
+"name": "Dyffryn Ardudwy"
+},
+"Llanbedr": {
+"name": "Llanbedr"
+},
+"Llandanwg": {
+"name": "Llandanwg"
+},
+"Pensarn": {
+"name": "Pensarn"
+},
+"Talybont": {
+"name": "Talybont"
+},
+"Llanaber": {
+"name": "Llanaber"
+},
+"Penhelyg": {
+"name": "Penhelyg"
+},
+"Abertafol": {
+"name": "Abertafol"
+},
+"Fairbourne (FR)": {
+"name": "Fairbourne"
+},
+"Barmouth": {
+"name": "バーマス"
+},
+"Fairbourne": {
+"name": "Fairbourne"
+},
+"Gogarth": {
+"name": "Gogarth"
+},
+"Morfa Mawddach": {
+"name": "Morfa Mawddach"
+},
+"Dovey Junction": {
+"name": "Dovey Junction"
+},
+"Breidden": {
+"name": "Breidden"
+},
+"Caersws": {
+"name": "Caersws"
+},
+"Carno": {
+"name": "Carno"
+},
+"Commins Coch": {
+"name": "Commins Coch"
+},
+"Forden": {
+"name": "Forden"
+},
+"Harlech": {
+"name": "Harlech"
+},
+"Llanbrynmair": {
+"name": "Llanbrynmair"
+},
+"Llandecwyn": {
+"name": "Llandecwyn"
+},
+"Machynlleth": {
+"name": "マハンレス"
+},
+"Minffordd": {
+"name": "Minffordd"
+},
+"Montgomery": {
+"name": "Montgomery"
+},
+"Newtown": {
+"name": "ニュータウン"
+},
+"Penrhyndeudraeth": {
+"name": "Penrhyndeudraeth"
+},
+"Pontdolgoch": {
+"name": "Pontdolgoch"
+},
+"Porthmadog": {
+"name": "ポースマドッグ"
+},
+"Porthmadog (WHHR)": {
+"name": "ポースマドッグ"
+},
+"Scafell": {
+"name": "Scafell"
+},
+"Talerddig": {
+"name": "Talerddig"
+},
+"Talsarnau": {
+"name": "Talsarnau"
+},
+"Tygwyn": {
+"name": "Tygwyn"
+},
+"Welshpool": {
+"name": "ウェルシュプール"
+},
+"Severn Tunnel Junction": {
+"name": "セヴァーン・トンネル・ジャンクション"
+},
+"Caldicot": {
+"name": "Caldicot"
+},
+"Portskewett": {
+"name": "Portskewett"
+},
+"Chepstow": {
+"name": "Chepstow"
+},
+"Cardiff Central": {
+"name": "カーディフ・セントラル"
+},
+"Ely Main Line": {
+"name": "Ely Main Line"
+},
+"St Fagans": {
+"name": "St Fagans"
+},
+"Pontyclun": {
+"name": "Pontyclun"
+},
+"Llanharan": {
+"name": "Llanharan"
+},
+"Pencoed": {
+"name": "Pencoed"
+},
+"Tremains Halt": {
+"name": "Tremains Halt"
+},
+"Bridgend": {
+"name": "ブリジェンド"
+},
+"Garth (Bridgend)": {
+"name": "Garth"
+},
+"Llangynwyd": {
+"name": "Llangynwyd"
+},
+"Maesteg": {
+"name": "マイステグ"
+},
+"Maesteg Ewenny Road": {
+"name": "Maesteg Ewenny Road"
+},
+"Sarn": {
+"name": "Sarn"
+},
+"Tondu": {
+"name": "Tondu"
+},
+"Wildmill": {
+"name": "Wildmill"
+},
+"Milford Haven": {
+"name": "ミルフォード・ヘイブン"
+},
+"Johnston": {
+"name": "Johnston"
+},
+"Haverfordwest": {
+"name": "ハヴァーフォードウェスト"
+},
+"Bangor": {
+"name": "バンガー"
+},
+"Bodorgan": {
+"name": "Bodorgan"
+},
+"Conway Marsh": {
+"name": "Conway Marsh"
+},
+"Conwy": {
+"name": "コンウィ"
+},
+"Holyhead": {
+"name": "ホリーヘッド"
+},
+"Llandudno Junction": {
+"name": "ランディドノ・ジャンクション"
+},
+"Llanfairfechan": {
+"name": "Llanfairfechan"
+},
+"Llanfairpwll": {
+"name": "Llanfairpwll"
+},
+"Penmaenmawr": {
+"name": "Penmaenmawr"
+},
+"Rhosneigr": {
+"name": "Rhosneigr"
+},
+"Ty Croes": {
+"name": "Ty Croes"
+},
+"Y Fali": {
+"name": "Y Fali"
+},
+"Mochdre & Pabo": {
+"name": "Mochdre & Pabo"
+},
+"Colwyn Bay": {
+"name": "Colwyn Bay"
+},
+"Old Colwyn": {
+"name": "Old Colwyn"
+},
+"Llysfaen": {
+"name": "Llysfaen"
+},
+"Llandulas": {
+"name": "Llandulas"
+},
+"Abergele and Pensarn": {
+"name": "Abergele and Pensarn"
+},
+"Rhyl": {
+"name": "リル"
+},
+"Prestatyn": {
+"name": "Prestatyn"
+},
+"Talacre": {
+"name": "Talacre"
+},
+"Mostyn": {
+"name": "Mostyn"
+},
+"Holywell Junction": {
+"name": "ホリウェル・ジャンクション"
+},
+"Bagillt": {
+"name": "Bagillt"
+},
+"Flint": {
+"name": "Flint"
+},
+"Shotton": {
+"name": "Shotton"
+},
+"Queensferry": {
+"name": "クイーンズフェリー"
+},
+"Sandycroft": {
+"name": "Sandycroft"
+},
+"Gresford": {
+"name": "Gresford"
+},
+"Rossett": {
+"name": "Rossett"
+},
+"Wrexham General": {
+"name": "レクサム・ジェネラル"
+},
+"Rhos": {
+"name": "Rhos"
+},
+"Johnstown and Hafod": {
+"name": "Johnstown and Hafod"
+},
+"Ruabon": {
+"name": "ルアボン"
+},
+"Rhosymedre": {
+"name": "Rhosymedre"
+},
+"Cefn": {
+"name": "Cefn"
+},
+"Whitehurst": {
+"name": "Whitehurst"
+},
+"Llangollen Road": {
+"name": "ランゴスレン・ロード"
+},
+"Chirk": {
+"name": "Chirk"
+},
+"Llanwern": {
+"name": "Llanwern"
+},
+"Magor": {
+"name": "Magor"
+},
+"Marshfield": {
+"name": "Marshfield"
+},
+"Newport": {
+"name": "ニューポート"
+},
+"Newport Mill Street": {
+"name": "ニューポート・ミル・ストリート"
+},
+"Undy": {
+"name": "Undy"
+},
+"Pyle": {
+"name": "Pyle"
+},
+"Margam": {
+"name": "Margam"
+},
+"Port Talbot Parkway": {
+"name": "Port Talbot Parkway"
+},
+"Baglan": {
+"name": "Baglan"
+},
+"Briton Ferry": {
+"name": "Briton Ferry"
+},
+"Neath": {
+"name": "ニース"
+},
+"Skewen": {
+"name": "Skewen"
+},
+"Llansamlet": {
+"name": "Llansamlet"
+},
+"Swansea": {
+"name": "スウォンジー"
+},
+"Caerleon": {
+"name": "Caerleon"
+},
+"Ponthir": {
+"name": "Ponthir"
+},
+"Llantarnam": {
+"name": "Llantarnam"
+},
+"Cwmbran": {
+"name": "Cwmbran"
+},
+"Lower Pontnewydd": {
+"name": "Lower Pontnewydd"
+},
+"Pontypool Road": {
+"name": "ポンティプール・ロード"
+},
+"Pontypool and New Inn": {
+"name": "Pontypool and New Inn"
+},
+"Nantyderry": {
+"name": "Nantyderry"
+},
+"Penpergwm": {
+"name": "Penpergwm"
+},
+"Abergavenny": {
+"name": "アバーガヴェニー"
+},
+"Llanvihangel": {
+"name": "Llanvihangel"
+},
+"Pandy": {
+"name": "Pandy"
+},
+"Clarbeston Road": {
+"name": "Clarbeston Road"
+},
+"Clunderwen": {
+"name": "Clunderwen"
+},
+"Whitland": {
+"name": "ウィットランド"
+},
+"Carmarthen": {
+"name": "カーマーゼン"
+},
+"Ferryside": {
+"name": "Ferryside"
+},
+"Kidwelly": {
+"name": "Kidwelly"
+},
+"Pembrey and Burry Port": {
+"name": "Pembrey and Burry Port"
+},
+"Llanelli": {
+"name": "ラネリ"
+},
+"Gowerton": {
+"name": "Gowerton"
+},
+"Aberdare High Level": {
+"name": "Aberdare High Level"
+},
+"Aberthaw High Level": {
+"name": "Aberthaw High Level"
+},
+"Llanrhystyd Road": {
+"name": "Llanrhystyd Road"
+},
+"Llanilar": {
+"name": "Llanilar"
+},
+"Felindyffryn": {
+"name": "Felindyffryn"
+},
+"Aberystwyth Cliff Railway Lower Station": {
+"name": "Aberystwyth Cliff Railway Lower"
+},
+"Aberystwyth Cliff Railway Upper Station": {
+"name": "Aberystwyth Cliff Railway Upper"
+},
+"Amlwch": {
+"name": "Amlwch"
+},
+"Rhosgoch": {
+"name": "Rhosgoch"
+},
+"Llanerchymedd": {
+"name": "Llanerchymedd"
+},
+"Llangwyllog": {
+"name": "Llangwyllog"
+},
+"Holland Arms": {
+"name": "ホランド・アームズ"
+},
+"Llangefni": {
+"name": "Llangefni"
+},
+"Llanuwchllyn": {
+"name": "Llanuwchllyn"
+},
+"Pentrepiod Halt": {
+"name": "Pentrepiod Halt"
+},
+"Llangower": {
+"name": "Llangower"
+},
+"Bala (Penybont)": {
+"name": "バラ"
+},
+"Manod": {
+"name": "Manod"
+},
+"Cwm Teigl Halt": {
+"name": "Cwm Teigl Halt"
+},
+"Arenig": {
+"name": "Arenig"
+},
+"Bala": {
+"name": "バラ"
+},
+"Capel Celyn Halt": {
+"name": "Capel Celyn Halt"
+},
+"Frongoch": {
+"name": "Frongoch"
+},
+"Tyddyn Bridge Halt": {
+"name": "Tyddyn Bridge Halt"
+},
+"Ffestiniog": {
+"name": "フェスティニオグ"
+},
+"Cwm Prysor": {
+"name": "Cwm Prysor"
+},
+"Maentwrog Road": {
+"name": "Maentwrog Road"
+},
+"Trawsfynydd Lake Halt": {
+"name": "Trawsfynydd Lake Halt"
+},
+"Trawsfynydd": {
+"name": "Trawsfynydd"
+},
+"Griffith's Crossing": {
+"name": "Griffith's Crossing"
+},
+"Menai Bridge": {
+"name": "Menai Bridge"
+},
+"Treborth": {
+"name": "Treborth"
+},
+"Port Dinorwic": {
+"name": "Port Dinorwic"
+},
+"Bethesda": {
+"name": "ベセスダ"
+},
+"Tregarth": {
+"name": "Tregarth"
+},
+"Felin Hen": {
+"name": "Felin Hen"
+},
+"Fochriw": {
+"name": "Fochriw"
+},
+"Pant": {
+"name": "Pant"
+},
+"Cadoxton": {
+"name": "Cadoxton"
+},
+"Barry Island": {
+"name": "バリー・アイランド"
+},
+"Barry": {
+"name": "バリー"
+},
+"Bedwas": {
+"name": "Bedwas"
+},
+"Trethomas": {
+"name": "Trethomas"
+},
+"Machen": {
+"name": "Machen"
+},
+"Ebbw Vale High Level": {
+"name": "Ebbw Vale High Level"
+},
+"Gwersyllt": {
+"name": "Gwersyllt"
+},
+"Wrexham Central": {
+"name": "レクサム・セントラル"
+},
+"Penyffordd": {
+"name": "Penyffordd"
+},
+"Buckley": {
+"name": "Buckley"
+},
+"Hawarden": {
+"name": "Hawarden"
+},
+"Hawarden Bridge": {
+"name": "Hawarden Bridge"
+},
+"Pontsticill": {
+"name": "Pontsticill"
+},
+"Dol-y-gaer": {
+"name": "Dol-y-gaer"
+},
+"Torpantau": {
+"name": "Torpantau"
+},
+"Pantyscallog High Level": {
+"name": "Pantyscallog High Level"
+},
+"Brecon Free Street": {
+"name": "Brecon Free Street"
+},
+"Brecon Mount Street": {
+"name": "Brecon Mount Street"
+},
+"Groesffordd Halt": {
+"name": "Groesffordd Halt"
+},
+"Talyllyn Junction": {
+"name": "タリスリン・ジャンクション"
+},
+"Talybont-on-Usk": {
+"name": "Talybont-on-Usk"
+},
+"Pant-y-rhiw": {
+"name": "Pant-y-rhiw"
+},
+"Abergwynfi": {
+"name": "Abergwynfi"
+},
+"Maesteg Castle Street": {
+"name": "マイステグ・カースル・ストリート"
+},
+"Nantyffyllon": {
+"name": "Nantyffyllon"
+},
+"Moss & Pentre": {
+"name": "Moss & Pentre"
+},
+"Aberderfyn": {
+"name": "Aberderfyn"
+},
+"Rhostryfan": {
+"name": "Rhostryfan"
+},
+"Bryngwyn": {
+"name": "Bryngwyn"
+},
+"Waenavon": {
+"name": "Waenavon"
+},
+"Varteg": {
+"name": "Varteg"
+},
+"Garndiffaith": {
+"name": "Garndiffaith"
+},
+"Connah's Quay": {
+"name": "Connah's Quay"
+},
+"Builth Road Low Level": {
+"name": "Builth Road Low Level"
+},
+"Wenvoe": {
+"name": "Wenvoe"
+},
+"Creigiau": {
+"name": "Creigiau"
+},
+"Efail Isaf": {
+"name": "Efail Isaf"
+},
+"Tonteg": {
+"name": "Tonteg"
+},
+"Pont Rug": {
+"name": "Pont Rug"
+},
+"Pontrhythallt": {
+"name": "Pontrhythallt"
+},
+"Cwm-y-Glo": {
+"name": "Cwm-y-Glo"
+},
+"Padarn Halt": {
+"name": "パダルン停留所"
+},
+"Llanberis": {
+"name": "スランベリス"
+},
+"Llanwnda": {
+"name": "Llanwnda"
+},
+"Groeslon": {
+"name": "Groeslon"
+},
+"Penygroes": {
+"name": "Penygroes"
+},
+"Pant Glas": {
+"name": "Pant Glas"
+},
+"Brynkir": {
+"name": "Brynkir"
+},
+"Ynys": {
+"name": "Ynys"
+},
+"Llangybi": {
+"name": "Llangybi"
+},
+"Chwilog": {
+"name": "Chwilog"
+},
+"Waterloo": {
+"name": "ウォータールー"
+},
+"Gwernydomen": {
+"name": "Gwernydomen"
+},
+"Fountain Bridge": {
+"name": "Fountain Bridge"
+},
+"White Hart": {
+"name": "White Hart"
+},
+"Glyntaff": {
+"name": "Glyntaff"
+},
+"Treforest": {
+"name": "Treforest"
+},
+"Rhydyfelin High Level": {
+"name": "Rhydyfelin High Level"
+},
+"Groeswen": {
+"name": "Groeswen"
+},
+"Nantgarw High Level": {
+"name": "Nantgarw High Level"
+},
+"Cardiff Queen Street": {
+"name": "カーディフ・クイーン・ストリート"
+},
+"Butetown": {
+"name": "Butetown"
+},
+"Cardiff Bay": {
+"name": "カーディフ・ベイ"
+},
+"Barry Pier": {
+"name": "バリー・ピア"
+},
+"Plymouth Road": {
+"name": "プリマス・ロード"
+},
+"Ninian Park": {
+"name": "Ninian Park"
+},
+"Waun-gron Park": {
+"name": "Waun-gron Park"
+},
+"Fairwater": {
+"name": "Fairwater"
+},
+"Danescourt": {
+"name": "Danescourt"
+},
+"Radyr": {
+"name": "Radyr"
+},
+"Nantgarw Low Level": {
+"name": "Nantgarw Low Level"
+},
+"Upper Boat": {
+"name": "アッパー・ボート"
+},
+"Tongwynlais": {
+"name": "Tongwynlais"
+},
+"Cathays": {
+"name": "Cathays"
+},
+"Llandaf": {
+"name": "Llandaf"
+},
+"Taffs Well": {
+"name": "Taffs Well"
+},
+"Treforest Estate": {
+"name": "Treforest Estate"
+},
+"Trefforest": {
+"name": "Trefforest"
+},
+"Pontypridd Tram Road": {
+"name": "Pontypridd Tram Road"
+},
+"Pontypridd": {
+"name": "ポンティプリズ"
+},
+"Abercynon": {
+"name": "Abercynon"
+},
+"Abercynon North": {
+"name": "Abercynon North"
+},
+"Incline Top": {
+"name": "Incline Top"
+},
+"Merthyr Tydfil": {
+"name": "マーサー・ティドフィル"
+},
+"Merthyr Vale": {
+"name": "マーサー・ヴェール"
+},
+"Pentre-bach": {
+"name": "Pentre-bach"
+},
+"Quakers Yard": {
+"name": "Quakers Yard"
+},
+"Troed-y-rhiw": {
+"name": "Troed-y-rhiw"
+},
+"Trawscoed": {
+"name": "Trawscoed"
+},
+"Maesycrugiau": {
+"name": "Maesycrugiau"
+},
+"Pencarreg": {
+"name": "Pencarreg"
+},
+"Derry-Ormond": {
+"name": "Derry-Ormond"
+},
+"Lampeter": {
+"name": "ランピター"
+},
+"Olmarch": {
+"name": "Olmarch"
+},
+"Caradog Falls": {
+"name": "Caradog Falls"
+},
+"Alltddu": {
+"name": "Alltddu"
+},
+"Pont Llanio": {
+"name": "Pont Llanio"
+},
+"Tregaron": {
+"name": "Tregaron"
+},
+"Saughall": {
+"name": "Saughall"
+},
+"Hope Exchange": {
+"name": "ホープ・エクスチェンジ"
+},
+"Mold Junction": {
+"name": "モルド・ジャンクション"
+},
+"Saltney Ferry": {
+"name": "Saltney Ferry"
+},
+"Heath Low Level": {
+"name": "Heath Low Level"
+},
+"Tŷ Glas": {
+"name": "Tŷ Glas"
+},
+"Birchgrove": {
+"name": "Birchgrove"
+},
+"Rhiwbina": {
+"name": "Rhiwbina"
+},
+"Whitchurch": {
+"name": "ウィットチャーチ"
+},
+"Coryton": {
+"name": "Coryton"
+},
+"Dingle Road": {
+"name": "Dingle Road"
+},
+"Penarth": {
+"name": "ペナース"
+},
+"Glascoed Halt": {
+"name": "Glascoed Halt"
+},
+"Little Mill Junction": {
+"name": "リトル・ミル・ジャンクション"
+},
+"Llandenny": {
+"name": "Llandenny"
+},
+"Raglan Road Crossing Halt": {
+"name": "Raglan Road Crossing Halt"
+},
+"Raglan Footpath": {
+"name": "Raglan Footpath"
+},
+"Raglan": {
+"name": "Raglan"
+},
+"Elms Bridge Halt": {
+"name": "Elms Bridge Halt"
+},
+"Dingestow": {
+"name": "Dingestow"
+},
+"Blaenau Ffestiniog": {
+"name": "ブライナイ・フェスティニオグ"
+},
+"Roman Bridge": {
+"name": "Roman Bridge"
+},
+"Dolwyddelan": {
+"name": "Dolwyddelan"
+},
+"Pont-y-Pant": {
+"name": "Pont-y-Pant"
+},
+"Betws-y-Coed": {
+"name": "Betws-y-Coed"
+},
+"Llanrwst": {
+"name": "Llanrwst"
+},
+"Deganwy": {
+"name": "Deganwy"
+},
+"Dolgarrog": {
+"name": "Dolgarrog"
+},
+"Glan Conwy": {
+"name": "Glan Conwy"
+},
+"Gogledd Llanrwst / North Llanrwst": {
+"name": "Gogledd Llanrwst / North Llanrwst"
+},
+"Llandudno": {
+"name": "ランディドノ"
+},
+"Tal-y-Cafn": {
+"name": "Tal-y-Cafn"
+},
+"Corris": {
+"name": "コリス"
+},
+"Maespoeth": {
+"name": "Maespoeth"
+},
+"Crew Green": {
+"name": "Crew Green"
+},
+"Llandrinio Road": {
+"name": "Llandrinio Road"
+},
+"Criggion": {
+"name": "Criggion"
+},
+"Cwmffrwd": {
+"name": "Cwmffrwd"
+},
+"Abersychan and Talywain": {
+"name": "Abersychan and Talywain"
+},
+"Cwmmawr": {
+"name": "Cwmmawr"
+},
+"Pontyberem": {
+"name": "Pontyberem"
+},
+"Ponthenry": {
+"name": "Ponthenry"
+},
+"Pontyates": {
+"name": "Pontyates"
+},
+"Glyn Abbey": {
+"name": "Glyn Abbey"
+},
+"Trimsaran Road": {
+"name": "Trimsaran Road"
+},
+"Ruthin": {
+"name": "Ruthin"
+},
+"Rhwel": {
+"name": "Rhwel"
+},
+"Llanrhaiadr": {
+"name": "Llanrhaiadr"
+},
+"Denbigh": {
+"name": "デンビー"
+},
+"Cemmes Road": {
+"name": "Cemmes Road"
+},
+"Cemmaes": {
+"name": "Cemmaes"
+},
+"Aberangell": {
+"name": "Aberangell"
+},
+"Ebbw Vale Low Level": {
+"name": "Ebbw Vale Low Level"
+},
+"Bassaleg Junction": {
+"name": "Bassaleg Junction"
+},
+"Pye Corner": {
+"name": "Pye Corner"
+},
+"Rogerstone": {
+"name": "Rogerstone"
+},
+"Tynycwm": {
+"name": "Tynycwm"
+},
+"Risca and Pontymister": {
+"name": "Risca and Pontymister"
+},
+"Crosskeys": {
+"name": "Crosskeys"
+},
+"Newbridge": {
+"name": "ニューブリッジ"
+},
+"Celynen North": {
+"name": "Celynen North"
+},
+"Crumlin Low Level": {
+"name": "Crumlin Low Level"
+},
+"Llanhilleth": {
+"name": "Llanhilleth"
+},
+"Cwm": {
+"name": "Cwm"
+},
+"Ebbw Vale Parkway": {
+"name": "エブー・ヴェール・パークウェイ"
+},
+"Ebbw Vale Town": {
+"name": "エブー・ヴェール・タウン"
+},
+"Coed Ely": {
+"name": "Coed Ely"
+},
+"Tonyrefail": {
+"name": "Tonyrefail"
+},
+"Beach Halt": {
+"name": "ビーチ停留所"
+},
+"Golf Halt": {
+"name": "Golf Halt"
+},
+"Loop Halt": {
+"name": "Loop Halt"
+},
+"Estuary Halt": {
+"name": "Estuary Halt"
+},
+"Barmouth Ferry": {
+"name": "バーマス・フェリー"
+},
+"Tanygrisiau": {
+"name": "Tanygrisiau"
+},
+"Dduallt": {
+"name": "Dduallt"
+},
+"Campbell's Platform": {
+"name": "Campbell's Platform"
+},
+"Coed-y-Bleiddiau": {
+"name": "Coed-y-Bleiddiau"
+},
+"Tan y Bwlch": {
+"name": "Tan y Bwlch"
+},
+"Plas Halt": {
+"name": "Plas Halt"
+},
+"Penrhyn": {
+"name": "ペンリン"
+},
+"Boston Lodge Halt": {
+"name": "ボストン・ロッジ停留所"
+},
+"Porthmadog Harbour": {
+"name": "ポースマドッグ・ハーバー"
+},
+"Fishguard Harbour": {
+"name": "フィッシュガード・ハーバー"
+},
+"Fishguard and Goodwick": {
+"name": "Fishguard and Goodwick"
+},
+"Jordanston Halt": {
+"name": "Jordanston Halt"
+},
+"Mathry Road": {
+"name": "Mathry Road"
+},
+"Welsh Hook": {
+"name": "Welsh Hook"
+},
+"Wolf's Castle": {
+"name": "Wolf's Castle"
+},
+"Foryd Pier": {
+"name": "Foryd Pier"
+},
+"Pantyffynnon": {
+"name": "Pantyffynnon"
+},
+"Ammanford": {
+"name": "Ammanford"
+},
+"Ammanford Colliery": {
+"name": "Ammanford Colliery"
+},
+"Glanamman": {
+"name": "Glanamman"
+},
+"Blaengarw": {
+"name": "Blaengarw"
+},
+"Pontyrhyl": {
+"name": "Pontyrhyl"
+},
+"Buttington": {
+"name": "Buttington"
+},
+"Halfway Station (Upper Section)": {
+"name": "ハーフウェイ・ステーション"
+},
+"Summit Station": {
+"name": "Summit"
+},
+"Doldowlod": {
+"name": "Doldowlod"
+},
+"Garnant": {
+"name": "Garnant"
+},
+"Gors-y-Garnant": {
+"name": "Gors-y-Garnant"
+},
+"Red Lion Crossing": {
+"name": "Red Lion Crossing"
+},
+"Cwmcarn": {
+"name": "Cwmcarn"
+},
+"Chapel Bridge": {
+"name": "チャペル・ブリッジ"
+},
+"Govilon": {
+"name": "Govilon"
+},
+"Gilwern Station (Abandoned)": {
+"name": "Gilwern Station"
+},
+"Clydach": {
+"name": "Clydach"
+},
+"Builth Road": {
+"name": "Builth Road"
+},
+"Bynea": {
+"name": "Bynea"
+},
+"Cilmeri": {
+"name": "Cilmeri"
+},
+"Cynghordy": {
+"name": "Cynghordy"
+},
+"Derwydd Road": {
+"name": "Derwydd Road"
+},
+"Ffairfach": {
+"name": "Ffairfach"
+},
+"Garth": {
+"name": "Garth"
+},
+"Llandeilo": {
+"name": "Llandeilo"
+},
+"Llandovery": {
+"name": "Llandovery"
+},
+"Llandrindod": {
+"name": "ランドリンドッド"
+},
+"Llandybie": {
+"name": "Llandybie"
+},
+"Llangadog": {
+"name": "Llangadog"
+},
+"Llangammarch": {
+"name": "Llangammarch"
+},
+"Llangennech": {
+"name": "Llangennech"
+},
+"Llanwrda": {
+"name": "Llanwrda"
+},
+"Llanwrtyd": {
+"name": "Llanwrtyd"
+},
+"Pontarddulais": {
+"name": "Pontarddulais"
+},
+"Sugar Loaf": {
+"name": "Sugar Loaf"
+},
+"Pen-y-bont": {
+"name": "Pen-y-bont"
+},
+"Dolau": {
+"name": "Dolau"
+},
+"Llanbister Road": {
+"name": "Llanbister Road"
+},
+"Llangynllo": {
+"name": "Llangynllo"
+},
+"Knucklas": {
+"name": "Knucklas"
+},
+"Llanfihangel Tal y Llyn": {
+"name": "Llanfihangel Tal y Llyn"
+},
+"Trefeinon": {
+"name": "Trefeinon"
+},
+"Talgarth": {
+"name": "Talgarth"
+},
+"Glasbury": {
+"name": "Glasbury"
+},
+"Three Cocks Junction": {
+"name": "Three Cocks Junction"
+},
+"Holywell Town": {
+"name": "ホリウェル・タウン"
+},
+"St Winefride's Halt": {
+"name": "St Winefride's Halt"
+},
+"Dowlais Central": {
+"name": "Dowlais Central"
+},
+"Llandarcy": {
+"name": "Llandarcy"
+},
+"Kerry": {
+"name": "Kerry"
+},
+"Goitre": {
+"name": "Goitre"
+},
+"Ffronfraith": {
+"name": "Ffronfraith"
+},
+"Abermule": {
+"name": "Abermule"
+},
+"Foryd": {
+"name": "Foryd"
+},
+"Aberayron": {
+"name": "アベライロン"
+},
+"Llanerch-Ayron": {
+"name": "Llanerch-Ayron"
+},
+"Crossways": {
+"name": "Crossways"
+},
+"Ciliau-Aeron": {
+"name": "Ciliau-Aeron"
+},
+"Felin-fach": {
+"name": "Felin-fach"
+},
+"Talsarn": {
+"name": "Talsarn"
+},
+"Blaenplwyf": {
+"name": "Blaenplwyf"
+},
+"Silian": {
+"name": "Silian"
+},
+"New Radnor": {
+"name": "New Radnor"
+},
+"Llanberis (LLR)": {
+"name": "スランベリス"
+},
+"Gilfach Ddu": {
+"name": "Gilfach Ddu"
+},
+"Cei Llydan": {
+"name": "Cei Llydan"
+},
+"Penllyn": {
+"name": "Penllyn"
+},
+"Abergwili": {
+"name": "Abergwili"
+},
+"Nantgaredig": {
+"name": "Nantgaredig"
+},
+"Llanarthney": {
+"name": "Llanarthney"
+},
+"Dryslwyn": {
+"name": "Dryslwyn"
+},
+"Golden Grove": {
+"name": "ゴールデン・グローヴ"
+},
+"Landilo Bridge": {
+"name": "Landilo Bridge"
+},
+"Carreghofa": {
+"name": "Carreghofa"
+},
+"Llansantffraid": {
+"name": "Llansantffraid"
+},
+"Bryngwyn Halt": {
+"name": "Bryngwyn Halt"
+},
+"Llanfyllin": {
+"name": "Llanfyllin"
+},
+"Corwen": {
+"name": "Corwen"
+},
+"Carrog": {
+"name": "Carrog"
+},
+"Glyndyfrdwy": {
+"name": "Glyndyfrdwy"
+},
+"Deeside Halt": {
+"name": "ディーサイド停留所"
+},
+"Berwyn": {
+"name": "Berwyn"
+},
+"Llangollen": {
+"name": "ランゴスレン"
+},
+"Llandinam": {
+"name": "Llandinam"
+},
+"Moat Lane": {
+"name": "モート・レーン"
+},
+"Moat Lane Junction": {
+"name": "モート・レーン・ジャンクション"
+},
+"Dolwen": {
+"name": "Dolwen"
+},
+"Cross Inn": {
+"name": "Cross Inn"
+},
+"Beddau": {
+"name": "Beddau"
+},
+"Llantwit Fardre": {
+"name": "Llantwit Fardre"
+},
+"Church Village": {
+"name": "チャーチ・ヴィレッジ"
+},
+"Bassaleg": {
+"name": "Bassaleg"
+},
+"Rhiwderin": {
+"name": "Rhiwderin"
+},
+"Church Road": {
+"name": "チャーチ・ロード"
+},
+"Maerdy": {
+"name": "Maerdy"
+},
+"Abernant": {
+"name": "Abernant"
+},
+"Llwydcoed": {
+"name": "Llwydcoed"
+},
+"Dowlais Junction": {
+"name": "Dowlais Junction"
+},
+"Merthyr Tydfil Plymouth Street": {
+"name": "マーサー・ティドフィル・プリマス・ストリート"
+},
+"Penrhiwceiber": {
+"name": "Penrhiwceiber"
+},
+"Abercwmboi Halt": {
+"name": "Abercwmboi Halt"
+},
+"Aberdare": {
+"name": "アバデア"
+},
+"Aberdare Low Level": {
+"name": "Aberdare Low Level"
+},
+"Cwmbach": {
+"name": "Cwmbach"
+},
+"Fernhill": {
+"name": "Fernhill"
+},
+"Mountain Ash": {
+"name": "マウンテン・アッシュ"
+},
+"Beaufort": {
+"name": "Beaufort"
+},
+"Brynmawr": {
+"name": "Brynmawr"
+},
+"Dowlais High Street": {
+"name": "Dowlais High Street"
+},
+"Trevil": {
+"name": "Trevil"
+},
+"Abergavenny Brecon Road": {
+"name": "アバーガヴェニー・ブレコン・ロード"
+},
+"Gelli Felen Halt": {
+"name": "Gelli Felen Halt"
+},
+"Builth Wells": {
+"name": "Builth Wells"
+},
+"Llanfaredd Halt": {
+"name": "Llanfaredd Halt"
+},
+"Glan-yr-Afon Halt": {
+"name": "Glan-yr-Afon Halt"
+},
+"Llanidloes": {
+"name": "Llanidloes"
+},
+"Marteg Halt": {
+"name": "Marteg Halt"
+},
+"Pantydwr": {
+"name": "Pantydwr"
+},
+"St Harmons": {
+"name": "St Harmons"
+},
+"Tylwch": {
+"name": "Tylwch"
+},
+"Bodfari": {
+"name": "Bodfari"
+},
+"Caerwys": {
+"name": "Caerwys"
+},
+"Nannerch": {
+"name": "Nannerch"
+},
+"Tarddydwr Halt": {
+"name": "Tarddydwr Halt"
+},
+"Rhydymwyn": {
+"name": "Rhydymwyn"
+},
+"Coed Talon": {
+"name": "Coed Talon"
+},
+"Llanfynydd": {
+"name": "Llanfynydd"
+},
+"FFrith": {
+"name": "FFrith"
+},
+"Monmouth Troy": {
+"name": "Monmouth Troy"
+},
+"Blaenavon Low Level": {
+"name": "Blaenavon Low Level"
+},
+"Cwmavon (Mon) Halt": {
+"name": "Cwmavon (Mon) Halt"
+},
+"Abersychan Low Level": {
+"name": "Abersychan Low Level"
+},
+"Snatchwood": {
+"name": "Snatchwood"
+},
+"Pontnewynydd": {
+"name": "Pontnewynydd"
+},
+"Wainfelin": {
+"name": "Wainfelin"
+},
+"Pontypool Crane Street": {
+"name": "Pontypool Crane Street"
+},
+"Blaendare Road Halt": {
+"name": "Blaendare Road Halt"
+},
+"Panteg and Griffithstown": {
+"name": "Panteg and Griffithstown"
+},
+"Sebastopol": {
+"name": "Sebastopol"
+},
+"Pontrhydrun": {
+"name": "Pontrhydrun"
+},
+"Upper Pontnewydd": {
+"name": "Upper Pontnewydd"
+},
+"Nantlle": {
+"name": "Nantlle"
+},
+"Seven Sisters": {
+"name": "Seven Sisters"
+},
+"Onllwyn": {
+"name": "Onllwyn"
+},
+"Coelbren Junction": {
+"name": "Coelbren Junction"
+},
+"Craig-y-Nos": {
+"name": "Craig-y-Nos"
+},
+"Cray": {
+"name": "Cray"
+},
+"Devynock & Sennybridge": {
+"name": "Devynock & Sennybridge"
+},
+"Aberbran": {
+"name": "Aberbran"
+},
+"Abercamlais": {
+"name": "Abercamlais"
+},
+"Cradoc": {
+"name": "Cradoc"
+},
+"Risca": {
+"name": "Risca"
+},
+"Letterston": {
+"name": "Letterston"
+},
+"Oakwood Park Station": {
+"name": "Oakwood Park"
+},
+"Main Entrance Station": {
+"name": "Main Entrance"
+},
+"Nantymoel": {
+"name": "Nantymoel"
+},
+"Wyndham": {
+"name": "Wyndham"
+},
+"Ogmore Vale": {
+"name": "オグモア・ヴェール"
+},
+"Gresford (WDSME)": {
+"name": "Gresford"
+},
+"Tenby": {
+"name": "テンビー"
+},
+"Penally": {
+"name": "Penally"
+},
+"Lydstep Halt": {
+"name": "Lydstep Halt"
+},
+"Manorbier": {
+"name": "Manorbier"
+},
+"Beaver's Hill Halt": {
+"name": "Beaver's Hill Halt"
+},
+"Lamphey": {
+"name": "Lamphey"
+},
+"Pembroke": {
+"name": "ペンブローク"
+},
+"Pembroke Dock": {
+"name": "ペンブローク・ドック"
+},
+"Saundersfoot": {
+"name": "Saundersfoot"
+},
+"Kilgetty": {
+"name": "Kilgetty"
+},
+"Narberth": {
+"name": "Narberth"
+},
+"Swanbridge": {
+"name": "Swanbridge"
+},
+"Llanmorlais": {
+"name": "Llanmorlais"
+},
+"Fennant Road": {
+"name": "Fennant Road"
+},
+"Ponkey Crossing": {
+"name": "Ponkey Crossing"
+},
+"Trevor": {
+"name": "Trevor"
+},
+"Acrefair": {
+"name": "Acrefair"
+},
+"Wynn Hall": {
+"name": "Wynn Hall"
+},
+"Brook Street": {
+"name": "ブルック・ストリート"
+},
+"Pontsarn": {
+"name": "Pontsarn"
+},
+"Big Pit halt": {
+"name": "Big Pit halt"
+},
+"Furnace Sidings": {
+"name": "Furnace Sidings"
+},
+"Whistle Inn halt": {
+"name": "Whistle Inn halt"
+},
+"Blaenavon High Level": {
+"name": "Blaenavon High Level"
+},
+"Kenfig Hill": {
+"name": "Kenfig Hill"
+},
+"Nottage": {
+"name": "Nottage"
+},
+"Porthcawl": {
+"name": "ポースカウル"
+},
+"Dyserth": {
+"name": "Dyserth"
+},
+"Alt-y-Graig": {
+"name": "Alt-y-Graig"
+},
+"Meliden": {
+"name": "Meliden"
+},
+"St. Melyd Golf Links": {
+"name": "St. Melyd Golf Links"
+},
+"Woodland Park": {
+"name": "Woodland Park"
+},
+"Prestatyn Chapel Street": {
+"name": "Prestatyn Chapel Street"
+},
+"Quakers Yard High Level": {
+"name": "Quakers Yard High Level"
+},
+"Abercanaid": {
+"name": "Abercanaid"
+},
+"Llanbedrgoch": {
+"name": "Llanbedrgoch"
+},
+"Red Wharf Bay and Benllech": {
+"name": "Red Wharf Bay and Benllech"
+},
+"Henllan": {
+"name": "Henllan"
+},
+"Henllan High Level": {
+"name": "Henllan High Level"
+},
+"Forest Halt": {
+"name": "フォレスト停留所"
+},
+"Pontprenshitw": {
+"name": "Pontprenshitw"
+},
+"Llandyfriog": {
+"name": "Llandyfriog"
+},
+"Pontgoch": {
+"name": "Pontgoch"
+},
+"Abergwili Junction": {
+"name": "Abergwili Junction"
+},
+"Bronwydd Arms": {
+"name": "Bronwydd Arms"
+},
+"Llwyfan Cerrig": {
+"name": "Llwyfan Cerrig"
+},
+"Trehafod": {
+"name": "Trehafod"
+},
+"Porth": {
+"name": "Porth"
+},
+"Dinas Rhondda": {
+"name": "Dinas Rhondda"
+},
+"Llwynypia": {
+"name": "Llwynypia"
+},
+"Ton Pentre": {
+"name": "Ton Pentre"
+},
+"Tonypandy": {
+"name": "Tonypandy"
+},
+"Treherbert": {
+"name": "Treherbert"
+},
+"Treorchy": {
+"name": "Treorchy"
+},
+"Ynyswen": {
+"name": "Ynyswen"
+},
+"Ystrad Rhondda": {
+"name": "Ystrad Rhondda"
+},
+"Cape": {
+"name": "Cape"
+},
+"Blaengwynfi": {
+"name": "Blaengwynfi"
+},
+"Blaenrhondda": {
+"name": "Blaenrhondda"
+},
+"Legacy": {
+"name": "Legacy"
+},
+"Rhostyllen": {
+"name": "Rhostyllen"
+},
+"Central Station": {
+"name": "セントラル"
+},
+"Tir-Phil": {
+"name": "Tir-Phil"
+},
+"Heath High Level": {
+"name": "Heath High Level"
+},
+"Llanishen": {
+"name": "Llanishen"
+},
+"Lisvane and Thornhill": {
+"name": "Lisvane and Thornhill"
+},
+"Cefn Onn": {
+"name": "Cefn Onn"
+},
+"Caerphilly": {
+"name": "ケアフィリー"
+},
+"Aber": {
+"name": "Aber"
+},
+"Energlyn & Churchill Park": {
+"name": "Energlyn & Churchill Park"
+},
+"Llanbradach": {
+"name": "Llanbradach"
+},
+"Ystrad Mynach": {
+"name": "Ystrad Mynach"
+},
+"Hengoed": {
+"name": "Hengoed"
+},
+"Pengam": {
+"name": "Pengam"
+},
+"Gilfach Fargoed": {
+"name": "Gilfach Fargoed"
+},
+"Bargoed": {
+"name": "Bargoed"
+},
+"Brithdir": {
+"name": "Brithdir"
+},
+"Pontlottyn": {
+"name": "Pontlottyn"
+},
+"Rhymney": {
+"name": "リムニー"
+},
+"Monmouth May Hill": {
+"name": "Monmouth May Hill"
+},
+"Drws-y-Nant": {
+"name": "Drws-y-Nant"
+},
+"Garneddwen": {
+"name": "Garneddwen"
+},
+"Llys": {
+"name": "Llys"
+},
+"Sun Bank Halt": {
+"name": "Sun Bank Halt"
+},
+"Wnion": {
+"name": "Wnion"
+},
+"Bont Newydd": {
+"name": "Bont Newydd"
+},
+"Dolserau": {
+"name": "Dolserau"
+},
+"Dolgellau": {
+"name": "Dolgellau"
+},
+"Penmaenpool": {
+"name": "Penmaenpool"
+},
+"Arthog": {
+"name": "Arthog"
+},
+"Penyrheol": {
+"name": "Penyrheol"
+},
+"Abertridwr": {
+"name": "Abertridwr"
+},
+"Tredegar": {
+"name": "トレデガー"
+},
+"Bedwellty Pits Halt": {
+"name": "Bedwellty Pits Halt"
+},
+"Holly Bush": {
+"name": "Holly Bush"
+},
+"Markham Village Halt": {
+"name": "Markham Village Halt"
+},
+"Nine Mile Point": {
+"name": "Nine Mile Point"
+},
+"Port Lawrence Halt": {
+"name": "ポート・ローレンス停留所"
+},
+"Wyllie Holt": {
+"name": "Wyllie Holt"
+},
+"Llanberis (SMR)": {
+"name": "スランベリス"
+},
+"Hebron": {
+"name": "Hebron"
+},
+"Halfway": {
+"name": "ハーフウェイ"
+},
+"Rocky Valley Halt": {
+"name": "Rocky Valley Halt"
+},
+"Clogwyn": {
+"name": "Clogwyn"
+},
+"Y Copa": {
+"name": "Y Copa"
+},
+"Neyland": {
+"name": "Neyland"
+},
+"Roath": {
+"name": "Roath"
+},
+"Pont Lliw": {
+"name": "Pont Lliw"
+},
+"Llangyfelach": {
+"name": "Llangyfelach"
+},
+"Dunvant": {
+"name": "Dunvant"
+},
+"Killay": {
+"name": "Killay"
+},
+"Dowlais Cae Harris": {
+"name": "Dowlais Cae Harris"
+},
+"Cwm Bargoed": {
+"name": "Cwm Bargoed"
+},
+"Bedlinog": {
+"name": "Bedlinog"
+},
+"Taff Merthyr Colliery Halt": {
+"name": "Taff Merthyr Colliery Halt"
+},
+"Trelewis": {
+"name": "Trelewis"
+},
+"Trelewis Halt": {
+"name": "Trelewis Halt"
+},
+"Nelson & Llancaiach": {
+"name": "Nelson & Llancaiach"
+},
+"Crumlin High Level": {
+"name": "Crumlin High Level"
+},
+"Hafodyrynys Platform": {
+"name": "Hafodyrynys Platform"
+},
+"Pentwynmawr Platform": {
+"name": "Pentwynmawr Platform"
+},
+"Pontllanfraith Low Level": {
+"name": "Pontllanfraith Low Level"
+},
+"Treowen Halt": {
+"name": "Treowen Halt"
+},
+"Pontypool Clarence Street": {
+"name": "Pontypool Clarence Street"
+},
+"Pendre": {
+"name": "Pendre"
+},
+"Hendy": {
+"name": "Hendy"
+},
+"Fach Goch": {
+"name": "Fach Goch"
+},
+"Cynfal": {
+"name": "Cynfal"
+},
+"Rhydyronen": {
+"name": "Rhydyronen"
+},
+"Tynllwyn Hen": {
+"name": "Tynllwyn Hen"
+},
+"Brynglas": {
+"name": "Brynglas"
+},
+"Dolgoch": {
+"name": "Dolgoch"
+},
+"Quarry Siding Halt": {
+"name": "Quarry Siding Halt"
+},
+"Abergynolwyn": {
+"name": "Abergynolwyn"
+},
+"Nant Gwernol": {
+"name": "Nant Gwernol"
+},
+"Pentwyn": {
+"name": "Pentwyn"
+},
+"Pentrepiod": {
+"name": "Pentrepiod"
+},
+"Cwmffrwdoer": {
+"name": "Cwmffrwdoer"
+},
+"Llangynog": {
+"name": "Llangynog"
+},
+"Llanrhaiadr Mochnant": {
+"name": "Llanrhaiadr Mochnant"
+},
+"Pedairffordd": {
+"name": "Pedairffordd"
+},
+"Pentrefelin": {
+"name": "Pentrefelin"
+},
+"Penybontfawr": {
+"name": "Penybontfawr"
+},
+"Newcastle Emlyn": {
+"name": "Newcastle Emlyn"
+},
+"Aberaman": {
+"name": "Aberaman"
+},
+"Trefnant": {
+"name": "Trefnant"
+},
+"Rhuddlan": {
+"name": "Rhuddlan"
+},
+"Southerndown Road": {
+"name": "Southerndown Road"
+},
+"Llantwit Major": {
+"name": "Llantwit Major"
+},
+"Rhoose Cardiff International Airport": {
+"name": "Rhoose Cardiff International Airport"
+},
+"Barry Docks": {
+"name": "バリー・ドックス"
+},
+"Dinas Powys": {
+"name": "Dinas Powys"
+},
+"Eastbrook": {
+"name": "Eastbrook"
+},
+"Cogan": {
+"name": "Cogan"
+},
+"Grangetown": {
+"name": "Grangetown"
+},
+"Maesycwmmer": {
+"name": "Maesycwmmer"
+},
+"Glyn Neath": {
+"name": "Glyn Neath"
+},
+"Pontwalby": {
+"name": "Pontwalby"
+},
+"Rhigos": {
+"name": "Rhigos"
+},
+"Jersey Marine": {
+"name": "Jersey Marine"
+},
+"Neath Abbey": {
+"name": "ニース・アビー"
+},
+"Neath Riverside": {
+"name": "ニース・リバーサイド"
+},
+"Clyne": {
+"name": "Clyne"
+},
+"Resolven": {
+"name": "Resolven"
+},
+"Devil's Bridge / Pontarfynach": {
+"name": "Devil's Bridge / Pontarfynach"
+},
+"Rhiwfron": {
+"name": "Rhiwfron"
+},
+"Rheidol Falls": {
+"name": "Rheidol Falls"
+},
+"Aberffrwd": {
+"name": "Aberffrwd"
+},
+"Nantyronen": {
+"name": "Nantyronen"
+},
+"Capel Bangor": {
+"name": "Capel Bangor"
+},
+"Glanyrafon": {
+"name": "Glanyrafon"
+},
+"Red House": {
+"name": "レッド・ハウス"
+},
+"Trefeglwys": {
+"name": "Trefeglwys"
+},
+"Cerist": {
+"name": "Cerist"
+},
+"Garth and Van Road": {
+"name": "Garth and Van Road"
+},
+"Gelert's Farm": {
+"name": "Gelert's Farm"
+},
+"Pen-y-Mount": {
+"name": "Pen-y-Mount"
+},
+"Bontnewydd": {
+"name": "Bontnewydd"
+},
+"Caernarfon": {
+"name": "カーナーヴォン"
+},
+"Carnarvon (Pant)": {
+"name": "Carnarvon"
+},
+"Dinas": {
+"name": "Dinas"
+},
+"Plas-y-nant": {
+"name": "Plas-y-nant"
+},
+"Snowdon Ranger": {
+"name": "Snowdon Ranger"
+},
+"Tryfan Junction": {
+"name": "Tryfan Junction"
+},
+"Waunfawr": {
+"name": "Waunfawr"
+},
+"Rhyd Ddu": {
+"name": "Rhyd Ddu"
+},
+"Meillionen": {
+"name": "Meillionen"
+},
+"Beddgelert": {
+"name": "Beddgelert"
+},
+"Nantmor Halt": {
+"name": "Nantmor Halt"
+},
+"Pont Croesor Halt": {
+"name": "Pont Croesor Halt"
+},
+"Welshpool Raven Square": {
+"name": "Welshpool Raven Square"
+},
+"Castle Caereinion": {
+"name": "カースル・カイレイニオン"
+},
+"Sylfaen": {
+"name": "Sylfaen"
+},
+"Cyfronydd": {
+"name": "Cyfronydd"
+},
+"Heniarth": {
+"name": "Heniarth"
+},
+"Llanfair Caereinion": {
+"name": "ランヴァイル・カイレイニオン"
+},
+"Aberbeeg": {
+"name": "Aberbeeg"
+},
+"Six Bells": {
+"name": "Six Bells"
+},
+"Abertillery": {
+"name": "Abertillery"
+},
+"Bournville (Mon) Halt": {
+"name": "Bournville (Mon) Halt"
+},
+"Blaina": {
+"name": "Blaina"
+},
+"Nantyglo": {
+"name": "Nantyglo"
+},
+"Fenn's Bank": {
+"name": "Fenn's Bank"
+},
+"Bettisfield": {
+"name": "Bettisfield"
+},
+"Kilgerran Halt": {
+"name": "Kilgerran Halt"
+},
+"Hope (Flintshire)": {
+"name": "ホープ"
+},
+"Caergwrle": {
+"name": "Caergwrle"
+},
+"Cefn-y-Bedd": {
+"name": "Cefn-y-Bedd"
+},
+"Old Wrexham Central": {
+"name": "オールド・レクサム・セントラル"
+},
+"Overton-on-Dee": {
+"name": "Overton-on-Dee"
+},
+"Cloy Halt": {
+"name": "Cloy Halt"
+},
+"Bangor-on-Dee": {
+"name": "バンガー・オン・ディー"
+},
+"Marchwiel": {
+"name": "Marchwiel"
+},
+"Brymbo": {
+"name": "Brymbo"
+},
+"Wyesham": {
+"name": "Wyesham"
+},
+"Tintern": {
+"name": "Tintern"
+},
+"Brockweir": {
+"name": "Brockweir"
+},
+"Llandogo": {
+"name": "Llandogo"
+},
+"St Briavels": {
+"name": "St Briavels"
+},
+"Whitebrook": {
+"name": "Whitebrook"
+},
+"Penallt": {
+"name": "Penallt"
+},
+"Ystradgynlais": {
+"name": "アストラドガンライス"
+},
+"Abercrave": {
+"name": "Abercrave"
+},
+"Pier": {
+"name": "ピア"
+},
+"Ashleigh Road": {
+"name": "Ashleigh Road"
+},
+"Blackpill": {
+"name": "Blackpill"
+},
+"Mumbles Road": {
+"name": "Mumbles Road"
+},
+"Rutland Street": {
+"name": "ラトランド・ストリート"
+},
+"St Helen's": {
+"name": "St Helen's"
+},
+"Swansea Bay": {
+"name": "スウォンジー・ベイ"
+},
+"Cefn Coed": {
+"name": "Cefn Coed"
+},
+"Darran and Deri": {
+"name": "Darran and Deri"
+},
+"Dowlais Top": {
+"name": "Dowlais Top"
+},
+"Gladstone Bridge": {
+"name": "Gladstone Bridge"
+},
+"Glan y Llyn": {
+"name": "Glan y Llyn"
+},
+"Groesfaen Colliery Platform": {
+"name": "Groesfaen Colliery Platform"
+},
+"Gwaun-Cae-Gurwen": {
+"name": "Gwaun-Cae-Gurwen"
+},
+"Hengoed High Level": {
+"name": "Hengoed High Level"
+},
+"Hirwaun": {
+"name": "Hirwaun"
+},
+"Llafar Halt": {
+"name": "Llafar Halt"
+},
+"Mill Street": {
+"name": "ミル・ストリート"
+},
+"Ogilvie Colliery": {
+"name": "Ogilvie Colliery"
+},
+"Ogilvie Village": {
+"name": "Ogilvie Village"
+},
+"Pantywaun": {
+"name": "Pantywaun"
+},
+"Strata Florida": {
+"name": "Strata Florida"
+},
+"Trecynon": {
+"name": "Trecynon"
+},
+"Usk": {
+"name": "アスク"
+},
+"Victoria": {
+"name": "ヴィクトリア"
+},
+"Waterfront": {
+"name": "Waterfront"
+},
+"Woodham Halt": {
+"name": "Woodham Halt"
+},
+"Danycoed": {
+"name": "Danycoed"
+}
+},
+"drop": []
+}

@@ -1,0 +1,8714 @@
+{
+"script": "en",
+"native": "英語の表記",
+"clipShrink": 0,
+"lines": {
+"Aberdeen to Inverness Line": {
+"name": "アバディーン〜インヴァネス線",
+"color": "#7a6a2a",
+"nickname": "Aberdeen to Inverness Line"
+},
+"Ayr Line, Bridge Street Junction to Paisley Gilmour Street": {
+"name": "エア線・ブリッジ・ストリート・ジャンクション〜ペイズリー Gilmour ストリート",
+"color": "#3a7a6a",
+"nickname": "Ayr Line, Bridge Street Junction to Paisley Gilmour Street"
+},
+"Ayrshire Coast Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Carmuirs East Jn to Larbert Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Carstairs South Jn to Haymarket East Jn": {
+"name": "カーステアズ・サウス・ジャンクション〜ヘイマーケット・イースト・ジャンクション",
+"color": "#3a5a6a",
+"nickname": "Carstairs South Jn to Haymarket East Jn"
+},
+"Carstairs Station Jn to Carstairs East Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Dundee to Aberdeen Line": {
+"name": "エディンバラ〜ダンディー〜アバディーン線",
+"color": "#2a5a8a",
+"text": "エディンバラから北へ向かう幹線です。1890年に開業した赤い鉄の大きなフォース橋（世界遺産）と、テイ橋を渡ります。最初のテイ橋は1879年12月28日の嵐で列車ごと落ち、いまの橋は1887年にできた2代目です。",
+"nickname": "Dundee to Aberdeen Line"
+},
+"East Coast (Northern) Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"East Coast Main Line": {
+"name": "東海岸本線（East Coast Main Line）",
+"color": "#1d3a7a",
+"text": "ロンドンのキングズ・クロス駅から、ピーターバラ、ヨーク、ニューカッスルを通ってエディンバラへ向かう幹線です。1938年7月、グランサムの南の下り坂で、蒸気機関車「マラード号」が時速約203kmを出し、蒸気機関車の世界記録になりました。"
+},
+"Edinburgh - Dundee Line": {
+"name": "エディンバラ〜ダンディー〜アバディーン線",
+"color": "#2a5a8a",
+"text": "エディンバラから北へ向かう幹線です。1890年に開業した赤い鉄の大きなフォース橋（世界遺産）と、テイ橋を渡ります。最初のテイ橋は1879年12月28日の嵐で列車ごと落ち、いまの橋は1887年にできた2代目です。",
+"nickname": "Edinburgh - Dundee Line"
+},
+"Edinburgh Waverley to Glasgow Queen Street (via Falkirk High)": {
+"name": "エディンバラ・ウェイヴァリー〜グラスゴー・クイーン・ストリート",
+"color": "#5a7a4a",
+"nickname": "Edinburgh Waverley to Glasgow Queen Street"
+},
+"Edinburgh and Glasgow Main Line": {
+"name": "エディンバラ・グラスゴー本線",
+"color": "#5a5a8a",
+"nickname": "Edinburgh and Glasgow Main Line"
+},
+"Edinburgh to Aberdeen Line": {
+"name": "エディンバラ〜ダンディー〜アバディーン線",
+"color": "#2a5a8a",
+"text": "エディンバラから北へ向かう幹線です。1890年に開業した赤い鉄の大きなフォース橋（世界遺産）と、テイ橋を渡ります。最初のテイ橋は1879年12月28日の嵐で列車ごと落ち、いまの橋は1887年にできた2代目です。",
+"nickname": "Edinburgh to Aberdeen Line"
+},
+"Edinburgh to Dunblane": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Edinburgh to Glasgow via Bathgate": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Edinburgh to Glasgow via Carstairs": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Edinburgh to Glasgow via Shotts": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Garnqueen North Junction to Cowlairs West Junction": {
+"name": "ガーンクイーン・ノース・ジャンクション〜カウレアズ・ウェスト・ジャンクション",
+"color": "#7a6a2a",
+"nickname": "Garnqueen North Junction to Cowlairs West Junction"
+},
+"Glasgow Central to Stranraer": {
+"name": "グラスゴー・セントラル〜ストランラー",
+"color": "#8a5a3a",
+"nickname": "Glasgow Central to Stranraer"
+},
+"Glasgow to Dunblane": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Glasgow to Perth": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Glasgow, Barrhead and Kilmarnock Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Greenhill Upper Jn to Dundee": {
+"name": "グリーンヒル・アッパー・ジャンクション〜ダンディー",
+"color": "#3a5a6a",
+"nickname": "Greenhill Upper Jn to Dundee"
+},
+"Gretna Jn to Glasgow Central (via Beattock)": {
+"name": "西海岸本線（West Coast Main Line）",
+"color": "#c0304a",
+"text": "ロンドンのユーストン駅から、バーミンガム、クルー、プレストン、カーライルを通ってグラスゴーへ向かう、イギリスで最もいそがしい幹線の一つです。1830年代のロンドン・バーミンガム鉄道やグランド・ジャンクション鉄道などがつながってできました。カーブで車体をかたむける列車が走ります。"
+},
+"Gretna Junction to Glasgow Central (via Kilmarnock)": {
+"name": "グレトナ・ジャンクション〜グラスゴー・セントラル",
+"color": "#3a7a6a",
+"nickname": "Gretna Junction to Glasgow Central"
+},
+"Highland Main Line": {
+"name": "ハイランド本線（パース〜インヴァネス）",
+"color": "#3a6a4a",
+"text": "パースから、ハイランドの山をこえてインヴァネスへ向かう線です。ドルモフター峠は標高452mで、イギリスの普通の鉄道で最も高い所です。",
+"nickname": "Highland Main Line"
+},
+"Hyndland East Jn to Dalmuir (via Yoker)": {
+"name": "Hyndland イースト・ジャンクション〜Dalmuir",
+"color": "#5a7a4a",
+"nickname": "Hyndland East Jn to Dalmuir"
+},
+"Law Junction to Uddingston Junction (via Holytown)": {
+"name": "ロー・ジャンクション〜アディングストン・ジャンクション",
+"color": "#5a7a4a",
+"nickname": "Law Junction to Uddingston Junction"
+},
+"Midcalder Jn to Holytown Jn": {
+"name": "ミッドコールダー・ジャンクション〜ホリータウン・ジャンクション",
+"color": "#7a4a7a",
+"nickname": "Midcalder Jn to Holytown Jn"
+},
+"Motherwell to Greenhill Lower Junction": {
+"name": "マザーウェル〜グリーンヒル・ロウアー・ジャンクション",
+"color": "#5a7a4a",
+"nickname": "Motherwell to Greenhill Lower Junction"
+},
+"NEM1: Drumgelloch => Bathgate": {
+"name": "ドラムゲロッホ〜バスゲート",
+"color": "#9a6a3a",
+"nickname": "NEM1: Drumgelloch => Bathgate"
+},
+"NEM2: Drumgelloch => High Street": {
+"name": "ドラムゲロッホ〜ハイ・ストリート",
+"color": "#8a4a5a",
+"nickname": "NEM2: Drumgelloch => High Street"
+},
+"NEM3: Kinghtswood South Junction => High Street": {
+"name": "Kinghtswood サウス・ジャンクション〜ハイ・ストリート",
+"color": "#5a5a8a",
+"nickname": "NEM3: Kinghtswood South Junction => High Street"
+},
+"NEM4: Knightswood South Junction to Knightswood North Junction": {
+"name": "ナイツウッド・サウス・ジャンクション〜ナイツウッド・ノース・ジャンクション",
+"color": "#4a7a8a",
+"nickname": "NEM4: Knightswood South Junction to Knightswood North Junction"
+},
+"NEM5: Dunglass Junction to Knightswood North Junction": {
+"name": "Dunglass ジャンクション〜ナイツウッド・ノース・ジャンクション",
+"color": "#3a7a6a",
+"nickname": "NEM5: Dunglass Junction to Knightswood North Junction"
+},
+"NEM6: Dumbarton East Junction to Dunglass Junction": {
+"name": "ダンバートン・イースト・ジャンクション〜Dunglass ジャンクション",
+"color": "#5a7a4a",
+"nickname": "NEM6: Dumbarton East Junction to Dunglass Junction"
+},
+"NEM7: Helensburgh Central => Dumbarton East Junction": {
+"name": "ヘレンズバラ・セントラル〜ダンバートン・イースト・ジャンクション",
+"color": "#4a7a8a",
+"nickname": "NEM7: Helensburgh Central => Dumbarton East Junction"
+},
+"Newbridge Junction to Bathgate": {
+"name": "ニューブリッジ・ジャンクション〜バスゲート",
+"color": "#7a6a2a",
+"nickname": "Newbridge Junction to Bathgate"
+},
+"North Clyde Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Polmont Jn to Greenhill Upper Jn (via Falkirk Grahamston)": {
+"name": "ポルモント・ジャンクション〜グリーンヒル・アッパー・ジャンクション",
+"color": "#5a7a4a",
+"nickname": "Polmont Jn to Greenhill Upper Jn"
+},
+"Scottish Central Main Line": {
+"name": "スコティッシュ・セントラル本線",
+"color": "#4a7a8a",
+"nickname": "Scottish Central Main Line"
+},
+"Sighthill West Jn to Cowlairs South Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Tay Coast Line": {
+"name": "テイ・コースト線",
+"color": "#4a6a8a",
+"nickname": "Tay Coast Line"
+},
+"West Coast Main Line": {
+"name": "西海岸本線（West Coast Main Line）",
+"color": "#c0304a",
+"text": "ロンドンのユーストン駅から、バーミンガム、クルー、プレストン、カーライルを通ってグラスゴーへ向かう、イギリスで最もいそがしい幹線の一つです。1830年代のロンドン・バーミンガム鉄道やグランド・ジャンクション鉄道などがつながってできました。カーブで車体をかたむける列車が走ります。"
+},
+"Abbeyhill Turnback": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Abbeyhill to Craigentinny Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Aberdeen Guild Street Freight Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Aberdeen Waterloo Branch": {
+"name": "アバディーン・ウォータールー支線",
+"color": "#5a7a4a",
+"nickname": "Aberdeen Waterloo Branch"
+},
+"Aberdeen and Inverness Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Aberfoyle Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Aberlady Junction to Gullane Branch": {
+"name": "Aberlady ジャンクション〜Gullane 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Aberlady Junction to Gullane Branch"
+},
+"Addiewell Branch": {
+"name": "Addiewell 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Addiewell Branch"
+},
+"Airdrie Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Airdrie Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Airdrie North Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Airdrie and Newhouse Line": {
+"name": "エアドリー・Newhouse 線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Airdrie and Newhouse Line"
+},
+"Alford Valley Railway": {
+"name": "アルフォード・バレー鉄道",
+"color": "#9a6a3a",
+"nickname": "Alford Valley Railway"
+},
+"Allanton Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Alloa Harbour Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Almond Chord": {
+"name": "アーモンドの短絡線",
+"color": "#9a6a3a",
+"nickname": "Almond Chord"
+},
+"Almond Valley Junction to Crieff": {
+"name": "アーモンド・バレー・ジャンクション〜クリーフ",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Almond Valley Junction to Crieff"
+},
+"Almond Valley Light Railway": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Alton Heights Branch": {
+"name": "オルトン・ハイツ支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Alton Heights Branch"
+},
+"Alton Heights Junction to Southfield Junction": {
+"name": "オルトン・ハイツ・ジャンクション〜Southfield ジャンクション",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Alton Heights Junction to Southfield Junction"
+},
+"Alyth Branch": {
+"name": "Alyth 支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Alyth Branch"
+},
+"Alyth Fork Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Annan Branch": {
+"name": "アナン支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Annan Branch"
+},
+"Annandale Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Annbank Line": {
+"name": "アンバンク線",
+"color": "#6a7a3a",
+"nickname": "Annbank Line"
+},
+"Annbank and Cronberry Line": {
+"name": "アンバンク・Cronberry 線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Annbank and Cronberry Line"
+},
+"Annbank to Killoch Colliery (Goods Line)": {
+"name": "アンバンク〜Killoch 炭鉱の線",
+"color": "#6a7a3a",
+"nickname": "Annbank to Killoch Colliery"
+},
+"Arbroath St Vigean's Junction to Guthrie": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Arbroath and Forfar Railway": {
+"name": "アーブロース・フォーファー鉄道",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Arbroath and Forfar Railway"
+},
+"Ardrossan Harbour Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ardrossan South Beach to Ardrossan Harbour": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Armadale Branch": {
+"name": "Armadale 支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Armadale Branch"
+},
+"Ashieburn Quarry Siding": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Auchenreoch Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Auchingray Coal Pit": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Auchinraith Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Auchterhouse Station": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Auchtertool Branch": {
+"name": "Auchtertool 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Auchtertool Branch"
+},
+"Auldhouseburn Colliery Siding": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Aviemore and Forres": {
+"name": "アヴィモア・フォレス",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Aviemore and Forres"
+},
+"Aviemore to Forres Line": {
+"name": "アヴィモア〜フォレス線",
+"color": "#5a5a8a",
+"nickname": "Aviemore to Forres Line"
+},
+"Ayr Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Ayr and Maybole Junction Railway": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"BP Chemical Sidings": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Bainsford Tramway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bairds Mineral Railway": {
+"name": "Bairds 鉱山鉄道",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bairds Mineral Railway"
+},
+"Balbeuchly Incline": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Balerno Branch": {
+"name": "Balerno 支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Balerno Branch"
+},
+"Balerno Goods Depot Lines": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Ballathie Siding": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Ballinluig to Aberfeldy Branch": {
+"name": "Ballinluig〜Aberfeldy 支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Ballinluig to Aberfeldy Branch"
+},
+"Balloch Branch": {
+"name": "Balloch 支線",
+"color": "#6a7a3a",
+"nickname": "Balloch Branch"
+},
+"Balmenach Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Banavie Pier Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Banff Branch": {
+"name": "バンフ支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Banff Branch"
+},
+"Bangour to Uphall Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bankfoot Light Railway": {
+"name": "Bankfoot 軽便鉄道",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bankfoot Light Railway"
+},
+"Barblues Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Barkip Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Barney Pit": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Barns Viaduct": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Barnton Branch": {
+"name": "Barnton 支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Barnton Branch"
+},
+"Barracks Mineral Yard": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Barrhead Spur": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Baton Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Bedlay Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Bedlay Colliery Branch": {
+"name": "Bedlay 炭鉱の支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bedlay Colliery Branch"
+},
+"Bedlay Loop": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Bellsdyke Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bellshill Branch": {
+"name": "Bellshill 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Bellshill Branch"
+},
+"Bellyford Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Benarty Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Benhar Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Beoch Tramway (new route)": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Beoch Tramway (old route)": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bilston Glen Colliery Line": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Birkhill Mine": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Birkrigg Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Black Isle Branch": {
+"name": "ブラック・アイル支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Black Isle Branch"
+},
+"Blackbraes Branch": {
+"name": "Blackbraes 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Blackbraes Branch"
+},
+"Blackhall Junction to West Craigs via Shotts Line": {
+"name": "Blackhall ジャンクション〜ウェスト Craigs 線（Shotts経由）",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+]
+},
+"Blackhill Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Blackstone Branch": {
+"name": "Blackstone 支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Blackstone Branch"
+},
+"Blackstone Mineral Works": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Blackwood & Stonehouse Branch": {
+"name": "Blackwood・Stonehouse 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Blackwood & Stonehouse Branch"
+},
+"Blairadam Branch": {
+"name": "Blairadam 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Blairadam Branch"
+},
+"Blane Valley Branch": {
+"name": "ブレーン・バレー支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Blane Valley Branch"
+},
+"Blantyre Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Blantyre Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Blindwells Opencast": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Blochairn Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bo'ness Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bo'ness and Kinneil Railway": {
+"name": "ボーネス・キニール鉄道",
+"color": "#5a5a8a",
+"nickname": "Bo'ness and Kinneil Railway"
+},
+"Boat of Garten to Craigellachie Line": {
+"name": "ボート・オブ・ガーテン〜クレイゲラヒ線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Boat of Garten to Craigellachie Line"
+},
+"Boatbuilding Works": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Boddam Branch": {
+"name": "ボダム支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Boddam Branch"
+},
+"Bogside Coal Pit No1": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Border Counties Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Border Counties Railway": {
+"name": "ボーダー・カウンティーズ鉄道",
+"color": "#5a5a8a",
+"nickname": "Border Counties Railway"
+},
+"Borders Railway": {
+"name": "ボーダーズ鉄道（エディンバラ〜ツイードバンク）",
+"color": "#2a6a9a",
+"text": "1969年に廃止されたウェイヴァリー線の北側の約48kmを造り直して、2015年9月に開業した線です。",
+"nickname": "Borders Railway"
+},
+"Bowhill Washery Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Bowhouse Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Brechin and Edzell District Railway": {
+"name": "ブリーヒン・Edzell ディストリクト鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Brechin and Edzell District Railway"
+},
+"Brechin to Bridge of Dun Line": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Brechin to Bridge of Dun line": {
+"name": "ブリーヒン〜ブリッジ・オブ Dun 線",
+"color": "#5a7a4a",
+"nickname": "Brechin to Bridge of Dun line"
+},
+"Bridge 15": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Bridge 27": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Bridgeton Central Junction to Bridgeton Central": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Bridgeton Cross Branch": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Broomieknowe Tunnel": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Brora Colliery Tramway": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Brownhill Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Brownieside Branch": {
+"name": "Brownieside 支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Brownieside Branch"
+},
+"Brownieside Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Broxburn Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Buchanan Street Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Busby Print Works Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Byrehill Jn to Dubbs Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Cairn Valley Light Railway": {
+"name": "ケアン・バレー軽便鉄道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cairn Valley Light Railway"
+},
+"Cairngorm Mountain Railway": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Cairnryan Line": {
+"name": "Cairnryan 線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cairnryan Line"
+},
+"Calderbank Colliery Branch": {
+"name": "Calderbank 炭鉱の支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Calderbank Colliery Branch"
+},
+"Calderbank Ironworks Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Calderhead Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Caledonian Railway": {
+"name": "カレドニアン鉄道",
+"color": "#6a7a3a",
+"nickname": "Caledonian Railway"
+},
+"Callander and Oban Railway": {
+"name": "カランダー・オーバン鉄道",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Callander and Oban Railway"
+},
+"Cambusnethan Branch": {
+"name": "Cambusnethan 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cambusnethan Branch"
+},
+"Camelon Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Campbeltown & Machrihanish Railway": {
+"name": "キャンベルタウン・マクリハニシュ鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Campbeltown & Machrihanish Railway"
+},
+"Campbeltown and Machrihanish Light Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Camperdown Jute & Hemp Works Branch Railway": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Camps Branch": {
+"name": "Camps 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Camps Branch"
+},
+"Camps Connecting Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Campsie Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Canal Feeder Tramway": {
+"name": "Canal Feeder 軌道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Canal Feeder Tramway"
+},
+"Candie & Redford Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Caprington Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Carberry Colliery Siding": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Cardonald and Deanside Branch": {
+"name": "Cardonald・Deanside 支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cardonald and Deanside Branch"
+},
+"Carmyle and Bridgeton Cross Line": {
+"name": "Carmyle・ブリッジトン・クロス線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Carmyle and Bridgeton Cross Line"
+},
+"Carmyllie Railway": {
+"name": "Carmyllie 鉄道",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Carmyllie Railway"
+},
+"Carnock Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Carrongrove Paper Mill": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Carstairs & Dolphinton Branch": {
+"name": "カーステアズ・ドルフィントン支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Carstairs & Dolphinton Branch"
+},
+"Carstairs Electric Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Maxwelltown Railway Path": {
+"name": "カースル・ダグラス・ダンフリーズ鉄道",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Castle Douglas and Dumfries Railway"
+},
+"Castlehill Branch": {
+"name": "Castlehill 支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Castlehill Branch"
+},
+"Cathcart East Jn to Cathcart North Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Catrine Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Challoch Junction to Dumfries Line": {
+"name": "Challoch ジャンクション〜ダンフリーズ線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Challoch Junction to Dumfries Line"
+},
+"Charlestown Branch": {
+"name": "Charlestown 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Charlestown Branch"
+},
+"Chord Line": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Clarkston Loop": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Clay Tramway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cleghorn Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cleland & Morningside Branch": {
+"name": "Cleland・モーニングサイド支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cleland & Morningside Branch"
+},
+"Clydeport Containerbase Terminal Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Clydesdale Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Coatbridge Jn to Langloan Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Cochran & Cos Siding": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Coltness Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Coltness Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Colton Pit": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Comrie Circuit": {
+"name": "そのほかの建設中・計画中の線（スコットランド）",
+"color": "#8a8a9a",
+"text": "建設中や計画中の短い線をまとめたものです。"
+},
+"Confectionery & Preserves Works": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Connell Ferry to Ballachulish Line": {
+"name": "Connell フェリー〜バラフーリッシュ線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Connell Ferry to Ballachulish Line"
+},
+"Cornsilloch Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Corstorphine Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cotcastle Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Coupar Angus to Blairgowrie Branch": {
+"name": "Coupar Angus〜Blairgowrie 支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Coupar Angus to Blairgowrie Branch"
+},
+"Course of Slate Tramway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cowdenbeath Junction to Bridge of Earn Line": {
+"name": "カウデンビース・ジャンクション〜ブリッジ・オブ・アーン線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cowdenbeath Junction to Bridge of Earn Line"
+},
+"Cowdenbeath Old Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cowdenhill Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Cowlairs East Jn to Cowlairs North Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Cowlairs West Jn to Knightwood North Jn": {
+"name": "カウレアズ・ウェスト・ジャンクション〜Knightwood ノース・ジャンクション",
+"color": "#5a7a4a",
+"nickname": "Cowlairs West Jn to Knightwood North Jn"
+},
+"Coylton Branch": {
+"name": "Coylton 支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Coylton Branch"
+},
+"Craigendoran Jn to Fort William": {
+"name": "ウェスト・ハイランド線",
+"color": "#4a6a3a",
+"text": "グラスゴーから、荒れ野のラノッホ・ムーアをこえてフォート・ウィリアム、マレイグ、オーバンへ向かう、景色のよい線です。1894年にフォート・ウィリアムまで、1901年にマレイグまで開業しました。コンクリートの大きな曲がったグレンフィナン高架橋は、ハリー・ポッターの映画で知られます。",
+"nickname": "Craigendoran Jn to Fort William"
+},
+"Craigentinny and Powderhall Branch": {
+"name": "Craigentinny・Powderhall 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Craigentinny and Powderhall Branch"
+},
+"Craiglockhart Loop": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Crianlarich Lower Branch": {
+"name": "クリアンラリック・ロウアー支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Crianlarich Lower Branch"
+},
+"Crianlarich to Oban": {
+"name": "ウェスト・ハイランド線",
+"color": "#4a6a3a",
+"text": "グラスゴーから、荒れ野のラノッホ・ムーアをこえてフォート・ウィリアム、マレイグ、オーバンへ向かう、景色のよい線です。1894年にフォート・ウィリアムまで、1901年にマレイグまで開業しました。コンクリートの大きな曲がったグレンフィナン高架橋は、ハリー・ポッターの映画で知られます。",
+"nickname": "Crianlarich to Oban"
+},
+"Crieff Branch": {
+"name": "クリーフ支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Crieff Branch"
+},
+"Crombie Navy Depot": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Crosshouse to Irvine Line": {
+"name": "Crosshouse〜アーヴィン線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Crosshouse to Irvine Line"
+},
+"Cults Lime Works Railway": {
+"name": "Cults ライム Works 鉄道",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Cults Lime Works Railway"
+},
+"Dalbeath Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Dalmellington Branch": {
+"name": "Dalmellington 支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dalmellington Branch"
+},
+"Dalmonach Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dalry Connecting Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dalry Roche Sidings": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Dalry and Kilmarnock Branch": {
+"name": "ダルライ・キルマーノック支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dalry and Kilmarnock Branch"
+},
+"Dalry and North Johnstone Line": {
+"name": "ダルライ・ノース Johnstone 線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dalry and North Johnstone Line"
+},
+"Darvel and Strathaven Branch": {
+"name": "ダーヴェル・ストレイヴン支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Darvel and Strathaven Branch"
+},
+"Dawstonburn Viaduct": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Dechmont Branch": {
+"name": "Dechmont 支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dechmont Branch"
+},
+"Deeside Line": {
+"name": "ディーサイド線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Deeside Line"
+},
+"Deeside Railway": {
+"name": "ディーサイド鉄道",
+"color": "#7a6a2a",
+"nickname": "Deeside Railway"
+},
+"Denny Branch": {
+"name": "Denny 支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Denny Branch"
+},
+"Denny South Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Devon Valley Railway": {
+"name": "デヴォン・バレー鉄道",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Devon Valley Railway"
+},
+"Devon Valley Section": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dingwall & Skye Railway": {
+"name": "ディングウォール・Skye 鉄道",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dingwall & Skye Railway"
+},
+"Dingwall Fodderty Junction to Strathpeffer Line": {
+"name": "ディングウォール Fodderty ジャンクション〜Strathpeffer 線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dingwall Fodderty Junction to Strathpeffer Line"
+},
+"Donibristle Colliery Siding": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Doon Valley Railway": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Dornoch Branch": {
+"name": "ドーノック支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dornoch Branch"
+},
+"Douglas Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Douglas and Muirkirk Branch": {
+"name": "ダグラス・ミュアカーク支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Douglas and Muirkirk Branch"
+},
+"Doura Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Drumpeller Works Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Dubton to Montrose Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Duchal Moor Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dufftown Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dufftown to Elgin via Craigellachie Line": {
+"name": "ダフタウン〜エルギン線（クレイゲラヒ経由）",
+"color": "#7a6a2a",
+"nickname": "Dufftown to Elgin via Craigellachie Line"
+},
+"Dumfries Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dumfries, Lochmaben and Lockerbie Railway": {
+"name": "ダンフリーズ・Lochmaben・ロッカビー鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dumfries, Lochmaben and Lockerbie Railway"
+},
+"Dunblane, Doune and Callander Railway": {
+"name": "ダンブレーン・Doune・カランダー鉄道",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dunblane, Doune and Callander Railway"
+},
+"Dundee & Forfar Branch": {
+"name": "ダンディー・フォーファー支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dundee & Forfar Branch"
+},
+"Dundee & Newtyle Railway": {
+"name": "ダンディー・Newtyle 鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dundee & Newtyle Railway"
+},
+"Dundee and Newtyle Railway": {
+"name": "ダンディー・Newtyle 鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dundee and Newtyle Railway"
+},
+"Dunduff Quarry": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Dunure Light Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Dyce to Peterhead Branch": {
+"name": "Dyce〜ピーターヘッド支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dyce to Peterhead Branch"
+},
+"Dykehead Branch": {
+"name": "Dykehead 支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Dykehead Branch"
+},
+"Earnock Quarry": {
+"name": "Earnock Quarry",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+]
+},
+"East Fife Central Railway": {
+"name": "イースト・ファイフ・セントラル鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "East Fife Central Railway"
+},
+"East Kilbride Branch": {
+"name": "イースト・キルブライド支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "East Kilbride Branch"
+},
+"East Kilbride to Busby Junction": {
+"name": "イースト・キルブライド〜バズビー・ジャンクション",
+"color": "#3a7a6a",
+"nickname": "East Kilbride to Busby Junction"
+},
+"East Roughrigg Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"East Station": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"East of Fife Line": {
+"name": "イースト・オブ・ファイフ線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "East of Fife Line"
+},
+"Edinburgh Branch": {
+"name": "エディンバラ支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Edinburgh Branch"
+},
+"Edinburgh South Suburban Railway": {
+"name": "エディンバラ・サウス近郊鉄道",
+"color": "#6a7a3a",
+"nickname": "Edinburgh South Suburban Railway"
+},
+"Edinburgh Trams": {
+"name": "エディンバラ・トラム",
+"color": "#8a1a3a",
+"text": "エディンバラ空港から街の中心を通って、ニューヘイヴンの港へ向かう路面電車です。2014年に開業し、2023年に港まで延びました。",
+"nickname": "Edinburgh Trams"
+},
+"Edinburgh Trams: Newhaven → Edinburgh Airport": {
+"name": "エディンバラ・トラム",
+"color": "#8a1a3a",
+"text": "エディンバラ空港から街の中心を通って、ニューヘイヴンの港へ向かう路面電車です。2014年に開業し、2023年に港まで延びました。",
+"nickname": "Edinburgh Trams"
+},
+"Edinburgh and Dalkeith Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Edinburgh to Carlisle Line": {
+"name": "ウェイヴァリー線（エディンバラ〜カーライル）",
+"color": "#8a4a2a",
+"text": "エディンバラから、ボーダーズ地方のガラシールズやホーイックを通ってカーライルへ向かった幹線です。1862年に全線が開業し、作家ウォルター・スコットの小説の名前で呼ばれました。1969年1月に廃止され、北側だけが2015年に復活しました。",
+"src": [
+[
+"Waverley Route - Wikipedia",
+"https://en.wikipedia.org/wiki/Waverley_Route"
+],
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Edinburgh to Carlisle Line"
+},
+"Edinburgh to Perth (Newburgh Branch)": {
+"name": "エディンバラ〜パース",
+"color": "#8a5a3a",
+"nickname": "Edinburgh to Perth"
+},
+"Edinburgh, Loanhead and Roslin Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Edinburgh, Loanhead, & Roslin Branch": {
+"name": "エディンバラ・ローンヘッド・アンド Roslin 支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Edinburgh, Loanhead, & Roslin Branch"
+},
+"Edmonstone Waggonway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Elderslie No 2 Junction to Kilmacolm Branch": {
+"name": "Elderslie No 2 ジャンクション〜Kilmacolm 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Elderslie No 2 Junction to Kilmacolm Branch"
+},
+"Elgin Lossie Junction to Lossiemouth Branch": {
+"name": "エルギン Lossie ジャンクション〜Lossiemouth 支線",
+"color": "#7a6a2a",
+"nickname": "Elgin Lossie Junction to Lossiemouth Branch"
+},
+"Elgin Tramway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Elgin and Wallsend Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Elgin to Cairnie Coast Line": {
+"name": "エルギン〜Cairnie コースト線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Elgin to Cairnie Coast Line"
+},
+"Elphinston Colliery Siding": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Engineering Works": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Esk Valley Junction to Polton Junction Branch": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Explosives Tramway": {
+"name": "観光用の小さな鉄道（スコットランド）",
+"color": "#8a7ab0",
+"text": "公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。"
+},
+"Eyemouth Branch": {
+"name": "Eyemouth 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Eyemouth Branch"
+},
+"Fairholm Colliery": {
+"name": "Fairholm 炭鉱の線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Fairholm Colliery"
+},
+"Fairlie Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Far North Line": {
+"name": "ファー・ノース線（インヴァネス〜サーソー・ウィック）",
+"color": "#3a5a7a",
+"text": "インヴァネスから、イギリスの最も北の駅のサーソーとウィックへ向かう線です。1874年に全線が開業しました。",
+"nickname": "Far North Line"
+},
+"Far North Line (Thurso Branch)": {
+"name": "ファー・ノース線（インヴァネス〜サーソー・ウィック）",
+"color": "#3a5a7a",
+"text": "インヴァネスから、イギリスの最も北の駅のサーソーとウィックへ向かう線です。1874年に全線が開業しました。",
+"nickname": "Far North Line (Thurso Branch)"
+},
+"Fife & Kinross Section": {
+"name": "ファイフ・キンロス・区間",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Fife & Kinross Section"
+},
+"Fife Circle": {
+"name": "ファイフ・サークル",
+"color": "#9a6a3a",
+"nickname": "Fife Circle"
+},
+"Fife Circle Line (Dunfermline Branch)": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Fife Heritage Railway": {
+"name": "観光用の小さな鉄道（スコットランド）",
+"color": "#8a7ab0",
+"text": "公園や海辺、博物館などの小さな鉄道や、がけのケーブルカーをまとめたものです。"
+},
+"Fisherrow Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Fochabers Branch": {
+"name": "Fochabers 支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Fochabers Branch"
+},
+"Fordell Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Forfar and Brechin Railway": {
+"name": "フォーファー・ブリーヒン鉄道",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Forfar and Brechin Railway"
+},
+"Former Back Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Former LNGR line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Fort William British Aluminium Co Sidings": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Forth and Clyde Branch": {
+"name": "フォース・クライド支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Forth and Clyde Branch"
+},
+"Fortissat Branch": {
+"name": "Fortissat 支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Fortissat Branch"
+},
+"Fortissat Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Friockheim to Glasterlaw Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Garlieston Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Garngaber Spur": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Garnkirk and Glasgow Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Garriongill Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Garroch Viaduct": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Gartness Branch": {
+"name": "Gartness 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Gartness Branch"
+},
+"Gartsherrie South Jn to Gartcosh Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Gartshore Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Gartverrie Fireclay Works": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Garvel Dock Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Gas Oil Exchange Sidings": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Gatehead and Hurlford Branch": {
+"name": "Gatehead・Hurlford 支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Gatehead and Hurlford Branch"
+},
+"General Terminus Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Giffen Branch": {
+"name": "Giffen 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Giffen Branch"
+},
+"Girvan Junction to Girvan Depot Line": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Girvan and Portpatrick Junction Railway": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Glasgow Barrhead and Kilmarnock Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Glasgow Central Railway": {
+"name": "グラスゴー・セントラル鉄道",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Glasgow Central Railway"
+},
+"Glasgow Lines": {
+"name": "グラスゴー線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Glasgow Lines"
+},
+"Glen Douglas Munitions Depot": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Glenburnie Junction to St Fort (North Fife) Branch": {
+"name": "Glenburnie ジャンクション〜セント・フォート支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Glenburnie Junction to St Fort (North Fife) Branch"
+},
+"Glencraig Colliery to Glencraig Junction": {
+"name": "Glencraig Colliery〜Glencraig ジャンクション",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Glencraig Colliery to Glencraig Junction"
+},
+"Glendevon Shale Mine": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Gleneagles Junction to Balquhidder Branch": {
+"name": "グレンイーグルズ・ジャンクション〜バルフィダー支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Gleneagles Junction to Balquhidder Branch"
+},
+"Glenesk Junction to Dalkeith Branch": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Glenfield Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Glenfoot Viaduct": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Gleniffer Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Gollanfield to Fort George Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Goods Station": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Goods Yard": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Gorgie Goods Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Gorton Crossing": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Gourock Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Grangemouth Branch": {
+"name": "Grangemouth 支線",
+"color": "#6a7a3a",
+"nickname": "Grangemouth Branch"
+},
+"Grangemouth Docks Line": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Grangemouth Fouldubs Motive Power Depot": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Grangemouth Oil Terminal": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Granton Branch": {
+"name": "Granton 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Granton Branch"
+},
+"Grasshill Pit": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Great North of Scotland Railway": {
+"name": "グレート・ノース・オブ・スコットランド鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Great North of Scotland Railway"
+},
+"Greenburn Branch": {
+"name": "Greenburn 支線",
+"color": "#4a7a8a",
+"text": "貨物列車のための線です。",
+"nickname": "Greenburn Branch"
+},
+"Greenock Princes Pier Line": {
+"name": "グリーノック・プリンセス・ピア線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Greenock Princes Pier Line"
+},
+"Greystonelee Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Guardbridge Railway Station": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Gunnie Yard Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Halbeath Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Hamilton Branch": {
+"name": "ハミルトン支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Hamilton Branch"
+},
+"Hamilton Circle Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Hamiltonhill Lines": {
+"name": "Hamiltonhill 線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Hamiltonhill Lines"
+},
+"Hassockrigg Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Hattonrig Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Haugh Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Hawthornden Junction to Penicuik Branch": {
+"name": "Hawthornden ジャンクション〜ペニクイク支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Hawthornden Junction to Penicuik Branch"
+},
+"High Street Jn to Shields Jn": {
+"name": "ハイ・ストリート・ジャンクション〜シールズ・ジャンクション",
+"color": "#4a6a8a",
+"nickname": "High Street Jn to Shields Jn"
+},
+"Hillhead Coal Pit": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Hillhead Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Hillhouse Quarry Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Holehouse Branch": {
+"name": "Holehouse 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Holehouse Branch"
+},
+"Holygate Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Home Farm Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Hunterston Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Hunterston Low Level Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Hyndland North Jn to Hyndland West Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Imperial Tube Works Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Ingliston Branch": {
+"name": "Ingliston 支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Ingliston Branch"
+},
+"Inveramsay to Macduff Branch": {
+"name": "インヴァラムジー〜マクダフ支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Inveramsay to Macduff Branch"
+},
+"Invergarry and Fort Augustus Railway": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Inverkeithing Curve": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Inverness to Muirtown Basin (Caledonian Canal) Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Inverurie to Old Meldrum Branch": {
+"name": "Inverurie〜オールド Meldrum 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Inverurie to Old Meldrum Branch"
+},
+"Iron Foundry": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Irvine Meadowhead Paper Mill Sidings": {
+"name": "アーヴィン Meadowhead Paper ミルの側線",
+"color": "#7a6a2a",
+"text": "貨物列車のための線です。",
+"nickname": "Irvine Meadowhead Paper Mill Sidings"
+},
+"Isle of Mull Railway": {
+"name": "アイル・オブ Mull 鉄道",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Isle of Mull Railway"
+},
+"Jedburgh Branch": {
+"name": "Jedburgh 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Jedburgh Branch"
+},
+"Johnston Branch North": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Johnstone Loop": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Keith & Buckie Branch": {
+"name": "キース・バッキー支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Keith & Buckie Branch"
+},
+"Keith and Dufftown Railway": {
+"name": "キース・ダフタウン鉄道",
+"color": "#3a7a6a",
+"nickname": "Keith and Dufftown Railway"
+},
+"Kelso Branch": {
+"name": "ケルソ支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kelso Branch"
+},
+"Kelvin Valley Line": {
+"name": "ケルヴィン・バレー線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kelvin Valley Line"
+},
+"Kerr's Miniature Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Kieth & Buckie Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Kilbirnie and Giffen Line": {
+"name": "Kilbirnie・Giffen 線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kilbirnie and Giffen Line"
+},
+"Killin Junction to Loch Tay Branch": {
+"name": "Killin ジャンクション〜Loch テイ支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Killin Junction to Loch Tay Branch"
+},
+"Kilmarnock & Troon": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Kilmarnock to Barassie": {
+"name": "キルマーノック〜Barassie",
+"color": "#6a7a3a",
+"nickname": "Kilmarnock to Barassie"
+},
+"Kilsyth and Bonnybridge Branch": {
+"name": "Kilsyth・Bonnybridge 支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kilsyth and Bonnybridge Branch"
+},
+"Kilwinning Junction to Largs": {
+"name": "キルウィニング・ジャンクション〜ラーグス",
+"color": "#7a4a7a",
+"nickname": "Kilwinning Junction to Largs"
+},
+"Kincardine Power Station": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Kinnaber Junction and Stanley Junction Line": {
+"name": "キナバー・ジャンクション・スタンリー・ジャンクション線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kinnaber Junction and Stanley Junction Line"
+},
+"Kinneddar Branch": {
+"name": "Kinneddar 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kinneddar Branch"
+},
+"Kintore to Alford Branch": {
+"name": "Kintore〜アルフォード支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kintore to Alford Branch"
+},
+"Kirkaldy Harbour Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Kirkcudbright Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Kirkcudbright Railway": {
+"name": "カークーブリー鉄道",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kirkcudbright Railway"
+},
+"Kirriemuir Branch": {
+"name": "Kirriemuir 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Kirriemuir Branch"
+},
+"Kyle of Lochalsh Line": {
+"name": "カイル・オブ・ロハルシュ線",
+"color": "#5a7a8a",
+"text": "ディングウォールから、スカイ島の対岸のカイル・オブ・ロハルシュへ向かう、景色のよい線です。1897年に全線が開業しました。",
+"nickname": "Kyle of Lochalsh Line"
+},
+"L.&.N.E.R. St. Boswells & Reston": {
+"name": "L.&.N.E.R. セント・ボズウェルズ・レストン",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "L.&.N.E.R. St. Boswells & Reston"
+},
+"Lanark to Lanark Jn": {
+"name": "ラナーク〜ラナーク・ジャンクション",
+"color": "#7a4a7a",
+"nickname": "Lanark to Lanark Jn"
+},
+"Lanarkshire and Ayrshire Railway": {
+"name": "ラナークシャー・エアシャー鉄道",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lanarkshire and Ayrshire Railway"
+},
+"Lanarkshire and Dumbartonshire Branch": {
+"name": "ラナークシャー・ダンバートンシャー支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lanarkshire and Dumbartonshire Branch"
+},
+"Largs Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Larkfield Jn to Shields Jn Incl. Shields Jn to Terminus Jn (Up Through Terminus)": {
+"name": "Larkfield ジャンクション〜シールズ・ジャンクション Incl. シールズ・ジャンクション〜Terminus ジャンクション",
+"color": "#9a6a3a",
+"nickname": "Larkfield Jn to Shields Jn Incl. Shields Jn to Terminus Jn"
+},
+"Larkhall & Stonehouse Branch": {
+"name": "ラークホール・Stonehouse 支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Larkhall & Stonehouse Branch"
+},
+"Larkhall Branch": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Larkhall to Haughhead Jn": {
+"name": "ラークホール〜Haughhead ジャンクション",
+"color": "#8a5a3a",
+"nickname": "Larkhall to Haughhead Jn"
+},
+"Lathalmond Railway": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Lauder Light Railway": {
+"name": "Lauder 軽便鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lauder Light Railway"
+},
+"Lead Mine Tramway": {
+"name": "Lead Mine 軌道",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lead Mine Tramway"
+},
+"Leadhills Branch": {
+"name": "レッドヒルズ支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Leadhills Branch"
+},
+"Leadhills and Wanlockhead Railway": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Leith Branch": {
+"name": "リース支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Leith Branch"
+},
+"Leith Central Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Leith Docks Branch": {
+"name": "リース・ドックス支線",
+"color": "#4a7a8a",
+"nickname": "Leith Docks Branch"
+},
+"Leith South Yard": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Lennoxtown Goods Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Lesmahagow Branch": {
+"name": "Lesmahagow 支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lesmahagow Branch"
+},
+"Lesmahagow Goods Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Lesmahawgo Branch": {
+"name": "Lesmahawgo 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lesmahawgo Branch"
+},
+"Levenmouth Railway": {
+"name": "レーヴェンマス線",
+"color": "#3a7aa0",
+"text": "1969年に旅客列車がなくなった支線を直して、2024年6月に復活した線です。",
+"nickname": "Levenmouth Railway"
+},
+"Limeworks Railway": {
+"name": "Limeworks 鉄道",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Limeworks Railway"
+},
+"Linwood Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Little Gill Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Little Water of Fleet Viaduct": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Loanhead to Glencorse Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Lochaber Narrow Gauge Railway": {
+"name": "ロッホアーバー狭軌鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lochaber Narrow Gauge Railway"
+},
+"Lochend Loop": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Lochhead Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Lochore Branch": {
+"name": "Lochore 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lochore Branch"
+},
+"Lochty Bleachfield Works": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"London Road Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Longannet Power Station": {
+"name": "Longannet パワー・ステーション",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Longannet Power Station"
+},
+"Longniddry Junction to Haddington Branch": {
+"name": "Longniddry ジャンクション〜Haddington 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Longniddry Junction to Haddington Branch"
+},
+"Longriggend Colliery": {
+"name": "Longriggend 炭鉱の線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Longriggend Colliery"
+},
+"Lugton and Beith Branch": {
+"name": "Lugton・Beith 支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lugton and Beith Branch"
+},
+"Lumphinnans & Kelty": {
+"name": "Lumphinnans・Kelty",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lumphinnans & Kelty"
+},
+"Lyoncross to Paisley St James Line": {
+"name": "Lyoncross〜ペイズリー・セント・ジェームズ線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Lyoncross to Paisley St James Line"
+},
+"MGE: Milngavie => Westerton Junction": {
+"name": "Milngavie〜Westerton ジャンクション",
+"color": "#8a5a3a",
+"nickname": "MGE: Milngavie => Westerton Junction"
+},
+"Maidens and Dunure Light Railway": {
+"name": "メイデンズ・ダニュア軽便鉄道",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Maidens and Dunure Light Railway"
+},
+"Mainbank Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Manuel Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Maryhill Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Maryhill Park Jn to Anniesland Bay Platform": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Mauchline Branch": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Maud to Fraserburgh Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Mayfield Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Meiklehill Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Meikleriggs Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Methil Docks Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Methven Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Middlemuir Loop": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Millerhill Branch": {
+"name": "Millerhill 支線",
+"color": "#7a4a7a",
+"nickname": "Millerhill Branch"
+},
+"Millerhill East Curve": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Minto Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Moffat Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Monikie Station": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Monkland and Kirkintilloch Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Montrose and Bervie Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Morningside Branch": {
+"name": "モーニングサイド支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Morningside Branch"
+},
+"Mossend East Curve": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Mossend East Jn to Mossend North Jn (North Curve)": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Mossend East Jn to Mossend South Jn (East Curve)": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Mossend North Curve": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Mossend South Jn to Mossend West Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Mossend West Fork": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Motherwell to Newton, Hamilton Jn (via Hamilton)": {
+"name": "マザーウェル〜ニュートン・ハミルトン・ジャンクション",
+"color": "#3a5a6a",
+"nickname": "Motherwell to Newton, Hamilton Jn"
+},
+"Muirhouse Central Jn to Muirhouse North Jn (Via Cathcart) (Cathcart Circle)": {
+"name": "Muirhouse セントラル・ジャンクション〜Muirhouse ノース・ジャンクション",
+"color": "#3a7a6a",
+"nickname": "Muirhouse Central Jn to Muirhouse North Jn"
+},
+"Muirhouse Central Jn to Terminus Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Muirhouse South Jn to Larkfield Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Muirkirk Branch": {
+"name": "ミュアカーク支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Muirkirk Branch"
+},
+"Muirkirk Ironworks": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Musselburgh Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Nellston to Cathcart West Jn": {
+"name": "ニールストン〜カスカート・ウェスト・ジャンクション",
+"color": "#5a7a4a",
+"nickname": "Nellston to Cathcart West Jn"
+},
+"Newbridge Branch": {
+"name": "ニューブリッジ支線",
+"color": "#9a6a3a",
+"nickname": "Newbridge Branch"
+},
+"Newhaven Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Newport Railway": {
+"name": "ニューポート鉄道",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Newport Railway"
+},
+"Newport-on-Tay East Station": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Newton Junction to Ayr Harbour Boundary": {
+"name": "ニュートン・ジャンクション〜エア・ハーバー Boundary",
+"color": "#4a7a8a",
+"text": "貨物列車のための線です。",
+"nickname": "Newton Junction to Ayr Harbour Boundary"
+},
+"Newton West Junction to Carmyle Branch": {
+"name": "ニュートン・ウェスト・ジャンクション〜Carmyle 支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Newton West Junction to Carmyle Branch"
+},
+"Newton, Hamilton Jn to Cathcart West Jn": {
+"name": "ニュートン・ハミルトン・ジャンクション〜カスカート・ウェスト・ジャンクション",
+"color": "#7a6a2a",
+"nickname": "Newton, Hamilton Jn to Cathcart West Jn"
+},
+"Newtyle Goods Branch": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Niddrie North Junction to Bilston Glen Branch": {
+"name": "Niddrie ノース・ジャンクション〜ビルストン Glen 支線",
+"color": "#5a7a4a",
+"nickname": "Niddrie North Junction to Bilston Glen Branch"
+},
+"Nielsland Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"North Berwick Line": {
+"name": "ノース・ベリック線",
+"color": "#4a7a8a",
+"nickname": "North Berwick Line"
+},
+"North Electric Main Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"North Leith Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"North Monkland Branch": {
+"name": "ノース Monkland 支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "North Monkland Branch"
+},
+"North Monkland Branch Mineral Railway": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"North Queensferry Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Oban Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Old Canal Tramway": {
+"name": "オールド Canal 軌道",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Old Canal Tramway"
+},
+"Old Clarkston Goods Railway": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Old Quarry Tramway": {
+"name": "オールド採石場の鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Old Quarry Tramway"
+},
+"Old quarry tramway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ormiston Colliery Siding": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Ormiston to Gifford Line": {
+"name": "Ormiston〜Gifford 線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Ormiston to Gifford Line"
+},
+"Paisley Canal Line": {
+"name": "ペイズリー Canal 線",
+"color": "#9a6a3a",
+"nickname": "Paisley Canal Line"
+},
+"Paisley West and Barrhead Line": {
+"name": "ペイズリー・ウェスト・Barrhead 線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Paisley West and Barrhead Line"
+},
+"Paisley to Gourock": {
+"name": "ペイズリー〜グーロック",
+"color": "#7a4a7a",
+"nickname": "Paisley to Gourock"
+},
+"Palacecraig Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Parkhead Steel Works": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Parkhouse to Castlehill Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Parkthorn Quarry": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Partick West Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Peebles Branch": {
+"name": "ピーブルズ支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Peebles Branch"
+},
+"Peebles East Curve": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Perth Harbour Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Peterhead Prison Railway": {
+"name": "ピーターヘッド Prison 鉄道",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Peterhead Prison Railway"
+},
+"Philpstoun Oil Works": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Pilton Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Pitcon Railway": {
+"name": "Pitcon 鉄道",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Pitcon Railway"
+},
+"Plann Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Plean Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Plean East Pit": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Plean Junction Caperboard Sidings": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Plean West Pit": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Plotcock Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Polmaise Junction": {
+"name": "Polmaise ジャンクション",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Polmaise Junction"
+},
+"Polquharn Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Portobello to Wanton Walls Junction (Lothian) Line": {
+"name": "Portobello〜Wanton Walls ジャンクション・(Lothian) 線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+]
+},
+"Portpatrick Harbour Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Portpatrick Railway": {
+"name": "ポートパトリック鉄道",
+"color": "#7a4a7a",
+"nickname": "Portpatrick Railway"
+},
+"Portpatrick and Wigtownshire Joint Railway": {
+"name": "ポートパトリック・ウィグタウンシャー共同鉄道",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Portpatrick and Wigtownshire Joint Railway"
+},
+"Portrigg Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Prestonlinks Colliery Siding": {
+"name": "Prestonlinks Collieryの側線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Prestonlinks Colliery Siding"
+},
+"Prestonpans to Tranent Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Prestwick and Annbank Branch": {
+"name": "プレストウィック・アンバンク支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Prestwick and Annbank Branch"
+},
+"Priestfield Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Provan Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Quarter Collieries": {
+"name": "Quarter 炭鉱の線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Quarter Collieries"
+},
+"Quarter Iron Works": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Queensferry and Dalmeny South (Kirkliston) Branch": {
+"name": "クイーンズフェリー・ダルメニー・サウス・(Kirkliston) 支線",
+"color": "#3a5a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+]
+},
+"Ravelrig Quarry": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Raw Camps Mine": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Redding Colliery": {
+"name": "Redding 炭鉱の線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Redding Colliery"
+},
+"Renfrew Branch": {
+"name": "Renfrew 支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Renfrew Branch"
+},
+"Renfrew and District Line": {
+"name": "Renfrew・ディストリクト線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Renfrew and District Line"
+},
+"Riccarton Branch": {
+"name": "Riccarton 支線",
+"color": "#5a7a4a",
+"nickname": "Riccarton Branch"
+},
+"Riddings Junction to Langholm Branch": {
+"name": "Riddings ジャンクション〜Langholm 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Riddings Junction to Langholm Branch"
+},
+"Rigside Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"River Devon Viaduct": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Robroyston Branch": {
+"name": "Robroyston 支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Robroyston Branch"
+},
+"Roman Camp Oilworks Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Rose Street Curve": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Rosehall Junction to BSC Imperial Works Branch": {
+"name": "Rosehall ジャンクション〜BSC Imperial Works 支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Rosehall Junction to BSC Imperial Works Branch"
+},
+"Rosehall North Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Rosehall Railway": {
+"name": "Rosehall 鉄道",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Rosehall Railway"
+},
+"Rosehall South Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Rosehill Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Rosyth Royal Dockyard Branch": {
+"name": "Rosyth ロイヤル Dockyard 支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Rosyth Royal Dockyard Branch"
+},
+"Rothes to Orton Branch": {
+"name": "Rothes〜オートン支線",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Rothes to Orton Branch"
+},
+"Rothsay Dock Siding to Yoker Yard": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Route of Boddam Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Royal George Washery": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Ruchill Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Rutherglen Central Jn to Finnieston Incl to Bridgeton Yard (Via Arrival Line)(Goods Line)": {
+"name": "ラザグレン・セントラル・ジャンクション〜Finnieston Incl〜ブリッジトン Yard",
+"color": "#3a7a6a",
+"nickname": "Rutherglen Central Jn to Finnieston Incl to Bridgeton Yard"
+},
+"Rutherglen West Jn to Rutherglen North Jn": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Saltmarket Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Scotland Street Goods Line": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Scotland Street Tunnel": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Scottish Industrial Railway Centre": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Seafield Branch": {
+"name": "Seafield 支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Seafield Branch"
+},
+"Seafield Oil Works": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Selkirk Branch": {
+"name": "セルカーク支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Selkirk Branch"
+},
+"Shawfield Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Shawhead Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Shawrigg Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Shieldhall Branch": {
+"name": "Shieldhall 支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Shieldhall Branch"
+},
+"Shieldhill Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Shields Jn to Paisley Canal": {
+"name": "シールズ・ジャンクション〜ペイズリー運河の軌道",
+"color": "#8a4a5a",
+"nickname": "Shields Jn to Paisley Canal"
+},
+"Sighthill Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Silverburn Flax Mill": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Slamannan Branch": {
+"name": "スラマナン支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Slamannan Branch"
+},
+"Smeaton to Macmerry Branch": {
+"name": "Smeaton〜Macmerry 支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Smeaton to Macmerry Branch"
+},
+"Smeaton to Monktonhall Junction Line": {
+"name": "Smeaton〜Monktonhall ジャンクション線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Smeaton to Monktonhall Junction Line"
+},
+"Smyllum Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"South Queensferry Branch": {
+"name": "サウス・クイーンズフェリー支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "South Queensferry Branch"
+},
+"Southrigg Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Spean Bridge to Fort Augustus Branch": {
+"name": "スピーン・ブリッジ〜フォート・オーガスタス支線",
+"color": "#8a4a5a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Spean Bridge to Fort Augustus Branch"
+},
+"Springburn Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Springburn to Bellgrove Jn": {
+"name": "Springburn〜Bellgrove ジャンクション",
+"color": "#8a4a5a",
+"nickname": "Springburn to Bellgrove Jn"
+},
+"St Andrews Links Goods Station": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"St Andrews Railway": {
+"name": "セント・アンドリューズ鉄道",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "St Andrews Railway"
+},
+"St Enoch and Shields Road Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"St. Boswells & Reston": {
+"name": "セント・ボズウェルズ・レストン",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "St. Boswells & Reston"
+},
+"Stirling, Alloa and Kincardine Railway": {
+"name": "スターリング〜アロア〜キンカーディン線",
+"text": "2008年に復活した線です。",
+"color": "#7a6a2a",
+"nickname": "Stirling, Alloa and Kincardine Railway"
+},
+"Stonecraigs Collieries": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Stonehouse Branch": {
+"name": "Stonehouse 支線",
+"color": "#8a5a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Stonehouse Branch"
+},
+"Stoneywood Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Straiton Siding": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Stranraer Line": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Stranraer Town Branch": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Strathaven & Darvel Line": {
+"name": "ストレイヴン・ダーヴェル線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Strathaven & Darvel Line"
+},
+"Strathaven Branch": {
+"name": "ストレイヴン支線",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Strathaven Branch"
+},
+"Strathavon Branch": {
+"name": "Strathavon 支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Strathavon Branch"
+},
+"Strathspey Railway": {
+"name": "ストラススペイ鉄道",
+"color": "#3a5a6a",
+"nickname": "Strathspey Railway"
+},
+"Subway Inner Circle": {
+"name": "グラスゴー地下鉄",
+"color": "#e06a1a",
+"text": "グラスゴーの街を輪のように走る、15駅の小さな地下鉄です。1896年に開業しました。ロンドン、ブダペストに続く、世界で3番目に古い地下鉄です。",
+"nickname": "Subway Inner Circle"
+},
+"Subway Outer Circle": {
+"name": "グラスゴー地下鉄",
+"color": "#e06a1a",
+"text": "グラスゴーの街を輪のように走る、15駅の小さな地下鉄です。1896年に開業しました。ロンドン、ブダペストに続く、世界で3番目に古い地下鉄です。",
+"nickname": "Subway Outer Circle"
+},
+"Sunnyside Loop": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Swinehill Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Swinhill Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Swinlees Branch": {
+"name": "Swinlees 支線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Swinlees Branch"
+},
+"Talla Railway": {
+"name": "Talla 鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Talla Railway"
+},
+"Tannochside Branch": {
+"name": "Tannochside 支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Tannochside Branch"
+},
+"Tay Bridge": {
+"name": "テイ・ブリッジ",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Tay Bridge"
+},
+"Tayport Line": {
+"name": "テイポート線",
+"color": "#5a5a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Tayport Line"
+},
+"Tayport Spinning Mill": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Tayport Station": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Terminus Junction to General Terminus": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Thankerton Branch": {
+"name": "Thankerton 支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Thankerton Branch"
+},
+"The Innocent Railway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Thornton Bypass Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Thrushbush Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Townhill Junction to Lilliehill South Junction": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Townhill Tramroad": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Tramway": {
+"name": "Tramway",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+]
+},
+"Troon Avoiding Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Troon Harbour Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Troon Harbour Loop": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Twechar Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Udston Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Walkinshaw Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Wallyford Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Warriston to Trinity Lane Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Waterside Branch": {
+"name": "ウォーターサイド支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Waterside Branch"
+},
+"Waterworks tramway": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Waverley Line": {
+"name": "ウェイヴァリー線（エディンバラ〜カーライル）",
+"color": "#8a4a2a",
+"text": "エディンバラから、ボーダーズ地方のガラシールズやホーイックを通ってカーライルへ向かった幹線です。1862年に全線が開業し、作家ウォルター・スコットの小説の名前で呼ばれました。1969年1月に廃止され、北側だけが2015年に復活しました。",
+"src": [
+[
+"Waverley Route - Wikipedia",
+"https://en.wikipedia.org/wiki/Waverley_Route"
+],
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Waverley Line"
+},
+"Waverley to Bonnington Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Wemyss Bay Jn to Wemyss Bay": {
+"name": "ウィームズ・ベイ・ジャンクション〜ウィームズ・ベイ",
+"color": "#8a5a3a",
+"nickname": "Wemyss Bay Jn to Wemyss Bay"
+},
+"Wemyss Bay Line": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Wemyss and Buckhaven Branch": {
+"name": "ウィームズ・Buckhaven 支線",
+"color": "#7a4a7a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Wemyss and Buckhaven Branch"
+},
+"West Calder Branch": {
+"name": "ウェスト・コルダー支線",
+"color": "#5a7a4a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "West Calder Branch"
+},
+"West Fife Branch": {
+"name": "ウェスト・ファイフ支線",
+"color": "#4a7a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "West Fife Branch"
+},
+"West Highland Line": {
+"name": "ウェスト・ハイランド線",
+"color": "#4a6a3a",
+"text": "グラスゴーから、荒れ野のラノッホ・ムーアをこえてフォート・ウィリアム、マレイグ、オーバンへ向かう、景色のよい線です。1894年にフォート・ウィリアムまで、1901年にマレイグまで開業しました。コンクリートの大きな曲がったグレンフィナン高架橋は、ハリー・ポッターの映画で知られます。",
+"nickname": "West Highland Line"
+},
+"West of Fife Mineral Railway": {
+"name": "ウェスト・オブ・ファイフ鉱山鉄道",
+"color": "#3a7a6a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "West of Fife Mineral Railway"
+},
+"West of Fife Munitions Railway": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Westburn Fork": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Wester Dalry Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Wester Pickston Railway": {
+"name": "そのほかの短い線（スコットランド）",
+"color": "#8a96a0",
+"text": "短い線をまとめたものです。"
+},
+"Western Breakwater Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Westfield Branch": {
+"name": "Westfield 支線",
+"color": "#9a6a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Westfield Branch"
+},
+"Westrigg Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Whifflet North Junction to Rutherglen East junction": {
+"name": "ウィフレット・ノース・ジャンクション〜ラザグレン・イースト・ジャンクション",
+"color": "#8a5a3a",
+"nickname": "Whifflet North Junction to Rutherglen East junction"
+},
+"Whifflet South Junction to Sunnyside Junction": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Whitehill Collieries": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Whiteinch Branch": {
+"name": "短い廃線（スコットランド）",
+"color": "#8a7a5a",
+"text": "短い廃線をまとめたものです。"
+},
+"Whithorn Branch": {
+"name": "ウィットホーン支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Whithorn Branch"
+},
+"Whitrope Siding": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Whitrope Siding (Up)": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Whitrope Tunnel": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Wick and Lybster Light Railway": {
+"name": "ウィック・Lybster 軽便鉄道",
+"color": "#6a7a3a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Wick and Lybster Light Railway"
+},
+"Wilsontown Branch": {
+"name": "Wilsontown 支線",
+"color": "#7a6a2a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Wilsontown Branch"
+},
+"Winchburgh Junction to Dalmeny Junction": {
+"name": "Winchburgh ジャンクション〜ダルメニー・ジャンクション",
+"color": "#4a6a8a",
+"nickname": "Winchburgh Junction to Dalmeny Junction"
+},
+"Wishal Central Jn to Shieldmuir (Wishal Connecting Line)": {
+"name": "短絡線・駅の中の線（スコットランド）",
+"color": "#8a96a0",
+"text": "幹線どうしをつなぐ短い線や、駅の中の線、橋やトンネルの名前で登録された線をまとめたものです。"
+},
+"Woodend Branch": {
+"name": "Woodend 支線",
+"color": "#4a6a8a",
+"text": "廃線になった線です。廃止の時期は調べていません。イギリスでは、1960年代の「ビーチング・カット」と、その前後の時期に、多くの線が廃止されました。",
+"src": [
+[
+"Beeching cuts - Wikipedia",
+"https://en.wikipedia.org/wiki/Beeching_cuts"
+]
+],
+"nickname": "Woodend Branch"
+},
+"Woodhill Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Woodhill Colliery No14 Pit": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Woodside Colliery": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Woodside Colliery No 2 Pit": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+},
+"Wormit Goods Station": {
+"name": "工場・炭鉱・港の短い線（スコットランド）",
+"color": "#7a6a6a",
+"text": "工場や炭鉱、採石場、港などへ入る短い線をまとめたものです。"
+}
+},
+"stations": {
+"Alves": {
+"name": "Alves"
+},
+"Castle Stuart": {
+"name": "Castle Stuart"
+},
+"Dalcross": {
+"name": "Dalcross"
+},
+"Dalvey": {
+"name": "Dalvey"
+},
+"Elgin": {
+"name": "エルギン"
+},
+"Forres": {
+"name": "フォレス"
+},
+"Gollanfield": {
+"name": "Gollanfield"
+},
+"Huntly": {
+"name": "Huntly"
+},
+"Insch": {
+"name": "Insch"
+},
+"Inverness": {
+"name": "インヴァネス"
+},
+"Inverness Airport": {
+"name": "インヴァネス空港"
+},
+"Keith": {
+"name": "キース"
+},
+"Nairn": {
+"name": "ネアン"
+},
+"Inverurie": {
+"name": "Inverurie"
+},
+"Kintore": {
+"name": "Kintore"
+},
+"Dyce": {
+"name": "Dyce"
+},
+"Hillington West": {
+"name": "Hillington West"
+},
+"Hillington East": {
+"name": "Hillington East"
+},
+"Cardonald": {
+"name": "Cardonald"
+},
+"Ayr": {
+"name": "エア"
+},
+"Carnwath": {
+"name": "Carnwath"
+},
+"Auchengray": {
+"name": "Auchengray"
+},
+"Harburn": {
+"name": "Harburn"
+},
+"Kirknewton": {
+"name": "Kirknewton"
+},
+"Curriehill": {
+"name": "Curriehill"
+},
+"Wester Hailes": {
+"name": "Wester Hailes"
+},
+"Kingsknowe": {
+"name": "Kingsknowe"
+},
+"Slateford": {
+"name": "Slateford"
+},
+"Arbroath": {
+"name": "アーブロース"
+},
+"Balmossie": {
+"name": "Balmossie"
+},
+"Barry Links": {
+"name": "バリー・リンクス"
+},
+"Broughty Ferry": {
+"name": "Broughty Ferry"
+},
+"Buddon Siding": {
+"name": "Buddon Siding"
+},
+"Carnoustie": {
+"name": "Carnoustie"
+},
+"Cauldcots": {
+"name": "Cauldcots"
+},
+"Craigie": {
+"name": "Craigie"
+},
+"Easthaven": {
+"name": "Easthaven"
+},
+"Golf Street": {
+"name": "Golf Street"
+},
+"Inverkeilor": {
+"name": "Inverkeilor"
+},
+"Letham Grange": {
+"name": "Letham Grange"
+},
+"Lunan Bay": {
+"name": "Lunan Bay"
+},
+"Monifieth": {
+"name": "Monifieth"
+},
+"Montrose": {
+"name": "モントローズ"
+},
+"Craigo": {
+"name": "Craigo"
+},
+"Roodyards": {
+"name": "Roodyards"
+},
+"Dundee": {
+"name": "ダンディー"
+},
+"Dundee West": {
+"name": "ダンディー・ウェスト"
+},
+"Marykirk": {
+"name": "Marykirk"
+},
+"Laurencekirk": {
+"name": "Laurencekirk"
+},
+"Fordoun": {
+"name": "Fordoun"
+},
+"Drumlithie": {
+"name": "Drumlithie"
+},
+"Carmont": {
+"name": "Carmont"
+},
+"Stonehaven": {
+"name": "ストーンヘイヴン"
+},
+"Limpet Mill": {
+"name": "Limpet Mill"
+},
+"Muchalls": {
+"name": "Muchalls"
+},
+"Newtonhill": {
+"name": "Newtonhill"
+},
+"Portlethen": {
+"name": "Portlethen"
+},
+"Cove Bay": {
+"name": "Cove Bay"
+},
+"Aberdeen": {
+"name": "アバディーン"
+},
+"Haymarket": {
+"name": "ヘイマーケット"
+},
+"Edinburgh Waverley": {
+"name": "エディンバラ・ウェイヴァリー"
+},
+"Burnmouth": {
+"name": "Burnmouth"
+},
+"Reston": {
+"name": "レストン"
+},
+"Dunbar": {
+"name": "ダンバー"
+},
+"East Linton": {
+"name": "East Linton"
+},
+"Drem": {
+"name": "ドレム"
+},
+"Longniddry": {
+"name": "Longniddry"
+},
+"Prestonpans": {
+"name": "Prestonpans"
+},
+"Wallyford": {
+"name": "Wallyford"
+},
+"Musselburgh": {
+"name": "マッセルバラ"
+},
+"Markinch": {
+"name": "Markinch"
+},
+"Falkland Road": {
+"name": "Falkland Road"
+},
+"Kingskettle": {
+"name": "Kingskettle"
+},
+"Ladybank": {
+"name": "Ladybank"
+},
+"Springfield": {
+"name": "Springfield"
+},
+"Cupar": {
+"name": "Cupar"
+},
+"Dairsie": {
+"name": "Dairsie"
+},
+"Leuchars": {
+"name": "ルーカーズ"
+},
+"St Fort": {
+"name": "セント・フォート"
+},
+"Balgreen": {
+"name": "Balgreen"
+},
+"Saughton": {
+"name": "Saughton"
+},
+"Bankhead": {
+"name": "Bankhead"
+},
+"Edinburgh Park Station": {
+"name": "エディンバラ・パーク"
+},
+"Edinburgh Park": {
+"name": "エディンバラ・パーク"
+},
+"Gogar": {
+"name": "Gogar"
+},
+"Broxburn": {
+"name": "Broxburn"
+},
+"Winchburgh": {
+"name": "Winchburgh"
+},
+"Philpstoun": {
+"name": "Philpstoun"
+},
+"Linlithgow": {
+"name": "リンリスゴー"
+},
+"Manuel": {
+"name": "Manuel"
+},
+"Polmont": {
+"name": "ポルモント"
+},
+"Falkirk High": {
+"name": "フォルカーク・ハイ"
+},
+"Bonnybridge High": {
+"name": "Bonnybridge High"
+},
+"Upper Greenhill": {
+"name": "アッパー・グリーンヒル"
+},
+"Castlecary": {
+"name": "Castlecary"
+},
+"Dullatur": {
+"name": "Dullatur"
+},
+"Croy": {
+"name": "Croy"
+},
+"Lenzie": {
+"name": "Lenzie"
+},
+"Bishopbriggs": {
+"name": "Bishopbriggs"
+},
+"Cowlairs": {
+"name": "カウレアズ"
+},
+"Glasgow Queen Street": {
+"name": "グラスゴー・クイーン・ストリート"
+},
+"Sinclairtown": {
+"name": "Sinclairtown"
+},
+"Kirkcaldy": {
+"name": "カーコーディ"
+},
+"Kinghorn": {
+"name": "Kinghorn"
+},
+"Burntisland": {
+"name": "Burntisland"
+},
+"Aberdour": {
+"name": "Aberdour"
+},
+"Dalgety Bay": {
+"name": "Dalgety Bay"
+},
+"Inverkeithing": {
+"name": "インヴァーキーシング"
+},
+"North Queensferry": {
+"name": "ノース・クイーンズフェリー"
+},
+"Dalmeny": {
+"name": "ダルメニー"
+},
+"Turnhouse": {
+"name": "Turnhouse"
+},
+"Edinburgh Gateway": {
+"name": "エディンバラ・ゲートウェイ"
+},
+"South Gyle": {
+"name": "South Gyle"
+},
+"Bathgate": {
+"name": "バスゲート"
+},
+"Gartcosh": {
+"name": "Gartcosh"
+},
+"Stepps": {
+"name": "Stepps"
+},
+"Robroyston": {
+"name": "Robroyston"
+},
+"Barnhill": {
+"name": "Barnhill"
+},
+"Springburn": {
+"name": "Springburn"
+},
+"Stranraer": {
+"name": "ストランラー"
+},
+"Castle Kennedy": {
+"name": "Castle Kennedy"
+},
+"Dunragit": {
+"name": "Dunragit"
+},
+"Barrhill": {
+"name": "Barrhill"
+},
+"Pinwherry": {
+"name": "Pinwherry"
+},
+"Girvan": {
+"name": "ガーヴァン"
+},
+"Dailly": {
+"name": "Dailly"
+},
+"Kilkerran": {
+"name": "Kilkerran"
+},
+"Maybole": {
+"name": "Maybole"
+},
+"Cassillis": {
+"name": "Cassillis"
+},
+"Dalrymple": {
+"name": "Dalrymple"
+},
+"Barassie": {
+"name": "Barassie"
+},
+"Beith North": {
+"name": "Beith North"
+},
+"Bogside": {
+"name": "Bogside"
+},
+"Dalry": {
+"name": "ダルライ"
+},
+"Gailes": {
+"name": "Gailes"
+},
+"Glasgow Bridge Street": {
+"name": "グラスゴー・ブリッジ・ストリート"
+},
+"Glasgow Central": {
+"name": "グラスゴー・セントラル"
+},
+"Glengarnock": {
+"name": "Glengarnock"
+},
+"Howwood": {
+"name": "Howwood"
+},
+"Irvine": {
+"name": "アーヴィン"
+},
+"Johnstone": {
+"name": "Johnstone"
+},
+"Kilwinning": {
+"name": "キルウィニング"
+},
+"Lochwinnoch": {
+"name": "Lochwinnoch"
+},
+"Milliken Park": {
+"name": "Milliken Park"
+},
+"Monkton": {
+"name": "Monkton"
+},
+"Newton-on-Ayr": {
+"name": "ニュートン・オン・エア"
+},
+"Paisley Gilmour Street": {
+"name": "Paisley Gilmour Street"
+},
+"Prestwick International Airport": {
+"name": "プレストウィック・インターナショナル空港"
+},
+"Prestwick Town": {
+"name": "プレストウィック・タウン"
+},
+"Troon": {
+"name": "トルーン"
+},
+"West Street": {
+"name": "ウェスト・ストリート"
+},
+"Dunblane": {
+"name": "ダンブレーン"
+},
+"Kilmarnock": {
+"name": "キルマーノック"
+},
+"Bannockburn": {
+"name": "Bannockburn"
+},
+"Bridge of Allan": {
+"name": "Bridge of Allan"
+},
+"Stirling": {
+"name": "スターリング"
+},
+"Kinbuck": {
+"name": "Kinbuck"
+},
+"Larbert": {
+"name": "Larbert"
+},
+"Greenloaning": {
+"name": "Greenloaning"
+},
+"Carsbreck": {
+"name": "Carsbreck"
+},
+"Gleneagles": {
+"name": "グレンイーグルズ"
+},
+"Auchterarder": {
+"name": "Auchterarder"
+},
+"Forgandenny": {
+"name": "Forgandenny"
+},
+"Forteviot": {
+"name": "Forteviot"
+},
+"Invergowrie": {
+"name": "Invergowrie"
+},
+"Kinfauns": {
+"name": "Kinfauns"
+},
+"Longforgan": {
+"name": "Longforgan"
+},
+"Magdalen Green": {
+"name": "Magdalen Green"
+},
+"Perth": {
+"name": "パース"
+},
+"Lockerbie": {
+"name": "ロッカビー"
+},
+"Nethercleugh": {
+"name": "Nethercleugh"
+},
+"Dinwoodie": {
+"name": "Dinwoodie"
+},
+"Wamphray": {
+"name": "Wamphray"
+},
+"Beattock": {
+"name": "ビートック"
+},
+"Auchencastle": {
+"name": "Auchencastle"
+},
+"Beattock Summit": {
+"name": "Beattock Summit"
+},
+"Crawford": {
+"name": "Crawford"
+},
+"Abington": {
+"name": "Abington"
+},
+"Lamington": {
+"name": "Lamington"
+},
+"Thankerton": {
+"name": "Thankerton"
+},
+"Carstairs": {
+"name": "カーステアズ"
+},
+"Cleghorn": {
+"name": "Cleghorn"
+},
+"Braidwood": {
+"name": "Braidwood"
+},
+"Carluke": {
+"name": "Carluke"
+},
+"Wishaw South": {
+"name": "Wishaw South"
+},
+"Shieldmuir": {
+"name": "Shieldmuir"
+},
+"Flemington": {
+"name": "Flemington"
+},
+"Motherwell": {
+"name": "マザーウェル"
+},
+"Fallside": {
+"name": "Fallside"
+},
+"Uddingston": {
+"name": "アディングストン"
+},
+"Newton": {
+"name": "ニュートン"
+},
+"Cambuslang": {
+"name": "Cambuslang"
+},
+"Gretna Green": {
+"name": "グレトナ・グリーン"
+},
+"Annan": {
+"name": "アナン"
+},
+"Dumfries": {
+"name": "ダンフリーズ"
+},
+"Sanquhar": {
+"name": "Sanquhar"
+},
+"Kirkconnel": {
+"name": "Kirkconnel"
+},
+"New Cumnock": {
+"name": "New Cumnock"
+},
+"Cumnock": {
+"name": "Cumnock"
+},
+"Auchinleck": {
+"name": "Auchinleck"
+},
+"Mauchline": {
+"name": "Mauchline"
+},
+"Crossmyloof": {
+"name": "Crossmyloof"
+},
+"Pollokshields East": {
+"name": "Pollokshields East"
+},
+"Pollokshaws West": {
+"name": "Pollokshaws West"
+},
+"Kennishead": {
+"name": "Kennishead"
+},
+"Hurlford": {
+"name": "Hurlford"
+},
+"Priesthill & Darnley": {
+"name": "Priesthill & Darnley"
+},
+"Nitshill": {
+"name": "Nitshill"
+},
+"Barrhead": {
+"name": "Barrhead"
+},
+"Dunlop": {
+"name": "Dunlop"
+},
+"Kilmaurs": {
+"name": "Kilmaurs"
+},
+"Stewarton": {
+"name": "Stewarton"
+},
+"Aviemore": {
+"name": "アヴィモア"
+},
+"Aviemore (Speyside)": {
+"name": "アヴィモア"
+},
+"Black Island": {
+"name": "ブラック・アイランド"
+},
+"Blair Atholl": {
+"name": "Blair Atholl"
+},
+"Carrbridge": {
+"name": "Carrbridge"
+},
+"Dalguise": {
+"name": "Dalguise"
+},
+"Dunkeld and Birnam": {
+"name": "Dunkeld and Birnam"
+},
+"Guay": {
+"name": "Guay"
+},
+"Killiecrankie": {
+"name": "Killiecrankie"
+},
+"Luncarty": {
+"name": "Luncarty"
+},
+"Murthly": {
+"name": "Murthly"
+},
+"Pitlochry": {
+"name": "ピトロッホリー"
+},
+"Strathord": {
+"name": "Strathord"
+},
+"Kincraig": {
+"name": "Kincraig"
+},
+"Struan": {
+"name": "Struan"
+},
+"Kingussie": {
+"name": "Kingussie"
+},
+"Dalnaspidal": {
+"name": "Dalnaspidal"
+},
+"Newtonmore": {
+"name": "Newtonmore"
+},
+"Dalwhinnie": {
+"name": "Dalwhinnie"
+},
+"Culloden Moor": {
+"name": "Culloden Moor"
+},
+"Dalmuir": {
+"name": "Dalmuir"
+},
+"Clydebank": {
+"name": "Clydebank"
+},
+"Yoker": {
+"name": "Yoker"
+},
+"Garscadden": {
+"name": "Garscadden"
+},
+"Scotstounhill": {
+"name": "Scotstounhill"
+},
+"Jordanhill": {
+"name": "Jordanhill"
+},
+"Overtown": {
+"name": "Overtown"
+},
+"Wishaw": {
+"name": "Wishaw"
+},
+"Holytown": {
+"name": "ホリータウン"
+},
+"Bellshill": {
+"name": "Bellshill"
+},
+"Carfin": {
+"name": "Carfin"
+},
+"Cleland": {
+"name": "Cleland"
+},
+"Hartwood": {
+"name": "Hartwood"
+},
+"Shotts": {
+"name": "Shotts"
+},
+"Fauldhouse": {
+"name": "Fauldhouse"
+},
+"Breich": {
+"name": "Breich"
+},
+"Addiewell": {
+"name": "Addiewell"
+},
+"West Calder": {
+"name": "ウェスト・コルダー"
+},
+"Newpark": {
+"name": "Newpark"
+},
+"Livingston South": {
+"name": "リヴィングストン・サウス"
+},
+"Cumbernauld": {
+"name": "カンバーノールド"
+},
+"Greenfaulds": {
+"name": "Greenfaulds"
+},
+"Coatbridge Central": {
+"name": "コートブリッジ・セントラル"
+},
+"Whifflet": {
+"name": "ウィフレット"
+},
+"Drumgelloch": {
+"name": "ドラムゲロッホ"
+},
+"Plains": {
+"name": "Plains"
+},
+"Caldercruix": {
+"name": "Caldercruix"
+},
+"Forrestfield": {
+"name": "Forrestfield"
+},
+"Westcraigs": {
+"name": "Westcraigs"
+},
+"Blackridge": {
+"name": "Blackridge"
+},
+"Armadale": {
+"name": "Armadale"
+},
+"College": {
+"name": "College"
+},
+"High Street": {
+"name": "ハイ・ストリート"
+},
+"Bellgrove": {
+"name": "Bellgrove"
+},
+"Carntyne": {
+"name": "Carntyne"
+},
+"Shettleston": {
+"name": "Shettleston"
+},
+"Garrowhill": {
+"name": "Garrowhill"
+},
+"Easterhouse": {
+"name": "Easterhouse"
+},
+"Blairhill": {
+"name": "Blairhill"
+},
+"Street and Coal Mine": {
+"name": "Street and Coal Mine"
+},
+"Coatbridge Sunnyside": {
+"name": "Coatbridge Sunnyside"
+},
+"Coatdyke": {
+"name": "Coatdyke"
+},
+"Airdrie": {
+"name": "エアドリー"
+},
+"Anniesland": {
+"name": "Anniesland"
+},
+"Hyndland": {
+"name": "Hyndland"
+},
+"Partick (Rail)": {
+"name": "パーティック"
+},
+"Partick (Subway)": {
+"name": "パーティック"
+},
+"Finnieston": {
+"name": "Finnieston"
+},
+"Charing Cross (Glasgow)": {
+"name": "チャリング・クロス"
+},
+"Buchanan Street": {
+"name": "ブキャナン・ストリート"
+},
+"Bowling": {
+"name": "Bowling"
+},
+"Kilpatrick": {
+"name": "Kilpatrick"
+},
+"Singer": {
+"name": "Singer"
+},
+"Drumry": {
+"name": "Drumry"
+},
+"Drumchapel": {
+"name": "Drumchapel"
+},
+"Westerton": {
+"name": "Westerton"
+},
+"Dumbarton East": {
+"name": "ダンバートン・イースト"
+},
+"Dumbarton Central": {
+"name": "ダンバートン・セントラル"
+},
+"Dalreoch": {
+"name": "Dalreoch"
+},
+"Cardross": {
+"name": "Cardross"
+},
+"Craigendoran": {
+"name": "クレイゲンドラン"
+},
+"Helensburgh Central": {
+"name": "ヘレンズバラ・セントラル"
+},
+"Uphall": {
+"name": "Uphall"
+},
+"Livingston North": {
+"name": "リヴィングストン・ノース"
+},
+"Livingston": {
+"name": "リヴィングストン"
+},
+"Camelon": {
+"name": "Camelon"
+},
+"Falkirk (Camelon)": {
+"name": "フォルカーク"
+},
+"Falkirk Grahamston": {
+"name": "フォルカーク・グレアムストン"
+},
+"Dunning": {
+"name": "Dunning"
+},
+"Glencarse": {
+"name": "Glencarse"
+},
+"Abernethy": {
+"name": "Abernethy"
+},
+"Bridge of Earn": {
+"name": "ブリッジ・オブ・アーン"
+},
+"Abbeyhill": {
+"name": "Abbeyhill"
+},
+"Gartmore": {
+"name": "Gartmore"
+},
+"Aberlady": {
+"name": "Aberlady"
+},
+"Gullane": {
+"name": "Gullane"
+},
+"Airdrie East": {
+"name": "エアドリー・イースト"
+},
+"Airdrie Hallcraig Street": {
+"name": "Airdrie Hallcraig Street"
+},
+"Calderbank": {
+"name": "Calderbank"
+},
+"Chapelhall": {
+"name": "Chapelhall"
+},
+"Newhouse": {
+"name": "Newhouse"
+},
+"Alford": {
+"name": "アルフォード"
+},
+"Whitehouse": {
+"name": "Whitehouse"
+},
+"Kemnay": {
+"name": "Kemnay"
+},
+"Alloa": {
+"name": "アロア"
+},
+"Abercairny": {
+"name": "Abercairny"
+},
+"Innerpeffray": {
+"name": "Innerpeffray"
+},
+"Pittenzie": {
+"name": "Pittenzie"
+},
+"Madderty": {
+"name": "Madderty"
+},
+"Balgowan": {
+"name": "Balgowan"
+},
+"Methven Junction": {
+"name": "Methven Junction"
+},
+"Tibbermuir": {
+"name": "Tibbermuir"
+},
+"Almondbank": {
+"name": "Almondbank"
+},
+"Ruthven Road": {
+"name": "Ruthven Road"
+},
+"Livingston Mill": {
+"name": "リヴィングストン・ミル"
+},
+"Almondhaugh Halt": {
+"name": "Almondhaugh Halt"
+},
+"Alton Heights Junction": {
+"name": "オルトン・ハイツ・ジャンクション"
+},
+"Lesmahagow": {
+"name": "Lesmahagow"
+},
+"Alyth": {
+"name": "Alyth"
+},
+"Golf Club": {
+"name": "Golf Club"
+},
+"Jordanstone": {
+"name": "Jordanstone"
+},
+"Meigle": {
+"name": "Meigle"
+},
+"Meigle Junction": {
+"name": "Meigle Junction"
+},
+"Alyth Junction": {
+"name": "Alyth Junction"
+},
+"Annan Shawhill": {
+"name": "Annan Shawhill"
+},
+"Tarbolton": {
+"name": "Tarbolton"
+},
+"Annbank": {
+"name": "アンバンク"
+},
+"Auchincruive": {
+"name": "Auchincruive"
+},
+"Dumfries House": {
+"name": "ダンフリーズ・ハウス"
+},
+"Skares": {
+"name": "Skares"
+},
+"Ochiltree": {
+"name": "Ochiltree"
+},
+"Weston Bridge Halt": {
+"name": "ウェストン・ブリッジ停留所"
+},
+"Trabboch": {
+"name": "Trabboch"
+},
+"Drongan": {
+"name": "Drongan"
+},
+"Friockheim": {
+"name": "Friockheim"
+},
+"Colliston": {
+"name": "Colliston"
+},
+"Leysmill": {
+"name": "Leysmill"
+},
+"Guthrie": {
+"name": "Guthrie"
+},
+"Auldbar Road": {
+"name": "Auldbar Road"
+},
+"Clocksbriggs": {
+"name": "Clocksbriggs"
+},
+"Forfar": {
+"name": "フォーファー"
+},
+"Ardrossan Winton Pier": {
+"name": "Ardrossan Winton Pier"
+},
+"Ardrossan Town": {
+"name": "アードロッサン・タウン"
+},
+"Ardrossan Harbour": {
+"name": "アードロッサン・ハーバー"
+},
+"Auchterhouse": {
+"name": "Auchterhouse"
+},
+"Dava": {
+"name": "Dava"
+},
+"Dunphail": {
+"name": "Dunphail"
+},
+"Hailes": {
+"name": "Hailes"
+},
+"Colinton": {
+"name": "Colinton"
+},
+"Juniper Green": {
+"name": "Juniper Green"
+},
+"Currie": {
+"name": "Currie"
+},
+"Balerno": {
+"name": "Balerno"
+},
+"Ballathie": {
+"name": "Ballathie"
+},
+"Aberfeldy": {
+"name": "Aberfeldy"
+},
+"Balnaguard": {
+"name": "Balnaguard"
+},
+"Ballinluig": {
+"name": "Ballinluig"
+},
+"Balloch": {
+"name": "Balloch"
+},
+"Alexandria": {
+"name": "Alexandria"
+},
+"Renton": {
+"name": "Renton"
+},
+"Cromdale": {
+"name": "Cromdale"
+},
+"Banavie Pier": {
+"name": "Banavie Pier"
+},
+"Tillynaught": {
+"name": "Tillynaught"
+},
+"Ordens Halt": {
+"name": "Ordens Halt"
+},
+"Ladysbridge": {
+"name": "Ladysbridge"
+},
+"Banff": {
+"name": "バンフ"
+},
+"Bridgefoot Halt": {
+"name": "Bridgefoot Halt"
+},
+"Bangour": {
+"name": "Bangour"
+},
+"Dechmont": {
+"name": "Dechmont"
+},
+"Bankfoot": {
+"name": "Bankfoot"
+},
+"House o'Hill": {
+"name": "House o'Hill"
+},
+"Barnton Gate": {
+"name": "Barnton Gate"
+},
+"Barnton": {
+"name": "Barnton"
+},
+"Garnqueen": {
+"name": "ガーンクイーン"
+},
+"Bedlay": {
+"name": "Bedlay"
+},
+"Gartsherrie": {
+"name": "Gartsherrie"
+},
+"Pencaitland": {
+"name": "Pencaitland"
+},
+"Allangrange": {
+"name": "Allangrange"
+},
+"Munlochy": {
+"name": "Munlochy"
+},
+"Redcastle": {
+"name": "Redcastle"
+},
+"Avoch": {
+"name": "Avoch"
+},
+"Fortrose": {
+"name": "Fortrose"
+},
+"Blackston Junction": {
+"name": "Blackston Junction"
+},
+"Westfield": {
+"name": "Westfield"
+},
+"Bathgate Lower": {
+"name": "バスゲート・ロウアー"
+},
+"Manuel High Level": {
+"name": "Manuel High Level"
+},
+"Birkhill": {
+"name": "Birkhill"
+},
+"Kinneil": {
+"name": "キニール"
+},
+"Kinneil Halt": {
+"name": "キニール停留所"
+},
+"Bo'ness": {
+"name": "ボーネス"
+},
+"Ballifurth Farm": {
+"name": "Ballifurth Farm"
+},
+"Dalvey Farm": {
+"name": "Dalvey Farm"
+},
+"Grantown-on-Spey (East)": {
+"name": "Grantown-on-Spey"
+},
+"Nethy Bridge": {
+"name": "Nethy Bridge"
+},
+"Ballindalloch": {
+"name": "Ballindalloch"
+},
+"Blacksboat": {
+"name": "Blacksboat"
+},
+"Knockando": {
+"name": "Knockando"
+},
+"Gilbey's Cottages": {
+"name": "Gilbey's Cottages"
+},
+"Knockando House Halt": {
+"name": "Knockando House Halt"
+},
+"Imperial Cottages": {
+"name": "Imperial Cottages"
+},
+"Carron": {
+"name": "Carron"
+},
+"Craigellachie": {
+"name": "クレイゲラヒ"
+},
+"Boddam": {
+"name": "ボダム"
+},
+"Bullers O'Buchan Platform": {
+"name": "Bullers O'Buchan Platform"
+},
+"Longhaven": {
+"name": "Longhaven"
+},
+"Hatton": {
+"name": "ハットン"
+},
+"Pitlurg": {
+"name": "Pitlurg"
+},
+"Auchmacoy": {
+"name": "Auchmacoy"
+},
+"Ellon": {
+"name": "Ellon"
+},
+"Saughtree": {
+"name": "Saughtree"
+},
+"Brunstane": {
+"name": "Brunstane"
+},
+"Dalhousie": {
+"name": "Dalhousie"
+},
+"Eskbank": {
+"name": "Eskbank"
+},
+"Eskbank & Dalkeith": {
+"name": "Eskbank & Dalkeith"
+},
+"Gorebridge": {
+"name": "Gorebridge"
+},
+"Lasswade Road": {
+"name": "Lasswade Road"
+},
+"Newcraighall": {
+"name": "Newcraighall"
+},
+"Newtongrange": {
+"name": "Newtongrange"
+},
+"Shawfair": {
+"name": "Shawfair"
+},
+"Tynehead": {
+"name": "Tynehead"
+},
+"Heriot": {
+"name": "Heriot"
+},
+"Fountainhall": {
+"name": "Fountainhall"
+},
+"Bowland": {
+"name": "Bowland"
+},
+"Galashiels": {
+"name": "ガラシールズ"
+},
+"Stow": {
+"name": "Stow"
+},
+"Tweedbank": {
+"name": "ツイードバンク"
+},
+"Stracathro": {
+"name": "Stracathro"
+},
+"Edzell": {
+"name": "Edzell"
+},
+"Brechin": {
+"name": "ブリーヒン"
+},
+"Gallowgate Central": {
+"name": "Gallowgate Central"
+},
+"Bridgeton Central": {
+"name": "ブリッジトン・セントラル"
+},
+"Rawyards": {
+"name": "Rawyards"
+},
+"St Rollox": {
+"name": "St Rollox"
+},
+"Irongray": {
+"name": "Irongray"
+},
+"Moniaive": {
+"name": "Moniaive"
+},
+"Base Station": {
+"name": "Base"
+},
+"Sheiling / Middle": {
+"name": "Sheiling / Middle"
+},
+"Ptarmigan Station": {
+"name": "Ptarmigan"
+},
+"Bridge of Dun": {
+"name": "Bridge of Dun"
+},
+"Glenoglehead": {
+"name": "Glenoglehead"
+},
+"Cambusnethan": {
+"name": "Cambusnethan"
+},
+"Lochee": {
+"name": "Lochee"
+},
+"Deanside": {
+"name": "Deanside"
+},
+"London Road": {
+"name": "ロンドン・ロード"
+},
+"Elliot Junction": {
+"name": "Elliot Junction"
+},
+"Dolphinton": {
+"name": "ドルフィントン"
+},
+"Dunsyre": {
+"name": "Dunsyre"
+},
+"Newbigging": {
+"name": "Newbigging"
+},
+"Broomlee": {
+"name": "Broomlee"
+},
+"Macbie Hill": {
+"name": "Macbie Hill"
+},
+"Lamancha": {
+"name": "Lamancha"
+},
+"Maxwelltown": {
+"name": "マクスウェルタウン"
+},
+"Lochanhead": {
+"name": "Lochanhead"
+},
+"Killywhan": {
+"name": "Killywhan"
+},
+"Kirkgunzeon": {
+"name": "Kirkgunzeon"
+},
+"Southwick": {
+"name": "Southwick"
+},
+"Catrine": {
+"name": "Catrine"
+},
+"Kirkcowan": {
+"name": "Kirkcowan"
+},
+"Castle Douglas": {
+"name": "カースル・ダグラス"
+},
+"Dalbeattie": {
+"name": "Dalbeattie"
+},
+"Charlestown": {
+"name": "Charlestown"
+},
+"Newmains": {
+"name": "Newmains"
+},
+"Drumshoreland": {
+"name": "Drumshoreland"
+},
+"Benderloch": {
+"name": "Benderloch"
+},
+"North Connel": {
+"name": "ノース・コネル"
+},
+"Barcaldine": {
+"name": "Barcaldine"
+},
+"Creagan": {
+"name": "Creagan"
+},
+"Duror": {
+"name": "Duror"
+},
+"Kentallen": {
+"name": "Kentallen"
+},
+"Corstorphine": {
+"name": "Corstorphine"
+},
+"Pinkhill": {
+"name": "Pinkhill"
+},
+"Blairgowrie": {
+"name": "Blairgowrie"
+},
+"Rosemount": {
+"name": "Rosemount"
+},
+"Stormont Loch": {
+"name": "Stormont Loch"
+},
+"Coupar Angus": {
+"name": "Coupar Angus"
+},
+"Glenfarg": {
+"name": "Glenfarg"
+},
+"Mawcarse": {
+"name": "Mawcarse"
+},
+"Kelty": {
+"name": "Kelty"
+},
+"Maryhill": {
+"name": "Maryhill"
+},
+"Summerston": {
+"name": "Summerston"
+},
+"Gilshochill": {
+"name": "Gilshochill"
+},
+"Possilpark and Parkhouse": {
+"name": "Possilpark and Parkhouse"
+},
+"Ashfield": {
+"name": "アッシュフィールド"
+},
+"Helensburgh Upper": {
+"name": "ヘレンズバラ・アッパー"
+},
+"Rhu": {
+"name": "Rhu"
+},
+"Shandon": {
+"name": "Shandon"
+},
+"Garelochhead": {
+"name": "Garelochhead"
+},
+"Whistlefield": {
+"name": "Whistlefield"
+},
+"Glen Douglas": {
+"name": "Glen Douglas"
+},
+"Arrochar and Tarbet": {
+"name": "Arrochar and Tarbet"
+},
+"Inveruglas": {
+"name": "Inveruglas"
+},
+"Ardlui": {
+"name": "Ardlui"
+},
+"Glen Falloch": {
+"name": "Glen Falloch"
+},
+"Crianlarich": {
+"name": "クリアンラリック"
+},
+"Upper Tyndrum": {
+"name": "Upper Tyndrum"
+},
+"Bridge of Orchy": {
+"name": "Bridge of Orchy"
+},
+"Gorton": {
+"name": "Gorton"
+},
+"Rannoch": {
+"name": "Rannoch"
+},
+"Corrour": {
+"name": "Corrour"
+},
+"Tulloch": {
+"name": "Tulloch"
+},
+"Roy Bridge": {
+"name": "Roy Bridge"
+},
+"Spean Bridge": {
+"name": "スピーン・ブリッジ"
+},
+"Fort William": {
+"name": "フォート・ウィリアム"
+},
+"Powderhall": {
+"name": "Powderhall"
+},
+"Leith Walk": {
+"name": "Leith Walk"
+},
+"Easter Road": {
+"name": "Easter Road"
+},
+"Meadowbank Stadium": {
+"name": "Meadowbank Stadium"
+},
+"Piershill": {
+"name": "Piershill"
+},
+"Jock's Lodge": {
+"name": "Jock's Lodge"
+},
+"Callander": {
+"name": "カランダー"
+},
+"Balquhidder": {
+"name": "バルフィダー"
+},
+"Kingshouse": {
+"name": "Kingshouse"
+},
+"Tyndrum Lower": {
+"name": "Tyndrum Lower"
+},
+"Dalmally": {
+"name": "Dalmally"
+},
+"Loch Awe": {
+"name": "Loch Awe"
+},
+"Falls of Cruachan": {
+"name": "Falls of Cruachan"
+},
+"Taynuilt": {
+"name": "Taynuilt"
+},
+"Ach-na-Cloich": {
+"name": "Ach-na-Cloich"
+},
+"Connel Ferry": {
+"name": "コネル・フェリー"
+},
+"Oban": {
+"name": "オーバン"
+},
+"Crieff": {
+"name": "クリーフ"
+},
+"Highlandman": {
+"name": "Highlandman"
+},
+"Dreghorn": {
+"name": "Dreghorn"
+},
+"Springside": {
+"name": "Springside"
+},
+"Crosshouse": {
+"name": "Crosshouse"
+},
+"Dalmellington": {
+"name": "Dalmellington"
+},
+"Dalry Road": {
+"name": "ダルライ・ロード"
+},
+"Cunninghamhead": {
+"name": "Cunninghamhead"
+},
+"Montgreenan": {
+"name": "Montgreenan"
+},
+"Kilbirnie": {
+"name": "Kilbirnie"
+},
+"Castle Semple": {
+"name": "Castle Semple"
+},
+"Kilbarchan": {
+"name": "Kilbarchan"
+},
+"Johnstone North": {
+"name": "Johnstone North"
+},
+"Barleith": {
+"name": "Barleith"
+},
+"Newmilns": {
+"name": "Newmilns"
+},
+"Loudounhill": {
+"name": "Loudounhill"
+},
+"Drumclog": {
+"name": "Drumclog"
+},
+"Ryeland": {
+"name": "Ryeland"
+},
+"Strathaven Central": {
+"name": "ストレイヴン・セントラル"
+},
+"Banchory": {
+"name": "Banchory"
+},
+"Bieldside": {
+"name": "Bieldside"
+},
+"Crathes": {
+"name": "Crathes"
+},
+"Culter": {
+"name": "Culter"
+},
+"Dee Street": {
+"name": "ディー・ストリート"
+},
+"Drum": {
+"name": "Drum"
+},
+"Glassel": {
+"name": "Glassel"
+},
+"Holburn Street": {
+"name": "Holburn Street"
+},
+"Milltimber": {
+"name": "Milltimber"
+},
+"Park": {
+"name": "パーク"
+},
+"Pitfodels": {
+"name": "Pitfodels"
+},
+"Ruthrieston": {
+"name": "Ruthrieston"
+},
+"Torphins": {
+"name": "Torphins"
+},
+"Lumphanan": {
+"name": "Lumphanan"
+},
+"Dess": {
+"name": "Dess"
+},
+"Aboyne": {
+"name": "Aboyne"
+},
+"Ballater": {
+"name": "バラター"
+},
+"Dinnet": {
+"name": "Dinnet"
+},
+"Milton of Crathes": {
+"name": "Milton of Crathes"
+},
+"Riverside Halt": {
+"name": "リバーサイド停留所"
+},
+"Aberdeen Ferryhill": {
+"name": "アバディーン・フェリーヒル"
+},
+"Crook of Devon": {
+"name": "Crook of Devon"
+},
+"Rumbling Bridge": {
+"name": "Rumbling Bridge"
+},
+"The Mound": {
+"name": "The Mound"
+},
+"Skelbo": {
+"name": "Skelbo"
+},
+"Dornoch": {
+"name": "ドーノック"
+},
+"Embo": {
+"name": "Embo"
+},
+"Glenbuck": {
+"name": "Glenbuck"
+},
+"Inches": {
+"name": "Inches"
+},
+"Douglas West": {
+"name": "ダグラス・ウェスト"
+},
+"Happendon": {
+"name": "Happendon"
+},
+"Sandilands": {
+"name": "Sandilands"
+},
+"Lanark Racecourse": {
+"name": "ラナーク・競馬場"
+},
+"Strathisla Mills": {
+"name": "Strathisla Mills"
+},
+"Longmorn": {
+"name": "Longmorn"
+},
+"Coleburn": {
+"name": "Coleburn"
+},
+"Birchfield Halt": {
+"name": "Birchfield Halt"
+},
+"Rothes": {
+"name": "Rothes"
+},
+"Dandaleith": {
+"name": "Dandaleith"
+},
+"Lochmaben": {
+"name": "Lochmaben"
+},
+"Locharbriggs": {
+"name": "Locharbriggs"
+},
+"Amisfield": {
+"name": "Amisfield"
+},
+"Shieldhill": {
+"name": "Shieldhill"
+},
+"Doune": {
+"name": "Doune"
+},
+"Kingsmuir": {
+"name": "Kingsmuir"
+},
+"Kirkbuddo": {
+"name": "Kirkbuddo"
+},
+"Gagie": {
+"name": "Gagie"
+},
+"Kingennie": {
+"name": "Kingennie"
+},
+"Newtyle": {
+"name": "Newtyle"
+},
+"Baldragon": {
+"name": "Baldragon"
+},
+"Dronley": {
+"name": "Dronley"
+},
+"Fairmuir Junction": {
+"name": "Fairmuir Junction"
+},
+"Parkhill": {
+"name": "Parkhill"
+},
+"Maud Junction": {
+"name": "Maud Junction"
+},
+"Calderwood Glen": {
+"name": "Calderwood Glen"
+},
+"Thornliebank": {
+"name": "Thornliebank"
+},
+"Giffnock": {
+"name": "Giffnock"
+},
+"Clarkston": {
+"name": "Clarkston"
+},
+"Busby": {
+"name": "バズビー"
+},
+"East Kilbride": {
+"name": "イースト・キルブライド"
+},
+"Hairmyres": {
+"name": "Hairmyres"
+},
+"Thorntonhall": {
+"name": "Thorntonhall"
+},
+"Leven": {
+"name": "レーヴェン"
+},
+"Lundin Links": {
+"name": "Lundin Links"
+},
+"Largo": {
+"name": "Largo"
+},
+"Kilconquhar": {
+"name": "Kilconquhar"
+},
+"Elie": {
+"name": "Elie"
+},
+"St. Monance": {
+"name": "St. Monance"
+},
+"Pittenweem": {
+"name": "Pittenweem"
+},
+"Anstruther": {
+"name": "Anstruther"
+},
+"Crail": {
+"name": "Crail"
+},
+"Kingsbarns": {
+"name": "Kingsbarns"
+},
+"Boarhills": {
+"name": "Boarhills"
+},
+"Stravithie": {
+"name": "Stravithie"
+},
+"Mount Melville": {
+"name": "Mount Melville"
+},
+"St Andrews (New)": {
+"name": "セント・アンドリューズ"
+},
+"Merchiston": {
+"name": "Merchiston"
+},
+"Edinburgh Princes Street": {
+"name": "エディンバラ・プリンセス・ストリート"
+},
+"Newington": {
+"name": "Newington"
+},
+"Blackford Hill": {
+"name": "Blackford Hill"
+},
+"Morningside Road": {
+"name": "モーニングサイド・ロード"
+},
+"Craiglockhart": {
+"name": "Craiglockhart"
+},
+"Gorgie East": {
+"name": "Gorgie East"
+},
+"Newhaven": {
+"name": "ニューヘイヴン"
+},
+"Ocean Terminal": {
+"name": "Ocean Terminal"
+},
+"Port of Leith": {
+"name": "ポート・オブ・リース"
+},
+"The Shore": {
+"name": "The Shore"
+},
+"Foot of the Walk": {
+"name": "Foot of the Walk"
+},
+"Balfour Street": {
+"name": "Balfour Street"
+},
+"McDonald Road": {
+"name": "McDonald Road"
+},
+"Picardy Place": {
+"name": "Picardy Place"
+},
+"St Andrew Square": {
+"name": "St Andrew Square"
+},
+"Princes Street": {
+"name": "プリンセス・ストリート"
+},
+"West End": {
+"name": "ウェスト・エンド"
+},
+"Murrayfield Stadium": {
+"name": "Murrayfield Stadium"
+},
+"Edinburgh Park Central": {
+"name": "エディンバラ・パーク・セントラル"
+},
+"Gyle Centre": {
+"name": "Gyle Centre"
+},
+"Gogarburn": {
+"name": "Gogarburn"
+},
+"Ingliston Park & Ride": {
+"name": "Ingliston Park & Ride"
+},
+"Edinburgh Airport": {
+"name": "エディンバラ空港"
+},
+"Stobs": {
+"name": "Stobs"
+},
+"St. Boswells": {
+"name": "セント・ボズウェルズ"
+},
+"Newstead": {
+"name": "Newstead"
+},
+"Cairney": {
+"name": "Cairney"
+},
+"Millerhill": {
+"name": "Millerhill"
+},
+"Niddrie": {
+"name": "Niddrie"
+},
+"Collessie": {
+"name": "Collessie"
+},
+"Lindores": {
+"name": "Lindores"
+},
+"Newburgh": {
+"name": "Newburgh"
+},
+"Glencorse": {
+"name": "Glencorse"
+},
+"Roslin": {
+"name": "Roslin"
+},
+"Kilmacolm": {
+"name": "Kilmacolm"
+},
+"Glenbarry": {
+"name": "Glenbarry"
+},
+"Cornhill": {
+"name": "Cornhill"
+},
+"Portsoy": {
+"name": "Portsoy"
+},
+"Broomieknowe": {
+"name": "Broomieknowe"
+},
+"Eyemouth": {
+"name": "Eyemouth"
+},
+"Helmsdale": {
+"name": "Helmsdale"
+},
+"West Helmsdale": {
+"name": "West Helmsdale"
+},
+"Wick": {
+"name": "ウィック"
+},
+"Bilbster": {
+"name": "Bilbster"
+},
+"Watten": {
+"name": "Watten"
+},
+"Bower": {
+"name": "Bower"
+},
+"Georgemas Junction": {
+"name": "Georgemas Junction"
+},
+"Halkirk": {
+"name": "Halkirk"
+},
+"Scotscalder": {
+"name": "Scotscalder"
+},
+"Salzcraggie Halt": {
+"name": "Salzcraggie Halt"
+},
+"Loth": {
+"name": "Loth"
+},
+"Brora": {
+"name": "Brora"
+},
+"Fearn": {
+"name": "Fearn"
+},
+"Nigg": {
+"name": "Nigg"
+},
+"Dunrobin Castle": {
+"name": "Dunrobin Castle"
+},
+"Kildary": {
+"name": "Kildary"
+},
+"Bunchrew": {
+"name": "Bunchrew"
+},
+"Clachnaharry": {
+"name": "Clachnaharry"
+},
+"Delny": {
+"name": "Delny"
+},
+"Golspie": {
+"name": "Golspie"
+},
+"Invergordon": {
+"name": "Invergordon"
+},
+"Lentran": {
+"name": "Lentran"
+},
+"Meikle Ferry": {
+"name": "Meikle Ferry"
+},
+"Tain": {
+"name": "Tain"
+},
+"Alness": {
+"name": "Alness"
+},
+"Beauly": {
+"name": "Beauly"
+},
+"Clunes": {
+"name": "Clunes"
+},
+"Edderton": {
+"name": "Edderton"
+},
+"Evanton": {
+"name": "Evanton"
+},
+"Foulis": {
+"name": "Foulis"
+},
+"Kildonan": {
+"name": "Kildonan"
+},
+"Muir of Ord": {
+"name": "Muir of Ord"
+},
+"Conon Bridge": {
+"name": "Conon Bridge"
+},
+"Dingwall": {
+"name": "ディングウォール"
+},
+"Borrobol": {
+"name": "Borrobol"
+},
+"Rogart": {
+"name": "Rogart"
+},
+"Ardgay": {
+"name": "Ardgay"
+},
+"Culrain": {
+"name": "Culrain"
+},
+"Invershin": {
+"name": "Invershin"
+},
+"Lairg": {
+"name": "Lairg"
+},
+"Kinbrace": {
+"name": "Kinbrace"
+},
+"Altnabreac": {
+"name": "Altnabreac"
+},
+"Forsinard": {
+"name": "Forsinard"
+},
+"Hoy": {
+"name": "Hoy"
+},
+"Thurso": {
+"name": "サーソー"
+},
+"Auchtermuchty": {
+"name": "Auchtermuchty"
+},
+"Strathmiglo": {
+"name": "Strathmiglo"
+},
+"Gateside": {
+"name": "Gateside"
+},
+"Thornton": {
+"name": "ソーントン"
+},
+"Cardenden": {
+"name": "Cardenden"
+},
+"Lochgelly": {
+"name": "Lochgelly"
+},
+"Cowdenbeath": {
+"name": "カウデンビース"
+},
+"Crossgates": {
+"name": "Crossgates"
+},
+"Dunfermline Queen Margaret": {
+"name": "Dunfermline Queen Margaret"
+},
+"Dunfermline City": {
+"name": "ダンファームリン・シティ"
+},
+"Rosyth": {
+"name": "Rosyth"
+},
+"Niddry": {
+"name": "Niddry"
+},
+"Fisherrow": {
+"name": "Fisherrow"
+},
+"Balnacoul Halt": {
+"name": "Balnacoul Halt"
+},
+"Fochabers Town": {
+"name": "Fochabers Town"
+},
+"Careston": {
+"name": "Careston"
+},
+"Tannadice": {
+"name": "Tannadice"
+},
+"Justinhaugh": {
+"name": "Justinhaugh"
+},
+"Jamestown": {
+"name": "Jamestown"
+},
+"Caldarvan": {
+"name": "Caldarvan"
+},
+"Drymen": {
+"name": "Drymen"
+},
+"Gartness": {
+"name": "Gartness"
+},
+"Garlieston": {
+"name": "Garlieston"
+},
+"Riccarton and Craigie": {
+"name": "Riccarton and Craigie"
+},
+"Giffen": {
+"name": "Giffen"
+},
+"Lugton": {
+"name": "Lugton"
+},
+"Gorbals Junction": {
+"name": "Gorbals Junction"
+},
+"Gorbals": {
+"name": "Gorbals"
+},
+"Southside": {
+"name": "Southside"
+},
+"Kelvinbridge": {
+"name": "Kelvinbridge"
+},
+"Botanic Gardens": {
+"name": "Botanic Gardens"
+},
+"Kirklee": {
+"name": "Kirklee"
+},
+"Maryhill Central": {
+"name": "Maryhill Central"
+},
+"Kilmany": {
+"name": "Kilmany"
+},
+"Luthrie": {
+"name": "Luthrie"
+},
+"Dalchonzie": {
+"name": "Dalchonzie"
+},
+"Lochearnhead": {
+"name": "Lochearnhead"
+},
+"St Fillans": {
+"name": "St Fillans"
+},
+"Muthill": {
+"name": "Muthill"
+},
+"Strageath": {
+"name": "Strageath"
+},
+"Tullibardine": {
+"name": "Tullibardine"
+},
+"Dalkeith": {
+"name": "Dalkeith"
+},
+"Fort George": {
+"name": "Fort George"
+},
+"Gourock": {
+"name": "グーロック"
+},
+"Thornbright Halt": {
+"name": "Thornbright Halt"
+},
+"Grangemouth": {
+"name": "Grangemouth"
+},
+"Granton": {
+"name": "Granton"
+},
+"Trinity": {
+"name": "Trinity"
+},
+"Craigleith": {
+"name": "Craigleith"
+},
+"Murrayfield": {
+"name": "Murrayfield"
+},
+"Cullen": {
+"name": "Cullen"
+},
+"Glassaugh": {
+"name": "Glassaugh"
+},
+"Tochieneal": {
+"name": "Tochieneal"
+},
+"Garmouth": {
+"name": "Garmouth"
+},
+"Urquhart": {
+"name": "Urquhart"
+},
+"Calcots": {
+"name": "Calcots"
+},
+"Port Glasgow Upper": {
+"name": "ポート・グラスゴー・アッパー"
+},
+"Lynedoch": {
+"name": "Lynedoch"
+},
+"Greenock Princes Pier": {
+"name": "グリーノック・プリンセス・ピア"
+},
+"Guardbridge": {
+"name": "Guardbridge"
+},
+"Halbeath": {
+"name": "Halbeath"
+},
+"Mount Vernon North": {
+"name": "Mount Vernon North"
+},
+"Broomhouse": {
+"name": "Broomhouse"
+},
+"Calderpark": {
+"name": "Calderpark"
+},
+"Maryville": {
+"name": "Maryville"
+},
+"Uddingston West": {
+"name": "アディングストン・ウェスト"
+},
+"Uddingston East": {
+"name": "アディングストン・イースト"
+},
+"Bothwell": {
+"name": "Bothwell"
+},
+"Burnbank": {
+"name": "Burnbank"
+},
+"Crow Road": {
+"name": "Crow Road"
+},
+"Kelvinside": {
+"name": "Kelvinside"
+},
+"Partick West": {
+"name": "パーティック・ウェスト"
+},
+"Possil": {
+"name": "Possil"
+},
+"Penicuik": {
+"name": "ペニクイク"
+},
+"Auchendinny": {
+"name": "Auchendinny"
+},
+"Rosslyn Castle": {
+"name": "Rosslyn Castle"
+},
+"Gallowgate": {
+"name": "Gallowgate"
+},
+"Cairntable": {
+"name": "Cairntable"
+},
+"Holehouse Junction": {
+"name": "Holehouse Junction"
+},
+"Calder": {
+"name": "コルダー"
+},
+"Inveramsay": {
+"name": "インヴァラムジー"
+},
+"Wartle": {
+"name": "Wartle"
+},
+"Rothienorman": {
+"name": "Rothienorman"
+},
+"Fyvie": {
+"name": "Fyvie"
+},
+"Auchterless": {
+"name": "Auchterless"
+},
+"Turriff": {
+"name": "Turriff"
+},
+"Plaidy": {
+"name": "Plaidy"
+},
+"King Edward": {
+"name": "King Edward"
+},
+"Banff Bridge": {
+"name": "バンフ・ブリッジ"
+},
+"Macduff": {
+"name": "マクダフ"
+},
+"Lethenty": {
+"name": "Lethenty"
+},
+"Fingask": {
+"name": "Fingask"
+},
+"Old Meldrum": {
+"name": "Old Meldrum"
+},
+"Craignure": {
+"name": "Craignure"
+},
+"Torosay": {
+"name": "Torosay"
+},
+"Nisbet": {
+"name": "Nisbet"
+},
+"Kirkbank": {
+"name": "Kirkbank"
+},
+"Aultmore": {
+"name": "Aultmore"
+},
+"Enzie": {
+"name": "Enzie"
+},
+"Drybridge Platform": {
+"name": "Drybridge Platform"
+},
+"Rathven": {
+"name": "Rathven"
+},
+"Keith Town": {
+"name": "キース・タウン"
+},
+"Auchindachy": {
+"name": "Auchindachy"
+},
+"Towiemore": {
+"name": "Towiemore"
+},
+"Drummuir": {
+"name": "Drummuir"
+},
+"Drummuir Curlers' Platform": {
+"name": "Drummuir Curlers' Platform"
+},
+"Dufftown": {
+"name": "ダフタウン"
+},
+"Rutherford": {
+"name": "Rutherford"
+},
+"Kelso": {
+"name": "ケルソ"
+},
+"Sprouston": {
+"name": "Sprouston"
+},
+"Carham": {
+"name": "Carham"
+},
+"Bardowie": {
+"name": "Bardowie"
+},
+"Balmore": {
+"name": "Balmore"
+},
+"Torrance": {
+"name": "Torrance"
+},
+"Twechar": {
+"name": "Twechar"
+},
+"Brackenhills": {
+"name": "Brackenhills"
+},
+"Glengarnock High": {
+"name": "Glengarnock High"
+},
+"Kilbirnie South": {
+"name": "Kilbirnie South"
+},
+"Loch Tay": {
+"name": "Loch Tay"
+},
+"Killin": {
+"name": "Killin"
+},
+"Gatehead": {
+"name": "Gatehead"
+},
+"Drybridge": {
+"name": "Drybridge"
+},
+"Kilsyth Old": {
+"name": "Kilsyth Old"
+},
+"Kilsyth New": {
+"name": "Kilsyth New"
+},
+"Colzium": {
+"name": "Colzium"
+},
+"Banknock": {
+"name": "Banknock"
+},
+"Bonnybridge Central": {
+"name": "Bonnybridge Central"
+},
+"Dennyloanhead": {
+"name": "Dennyloanhead"
+},
+"Stevenston": {
+"name": "Stevenston"
+},
+"Saltcoats": {
+"name": "Saltcoats"
+},
+"Ardrossan South Beach": {
+"name": "アードロッサン・サウス・ビーチ"
+},
+"West Kilbride": {
+"name": "ウェスト・キルブライド"
+},
+"Fairlie": {
+"name": "Fairlie"
+},
+"Largs": {
+"name": "ラーグス"
+},
+"Dubton": {
+"name": "Dubton"
+},
+"Farnell Road": {
+"name": "Farnell Road"
+},
+"Glasterlaw": {
+"name": "Glasterlaw"
+},
+"Hillside": {
+"name": "Hillside"
+},
+"Kirriemuir Junction": {
+"name": "Kirriemuir Junction"
+},
+"Glamis": {
+"name": "Glamis"
+},
+"Eassie": {
+"name": "Eassie"
+},
+"Leason Hill": {
+"name": "Leason Hill"
+},
+"Kirkinch": {
+"name": "Kirkinch"
+},
+"Washington": {
+"name": "ワシントン"
+},
+"Ardler": {
+"name": "Ardler"
+},
+"Woodside and Burrelton": {
+"name": "Woodside and Burrelton"
+},
+"Cargill": {
+"name": "Cargill"
+},
+"Stanley Junction": {
+"name": "スタンリー・ジャンクション"
+},
+"Tillyfourie": {
+"name": "Tillyfourie"
+},
+"Monymusk": {
+"name": "Monymusk"
+},
+"Kirkcudbright": {
+"name": "カークーブリー"
+},
+"Bridge of Dee": {
+"name": "ブリッジ・オブ・ディー"
+},
+"Tarff": {
+"name": "Tarff"
+},
+"Kirriemuir": {
+"name": "Kirriemuir"
+},
+"Achterneed": {
+"name": "Achterneed"
+},
+"Garve": {
+"name": "Garve"
+},
+"Lochluichart": {
+"name": "Lochluichart"
+},
+"Achanalt": {
+"name": "Achanalt"
+},
+"Achnasheen": {
+"name": "Achnasheen"
+},
+"Achnashellach": {
+"name": "Achnashellach"
+},
+"Strathcarron": {
+"name": "Strathcarron"
+},
+"Attadale": {
+"name": "Attadale"
+},
+"Stromeferry": {
+"name": "Stromeferry"
+},
+"Duncraig": {
+"name": "Duncraig"
+},
+"Plockton": {
+"name": "Plockton"
+},
+"Duirinish": {
+"name": "Duirinish"
+},
+"Kyle of Lochalsh": {
+"name": "カイル・オブ・ロハルシュ"
+},
+"Lanark": {
+"name": "ラナーク"
+},
+"Lugton High": {
+"name": "Lugton High"
+},
+"Ardrossan Montgomerie Pier": {
+"name": "Ardrossan Montgomerie Pier"
+},
+"Ardrossan North": {
+"name": "アードロッサン・ノース"
+},
+"Auchenmade": {
+"name": "Auchenmade"
+},
+"Kilwinning East": {
+"name": "キルウィニング・イースト"
+},
+"Saltcoats North": {
+"name": "Saltcoats North"
+},
+"Stevenston Moorpark": {
+"name": "Stevenston Moorpark"
+},
+"Old Kilpatrick": {
+"name": "Old Kilpatrick"
+},
+"Dalmuir Riverside": {
+"name": "Dalmuir Riverside"
+},
+"Kilbowie": {
+"name": "Kilbowie"
+},
+"Clydebank Riverside": {
+"name": "Clydebank Riverside"
+},
+"Yoker Ferry": {
+"name": "Yoker Ferry"
+},
+"Scotstoun West": {
+"name": "Scotstoun West"
+},
+"Scotstoun East": {
+"name": "Scotstoun East"
+},
+"Whiteinch Riverside": {
+"name": "Whiteinch Riverside"
+},
+"Partick Central": {
+"name": "パーティック・セントラル"
+},
+"Larkhall": {
+"name": "ラークホール"
+},
+"Merryton": {
+"name": "Merryton"
+},
+"Chatelherault": {
+"name": "Chatelherault"
+},
+"Lathalmond Halt": {
+"name": "Lathalmond Halt"
+},
+"Wanlockhead": {
+"name": "Wanlockhead"
+},
+"Elvanfoot": {
+"name": "Elvanfoot"
+},
+"Glengonnar": {
+"name": "Glengonnar"
+},
+"Leadhills": {
+"name": "レッドヒルズ"
+},
+"East Pilton": {
+"name": "East Pilton"
+},
+"Granton Road": {
+"name": "Granton Road"
+},
+"Leith North": {
+"name": "リース・ノース"
+},
+"Leith Central": {
+"name": "リース・セントラル"
+},
+"Easter Road Park": {
+"name": "Easter Road Park"
+},
+"Lennoxtown (Old)": {
+"name": "Lennoxtown"
+},
+"Larkhall East": {
+"name": "ラークホール・イースト"
+},
+"Tillietudlem": {
+"name": "Tillietudlem"
+},
+"Brocketsbrae": {
+"name": "Brocketsbrae"
+},
+"Auchenheath": {
+"name": "Auchenheath"
+},
+"Dalserf": {
+"name": "Dalserf"
+},
+"Netherburn": {
+"name": "Netherburn"
+},
+"Cameron Bridge": {
+"name": "Cameron Bridge"
+},
+"Bridgeton": {
+"name": "ブリッジトン"
+},
+"Haddington": {
+"name": "Haddington"
+},
+"Barrmill": {
+"name": "Barrmill"
+},
+"Beith Town": {
+"name": "Beith Town"
+},
+"Fergueslie": {
+"name": "Fergueslie"
+},
+"Stanely": {
+"name": "Stanely"
+},
+"Glenfield": {
+"name": "Glenfield"
+},
+"Barrhead Central": {
+"name": "Barrhead Central"
+},
+"Barrhead (New)": {
+"name": "Barrhead"
+},
+"Barrhead South": {
+"name": "Barrhead South"
+},
+"Bearsden": {
+"name": "Bearsden"
+},
+"Hillfoot": {
+"name": "Hillfoot"
+},
+"Milngavie": {
+"name": "Milngavie"
+},
+"Kelvindale": {
+"name": "Kelvindale"
+},
+"Methil": {
+"name": "Methil"
+},
+"Methven": {
+"name": "Methven"
+},
+"Sheriffhall": {
+"name": "Sheriffhall"
+},
+"Moffat": {
+"name": "Moffat"
+},
+"Kirkintilloch Basin": {
+"name": "Kirkintilloch Basin"
+},
+"Bents": {
+"name": "Bents"
+},
+"Foulshiels": {
+"name": "Foulshiels"
+},
+"Longridge": {
+"name": "Longridge"
+},
+"Whitburn": {
+"name": "Whitburn"
+},
+"Blackhall": {
+"name": "Blackhall"
+},
+"Davies Dyke": {
+"name": "Davies Dyke"
+},
+"Morningside": {
+"name": "モーニングサイド"
+},
+"Stirling Road": {
+"name": "スターリング・ロード"
+},
+"Blantyre": {
+"name": "Blantyre"
+},
+"Hamilton West": {
+"name": "ハミルトン・ウェスト"
+},
+"Hamilton Central": {
+"name": "ハミルトン・セントラル"
+},
+"Airbles": {
+"name": "Airbles"
+},
+"Motherwell Bridge": {
+"name": "マザーウェル・ブリッジ"
+},
+"Queens Park": {
+"name": "クイーンズ・パーク"
+},
+"Crosshill": {
+"name": "Crosshill"
+},
+"Mount Florida": {
+"name": "Mount Florida"
+},
+"Cathcart": {
+"name": "カスカート"
+},
+"Langside": {
+"name": "Langside"
+},
+"Pollokshaws East": {
+"name": "Pollokshaws East"
+},
+"Shawlands": {
+"name": "Shawlands"
+},
+"Maxwell Park": {
+"name": "Maxwell Park"
+},
+"Pollokshields West": {
+"name": "Pollokshields West"
+},
+"Cronberry": {
+"name": "Cronberry"
+},
+"Lugar": {
+"name": "Lugar"
+},
+"Commondyke": {
+"name": "Commondyke"
+},
+"Muirkirk": {
+"name": "ミュアカーク"
+},
+"Muirend": {
+"name": "Muirend"
+},
+"Williamwood": {
+"name": "Williamwood"
+},
+"Whitecraigs": {
+"name": "Whitecraigs"
+},
+"Patterton": {
+"name": "Patterton"
+},
+"Lyoncross": {
+"name": "Lyoncross"
+},
+"Balgray": {
+"name": "Balgray"
+},
+"Neilston": {
+"name": "ニールストン"
+},
+"Wormit": {
+"name": "Wormit"
+},
+"Newport-on-Tay East": {
+"name": "ニューポート・オン・テイ・イースト"
+},
+"Tayport": {
+"name": "テイポート"
+},
+"Kings Park": {
+"name": "キングズ・パーク"
+},
+"Croftfoot": {
+"name": "Croftfoot"
+},
+"Burnside": {
+"name": "Burnside"
+},
+"Kirkhill": {
+"name": "Kirkhill"
+},
+"Loanhead": {
+"name": "ローンヘッド"
+},
+"Gilmerton": {
+"name": "Gilmerton"
+},
+"North Berwick": {
+"name": "ノース・ベリック"
+},
+"Leith Citadel": {
+"name": "Leith Citadel"
+},
+"Gifford": {
+"name": "Gifford"
+},
+"Humbie": {
+"name": "Humbie"
+},
+"Saltoun": {
+"name": "Saltoun"
+},
+"Potterhill": {
+"name": "Potterhill"
+},
+"Paisley St James": {
+"name": "ペイズリー・セント・ジェームズ"
+},
+"Bishopton": {
+"name": "Bishopton"
+},
+"Langbank": {
+"name": "Langbank"
+},
+"Woodhall": {
+"name": "Woodhall"
+},
+"Port Glasgow": {
+"name": "ポート・グラスゴー"
+},
+"Bogston": {
+"name": "Bogston"
+},
+"Cartsdyke": {
+"name": "Cartsdyke"
+},
+"Greenock Central": {
+"name": "グリーノック・セントラル"
+},
+"Greenock West": {
+"name": "グリーノック・ウェスト"
+},
+"Fort Matilda": {
+"name": "Fort Matilda"
+},
+"Cairnhill Bridge": {
+"name": "Cairnhill Bridge"
+},
+"Symington": {
+"name": "Symington"
+},
+"Coulter": {
+"name": "Coulter"
+},
+"Biggar": {
+"name": "Biggar"
+},
+"Stobo": {
+"name": "Stobo"
+},
+"Lyne": {
+"name": "ライン"
+},
+"Eddleston": {
+"name": "Eddleston"
+},
+"Peebles West": {
+"name": "ピーブルズ・ウェスト"
+},
+"Cardrona": {
+"name": "Cardrona"
+},
+"Bonnyrigg": {
+"name": "Bonnyrigg"
+},
+"Peebles": {
+"name": "ピーブルズ"
+},
+"Pomathorn": {
+"name": "Pomathorn"
+},
+"Rosewell and Hawthornden": {
+"name": "Rosewell and Hawthornden"
+},
+"Rosslynlee": {
+"name": "Rosslynlee"
+},
+"Plean": {
+"name": "Plean"
+},
+"Portobello": {
+"name": "Portobello"
+},
+"Portpatrick Harbour": {
+"name": "ポートパトリック・ハーバー"
+},
+"Portpatrick": {
+"name": "ポートパトリック"
+},
+"Creetown": {
+"name": "Creetown"
+},
+"Gatehouse of Fleet": {
+"name": "Gatehouse of Fleet"
+},
+"Glenluce": {
+"name": "Glenluce"
+},
+"Palnure": {
+"name": "Palnure"
+},
+"New Galloway": {
+"name": "New Galloway"
+},
+"Crossmichael": {
+"name": "Crossmichael"
+},
+"Parton": {
+"name": "Parton"
+},
+"Colfin": {
+"name": "Colfin"
+},
+"Ratho High Level": {
+"name": "Ratho High Level"
+},
+"Ratho Low Level": {
+"name": "Ratho Low Level"
+},
+"Kirkliston": {
+"name": "Kirkliston"
+},
+"Renfrew Wharf": {
+"name": "Renfrew Wharf"
+},
+"Renfrew Fulbar Street": {
+"name": "Renfrew Fulbar Street"
+},
+"Renfrew Porterfield": {
+"name": "Renfrew Porterfield"
+},
+"South Renfrew": {
+"name": "South Renfrew"
+},
+"Sandyford": {
+"name": "Sandyford"
+},
+"Paisley Abercorn": {
+"name": "Paisley Abercorn"
+},
+"King's Inch": {
+"name": "King's Inch"
+},
+"Canonbie": {
+"name": "Canonbie"
+},
+"Gilnockie": {
+"name": "Gilnockie"
+},
+"Langholm": {
+"name": "Langholm"
+},
+"Whifflet Upper": {
+"name": "ウィフレット・アッパー"
+},
+"Cruden Bay": {
+"name": "Cruden Bay"
+},
+"Exhibition Centre": {
+"name": "Exhibition Centre"
+},
+"Anderston": {
+"name": "Anderston"
+},
+"Argyle Street": {
+"name": "Argyle Street"
+},
+"Dalmarnock": {
+"name": "Dalmarnock"
+},
+"Rutherglen": {
+"name": "ラザグレン"
+},
+"Scotland Street": {
+"name": "スコットランド・ストリート"
+},
+"Canal Street": {
+"name": "Canal Street"
+},
+"Paisley Canal": {
+"name": "Paisley Canal"
+},
+"Hawkhead": {
+"name": "Hawkhead"
+},
+"Crookston": {
+"name": "Crookston"
+},
+"Mosspark": {
+"name": "Mosspark"
+},
+"Corkerhill": {
+"name": "Corkerhill"
+},
+"Dumbreck": {
+"name": "Dumbreck"
+},
+"Airdrie Leaend": {
+"name": "Airdrie Leaend"
+},
+"Commonhead": {
+"name": "Commonhead"
+},
+"Whiterigg": {
+"name": "Whiterigg"
+},
+"Arbuckle": {
+"name": "Arbuckle"
+},
+"Arden": {
+"name": "Arden"
+},
+"Longriggend": {
+"name": "Longriggend"
+},
+"Slamannan": {
+"name": "スラマナン"
+},
+"Glenellrig": {
+"name": "Glenellrig"
+},
+"Avonbridge": {
+"name": "Avonbridge"
+},
+"Bowhouse": {
+"name": "Bowhouse"
+},
+"Causewayend": {
+"name": "Causewayend"
+},
+"Manuel Low Level": {
+"name": "Manuel Low Level"
+},
+"Smeaton": {
+"name": "Smeaton"
+},
+"Ormiston": {
+"name": "Ormiston"
+},
+"Winton": {
+"name": "Winton"
+},
+"Macmerry": {
+"name": "Macmerry"
+},
+"New Halls": {
+"name": "New Halls"
+},
+"South Queensferry": {
+"name": "サウス・クイーンズフェリー"
+},
+"Port Edgar": {
+"name": "Port Edgar"
+},
+"Gairlochy": {
+"name": "Gairlochy"
+},
+"Invergloy Platform": {
+"name": "Invergloy Platform"
+},
+"Aberchalder": {
+"name": "Aberchalder"
+},
+"Fort Augustus": {
+"name": "フォート・オーガスタス"
+},
+"Invergarry": {
+"name": "Invergarry"
+},
+"Alexandra Parade": {
+"name": "Alexandra Parade"
+},
+"Duke Street": {
+"name": "Duke Street"
+},
+"St Andrews Links": {
+"name": "セント・アンドリューズ・リンクス"
+},
+"St Enoch": {
+"name": "St Enoch"
+},
+"Gordon": {
+"name": "ゴードン"
+},
+"Marchmont": {
+"name": "Marchmont"
+},
+"Duns": {
+"name": "Duns"
+},
+"Chirnsidebridge": {
+"name": "Chirnsidebridge"
+},
+"Edrom": {
+"name": "Edrom"
+},
+"Reston Junction": {
+"name": "レストン・ジャンクション"
+},
+"Cairneyhill": {
+"name": "Cairneyhill"
+},
+"Torryburn": {
+"name": "Torryburn"
+},
+"Culross": {
+"name": "Culross"
+},
+"Kincardine": {
+"name": "キンカーディン"
+},
+"Kilbagie": {
+"name": "Kilbagie"
+},
+"Clackmannan and Kennet": {
+"name": "Clackmannan and Kennet"
+},
+"Blackgrange": {
+"name": "Blackgrange"
+},
+"Cambus": {
+"name": "Cambus"
+},
+"Causewayhead": {
+"name": "Causewayhead"
+},
+"Stonehouse": {
+"name": "Stonehouse"
+},
+"Stranraer Town": {
+"name": "ストランラー・タウン"
+},
+"Strathaven North": {
+"name": "ストレイヴン・ノース"
+},
+"Glassford": {
+"name": "Glassford"
+},
+"Quarter": {
+"name": "Quarter"
+},
+"Meikle Earnock": {
+"name": "Meikle Earnock"
+},
+"High Blantyre": {
+"name": "High Blantyre"
+},
+"Boat of Garten": {
+"name": "ボート・オブ・ガーテン"
+},
+"Broomhill": {
+"name": "Broomhill"
+},
+"Govan": {
+"name": "Govan"
+},
+"Ibrox": {
+"name": "Ibrox"
+},
+"Cessnock": {
+"name": "Cessnock"
+},
+"Kinning Park": {
+"name": "Kinning Park"
+},
+"Shields Road": {
+"name": "シールズ・ロード"
+},
+"Bridge Street": {
+"name": "ブリッジ・ストリート"
+},
+"Cowcaddens": {
+"name": "Cowcaddens"
+},
+"St Georges Cross": {
+"name": "St Georges Cross"
+},
+"Hillhead": {
+"name": "Hillhead"
+},
+"Kelvinhall": {
+"name": "Kelvinhall"
+},
+"Partick": {
+"name": "パーティック"
+},
+"Leuchars (Old)": {
+"name": "ルーカーズ"
+},
+"St Leonards": {
+"name": "St Leonards"
+},
+"Maybole Junction": {
+"name": "Maybole Junction"
+},
+"Hollybush": {
+"name": "Hollybush"
+},
+"Patna": {
+"name": "Patna"
+},
+"Waterside": {
+"name": "ウォーターサイド"
+},
+"Newcastleton": {
+"name": "Newcastleton"
+},
+"Riccarton Junction": {
+"name": "Riccarton Junction"
+},
+"Steele Road": {
+"name": "Steele Road"
+},
+"Hawick": {
+"name": "ホーイック"
+},
+"Hassendean": {
+"name": "Hassendean"
+},
+"Belses": {
+"name": "Belses"
+},
+"Charlesfield Halt": {
+"name": "Charlesfield Halt"
+},
+"Bonnington": {
+"name": "Bonnington"
+},
+"Inverkip": {
+"name": "Inverkip"
+},
+"Wemyss Bay": {
+"name": "ウィームズ・ベイ"
+},
+"IBM": {
+"name": "IBM"
+},
+"Ravenscraig": {
+"name": "Ravenscraig"
+},
+"Branchton": {
+"name": "Branchton"
+},
+"Drumfrochar": {
+"name": "Drumfrochar"
+},
+"Whinhill": {
+"name": "Whinhill"
+},
+"Wemyss Castle": {
+"name": "ウィームズ・カースル"
+},
+"West Wemyss": {
+"name": "ウェスト・ウィームズ"
+},
+"Thornton Junction": {
+"name": "ソーントン・ジャンクション"
+},
+"Banavie": {
+"name": "Banavie"
+},
+"Corpach": {
+"name": "Corpach"
+},
+"Glenfinnan": {
+"name": "グレンフィナン"
+},
+"Loch Eil Outward Bound": {
+"name": "Loch Eil Outward Bound"
+},
+"Locheilside": {
+"name": "Locheilside"
+},
+"Lech-a-Vuie": {
+"name": "Lech-a-Vuie"
+},
+"Lochailort": {
+"name": "Lochailort"
+},
+"Beasdale": {
+"name": "Beasdale"
+},
+"Mallaig": {
+"name": "マレイグ"
+},
+"Morar": {
+"name": "Morar"
+},
+"Arisaig": {
+"name": "Arisaig"
+},
+"Geoff's Halt": {
+"name": "Geoff's Halt"
+},
+"Muggles Meet": {
+"name": "Muggles Meet"
+},
+"Kirkwood": {
+"name": "Kirkwood"
+},
+"Bargeddie": {
+"name": "Bargeddie"
+},
+"Baillieston": {
+"name": "Baillieston"
+},
+"Mount Vernon": {
+"name": "Mount Vernon"
+},
+"Carmyle": {
+"name": "Carmyle"
+},
+"Tram Terminus": {
+"name": "Tram Terminus"
+},
+"Victoria Park": {
+"name": "ヴィクトリア・パーク"
+},
+"Newton Stewart": {
+"name": "Newton Stewart"
+},
+"Whitrope Siding": {
+"name": "Whitrope Siding"
+},
+"Lybston": {
+"name": "Lybston"
+},
+"Parkside": {
+"name": "Parkside"
+},
+"Occumster": {
+"name": "Occumster"
+},
+"Roster Road": {
+"name": "Roster Road"
+},
+"Mid Clyth": {
+"name": "Mid Clyth"
+},
+"Ulbster": {
+"name": "Ulbster"
+},
+"Welsh's Crossing Halt": {
+"name": "Welsh's Crossing Halt"
+},
+"Thrumster": {
+"name": "Thrumster"
+},
+"Haywood": {
+"name": "Haywood"
+},
+"Wilsontown": {
+"name": "Wilsontown"
+},
+"Arbroath Catherine Street": {
+"name": "Arbroath Catherine Street"
+},
+"Arnage": {
+"name": "Arnage"
+},
+"Auchnagatt": {
+"name": "Auchnagatt"
+},
+"Broomfield Junction Halt": {
+"name": "Broomfield Junction Halt"
+},
+"Cults": {
+"name": "Cults"
+},
+"Esslemont": {
+"name": "Esslemont"
+},
+"Inverbervie": {
+"name": "Inverbervie"
+},
+"Inveresk": {
+"name": "Inveresk"
+},
+"Jedburgh": {
+"name": "Jedburgh"
+},
+"Jedfoot": {
+"name": "Jedfoot"
+},
+"Logierieve": {
+"name": "Logierieve"
+},
+"Luffness": {
+"name": "Luffness"
+},
+"Mills of Drum": {
+"name": "Mills of Drum"
+},
+"Murtle": {
+"name": "Murtle"
+},
+"Newmachar": {
+"name": "Newmachar"
+},
+"Stobs Camp": {
+"name": "Stobs Camp"
+},
+"Udny": {
+"name": "Udny"
+},
+"Victoria Lodge": {
+"name": "ヴィクトリア・ロッジ"
+},
+"West Cults": {
+"name": "West Cults"
+},
+"Auchlochan": {
+"name": "Auchlochan"
+},
+"Bathgate Upper": {
+"name": "バスゲート・アッパー"
+},
+"Blairadam": {
+"name": "Blairadam"
+},
+"Coalburn": {
+"name": "Coalburn"
+},
+"Cobbinshaw": {
+"name": "Cobbinshaw"
+},
+"Crofthead": {
+"name": "Crofthead"
+},
+"Dundee East": {
+"name": "ダンディー・イースト"
+},
+"Dunfermline Upper": {
+"name": "ダンファームリン・アッパー"
+},
+"Forfar Playfield": {
+"name": "Forfar Playfield"
+},
+"Headless Cross": {
+"name": "Headless Cross"
+},
+"Inchture": {
+"name": "Inchture"
+},
+"Leslie": {
+"name": "Leslie"
+},
+"Lochskerrow": {
+"name": "Lochskerrow"
+},
+"Newport-on-Tay West": {
+"name": "ニューポート・オン・テイ・ウェスト"
+},
+"Aboyne Curling Pond": {
+"name": "Aboyne Curling Pond"
+},
+"Airth": {
+"name": "Airth"
+},
+"Alloa Goods": {
+"name": "Alloa Goods"
+},
+"Alloway": {
+"name": "Alloway"
+},
+"Ardeer": {
+"name": "Ardeer"
+},
+"Balado": {
+"name": "Balado"
+},
+"Bogside Moor": {
+"name": "Bogside Moor"
+},
+"Bonnybridge": {
+"name": "Bonnybridge"
+},
+"Clackmannan Road": {
+"name": "Clackmannan Road"
+},
+"Dawsholm": {
+"name": "Dawsholm"
+},
+"Dollar": {
+"name": "Dollar"
+},
+"Dykebar": {
+"name": "Dykebar"
+},
+"East Grange": {
+"name": "イースト・グレンジ"
+},
+"Elderslie": {
+"name": "Elderslie"
+},
+"Errol": {
+"name": "Errol"
+},
+"Forest Mill": {
+"name": "フォレスト・ミル"
+},
+"Glenfoot": {
+"name": "Glenfoot"
+},
+"Hamilton": {
+"name": "ハミルトン"
+},
+"Houston": {
+"name": "Houston"
+},
+"Inchture Village": {
+"name": "Inchture Village"
+},
+"Irvine Bank Street": {
+"name": "アーヴィン・バンク・ストリート"
+},
+"Loch Leven": {
+"name": "Loch Leven"
+},
+"Menstrie and Glenochil": {
+"name": "Menstrie and Glenochil"
+},
+"Oakley": {
+"name": "Oakley"
+},
+"Paisley Hamilton Street": {
+"name": "ペイズリー・ハミルトン・ストリート"
+},
+"Peacock Cross": {
+"name": "Peacock Cross"
+},
+"Sauchie": {
+"name": "Sauchie"
+},
+"South Alloa": {
+"name": "サウス・アロア"
+},
+"Throsk": {
+"name": "Throsk"
+},
+"Tillicoultry": {
+"name": "Tillicoultry"
+},
+"Aberfoyle": {
+"name": "Aberfoyle"
+},
+"Balloch Central": {
+"name": "Balloch Central"
+},
+"Balloch Pier": {
+"name": "Balloch Pier"
+},
+"Bridge of Weir": {
+"name": "Bridge of Weir"
+},
+"Cambus o' May": {
+"name": "Cambus o' May"
+},
+"Craig na Cailleach": {
+"name": "Craig na Cailleach"
+},
+"Crianlarich Lower": {
+"name": "クリアンラリック・ロウアー"
+},
+"Grandtully": {
+"name": "Grandtully"
+},
+"Killin Junction": {
+"name": "Killin Junction"
+},
+"Luib": {
+"name": "Luib"
+},
+"Strathyre": {
+"name": "Strathyre"
+},
+"Appin": {
+"name": "Appin"
+},
+"Ballachulish": {
+"name": "バラフーリッシュ"
+},
+"Ballachulish Ferry": {
+"name": "バラフーリッシュ・フェリー"
+},
+"Aberlour": {
+"name": "Aberlour"
+},
+"Advie": {
+"name": "Advie"
+},
+"Castle Grant": {
+"name": "Castle Grant"
+},
+"Dailuaine": {
+"name": "Dailuaine"
+},
+"Fort Augustus Pier": {
+"name": "フォート・オーガスタス・ピア"
+},
+"Millegin": {
+"name": "Millegin"
+},
+"Buckie": {
+"name": "バッキー"
+},
+"Buckie railway station (Highland Railway)": {
+"name": "Buckie railway station"
+},
+"Buckpool": {
+"name": "Buckpool"
+},
+"Burghead (1862-1892)": {
+"name": "Burghead"
+},
+"Burghead (1892-1931)": {
+"name": "Burghead"
+},
+"Coltfield Platform railway station": {
+"name": "Coltfield Platform"
+},
+"Elgin East": {
+"name": "エルギン・イースト"
+},
+"Greens of Drainie": {
+"name": "Greens of Drainie"
+},
+"Hopeman": {
+"name": "Hopeman"
+},
+"Knock": {
+"name": "Knock"
+},
+"Lossiemouth": {
+"name": "Lossiemouth"
+},
+"Portgordon": {
+"name": "Portgordon"
+},
+"Rafford": {
+"name": "Rafford"
+},
+"Rifle Range Halt": {
+"name": "Rifle Range Halt"
+},
+"Brucklay": {
+"name": "Brucklay"
+},
+"Cambusavie": {
+"name": "Cambusavie"
+},
+"Findochty": {
+"name": "Findochty"
+},
+"Portknockie": {
+"name": "Portknockie"
+},
+"Strichen": {
+"name": "Strichen"
+},
+"Abbey of Deer Platform": {
+"name": "Abbey of Deer Platform"
+},
+"Mintlaw": {
+"name": "Mintlaw"
+},
+"Mormond Halt": {
+"name": "Mormond Halt"
+},
+"Longside": {
+"name": "Longside"
+},
+"Lonmay": {
+"name": "Lonmay"
+},
+"Newseat Halt": {
+"name": "Newseat Halt"
+},
+"Inverugie": {
+"name": "Inverugie"
+},
+"Peterhead": {
+"name": "ピーターヘッド"
+},
+"St Combs": {
+"name": "St Combs"
+},
+"Rathen": {
+"name": "Rathen"
+},
+"Cairnbulg": {
+"name": "Cairnbulg"
+},
+"Philorth Bridge Halt": {
+"name": "Philorth Bridge Halt"
+},
+"Philorth Halt": {
+"name": "Philorth Halt"
+},
+"Dundee Ward Road": {
+"name": "Dundee Ward Road"
+},
+"Clyde Valley Station": {
+"name": "クライド・バレー"
+},
+"Saltire Square": {
+"name": "Saltire Square"
+},
+"Caroline Park": {
+"name": "Caroline Park"
+},
+"West Pilton": {
+"name": "West Pilton"
+},
+"Crewe Toll": {
+"name": "Crewe Toll"
+},
+"Telford Road": {
+"name": "テルフォード・ロード"
+},
+"Ravelston Dykes": {
+"name": "Ravelston Dykes"
+},
+"Roseburn": {
+"name": "Roseburn"
+}
+},
+"drop": []
+}

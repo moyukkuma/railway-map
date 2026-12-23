@@ -2,19 +2,23 @@
 import pickle,json,os,math,re,sys,collections,opencc
 os.chdir('/home/claude/repo');sys.path.insert(0,'tools');import localize
 s2t=opencc.OpenCC('s2t')
-o=pickle.load(open('/tmp/un/out2.pkl','rb'))
+UK=len(sys.argv)>1 and sys.argv[1]=='uk'
+o=pickle.load(open('/tmp/un/uk.pkl' if UK else '/tmp/un/out2.pkl','rb'))
+for x in o: x.setdefault('pa',[]);x.setdefault('pb',[])
 PR=dict(bj='北京',tj='天津',he='河北省',sx='山西省',nw='内モンゴル西部',nm='内モンゴル東部',ln='遼寧省',jl='吉林省',hl='黒竜江省',sh='上海',js='江蘇省',zj='浙江省',ah='安徽省',fj='福建省',jx='江西省',sd='山東省',ha='河南省',hb='湖北省',hn='湖南省',gd='広東省',gx='広西',hi='海南省',cq='重慶',sc='四川省',gz='貴州省',yn='雲南省',xz='チベット',sn='陝西省',gs='甘粛省',qh='青海省',nx='寧夏',xj='新疆')
+if UK: PR=dict(eng='イングランド',sct='スコットランド',wls='ウェールズ',nir='北アイルランド')
 def J(n):
     n=re.sub('[^一-龥].*$','',n.strip());n=re.sub('(街道|社区|林场)$','',n)
     return localize.jn(s2t.convert(n)).translate(str.maketrans('獨鄉裏勻晉','独郷里匀晋'))
 def place(st,pl):
-    if st[1]<=2.5: return re.sub('（.*','',st[0])
+    if st[1]<=(6 if UK else 2.5): return re.sub('（.*','',st[0])
     c=[p for p in pl if p[2]<=9 and len(J(p[1]))>1]
     return J(c[0][1]) if c else re.sub('（.*','',st[0]) if st[1]<15 else None
 def loc(x):
     a,b=place(x['na'],x['pa']),place(x['nb'],x['pb'])
     if not a and not b: return None
     if not a or not b or a==b: return f'{a or b}の近く'
+    if UK and x['km']>2.2*x['span']+2: return f'{a}・{b}の近く'
     return f'{a}〜{b}'
 def spur(x):
     t=x['tags'];n=max(x['n'],1);s=sum(v for k,v in t.get('service',{}).items() if k in('spur','yard','siding','crossover'));return max(s,t.get('usage',{}).get('industrial',0))>=.4*n
@@ -54,7 +58,8 @@ HN=lambda h:'浙贛線' if ('浙贛' in h and '滬昆線' in h and '湘黔' not 
 import io,contextlib
 HERE={}
 for r in PR:
-    with contextlib.redirect_stdout(io.StringIO()): HERE[r]={L['name'] for L in localize.apply('.',r,json.load(open(f'src/regions/{r}.osm.json'))) if L['status'] in('active','freight')}
+    with contextlib.redirect_stdout(io.StringIO()): HERE[r]={L['name'] for L in localize.apply('.',r,json.load(open(f'src/regions/{r}.osm.json'))) if UK or L['status'] in('active','freight')}
+    if UK: HERE[r]|={n.replace('（廃止区間）','') for n in HERE[r]}
 G={};stat=collections.Counter()
 def put(r,n,x,**k):
     g=G.setdefault((r,n),dict(k,name=n,xs=[]));g['xs'].append(x)
@@ -98,7 +103,7 @@ for (r,n),g in G.items():
                 if n.startswith('黔桂線'): t+=QG;src=SQ
                 if n.startswith('蘭新線') and r=='xj': t+='電化の工事で、全体の5分の1ほどが新しい場所に移りました。';src=SX
                 if n.startswith('京包線') and r=='he': t+='狼山のあたりの線は、官庁ダムを造るときに移りました。'
-            t+='名前の登録はないものの、両端がいまの線につながるので旧線と判断した所は、'+lst(xs)+'です。' if lst(xs) else ''
+            t+=('名前の登録はないものの、両端がこの線につながるので、続きか旧線と判断した所は、' if UK else '名前の登録はないものの、両端がいまの線につながるので旧線と判断した所は、')+lst(xs)+'です。' if lst(xs) else ''
         elif k=='S': t='工場や鉱山、倉庫などへ入っていた引き込み線の跡です。どこの専用線かは、OpenStreetMapに登録がありません。'
         elif k=='s': t='工場や鉱山、倉庫などへ入っていた引き込み線の跡をまとめたものです。長いものは'+lst(xs)+'です。'
         elif k=='B':
@@ -109,4 +114,4 @@ for (r,n),g in G.items():
 import glob
 for r,v in OUT.items(): json.dump(v,open(f'src/overrides/{r}.auto.json','w'),ensure_ascii=False,separators=(',',':'))
 print({k:round(v) for k,v in stat.items()},len(G));print(collections.Counter(g['kind'] for g in G.values()))
-for r in('gs','ln','sx'): print([ (a['name'],a.get('text','')[-70:]) for a in OUT[r]][:9])
+for r in () if UK else ('gs','ln','sx'): print([ (a['name'],a.get('text','')[-70:]) for a in OUT[r]][:9])
