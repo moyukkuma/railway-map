@@ -89,5 +89,11 @@
   "url": "https://download.geofabrik.de/asia/china/shanghai/shanghai-latest.osm.pbf",
   "spurs": true,
   "routes": true
+ },
+ "sd": {
+  "name": "山東省",
+  "url": "https://download.geofabrik.de/asia/china/shandong/shandong-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
  }
 }
