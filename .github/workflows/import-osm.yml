@@ -4,7 +4,7 @@ name: OSM取り込み
 on:
   push:
     branches: [main]
-    paths: [src/osm-countries.json, src/osm-freight.json]
+    paths: [src/osm-countries.json, src/osm-freight.json, tools/import_osm.py]
   workflow_dispatch:
     inputs:
       refresh:
