@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""src/ のデータから、公開用の docs/tiles/*.pmtiles と docs/data/*.json を作る。
+使い方: python3 tools/build.py
+必要なもの: pip install tippecanoe shapely"""
+import json,os,glob,subprocess,tempfile,collections,math,datetime,shutil,sys
+from shapely.geometry import LineString,MultiLineString
+from shapely.ops import linemerge
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SRC=ROOT+'/src/';OUT=ROOT+'/docs/'
+cfg=json.load(open(SRC+'config.json'));SHARD=40
+J=lambda o,p:(os.makedirs(os.path.dirname(p),exist_ok=True),json.dump(o,open(p,'w'),ensure_ascii=False,separators=(',',':')))
+rd=lambda p:[round(p[0],5),round(p[1],5)]
+GROUP=dict(active='a',hsr='a',freight='a',suspended='a',former='a',dedicated='b',road='b',reused='b',abolished='x',construction='p',planned='p',unbuilt='p')
+def merged(paths):
+    """同じ種類の細切れの線をつなぐ（破線の乱れと路線名の途切れを防ぐ）"""
+    g=collections.OrderedDict()
+    for p in paths:
+        if len(p['coords'])>1: g.setdefault((p['status'],bool(p.get('approx'))),[]).append(LineString(p['coords']))
+    for (s,a),ls in g.items():
+        m=linemerge(MultiLineString(ls)) if len(ls)>1 else ls[0]
+        for q in (m.geoms if m.geom_type=='MultiLineString' else [m]): yield s,a,[rd(c) for c in q.coords]
+def stations(lines):
+    """同じ名前でほぼ同じ場所（約500m以内）の駅を1つにまとめる"""
+    by=collections.defaultdict(list);out=[];pr=dict(active=4,freight=3,suspended=2.5,abolished=2,brt=1)
+    for L in lines:
+        for b in L.get('branches',[]):
+            for s in b['stations']:
+                x,y=s['ll'];c=math.cos(math.radians(y))
+                m=next((o for o in by[s['name']] if math.hypot((o['x']-x)*c,o['y']-y)<.0045),None)
+                if not m:
+                    m=dict(name=s['name'],label=s.get('label') or s['name'],x=x,y=y,n=0,sx=0,sy=0,rank=9,st=None,ids=[],c=L['color'],kana=None);by[s['name']].append(m);out.append(m)
+                m['sx']+=x;m['sy']+=y;m['n']+=1;m['x'],m['y']=m['sx']/m['n'],m['sy']/m['n'];m['rank']=min(m['rank'],s.get('rank',2));m['kana']=m['kana'] or s.get('kana')
+                if L['id'] not in m['ids']: m['ids'].append(L['id'])
+                if m['st'] is None or pr.get(s['status'],0)>pr.get(m['st'],0): m['st']=s['status'];m['label']=s.get('label') or m['label'];m['c']=L['color']
+    return out
+feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set();allst=[];tot=collections.Counter()
+for d in('data','tiles'): shutil.rmtree(OUT+d,ignore_errors=True);os.makedirs(OUT+d)
+TS={t['id'] for t in cfg['tilesets']};RG=[r['id'] for r in cfg['regions']]
+files=sorted(glob.glob(SRC+'regions/*.json'),key=lambda f:RG.index(os.path.basename(f).split('.')[0]) if os.path.basename(f).split('.')[0] in RG else sys.exit(f'config.json の regions に無い地域です: {f}'))
+for f in files:
+    region,ts=os.path.basename(f)[:-5].split('.')
+    if ts not in TS: sys.exit(f'config.json の tilesets に無い種類です: {f}')
+    ls=json.load(open(f));cat=[];sh=collections.defaultdict(dict)
+    for i,L in enumerate(ls):
+        if L['id'] in ids: sys.exit('路線idが重複しています: '+L['id'])
+        ids.add(L['id']);bb=[180,90,-180,-90];tr=1 if L.get('trunk') else 0;brt=L['kind']=='brt'
+        for s,a,cs in merged(L['paths']):
+            for x,y in cs: bb=[min(bb[0],x),min(bb[1],y),max(bb[2],x),max(bb[3],y)]
+            g='b' if brt else GROUP[s]
+            pr=dict(id=L['id'],n=L['name'].replace('（廃止区間）',''),s='hsr' if L.get('hsr') and s=='active' else s,c=L['color'],g=g,t=tr)
+            if a: pr['a']=1
+            feats[ts]['lines'].append(dict(type='Feature',properties=pr,tippecanoe=dict(minzoom=2 if tr and s!='abolished' else 5),geometry=dict(type='LineString',coordinates=cs)))
+        n=i//SHARD;D={k:v for k,v in L.items() if k not in('paths','trunk')};D['bbox']=[round(v,4) for v in bb]
+        for b in D.get('branches',[]):
+            for s in b['stations']: s['ll']=rd(s['ll'])
+        sh[n][L['id']]=D
+        cat.append([L['id'],L['name'],L['status'],L['color'],D['bbox'],n]+([L.get('parent') or 0,1 if L.get('hsr') else 0] if L.get('parent') or L.get('hsr') else []))
+        tot[ts]+=1
+    for n,d in sh.items(): J(d,OUT+f'data/detail/{region}.{ts}.{n}.json')
+    J(cat,OUT+f'data/cat/{region}.{ts}.json')
+    allst+=[dict(m,region=region,ts=ts) for m in stations(ls)]
+    cats.append(dict(key=region+'.'+ts,region=region,ts=ts,count=len(ls)))
+# 地域やデータの種類をまたいで同じ駅があるときは、現役の駅を代表にして1つだけ描く
+PR=dict(active=0,freight=1,suspended=2,brt=3,abolished=4);SG=dict(brt='b',abolished='x',construction='p',planned='p',unbuilt='p')
+by=collections.defaultdict(list);keep=[]
+for m in sorted(allst,key=lambda m:(PR.get(m['st'],5),m['rank'])):
+    c=math.cos(math.radians(m['y']));o=next((o for o in by[m['name']] if math.hypot((o['x']-m['x'])*c,o['y']-m['y'])<.0045),None)
+    g=SG.get(m['st'],'a')
+    if o: o['ids']+=[i for i in m['ids'] if i not in o['ids']];o['g'].add(g);o['rank']=min(o['rank'],m['rank']);continue
+    m['g']={g};by[m['name']].append(m);keep.append(m)
+sj=collections.defaultdict(list)
+for m in keep:
+    z=5 if m['rank']<2 else 8 if m['rank']==2 else 12;xy=rd([m['x'],m['y']])
+    feats[m['ts']]['stations'].append(dict(type='Feature',properties=dict(l=m['label'],r=m['rank'],s=m['st'],c=m['c'],g=''.join(sorted(m['g'])),i=','.join(m['ids'])),tippecanoe=dict(minzoom=z),geometry=dict(type='Point',coordinates=xy)))
+    sj[m['region']+'.'+m['ts']].append([m['label'],*xy,m['kana'] or '',1 if m['st']=='abolished' else 0,','.join(m['ids'])])
+for c in cats: J(sj[c['key']],OUT+f"data/stations/{c['key']}.json");c['stations']=len(sj[c['key']])
+def tile(name,layers,args):
+    with tempfile.TemporaryDirectory() as t:
+        a=['tippecanoe','-q','-f','-o',OUT+f'tiles/{name}.pmtiles','-n',name,*args]
+        for l,fs in layers.items():
+            with open(f'{t}/{l}.ndjson','w') as h: h.writelines(json.dumps(x,ensure_ascii=False)+'\n' for x in fs)
+            a+=['-L',f'{l}:{t}/{l}.ndjson']
+        subprocess.run(a,check=True)
+used=[]
+for t in cfg['tilesets']:
+    if t['id'] not in feats: continue
+    tile(t['id'],feats[t['id']],['-Z2','-z12','-r1','-pf','-pk','-pS']);used.append(dict(t,file=f"tiles/{t['id']}.pmtiles"))
+land=SRC+'land.geojson'
+if os.path.exists(land):
+    subprocess.run(['tippecanoe','-q','-f','-o',OUT+'tiles/land.pmtiles','-l','land','-Z0','-z8','-pf','-pk',land],check=True)
+J(dict(cfg,tilesets=used,catalogs=cats,built=datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),count=sum(tot.values())),OUT+'data/index.json')
+print('路線',sum(tot.values()),dict(tot),'駅',sum(c['stations'] for c in cats))
+for f in sorted(glob.glob(OUT+'tiles/*')):
+    mb=os.path.getsize(f)/1e6;print(f'{os.path.basename(f)} {mb:.2f}MB'+('  ← GitHubに置ける1ファイル100MBを超えています' if mb>100 else ''))

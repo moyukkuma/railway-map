@@ -1,0 +1,2 @@
+pmtiles.js (https://github.com/protomaps/PMTiles) is distributed under the BSD-3-Clause license.
+Copyright 2021 Protomaps LLC

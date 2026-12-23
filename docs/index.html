@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>鉄道路線図マップ</title>
+<meta name="description" content="日本・樺太・台湾の鉄道を、現役線・廃線・計画線・未成線まで描き分けた路線図マップ。地図・衛星写真・昔の航空写真に重ねて見られます。">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/maplibre-gl.css"><link rel="stylesheet" href="style.css">
+</head><body>
+<div id="map" aria-label="鉄道路線図"></div>
+<form id="bar" role="search"><input id="q" type="search" placeholder="路線・駅をさがす" aria-label="路線・駅をさがす" autocomplete="off" enterkeyhint="search"></form>
+<nav id="menu"><button type="button" data-p="list">路線一覧</button><button type="button" data-p="views">地域</button><button type="button" data-p="layers">地図と線の種類</button></nav>
+<p id="toast" role="status" hidden></p>
+<section id="sheet" aria-live="polite" hidden><button id="grab" type="button" aria-label="パネルの高さを変える"></button><button id="close" type="button" aria-label="閉じる">×</button><div id="body"></div></section>
+<noscript>この地図を見るにはJavaScriptが必要です。</noscript>
+<script src="vendor/pmtiles.js"></script><script type="module" src="app.js"></script>
+</body></html>
