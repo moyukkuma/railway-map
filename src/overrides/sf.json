@@ -1,0 +1,4843 @@
+{
+"script": "en",
+"native": "英語の表記",
+"clipShrink": 0,
+"lines": {
+"4th & King Track 10": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"4th & King Track 11": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"4th & King Track 12": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"4th & King Track 8": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"4th & King Track 9": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"4th & King crossover to 11,12": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"4th & King crossover to 8,9,10": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"4th & King crossover to 9,10": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"4th & King crossover to 9,10,11,12": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"BNSF Stockton Subdivision": {
+"name": "BNSF ストックトン線（旧サンタフェ鉄道）",
+"color": "#b06a1a",
+"text": "リッチモンドの港から、セントラル・バレーのストックトンへ向かう、1900年に開業した旧サンタフェ鉄道の線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"California High Speed Rail Proposal, Phase 1 North": {
+"name": "カリフォルニア高速鉄道（サンフランシスコ〜サンノゼ〜ロサンゼルス・計画）",
+"color": "#c0232c",
+"text": "サンフランシスコとロサンゼルスを約2時間40分で結ぶ計画の高速鉄道です。いまは、真ん中のセントラル・バレーで工事が進んでいます。サンフランシスコの側は、カルトレインの線路をいっしょに使う予定です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "planned"
+},
+"Caltrain Peninsula Subdivision": {
+"name": "カルトレイン（サンフランシスコ〜サンノゼ〜ギルロイ）",
+"color": "#e31837",
+"text": "シリコンバレーの町を結ぶ通勤の線です。1864年に開業した、カリフォルニアで古い鉄道の1つです。2024年9月に、サンノゼまで電車になりました。電車はスイスの会社の2階建てです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"future": "サンフランシスコの中心の新しいターミナルまで、地下で延ばす計画があります。"
+},
+"Coast Subdivision": {
+"name": "コースト線（サンノゼ〜サリナス〜ロサンゼルス方面）",
+"color": "#8a5a2a",
+"text": "太平洋の海岸を通ってロサンゼルスへ向かう、1901年に全線が開業したサザン・パシフィック鉄道の線です。アムトラックの「コースト・スターライト」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Fresno Subdivision": {
+"name": "大陸横断鉄道の道（オークランド〜アルタモント峠〜ストックトン・サクラメント）",
+"color": "#7a3a2a",
+"text": "1869年に、大陸横断鉄道が太平洋の岸まで届いた道です。ナイルズ渓谷の昔の線には、いまは保存鉄道が走ります。となりの線では、通勤列車「ACE」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Larkspur to Cloverdale": {
+"name": "SMART（ラークスパー〜サンタローザ〜ウィンザー）",
+"color": "#2a8a5a",
+"text": "ゴールデン・ゲート・ブリッジの北の、ワインの産地ソノマを走る列車です。日本製のディーゼルカーで、2017年8月に走り始めました。もとは1870年代に開業したノースウェスタン・パシフィック鉄道です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"future": "クローバーデールまで延ばす計画と工事が進んでいます。"
+},
+"Larkspur to Tiburon": {
+"name": "SMART（ラークスパー〜サンタローザ〜ウィンザー）",
+"color": "#2a8a5a",
+"text": "ゴールデン・ゲート・ブリッジの北の、ワインの産地ソノマを走る列車です。日本製のディーゼルカーで、2017年8月に走り始めました。もとは1870年代に開業したノースウェスタン・パシフィック鉄道です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"future": "クローバーデールまで延ばす計画と工事が進んでいます。"
+},
+"Lombard Subdivision": {
+"name": "ナパ・バレー鉄道（ワイン・トレイン）と湾の北の線",
+"color": "#7a2a4a",
+"text": "ぶどう畑のならぶナパ・バレーと、湾の北の湿地を走る線です。ナパでは1989年から、食堂車で料理とワインを楽しむ「ワイン・トレイン」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Mainline Subdivision": {
+"name": "SMART（ラークスパー〜サンタローザ〜ウィンザー）",
+"color": "#2a8a5a",
+"text": "ゴールデン・ゲート・ブリッジの北の、ワインの産地ソノマを走る列車です。日本製のディーゼルカーで、2017年8月に走り始めました。もとは1870年代に開業したノースウェスタン・パシフィック鉄道です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"future": "クローバーデールまで延ばす計画と工事が進んでいます。"
+},
+"Martinez Subdivision": {
+"name": "キャピトル回廊（オークランド〜マルティネス〜サクラメント方面）",
+"color": "#1a4a7a",
+"text": "東の海岸を通って、州都サクラメントへ向かう線です。はじめは、列車をまるごと載せる大きな船「ソラノ号」で海峡を渡り、1930年に橋ができました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Niles Subdivision": {
+"name": "キャピトル回廊（オークランド〜マルティネス〜サクラメント方面）",
+"color": "#1a4a7a",
+"text": "東の海岸を通って、州都サクラメントへ向かう線です。はじめは、列車をまるごと載せる大きな船「ソラノ号」で海峡を渡り、1930年に橋ができました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Niles to Oakland Connector": {
+"name": "大陸横断鉄道の道（オークランド〜アルタモント峠〜ストックトン・サクラメント）",
+"color": "#7a3a2a",
+"text": "1869年に、大陸横断鉄道が太平洋の岸まで届いた道です。ナイルズ渓谷の昔の線には、いまは保存鉄道が走ります。となりの線では、通勤列車「ACE」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Oakland Subdivision": {
+"name": "大陸横断鉄道の道（オークランド〜アルタモント峠〜ストックトン・サクラメント）",
+"color": "#7a3a2a",
+"text": "1869年に、大陸横断鉄道が太平洋の岸まで届いた道です。ナイルズ渓谷の昔の線には、いまは保存鉄道が走ります。となりの線では、通勤列車「ACE」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Peninsula Subdivision": {
+"name": "カルトレイン（サンフランシスコ〜サンノゼ〜ギルロイ）",
+"color": "#e31837",
+"text": "シリコンバレーの町を結ぶ通勤の線です。1864年に開業した、カリフォルニアで古い鉄道の1つです。2024年9月に、サンノゼまで電車になりました。電車はスイスの会社の2階建てです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"future": "サンフランシスコの中心の新しいターミナルまで、地下で延ばす計画があります。"
+},
+"Sacramento Subdivision": {
+"name": "大陸横断鉄道の道（オークランド〜アルタモント峠〜ストックトン・サクラメント）",
+"color": "#7a3a2a",
+"text": "1869年に、大陸横断鉄道が太平洋の岸まで届いた道です。ナイルズ渓谷の昔の線には、いまは保存鉄道が走ります。となりの線では、通勤列車「ACE」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"South Pacific Coast Railroad": {
+"name": "サンタクルーズ線・ローリング・キャンプ鉄道",
+"color": "#2a7a7a",
+"text": "海の町サンタクルーズと、世界でいちばん高い木のレッドウッドの森を走る線です。蒸気機関車やビーチ列車が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Stockton Subdivision": {
+"name": "BNSF ストックトン線（旧サンタフェ鉄道）",
+"color": "#b06a1a",
+"text": "リッチモンドの港から、セントラル・バレーのストックトンへ向かう、1900年に開業した旧サンタフェ鉄道の線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Tracy Subdivision": {
+"name": "大陸横断鉄道の道（オークランド〜アルタモント峠〜ストックトン・サクラメント）",
+"color": "#7a3a2a",
+"text": "1869年に、大陸横断鉄道が太平洋の岸まで届いた道です。ナイルズ渓谷の昔の線には、いまは保存鉄道が走ります。となりの線では、通勤列車「ACE」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"UP Coast Subdivision": {
+"name": "コースト線（サンノゼ〜サリナス〜ロサンゼルス方面）",
+"color": "#8a5a2a",
+"text": "太平洋の海岸を通ってロサンゼルスへ向かう、1901年に全線が開業したサザン・パシフィック鉄道の線です。アムトラックの「コースト・スターライト」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"UP Connection": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"UP Oakland Subdivision": {
+"name": "大陸横断鉄道の道（オークランド〜アルタモント峠〜ストックトン・サクラメント）",
+"color": "#7a3a2a",
+"text": "1869年に、大陸横断鉄道が太平洋の岸まで届いた道です。ナイルズ渓谷の昔の線には、いまは保存鉄道が走ります。となりの線では、通勤列車「ACE」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"4th Street Line": {
+"name": "ミュニ・メトロ T（サード・ストリート線）",
+"color": "#bf2b45",
+"text": "中華街から、球場のそばを通って南のサニーデールへ向かう線です。2007年に開業し、2023年1月に、中華街への地下鉄「セントラル・サブウェイ」ができました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"AirTrain Blue Line": {
+"name": "サンフランシスコ空港エアトレイン",
+"color": "#5a7a9a",
+"text": "空港のターミナルと駐車場、レンタカーの建物、BARTの駅を結ぶ、運転士のいない乗りものです。2003年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"AirTrain Red Line": {
+"name": "サンフランシスコ空港エアトレイン",
+"color": "#5a7a9a",
+"text": "空港のターミナルと駐車場、レンタカーの建物、BARTの駅を結ぶ、運転士のいない乗りものです。2003年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Altamont": {
+"name": "大陸横断鉄道の道（オークランド〜アルタモント峠〜ストックトン・サクラメント）",
+"color": "#7a3a2a",
+"text": "1869年に、大陸横断鉄道が太平洋の岸まで届いた道です。ナイルズ渓谷の昔の線には、いまは保存鉄道が走ります。となりの線では、通勤列車「ACE」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Alto Tunnel": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Alum Rock - Baypointe": {
+"name": "VTAライトレール（サンノゼ）",
+"color": "#f58220",
+"text": "シリコンバレーの中心サンノゼのまわりを走るライトレールです。1987年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Alum Rock–Eastridge Corridor": {
+"name": "VTAライトレール（サンノゼ）",
+"color": "#f58220",
+"text": "シリコンバレーの中心サンノゼのまわりを走るライトレールです。1987年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Ardenwood Rail": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Atchison, Topeka, and Santa Fé Old Right of Way": {
+"name": "アチソン・トペカ・サンタ・フェ・ライト・ウェイ線",
+"color": "#1c6986",
+"text": "サンフランシスコの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Atchison, Topeka, and Santa Fé Old Right of Way」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"BART": {
+"name": "BART オレンジライン（リッチモンド〜ベリエッサ・ノースサンノゼ）",
+"color": "#faa61a",
+"text": "海の東側を南北に走る線です。2020年6月に、サンノゼの北まで延びました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"BART Berryessa Extension": {
+"name": "BART オレンジライン（リッチモンド〜ベリエッサ・ノースサンノゼ）",
+"color": "#faa61a",
+"text": "海の東側を南北に走る線です。2020年6月に、サンノゼの北まで延びました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"BART Blue Line: Dublin/Pleasanton => Daly City": {
+"name": "BART ブルーライン（ダブリン・プレザントン〜デイリー・シティ）",
+"color": "#00aeef",
+"text": "東の丘の向こうのダブリンから、サンフランシスコへ向かう線です。1997年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"BART Green Line: Berryessa/North San José => Daly City": {
+"name": "BART グリーンライン（ベリエッサ〜デイリー・シティ）",
+"color": "#4db848",
+"text": "サンノゼの北から、海の下の約5.8kmのトンネル「トランスベイ・チューブ」を通って、サンフランシスコへ向かう線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"BART Oakland Airport Connector: Coliseum => OAK Airport": {
+"name": "オークランド空港連絡線",
+"color": "#c0b03a",
+"text": "コロシアム駅とオークランド空港を結ぶ、ケーブルで引く運転士のいない電車です。2014年11月に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"BART Orange Line: Richmond => Berryessa/North San José": {
+"name": "BART オレンジライン（リッチモンド〜ベリエッサ・ノースサンノゼ）",
+"color": "#faa61a",
+"text": "海の東側を南北に走る線です。2020年6月に、サンノゼの北まで延びました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"BART Red Line: Richmond => SFO Airport => Millbrae": {
+"name": "BART レッドライン（リッチモンド〜ミルブレー）",
+"color": "#ed1c24",
+"text": "リッチモンドから、大学の町バークレー、サンフランシスコを通ってミルブレーへ向かう線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"BART Silicon Valley Phase I": {
+"name": "BART オレンジライン（リッチモンド〜ベリエッサ・ノースサンノゼ）",
+"color": "#faa61a",
+"text": "海の東側を南北に走る線です。2020年6月に、サンノゼの北まで延びました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"BART Silicon Valley Phase II": {
+"name": "BART サンノゼ延伸（ベリエッサ〜サンタクララ・建設中）",
+"color": "#8a5a3a",
+"text": "BARTを、サンノゼの中心の地下を通ってサンタクララまで延ばす、約10kmの線です。工事費が大きくふくらみ、開業は2030年代の後半になる見こみです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "construction"
+},
+"BART Silicon Valley Phase II (East Transition Zone)": {
+"name": "BART サンノゼ延伸（ベリエッサ〜サンタクララ・建設中）",
+"color": "#8a5a3a",
+"text": "BARTを、サンノゼの中心の地下を通ってサンタクララまで延ばす、約10kmの線です。工事費が大きくふくらみ、開業は2030年代の後半になる見こみです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "construction"
+},
+"BART Silicon Valley Phase II (West Transition Zone)": {
+"name": "BART サンノゼ延伸（ベリエッサ〜サンタクララ・建設中）",
+"color": "#8a5a3a",
+"text": "BARTを、サンノゼの中心の地下を通ってサンタクララまで延ばす、約10kmの線です。工事費が大きくふくらみ、開業は2030年代の後半になる見こみです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "construction"
+},
+"BART Yellow Line: Antioch => SFO Airport": {
+"name": "BART イエローライン（アンティオック〜サンフランシスコ空港）",
+"color": "#e0c800",
+"text": "東の内陸のアンティオックから、海の下のトンネルでサンフランシスコへ渡り、空港へ向かう線です。BARTは1972年9月11日に開業し、線路の幅は、インドの鉄道と同じ1,676mmです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Bay Subdivision": {
+"name": "カリフォルニア高速鉄道（サンフランシスコ〜サンノゼ〜ロサンゼルス・計画）",
+"color": "#c0232c",
+"text": "サンフランシスコとロサンゼルスを約2時間40分で結ぶ計画の高速鉄道です。いまは、真ん中のセントラル・バレーで工事が進んでいます。サンフランシスコの側は、カルトレインの線路をいっしょに使う予定です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "planned"
+},
+"Bay Subdivision (Lead to Downtown Extension Project)": {
+"name": "カリフォルニア高速鉄道（サンフランシスコ〜サンノゼ〜ロサンゼルス・計画）",
+"color": "#c0232c",
+"text": "サンフランシスコとロサンゼルスを約2時間40分で結ぶ計画の高速鉄道です。いまは、真ん中のセントラル・バレーで工事が進んでいます。サンフランシスコの側は、カルトレインの線路をいっしょに使う予定です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "planned"
+},
+"Bay Subdivision (MT 2 San José-Fresno)": {
+"name": "カリフォルニア高速鉄道（サンフランシスコ〜サンノゼ〜ロサンゼルス・計画）",
+"color": "#c0232c",
+"text": "サンフランシスコとロサンゼルスを約2時間40分で結ぶ計画の高速鉄道です。いまは、真ん中のセントラル・バレーで工事が進んでいます。サンフランシスコの側は、カルトレインの線路をいっしょに使う予定です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "planned"
+},
+"Bay Subdivision (MT 3 San José-Fresno)": {
+"name": "カリフォルニア高速鉄道（サンフランシスコ〜サンノゼ〜ロサンゼルス・計画）",
+"color": "#c0232c",
+"text": "サンフランシスコとロサンゼルスを約2時間40分で結ぶ計画の高速鉄道です。いまは、真ん中のセントラル・バレーで工事が進んでいます。サンフランシスコの側は、カルトレインの線路をいっしょに使う予定です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "planned"
+},
+"Bay Subdivision MT1": {
+"name": "カリフォルニア高速鉄道（サンフランシスコ〜サンノゼ〜ロサンゼルス・計画）",
+"color": "#c0232c",
+"text": "サンフランシスコとロサンゼルスを約2時間40分で結ぶ計画の高速鉄道です。いまは、真ん中のセントラル・バレーで工事が進んでいます。サンフランシスコの側は、カルトレインの線路をいっしょに使う予定です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "planned"
+},
+"Bay Subdivision MT2": {
+"name": "カリフォルニア高速鉄道（サンフランシスコ〜サンノゼ〜ロサンゼルス・計画）",
+"color": "#c0232c",
+"text": "サンフランシスコとロサンゼルスを約2時間40分で結ぶ計画の高速鉄道です。いまは、真ん中のセントラル・バレーで工事が進んでいます。サンフランシスコの側は、カルトレインの線路をいっしょに使う予定です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "planned"
+},
+"Bayshore Cutoff Tunnel 5": {
+"name": "カルトレイン（サンフランシスコ〜サンノゼ〜ギルロイ）",
+"color": "#e31837",
+"text": "シリコンバレーの町を結ぶ通勤の線です。1864年に開業した、カリフォルニアで古い鉄道の1つです。2024年9月に、サンノゼまで電車になりました。電車はスイスの会社の2階建てです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"future": "サンフランシスコの中心の新しいターミナルまで、地下で延ばす計画があります。"
+},
+"Bayshore Yard": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Blue Line: Cosumnes River College => Watt/I-80": {
+"name": "サクラメント・ライトレール",
+"color": "#c8a01a",
+"text": "カリフォルニア州の州都サクラメントのライトレールです。1987年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Bonfante Railroad Train Ride": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Brazos Jct. Subdivision": {
+"name": "ナパ・バレー鉄道（ワイン・トレイン）と湾の北の線",
+"color": "#7a2a4a",
+"text": "ぶどう畑のならぶナパ・バレーと、湾の北の湿地を走る線です。ナパでは1989年から、食堂車で料理とワインを楽しむ「ワイン・トレイン」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Brazos Subdivision": {
+"name": "ナパ・バレー鉄道（ワイン・トレイン）と湾の北の線",
+"color": "#7a2a4a",
+"text": "ぶどう畑のならぶナパ・バレーと、湾の北の湿地を走る線です。ナパでは1989年から、食堂車で料理とワインを楽しむ「ワイン・トレイン」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Burns Creek Trestle": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"C-Line": {
+"name": "BART イエローライン（アンティオック〜サンフランシスコ空港）",
+"color": "#e0c800",
+"text": "東の内陸のアンティオックから、海の下のトンネルでサンフランシスコへ渡り、空港へ向かう線です。BARTは1972年9月11日に開業し、線路の幅は、インドの鉄道と同じ1,676mmです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"California Central Railroad": {
+"name": "カリフォルニア・セントラル鉄道",
+"color": "#162f82",
+"text": "サンフランシスコの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「California Central Railroad」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"California Trolley and Railroad Corporation": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Central California Traction Railroad": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Central Subway": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Chynoweth - Almaden": {
+"name": "VTAライトレール（サンノゼ）",
+"color": "#f58220",
+"text": "シリコンバレーの中心サンノゼのまわりを走るライトレールです。1987年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Chynoweth - Santa Teresa": {
+"name": "VTAライトレール（サンノゼ）",
+"color": "#f58220",
+"text": "シリコンバレーの中心サンノゼのまわりを走るライトレールです。1987年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Convention Center - Winchester": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Dairymen's Spur": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Dozier to Cannon": {
+"name": "サクラメント・ノーザン鉄道ほか（廃線）",
+"color": "#6a5a7a",
+"text": "オークランドから、船で列車ごと海峡を渡って、サクラメントやチコへ走った長い距離の電車の線などの跡です。電車は1950年代までになくなりました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Dozier to Pittsburg": {
+"name": "サクラメント・ノーザン鉄道ほか（廃線）",
+"color": "#6a5a7a",
+"text": "オークランドから、船で列車ごと海峡を渡って、サクラメントやチコへ走った長い距離の電車の線などの跡です。電車は1950年代までになくなりました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Dozier to Sacramento": {
+"name": "サクラメント・ノーザン鉄道ほか（廃線）",
+"color": "#6a5a7a",
+"text": "オークランドから、船で列車ごと海峡を渡って、サクラメントやチコへ走った長い距離の電車の線などの跡です。電車は1950年代までになくなりました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Dumbarton Branch": {
+"name": "ダンバートン線（休止中）",
+"color": "#6a6a8a",
+"text": "湾の南を渡る、1910年にできた湾で最初の橋を通る線です。1982年から使われていません。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"future": "旅客の列車で復活させる構想があります。"
+},
+"Ed Carnegie Bridge": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Expressway Siding": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Five Wounds Trail": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Former Loma Prieta Incline": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Former Loma Prieta Railroad": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Former Loma Prieta Railroad Grade": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Fruitvale Avenue Railroad Bridge": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"General Chemical": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Gilroy Station NB HSR Track": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Gilroy Station SB HSR Track": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Granite Rock Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Green Line: 13th Street => 7th & Richards / Township 9": {
+"name": "サクラメント・ライトレール",
+"color": "#c8a01a",
+"text": "カリフォルニア州の州都サクラメントのライトレールです。1987年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"H-Line": {
+"name": "オークランド空港連絡線",
+"color": "#c0b03a",
+"text": "コロシアム駅とオークランド空港を結ぶ、ケーブルで引く運転士のいない電車です。2014年11月に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Harbor Line": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Hensley Line": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"History Park Trolley": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Hollister Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Ione Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Justi Creek Railway": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"K-Line": {
+"name": "BART レッドライン（リッチモンド〜ミルブレー）",
+"color": "#ed1c24",
+"text": "リッチモンドから、大学の町バークレー、サンフランシスコを通ってミルブレーへ向かう線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Kelley Park Express": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Kentucky House Branch": {
+"name": "ケンタッキー・ハウス支線",
+"color": "#45269b",
+"text": "サンフランシスコの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Kentucky House Branch」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"L-Line": {
+"name": "BART ブルーライン（ダブリン・プレザントン〜デイリー・シティ）",
+"color": "#00aeef",
+"text": "東の丘の向こうのダブリンから、サンフランシスコへ向かう線です。1997年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Las Casitas Tram": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Laurel Tunnel": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Lick Branch": {
+"name": "サクラメント・ノーザン鉄道ほか（廃線）",
+"color": "#6a5a7a",
+"text": "オークランドから、船で列車ごと海峡を渡って、サクラメントやチコへ走った長い距離の電車の線などの跡です。電車は1950年代までになくなりました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Liddell Creek Tunnel": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Lodi Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Luther Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"M-Line": {
+"name": "BART グリーンライン（ベリエッサ〜デイリー・シティ）",
+"color": "#4db848",
+"text": "サンノゼの北から、海の下の約5.8kmのトンネル「トランスベイ・チューブ」を通って、サンフランシスコへ向かう線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Manteca Branch": {
+"name": "マンテカ支線",
+"color": "#2b968c",
+"text": "サンフランシスコの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Manteca Branch」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Mare Island Railroad": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"McHenry Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Milpitas Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Mountain Charlie Tunnel": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Muni California Cable Car inbound: Van Ness => Embarcadero": {
+"name": "ケーブルカー カリフォルニア線",
+"color": "#8a1a3a",
+"text": "金融街から、ノブ・ヒルの丘をこえて走る線です。1878年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni California Cable Car outbound: Embarcadero => Van Ness": {
+"name": "ケーブルカー カリフォルニア線",
+"color": "#8a1a3a",
+"text": "金融街から、ノブ・ヒルの丘をこえて走る線です。1878年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni E": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Muni M": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Muni Metro": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Muni Metro J inbound: Balboa Park => Embarcadero": {
+"name": "ミュニ・メトロ J（チャーチ線）",
+"color": "#a96614",
+"text": "ドロレス公園の丘の専用の道を登る、1917年に開業した線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro J outbound: Embarcadero => Balboa Park": {
+"name": "ミュニ・メトロ J（チャーチ線）",
+"color": "#a96614",
+"text": "ドロレス公園の丘の専用の道を登る、1917年に開業した線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro K inbound: Balboa Park => Embarcadero": {
+"name": "ミュニ・メトロ K（イングルサイド線）",
+"color": "#437c93",
+"text": "ツイン・ピークス・トンネル（1918年に開通、約3.7km）をぬけて、南西の住宅地へ向かう線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro K outbound: Embarcadero => Balboa Park": {
+"name": "ミュニ・メトロ K（イングルサイド線）",
+"color": "#437c93",
+"text": "ツイン・ピークス・トンネル（1918年に開通、約3.7km）をぬけて、南西の住宅地へ向かう線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro L inbound: SF Zoo => Embarcadero": {
+"name": "ミュニ・メトロ L（タラバル線）",
+"color": "#942d83",
+"text": "動物園のある海辺へ向かう線です。1919年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro L outbound: Embarcadero => SF Zoo": {
+"name": "ミュニ・メトロ L（タラバル線）",
+"color": "#942d83",
+"text": "動物園のある海辺へ向かう線です。1919年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro M inbound: Balboa Park => Embarcadero": {
+"name": "ミュニ・メトロ M（オーシャン・ビュー線）",
+"color": "#008547",
+"text": "州立大学を通る線です。1925年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro M outbound: Embarcadero => Balboa Park": {
+"name": "ミュニ・メトロ M（オーシャン・ビュー線）",
+"color": "#008547",
+"text": "州立大学を通る線です。1925年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro N inbound: Ocean Beach => Caltrain": {
+"name": "ミュニ・メトロ N（ジュダ線）",
+"color": "#005b95",
+"text": "お客のいちばん多い線で、サンセット地区を通って太平洋の海岸へ向かいます。1928年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro N outbound: Caltrain => Ocean Beach": {
+"name": "ミュニ・メトロ N（ジュダ線）",
+"color": "#005b95",
+"text": "お客のいちばん多い線で、サンセット地区を通って太平洋の海岸へ向かいます。1928年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro S inbound: West Portal => Caltrain": {
+"name": "ミュニ・メトロ S（シャトル）",
+"color": "#d0a800",
+"text": "混む区間を助けるための、短い区間の電車です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro S outbound: Caltrain => West Portal": {
+"name": "ミュニ・メトロ S（シャトル）",
+"color": "#d0a800",
+"text": "混む区間を助けるための、短い区間の電車です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro T northbound: Sunnydale => Chinatown-Rose Pak": {
+"name": "ミュニ・メトロ T（サード・ストリート線）",
+"color": "#bf2b45",
+"text": "中華街から、球場のそばを通って南のサニーデールへ向かう線です。2007年に開業し、2023年1月に、中華街への地下鉄「セントラル・サブウェイ」ができました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Metro T southbound: Chinatown-Rose Pak => Sunnydale": {
+"name": "ミュニ・メトロ T（サード・ストリート線）",
+"color": "#bf2b45",
+"text": "中華街から、球場のそばを通って南のサニーデールへ向かう線です。2007年に開業し、2023年1月に、中華街への地下鉄「セントラル・サブウェイ」ができました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Powell/Hyde Cable Car inbound: Fisherman's Wharf => Downtown": {
+"name": "ケーブルカー パウエル・ハイド線",
+"color": "#1a5a9a",
+"text": "急な坂の下に、アルカトラズ島と海が見える、人気のある線です。サンフランシスコのケーブルカーは、道の下で動き続けるつなをつかんで走ります。1873年8月に、アンドリュー・ハリディーが、クレイ・ストリートで世界で初めて走らせました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Powell/Hyde Cable Car outbound: Powell & Market => Fisherman's Wharf": {
+"name": "ケーブルカー パウエル・ハイド線",
+"color": "#1a5a9a",
+"text": "急な坂の下に、アルカトラズ島と海が見える、人気のある線です。サンフランシスコのケーブルカーは、道の下で動き続けるつなをつかんで走ります。1873年8月に、アンドリュー・ハリディーが、クレイ・ストリートで世界で初めて走らせました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Powell/Mason Cable Car inbound: Fisherman's Wharf => Powell & Market": {
+"name": "ケーブルカー パウエル・メイソン線",
+"color": "#1a8a5a",
+"text": "パウエル・ストリートから、フィッシャーマンズ・ワーフの近くへ走る線です。1888年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Powell/Mason Cable Car outbound: Powell & Market => Fisherman's Wharf": {
+"name": "ケーブルカー パウエル・メイソン線",
+"color": "#1a8a5a",
+"text": "パウエル・ストリートから、フィッシャーマンズ・ワーフの近くへ走る線です。1888年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Streetcar F inbound: The Castro => Fisherman's Wharf": {
+"name": "ミュニ F系統（マーケット＆ワーブス・古い路面電車）",
+"color": "#d09a1a",
+"text": "世界の街から集めた古い路面電車が、マーケット・ストリートと、海ぞいのフィッシャーマンズ・ワーフを走る線です。1995年に始まりました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni Streetcar F outbound: Fisherman's Wharf => The Castro": {
+"name": "ミュニ F系統（マーケット＆ワーブス・古い路面電車）",
+"color": "#d09a1a",
+"text": "世界の街から集めた古い路面電車が、マーケット・ストリートと、海ぞいのフィッシャーマンズ・ワーフを走る線です。1995年に始まりました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Muni T": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Napa Subdivision": {
+"name": "ナパ・バレー鉄道（ワイン・トレイン）と湾の北の線",
+"color": "#7a2a4a",
+"text": "ぶどう畑のならぶナパ・バレーと、湾の北の湿地を走る線です。ナパでは1989年から、食堂車で料理とワインを楽しむ「ワイン・トレイン」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Napa Valley Railroad": {
+"name": "ナパ・バレー鉄道（ワイン・トレイン）と湾の北の線",
+"color": "#7a2a4a",
+"text": "ぶどう畑のならぶナパ・バレーと、湾の北の湿地を走る線です。ナパでは1989年から、食堂車で料理とワインを楽しむ「ワイン・トレイン」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Naval Yard Railroad": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"New Union Pacific Main for California High Speed Rail": {
+"name": "カリフォルニア高速鉄道（サンフランシスコ〜サンノゼ〜ロサンゼルス・計画）",
+"color": "#c0232c",
+"text": "サンフランシスコとロサンゼルスを約2時間40分で結ぶ計画の高速鉄道です。いまは、真ん中のセントラル・バレーで工事が進んでいます。サンフランシスコの側は、カルトレインの線路をいっしょに使う予定です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "planned"
+},
+"Newark Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Niles Canyon Railway": {
+"name": "大陸横断鉄道の道（オークランド〜アルタモント峠〜ストックトン・サクラメント）",
+"color": "#7a3a2a",
+"text": "1869年に、大陸横断鉄道が太平洋の岸まで届いた道です。ナイルズ渓谷の昔の線には、いまは保存鉄道が走ります。となりの線では、通勤列車「ACE」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"North Milpitas Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"North San Jose Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Oakdale Branch": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Ocean Shore Railway": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Orange Line: Alum Rock => Mountain View": {
+"name": "VTAライトレール（サンノゼ）",
+"color": "#f58220",
+"text": "シリコンバレーの中心サンノゼのまわりを走るライトレールです。1987年に開業しました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Pajaro Valley Consolidated Railroad": {
+"name": "パハロ・バレー・コンソリデット鉄道",
+"color": "#26739b",
+"text": "サンフランシスコの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Pajaro Valley Consolidated Railroad」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Pajaro/Watsonville": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Petaluma and Santa Rosa Railroad": {
+"name": "ペタルマ・アンド・サンタローザ鉄道（廃線）",
+"color": "#8a7a3a",
+"text": "たまごの町ペタルマの、たまごやりんごを船へ運んだ電車の線です。1984年までに廃止されました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Port Chicago Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Port of Richmond Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Port of Stockton Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Proposed Relocation: Union Pacific Main Track (MT1)": {
+"name": "カリフォルニア高速鉄道（サンフランシスコ〜サンノゼ〜ロサンゼルス・計画）",
+"color": "#c0232c",
+"text": "サンフランシスコとロサンゼルスを約2時間40分で結ぶ計画の高速鉄道です。いまは、真ん中のセントラル・バレーで工事が進んでいます。サンフランシスコの側は、カルトレインの線路をいっしょに使う予定です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "planned"
+},
+"R-Line": {
+"name": "BART レッドライン（リッチモンド〜ミルブレー）",
+"color": "#ed1c24",
+"text": "リッチモンドから、大学の町バークレー、サンフランシスコを通ってミルブレーへ向かう線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Railroad Museum at Ardenwood": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Rancher's Railway": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Redwood Forest": {
+"name": "サンタクルーズ線・ローリング・キャンプ鉄道",
+"color": "#2a7a7a",
+"text": "海の町サンタクルーズと、世界でいちばん高い木のレッドウッドの森を走る線です。蒸気機関車やビーチ列車が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Redwood Harbor Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Redwood Junction Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Richmond Belt Line": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Richmond Beltline Railroad": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Richmond Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Rio Vista - Bird's Landing": {
+"name": "リオ・ビスタ〜バードズ・ランディング線",
+"color": "#563893",
+"text": "サンフランシスコの地域の支線です。現地の名前は「Rio Vista - Bird's Landing」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"SFO AirTrain": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Sacramento Branch": {
+"name": "サクラメント・ノーザン鉄道ほか（廃線）",
+"color": "#6a5a7a",
+"text": "オークランドから、船で列車ごと海峡を渡って、サクラメントやチコへ走った長い距離の電車の線などの跡です。電車は1950年代までになくなりました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"San Francisco Bay Railroad": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"San Jose Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"San Ramon Line": {
+"name": "サクラメント・ノーザン鉄道ほか（廃線）",
+"color": "#6a5a7a",
+"text": "オークランドから、船で列車ごと海峡を渡って、サクラメントやチコへ走った長い距離の電車の線などの跡です。電車は1950年代までになくなりました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"San Vicente Creek Tunnel": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Santa Cruz Branch": {
+"name": "サンタクルーズ線・ローリング・キャンプ鉄道",
+"color": "#2a7a7a",
+"text": "海の町サンタクルーズと、世界でいちばん高い木のレッドウッドの森を走る線です。蒸気機関車やビーチ列車が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Santa Cruz, Big Trees & Pacific Railway": {
+"name": "サンタクルーズ線・ローリング・キャンプ鉄道",
+"color": "#2a7a7a",
+"text": "海の町サンタクルーズと、世界でいちばん高い木のレッドウッドの森を走る線です。蒸気機関車やビーチ列車が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Santa Fe Railroad": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Santa Rosa Branch": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Shadowbrook Cable Car": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Shoreline Express": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Sierra Northern ROW": {
+"name": "シエラ・ノーザン・ROW線",
+"color": "#5d892d",
+"text": "サンフランシスコの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Sierra Northern ROW」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Sky Trail Monorail": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Industrial Way": {
+"name": "サンタクルーズ線・ローリング・キャンプ鉄道",
+"color": "#2a7a7a",
+"text": "海の町サンタクルーズと、世界でいちばん高い木のレッドウッドの森を走る線です。蒸気機関車やビーチ列車が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Southern Pacific Tunnel": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"St&Err": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"State Belt Railroad": {
+"name": "ステート・ベルト鉄道（廃線・サンフランシスコの港）",
+"color": "#7a7a5a",
+"text": "エンバーカデロの港の倉庫をつないだ貨物の線です。1890年ごろから1993年まで走りました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Stockton": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Stockton Branch": {
+"name": "ストックトン支線",
+"color": "#538a18",
+"text": "サンフランシスコの地域の支線です。現地の名前は「Stockton Branch」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Stockton Diamond Grade Separation": {
+"name": "ストックトン・ダイアモンド・グレード・セパレーション線",
+"color": "#712492",
+"text": "サンフランシスコの建設中の線です。現地の名前は「Stockton Diamond Grade Separation」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Stockton Terminal & Eastern Railroad": {
+"name": "ストックトン・ターミナル・イースタン鉄道",
+"color": "#1e2dad",
+"text": "サンフランシスコの貨物の線です。現地の名前は「Stockton Terminal & Eastern Railroad」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Summit Tunnel": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Sunol Street Spur": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Tasman - Mountain View": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Travis Spur": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"UP Warm Springs Subdivision": {
+"name": "UP・ウォーム・スプリングス支線区",
+"color": "#206e97",
+"text": "サンフランシスコの地域の支線です。現地の名前は「UP Warm Springs Subdivision」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Union Mill Spur": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Vacaville": {
+"name": "バカビル線",
+"color": "#563091",
+"text": "サンフランシスコの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Vacaville」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Vallejo Subdivision": {
+"name": "ナパ・バレー鉄道（ワイン・トレイン）と湾の北の線",
+"color": "#7a2a4a",
+"text": "ぶどう畑のならぶナパ・バレーと、湾の北の湿地を走る線です。ナパでは1989年から、食堂車で料理とワインを楽しむ「ワイン・トレイン」が走ります。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Valley Link Rail": {
+"name": "バレー・リンク（計画）",
+"color": "#3a8a9a",
+"text": "BARTのダブリン・プレザントン駅から、アルタモント峠をこえてセントラル・バレーへ向かう計画の線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+],
+"status": "planned"
+},
+"Vasona Industrial Lead": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"W-Line": {
+"name": "BART グリーンライン（ベリエッサ〜デイリー・シティ）",
+"color": "#4db848",
+"text": "サンノゼの北から、海の下の約5.8kmのトンネル「トランスベイ・チューブ」を通って、サンフランシスコへ向かう線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Warm Springs Subdivision": {
+"name": "ウォーム・スプリングス支線区",
+"color": "#1c8386",
+"text": "サンフランシスコの地域の支線です。現地の名前は「Warm Springs Subdivision」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"West San Carlos - First Street": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"West Side Subdivision": {
+"name": "ウェスト・サイド支線区",
+"color": "#358c3e",
+"text": "サンフランシスコの地域の支線です。現地の名前は「West Side Subdivision」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Western Railway Museum": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Willowbrook Spur": {
+"name": "工場・港・駅の中の線（サンフランシスコ湾）",
+"color": "#6a6a72",
+"text": "港や工場への貨物の線と、駅の中の線をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Winters Branch": {
+"name": "ウィンターズ支線",
+"color": "#7a283c",
+"text": "サンフランシスコの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Winters Branch」です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"Y-Line": {
+"name": "BART グリーンライン（ベリエッサ〜デイリー・シティ）",
+"color": "#4db848",
+"text": "サンノゼの北から、海の下の約5.8kmのトンネル「トランスベイ・チューブ」を通って、サンフランシスコへ向かう線です。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+},
+"Zayante Tunnel": {
+"name": "短い廃線（サンフランシスコ）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"eBART": {
+"name": "短い線・駅や工場の中の線（サンフランシスコ）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+]
+]
+},
+"名前の登録がない路面電車（サンフランシスコ）": {
+"name": "ミュニ F系統（マーケット＆ワーブス・古い路面電車）",
+"color": "#d09a1a",
+"text": "世界の街から集めた古い路面電車が、マーケット・ストリートと、海ぞいのフィッシャーマンズ・ワーフを走る線です。1995年に始まりました。",
+"src": [
+[
+"Bay Area Rapid Transit - Wikipedia",
+"https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit"
+],
+[
+"Muni Metro - Wikipedia",
+"https://en.wikipedia.org/wiki/Muni_Metro"
+],
+[
+"Caltrain - Wikipedia",
+"https://en.wikipedia.org/wiki/Caltrain"
+]
+]
+}
+},
+"stations": {
+"Caltrain": {
+"name": "カルトレイン"
+},
+"King Street & 4th Street": {
+"name": "キング・ストリート・4丁目"
+},
+"San Francisco 4th & King Street": {
+"name": "サン・フランシスコ・4th・キング・ストリート"
+},
+"San Jose Diridon": {
+"name": "サン・ノゼ・ディリドン"
+},
+"Blossom Hill": {
+"name": "ブロッサム・ヒル"
+},
+"Capitol": {
+"name": "カピトール"
+},
+"College Park": {
+"name": "カレッジ・パーク"
+},
+"Hall Station": {
+"name": "ホール"
+},
+"Santa Clara": {
+"name": "サンタ・クララ"
+},
+"Santa Clara-Great America": {
+"name": "サンタ・クララ・グレート・アメリカ"
+},
+"Tamien": {
+"name": "タミエン"
+},
+"Morgan Hill": {
+"name": "モルガン・ヒル"
+},
+"San Martin": {
+"name": "サン・マーティン"
+},
+"Gilroy": {
+"name": "ギルロイ"
+},
+"Lodi": {
+"name": "ローダイ"
+},
+"Stockton–Downtown": {
+"name": "ストックトン〜ダウンタウン"
+},
+"Cotati": {
+"name": "コタティ"
+},
+"Novato Downtown": {
+"name": "ノバト・ダウンタウン"
+},
+"Novato San Marin": {
+"name": "ノバト・サン・マリン"
+},
+"Petaluma Downtown": {
+"name": "ペタルマ・ダウンタウン"
+},
+"Petaluma North": {
+"name": "ペタルマ・ノース"
+},
+"Rohnert Park": {
+"name": "ローネルト・パーク"
+},
+"Santa Rosa Downtown": {
+"name": "サンタ・ローザ・ダウンタウン"
+},
+"Novato Hamilton": {
+"name": "ノバト・ハミルトン"
+},
+"Marin Civic Center": {
+"name": "マリン・シビック・センター"
+},
+"Larkspur": {
+"name": "ラークスパー"
+},
+"San Rafael Downtown": {
+"name": "サン・ラファエル・ダウンタウン"
+},
+"Fairfield-Vacaville Hannigan": {
+"name": "フェアフィールド・バカビル・ハニガン"
+},
+"Suisun-Fairfield": {
+"name": "スイスン・フェアフィールド"
+},
+"Martinez": {
+"name": "マルティネス"
+},
+"Richmond": {
+"name": "リッチモンド"
+},
+"Berkeley": {
+"name": "バークレー"
+},
+"Emeryville": {
+"name": "エメリビル"
+},
+"Oakland-Coliseum/Airport": {
+"name": "オークランド・コロシアム〜空港"
+},
+"Oakland-Jack London Square": {
+"name": "オークランド・ジャック・ロンドン・スクエア"
+},
+"Hayward": {
+"name": "ヘイワード"
+},
+"Fremont": {
+"name": "フリーモント"
+},
+"Coliseum": {
+"name": "コロシアム"
+},
+"Union City": {
+"name": "ユニオン・シティ"
+},
+"Pleasanton": {
+"name": "プレザントン"
+},
+"Livermore": {
+"name": "リバモア"
+},
+"Vasco Road": {
+"name": "バスコ・ロード"
+},
+"Lathrop/Manteca": {
+"name": "レイスロップ〜マンテカ"
+},
+"Tracy": {
+"name": "トレーシー"
+},
+"22nd Street": {
+"name": "22丁目"
+},
+"Bayshore": {
+"name": "ベイショア"
+},
+"South San Francisco": {
+"name": "サウス・サン・フランシスコ"
+},
+"San Bruno": {
+"name": "サン・ブルーノ"
+},
+"Millbrae": {
+"name": "ミルブレー"
+},
+"Broadway": {
+"name": "ブロードウェイ"
+},
+"Burlingame": {
+"name": "バーリンゲーム"
+},
+"San Mateo": {
+"name": "サン・マテオ"
+},
+"Hayward Park": {
+"name": "ヘイワード・パーク"
+},
+"Hillsdale": {
+"name": "ヒルズデール"
+},
+"Belmont": {
+"name": "ベルモント"
+},
+"San Carlos": {
+"name": "サン・カーロス"
+},
+"Redwood City": {
+"name": "レッドウッド・シティ"
+},
+"Atherton": {
+"name": "アサートン"
+},
+"Menlo Park": {
+"name": "メンロ・パーク"
+},
+"Palo Alto": {
+"name": "パロ・アルト"
+},
+"Stanford": {
+"name": "スタンフォード"
+},
+"California Avenue": {
+"name": "カリフォルニア・アベニュー"
+},
+"San Antonio": {
+"name": "サン・アントニオ"
+},
+"Downtown Mountain View": {
+"name": "ダウンタウン・マウンテン・ビュー"
+},
+"Mountain View": {
+"name": "マウンテン・ビュー"
+},
+"Sunnyvale": {
+"name": "サニーベール"
+},
+"Lawrence": {
+"name": "ローレンス"
+},
+"Stockton–San Joaquin Street": {
+"name": "ストックトン〜サン・ジョアキン・ストリート"
+},
+"Antioch-Pittsburg": {
+"name": "アンティオック・ピッツバーグ"
+},
+"Long Term Parking": {
+"name": "ロング・ターム・パーキング"
+},
+"Rental Car Center": {
+"name": "レンタル・カー・センター"
+},
+"West Field Road": {
+"name": "ウェスト・フィールド・ロード"
+},
+"Grand Hyatt at SFO": {
+"name": "グランド・ヒャット・SFO"
+},
+"Garage A": {
+"name": "ガレージ・A"
+},
+"International Terminal A": {
+"name": "インターナショナル・ターミナル・A"
+},
+"Terminal 1": {
+"name": "ターミナル・1"
+},
+"Terminal 2": {
+"name": "ターミナル・2"
+},
+"Terminal 3": {
+"name": "ターミナル・3"
+},
+"International Terminal G": {
+"name": "インターナショナル・ターミナル・G"
+},
+"Garage G & BART": {
+"name": "ガレージ・G・BART"
+},
+"Alum Rock": {
+"name": "アラム・ロック"
+},
+"Baypointe": {
+"name": "ベイポイント"
+},
+"Arden": {
+"name": "アーデン"
+},
+"Deer Park": {
+"name": "ディア・パーク"
+},
+"Dublin/Pleasanton": {
+"name": "ダブリン〜プレザントン"
+},
+"West Dublin/Pleasanton": {
+"name": "ウェスト・ダブリン〜プレザントン"
+},
+"Castro Valley": {
+"name": "カストロ・バレー"
+},
+"Bay Fair": {
+"name": "ベイ・フェア"
+},
+"San Leandro": {
+"name": "サン・レアンドロ"
+},
+"Fruitvale": {
+"name": "フルートベール"
+},
+"Lake Merritt": {
+"name": "レイク・メリット"
+},
+"West Oakland": {
+"name": "ウェスト・オークランド"
+},
+"Embarcadero": {
+"name": "エンバーカデロ"
+},
+"Montgomery Street": {
+"name": "モンゴメリー・ストリート"
+},
+"Powell Street": {
+"name": "パウエル・ストリート"
+},
+"Civic Center": {
+"name": "シビック・センター"
+},
+"16th Street Mission": {
+"name": "16丁目・ミッション"
+},
+"24th Street Mission": {
+"name": "24丁目・ミッション"
+},
+"Glen Park": {
+"name": "グレン・パーク"
+},
+"Balboa Park": {
+"name": "バルボア・パーク"
+},
+"Daly City": {
+"name": "デイリー・シティ"
+},
+"Berryessa/North San José": {
+"name": "ベリエッサ〜ノース・サン・ノゼ"
+},
+"Milpitas": {
+"name": "ミルピタス"
+},
+"Warm Springs/South Fremont": {
+"name": "ウォーム・スプリングス〜サウス・フリーモント"
+},
+"South Hayward": {
+"name": "サウス・ヘイワード"
+},
+"Oakland International Airport": {
+"name": "オークランド・インターナショナル空港"
+},
+"El Cerrito del Norte": {
+"name": "エル・セリト・デル・ノルテ"
+},
+"El Cerrito Plaza": {
+"name": "エル・セリト・プラザ"
+},
+"North Berkeley": {
+"name": "ノース・バークレー"
+},
+"Downtown Berkeley": {
+"name": "ダウンタウン・バークレー"
+},
+"Ashby": {
+"name": "アシュビー"
+},
+"MacArthur": {
+"name": "マッカーサー"
+},
+"19th Street Oakland": {
+"name": "19丁目・オークランド"
+},
+"Oakland City Center - 12th Street": {
+"name": "オークランド・シティ・センター〜12丁目"
+},
+"Colma": {
+"name": "コルマ"
+},
+"San Francisco International Airport": {
+"name": "サン・フランシスコ・インターナショナル空港"
+},
+"Diridon": {
+"name": "ディリドン"
+},
+"Downtown San José": {
+"name": "ダウンタウン・サン・ノゼ"
+},
+"28th Street/Little Portugal": {
+"name": "28丁目〜リトル・ポーツガル"
+},
+"Rockridge": {
+"name": "ロックリッジ"
+},
+"Orinda": {
+"name": "オリンダ"
+},
+"Lafayette": {
+"name": "ラファイエット"
+},
+"Walnut Creek": {
+"name": "ウォルナット・クリーク"
+},
+"Pleasant Hill/Contra Costa Centre": {
+"name": "プレザント・ヒル〜コントラ・コスタ・センター"
+},
+"Concord": {
+"name": "コンコード"
+},
+"North Concord/Martinez": {
+"name": "ノース・コンコード〜マルティネス"
+},
+"Pittsburg/Bay Point": {
+"name": "ピッツバーグ〜ベイ・ポイント"
+},
+"Pittsburg/Bay Point Transfer": {
+"name": "ピッツバーグ〜ベイ・ポイント・トランスファー"
+},
+"Pittsburg Center": {
+"name": "ピッツバーグ・センター"
+},
+"Antioch": {
+"name": "アンティオック"
+},
+"Tasman": {
+"name": "タスマン"
+},
+"River Oaks": {
+"name": "リバー・オークス"
+},
+"Orchard": {
+"name": "オーチャード"
+},
+"Bonaventura": {
+"name": "ボナベンチュラ"
+},
+"Component": {
+"name": "コンポーネント"
+},
+"Karina": {
+"name": "カリナ"
+},
+"Metro/Airport": {
+"name": "メトロ〜空港"
+},
+"Gish": {
+"name": "ギッシュ"
+},
+"Japantown/Ayer": {
+"name": "ジャパンタウン〜エイヤー"
+},
+"Saint James": {
+"name": "セント・ジェームズ"
+},
+"Convention Center": {
+"name": "コンベンション・センター"
+},
+"Children’s Discovery Museum": {
+"name": "チルドレンズ・ディスカバリー博物館"
+},
+"Virginia": {
+"name": "バージニア"
+},
+"Curtner": {
+"name": "カートナー"
+},
+"Branham": {
+"name": "ブランハム"
+},
+"Ohlone/Chynoweth": {
+"name": "オールノーネ〜チャイノウェス"
+},
+"Snell": {
+"name": "スネル"
+},
+"Cottle": {
+"name": "コトル"
+},
+"Santa Teresa": {
+"name": "サンタ・テレサ"
+},
+"Sky Trail Monorail": {
+"name": "スカイ・トレイル（線路跡の道）・モノレール"
+},
+"Chinatown-Rose Pak": {
+"name": "チャイナタウン・ローズ・パーク"
+},
+"Oakridge": {
+"name": "オークリッジ"
+},
+"Almaden": {
+"name": "アルマデン"
+},
+"Winchester": {
+"name": "ウィンチェスター"
+},
+"Molena": {
+"name": "モレナ"
+},
+"Campbell": {
+"name": "キャンプベル"
+},
+"Hamilton": {
+"name": "ハミルトン"
+},
+"Bascom": {
+"name": "バスコム"
+},
+"Fruitdale": {
+"name": "フルーツダール"
+},
+"Race": {
+"name": "レース"
+},
+"San Fernando/SAP Center": {
+"name": "サン・フェルナンド〜SAP・センター"
+},
+"Champion": {
+"name": "チャンピオン"
+},
+"Lick Mill": {
+"name": "リック・ミル"
+},
+"Great America": {
+"name": "グレート・アメリカ"
+},
+"Old Ironsides": {
+"name": "オールド・アイロンサイド"
+},
+"Crescent Oaks": {
+"name": "クレセント・オークス"
+},
+"Justi Creek": {
+"name": "ジャスティ・クリーク"
+},
+"California Street & Van Ness Avenue": {
+"name": "カリフォルニア・ストリート・バン・ネス・アベニュー"
+},
+"California Street & Polk Street": {
+"name": "カリフォルニア・ストリート・ポーク・ストリート"
+},
+"California Street & Larkin Street": {
+"name": "カリフォルニア・ストリート・ラーキン・ストリート"
+},
+"California Street & Hyde Street": {
+"name": "カリフォルニア・ストリート・ハイド・ストリート"
+},
+"California Street & Leavenworth Street": {
+"name": "カリフォルニア・ストリート・リーブンワース・ストリート"
+},
+"California Street & Jones Street": {
+"name": "カリフォルニア・ストリート・ジョネス・ストリート"
+},
+"California Street & Taylor Street": {
+"name": "カリフォルニア・ストリート・テイラー・ストリート"
+},
+"California Street & Mason Street": {
+"name": "カリフォルニア・ストリート・マゾン・ストリート"
+},
+"California Street & Powell Street": {
+"name": "カリフォルニア・ストリート・パウエル・ストリート"
+},
+"California Street & Stockton Street": {
+"name": "カリフォルニア・ストリート・ストックトン・ストリート"
+},
+"California Street & Grant Avenue": {
+"name": "カリフォルニア・ストリート・グラント・アベニュー"
+},
+"California Street & Kearny Street": {
+"name": "カリフォルニア・ストリート・カーニー・ストリート"
+},
+"California Street & Montgomery Street": {
+"name": "カリフォルニア・ストリート・モンゴメリー・ストリート"
+},
+"California Street & Sansome Street": {
+"name": "カリフォルニア・ストリート・サンソーム・ストリート"
+},
+"California Street & Battery Street": {
+"name": "カリフォルニア・ストリート・バッテリー・ストリート"
+},
+"California Street & Front Street": {
+"name": "カリフォルニア・ストリート・フロント・ストリート"
+},
+"California Street & Davis Street": {
+"name": "カリフォルニア・ストリート・デービス・ストリート"
+},
+"California Street & Drumm Street": {
+"name": "カリフォルニア・ストリート・ドラム・ストリート"
+},
+"Don Chee Way & Steuart Street": {
+"name": "ドン・チー・ウェイ・スチュアート・ストリート"
+},
+"Folsom": {
+"name": "フォルソム"
+},
+"San Jose Avenue & Niagara Avenue": {
+"name": "サン・ノゼ・アベニュー・ナイアガラ・アベニュー"
+},
+"4th & King": {
+"name": "4th・キング"
+},
+"San Jose Avenue & Geneva Avenue": {
+"name": "サン・ノゼ・アベニュー・ゲネバ・アベニュー"
+},
+"San Jose Avenue & Ocean Avenue": {
+"name": "サン・ノゼ・アベニュー・オーシャン・アベニュー"
+},
+"San Jose Avenue & Santa Ynez Avenue": {
+"name": "サン・ノゼ・アベニュー・サンタ・イネズ・アベニュー"
+},
+"San Jose Avenue & Santa Rosa Avenue": {
+"name": "サン・ノゼ・アベニュー・サンタ・ローザ・アベニュー"
+},
+"San Jose Avenue & Randall Street": {
+"name": "サン・ノゼ・アベニュー・ランドール・ストリート"
+},
+"30th Street & Dolores Street": {
+"name": "30丁目・ドロアレス・ストリート"
+},
+"Church Street & 30th Street": {
+"name": "チャーチ・ストリート・30丁目"
+},
+"Church Street & 29th Street": {
+"name": "チャーチ・ストリート・29丁目"
+},
+"Church Street & 28th Street": {
+"name": "チャーチ・ストリート・28丁目"
+},
+"Church Street & 26th Street": {
+"name": "チャーチ・ストリート・26丁目"
+},
+"Church Street & 24th Street": {
+"name": "チャーチ・ストリート・24丁目"
+},
+"Church Street & 22nd Street": {
+"name": "チャーチ・ストリート・22丁目"
+},
+"Right of Way & 21st Street": {
+"name": "ライト・ウェイ・21丁目"
+},
+"Right of Way & Liberty Street": {
+"name": "ライト・ウェイ・リバティー・ストリート"
+},
+"Right of Way & 20th Street": {
+"name": "ライト・ウェイ・20丁目"
+},
+"Right of Way & 18th Street": {
+"name": "ライト・ウェイ・18丁目"
+},
+"Church Street & 16th Street": {
+"name": "チャーチ・ストリート・16丁目"
+},
+"Church Street & Market Street": {
+"name": "チャーチ・ストリート・マーケット・ストリート"
+},
+"Church Street & Duboce Avenue": {
+"name": "チャーチ・ストリート・デュボス・アベニュー"
+},
+"Van Ness": {
+"name": "バン・ネス"
+},
+"Church Street & 18th Street": {
+"name": "チャーチ・ストリート・18丁目"
+},
+"Church Street & Day Street": {
+"name": "チャーチ・ストリート・デイ・ストリート"
+},
+"Metro Terminal": {
+"name": "メトロ・ターミナル"
+},
+"City College Pedestrian Bridge": {
+"name": "シティ・カレッジ・ペデストリアン・ブリッジ"
+},
+"Ocean Avenue & Lee Avenue": {
+"name": "オーシャン・アベニュー・リー・アベニュー"
+},
+"Ocean Avenue & Miramar Avenue": {
+"name": "オーシャン・アベニュー・ミラマー・アベニュー"
+},
+"Ocean Avenue & Dorado Terrace": {
+"name": "オーシャン・アベニュー・ドラド・テラス"
+},
+"Ocean Avenue & Fairfield Way": {
+"name": "オーシャン・アベニュー・フェアフィールド・ウェイ"
+},
+"Ocean Avenue & Aptos Avenue": {
+"name": "オーシャン・アベニュー・アプトス・アベニュー"
+},
+"Ocean Avenue & San Leandro Way": {
+"name": "オーシャン・アベニュー・サン・レアンドロ・ウェイ"
+},
+"Junipero Serra Boulevard & Ocean Avenue": {
+"name": "ジュニペロ・セラ・ブールバード・オーシャン・アベニュー"
+},
+"Saint Francis Circle": {
+"name": "セント・フランシス・サークル"
+},
+"West Portal Avenue & 14th Avenue": {
+"name": "ウェスト・ポータル・アベニュー・14番街"
+},
+"West Portal": {
+"name": "ウェスト・ポータル"
+},
+"Forest Hill": {
+"name": "フォレスト・ヒル"
+},
+"Castro": {
+"name": "カストロ"
+},
+"Church": {
+"name": "チャーチ"
+},
+"Ocean Avenue & Victoria Street": {
+"name": "オーシャン・アベニュー・ヴィクトリア・ストリート"
+},
+"Ocean Avenue & Jules Avenue": {
+"name": "オーシャン・アベニュー・ジュールス・アベニュー"
+},
+"SF ZOO (Wawona Street & 46th Avenue)": {
+"name": "SF・ZOO"
+},
+"Wawona Street & 46th Avenue": {
+"name": "ワウォーナ・ストリート・46番街"
+},
+"46th Avenue & Vicente Street": {
+"name": "46番街・バイセンテ・ストリート"
+},
+"46th Avenue & Ulloa Street": {
+"name": "46番街・ウルー・ストリート"
+},
+"46th Avenue & Taraval Street": {
+"name": "46番街・タラバル・ストリート"
+},
+"Taraval Street & 44th Avenue": {
+"name": "タラバル・ストリート・44番街"
+},
+"Taraval Street & 42nd Avenue": {
+"name": "タラバル・ストリート・42番街"
+},
+"Taraval Street & 40th Avenue": {
+"name": "タラバル・ストリート・40番街"
+},
+"Taraval Street & Sunset Boulevard": {
+"name": "タラバル・ストリート・サンセット・ブールバード"
+},
+"Taraval Street & 32nd Avenue": {
+"name": "タラバル・ストリート・32番街"
+},
+"Taraval Street & 30th Avenue": {
+"name": "タラバル・ストリート・30番街"
+},
+"Taraval Street & 26th Avenue": {
+"name": "タラバル・ストリート・26番街"
+},
+"Taraval Street & 22nd Avenue": {
+"name": "タラバル・ストリート・22番街"
+},
+"Taraval Street & 19th Avenue": {
+"name": "タラバル・ストリート・19番街"
+},
+"Taraval Street & 17th Avenue": {
+"name": "タラバル・ストリート・17番街"
+},
+"15th Avenue & Taraval Street": {
+"name": "15番街・タラバル・ストリート"
+},
+"Ulloa Street & Forest Side Avenue": {
+"name": "ウルー・ストリート・フォレスト・サイド・アベニュー"
+},
+"Taraval Street & 23rd Avenue": {
+"name": "タラバル・ストリート・23番街"
+},
+"Taraval Street & 46th Avenue": {
+"name": "タラバル・ストリート・46番街"
+},
+"47th Avenue & Cutler Avenue": {
+"name": "47番街・カツラー・アベニュー"
+},
+"San Jose Avenue & Mount Vernon Avenue": {
+"name": "サン・ノゼ・アベニュー・マウント・ベルノン・アベニュー"
+},
+"San Jose Avenue & Lakeview Avenue": {
+"name": "サン・ノゼ・アベニュー・レークビュー・アベニュー"
+},
+"San Jose Avenue & Farallones Street": {
+"name": "サン・ノゼ・アベニュー・ファラロネス・ストリート"
+},
+"Broad Street & Plymouth Avenue": {
+"name": "ブロード・ストリート・プリマス・アベニュー"
+},
+"Broad Street & Capitol Avenue": {
+"name": "ブロード・ストリート・カピトール・アベニュー"
+},
+"Broad Street & Orizaba Avenue": {
+"name": "ブロード・ストリート・オリザバ・アベニュー"
+},
+"Randolph Street & Bright Street": {
+"name": "ランドールフ・ストリート・ブライト・ストリート"
+},
+"Randolph Street & Arch Street": {
+"name": "ランドールフ・ストリート・アーチ・ストリート"
+},
+"19th Avenue & Randolph Street": {
+"name": "19番街・ランドールフ・ストリート"
+},
+"19th Avenue & Junipero Serra Boulevard": {
+"name": "19番街・ジュニペロ・セラ・ブールバード"
+},
+"19th Avenue & Holloway Avenue": {
+"name": "19番街・ホロウェイ・アベニュー"
+},
+"19th Avenue & Winston Drive": {
+"name": "19番街・ウィンストン・ドライブ"
+},
+"Right of Way & Eucalyptus Drive": {
+"name": "ライト・ウェイ・ユーカリプトス・ドライブ"
+},
+"Right of Way & Ocean Avenue": {
+"name": "ライト・ウェイ・オーシャン・アベニュー"
+},
+"19th Avenue & North Randolph Street": {
+"name": "19番街・ノース・ランドールフ・ストリート"
+},
+"Orizaba Avenue & Broad Street": {
+"name": "オリザバ・アベニュー・ブロード・ストリート"
+},
+"Judah Street & La Playa Street": {
+"name": "ジュダ・ストリート・ラー・プラヤ・ストリート"
+},
+"Judah Street & 46th Avenue": {
+"name": "ジュダ・ストリート・46番街"
+},
+"Judah Street & 43rd Avenue": {
+"name": "ジュダ・ストリート・43番街"
+},
+"Judah Street & 40th Avenue": {
+"name": "ジュダ・ストリート・40番街"
+},
+"Judah Street & Sunset Boulevard": {
+"name": "ジュダ・ストリート・サンセット・ブールバード"
+},
+"Judah Street & 34th Avenue": {
+"name": "ジュダ・ストリート・34番街"
+},
+"Judah Street & 31st Avenue": {
+"name": "ジュダ・ストリート・31番街"
+},
+"Judah Street & 28th Avenue": {
+"name": "ジュダ・ストリート・28番街"
+},
+"Judah Street & 25th Avenue": {
+"name": "ジュダ・ストリート・25番街"
+},
+"Judah Street & 22nd Avenue": {
+"name": "ジュダ・ストリート・22番街"
+},
+"Judah Street & 19th Avenue": {
+"name": "ジュダ・ストリート・19番街"
+},
+"Judah Street & 15th Avenue": {
+"name": "ジュダ・ストリート・15番街"
+},
+"Judah Street & Funston Avenue": {
+"name": "ジュダ・ストリート・ファンストン・アベニュー"
+},
+"Judah Street & 12th Avenue": {
+"name": "ジュダ・ストリート・12番街"
+},
+"Judah Street & 9th Avenue": {
+"name": "ジュダ・ストリート・9番街"
+},
+"Irving Street & 8th Avenue": {
+"name": "アービング・ストリート・8番街"
+},
+"Irving Street & 5th Avenue": {
+"name": "アービング・ストリート・5番街"
+},
+"Irving Street & Arguello Boulevard": {
+"name": "アービング・ストリート・アルゲロ・ブールバード"
+},
+"Carl Street & Hillway Avenue": {
+"name": "カール・ストリート・ヒルウェイ・アベニュー"
+},
+"Carl Street & Stanyan Street": {
+"name": "カール・ストリート・スタニアン・ストリート"
+},
+"Carl Street & Cole Street": {
+"name": "カール・ストリート・コール・ストリート"
+},
+"Sunset Tunnel East Portal": {
+"name": "サンセット・トンネル・イースト・ポータル"
+},
+"Duboce Avenue & Church Street": {
+"name": "デュボス・アベニュー・チャーチ・ストリート"
+},
+"Brannan": {
+"name": "ブランナン"
+},
+"2nd & King": {
+"name": "2nd・キング"
+},
+"Irving Street & 2nd Avenue": {
+"name": "アービング・ストリート・2番街"
+},
+"Irving Street & 6th Avenue": {
+"name": "アービング・ストリート・6番街"
+},
+"9th Avenue & Irving Street": {
+"name": "9番街・アービング・ストリート"
+},
+"Judah Street & 16th Avenue": {
+"name": "ジュダ・ストリート・16番街"
+},
+"Judah Street & 23rd Avenue": {
+"name": "ジュダ・ストリート・23番街"
+},
+"Sunnydale": {
+"name": "サンニーダール"
+},
+"Arleta": {
+"name": "アーレタ"
+},
+"Le Conte": {
+"name": "ル・コンテ"
+},
+"Gilman/Paul": {
+"name": "ギルマン〜ポール"
+},
+"Carroll": {
+"name": "キャロル"
+},
+"Williams": {
+"name": "ウィリアムズ"
+},
+"Revere/Shafter": {
+"name": "リバー〜シャフター"
+},
+"Oakdale/Palou": {
+"name": "オークダール〜パルー"
+},
+"Kirkwood/La Salle": {
+"name": "カークウッド〜ラー・ソール"
+},
+"Hudson/Innes": {
+"name": "ハドソン〜インネス"
+},
+"Evans": {
+"name": "エバンズ"
+},
+"Marin Street": {
+"name": "マリン・ストリート"
+},
+"23rd Street": {
+"name": "23丁目"
+},
+"20th Street": {
+"name": "20丁目"
+},
+"UCSF Medical Center": {
+"name": "UCSF・メディカル・センター"
+},
+"UCSF/Chase Center": {
+"name": "UCSF〜チェイス・センター"
+},
+"Mission Rock (Northbound)": {
+"name": "ミッション・ロック"
+},
+"4th Street & King Street": {
+"name": "4丁目・キング・ストリート"
+},
+"Fourth/Brannan": {
+"name": "フォース〜ブランナン"
+},
+"Yerba Buena/Moscone": {
+"name": "イヤーバ・ベナ〜モスコーニ"
+},
+"Union Square/Market Street": {
+"name": "ユニオン・スクエア〜マーケット・ストリート"
+},
+"Mission Rock (Southbound)": {
+"name": "ミッション・ロック"
+},
+"Hyde Street & Beach Street": {
+"name": "ハイド・ストリート・ビーチ・ストリート"
+},
+"Hyde Street & North Point Street": {
+"name": "ハイド・ストリート・ノース・ポイント・ストリート"
+},
+"Hyde Street & Bay Street": {
+"name": "ハイド・ストリート・ベイ・ストリート"
+},
+"Hyde Street & Chestnut Street": {
+"name": "ハイド・ストリート・チェストナッツ・ストリート"
+},
+"Hyde Street & Lombard Street": {
+"name": "ハイド・ストリート・ロンバード・ストリート"
+},
+"Hyde Street & Greenwich Street": {
+"name": "ハイド・ストリート・グリニッジ・ストリート"
+},
+"Hyde Street & Filbert Street": {
+"name": "ハイド・ストリート・フィルバート・ストリート"
+},
+"Hyde Street & Union Street": {
+"name": "ハイド・ストリート・ユニオン・ストリート"
+},
+"Hyde Street & Green Street": {
+"name": "ハイド・ストリート・グリーン・ストリート"
+},
+"Hyde Street & Vallejo Street": {
+"name": "ハイド・ストリート・バレーホ・ストリート"
+},
+"Hyde Street & Broadway": {
+"name": "ハイド・ストリート・ブロードウェイ"
+},
+"Hyde Street & Pacific Avenue": {
+"name": "ハイド・ストリート・パシフィック・アベニュー"
+},
+"Hyde Street & Jackson Street": {
+"name": "ハイド・ストリート・ジャクソン・ストリート"
+},
+"Washington Street & Leavenworth Street": {
+"name": "ワシントン・ストリート・リーブンワース・ストリート"
+},
+"Washington Street & Jones Street": {
+"name": "ワシントン・ストリート・ジョネス・ストリート"
+},
+"Washington Street & Taylor Street": {
+"name": "ワシントン・ストリート・テイラー・ストリート"
+},
+"Washington Street & Mason Street": {
+"name": "ワシントン・ストリート・マゾン・ストリート"
+},
+"Washington Street & Powell Street": {
+"name": "ワシントン・ストリート・パウエル・ストリート"
+},
+"Powell Street & Clay Street": {
+"name": "パウエル・ストリート・クレー・ストリート"
+},
+"Powell Street & Sacramento Street": {
+"name": "パウエル・ストリート・サクラメント・ストリート"
+},
+"Powell Street & California Street": {
+"name": "パウエル・ストリート・カリフォルニア・ストリート"
+},
+"Powell Street & Pine Street": {
+"name": "パウエル・ストリート・パイン・ストリート"
+},
+"Powell Street & Bush Street": {
+"name": "パウエル・ストリート・ブッシュ・ストリート"
+},
+"Powell Street & Sutter Street": {
+"name": "パウエル・ストリート・サッター・ストリート"
+},
+"Powell Street & Post Street": {
+"name": "パウエル・ストリート・ポスト・ストリート"
+},
+"Powell Street & Geary Street": {
+"name": "パウエル・ストリート・ギアリー・ストリート"
+},
+"Powell Street & O'Farrell Street": {
+"name": "パウエル・ストリート・オファレル・ストリート"
+},
+"Powell Street & Market Street": {
+"name": "パウエル・ストリート・マーケット・ストリート"
+},
+"Powell Street & Jackson Street": {
+"name": "パウエル・ストリート・ジャクソン・ストリート"
+},
+"Jackson Street & Mason Street": {
+"name": "ジャクソン・ストリート・マゾン・ストリート"
+},
+"Jackson Street & Taylor Street": {
+"name": "ジャクソン・ストリート・テイラー・ストリート"
+},
+"Jackson Street & Jones Street": {
+"name": "ジャクソン・ストリート・ジョネス・ストリート"
+},
+"Jackson Street & Leavenworth Street": {
+"name": "ジャクソン・ストリート・リーブンワース・ストリート"
+},
+"Jackson Street & Hyde Street": {
+"name": "ジャクソン・ストリート・ハイド・ストリート"
+},
+"Taylor Street & Bay Street": {
+"name": "テイラー・ストリート・ベイ・ストリート"
+},
+"Taylor Street & Columbus Avenue": {
+"name": "テイラー・ストリート・コロンバス・アベニュー"
+},
+"Columbus Avenue & Lombard Street": {
+"name": "コロンバス・アベニュー・ロンバード・ストリート"
+},
+"Mason Street & Greenwich Street": {
+"name": "マゾン・ストリート・グリニッジ・ストリート"
+},
+"Mason Street & Filbert Street": {
+"name": "マゾン・ストリート・フィルバート・ストリート"
+},
+"Mason Street & Union Street": {
+"name": "マゾン・ストリート・ユニオン・ストリート"
+},
+"Mason Street & Green Street": {
+"name": "マゾン・ストリート・グリーン・ストリート"
+},
+"Mason Street & Vallejo Street": {
+"name": "マゾン・ストリート・バレーホ・ストリート"
+},
+"Mason Street & Broadway": {
+"name": "マゾン・ストリート・ブロードウェイ"
+},
+"Mason Street & Pacific Avenue": {
+"name": "マゾン・ストリート・パシフィック・アベニュー"
+},
+"Mason Street & Jackson Street": {
+"name": "マゾン・ストリート・ジャクソン・ストリート"
+},
+"Columbus Avenue & Chestnut Street": {
+"name": "コロンバス・アベニュー・チェストナッツ・ストリート"
+},
+"Taylor Street & Francisco Street": {
+"name": "テイラー・ストリート・フランシスコ・ストリート"
+},
+"17th Street & Castro Street": {
+"name": "17丁目・カストロ・ストリート"
+},
+"Market Street & Noe Street": {
+"name": "マーケット・ストリート・ノエ・ストリート"
+},
+"Market Street & Sanchez Street": {
+"name": "マーケット・ストリート・サンチェズ・ストリート"
+},
+"Market Street & Church Street": {
+"name": "マーケット・ストリート・チャーチ・ストリート"
+},
+"Market Street & Dolores Street": {
+"name": "マーケット・ストリート・ドロアレス・ストリート"
+},
+"Market Street & Guerrero Street": {
+"name": "マーケット・ストリート・ゲレロ・ストリート"
+},
+"Market Street & Gough Street": {
+"name": "マーケット・ストリート・ガフ・ストリート"
+},
+"Market Street & South Van Ness Avenue": {
+"name": "マーケット・ストリート・サウス・バン・ネス・アベニュー"
+},
+"Market Street & 9th Street": {
+"name": "マーケット・ストリート・9丁目"
+},
+"Market Street & 8th Street": {
+"name": "マーケット・ストリート・8丁目"
+},
+"Market Street & 7th Street": {
+"name": "マーケット・ストリート・7丁目"
+},
+"Market Street & 6th Street": {
+"name": "マーケット・ストリート・6丁目"
+},
+"Market Street & 5th Street": {
+"name": "マーケット・ストリート・5丁目"
+},
+"Market Street & 4th Street": {
+"name": "マーケット・ストリート・4丁目"
+},
+"Market Street & 3rd Street": {
+"name": "マーケット・ストリート・3丁目"
+},
+"Market Street & New Montgomery Street": {
+"name": "マーケット・ストリート・ニュー・モンゴメリー・ストリート"
+},
+"Market Street & 1st Street": {
+"name": "マーケット・ストリート・1丁目"
+},
+"Market Street & Main Street": {
+"name": "マーケット・ストリート・メイン・ストリート"
+},
+"Ferry Building": {
+"name": "フェリー・ビルディング"
+},
+"The Embarcadero & Washington Street": {
+"name": "ザ・エンバーカデロ・ワシントン・ストリート"
+},
+"The Embarcadero & Broadway": {
+"name": "ザ・エンバーカデロ・ブロードウェイ"
+},
+"The Embarcadero & Green Street": {
+"name": "ザ・エンバーカデロ・グリーン・ストリート"
+},
+"The Embarcadero & Greenwich Street": {
+"name": "ザ・エンバーカデロ・グリニッジ・ストリート"
+},
+"The Embarcadero & Sansome Street": {
+"name": "ザ・エンバーカデロ・サンソーム・ストリート"
+},
+"The Embarcadero & Bay Street": {
+"name": "ザ・エンバーカデロ・ベイ・ストリート"
+},
+"Pier 39": {
+"name": "ピア・39"
+},
+"Jefferson Street & Powell Street": {
+"name": "ジーファーソン・ストリート・パウエル・ストリート"
+},
+"Jefferson Street & Taylor Street": {
+"name": "ジーファーソン・ストリート・テイラー・ストリート"
+},
+"Jones Street & Beach Street": {
+"name": "ジョネス・ストリート・ビーチ・ストリート"
+},
+"Beach Street & Mason Street": {
+"name": "ビーチ・ストリート・マゾン・ストリート"
+},
+"Beach Street & Stockton Street": {
+"name": "ビーチ・ストリート・ストックトン・ストリート"
+},
+"Market Street & Drumm Street": {
+"name": "マーケット・ストリート・ドラム・ストリート"
+},
+"Market Street & Battery Street": {
+"name": "マーケット・ストリート・バッテリー・ストリート"
+},
+"Market Street & 2nd Street": {
+"name": "マーケット・ストリート・2丁目"
+},
+"Market Street & Kearny Street": {
+"name": "マーケット・ストリート・カーニー・ストリート"
+},
+"Market Street & Stockton Street": {
+"name": "マーケット・ストリート・ストックトン・ストリート"
+},
+"Market Street & Cyril Magnin Street": {
+"name": "マーケット・ストリート・シリル・マグニン・ストリート"
+},
+"Market Street & Taylor Street": {
+"name": "マーケット・ストリート・テイラー・ストリート"
+},
+"Market Street & 7th Street North": {
+"name": "マーケット・ストリート・7丁目・ノース"
+},
+"Market Street & Hyde Street": {
+"name": "マーケット・ストリート・ハイド・ストリート"
+},
+"Market Street & Larkin Street": {
+"name": "マーケット・ストリート・ラーキン・ストリート"
+},
+"Market Street & Van Ness Avenue": {
+"name": "マーケット・ストリート・バン・ネス・アベニュー"
+},
+"Market Street & Laguna Street": {
+"name": "マーケット・ストリート・ラグナ・ストリート"
+},
+"Market Street & Buchanan Street": {
+"name": "マーケット・ストリート・ブキャナン・ストリート"
+},
+"Napa": {
+"name": "ナパ"
+},
+"Yountville": {
+"name": "ヤンツビル"
+},
+"Sunol": {
+"name": "スノール"
+},
+"McKee": {
+"name": "ムチー"
+},
+"Penitencia Creek": {
+"name": "ペニテンシャ・クリーク"
+},
+"Berryessa": {
+"name": "ベリエッサ"
+},
+"Hostetter": {
+"name": "ホステッター"
+},
+"Cropley": {
+"name": "クロプリー"
+},
+"Great Mall": {
+"name": "グレート・モール"
+},
+"Alder": {
+"name": "アルダー"
+},
+"Cisco Way": {
+"name": "シスコ・ウェイ"
+},
+"Reamwood": {
+"name": "リームウッド"
+},
+"Vienna": {
+"name": "ヴィエンナ"
+},
+"Fair Oaks": {
+"name": "フェア・オークス"
+},
+"Crossman": {
+"name": "クロスマン"
+},
+"Borregas": {
+"name": "ボレガス"
+},
+"Lockheed Martin": {
+"name": "ロッキード・マーティン"
+},
+"Moffett Park": {
+"name": "モフェット・パーク"
+},
+"Bayshore/NASA": {
+"name": "ベイショア〜NASA"
+},
+"Middlefield": {
+"name": "ミドルフィールド"
+},
+"Whisman": {
+"name": "ウィスマン"
+},
+"Bear Mountain": {
+"name": "ベア・マウンテン"
+},
+"Felton Roaring Camp": {
+"name": "フェルトン・ロアリング・キャンプ"
+},
+"Pantano": {
+"name": "パンタノ"
+},
+"Swift Halt": {
+"name": "スイフト・停留所"
+},
+"Beach Station (Santa Cruz)": {
+"name": "ビーチ"
+},
+"Zayante": {
+"name": "ザヤンテ"
+},
+"Olympia": {
+"name": "オリンピア"
+},
+"Mount Hermon": {
+"name": "マウント・ハーモン"
+},
+"Rincon": {
+"name": "リンコン"
+},
+"Oak Meadow": {
+"name": "オーク・メドウ"
+},
+"Kenville": {
+"name": "ケンビル"
+},
+"Wrights": {
+"name": "ライツ"
+},
+"Great Mall/Main": {
+"name": "グレート・モール〜メイン"
+},
+"Rio Vista Junction": {
+"name": "リオ・ビスタ・ジャンクション"
+}
+},
+"drop": [],
+"addRaw": [
+{
+"name": "キー・システム（オークランド〜サンフランシスコの電車・廃線）",
+"operator": "キー・システム",
+"color": "#d9780a",
+"status": "abolished",
+"text": "海の向こうのオークランドやバークレーから、はじめは船に乗りつぎ、1939年からはベイ・ブリッジの下の段を電車で渡って、サンフランシスコへ走りました。1958年に廃止され、橋の線路は自動車の道になりました。線と駅の位置はおおよそです。",
+"src": [
+[
+"Key System - Wikipedia",
+"https://en.wikipedia.org/wiki/Key_System"
+]
+],
+"stations": [
+[
+"トランスベイ・ターミナル",
+[
+-122.396,
+37.7895
+]
+],
+[
+"イェルバ・ブエナ島",
+[
+-122.367,
+37.811
+]
+],
+[
+"オークランド（ベイ・ブリッジ東側）",
+[
+-122.302,
+37.827
+]
+],
+[
+"40丁目",
+[
+-122.268,
+37.83
+]
+],
+[
+"ピードモント",
+[
+-122.247,
+37.828
+]
+]
+]
+}
+]
+}

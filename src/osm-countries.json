@@ -431,5 +431,40 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "ny": {
+  "name": "ニューヨーク",
+  "url": "https://download.geofabrik.de/north-america/us/new-york-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "sf": {
+  "name": "サンフランシスコ",
+  "url": "https://download.geofabrik.de/north-america/us/california/norcal-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "nz": {
+  "name": "ニュージーランド",
+  "url": "https://download.geofabrik.de/australia-oceania/new-zealand-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "syd": {
+  "name": "シドニー",
+  "url": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "lu": {
+  "name": "ルクセンブルク",
+  "url": "https://download.geofabrik.de/europe/luxembourg-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
  }
 }

@@ -1,0 +1,4507 @@
+{
+"script": "en",
+"native": "英語の表記",
+"clipShrink": 0,
+"lines": {
+"City Rail Link": {
+"name": "オークランドの通勤線（シティ・レール・リンクほか）",
+"color": "#0a7a9a",
+"text": "オークランドの街の通勤の線です。2014年から電車になりました。2026年9月13日に、街の中心の下を通る3.45kmのトンネル「シティ・レール・リンク」が開業し、行き止まりだった中心の駅から、先へ通りぬけられるようになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Down Direct Link": {
+"name": "オークランドの通勤線（シティ・レール・リンクほか）",
+"color": "#0a7a9a",
+"text": "オークランドの街の通勤の線です。2014年から電車になりました。2026年9月13日に、街の中心の下を通る3.45kmのトンネル「シティ・レール・リンク」が開業し、行き止まりだった中心の駅から、先へ通りぬけられるようになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"East Coast Main Trunk": {
+"name": "イースト・コースト・メイン・トランク（ハミルトン〜タウランガ）",
+"color": "#a0602a",
+"text": "ハミルトンから、長さ約8.9kmのカイマイ・トンネルをぬけて、国でいちばん大きな港のタウランガへ向かう線です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"East Loop": {
+"name": "オークランドの通勤線（シティ・レール・リンクほか）",
+"color": "#0a7a9a",
+"text": "オークランドの街の通勤の線です。2014年から電車になりました。2026年9月13日に、街の中心の下を通る3.45kmのトンネル「シティ・レール・リンク」が開業し、行き止まりだった中心の駅から、先へ通りぬけられるようになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Main North Line": {
+"name": "南島 メイン・ノース線（クライストチャーチ〜ピクトン）",
+"color": "#2a7ab0",
+"text": "クライストチャーチから、太平洋の岸のすぐそばを通って、北島へのフェリーが出るピクトンへ向かう線です。1945年に全線が開業しました。2016年11月のカイコウラ地震で大きく壊れ、長い工事で直されました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Main South Line": {
+"name": "南島 メイン・サウス線（リトルトン〜クライストチャーチ〜ダニーデン〜インバーカーギル）",
+"color": "#1a7a5a",
+"text": "南島の東の平野を、南の端のインバーカーギルまで走る線です。1863年12月に、クライストチャーチで、ニュージーランドで最初の蒸気の鉄道が開業しました。1879年にインバーカーギルまでつながりました。急行「サザナー」は2002年になくなりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Marton - New Plymouth Line": {
+"name": "マートン〜ニュー・プリマス線",
+"color": "#4a7a8a",
+"text": "富士山に似たタラナキ山のふもとを通って、ニュー・プリマスへ向かう線です。1885年に開業しました。牛乳の製品を運ぶ貨物が走ります。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Midland Line": {
+"name": "ミッドランド線（トランツアルパイン）",
+"color": "#6a3a8a",
+"text": "クライストチャーチの近くから、南アルプスの山をこえて、西海岸のグレイマウスへ向かう線です。長さ約8.5kmのオティラ・トンネルは、1923年にできたとき、イギリス帝国でいちばん長い鉄道トンネルでした。景色で知られる列車「トランツアルパイン」が走ります。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Newmarket Line": {
+"name": "オークランドの通勤線（シティ・レール・リンクほか）",
+"color": "#0a7a9a",
+"text": "オークランドの街の通勤の線です。2014年から電車になりました。2026年9月13日に、街の中心の下を通る3.45kmのトンネル「シティ・レール・リンク」が開業し、行き止まりだった中心の駅から、先へ通りぬけられるようになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"North Auckland Line": {
+"name": "ノース・オークランド線（オークランド〜ファンガレイ〜オティリア）",
+"color": "#3a7a3a",
+"text": "オークランドの西の通勤線を通って、北のファンガレイへ向かう線です。1925年に全線が開業しました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+],
+"future": "港のマースデン・ポイントへの支線を造る計画があります。"
+},
+"North Island Main Trunk": {
+"name": "北島幹線（オークランド〜ウェリントン）",
+"color": "#1a4a8a",
+"text": "北島の2つの大きな街を結ぶ約680kmの幹線です。1908年に全線がつながりました。ぐるりと輪を描いて登る「ラウリム・スパイラル」が有名です。1953年のクリスマス・イブには、ルアペフ山の火口湖の水があふれて橋が流れ、急行が川に落ちて151人が亡くなりました。景色を楽しむ列車「ノーザン・エクスプローラー」が走ります。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Palmerston North - Gisborne Line": {
+"name": "パーマストンノース〜ギズボーン線",
+"color": "#8a3a4a",
+"text": "マナワトゥ峡谷をぬけて、ネーピア、ギズボーンへ向かう線です。高さ97mのモハカ高架橋があります。ギズボーンの側は2012年に大雨で壊れてから使われておらず、2023年のサイクロン「ガブリエル」でも大きく壊れました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Palmerston North-Gisborne Line": {
+"name": "パーマストンノース〜ギズボーン線",
+"color": "#8a3a4a",
+"text": "マナワトゥ峡谷をぬけて、ネーピア、ギズボーンへ向かう線です。高さ97mのモハカ高架橋があります。ギズボーンの側は2012年に大雨で壊れてから使われておらず、2023年のサイクロン「ガブリエル」でも大きく壊れました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Seddonville Branch Railway": {
+"name": "スティルウォーター〜ウェストポート線と西海岸の炭鉱の線",
+"color": "#4a4a5a",
+"text": "西海岸の炭鉱から石炭を運ぶ線です。デニストンには、1879年から1967年まで、石炭の貨車を急な坂で下ろす「世界の8番目の不思議」と呼ばれたインクラインがありました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Stillwater-Ngākawau Line": {
+"name": "スティルウォーター〜ウェストポート線と西海岸の炭鉱の線",
+"color": "#4a4a5a",
+"text": "西海岸の炭鉱から石炭を運ぶ線です。デニストンには、1879年から1967年まで、石炭の貨車を急な坂で下ろす「世界の8番目の不思議」と呼ばれたインクラインがありました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Stillwater–Ngākawau Line": {
+"name": "スティルウォーター〜ウェストポート線と西海岸の炭鉱の線",
+"color": "#4a4a5a",
+"text": "西海岸の炭鉱から石炭を運ぶ線です。デニストンには、1879年から1967年まで、石炭の貨車を急な坂で下ろす「世界の8番目の不思議」と呼ばれたインクラインがありました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Up Direct Link": {
+"name": "オークランドの通勤線（シティ・レール・リンクほか）",
+"color": "#0a7a9a",
+"text": "オークランドの街の通勤の線です。2014年から電車になりました。2026年9月13日に、街の中心の下を通る3.45kmのトンネル「シティ・レール・リンク」が開業し、行き止まりだった中心の駅から、先へ通りぬけられるようになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Wairarapa Line": {
+"name": "ワイララパ線（ウェリントン〜マスタートン〜ウッドビル）",
+"color": "#5a5a2a",
+"text": "ウェリントンから、長さ約8.8kmのレムタカ・トンネルをぬけてワイララパ地方へ向かう線です。1955年までは、線路の真ん中の3本目のレールをはさんで急な坂を登る「フェル式」の「リムタカ・インクライン」を通りました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Westfield to Wiri Third Main": {
+"name": "北島幹線（オークランド〜ウェリントン）",
+"color": "#1a4a8a",
+"text": "北島の2つの大きな街を結ぶ約680kmの幹線です。1908年に全線がつながりました。ぐるりと輪を描いて登る「ラウリム・スパイラル」が有名です。1953年のクリスマス・イブには、ルアペフ山の火口湖の水があふれて橋が流れ、急行が川に落ちて151人が亡くなりました。景色を楽しむ列車「ノーザン・エクスプローラー」が走ります。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding 1": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding 10": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding 2": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding 3": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding 4": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding 4A": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding 5": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding 7": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding 8": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding 9": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alliance Pukeuri Private Siding Loading Bank": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Alpine Energy Washdyke Private Siding Pole": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Arthur Mead Bridge": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Avondale – Southdown Line": {
+"name": "オークランドの通勤線（シティ・レール・リンクほか）",
+"color": "#0a7a9a",
+"text": "オークランドの街の通勤の線です。2014年から電車になりました。2026年9月13日に、街の中心の下を通る3.45kmのトンネル「シティ・レール・リンク」が開業し、行き止まりだった中心の駅から、先へ通りぬけられるようになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Ballance Washdyke Private Siding Dump": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Ballance Washdyke Private Siding Runround": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Bartholomews Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Bell Rock Loop": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Bennetts Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Beveridge Tunnel": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Blackball Branch Railway": {
+"name": "ブラックボール支線鉄道",
+"color": "#963f2b",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Blackball Branch Railway」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Blenheim Riverside Railway": {
+"name": "ブレナム・リバーサイド鉄道",
+"color": "#2d9e70",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Blenheim Riverside Railway」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Bluff Line": {
+"name": "ブラフ線",
+"color": "#5a6a7a",
+"text": "インバーカーギルから、南の端の港ブラフへ向かう、ニュージーランドでいちばん南の鉄道です。1867年に開業しました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Bush Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Cambridge Branch": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Campbell Island Railway": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Car Club Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Carlaw Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Castlecliff Industrial Line": {
+"name": "キャストレクリフ・工業線",
+"color": "#2d9e5c",
+"text": "ニュージーランドの貨物の線です。現地の名前は「Castlecliff Industrial Line」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Catlins River Branch": {
+"name": "南島南部の廃線（クルサ・キャトリンズ）",
+"color": "#6a7a5a",
+"text": "金と羊毛の地方の支線の跡で、一部は自転車の道になりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"City Heritage Tram Loop": {
+"name": "クライストチャーチの路面電車（観光）",
+"color": "#a03a3a",
+"text": "街の中心を回る、古い電車の観光の線です。1995年に始まり、2011年の地震で止まりましたが、復活しました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Coal Tramway": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Conns Creek Branch": {
+"name": "スティルウォーター〜ウェストポート線と西海岸の炭鉱の線",
+"color": "#4a4a5a",
+"text": "西海岸の炭鉱から石炭を運ぶ線です。デニストンには、1879年から1967年まで、石炭の貨車を急な坂で下ろす「世界の8番目の不思議」と呼ばれたインクラインがありました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Daily Freight Sockburn Private Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Dargaville Branch": {
+"name": "ダーガビル支線",
+"color": "#26659b",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Dargaville Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Dargaville Branch/Br 2": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Denniston Incline": {
+"name": "スティルウォーター〜ウェストポート線と西海岸の炭鉱の線",
+"color": "#4a4a5a",
+"text": "西海岸の炭鉱から石炭を運ぶ線です。デニストンには、1879年から1967年まで、石炭の貨車を急な坂で下ろす「世界の8番目の不思議」と呼ばれたインクラインがありました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Donnellys Crossing Branch": {
+"name": "ドネリ・クロッシング支線",
+"color": "#206797",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Donnellys Crossing Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Driving Creek Railway": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Dunback Branch Railway": {
+"name": "ダンバック支線鉄道",
+"color": "#9b2660",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Dunback Branch Railway」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"East Coast Main Trunk Old Alignment": {
+"name": "イースト・コースト・メイン・トランク（ハミルトン〜タウランガ）",
+"color": "#a0602a",
+"text": "ハミルトンから、長さ約8.9kmのカイマイ・トンネルをぬけて、国でいちばん大きな港のタウランガへ向かう線です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Hauraki Rail Trail": {
+"name": "イースト・コースト・メイン・トランク（ハミルトン〜タウランガ）",
+"color": "#a0602a",
+"text": "ハミルトンから、長さ約8.9kmのカイマイ・トンネルをぬけて、国でいちばん大きな港のタウランガへ向かう線です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Evans Bay Patent Slip No. 1": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Evans Bay Patent Slip No. 2": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Eyreton Branch": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Fairlie Branch": {
+"name": "フェアリー支線",
+"color": "#309146",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Fairlie Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Featherston Military Camp Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Fernhill Branch": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Ferrymead Branch": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Ferrymead Heritage Tramway": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Firestone Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Fonterra Taieri Private Siding Drystore": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Former Catlins River Branch Railway": {
+"name": "南島南部の廃線（クルサ・キャトリンズ）",
+"color": "#6a7a5a",
+"text": "金と羊毛の地方の支線の跡で、一部は自転車の道になりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Former Railway Alignment": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Former railway alignment": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Fourth Main": {
+"name": "北島幹線（オークランド〜ウェリントン）",
+"color": "#1a4a8a",
+"text": "北島の2つの大きな街を結ぶ約680kmの幹線です。1908年に全線がつながりました。ぐるりと輪を描いて登る「ラウリム・スパイラル」が有名です。1953年のクリスマス・イブには、ルアペフ山の火口湖の水があふれて橋が流れ、急行が川に落ちて151人が亡くなりました。景色を楽しむ列車「ノーザン・エクスプローラー」が走ります。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Foxton Branch": {
+"name": "フォクストン支線",
+"color": "#5d892d",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Foxton Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Galatea Railway Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Glen Afton Branch": {
+"name": "グレン・アフトン支線",
+"color": "#6b8a22",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Glen Afton Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Glen Massey Line": {
+"name": "グレン・マッセイ線",
+"color": "#8a2f22",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Glen Massey Line」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Glenbrook Vintage Railway": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Glenbrook Vintage Railway Extention": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Gracefield Branch": {
+"name": "グレースフィールド支線",
+"color": "#348627",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Gracefield Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Greytown Branch": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Hauler Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Hautapu Branch": {
+"name": "ハウタプ支線",
+"color": "#892d77",
+"text": "ニュージーランドの貨物の線です。現地の名前は「Hautapu Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Hautapu Industrial Line": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Hedgehope Branch": {
+"name": "ヘッジホープ支線",
+"color": "#278630",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Hedgehope Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Heinz Watties Private Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Hokitika Line": {
+"name": "ホキティカ線",
+"color": "#7a5a3a",
+"text": "グレイマウスから、金と翡翠（ひすい）の町ホキティカへ向かう線です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Homebush Mine Tramway": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Hornby Branch": {
+"name": "ホーンビー支線",
+"color": "#20822a",
+"text": "ニュージーランドの貨物の線です。現地の名前は「Hornby Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Hornby Industrial Line": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"House Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Hutt Park Railway": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Ikamatua Loop": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Johnsonville Branch": {
+"name": "ジョンソンビル線（ウェリントン）",
+"color": "#8a7a2a",
+"text": "ウェリントンの急な谷を、せまいトンネルをぬけて登る短い通勤線です。1885年に、北島幹線のもとの一部として開業しました。1938年に電車になりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Kaitangata Line": {
+"name": "カイタンガタ線",
+"color": "#679338",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Kaitangata Line」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Kapuni Branch": {
+"name": "カプニ支線",
+"color": "#762c51",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Kapuni Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Kimihia Branch": {
+"name": "キミヒア支線",
+"color": "#5b219f",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Kimihia Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Kingston Branch": {
+"name": "キングストン支線（キングストン・フライヤー）",
+"color": "#6a2a2a",
+"text": "インバーカーギルから、湖の町キングストンへ向かった線です。湖では蒸気船に乗りかえてクイーンズタウンへ行きました。蒸気機関車「キングストン・フライヤー」の短い区間が残っています。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Kinleith Branch": {
+"name": "キンリース支線",
+"color": "#222082",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Kinleith Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Koranui Incline": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Kurow Branch": {
+"name": "クロー支線",
+"color": "#2d4e9e",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Kurow Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Kāpiti Coast Electric Tramway": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Little River Branch": {
+"name": "リトル・リバー支線",
+"color": "#99a823",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Little River Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Log Flume": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Lyttelton Line": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Lyttelton Port Rolleston Private Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Lyttelton Port Rolleston Private Siding 1": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"MNL Original Alignment": {
+"name": "南島 メイン・ノース線（クライストチャーチ〜ピクトン）",
+"color": "#2a7ab0",
+"text": "クライストチャーチから、太平洋の岸のすぐそばを通って、北島へのフェリーが出るピクトンへ向かう線です。1945年に全線が開業しました。2016年11月のカイコウラ地震で大きく壊れ、長い工事で直されました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Maimai Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Mainfreight Sockburn Private Siding 1": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Makaraka Branch": {
+"name": "マカラカ支線",
+"color": "#1ead24",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Makaraka Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Makareao Branch Railway": {
+"name": "マカレアオ支線鉄道",
+"color": "#287a5e",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Makareao Branch Railway」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Malteurop Canterbury Private Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Mangaone Railway Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Manukau Branch": {
+"name": "オークランドの通勤線（シティ・レール・リンクほか）",
+"color": "#0a7a9a",
+"text": "オークランドの街の通勤の線です。2014年から電車になりました。2026年9月13日に、街の中心の下を通る3.45kmのトンネル「シティ・レール・リンク」が開業し、行き止まりだった中心の駅から、先へ通りぬけられるようになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Mark Rush Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"McCain Foods Washdyke Private Siding 1": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"McCain Foods Washdyke Private Siding 2": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"McCain Foods Washdyke Private Siding 3": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"McCain Foods Washdyke Private Siding 4": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Melling Branch": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Melling Line": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Meremere Coal siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Methven Branch": {
+"name": "メスブン支線",
+"color": "#792d89",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Methven Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Millerton Incline": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Mission Bush Branch": {
+"name": "オークランドの通勤線（シティ・レール・リンクほか）",
+"color": "#0a7a9a",
+"text": "オークランドの街の通勤の線です。2014年から電車になりました。2026年9月13日に、街の中心の下を通る3.45kmのトンネル「シティ・レール・リンク」が開業し、行き止まりだった中心の駅から、先へ通りぬけられるようになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Mossburn Branch": {
+"name": "モスバーン支線",
+"color": "#739720",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Mossburn Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Mount Egmont Branch": {
+"name": "マウント・エグモント支線",
+"color": "#ad4a1e",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Mount Egmont Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Mount Maunganui Branch": {
+"name": "マウント・マウンガヌイ支線",
+"color": "#1e6c7a",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Mount Maunganui Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Mount Somers Branch": {
+"name": "マウント・サマーズ支線",
+"color": "#227673",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Mount Somers Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Moutohora Branch": {
+"name": "モウトホラ支線",
+"color": "#7d2f4c",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Moutohora Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Murupara Line": {
+"name": "ムルパラ線",
+"color": "#8e3529",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Murupara Line」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Museum Of Transport And Technology Heritage Railway": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Napier Port Branch": {
+"name": "ネーピア・ポート支線",
+"color": "#1a8093",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Napier Port Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Nelson Railway Society": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Nelson Section": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"New Plymouth - Waitara Line": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Ngapara Branch Railway": {
+"name": "ンガパラ支線鉄道",
+"color": "#9c7a1b",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Ngapara Branch Railway」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Ngatapa Branch": {
+"name": "ンガタパ支線",
+"color": "#269b32",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Ngatapa Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Nihotupu Tramline": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Nile River Rainforest Train": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"North Island Main Trunk (original route)": {
+"name": "北島幹線（オークランド〜ウェリントン）",
+"color": "#1a4a8a",
+"text": "北島の2つの大きな街を結ぶ約680kmの幹線です。1908年に全線がつながりました。ぐるりと輪を描いて登る「ラウリム・スパイラル」が有名です。1953年のクリスマス・イブには、ルアペフ山の火口湖の水があふれて橋が流れ、急行が川に落ちて151人が亡くなりました。景色を楽しむ列車「ノーザン・エクスプローラー」が走ります。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Oakleigh to Marsden Point": {
+"name": "マースデン・ポイント支線（計画）",
+"color": "#5a7a9a",
+"text": "ファンガレイの近くの深い港マースデン・ポイントへ向かう、約19kmの計画の貨物線です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+],
+"status": "planned"
+},
+"Oamaru Steam and Rail": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Ocean Beach Railway": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Ohai Line": {
+"name": "オハイ線",
+"color": "#8f7f1e",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Ohai Line」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Ohui Railway Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Okaihau Branch Railway": {
+"name": "オカイハウ支線鉄道",
+"color": "#2b5796",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Okaihau Branch Railway」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Old Parnell Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Onehunga Branch": {
+"name": "オークランドの通勤線（シティ・レール・リンクほか）",
+"color": "#0a7a9a",
+"text": "オークランドの街の通勤の線です。2014年から電車になりました。2026年9月13日に、街の中心の下を通る3.45kmのトンネル「シティ・レール・リンク」が開業し、行き止まりだった中心の駅から、先へ通りぬけられるようになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Opua Branch": {
+"name": "オプア支線",
+"color": "#7a2874",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Opua Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Orawia Branch": {
+"name": "オラウィア支線",
+"color": "#1b889c",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Orawia Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Otago Central Railway": {
+"name": "オタゴ・セントラル鉄道（タイエリ渓谷鉄道）",
+"color": "#a08a2a",
+"text": "ダニーデンから、タイエリ川の深い谷を通って、金鉱の内陸へ向かった線です。観光列車が谷の途中まで走り、先の約150kmは、線路跡の自転車の道の先がけになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Otago Central Rail Trail": {
+"name": "オタゴ・セントラル鉄道（タイエリ渓谷鉄道）",
+"color": "#a08a2a",
+"text": "ダニーデンから、タイエリ川の深い谷を通って、金鉱の内陸へ向かった線です。観光列車が谷の途中まで走り、先の約150kmは、線路跡の自転車の道の先がけになりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Outram Branch": {
+"name": "アウトラム支線",
+"color": "#601c86",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Outram Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Oxford Branch": {
+"name": "オックスフォード支線",
+"color": "#452a6e",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Oxford Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Paeroa–Pokeno Line": {
+"name": "テムズ支線（廃線・ハウラキ・レール・トレイル）",
+"color": "#8a6a4a",
+"text": "金鉱の町テムズへ向かった線です。1898年に開業し、1991年に廃止されて、自転車の道になりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Pleasant Point Museum and Railway": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Pokairoa Railway Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Polarcold Timaru Private Siding 2": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Polarcold Timaru Private Siding 3": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Polarcold Timaru Private Siding 4": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Polarcold Timaru Private Siding Crossover 3": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Polarcold Timaru Private Siding Crossover 5": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Port Chalmers Branch": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Port Chalmers Industrial Line": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Port Otago Private Siding 1": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Port Otago Private Siding 3": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Port Otago Private Siding Crossover 37": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Port Otago Private Siding Crossover 40": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Port Otago Private Siding Pad Access": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Port Otago Private Siding Wharf Backshunt": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Port Whangarei Industrial Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Prime Port Timaru Private Siding 9": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Prime Port Timaru Private Siding Log": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Prime Port Timaru Private Siding Log Area": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Private railway to Bush Gully mine": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Proposed Clutha Gold Trail Extension": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Quinns Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Raetihi Branch": {
+"name": "ラエティヒ支線",
+"color": "#7e1a7d",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Raetihi Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Rapahoe Branch": {
+"name": "スティルウォーター〜ウェストポート線と西海岸の炭鉱の線",
+"color": "#4a4a5a",
+"text": "西海岸の炭鉱から石炭を運ぶ線です。デニストンには、1879年から1967年まで、石炭の貨車を急な坂で下ろす「世界の8番目の不思議」と呼ばれたインクラインがありました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Ravensdown Private Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Rewanui Branch Railway": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Riccarton Racecourse Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Rimutaka Incline": {
+"name": "ワイララパ線（ウェリントン〜マスタートン〜ウッドビル）",
+"color": "#5a5a2a",
+"text": "ウェリントンから、長さ約8.8kmのレムタカ・トンネルをぬけてワイララパ地方へ向かう線です。1955年までは、線路の真ん中の3本目のレールをはさんで急な坂を登る「フェル式」の「リムタカ・インクライン」を通りました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Rimutaka Railway - Upper Hutt to Featherston - 1878 to 1955": {
+"name": "ワイララパ線（ウェリントン〜マスタートン〜ウッドビル）",
+"color": "#5a5a2a",
+"text": "ウェリントンから、長さ約8.8kmのレムタカ・トンネルをぬけてワイララパ地方へ向かう線です。1955年までは、線路の真ん中の3本目のレールをはさんで急な坂を登る「フェル式」の「リムタカ・インクライン」を通りました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Rockies Incline": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Roslyn/Kaikorai cable car (closed 1951)": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Rotorua Branch": {
+"name": "ロトルア支線",
+"color": "#9a4a3a",
+"text": "温泉とマオリ文化の町ロトルアへ向かう線です。1894年に開業しました。いまは一部で、観光客が線路の上のカートに乗れます。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Rotowaro / Glen Afton Branch": {
+"name": "ロトワロ〜グレン・アフトン支線",
+"color": "#2b3096",
+"text": "ニュージーランドの貨物の線です。現地の名前は「Rotowaro / Glen Afton Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Clutha Gold Trail": {
+"name": "南島南部の廃線（クルサ・キャトリンズ）",
+"color": "#6a7a5a",
+"text": "金と羊毛の地方の支線の跡で、一部は自転車の道になりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Seddonville Branch": {
+"name": "スティルウォーター〜ウェストポート線と西海岸の炭鉱の線",
+"color": "#4a4a5a",
+"text": "西海岸の炭鉱から石炭を運ぶ線です。デニストンには、1879年から1967年まで、石炭の貨車を急な坂で下ろす「世界の8番目の不思議」と呼ばれたインクラインがありました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Shag Point Branch": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Shweeb": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Silver Fern Farms Pareora Private Siding 6": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Silver Fern Farms Pareora Private Siding 7": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Silver Fern Farms Pareora Private Siding 9": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Silver Fern Farms Pareora Private Siding Crossover 12": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Silver Fern Farms Pareora Private Siding North Backshunt": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Silver Fern Farms Pareora Private Siding South Backshunt": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Silver Stream Railway": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Sims Metal Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Southbridge Branch": {
+"name": "サウスブリッジ支線",
+"color": "#7f269b",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Southbridge Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Little River Rail Trail": {
+"name": "リトル・リバー・レール・トレイル（線路跡の道）",
+"color": "#7e391a",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Little River Rail Trail」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Strand Platform 1": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Stratford - Okahukura Line": {
+"name": "ストラトフォード〜オカフクラ線（休止中・レールカート）",
+"color": "#7a6a3a",
+"text": "「忘れられた世界」と呼ばれる山奥を通る、24のトンネルのある線です。1932年に開業し、2009年に脱線で止まりました。いまは、観光客が線路の上をカートで走ります。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Stratford - Okahukura Line/ br 94": {
+"name": "ストラトフォード〜オカフクラ線（休止中・レールカート）",
+"color": "#7a6a3a",
+"text": "「忘れられた世界」と呼ばれる山奥を通る、24のトンネルのある線です。1932年に開業し、2009年に脱線で止まりました。いまは、観光客が線路の上をカートで走ります。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Tahuna Railway Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Taonui Branch": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Taonui Viaduct": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Tapanui Branch": {
+"name": "タパヌイ支線",
+"color": "#1e8ead",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Tapanui Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Tapuata Railway Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Tar Barrel Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Te Aro Extension": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Thames Branch Railway": {
+"name": "テムズ支線（廃線・ハウラキ・レール・トレイル）",
+"color": "#8a6a4a",
+"text": "金鉱の町テムズへ向かった線です。1898年に開業し、1991年に廃止されて、自転車の道になりました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"The Arahura Bridge": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"The Plains Railway": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Timaru Private Siding Road 14": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Tinwald Branch": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Tokanui Branch": {
+"name": "トカヌイ支線",
+"color": "#7e331a",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Tokanui Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Tokarahi Branch Railway": {
+"name": "トカラヒ支線鉄道",
+"color": "#747d2f",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Tokarahi Branch Railway」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Tokatoka Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Tokomaru Steam Engine Museum Railway Loop": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Tuatapere Branch": {
+"name": "トゥアタペレ支線",
+"color": "#549b26",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Tuatapere Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Tunnel 29": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Turakina-Fordell": {
+"name": "トゥラキナ・フォーデル線",
+"color": "#4fa823",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Turakina-Fordell」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Tyler Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Tyndall Tramway": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Tāneatua Branch": {
+"name": "ターネアトゥア支線",
+"color": "#a32828",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Tāneatua Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Wages Tunnel": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Waiau Branch": {
+"name": "ワイアウ支線",
+"color": "#6f8627",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Waiau Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Waihao Downs Branch": {
+"name": "ワイハオ・ダウンズ支線",
+"color": "#35748c",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Waihao Downs Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Waikaia Branch": {
+"name": "ワイカイア支線",
+"color": "#4c8c35",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Waikaia Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Waikaka Branch": {
+"name": "ワイカカ支線",
+"color": "#287a5e",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Waikaka Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Waimate Branch": {
+"name": "ワイマテ支線",
+"color": "#76482c",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Waimate Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Waimea Plains Railway": {
+"name": "ワイメア・プレーンズ鉄道",
+"color": "#a34728",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Waimea Plains Railway」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Waitara Industrial Line": {
+"name": "ワイタラ・工業線",
+"color": "#323799",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Waitara Industrial Line」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Waitewhena Railway Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Waitoa Branch": {
+"name": "ワイトア支線",
+"color": "#8a3c22",
+"text": "ニュージーランドの貨物の線です。現地の名前は「Waitoa Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Waitākere Tramline": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Waiuku Branch": {
+"name": "ワイウク支線",
+"color": "#7a461e",
+"text": "ニュージーランドの地域の支線です。現地の名前は「Waiuku Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Walton Park Branch": {
+"name": "ウォルトン・パーク支線",
+"color": "#276b86",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Walton Park Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Wellington Cable Car": {
+"name": "ウェリントン・ケーブルカー",
+"color": "#c0232c",
+"text": "街の中心から、植物園の丘へ登る約600mのケーブルカーです。1902年に開業しました。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Western Springs Tramway": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Westland Dairy Rolleston Private Siding West Runaway": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Westport Branch": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Whakatāne Board Mills Siding": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Whanganui Branch": {
+"name": "ファンガヌイ支線",
+"color": "#329989",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Whanganui Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Whanganui Tramways": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Whangārei Port Branch": {
+"name": "短い線・駅や工場の中の線（ニュージーランド）",
+"color": "#8a96a0",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Whitecliffs Branch": {
+"name": "ホワイトクリフ支線",
+"color": "#21949f",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Whitecliffs Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Whitecliffs Branch sidings": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"Wyndham Branch": {
+"name": "ウィンダム支線",
+"color": "#3a2082",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Wyndham Branch」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Wynyard Loop": {
+"name": "引込線・小さな軌道（ニュージーランド）",
+"color": "#6a6a72",
+"text": "工場や牧場、港への短い線と、森林や炭鉱の小さな軌道をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+],
+[
+"City Rail Link（オークランド市）",
+"https://ourauckland.aucklandcouncil.govt.nz/news/2026/09/a-defining-moment-for-auckland-as-city-rail-link-opens/"
+]
+]
+},
+"turntable": {
+"name": "短い廃線（ニュージーランド）",
+"color": "#8a8078",
+"text": "短い区間をまとめたものです。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+},
+"Ōpunake Branch Railway": {
+"name": "オープナケ支線鉄道",
+"color": "#2b4a96",
+"text": "ニュージーランドの廃止された線です。くわしい歴史は、まだ調べられていません。現地の名前は「Ōpunake Branch Railway」です。",
+"src": [
+[
+"Rail transport in New Zealand - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_New_Zealand"
+]
+]
+}
+},
+"stations": {
+"Hamilton Central": {
+"name": "ハミルトン・セントラル"
+},
+"Kirikiriroa / Hamilton": {
+"name": "キリキリロア〜ハミルトン"
+},
+"Ruakura": {
+"name": "ルアクラ"
+},
+"Christchurch": {
+"name": "クライストチャーチ"
+},
+"Belfast": {
+"name": "ベルファスト"
+},
+"Southbrook": {
+"name": "サウスブルック"
+},
+"Rangiora": {
+"name": "ランギオラ"
+},
+"Balcairn": {
+"name": "バルケアン"
+},
+"Waipara": {
+"name": "ワイパラ"
+},
+"Domett": {
+"name": "ドメット"
+},
+"Kaikōura": {
+"name": "カイコウラ"
+},
+"Seddon": {
+"name": "セドン"
+},
+"Beaver Station": {
+"name": "ビーバー"
+},
+"Blenheim": {
+"name": "ブレナム"
+},
+"Picton": {
+"name": "ピクトン"
+},
+"Invercargill": {
+"name": "インバーカーギル"
+},
+"Mosgiel": {
+"name": "モスジェル"
+},
+"Wingatui": {
+"name": "ウィンガトゥイ"
+},
+"Dunedin": {
+"name": "ダニーデン"
+},
+"Waitati": {
+"name": "ワイタティ"
+},
+"Palmerston": {
+"name": "パーマストン"
+},
+"Maheno": {
+"name": "マヘノ"
+},
+"Teschemakers": {
+"name": "テシェメーカーズ"
+},
+"Totara": {
+"name": "トタラ"
+},
+"Whitecraig": {
+"name": "ホワイトクレーグ"
+},
+"Deborah": {
+"name": "デボラー"
+},
+"Harbourside": {
+"name": "ハーバーサイド"
+},
+"Ōamaru": {
+"name": "オーアマル"
+},
+"Timaru": {
+"name": "ティマル"
+},
+"Winchester": {
+"name": "ウィンチェスター"
+},
+"Rolleston": {
+"name": "ロールストン"
+},
+"Addington": {
+"name": "アディントン"
+},
+"Woolston": {
+"name": "ウールストン"
+},
+"Eltham": {
+"name": "エルサム"
+},
+"Greymouth": {
+"name": "グレイマウス"
+},
+"Moana": {
+"name": "モアナ"
+},
+"Otira": {
+"name": "オティラ"
+},
+"Arthur's Pass": {
+"name": "アーサーズ・パス"
+},
+"Cass": {
+"name": "カス"
+},
+"Springfield": {
+"name": "スプリングフィールド"
+},
+"Sheffield": {
+"name": "シェフィールド"
+},
+"Darfield": {
+"name": "ダーフィールド"
+},
+"Aylesbury": {
+"name": "エイルズベリー"
+},
+"Parnell": {
+"name": "パーネル"
+},
+"Avondale": {
+"name": "アボンダール"
+},
+"Baldwin Avenue": {
+"name": "バールドウィン・アベニュー"
+},
+"Ellerslie": {
+"name": "エラースリー"
+},
+"Fruitvale Road": {
+"name": "フルートベール・ロード"
+},
+"Glen Eden": {
+"name": "グレン・イーデン"
+},
+"Grafton": {
+"name": "グラフトン"
+},
+"Greenlane": {
+"name": "グリーンレーン"
+},
+"Henderson": {
+"name": "ヘンダーソン"
+},
+"Kingsland": {
+"name": "キングズランド"
+},
+"Maungawhau": {
+"name": "マウンガファウ"
+},
+"Morningside": {
+"name": "モーニングサイド"
+},
+"Mount Albert": {
+"name": "マウント・アルバート"
+},
+"New Lynn": {
+"name": "ニュー・リン"
+},
+"Newmarket": {
+"name": "ニューマーケット"
+},
+"Penrose": {
+"name": "ペンローズ"
+},
+"Remuera": {
+"name": "レムエラ"
+},
+"Rānui": {
+"name": "ラーヌイ"
+},
+"Southdown": {
+"name": "サウスダウン"
+},
+"Sturges Road": {
+"name": "スタージュ・ロード"
+},
+"Sunnyvale": {
+"name": "サニーベール"
+},
+"Swanson": {
+"name": "スワンソン"
+},
+"Waitākere": {
+"name": "ワイターケレ"
+},
+"Waimauku": {
+"name": "ワイマウク"
+},
+"Kaiwaka": {
+"name": "カイワカ"
+},
+"Aotea Lagoon Miniature Railway": {
+"name": "アオテア・ラグーン・ミニアトゥレ鉄道"
+},
+"Kaiwharawhara": {
+"name": "カイファラファラ"
+},
+"Kenepuru": {
+"name": "ケネプル"
+},
+"Levin": {
+"name": "レビン"
+},
+"Linden": {
+"name": "ラインデン"
+},
+"Mana": {
+"name": "マナ"
+},
+"Marton": {
+"name": "マートン"
+},
+"Muri": {
+"name": "ムリ"
+},
+"Paekākāriki": {
+"name": "パエカーカーリキ"
+},
+"Paraparaumu": {
+"name": "パラパラウム"
+},
+"Paremata": {
+"name": "パレマタ"
+},
+"Plimmerton": {
+"name": "プリマートン"
+},
+"Porirua": {
+"name": "ポリルア"
+},
+"Pukerua Bay": {
+"name": "プケルア・ベイ"
+},
+"Redwood (north)": {
+"name": "レッドウッド"
+},
+"Redwood (south)": {
+"name": "レッドウッド"
+},
+"Shannon": {
+"name": "シャノン"
+},
+"Takapu Road": {
+"name": "タカプ・ロード"
+},
+"Tawa": {
+"name": "タワ"
+},
+"Waikanae": {
+"name": "ワイカナエ"
+},
+"Wellington": {
+"name": "ウェリントン"
+},
+"Ōtaki": {
+"name": "オータキ"
+},
+"Palmerston North": {
+"name": "パーマストン・ノース"
+},
+"Feilding": {
+"name": "フィールディング"
+},
+"Hunterville": {
+"name": "ハンタービル"
+},
+"Mangaonoho": {
+"name": "マンガオノホ"
+},
+"Utiku": {
+"name": "ウティク"
+},
+"Taihape": {
+"name": "タイハペ"
+},
+"Ngaurukehu": {
+"name": "ンガウルケフ"
+},
+"Tūrangārere": {
+"name": "トゥーランガーレレ"
+},
+"Hīhītahi": {
+"name": "ヒーヒータヒ"
+},
+"Waiouru": {
+"name": "ワイオウル"
+},
+"Tangiwai": {
+"name": "タンギワイ"
+},
+"Karioi": {
+"name": "カリオイ"
+},
+"Ohakune": {
+"name": "オハクネ"
+},
+"Pokaka": {
+"name": "ポカカ"
+},
+"Erua": {
+"name": "エルア"
+},
+"National Park / Waimarino": {
+"name": "ナショナル・パーク〜ワイマリノ"
+},
+"Oio": {
+"name": "オイオ"
+},
+"Ōwhango": {
+"name": "オーファンゴ"
+},
+"Kakahi": {
+"name": "カカヒ"
+},
+"Piriaka": {
+"name": "ピリアカ"
+},
+"Taumarunui": {
+"name": "タウマルヌイ"
+},
+"Drury": {
+"name": "ドラリー"
+},
+"Glen Innes": {
+"name": "グレン・インネス"
+},
+"Homai": {
+"name": "ホマイ"
+},
+"Horotiu": {
+"name": "ホロティウ"
+},
+"Huntly Town": {
+"name": "ハントリー・タウン"
+},
+"Manurewa": {
+"name": "マヌレワ"
+},
+"Meadowbank": {
+"name": "メダウバンク"
+},
+"Middlemore": {
+"name": "ミドルモール"
+},
+"Ngāruawāhia": {
+"name": "ンガールアワーヒア"
+},
+"Ohaupo": {
+"name": "オハウポ"
+},
+"Paerātā": {
+"name": "パエラーター"
+},
+"Panmure": {
+"name": "パンムール"
+},
+"Papakura": {
+"name": "パパクラ"
+},
+"Papatoetoe": {
+"name": "パパトエトエ"
+},
+"Poro-o-tarao": {
+"name": "ポロ・オ・タラオ"
+},
+"Puhinui": {
+"name": "プヒヌイ"
+},
+"Pukekohe": {
+"name": "プケコヘ"
+},
+"Puketutu": {
+"name": "プケトゥトゥ"
+},
+"Raahui Pookeka / Huntly": {
+"name": "ラアフイ・ポオケカ〜ハントリー"
+},
+"Rotokauri": {
+"name": "ロトカウリ"
+},
+"Takaanini": {
+"name": "タカアニニ"
+},
+"Taupiri": {
+"name": "タウピリ"
+},
+"Te Awamutu": {
+"name": "テ・アワムトゥ"
+},
+"Te Kauwhata": {
+"name": "テ・カウファタ"
+},
+"Te Kumi": {
+"name": "テ・クミ"
+},
+"Te Kūiti": {
+"name": "テ・クーイティ"
+},
+"Te Mahia": {
+"name": "テ・マヒア"
+},
+"Tironui": {
+"name": "ティロヌイ"
+},
+"Ōrākei": {
+"name": "オーラーケイ"
+},
+"Ōtāhuhu": {
+"name": "オーターフフ"
+},
+"Sylvia Park": {
+"name": "シルビア・パーク"
+},
+"Waitematā": {
+"name": "ワイテマター"
+},
+"Te Apiti": {
+"name": "テ・アピティ"
+},
+"Gorge": {
+"name": "ゴージ"
+},
+"Woodville": {
+"name": "ウッドビル"
+},
+"Dannevirke": {
+"name": "ダンネバーク"
+},
+"Matamau": {
+"name": "マタマウ"
+},
+"Ormondville": {
+"name": "オーマンドビル"
+},
+"Waipukurau": {
+"name": "ワイプクラウ"
+},
+"Te Hauke": {
+"name": "テ・ハウケ"
+},
+"Hastings": {
+"name": "ヘイスティングス"
+},
+"Te Awa": {
+"name": "テ・アワ"
+},
+"Ava": {
+"name": "アバ"
+},
+"Epuni": {
+"name": "エプニ"
+},
+"Heretaunga": {
+"name": "ヘレタウンガ"
+},
+"Manor Park": {
+"name": "マナー・パーク"
+},
+"Naenae": {
+"name": "ナエナエ"
+},
+"Ngauranga": {
+"name": "ンガウランガ"
+},
+"Petone": {
+"name": "ペトネ"
+},
+"Pōmare": {
+"name": "ポーマレ"
+},
+"Silverstream": {
+"name": "シルバーストリーム"
+},
+"Taitā": {
+"name": "タイター"
+},
+"Trentham": {
+"name": "トレンタム"
+},
+"Wallaceville": {
+"name": "ウォーレースビル"
+},
+"Waterloo": {
+"name": "ウォータールー"
+},
+"Wingate": {
+"name": "ウィンガテ"
+},
+"Woburn": {
+"name": "ウォーブル"
+},
+"Maymorn": {
+"name": "マイモン"
+},
+"Featherston": {
+"name": "フェザーストン"
+},
+"Woodside": {
+"name": "ウッドサイド"
+},
+"Matarawa": {
+"name": "マタラワ"
+},
+"Carterton": {
+"name": "カータートン"
+},
+"Waingawa": {
+"name": "ワインガワ"
+},
+"Solway": {
+"name": "ソルウェイ"
+},
+"Renall Street": {
+"name": "リノール・ストリート"
+},
+"Masterton": {
+"name": "マスタートン"
+},
+"Hukanui": {
+"name": "フカヌイ"
+},
+"Konini": {
+"name": "コニニ"
+},
+"Mangamaire": {
+"name": "マンガマイレ"
+},
+"Mangatainoka": {
+"name": "マンガタイノカ"
+},
+"Newman": {
+"name": "ニューマン"
+},
+"Pahiatua": {
+"name": "パヒアトゥア"
+},
+"Brayshaw Station": {
+"name": "ブレイショー"
+},
+"Omaka Station": {
+"name": "オマカ"
+},
+"Chinaman's Creek Crossing": {
+"name": "チャイナマンズ・クリーク・クロッシング"
+},
+"Fulton Station": {
+"name": "フルトン"
+},
+"Stop 9": {
+"name": "ストップ・9"
+},
+"Cathedral Square": {
+"name": "カテドラル・スクエア"
+},
+"City Punting": {
+"name": "シティ・パンティング"
+},
+"Art Gallery": {
+"name": "アート・ギャラリー"
+},
+"Hagley Park Corner": {
+"name": "ハグレー・パーク・コーナー"
+},
+"Cranmer Square": {
+"name": "クランマー・スクエア"
+},
+"Quake City": {
+"name": "クエイク・シティ"
+},
+"Victoria Square": {
+"name": "ヴィクトリア・スクエア"
+},
+"New Regent Street": {
+"name": "ニュー・リージェント・ストリート"
+},
+"Cathedral Junction": {
+"name": "カテドラル・ジャンクション"
+},
+"Stop 3": {
+"name": "ストップ・3"
+},
+"Stop 4": {
+"name": "ストップ・4"
+},
+"Stop 5": {
+"name": "ストップ・5"
+},
+"The Crossing": {
+"name": "ザ・クロッシング"
+},
+"Crown Flat": {
+"name": "クラウン・フラット"
+},
+"Hoki Mai Loop": {
+"name": "ホキ・マイ・ループ"
+},
+"Pottery": {
+"name": "ポッテリー"
+},
+"Ravington": {
+"name": "レイビントン"
+},
+"Eyefull Tower": {
+"name": "アイフル・タワー"
+},
+"Waihi": {
+"name": "ワイヒ"
+},
+"Waikino": {
+"name": "ワイキノ"
+},
+"Katikati": {
+"name": "カティカティ"
+},
+"Keanes Crossing": {
+"name": "キーンズ・クロッシング"
+},
+"Pleasant Point": {
+"name": "プレザント・ポイント"
+},
+"Houipapa": {
+"name": "ホウイパパ"
+},
+"Owaka": {
+"name": "オワカ"
+},
+"Ratanui": {
+"name": "ラタヌイ"
+},
+"Tawanui": {
+"name": "タワヌイ"
+},
+"Puketiro": {
+"name": "プケティロ"
+},
+"Tahakopa": {
+"name": "タハコパ"
+},
+"Caberfeidh": {
+"name": "ケーバーフェイド"
+},
+"Maclennan": {
+"name": "マクレナン"
+},
+"Weavers Crossing": {
+"name": "ウィーバーズ・クロッシング"
+},
+"Rotowaro": {
+"name": "ロトワロ"
+},
+"Glenbrook": {
+"name": "グレンブルック"
+},
+"Raroa": {
+"name": "ラロア"
+},
+"Johnsonville": {
+"name": "ジョンソンビル"
+},
+"Khandallah": {
+"name": "カンダラー"
+},
+"Box Hill": {
+"name": "ボックス・ヒル"
+},
+"Simla Crescent": {
+"name": "シムラ・クレセント"
+},
+"Awarua Street": {
+"name": "アワルア・ストリート"
+},
+"Crofton Downs": {
+"name": "クロフトン・ダウンズ"
+},
+"Ngaio": {
+"name": "ンガイオ"
+},
+"Fairlight": {
+"name": "フェアライト"
+},
+"Kingston": {
+"name": "キングストン"
+},
+"Matamata": {
+"name": "マタマタ"
+},
+"Whareroa Beach": {
+"name": "ファレロア・ビーチ"
+},
+"Tramway Museum": {
+"name": "軌道博物館"
+},
+"Ashley": {
+"name": "アシュリー"
+},
+"Manukau": {
+"name": "マヌカウ"
+},
+"Western Hutt": {
+"name": "ウェスタン・ハット"
+},
+"Melling": {
+"name": "メリング"
+},
+"Lagmhor": {
+"name": "ラグムール"
+},
+"Westerfield": {
+"name": "ウェスターフィールド"
+},
+"Hackthorne": {
+"name": "ハクトホーン"
+},
+"Punawai": {
+"name": "プナワイ"
+},
+"Valetta": {
+"name": "バレッタ"
+},
+"Anama": {
+"name": "アナマ"
+},
+"Cavendish": {
+"name": "カベンディッシュ"
+},
+"Mount Somers": {
+"name": "マウント・サマーズ"
+},
+"Buccleugh": {
+"name": "バクリュー"
+},
+"Waitītiko": {
+"name": "ワイティーティコ"
+},
+"Sir Keith Park": {
+"name": "サー・キース・パーク"
+},
+"Grove Station": {
+"name": "グローブ"
+},
+"Wakefield Quay Station": {
+"name": "ウェイクフィールド・キー"
+},
+"Tui Station": {
+"name": "トゥイ"
+},
+"Cormacks": {
+"name": "コーマックス"
+},
+"Enfield": {
+"name": "エンフィールド"
+},
+"Lorne": {
+"name": "ローン"
+},
+"Elderslie": {
+"name": "エルダースリー"
+},
+"Windsor": {
+"name": "ウィンザー"
+},
+"Corriedale": {
+"name": "コリーダール"
+},
+"Queens Flat": {
+"name": "クイーンズ・フラット"
+},
+"Ngapara": {
+"name": "ンガパラ"
+},
+"Festival Site": {
+"name": "フェスティバル・サイト"
+},
+"Softrock Station": {
+"name": "ソフトロック"
+},
+"Ngākōroa": {
+"name": "ンガーコーロア"
+},
+"Quarry Siding": {
+"name": "クワリー側線"
+},
+"Ohai": {
+"name": "オハイ"
+},
+"Kawiti": {
+"name": "カウィティ"
+},
+"Ngapipito": {
+"name": "ンガピピト"
+},
+"Okaihau": {
+"name": "オカイハウ"
+},
+"Rangiahua": {
+"name": "ランギアフア"
+},
+"Onehunga": {
+"name": "オネフンガ"
+},
+"Te Pāpapa": {
+"name": "テ・パーパパ"
+},
+"Kawakawa": {
+"name": "カワカワ"
+},
+"Taumarere": {
+"name": "タウマレレ"
+},
+"Whangae Tunnel": {
+"name": "ファンガエ・トンネル"
+},
+"Middlemarch": {
+"name": "ミドルマーチ"
+},
+"Puketerangi": {
+"name": "プケテランギ"
+},
+"Hindon": {
+"name": "ヒンドン"
+},
+"Mount Allan": {
+"name": "マウント・アラン"
+},
+"Coalgate": {
+"name": "コールゲート"
+},
+"Rochfort": {
+"name": "ロッキホート"
+},
+"Makaranui": {
+"name": "マカラヌイ"
+},
+"Raetihi": {
+"name": "ラエティヒ"
+},
+"Ngongotahā": {
+"name": "ンゴンゴタハー"
+},
+"Rotorua": {
+"name": "ロトルア"
+},
+"Mamaku": {
+"name": "ママク"
+},
+"Huntly West": {
+"name": "ハントリー・ウェスト"
+},
+"Mahuta": {
+"name": "マフタ"
+},
+"Glen Afton": {
+"name": "グレン・アフトン"
+},
+"Pukemiro Junction": {
+"name": "プケミロ・ジャンクション"
+},
+"McKirdy": {
+"name": "マッカーディー"
+},
+"Hulls Creek": {
+"name": "フルス・クリーク"
+},
+"The Strand": {
+"name": "ザ・ストランド"
+},
+"Douglas": {
+"name": "ダグラス"
+},
+"Stratford, Victoria Road": {
+"name": "ストラトフォード・ヴィクトリア・ロード"
+},
+"Toko": {
+"name": "トコ"
+},
+"Te Wera": {
+"name": "テ・ウェラ"
+},
+"Whangamōmona": {
+"name": "ファンガモーモナ"
+},
+"Tangarakau": {
+"name": "タンガラカウ"
+},
+"Mangaparo": {
+"name": "マンガパロ"
+},
+"Matiere": {
+"name": "マティエレ"
+},
+"Okahukura": {
+"name": "オカフクラ"
+},
+"Toi Toi": {
+"name": "トイ・トイ"
+},
+"Tokirima": {
+"name": "トキリマ"
+},
+"Plains": {
+"name": "プレーンズ"
+},
+"Tapui": {
+"name": "タプイ"
+},
+"Tokarahi": {
+"name": "トカラヒ"
+},
+"Island Cliff": {
+"name": "アイランド・クリフ"
+},
+"Tokomaru Museum": {
+"name": "トコマル博物館"
+},
+"Ticket Office": {
+"name": "チケット・オフィス"
+},
+"Awakeri": {
+"name": "アワケリ"
+},
+"Glenmark": {
+"name": "グレンマーク"
+},
+"Frog Rock": {
+"name": "フロッグ・ロック"
+},
+"Waikari": {
+"name": "ワイカリ"
+},
+"Opaki": {
+"name": "オパキ"
+},
+"Kopuaranga": {
+"name": "コプアランガ"
+},
+"Mauriceville": {
+"name": "モーリスビル"
+},
+"Mangamahoe": {
+"name": "マンガマホエ"
+},
+"Eketahuna": {
+"name": "エケタフナ"
+},
+"Waitara Road": {
+"name": "ワイタラ・ロード"
+},
+"Victoria Avenue": {
+"name": "ヴィクトリア・アベニュー"
+},
+"Morley Road": {
+"name": "モルー・ロード"
+},
+"Lambton Quay - Cable Car Station": {
+"name": "ラムトン・キー〜ケーブル・カー"
+},
+"Clifton - Cable Car Station": {
+"name": "クリフトン〜ケーブル・カー"
+},
+"Talavera - Cable Car Station": {
+"name": "タラベラ〜ケーブル・カー"
+},
+"Salamanca - Cable Car Station": {
+"name": "サラマンカ〜ケーブル・カー"
+},
+"Kelburn - Cable Car Station": {
+"name": "ケルバーン〜ケーブル・カー"
+},
+"MOTAT Great North Road": {
+"name": "MOTAT・グレート・ノース・ロード"
+},
+"Western Springs Lakeside Entrance": {
+"name": "ウェスタン・スプリングス・レイクサイド・エントランス"
+},
+"Motions Road Corner": {
+"name": "モーションズ・ロード・コーナー"
+},
+"Auckland Zoo": {
+"name": "オークランド動物園"
+},
+"Western Springs College": {
+"name": "ウェスタン・スプリングス・カレッジ"
+},
+"MOTAT Motions Road": {
+"name": "MOTAT・モーションズ・ロード"
+},
+"Westport": {
+"name": "ウェストポート"
+},
+"Tramways Museum": {
+"name": "トラムウェイズ博物館"
+},
+"Whanganui Riverboat Centre": {
+"name": "ファンガヌイ・リバーボート・センター"
+},
+"Hawkins": {
+"name": "ホーキンス"
+},
+"Homebush": {
+"name": "ホームブッシュ"
+},
+"Whitecliffs": {
+"name": "ホワイトクリフ"
+},
+"Halsey Street": {
+"name": "ハルシー・ストリート"
+},
+"Gaunt Street": {
+"name": "ガウント・ストリート"
+},
+"Daldy Street": {
+"name": "ダルディー・ストリート"
+},
+"Jellicoe Street": {
+"name": "ジェリコー・ストリート"
+},
+"Alexandra": {
+"name": "アレクサンドラ"
+},
+"Kaikohe": {
+"name": "カイコヘ"
+},
+"Ngapuhi": {
+"name": "ンガプヒ"
+},
+"Rakautao": {
+"name": "ラカウタオ"
+},
+"Ross": {
+"name": "ロス"
+},
+"Gowanbridge": {
+"name": "ゴワンブリッジ"
+},
+"Stratford": {
+"name": "ストラトフォード"
+},
+"Springburn": {
+"name": "スプリングバーン"
+},
+"Mangaweka": {
+"name": "マンガウェカ"
+},
+"Weston": {
+"name": "ウェストン"
+},
+"Grahamstown Station": {
+"name": "グラハムスタウン"
+},
+"Airport Rapid Transit Station": {
+"name": "空港・ラピッド・トランジット"
+},
+"Millington Bush Station": {
+"name": "ミリントン・ブッシュ"
+},
+"Milnes Station": {
+"name": "ミルネス"
+},
+"Museum Station": {
+"name": "博物館"
+},
+"Hikurangi Station": {
+"name": "ヒクランギ"
+}
+},
+"drop": [],
+"addRaw": [
+{
+"name": "オークランド〜空港〜マウント・ロスキルのライトレール（取りやめ）",
+"operator": "",
+"color": "#7a7a9a",
+"status": "unbuilt",
+"text": "オークランドの中心から、マウント・ロスキル、マンゲレを通って空港へ向かう、約24kmのライトレールの計画です。2024年1月に、新しい政府が取りやめました。線と駅の位置はおおよそです。",
+"src": [
+[
+"Auckland Light Rail - Wikipedia",
+"https://en.wikipedia.org/wiki/Light_rail_in_Auckland"
+]
+],
+"stations": [
+[
+"ウィンヤード",
+[
+174.756,
+-36.843
+]
+],
+[
+"マウント・ロスキル",
+[
+174.735,
+-36.91
+]
+],
+[
+"オネフンガ",
+[
+174.785,
+-36.925
+]
+],
+[
+"マンゲレ",
+[
+174.795,
+-36.965
+]
+],
+[
+"オークランド空港",
+[
+174.785,
+-37.005
+]
+]
+]
+}
+]
+}
