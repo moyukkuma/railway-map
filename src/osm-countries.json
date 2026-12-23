@@ -5,7 +5,6 @@
  },
  "kr": {
   "name": "韓国",
-  "url": "https://download.geofabrik.de/asia/south-korea/south-korea-latest.osm.pbf",
-  "hold": true
+  "url": "https://download.geofabrik.de/asia/south-korea/south-korea-latest.osm.pbf"
  }
 }
