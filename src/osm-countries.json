@@ -326,5 +326,47 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "inn": {
+  "name": "インド北部",
+  "url": "https://download.geofabrik.de/asia/india/northern-zone-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "inc": {
+  "name": "インド中部",
+  "url": "https://download.geofabrik.de/asia/india/central-zone-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ine": {
+  "name": "インド東部",
+  "url": "https://download.geofabrik.de/asia/india/eastern-zone-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ini": {
+  "name": "インド北東部",
+  "url": "https://download.geofabrik.de/asia/india/north-eastern-zone-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ins": {
+  "name": "インド南部",
+  "url": "https://download.geofabrik.de/asia/india/southern-zone-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "inw": {
+  "name": "インド西部",
+  "url": "https://download.geofabrik.de/asia/india/western-zone-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
  }
 }

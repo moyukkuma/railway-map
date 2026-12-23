@@ -54,6 +54,47 @@ def bengali(w):
         else: o+=ROW[c]['aiueo'.index(v[0])]+('イ' if v=='oi' else 'ウ' if v=='ou' else '')
         pv=v!=''
     return re.sub('ム(?=[バビブベボパピプペポ])','ン',o)
+# ---- デーヴァナーガリー（ヒンディー語・マラーティー語） ----
+DC=dict(zip('कखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसहळ','k k g g ng ch ch jj jj n t t đ đ n t t đ đ n p f b b m y r l w sh sh s h r'.split()));DC.update({'ड़':'r','ढ़':'r','क़':'k','ज़':'z','फ़':'f'})
+DV={'ा':'aー','ि':'i','ी':'iー','ु':'u','ू':'uー','ृ':'ri','े':'eー','ै':'ai','ो':'oー','ौ':'au','ॉ':'oー','ॅ':'a'};DI={'अ':'ア','आ':'アー','इ':'イ','ई':'イー','उ':'ウ','ऊ':'ウー','ऋ':'リ','ए':'エー','ऐ':'アイ','ओ':'オー','औ':'アウ','ऑ':'オー'}
+ROW.setdefault('v',['ヴァ','ヴィ','ヴ','ヴェ','ヴォ'])
+def devanagari(w):
+    for a,b in(('\u0921\u093c','ड़'),('\u0922\u093c','ढ़'),('\u0915\u093c','क़'),('\u091c\u093c','ज़'),('\u092b\u093c','फ़')): w=w.replace(a,b)
+    for a,b in(('नगर','ナガル'),('गंज','ガンジ'),('गढ़','ガル'),('पुरम','プラム'),('पुर','プル'),('बाद','バード'),('गाँव','ガーオン'),('गांव','ガーオン')):   # よくある地名の後ろの部分
+        if w.endswith(a) and len(w)>len(a)+1: h=devanagari(w[:-len(a)]+('ा' if 0 else ''));return (h or '')+b
+    ks=sorted(DC,key=len,reverse=True);u=[];i=0
+    while i<len(w):
+        k=next((c for c in ks if w.startswith(c,i)),None)
+        if k:
+            i+=len(k);v='A'
+            if i<len(w) and w[i] in DV: v=DV[w[i]];i+=1
+            elif i<len(w) and w[i]=='्': v='';i+=1
+            u.append([DC[k],v])
+            continue
+        c=w[i];i+=1
+        if c in DI: u.append(['V',DI[c]])
+        elif c in 'ंँ': u.append(['V','ン'])
+    if not u: return None
+    if u[-1][1]=='A' and u[-1][0]!='V' and len(u)>1 and not(u[-2][1]=='' and u[-2][0]!='V' and u[-1][0] in 'yrlw'): u[-1][1]=''
+    for n in range(len(u)-2,0,-1):   # 語の中の弱い「ア」が落ちる所
+        c,v=u[n]
+        if v=='A' and c!='V' and (u[n-1][0]=='V' or u[n-1][1]!='') and u[n-1][1]!='ン' and u[n+1][0]!='V' and u[n+1][1]!='' : u[n][1]=''
+    for n,(c,v) in enumerate(u):
+        if c=='w' and v and (n==0 or v[0] in 'ie' and not(u[n-1][1]=='' and u[n-1][0]!='V')): u[n][0]='v'
+    o=''
+    for n,(c,v) in enumerate(u):
+        if c=='V': o+=v;continue
+        if v=='':
+            nx=u[n+1][0] if n+1<len(u) else None
+            if nx and (nx==c or c+nx in('kk','tt','đđ')) and c not in('n','m','l','r','s','sh','y','w'): o+='ッ'
+            elif c=='m' and nx in('b','p','f','m'): o+='ン'
+            elif c=='h' and nx: o+='フ'
+            elif c in('t','đ') and nx in('r','w','y'): o+={'t':'ト','đ':'ド'}[c]
+            else: o+={**BE,'z':'ズ','w':'ヴ','h':''}[c]
+        elif v=='ri': o+=ROW[c][1]+'リ' if c in ROW else 'リ'
+        else: o+=ROW[c]['aiueo'.index(v.replace('A','a')[0])]+(v[1:].replace('i','イ').replace('u','ウ'))
+    o=re.sub('ー$','',o) if o.endswith('ー') and u[-1][1]=='aー' and len(u)>1 else o
+    return re.sub('ム(?=[バビブベボパピプペポ])','ン',o.replace('ーー','ー').replace('ルル','ッル'))
 DROP=r"\b(Rail(?:way)?|[Tt]rain|[Ss]ta(?:t)?ion|Staion|Railstation|Junction|Juncton|junction|station|railway|rail|Halt|Jct\.?|Rd|Road Station)\b|স্টেশন|ষ্টেশন|রেলওয়ে|রেল\b"
 def name(k,e,X,join=''):
     """X は手書きの表（つづり→読み。語でも名前全体でもよい）"""
@@ -68,7 +109,7 @@ def name(k,e,X,join=''):
     for w in re.split(r"[\s\-–/]+",q):
         w=w.strip(".’'()")
         if not w: continue
-        x=X.get(w) or (bengali(w) if re.search('[ঀ-৿]',w) else w if re.fullmatch(r'[\dA-Z]+',w) else word(w))
+        x=X.get(w) or (bengali(w) if re.search('[ঀ-৿]',w) else devanagari(w) if re.search('[ऀ-ॿ]',w) else w if re.fullmatch(r'[\dA-Z]+',w) else word(w))
         if not x: return None
         o.append(x)
     return join.join(o)+j if o else None

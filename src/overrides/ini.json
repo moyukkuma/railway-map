@@ -1,0 +1,14285 @@
+{
+"dropStations": [],
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"東部貨物専用線（ルディヤーナー〜ソーンナガル）": {
+"name": "東部貨物専用線（ルディヤーナー〜ソーンナガル）",
+"color": "#7a4a1a",
+"text": "石炭や鉄を運ぶ列車だけが走る、約1,337kmの貨物専用の線です。パンジャーブ州のルディヤーナーの近くから、カーンプルの近くを通って、ビハール州のソーンナガルへ向かいます。世界銀行の協力で造られ、2023年10月に全線が完成しました。",
+"future": "東のコルカタの方へ延ばす構想があります。",
+"status": "freight",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"西部貨物専用線（ダードリー〜ムンバイの港）": {
+"name": "西部貨物専用線（ダードリー〜ムンバイの港）",
+"color": "#1a6a8a",
+"text": "デリーの近くのダードリーと、ムンバイの向かいのジャワーハルラール・ネルー港を結ぶ、約1,506kmの貨物専用の線です。日本の援助と技術で造られました。電気機関車が、コンテナを2段に積んだ長い列車を引きます。最後の区間のヴァイタルナ〜港が2026年に完成し、9月8日に全線の開業の式がありました。",
+"status": "freight",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ムンバイ〜アフマダーバード高速鉄道（建設中）": {
+"name": "ムンバイ〜アフマダーバード高速鉄道（建設中）",
+"color": "#c0232c",
+"text": "日本の新幹線をもとに造られている、インドで最初の高速鉄道です。長さは約508kmで、ムンバイの海の下を通るトンネルもあります。",
+"future": "最初の区間のスーラト〜ビリモーラーは2027年8月、全線は2029年の開業をめざしています。",
+"status": "construction",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナモ・バーラト（デリー〜メーラトの高速の通勤線）": {
+"name": "ナモ・バーラト（デリー〜メーラトの高速の通勤線）",
+"color": "#8a2a6a",
+"text": "デリーのサラーイ・カーレー・カーンから、ガーズィヤーバードを通ってメーラトのモーディープラムへ向かう、約82kmの地域高速鉄道（RRTS）です。いちばん速い所では時速160kmで走ります。2023年10月に最初の区間が、2026年2月22日に全線が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリー〜アルワル地域高速鉄道（計画・準備中）": {
+"name": "デリー〜アルワル地域高速鉄道（計画・準備中）",
+"color": "#6a4a9a",
+"text": "デリーから、グルグラームを通ってアルワルの方へ向かう、ナモ・バーラトと同じしくみの線です。",
+"future": "工事の準備が進められています。",
+"status": "planned",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリー〜パーニーパト地域高速鉄道（計画）": {
+"name": "デリー〜パーニーパト地域高速鉄道（計画）",
+"color": "#4a6a9a",
+"text": "デリーから、ソーニーパト、パーニーパトを通ってカルナールの方へ向かう、ナモ・バーラトと同じしくみの計画の線です。",
+"status": "planned",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリーメトロ・ブルーライン": {
+"name": "デリーメトロ・ブルーライン",
+"color": "#1a5ac0",
+"text": "東のノイダやヴァイシャーリーから、デリーの中心を通って西のドワールカーへ向かう、とても長い線です。2005年に最初の区間が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリーメトロ・イエローライン": {
+"name": "デリーメトロ・イエローライン",
+"color": "#d9b000",
+"text": "デリーを南北につらぬき、グルグラームへ向かう線です。2004年に、デリーで最初の地下の区間が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリーメトロ・レッドライン": {
+"name": "デリーメトロ・レッドライン",
+"color": "#c0232c",
+"text": "デリーメトロで最初の線です。2002年12月24日に、シャーダラー〜ティース・ハザーリーが開業しました。デリーメトロは日本の援助で造られ、インドの都市の鉄道の手本になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリーメトロ・ヴァイオレットライン": {
+"name": "デリーメトロ・ヴァイオレットライン",
+"color": "#6a3a9a",
+"text": "赤い城の近くのカシミーリー・ゲートから、南のファリーダーバードへ向かう線です。2010年に最初の区間が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリーメトロ・グリーンライン": {
+"name": "デリーメトロ・グリーンライン",
+"color": "#2a8a3a",
+"text": "インダーロークやキールティ・ナガルから、西のバハードゥルガルへ向かう高架の線です。2010年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリーメトロ・マゼンタライン": {
+"name": "デリーメトロ・マゼンタライン",
+"color": "#b0208a",
+"text": "ノイダのボタニカル・ガーデンから、空港の国内線ターミナルを通って西へ向かう線です。2017年12月に開業し、2020年12月にインドで初めて運転士のいない列車が走りました。",
+"future": "デリーの北と中心へ延ばす工事が続いています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"線路の幅を直したときの古い線路の跡": {
+"name": "線路の幅を直したときの古い線路の跡",
+"color": "#8a8078",
+"text": "インドでは、線路の幅1mや76cmの線を、広い幅（1,676mm）にそろえる工事が長く続けられてきました。そのとき、まっすぐな新しい線路に移って使われなくなった、昔の線路の跡です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"タムクヒー・ロード〜パニヤフワー線（建設中）": {
+"name": "タムクヒー・ロード〜パニヤフワー線（建設中）",
+"color": "#8a5a4a",
+"text": "ガンダク川の近くを通る新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ルムディン〜シルチャル線の昔の山の線路（廃線）": {
+"name": "ルムディン〜シルチャル線の昔の山の線路（廃線）",
+"color": "#8a5a2a",
+"text": "1903年ごろに開業した、線路の幅1mの山の鉄道です。バラーイル山地を、37のトンネルとたくさんの橋、急なカーブでこえました。世界遺産の候補になるほどの景色でしたが、広い幅の新しい線ができて、2014年に最後の列車が走りました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ルーパーイー〜パルシュラーム・クンド線（計画）": {
+"name": "ルーパーイー〜パルシュラーム・クンド線（計画）",
+"color": "#5a8a5a",
+"text": "アルナーチャル・プラデーシュ州の東の端の、ヒンドゥー教の聖地パルシュラーム・クンドの方へ向かう計画の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ムルコンセレク〜パーシーガート線（建設中）": {
+"name": "ムルコンセレク〜パーシーガート線（建設中）",
+"color": "#5a7a5a",
+"text": "アッサム州から、アルナーチャル・プラデーシュ州のいちばん古い町パーシーガートへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"テーテーリヤー〜バーニーハート線（建設中・シロン方面）": {
+"name": "テーテーリヤー〜バーニーハート線（建設中・シロン方面）",
+"color": "#7a5a7a",
+"text": "メーガーラヤ州の中心シロンへの線の、最初の区間です。地元の反対があり、州に入る先の工事は止まっています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グワーハーティーの電車（計画）": {
+"name": "グワーハーティーの電車（計画）",
+"color": "#7a7a9a",
+"text": "グワーハーティーに、4本のメトロを造る計画です。まだ工事は始まっていません。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カリームガンジの川の渡し場への線（廃線）": {
+"name": "カリームガンジの川の渡し場への線（廃線）",
+"color": "#7a7a7a",
+"text": "船の着く川岸へ向かった短い線の跡です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハウラー〜デリー本線（パトナ・プラヤーグラージ経由）": {
+"name": "ハウラー〜デリー本線（パトナ・プラヤーグラージ経由）",
+"color": "#1f4e9a",
+"text": "コルカタの向かいのハウラーから、アーサンソール、パトナ、プラヤーグラージ（アラーハーバード）、カーンプルを通ってデリーへ向かう、インドの背骨のような幹線です。1854年8月15日にハウラー〜フーグリーが開業した、東インドで最初の鉄道から始まり、1866年にデリーまで通じました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グランド・コード（シーターラームプル〜ガヤー〜デーンダヤール・ウパディヤーヤ）": {
+"name": "グランド・コード（シーターラームプル〜ガヤー〜デーンダヤール・ウパディヤーヤ）",
+"color": "#4a3a9a",
+"text": "ハウラーとデリーを結ぶ近道です。炭鉱の街ダンバード、仏教の聖地ブッダガヤの入口のガヤーを通ります。1906年に開業し、いまは急行と石炭列車のほとんどがこちらを通ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サーヒブガンジ・ループ（カーナー〜バーガルプル〜キウル）": {
+"name": "サーヒブガンジ・ループ（カーナー〜バーガルプル〜キウル）",
+"color": "#27863c",
+"text": "ガンジス川の右岸にそって回る線です。1860年代の初めに、ハウラーとデリーを結ぶ最初の道として開業しました。ジャマールプルには、1862年にできたインドで最初の本格的な鉄道工場があります。詩人タゴールの学園のあるシャーンティニケータンの最寄り駅ボルプルも、この線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハウラー〜ムンバイ本線（ナーグプル経由）": {
+"name": "ハウラー〜ムンバイ本線（ナーグプル経由）",
+"color": "#c0392b",
+"text": "コルカタとムンバイを、製鉄の街ジャムシェードプルやビライ、オレンジの産地ナーグプルを通って結ぶ約1,970kmの幹線です。西の端のムンバイ〜ターネーは、1853年4月16日に開業した、インドで、またアジアでも最初の旅客鉄道です。ムンバイの側は1867年にナーグプルまで、東の側はベンガル・ナーグプル鉄道が1900年にハウラーまでつなぎました。イガトプリの手前では、西ガーツ山脈のタール・ガートの急な坂を登ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハウラー〜チェンナイ本線（東海岸線）": {
+"name": "ハウラー〜チェンナイ本線（東海岸線）",
+"color": "#1a8a7a",
+"text": "ベンガル湾にそって、カラグプルから、ブバネーシュワル、港と製鉄の街ヴィシャーカパトナム、ヴィジャヤワーダを通ってチェンナイへ向かう幹線です。1890年代に造られ、ゴーダーヴァリ川やマハーナディー川などの大きな河口を、長い橋で次々に渡ります。2023年6月2日には、オリッサ州のバハナガ・バザールで、300人近くが亡くなる衝突事故がありました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリー〜チェンナイ幹線（アーグラ・ボーパール・ナーグプル経由）": {
+"name": "デリー〜チェンナイ幹線（アーグラ・ボーパール・ナーグプル経由）",
+"color": "#8a2a6a",
+"text": "首都デリーから南へ、タージ・マハルのあるアーグラ、城の街グワーリヤル、ジャーンシー、ボーパールを通ってナーグプル、さらに南へ向かう幹線です。デリー〜アーグラでは、時速160kmの列車が走ります。1880年代までに、いくつもの会社の線がつながってできました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリー〜チェンナイ幹線（ナーグプル〜ヴィジャヤワーダ）": {
+"name": "デリー〜チェンナイ幹線（ナーグプル〜ヴィジャヤワーダ）",
+"color": "#8a2a6a",
+"text": "ナーグプルの南のセーワーグラームから、石炭の町バッラールシャー、城の街ワランガルを通ってヴィジャヤワーダへ向かう、「グランド・トランク」と呼ばれる南北の幹線の南の半分です。この線は1929年にすべてつながり、デリーとチェンナイが直接結ばれました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリー〜ムンバイ線（コーター・ヴァドーダラー経由）": {
+"name": "デリー〜ムンバイ線（コーター・ヴァドーダラー経由）",
+"color": "#d35400",
+"text": "マトゥラーから、トラの保護区のあるサワーイー・マードープル、コーター、ラトラーム、ヴァドーダラー、スーラトを通ってムンバイへ向かう、デリーとムンバイを結ぶいちばん速い道です。急行「ラージダーニー」が走ります。ムンバイの側は1860年代、残りは1900年代にできました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ムンバイ〜プラヤーグラージ線（イターラシー・ジャバルプル経由）": {
+"name": "ムンバイ〜プラヤーグラージ線（イターラシー・ジャバルプル経由）",
+"color": "#993285",
+"text": "ムンバイの方から、ブサーワル、イターラシー、大理石の谷で知られるジャバルプルを通ってプラヤーグラージへ向かう線です。1870年に全線がつながり、ムンバイ〜コルカタが初めて鉄道で結ばれました。ジュール・ヴェルヌの『八十日間世界一周』にも出てくる道です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ムンバイ〜チェンナイ線（プネー・ソーラープル経由）": {
+"name": "ムンバイ〜チェンナイ線（プネー・ソーラープル経由）",
+"color": "#2a7a3a",
+"text": "ムンバイから、プネー、ソーラープル、グンタカルを通ってチェンナイへ向かう幹線です。カルジャト〜ローナーワラーのボール・ガートは、28のトンネルのある西ガーツ山脈の急な坂で、1863年に開業しました。重い列車は、うしろから電気機関車に押してもらって登ります。東の端は、1856年に開業した南インドで最初の鉄道の区間を含みます。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コンカン鉄道": {
+"name": "コンカン鉄道",
+"color": "#1a7a9a",
+"text": "ムンバイの南のローハーから、アラビア海と西ガーツ山脈の間を、ゴアを通ってマンガルールの近くのトークールへ向かう約740kmの線です。90あまりのトンネルと約2,000の橋があり、1998年1月26日に全線が開業しました。深い谷をこえるパンヴァル高架橋は、高さが約64mあります。雨季は土砂くずれにそなえて、列車がゆっくり走ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ニュー・ジャルパーイーグリー〜グワーハーティー線（北回り）": {
+"name": "ニュー・ジャルパーイーグリー〜グワーハーティー線（北回り）",
+"color": "#8a1866",
+"text": "西ベンガルのニュー・ジャルパーイーグリーから、北東インドの玄関のグワーハーティーへ向かう線です。1947年の分離独立で、東パキスタン（いまのバングラデシュ）を通っていた線が使えなくなったため、1950年までに急いで造られた「アッサム連絡鉄道」がもとです。ブラマプトラ川は、1962年にできたサライガート橋で渡ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グワーハーティー〜ルムディン〜ディブルーガル線": {
+"name": "グワーハーティー〜ルムディン〜ディブルーガル線",
+"color": "#a37428",
+"text": "アッサムの茶の産地を、ブラマプトラ川の南の岸にそって東へ進む線です。東の端のディブルーガルは、1882年にアッサムで最初の鉄道が走った所です。南の端のカンニヤークマリまで、約4,200kmを80時間ほどかけて走る、インドでいちばん長い距離の列車「ヴィヴェーク急行」が出ます。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ルムディン〜シルチャル線（バラク谷線）": {
+"name": "ルムディン〜シルチャル線（バラク谷線）",
+"color": "#628c35",
+"text": "ルムディンから、バラーイル山地をこえて、茶の産地シルチャルへ向かう線です。1903年ごろに開業した線路の幅1mの山の鉄道は、2014年に終わり、トンネルや橋を造り直した広い幅の新しい線が2015年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バダルプル〜アガルタラ〜サブルーム線": {
+"name": "バダルプル〜アガルタラ〜サブルーム線",
+"color": "#3623a8",
+"text": "アッサムのバダルプルから、トリプラ州の中心アガルタラを通り、バングラデシュとの国境のサブルームへ向かう線です。アガルタラへは2008年に線路の幅1mで開業し、2016年に広い幅になりました。サブルームまでは2019年に延びました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アガルタラ〜アカウラ線（バングラデシュ方面）": {
+"name": "アガルタラ〜アカウラ線（バングラデシュ方面）",
+"color": "#7b3285",
+"text": "アガルタラから、国境をこえてバングラデシュのアカウラへつながる約12kmの線です。インドのお金で造られ、2023年11月に完成の式がありました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バイラビー〜サイラン線（ミゾラム州）": {
+"name": "バイラビー〜サイラン線（ミゾラム州）",
+"color": "#1e5a8f",
+"text": "ミゾラム州の山の中を、48のトンネルと140あまりの橋で進み、州の中心アイゾールの近くのサイランへ向かう約51kmの線です。2025年9月13日に開業しました。橋脚の高さが100mをこえる橋もあります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シルチャル〜ジリバーム〜インパール線（マニプル州）": {
+"name": "シルチャル〜ジリバーム〜インパール線（マニプル州）",
+"color": "#a83423",
+"text": "シルチャルからジリバームを通って、マニプル州の中心インパールへ向かう線です。途中のノニには、橋脚の高さが約141mの、世界でいちばん高い橋脚を持つ鉄道橋が造られています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "インパールまで延ばす工事が続いています。"
+},
+"ランギヤー〜ボーギービール〜ムルコンセレク線（ブラマプトラ川の北岸）": {
+"name": "ランギヤー〜ボーギービール〜ムルコンセレク線（ブラマプトラ川の北岸）",
+"color": "#3c1e7a",
+"text": "ブラマプトラ川の北の岸を東へ進む線です。もとは線路の幅1mの支線で、2010年代に広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ボーギービール橋の線": {
+"name": "ボーギービール橋の線",
+"color": "#762222",
+"text": "ディブルーガルの近くで、ブラマプトラ川を渡る線です。長さ4.94kmのボーギービール橋は、上が道路、下が鉄道の2階建てで、インドでいちばん長い鉄道と道路の橋です。2018年12月25日に開通しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ニュー・ボーンガーイーガーオン〜ゴールパーラー〜グワーハーティー線（南回り）": {
+"name": "ニュー・ボーンガーイーガーオン〜ゴールパーラー〜グワーハーティー線（南回り）",
+"color": "#51228a",
+"text": "ブラマプトラ川の南の岸を通って、グワーハーティーへ向かうもう1本の線です。ジョーギーゴーパーの近くで、鉄道と道路の一緒のナラナラヤン橋を渡ります。1998年に開通しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハルムティー〜ナハルラグン線（アルナーチャル・プラデーシュ州）": {
+"name": "ハルムティー〜ナハルラグン線（アルナーチャル・プラデーシュ州）",
+"color": "#7a3091",
+"text": "アルナーチャル・プラデーシュ州の中心イタナガルの近くへ向かう線です。2014年に開業し、2015年からデリーへの直通の列車も走ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ディーマープル〜コヒマ線（ナガランド州・建設中）": {
+"name": "ディーマープル〜コヒマ線（ナガランド州・建設中）",
+"color": "#8f781e",
+"text": "ナガランド州の中心コヒマへ向かう、山の中の新しい線です。最初の区間のシュークヴィーまで、2022年に旅客列車が走り始めました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "残りの区間は工事が続いています。"
+},
+"セアルダー〜ラーナーガート〜クリシュナナガル〜ラールゴーラー線": {
+"name": "セアルダー〜ラーナーガート〜クリシュナナガル〜ラールゴーラー線",
+"color": "#328299",
+"text": "コルカタのもう1つの大きな駅セアルダーから北へ、昔の都ムルシダーバードを通ってラールゴーラーへ向かう線です。1862年に、東ベンガル鉄道の幹線として開業しました。昔はここから、いまのバングラデシュを通ってダージリンの方へ急行が走りました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラーナーガート〜ゲーデー線（バングラデシュ国境）": {
+"name": "ラーナーガート〜ゲーデー線（バングラデシュ国境）",
+"color": "#8e296e",
+"text": "ラーナーガートから、国境の駅ゲーデーへ向かう線です。昔はコルカタとダッカやダージリンを結ぶ幹線でした。2008年から国際列車「マイトリー・エクスプレス」が走りましたが、2024年の夏から止まっています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"セアルダー〜バラサート〜ボンガーオン・ハスナーバード線": {
+"name": "セアルダー〜バラサート〜ボンガーオン・ハスナーバード線",
+"color": "#7e5c24",
+"text": "コルカタの北東の近郊から、バングラデシュとの国境に近いボンガーオンと、ハスナーバードへ向かう通勤の線です。ボンガーオンの先のペートラーポールで、ベナポールとつながります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラーナーガート〜ボンガーオン線": {
+"name": "ラーナーガート〜ボンガーオン線",
+"color": "#661e8f",
+"text": "ラーナーガートとボンガーオンを結ぶ、国境に近い農村の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"セアルダー南線（ダイヤモンド・ハーバー・ナームカーナー・カニング）": {
+"name": "セアルダー南線（ダイヤモンド・ハーバー・ナームカーナー・カニング）",
+"color": "#2a356e",
+"text": "セアルダーから南の近郊へ向かう通勤の線です。カニングへの線は1862年に開業し、ベンガルトラのすむマングローブの森スンダルバンスへの入口になっています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バリガンジ〜バッジ・バッジ線": {
+"name": "バリガンジ〜バッジ・バッジ線",
+"color": "#9f2148",
+"text": "コルカタの南西の、フーグリー川の石油の港バッジ・バッジへ向かう通勤の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コルカタ環状鉄道": {
+"name": "コルカタ環状鉄道",
+"color": "#378c35",
+"text": "コルカタの街のまわりを、フーグリー川の岸にそって回る線です。港の貨物線を使って、1984年に旅客列車が走り始めました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハウラー〜バルッダマーン線（コード線）": {
+"name": "ハウラー〜バルッダマーン線（コード線）",
+"color": "#658a22",
+"text": "ハウラーとバルッダマーンを、本線より短く結ぶ線です。1917年に開業し、急行はほとんどこちらを通ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"セオラプリ〜ターラケーシュワル〜ビシュヌプル線": {
+"name": "セオラプリ〜ターラケーシュワル〜ビシュヌプル線",
+"color": "#468627",
+"text": "セオラプリから、シヴァ神の寺で知られるターラケーシュワルを通って、テラコッタの寺の町ビシュヌプルへ向かう線です。ターラケーシュワルまでは1885年に開業し、その先は少しずつ延ばされています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バーンデル〜カトワー〜アジームガンジ〜ファラッカ線": {
+"name": "バーンデル〜カトワー〜アジームガンジ〜ファラッカ線",
+"color": "#7e3893",
+"text": "フーグリー川の右岸を北へ、聖地ナバドウィープを通り、ファラッカへ向かう線です。ハウラーから北ベンガルへ行く道の1つです。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カーナー〜ニュー・ファラッカ〜マールダー〜ニュー・ジャルパーイーグリー線": {
+"name": "カーナー〜ニュー・ファラッカ〜マールダー〜ニュー・ジャルパーイーグリー線",
+"color": "#8e298d",
+"text": "コルカタの方から、ガンジス川をせき止めたファラッカ堰の上を渡って、北ベンガルのマールダー、ニュー・ジャルパーイーグリーへ向かう幹線です。堰の上の鉄道は1971年に開業しました。それまでは船で川を渡りました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カティハール〜マールダー線": {
+"name": "カティハール〜マールダー線",
+"color": "#8a5f18",
+"text": "カティハールと、マールダーの方を結ぶ線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バルソーイー〜ラーディカープル線": {
+"name": "バルソーイー〜ラーディカープル線",
+"color": "#9b3526",
+"text": "バルソーイーから、ラーイガンジを通って、バングラデシュとの国境のラーディカープルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シリーグリー〜アリープルドゥアール線（ドゥアールス線）": {
+"name": "シリーグリー〜アリープルドゥアール線（ドゥアールス線）",
+"color": "#8a5622",
+"text": "ヒマラヤのふもとの、茶畑と森の「ドゥアールス」を走る線です。森の中では野生の象が線路を渡るため、列車は速さを落として走ります。もとは線路の幅1mで、2004年ごろに広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ニュー・マール〜チャングラバンダー〜ニュー・クーチベハール線": {
+"name": "ニュー・マール〜チャングラバンダー〜ニュー・クーチベハール線",
+"color": "#1c1a7e",
+"text": "茶の産地から、国境の町チャングラバンダーの近くを通ってクーチベハールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アリープルドゥアール〜バーマンハート線": {
+"name": "アリープルドゥアール〜バーマンハート線",
+"color": "#8c5535",
+"text": "アリープルドゥアールから、クーチベハールの王宮の町を通って、国境に近いバーマンハートへ向かう線です。昔はバングラデシュのラルモニルハットへ続いていました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ニュー・ジャルパーイーグリー〜ハルディバーリー線（バングラデシュ方面）": {
+"name": "ニュー・ジャルパーイーグリー〜ハルディバーリー線（バングラデシュ方面）",
+"color": "#8f1e25",
+"text": "ジャルパーイーグリーを通って国境のハルディバーリーへ向かう線です。昔のコルカタ〜ダージリンの幹線で、1965年に国境が閉じました。2020年12月に55年ぶりにチラハティへの線路がつながり、国際列車も走りましたが、2024年の夏から止まっています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ダージリン・ヒマラヤ鉄道": {
+"name": "ダージリン・ヒマラヤ鉄道",
+"color": "#1a5a9a",
+"text": "線路の幅61cmの小さな蒸気機関車が、ニュー・ジャルパーイーグリーから、標高約2,000mの茶の町ダージリンまで約80kmを登る「トイ・トレイン」です。1881年に全線が開業しました。線路が輪を描くループや、行ったり来たりのジグザグで高さをかせぎます。グーム駅は標高2,258mで、インドの鉄道の駅でいちばん高い所にあります。1999年に世界遺産になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シボク〜ラングポ線（シッキム州・建設中）": {
+"name": "シボク〜ラングポ線（シッキム州・建設中）",
+"color": "#82762b",
+"text": "西ベンガルのシボクから、ティースタ川の谷を通って、鉄道のなかったシッキム州のラングポへ向かう約45kmの新しい線です。ほとんどがトンネルです。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "開業は2027年ごろの見こみです。"
+},
+"アンダール〜サーインティヤー線": {
+"name": "アンダール〜サーインティヤー線",
+"color": "#9f6821",
+"text": "炭鉱の町アンダールから北へ、サーインティヤーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アフマドプル〜カトワー線": {
+"name": "アフマドプル〜カトワー線",
+"color": "#866727",
+"text": "アフマドプルとカトワーを結ぶ線です。1917年に、マクラウド社の線路の幅76cmの軽便鉄道として開業し、2018年に広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バルッダマーン〜カトワー線": {
+"name": "バルッダマーン〜カトワー線",
+"color": "#a41d1d",
+"text": "バルッダマーンとカトワーを結ぶ線です。1915年にマクラウド社の軽便鉄道として開業し、2010年代に広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナルハーティー〜アジームガンジ線": {
+"name": "ナルハーティー〜アジームガンジ線",
+"color": "#a87d23",
+"text": "ナルハーティーから、昔の都ムルシダーバードの川向かいのアジームガンジへ向かう線です。1863年に、線路の幅がせまい民間の鉄道として開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カラグプル〜アードラー〜アーサンソール線": {
+"name": "カラグプル〜アードラー〜アーサンソール線",
+"color": "#936538",
+"text": "カラグプルから、バーンクラー、アードラーを通ってアーサンソールへ向かう線です。鉄鉱石や石炭を運びます。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マサグラム〜バーンクラー線": {
+"name": "マサグラム〜バーンクラー線",
+"color": "#85326a",
+"text": "ハウラーの近道の線から、バーンクラーへ向かう線です。1916年に、線路の幅76cmのバーンクラー・ダモーダル川鉄道として開業し、2005年ごろに広い幅になりました。遅いので「大きなおじさんの鉄道」というあだ名がありました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"パーンスクラー〜ハルディヤー・ディーガー線": {
+"name": "パーンスクラー〜ハルディヤー・ディーガー線",
+"color": "#297e1a",
+"text": "パーンスクラーから、大きな港と石油工場のハルディヤーと、海の観光地ディーガーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アードラー〜ゴーモー・ボーカーロー線": {
+"name": "アードラー〜ゴーモー・ボーカーロー線",
+"color": "#5d9224",
+"text": "アードラーから、炭田の中をゴーモーや、製鉄の街ボーカーローへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チャンディル〜プルーリヤー〜アードラー線": {
+"name": "チャンディル〜プルーリヤー〜アードラー線",
+"color": "#88358c",
+"text": "チャンディルから、プルーリヤーを通ってアードラーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プルーリヤー〜ムリー〜ラーンチー線": {
+"name": "プルーリヤー〜ムリー〜ラーンチー線",
+"color": "#2623a8",
+"text": "ムリーを通って、ジャールカンド州の中心で高原の街のラーンチーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プルーリヤー〜コートシラー線": {
+"name": "プルーリヤー〜コートシラー線",
+"color": "#82712b",
+"text": "プルーリヤーから、コートシラーを通ってムリーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ムリー〜バルカーカーナー〜ガルワー・ロード〜ソーン・ナガル線": {
+"name": "ムリー〜バルカーカーナー〜ガルワー・ロード〜ソーン・ナガル線",
+"color": "#682d89",
+"text": "ムリーから、炭鉱の町バルカーカーナー、バルワーディーを通って、ソーン・ナガルへ向かう石炭の幹線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ゴーモー〜バルカーカーナー線": {
+"name": "ゴーモー〜バルカーカーナー線",
+"color": "#2a6e4a",
+"text": "ゴーモーから、ダモーダル川の炭田を通ってバルカーカーナーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラーンチー〜ローハルダガー〜トーリー線": {
+"name": "ラーンチー〜ローハルダガー〜トーリー線",
+"color": "#862727",
+"text": "ラーンチーから、ローハルダガーを通ってトーリーへ向かう線です。1900年代の初めに線路の幅76cmで開業し、2000年代に広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラーンチー〜ラウルケーラー線": {
+"name": "ラーンチー〜ラウルケーラー線",
+"color": "#a41d81",
+"text": "ラーンチーのハーティヤーから、森の中を、製鉄の街ラウルケーラーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コーダルマー〜ハザーリーバーグ〜バルカーカーナー線": {
+"name": "コーダルマー〜ハザーリーバーグ〜バルカーカーナー線",
+"color": "#384793",
+"text": "コーダルマーから、ハザーリーバーグを通ってバルカーカーナーへ向かう新しい線です。ラーンチーへ近い道になります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コーダルマー〜ギリディー〜マドゥプル線": {
+"name": "コーダルマー〜ギリディー〜マドゥプル線",
+"color": "#8f1e86",
+"text": "コーダルマーから、昔の炭鉱の町ギリディーを通ってマドゥプルへ向かう線です。ギリディー〜マドゥプルは1871年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャシーディー〜ドゥムカー〜ラームプル・ハート線": {
+"name": "ジャシーディー〜ドゥムカー〜ラームプル・ハート線",
+"color": "#327699",
+"text": "シヴァ神の大きな寺のあるデーオガルの近くのジャシーディーから、ドゥムカーを通ってラームプル・ハートへ向かう線です。2015年に全線が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ドゥムカー〜バーガルプル線": {
+"name": "ドゥムカー〜バーガルプル線",
+"color": "#964c2b",
+"text": "ドゥムカーから、バーガルプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デーオガル〜チャンダン〜バーンカー線": {
+"name": "デーオガル〜チャンダン〜バーンカー線",
+"color": "#8628a3",
+"text": "デーオガルから、バーンカーの方へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"パトナ〜ガヤー線": {
+"name": "パトナ〜ガヤー線",
+"color": "#327c99",
+"text": "ビハール州の中心パトナと、仏教の聖地ブッダガヤの入口ガヤーを結ぶ線です。1879年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ガヤー〜キウル線": {
+"name": "ガヤー〜キウル線",
+"color": "#209733",
+"text": "ガヤーから、ナワーダーを通ってキウルへ向かう線です。1879年ごろに開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バクティヤールプル〜ラージギル〜ティライヤー線": {
+"name": "バクティヤールプル〜ラージギル〜ティライヤー線",
+"color": "#477e1a",
+"text": "バクティヤールプルから、昔の仏教の大学の跡のあるナーランダー、釈迦が説法をしたラージギルを通ってティライヤーへ向かう線です。1903年に線路の幅のせまい鉄道として開業し、のちに広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ファトゥハー〜イスラームプル線": {
+"name": "ファトゥハー〜イスラームプル線",
+"color": "#641e7a",
+"text": "ファトゥハーから、イスラームプルへ向かう線です。1922年に、線路の幅のせまい軽便鉄道として開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アーラー〜サーサーラーム線": {
+"name": "アーラー〜サーサーラーム線",
+"color": "#762251",
+"text": "アーラーから、シェール・シャー皇帝の墓のあるサーサーラームへ向かう線です。1914年からの軽便鉄道が1978年に廃止され、2000年代に広い幅の新しい線ができました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"パートリプトラ〜ソーンプル線（ディーガー橋）": {
+"name": "パートリプトラ〜ソーンプル線（ディーガー橋）",
+"color": "#982d9e",
+"text": "パトナから、ガンジス川を長さ約4.6kmのディーガー・ソーンプル橋で渡る線です。2016年に開業しました。パトナから北へ、初めて直接列車で行けるようになりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"モーカーマー〜バラウニー線（ラージェーンドラ橋）": {
+"name": "モーカーマー〜バラウニー線（ラージェーンドラ橋）",
+"color": "#679932",
+"text": "モーカーマーの近くでガンジス川を渡り、バラウニーへ向かう線です。1959年に開通したラージェーンドラ橋は、独立したインドがガンジス川にかけた最初の鉄道橋です。となりに新しい2本線の橋が造られています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バラウニー〜サマスティプル〜ムザッファルプル〜ハージープル線": {
+"name": "バラウニー〜サマスティプル〜ムザッファルプル〜ハージープル線",
+"color": "#762b96",
+"text": "バラウニーから、サマスティプル、ライチの産地ムザッファルプルを通ってハージープルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バラウニー〜ハージープル〜ソーンプル線": {
+"name": "バラウニー〜ハージープル〜ソーンプル線",
+"color": "#262b9b",
+"text": "ガンジス川の北の岸を通って、バラウニーとソーンプルを結ぶ線です。ソーンプルのホームは736mあり、昔はインドでいちばん長いホームでした。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バラウニー〜カティハール線": {
+"name": "バラウニー〜カティハール線",
+"color": "#1e397a",
+"text": "バラウニーから、カガリヤー、ナウガチアを通ってカティハールへ向かう幹線です。グワーハーティーの方へ行く急行の多くが通ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カティハール〜ニュー・ジャルパーイーグリー線": {
+"name": "カティハール〜ニュー・ジャルパーイーグリー線",
+"color": "#4c8c35",
+"text": "カティハールからバルソーイーへ、北東インドの方へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ソーンプル〜チャプラー〜ゴーラクプル線": {
+"name": "ソーンプル〜チャプラー〜ゴーラクプル線",
+"color": "#2b7f96",
+"text": "ソーンプルから、チャプラー、スィーワーンを通ってゴーラクプルへ向かう幹線です。1880年代に、線路の幅1mのベンガル・ノースウェスタン鉄道として造られました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チャプラー〜ターウェー〜スィーワーン・カプタンガンジ線": {
+"name": "チャプラー〜ターウェー〜スィーワーン・カプタンガンジ線",
+"color": "#822b50",
+"text": "チャプラーやスィーワーンから、ターウェーを通ってカプタンガンジへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ムザッファルプル〜モーティーハーリー〜ナルカティヤーガンジ線": {
+"name": "ムザッファルプル〜モーティーハーリー〜ナルカティヤーガンジ線",
+"color": "#ad531e",
+"text": "ムザッファルプルから、ガンディーが農民の運動を始めたチャンパーランの町モーティーハーリーを通って、ナルカティヤーガンジへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"スガウリー〜ラクソール線（ネパール方面）": {
+"name": "スガウリー〜ラクソール線（ネパール方面）",
+"color": "#855b32",
+"text": "スガウリーから、ネパールとの国境でいちばん大事な町ラクソールへ向かう線です。となりのネパールのビールガンジへは、貨物列車が走ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "ラクソールからカトマンズまで延ばす計画があり、調査が進められています。"
+},
+"ナルカティヤーガンジ〜ゴーラクプル線": {
+"name": "ナルカティヤーガンジ〜ゴーラクプル線",
+"color": "#85327f",
+"text": "ナルカティヤーガンジから、ガンダク川を渡ってゴーラクプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナルカティヤーガンジ〜ビクナートーリー線": {
+"name": "ナルカティヤーガンジ〜ビクナートーリー線",
+"color": "#3a8220",
+"text": "ナルカティヤーガンジから、ネパールとの国境の森のビクナートーリーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サマスティプル〜ダルバンガー〜シーターマリー〜ラクソール線": {
+"name": "サマスティプル〜ダルバンガー〜シーターマリー〜ラクソール線",
+"color": "#762c3f",
+"text": "サマスティプルから、昔の領主の街ダルバンガー、シーター姫の生まれた所とされるシーターマリーを通ってラクソールへ向かう線です。サマスティプル〜ダルバンガーは、1874年に、ききんの食べ物を運ぶために急いで造られました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ムザッファルプル〜シーターマリー線": {
+"name": "ムザッファルプル〜シーターマリー線",
+"color": "#a8232b",
+"text": "ムザッファルプルとシーターマリーを結ぶ新しい線です。2010年代に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ダルバンガー〜サクリー〜ジャイナガル線（ネパール方面）": {
+"name": "ダルバンガー〜サクリー〜ジャイナガル線（ネパール方面）",
+"color": "#18878a",
+"text": "ダルバンガーから、民画で知られるマドゥバニーを通って、国境のジャイナガルへ向かう線です。ここから、ネパールの聖地ジャナクプルへの鉄道が、2022年4月に広い線路で復活しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サクリー〜ニルマリー〜サラーイガル〜フォーブスガンジ線（コーシー川）": {
+"name": "サクリー〜ニルマリー〜サラーイガル〜フォーブスガンジ線（コーシー川）",
+"color": "#531c86",
+"text": "サクリーから、あばれ川のコーシー川を渡って東へ向かう線です。1934年のビハール大地震で川の橋が壊れ、東と西が切れていましたが、2020年に新しい橋ができて、86年ぶりにつながりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャンジャールプル〜ラウカーハー線": {
+"name": "ジャンジャールプル〜ラウカーハー線",
+"color": "#278671",
+"text": "ジャンジャールプルから、ネパールとの国境に近いラウカーハーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サクリー〜ハサンプル線": {
+"name": "サクリー〜ハサンプル線",
+"color": "#a34e28",
+"text": "サクリーから、ハサンプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サマスティプル〜カガリヤー線": {
+"name": "サマスティプル〜カガリヤー線",
+"color": "#4e762c",
+"text": "サマスティプルから、ハサンプルを通ってカガリヤーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マーンシー〜サハルサー〜プールニヤー線": {
+"name": "マーンシー〜サハルサー〜プールニヤー線",
+"color": "#a87523",
+"text": "マーンシーから、コーシー川の平野のサハルサーを通ってプールニヤーへ向かう線です。1981年6月には、列車が橋から川へ落ち、数百人が亡くなる、インドで最悪の鉄道事故がありました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サハルサー〜フォーブスガンジ線": {
+"name": "サハルサー〜フォーブスガンジ線",
+"color": "#924624",
+"text": "サハルサーから、スパウルを通ってフォーブスガンジへ向かう線です。2008年のコーシー川の大洪水で壊れましたが、広い幅に直して復活しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カティハール〜ジョーグバニー線（ネパール方面）": {
+"name": "カティハール〜ジョーグバニー線（ネパール方面）",
+"color": "#37247e",
+"text": "カティハールから、プールニヤーを通って、ネパールのビラートナガルとの国境のジョーグバニーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カティハール〜テージナーラーヤンプル線": {
+"name": "カティハール〜テージナーラーヤンプル線",
+"color": "#1ead50",
+"text": "カティハールから、ガンジス川に近いテージナーラーヤンプルへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アルアーバーリー・ロード〜シリーグリー線": {
+"name": "アルアーバーリー・ロード〜シリーグリー線",
+"color": "#9e2d8f",
+"text": "アルアーバーリー・ロードから、タークルガンジを通ってシリーグリーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴァーラーナシー〜デーンダヤール・ウパディヤーヤ線（マールヴィーヤ橋）": {
+"name": "ヴァーラーナシー〜デーンダヤール・ウパディヤーヤ線（マールヴィーヤ橋）",
+"color": "#20825b",
+"text": "ヒンドゥー教のいちばん大事な聖地ヴァーラーナシーへ、ガンジス川をマールヴィーヤ橋で渡って入る線です。この橋は1887年に、ダファリン橋の名前で開通しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴァーラーナシー〜ラクナウ線（スルターンプル経由）": {
+"name": "ヴァーラーナシー〜ラクナウ線（スルターンプル経由）",
+"color": "#832d9e",
+"text": "ヴァーラーナシーから、スルターンプルを通ってラクナウへ向かう、いちばん短い道です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴァーラーナシー〜アヨーディヤー〜ラクナウ線（ジャウンプル経由）": {
+"name": "ヴァーラーナシー〜アヨーディヤー〜ラクナウ線（ジャウンプル経由）",
+"color": "#456e2a",
+"text": "ヴァーラーナシーから、ジャウンプル、ラーマ王子の生まれた所とされるアヨーディヤーを通ってラクナウへ向かう線です。1872〜74年に、アワド・ローヒルカンド鉄道が開業しました。アヨーディヤーでは、2024年1月に新しい大きな寺が開かれ、駅も建て替えられました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴァーラーナシー〜プラタープガル〜ラーエ・バレーリー〜ラクナウ線": {
+"name": "ヴァーラーナシー〜プラタープガル〜ラーエ・バレーリー〜ラクナウ線",
+"color": "#3f23a8",
+"text": "ヴァーラーナシーから、プラタープガル、ラーエ・バレーリーを通ってラクナウへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プラヤーグラージ〜ヴァーラーナシー線（ジューンシー経由）": {
+"name": "プラヤーグラージ〜ヴァーラーナシー線（ジューンシー経由）",
+"color": "#1da48f",
+"text": "プラヤーグラージから、ガンジス川を渡り、じゅうたんの産地を通ってヴァーラーナシーへ向かう線です。プラヤーグラージでは、12年に1度の大祭クンブ・メーラーに、世界でいちばん多くの人が集まります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プラヤーグラージ〜ジャウンプル線": {
+"name": "プラヤーグラージ〜ジャウンプル線",
+"color": "#938a1a",
+"text": "プラヤーグラージのパーパーマウから、ジャウンプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プラヤーグラージ〜プラタープガル〜アヨーディヤー線": {
+"name": "プラヤーグラージ〜プラタープガル〜アヨーディヤー線",
+"color": "#8e8029",
+"text": "プラヤーグラージから、プラタープガル、スルターンプルを通って、アヨーディヤーの方へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プラヤーグラージ〜ウンナーオ線": {
+"name": "プラヤーグラージ〜ウンナーオ線",
+"color": "#28a379",
+"text": "プラヤーグラージから、ダルマウを通ってウンナーオへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラーエ・バレーリー〜ダルマウ〜ウンチャハール線": {
+"name": "ラーエ・バレーリー〜ダルマウ〜ウンチャハール線",
+"color": "#8a8922",
+"text": "ラーエ・バレーリーから、ガンジス川に近い町へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラクナウ〜カーンプル線": {
+"name": "ラクナウ〜カーンプル線",
+"color": "#3d9c1b",
+"text": "ナワーブの都だったラクナウと、革の街カーンプルを結ぶ線です。1867年に、アワド・ローヒルカンド鉄道の最初の線として開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラクナウ〜モーラーダーバード〜デリー線": {
+"name": "ラクナウ〜モーラーダーバード〜デリー線",
+"color": "#168278",
+"text": "ラクナウから、バレーリー、真ちゅうの街モーラーダーバードを通ってデリーの方へ向かう幹線です。1870年代から造られました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"モーラーダーバード〜ナジーバーバード〜サハーランプル線": {
+"name": "モーラーダーバード〜ナジーバーバード〜サハーランプル線",
+"color": "#989e2d",
+"text": "モーラーダーバードから、ナジーバーバード、ラクサル、ルールキーを通ってサハーランプルへ向かう線です。ルールキーのまわりでは、1851年に、運河の工事の土を運ぶ蒸気機関車が、旅客の鉄道より早くインドで初めて走りました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラクサル〜ハリドワール〜デヘラードゥーン線": {
+"name": "ラクサル〜ハリドワール〜デヘラードゥーン線",
+"color": "#1a6e7e",
+"text": "ラクサルから、ガンジス川が山から出る聖地ハリドワールを通り、森をぬけて、州の中心デヘラードゥーンへ向かう線です。ハリドワールまでは1886年、デヘラードゥーンまでは1900年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"リシケーシュ〜カルナプラヤーグ線（建設中）": {
+"name": "リシケーシュ〜カルナプラヤーグ線（建設中）",
+"color": "#762c71",
+"text": "ハリドワールの近くから、ヨガの町リシケーシュ、さらにガンジス川の谷をヒマラヤの奥のカルナプラヤーグへ向かう線です。リシケーシュ〜カルナプラヤーグの約125kmは、ほとんどがトンネルです。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "カルナプラヤーグまでの工事が続いています。"
+},
+"ナジーバーバード〜コートドワール線": {
+"name": "ナジーバーバード〜コートドワール線",
+"color": "#995f32",
+"text": "ナジーバーバードから、ヒマラヤの入口の町コートドワールへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バレーリー〜チャンダウシー〜アリーガル線": {
+"name": "バレーリー〜チャンダウシー〜アリーガル線",
+"color": "#1e8f45",
+"text": "チャンダウシーから、バレーリー、モーラーダーバード、アリーガルへ向かう線です。アリーガルの手前では、ガンジス川をナローラーの近くで渡ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"モーラーダーバード〜ラームナガル線": {
+"name": "モーラーダーバード〜ラームナガル線",
+"color": "#9f219e",
+"text": "モーラーダーバードから、インドで最初の国立公園ジム・コルベットの入口、ラームナガルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラームプル〜カートゴーダーム線": {
+"name": "ラームプル〜カートゴーダーム線",
+"color": "#764622",
+"text": "ラームプルから、ヒマラヤの避暑地ナイニータールの入口のカートゴーダームへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バレーリー〜ラールクアーン〜カーシープル線": {
+"name": "バレーリー〜ラールクアーン〜カーシープル線",
+"color": "#1a4c93",
+"text": "バレーリーから、ラールクアーンを通ってカーシープルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バレーリー〜ピーリービート〜タナクプル線": {
+"name": "バレーリー〜ピーリービート〜タナクプル線",
+"color": "#1b9c68",
+"text": "バレーリーから、トラのすむ森のピーリービートを通って、ネパールとの国境に近いタナクプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ピーリービート〜マイラーニー〜シータープル〜ラクナウ線": {
+"name": "ピーリービート〜マイラーニー〜シータープル〜ラクナウ線",
+"color": "#8a1851",
+"text": "ピーリービートから、ラキームプルを通って、シータープル、ラクナウへ向かう線です。線路の幅1mの線を、広い幅に直してきました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マイラーニー〜ナーンパーラー〜バフラーイチ線（森のメーターゲージ）": {
+"name": "マイラーニー〜ナーンパーラー〜バフラーイチ線（森のメーターゲージ）",
+"color": "#2d7589",
+"text": "トラのすむドゥドワー国立公園の森を走る、線路の幅1mの線です。北インドに残る数少ないメーターゲージで、広い幅にしないまま残されています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ゴーンダー〜バフラーイチ〜ネパールガンジ・ロード線": {
+"name": "ゴーンダー〜バフラーイチ〜ネパールガンジ・ロード線",
+"color": "#2844a3",
+"text": "ゴーンダーから、バフラーイチを通って、ネパールとの国境のネパールガンジ・ロードへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラクナウ〜ゴーンダー〜ゴーラクプル線": {
+"name": "ラクナウ〜ゴーンダー〜ゴーラクプル線",
+"color": "#913c30",
+"text": "ラクナウから、ゴーンダー、バスティーを通ってゴーラクプルへ向かう幹線です。ゴーラクプル駅のホームは長さ約1,366mで、2013年から2023年まで世界でいちばん長いホームでした。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ゴーンダー〜バルラームプル〜ゴーラクプル線": {
+"name": "ゴーンダー〜バルラームプル〜ゴーラクプル線",
+"color": "#8c3560",
+"text": "ゴーンダーから、釈迦の修行の地シュラーヴァスティーに近いバルラームプル、シッダールトナガルを通ってゴーラクプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アーナンドナガル〜ノウタンワー線": {
+"name": "アーナンドナガル〜ノウタンワー線",
+"color": "#1e607a",
+"text": "アーナンドナガルから、ネパールとの国境のノウタンワーへ向かう線です。釈迦の生まれたルンビニーへ行くときの入口になります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マンカープル〜カトラー〜アヨーディヤー線": {
+"name": "マンカープル〜カトラー〜アヨーディヤー線",
+"color": "#a49a1d",
+"text": "マンカープルから、サラユー川を渡ってアヨーディヤーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バトニー〜マウー〜ヴァーラーナシー線": {
+"name": "バトニー〜マウー〜ヴァーラーナシー線",
+"color": "#1d87a4",
+"text": "バトニーから、マウー、アウンリハールを通ってヴァーラーナシーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アウンリハール〜ガーズィープル〜バリヤー〜チャプラー線": {
+"name": "アウンリハール〜ガーズィープル〜バリヤー〜チャプラー線",
+"color": "#2d895f",
+"text": "アウンリハールから、アヘンの工場で知られるガーズィープル、バリヤーを通ってチャプラーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アウンリハール〜ジャウンプル線": {
+"name": "アウンリハール〜ジャウンプル線",
+"color": "#88358c",
+"text": "アウンリハールとジャウンプルを結ぶ線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シャーハガンジ〜アーザムガル〜マウー線": {
+"name": "シャーハガンジ〜アーザムガル〜マウー線",
+"color": "#972045",
+"text": "シャーハガンジから、アーザムガルを通ってマウー、バリヤーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アクバルプル〜ターンダー線": {
+"name": "アクバルプル〜ターンダー線",
+"color": "#67358c",
+"text": "アクバルプルから、織物の町ターンダーと火力発電所へ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カーンプル〜カースガンジ〜マトゥラー線": {
+"name": "カーンプル〜カースガンジ〜マトゥラー線",
+"color": "#93384e",
+"text": "カーンプルから、香水の町カンナウジ、ファッルカーバード、カースガンジを通って、クリシュナ神の生まれた聖地マトゥラーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カースガンジ〜バレーリー線": {
+"name": "カースガンジ〜バレーリー線",
+"color": "#96592b",
+"text": "カースガンジから、ガンジス川を渡ってバレーリーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ファッルカーバード〜シコーハーバード線": {
+"name": "ファッルカーバード〜シコーハーバード線",
+"color": "#962b95",
+"text": "ファッルカーバードから、マインプリーを通ってシコーハーバードへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マインプリー〜エーターワー線": {
+"name": "マインプリー〜エーターワー線",
+"color": "#325e85",
+"text": "マインプリーとエーターワーを結ぶ新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シャージャハーンプル〜ブルワル線": {
+"name": "シャージャハーンプル〜ブルワル線",
+"color": "#8e2980",
+"text": "シータープルなどを通って、ラクナウの北をまわる線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シャージャハーンプル〜ピーリービート線": {
+"name": "シャージャハーンプル〜ピーリービート線",
+"color": "#9e2d65",
+"text": "シャージャハーンプルとピーリービートを結ぶ線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シータープル〜バーラーマウー〜ウンナーオ線": {
+"name": "シータープル〜バーラーマウー〜ウンナーオ線",
+"color": "#1c6f86",
+"text": "シータープルから、バーラーマウーを通ってウンナーオへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カーンプル〜ジャーンシー線": {
+"name": "カーンプル〜ジャーンシー線",
+"color": "#219f65",
+"text": "カーンプルから、オーライーを通って、1857年の大反乱で戦った女王ラクシュミー・バーイーの城の街ジャーンシーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カーンプル〜バーンダー線": {
+"name": "カーンプル〜バーンダー線",
+"color": "#342a6e",
+"text": "カーンプルから、バーンダーの方へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャーンシー〜マーニクプル線": {
+"name": "ジャーンシー〜マーニクプル線",
+"color": "#7a241e",
+"text": "ジャーンシーから、マホーバー、ラーマ王子が森で暮らしたとされるチトラクートを通ってマーニクプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マホーバー〜カジュラーホー線・カジュラーホー〜ジャーンシー方面": {
+"name": "マホーバー〜カジュラーホー線・カジュラーホー〜ジャーンシー方面",
+"color": "#2ba328",
+"text": "マホーバーから、世界遺産の寺の町カジュラーホーへ、また、ラリトプルからティーカムガルを通ってカジュラーホーへ向かう線です。カジュラーホー駅は2008年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "カジュラーホーからパンナー、サトナーへ延ばす工事が続いています。"
+},
+"アーグラ〜エーターワー線（バーテーシュワル経由）": {
+"name": "アーグラ〜エーターワー線（バーテーシュワル経由）",
+"color": "#a41d9a",
+"text": "アーグラから、チャンバル川の谷を通ってエーターワーへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グワーリヤル〜ビンド〜エーターワー線": {
+"name": "グワーリヤル〜ビンド〜エーターワー線",
+"color": "#913054",
+"text": "グワーリヤルから、ビンドを通ってエーターワーへ向かう線です。王家の軽便鉄道の1つがもとです。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グワーリヤル〜シヴプリー〜グナー線": {
+"name": "グワーリヤル〜シヴプリー〜グナー線",
+"color": "#1e4a7a",
+"text": "グワーリヤルから、王家の夏の都シヴプリーを通ってグナーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グワーリヤル〜シェーオプル線（広い幅に工事中）": {
+"name": "グワーリヤル〜シェーオプル線（広い幅に工事中）",
+"color": "#247e5a",
+"text": "藩王の鉄道だったグワーリヤル軽便鉄道の跡を、広い幅に直している線です。線路の幅61cm、約200kmは、同じ幅では世界でいちばん長い線でした。2020年に小さな列車が終わりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "シェーオプル、さらにコーターまで延ばす計画です。"
+},
+"ムガルサラーイ〜チュナール〜チョーパン〜ガルワー線": {
+"name": "ムガルサラーイ〜チュナール〜チョーパン〜ガルワー線",
+"color": "#629f21",
+"text": "チュナールから、発電所や炭鉱のあるソーンバドラを通って、ガルワー・ロードへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チョーパン〜シングラウリー〜カトニー線": {
+"name": "チョーパン〜シングラウリー〜カトニー線",
+"color": "#327d85",
+"text": "チョーパンから、大きな炭田と発電所のシングラウリーを通ってカトニーへ向かう石炭の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カトニー〜ビーナー線（サーガル経由）": {
+"name": "カトニー〜ビーナー線（サーガル経由）",
+"color": "#6b2082",
+"text": "カトニーから、ダモー、サーガルを通ってビーナーへ向かう線です。石炭列車がたくさん通ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カトニー〜アヌップル〜ビラースプル線": {
+"name": "カトニー〜アヌップル〜ビラースプル線",
+"color": "#267241",
+"text": "カトニーから、トラの保護区バーンダヴガルに近いウマリヤー、アヌップルを通ってビラースプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アヌップル〜アンビカープル線": {
+"name": "アヌップル〜アンビカープル線",
+"color": "#264172",
+"text": "アヌップルから、炭田の中をアンビカープルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サトナー〜リーワー線": {
+"name": "サトナー〜リーワー線",
+"color": "#926f24",
+"text": "サトナーから、白いトラが初めて見つかったリーワーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "リーワーからシングラウリーへ延ばす工事が続いています。"
+},
+"イターラシー〜ナーグプルの北の支線（アームラー〜チンドワーラー）": {
+"name": "イターラシー〜ナーグプルの北の支線（アームラー〜チンドワーラー）",
+"color": "#2d962b",
+"text": "アームラーから、チンドワーラーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チンドワーラー〜ナーグプル線": {
+"name": "チンドワーラー〜ナーグプル線",
+"color": "#204997",
+"text": "チンドワーラーから、山を下ってナーグプルへ向かう線です。線路の幅76cmの線を広い幅に直して、2020年ごろに開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チンドワーラー〜ナインプル〜マンドラー線": {
+"name": "チンドワーラー〜ナインプル〜マンドラー線",
+"color": "#8a185f",
+"text": "チンドワーラーから、『ジャングル・ブック』の森に近いセーオニーを通って、ナインプル、マンドラーへ向かう線です。サトプラの軽便鉄道の線を広い幅に直しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャバルプル〜ナインプル〜ゴーンディヤー線": {
+"name": "ジャバルプル〜ナインプル〜ゴーンディヤー線",
+"color": "#552b96",
+"text": "ジャバルプルから、カーンハー国立公園に近いナインプル、バーラーガートを通ってゴーンディヤーへ向かう線です。線路の幅76cmのサトプラ鉄道を、2021年までに広い幅に直しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"トゥムサル〜ティローディー〜バーラーガート線": {
+"name": "トゥムサル〜ティローディー〜バーラーガート線",
+"color": "#5f1e8f",
+"text": "トゥムサルから、マンガンの鉱山のある山を通ってバーラーガートへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ゴーンディヤー〜バッラールシャー線": {
+"name": "ゴーンディヤー〜バッラールシャー線",
+"color": "#328545",
+"text": "ゴーンディヤーから、森の中を通ってバッラールシャーへ向かう線です。デリーとチェンナイの間の近道としても使われます。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チャンパー〜コルバー〜ゲーヴラー線": {
+"name": "チャンパー〜コルバー〜ゲーヴラー線",
+"color": "#7a3c28",
+"text": "チャンパーから、インドでいちばん大きな炭田の1つがあるコルバー、ゲーヴラーへ向かう石炭の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ドゥルグ〜ダッリー・ラージハラー〜ターローキー線": {
+"name": "ドゥルグ〜ダッリー・ラージハラー〜ターローキー線",
+"color": "#8c3535",
+"text": "ドゥルグから、ビライの製鉄所の鉄鉱石をほるダッリー・ラージハラーを通り、南の森のアンターガル、ターローキーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "鉄鉱石のとれるラーオガート、さらにジャグダルプルまで延ばす工事が続いています。"
+},
+"ラーイプル〜ラージム・ダムタリー線": {
+"name": "ラーイプル〜ラージム・ダムタリー線",
+"color": "#274286",
+"text": "ラーイプルから、ダムタリーと、寺の町ラージムへ向かう線です。線路の幅76cmの軽便鉄道を、広い幅に直してきました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラーイプル〜ティトラーガル線": {
+"name": "ラーイプル〜ティトラーガル線",
+"color": "#762c4c",
+"text": "ラーイプルから、マハーサムンドを通ってティトラーガルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャールスグダー〜ティトラーガル線": {
+"name": "ジャールスグダー〜ティトラーガル線",
+"color": "#824516",
+"text": "ジャールスグダーから、サンバルプル、バルガル、バランギールを通ってティトラーガルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ティトラーガル〜ラーヤガダ〜ヴィジヤナガラム線": {
+"name": "ティトラーガル〜ラーヤガダ〜ヴィジヤナガラム線",
+"color": "#591c86",
+"text": "ティトラーガルから、東ガーツ山脈をこえて、ラーヤガダを通ってヴィジヤナガラムへ向かう線です。1930年代に開業し、港のヴィシャーカパトナムとラーイプルの方を結びました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サンバルプル〜アングル〜タールチェール〜カタック線": {
+"name": "サンバルプル〜アングル〜タールチェール〜カタック線",
+"color": "#20827f",
+"text": "サンバルプルから、アングル、石炭のタールチェールを通ってカタックの方へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バランギール〜クルダー・ロード線（建設中）": {
+"name": "バランギール〜クルダー・ロード線（建設中）",
+"color": "#856032",
+"text": "オリッサ州の真ん中の山を横切って、バランギールとクルダー・ロードを結ぶ約300kmの新しい線です。両方の端から開業しています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "真ん中の区間の工事が続いています。"
+},
+"クルダー・ロード〜プリー線": {
+"name": "クルダー・ロード〜プリー線",
+"color": "#89392d",
+"text": "クルダー・ロードから、ジャガンナート寺院のある海の聖地プリーへ向かう線です。大きな山車を引く祭り「ラト・ヤートラー」のときは、特別列車がたくさん走ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カタック〜パーラーディープ線": {
+"name": "カタック〜パーラーディープ線",
+"color": "#82163e",
+"text": "カタックから、鉄鉱石や石炭を積む大きな港パーラーディープへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハリダースプル〜ケーンドラーパラー〜パーラーディープ線": {
+"name": "ハリダースプル〜ケーンドラーパラー〜パーラーディープ線",
+"color": "#7d2f3e",
+"text": "ジャージプルの方から、直接パーラーディープ港へ向かう新しい線です。2020年に全線が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャケープル〜ケーンドゥジャルガル〜バーンスパーニー線": {
+"name": "ジャケープル〜ケーンドゥジャルガル〜バーンスパーニー線",
+"color": "#724726",
+"text": "鉄鉱石の鉱山から、港へ近い道で運ぶための線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラージカルサーワーン〜グワー・バルビル線": {
+"name": "ラージカルサーワーン〜グワー・バルビル線",
+"color": "#2f767d",
+"text": "ラージカルサーワーンから、世界でも大きな鉄鉱石の山のグワー、バルビルへ向かう線です。タタ製鉄などの製鉄所へ鉱石を送ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ターターナガル〜バーダームパハール線": {
+"name": "ターターナガル〜バーダームパハール線",
+"color": "#856532",
+"text": "ジャムシェードプルのターターナガルから、タタ製鉄が最初に鉄鉱石をほった町の方へ向かう線です。1911年ごろに開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ループサー〜バーリパダー〜バングリポーシー線": {
+"name": "ループサー〜バーリパダー〜バングリポーシー線",
+"color": "#8a1818",
+"text": "ループサーから、バーリパダーを通ってバングリポーシーへ向かう線です。1905年に、マユールバンジ藩王国の線路の幅76cmの鉄道として開業し、のちに広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナウパダー〜パーララケムンディー〜グヌプル線": {
+"name": "ナウパダー〜パーララケムンディー〜グヌプル線",
+"color": "#1e557a",
+"text": "ナウパダーから、グヌプルへ向かう線です。1900年に、パーララケムンディーの領主が造った軽便鉄道がもとで、2011年ごろに広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コッタヴァラサ〜アラク〜キランドゥル線（日本へ鉄鉱石を運んだ線）": {
+"name": "コッタヴァラサ〜アラク〜キランドゥル線（日本へ鉄鉱石を運んだ線）",
+"color": "#892d33",
+"text": "ヴィシャーカパトナムの近くから東ガーツ山脈を登り、アラク谷、コーラープト、ジャグダルプルを通って、鉄鉱石の山キランドゥルへ向かう線です。日本の製鉄所へ鉄鉱石を送るために、1960年代に日本との取り決めで造られました。シミリグダ駅は標高約997mで、広い幅の線路ではインドでとくに高い駅でした。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コーラープト〜シングプル・ロード線": {
+"name": "コーラープト〜シングプル・ロード線",
+"color": "#973620",
+"text": "コーラープトから、山をぬけてラーヤガダの近くのシングプル・ロードへ向かう線です。1998年ごろに全線が開業しました。たくさんのトンネルと高い橋があります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴィジャヤワーダ〜グントゥール〜テナーリ線": {
+"name": "ヴィジャヤワーダ〜グントゥール〜テナーリ線",
+"color": "#6f1682",
+"text": "ヴィジャヤワーダから、グントゥール、テナーリへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グントゥール〜ナンディヤール〜グンタカル線": {
+"name": "グントゥール〜ナンディヤール〜グンタカル線",
+"color": "#899338",
+"text": "グントゥールから、ナラサラオペート、ナンディヤールを通って、東ガーツ山脈の森をこえてグンタカルへ向かう線です。もとはゴアの港とベンガル湾を結ぶ、線路の幅1mの線でした。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"セカンダラーバード〜グントゥール線（ナルゴンダ経由）": {
+"name": "セカンダラーバード〜グントゥール線（ナルゴンダ経由）",
+"color": "#28777a",
+"text": "ハイデラーバードの方から、ナルゴンダを通ってグントゥールへ向かう線です。1989年に全線が開業し、近道になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"テナーリ〜レーパッレ線": {
+"name": "テナーリ〜レーパッレ線",
+"color": "#539f21",
+"text": "テナーリから、クリシュナ川の河口に近いレーパッレへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴィジャヤワーダ〜マチリーパトナム・ビーマヴァラム線": {
+"name": "ヴィジャヤワーダ〜マチリーパトナム・ビーマヴァラム線",
+"color": "#721a7e",
+"text": "ヴィジャヤワーダから、昔オランダやイギリスの商館があった港マチリーパトナムと、米どころのビーマヴァラム、ニダダヴォールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ビーマヴァラム〜ナラサープル線": {
+"name": "ビーマヴァラム〜ナラサープル線",
+"color": "#411da4",
+"text": "ビーマヴァラムから、レース編みの町ナラサープルへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カーキナーダ〜サーマルコータ・コーティパッリ線": {
+"name": "カーキナーダ〜サーマルコータ・コーティパッリ線",
+"color": "#572f7d",
+"text": "サーマルコータから、港町カーキナーダと、ゴーダーヴァリ川の河口に近いコーティパッリへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カーズィーペート〜セカンダラーバード〜ワーディー線（ニザームの鉄道）": {
+"name": "カーズィーペート〜セカンダラーバード〜ワーディー線（ニザームの鉄道）",
+"color": "#227376",
+"text": "カーズィーペートから、ハイデラーバードの隣のセカンダラーバードを通ってワーディーへ向かう線です。ワーディー〜ハイデラーバードは1874年に、ハイデラーバードの藩王ニザームのお金で開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"セカンダラーバード〜ニザーマーバード〜マンマード線": {
+"name": "セカンダラーバード〜ニザーマーバード〜マンマード線",
+"color": "#532276",
+"text": "セカンダラーバードから、ニザーマーバード、シク教の聖地ナーンデード、エローラの石窟に近いオーランガーバードを通ってマンマードへ向かう線です。1900年ごろに、ニザームの線路の幅1mの線として開業し、のちに広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"セカンダラーバード〜クルヌール〜グンタカル線（マハブーブナガル経由）": {
+"name": "セカンダラーバード〜クルヌール〜グンタカル線（マハブーブナガル経由）",
+"color": "#298e40",
+"text": "ハイデラーバードのカーチェーグダーから、マハブーブナガル、クルヌールを通って南へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ドーン〜グーティ線": {
+"name": "ドーン〜グーティ線",
+"color": "#1e688f",
+"text": "ドーンからグーティへ、ベンガルールの方へつながる線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ニザーマーバード〜カリームナガル〜ペッダパッリ線": {
+"name": "ニザーマーバード〜カリームナガル〜ペッダパッリ線",
+"color": "#203682",
+"text": "ニザーマーバードから、カリームナガルを通ってペッダパッリへ向かう線です。2017年に全線が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ニザーマーバード〜ボーダン線": {
+"name": "ニザーマーバード〜ボーダン線",
+"color": "#933892",
+"text": "ニザーマーバードの近くから、砂糖の町ボーダンへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マノーハラーバード〜シッディペート〜コッタパッリ線": {
+"name": "マノーハラーバード〜シッディペート〜コッタパッリ線",
+"color": "#284f7a",
+"text": "ハイデラーバードの北から、シッディペートを通ってカリームナガルの方へ向かう新しい線です。シッディペートまで2023年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "カリームナガルの近くのコッタパッリまで工事が続いています。"
+},
+"ドールナカル〜マヌグール線": {
+"name": "ドールナカル〜マヌグール線",
+"color": "#827316",
+"text": "ドールナカルから、石炭の町のコッタグーデム、マヌグールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴィカーラーバード〜ビーダル〜パルリー線": {
+"name": "ヴィカーラーバード〜ビーダル〜パルリー線",
+"color": "#933d38",
+"text": "ヴィカーラーバードから、ビーダル、ラートゥール・ロードを通ってパルリー、パルバニーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ビーダル〜カラブラギ線": {
+"name": "ビーダル〜カラブラギ線",
+"color": "#2b823f",
+"text": "ビーダルから、カラブラギへ向かう新しい線です。2017年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ムドケード〜アーディラーバード〜チャンドラプル線": {
+"name": "ムドケード〜アーディラーバード〜チャンドラプル線",
+"color": "#ada31e",
+"text": "ナーンデードの近くのムドケードから、キンワト、アーディラーバードを通ってマージリーの方へ向かう線です。もとは線路の幅1mの線でした。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プールナー〜アコーラ〜カーンドワー〜マウ線": {
+"name": "プールナー〜アコーラ〜カーンドワー〜マウ線",
+"color": "#1a7e62",
+"text": "プールナーから、ヒンゴーリー、ワーシム、アコーラを通って北へ、カーンドワー、インドールへ向かう線です。昔は、ジャイプルとハイデラーバードを結ぶ長い線路の幅1mの幹線の一部でした。広い幅に直す工事が続いています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラートゥール・ロード〜クルドゥワーディー〜ミラジ線（バールシー線）": {
+"name": "ラートゥール・ロード〜クルドゥワーディー〜ミラジ線（バールシー線）",
+"color": "#269b5d",
+"text": "ラートゥールから、バールシー、ヒンドゥー教の聖地パンダルプルを通ってミラジへ向かう線です。1897年から、線路の幅76cmのバールシー軽便鉄道として造られ、2000年代に広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プネー〜ミラジ〜ベラガーヴィ〜ロンダー線": {
+"name": "プネー〜ミラジ〜ベラガーヴィ〜ロンダー線",
+"color": "#722b82",
+"text": "プネーから、サーターラー、ミラジ、ベラガーヴィを通ってロンダーへ向かう線です。1890年ごろに、線路の幅1mの南マラーター鉄道として開業し、1971年ごろに広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ミラジ〜コールハープル線": {
+"name": "ミラジ〜コールハープル線",
+"color": "#a3283f",
+"text": "ミラジから、女神の寺と革のサンダルで知られるコールハープルへ向かう線です。1891年に、コールハープル藩王が造りました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ダウンド〜アフマドナガル〜マンマード線": {
+"name": "ダウンド〜アフマドナガル〜マンマード線",
+"color": "#936538",
+"text": "ダウンドから、アフマドナガル、聖人サイ・ババの町シルディの近くを通ってマンマードへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ダウンド〜バーラーマティー線": {
+"name": "ダウンド〜バーラーマティー線",
+"color": "#9528a3",
+"text": "ダウンドから、砂糖の町バーラーマティーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ローナンド〜パルタン線": {
+"name": "ローナンド〜パルタン線",
+"color": "#2c6a76",
+"text": "ローナンドから、パルタンへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ホートギ〜ヴィジャヤプラ〜ガダグ線": {
+"name": "ホートギ〜ヴィジャヤプラ〜ガダグ線",
+"color": "#1a6a93",
+"text": "ソーラープルの近くのホートギから、大きなドームの墓のあるヴィジャヤプラ、世界遺産の寺に近いバーダーミを通ってガダグへ向かう線です。1884年に線路の幅1mで開業し、2008年までに広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グンタカル〜バッラーリ〜ホサペーテ〜ガダグ〜フッバッリ線": {
+"name": "グンタカル〜バッラーリ〜ホサペーテ〜ガダグ〜フッバッリ線",
+"color": "#3228a3",
+"text": "グンタカルから、鉄鉱石のバッラーリ、世界遺産ハンピの遺跡に近いホサペーテを通ってフッバッリへ向かう線です。フッバッリ駅のホームは長さ1,507mで、2023年に世界でいちばん長いホームになりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"フッバッリ〜ロンダー〜マドガーオン〜ヴァスコ・ダ・ガマ線（ブラガンザ・ガート）": {
+"name": "フッバッリ〜ロンダー〜マドガーオン〜ヴァスコ・ダ・ガマ線（ブラガンザ・ガート）",
+"color": "#926f24",
+"text": "フッバッリから、西ガーツ山脈を急な坂で下って、ゴアの港町ヴァスコ・ダ・ガマへ向かう線です。ポルトガル領だった1888年に開業しました。4段に落ちる高さ約310mのドゥードサーガル滝のすぐ前を、鉄橋で通ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ベンガルール〜アルシケレ〜フッバッリ線": {
+"name": "ベンガルール〜アルシケレ〜フッバッリ線",
+"color": "#931a3f",
+"text": "ベンガルールから、トゥマクール、アルシケレ、ダーヴァナゲレを通ってフッバッリへ向かう線です。1880年代に、線路の幅1mで開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ベンガルール〜マイスール線": {
+"name": "ベンガルール〜マイスール線",
+"color": "#a33028",
+"text": "カルナータカ州の中心ベンガルールと、王宮の街マイスールを結ぶ線です。1870〜80年代に、ききんのときの仕事づくりをかねて、マイスール藩王国が造りました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ベンガルール〜チェンナイ線（ジョーラールペーッタイ経由）": {
+"name": "ベンガルール〜チェンナイ線（ジョーラールペーッタイ経由）",
+"color": "#1d8fa4",
+"text": "ベンガルールから、金鉱のコーラールの近く、ジョーラールペーッタイ、カートパーディを通ってチェンナイへ向かう線です。ベンガルールへは1864年に鉄道が来ました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バンガーラペーッテ〜マーリックッパム線（コーラール金鉱）": {
+"name": "バンガーラペーッテ〜マーリックッパム線（コーラール金鉱）",
+"color": "#23a88b",
+"text": "バンガーラペーッテから、昔は世界でも指折りの深さだったコーラール金鉱の町へ向かう支線です。1894年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バンガーラペーッテ〜コーラール〜チンターマニ〜イェラハンカ線": {
+"name": "バンガーラペーッテ〜コーラール〜チンターマニ〜イェラハンカ線",
+"color": "#393893",
+"text": "バンガーラペーッテから、コーラールを通って北へ回り、ベンガルールの北のイェラハンカへ向かう線です。もとは線路の幅76cmの線でした。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ベンガルール〜セーラム線（ホスール経由）": {
+"name": "ベンガルール〜セーラム線（ホスール経由）",
+"color": "#207697",
+"text": "ベンガルールから、工業の町ホスール、ダルマプリを通ってセーラムへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ベンガルール〜ダルマヴァラム〜グーティ線": {
+"name": "ベンガルール〜ダルマヴァラム〜グーティ線",
+"color": "#613893",
+"text": "ベンガルールから北へ、ヒンドゥプル、ダルマヴァラムを通ってグーティへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ダルマヴァラム〜パーカーラ〜ティルパティ〜カートパーディ線": {
+"name": "ダルマヴァラム〜パーカーラ〜ティルパティ〜カートパーディ線",
+"color": "#7f2492",
+"text": "ダルマヴァラムから、パーカーラを通って、カートパーディや聖地ティルパティへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グードゥール〜レーニグンタ〜ティルパティ線": {
+"name": "グードゥール〜レーニグンタ〜ティルパティ線",
+"color": "#278648",
+"text": "グードゥールから、レーニグンタを通って、世界でいちばん参拝者の多い寺の1つ、ヴェンカテーシュワラ寺院のあるティルパティへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"クリシュナパトナム港〜オーブラーヴァーリパッレ線": {
+"name": "クリシュナパトナム港〜オーブラーヴァーリパッレ線",
+"color": "#26909b",
+"text": "石炭と鉄鉱石の港クリシュナパトナムから、東ガーツ山脈をぬけて内陸へ向かう貨物の近道です。2019年に、長さ約6.6kmのトンネルとともに全線が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"イェッラグントラ〜ナンディヤール線": {
+"name": "イェッラグントラ〜ナンディヤール線",
+"color": "#228a3a",
+"text": "イェッラグントラから、ナンディヤールへ向かう新しい線です。2016年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラーヤドゥルガ〜カリヤーンドゥルガ線（建設中）": {
+"name": "ラーヤドゥルガ〜カリヤーンドゥルガ線（建設中）",
+"color": "#1a687e",
+"text": "ラーヤドゥルガから、カリヤーンドゥルガの方へ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "トゥマクールまで延ばす工事が続いています。"
+},
+"バッラーリ〜チクジャージュール線": {
+"name": "バッラーリ〜チクジャージュール線",
+"color": "#1a188a",
+"text": "バッラーリから、岩の城のあるチトラドゥルガを通ってチクジャージュールへ向かう線です。鉄鉱石を運びます。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハリハル〜ホサペーテ線": {
+"name": "ハリハル〜ホサペーテ線",
+"color": "#1f1da4",
+"text": "ハリハルから、ホサペーテへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ギニゲラ〜マハブーブナガル線（建設中）": {
+"name": "ギニゲラ〜マハブーブナガル線（建設中）",
+"color": "#913048",
+"text": "コッパルの近くのギニゲラから、ガンガーヴァティ、ラーイチュールの方へ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラーイチュール〜ガドワール線": {
+"name": "ラーイチュール〜ガドワール線",
+"color": "#762256",
+"text": "ラーイチュールから、ガドワールへ向かう新しい線です。2013年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マハブーブナガル〜クリシュナ線（デーヴァラカドラ経由）": {
+"name": "マハブーブナガル〜クリシュナ線（デーヴァラカドラ経由）",
+"color": "#2d6a89",
+"text": "デーヴァラカドラから、マクタルを通ってクリシュナへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バーガルコート〜カジジドーニ線": {
+"name": "バーガルコート〜カジジドーニ線",
+"color": "#7d2f42",
+"text": "バーガルコートから、西のクダチの方へ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "クダチまで延ばす工事が続いています。"
+},
+"ビルール〜シヴァモッガ〜ターラグッパ線（ジョーグ滝方面）": {
+"name": "ビルール〜シヴァモッガ〜ターラグッパ線（ジョーグ滝方面）",
+"color": "#438f1e",
+"text": "ビルールから、シヴァモッガを通って、落差約253mのジョーグ滝に近いターラグッパへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カドゥール〜チッカマガルール線": {
+"name": "カドゥール〜チッカマガルール線",
+"color": "#381c86",
+"text": "カドゥールから、コーヒーの産地チッカマガルールへ向かう線です。2013年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アルシケレ〜ハーサン〜マイスール線": {
+"name": "アルシケレ〜ハーサン〜マイスール線",
+"color": "#342a6e",
+"text": "アルシケレから、ハーサンを通ってマイスールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ベンガルール〜ハーサン線（シュラヴァナベラゴラ経由）": {
+"name": "ベンガルール〜ハーサン線（シュラヴァナベラゴラ経由）",
+"color": "#602672",
+"text": "ベンガルールから、巨大な一枚岩のジャイナ教の像があるシュラヴァナベラゴラを通ってハーサンへ向かう線です。2017年に全線が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハーサン〜マンガルール線（サクレーシュプル・ガート）": {
+"name": "ハーサン〜マンガルール線（サクレーシュプル・ガート）",
+"color": "#7a241e",
+"text": "ハーサンから、西ガーツ山脈の深い森を下って港町マンガルールへ向かう線です。サクレーシュプル〜スブラマニヤ・ロードの約55kmに、57のトンネルと100をこえる橋があり、「緑の道」と呼ばれます。1979年に開業し、2006年ごろに広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マイスール〜チャーマラージャナガル線": {
+"name": "マイスール〜チャーマラージャナガル線",
+"color": "#ad881e",
+"text": "マイスールから、ナンジャンガドの寺の町を通ってチャーマラージャナガルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チェンナイ〜ヴィッルプラム〜ティルッチラーパッリ線（コード線）": {
+"name": "チェンナイ〜ヴィッルプラム〜ティルッチラーパッリ線（コード線）",
+"color": "#389358",
+"text": "チェンナイのエグモア駅から南へ、ヴィッルプラム、ヴルッダーチャラムを通って、岩の上の寺の街ティルッチラーパッリへ向かう幹線です。1870年代から造られ、もとは線路の幅1mでした。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴィッルプラム〜クンバコーナム〜タンジャーヴール〜ティルッチラーパッリ線（本線）": {
+"name": "ヴィッルプラム〜クンバコーナム〜タンジャーヴール〜ティルッチラーパッリ線（本線）",
+"color": "#848a18",
+"text": "ヴィッルプラムから、海の側の寺の町チダンバラム、マイラードゥトゥライ、クンバコーナム、世界遺産の大きな塔の寺があるタンジャーヴールを通ってティルッチラーパッリへ向かう、「メイン・ライン」と呼ばれる古い幹線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ティルッチラーパッリ〜マドゥライ〜ティルネルヴェーリ〜ナーガルコーイル線": {
+"name": "ティルッチラーパッリ〜マドゥライ〜ティルネルヴェーリ〜ナーガルコーイル線",
+"color": "#45188a",
+"text": "ティルッチラーパッリから、ミーナークシ寺院の都マドゥライ、ティルネルヴェーリを通って、南の端に近いナーガルコーイルへ向かう線です。1876年ごろまでに、ティルネルヴェーリの方まで開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マニヤーッチ〜トゥーットゥックディ線": {
+"name": "マニヤーッチ〜トゥーットゥックディ線",
+"color": "#861c6b",
+"text": "マニヤーッチから、塩と真珠の港町トゥーットゥックディへ向かう線です。昔はここから船でコロンボへ渡りました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナーガルコーイル〜カンニヤークマリ線": {
+"name": "ナーガルコーイル〜カンニヤークマリ線",
+"color": "#7a4c28",
+"text": "インドのいちばん南の、3つの海が出会う岬の町カンニヤークマリへ向かう線です。1979年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ティルッチラーパッリ〜カーライックディ〜マーナーマドゥライ線": {
+"name": "ティルッチラーパッリ〜カーライックディ〜マーナーマドゥライ線",
+"color": "#37247e",
+"text": "ティルッチラーパッリから、プドゥッコーッタイ、大商人の屋敷のならぶカーライックディを通ってマーナーマドゥライへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マドゥライ〜ラーメーシュワラム線（パンバン橋）": {
+"name": "マドゥライ〜ラーメーシュワラム線（パンバン橋）",
+"color": "#8a187b",
+"text": "マドゥライから、海の上のパンバン橋を渡って、島の聖地ラーメーシュワラムへ向かう線です。1914年にできた最初の橋は、船を通すとき真ん中が左右にはね上がりました。となりに、真ん中が上へ持ち上がる新しい橋ができ、2025年4月6日に開通しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マーナーマドゥライ〜ヴィルドゥナガル線": {
+"name": "マーナーマドゥライ〜ヴィルドゥナガル線",
+"color": "#321c86",
+"text": "マーナーマドゥライとヴィルドゥナガルを結ぶ線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴィルドゥナガル〜テンカーシ〜ティルヴァナンタプラム方面線": {
+"name": "ヴィルドゥナガル〜テンカーシ〜ティルヴァナンタプラム方面線",
+"color": "#995832",
+"text": "ヴィルドゥナガルから、花火の町シヴァカーシ、テンカーシを通って、西ガーツ山脈のふもとのセンゴーッタイへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"センゴーッタイ〜コッラム線": {
+"name": "センゴーッタイ〜コッラム線",
+"color": "#24927b",
+"text": "センゴーッタイから、西ガーツ山脈をこえて、ケーララ州のコッラムへ向かう山の線です。1904年に開業しました。13のアーチの石の橋を通ります。2018年に広い幅の線になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ティルネルヴェーリ〜テンカーシ・ティルチェンドゥール線": {
+"name": "ティルネルヴェーリ〜テンカーシ・ティルチェンドゥール線",
+"color": "#324a85",
+"text": "ティルネルヴェーリから、滝のクットララムに近いテンカーシと、海のそばのムルガン神の寺ティルチェンドゥールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ディンディッカル〜パラニ〜ポッラーッチ〜パーラッカード線": {
+"name": "ディンディッカル〜パラニ〜ポッラーッチ〜パーラッカード線",
+"color": "#164982",
+"text": "ディンディッカルから、山の上の寺の町パラニ、ポッラーッチを通ってパーラッカードへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ポーダヌール〜ポッラーッチ線": {
+"name": "ポーダヌール〜ポッラーッチ線",
+"color": "#551b9c",
+"text": "コーヤンブットゥールの近くのポーダヌールから、ポッラーッチへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マドゥライ〜ボーディナーヤッカヌール線": {
+"name": "マドゥライ〜ボーディナーヤッカヌール線",
+"color": "#2b7896",
+"text": "マドゥライから、カルダモンの山のふもとの町ボーディナーヤッカヌールへ向かう線です。1928年に開業し、広い幅に直して2023年に全線が再開しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジョーラールペーッタイ〜セーラム〜イーロードゥ〜コーヤンブットゥール線": {
+"name": "ジョーラールペーッタイ〜セーラム〜イーロードゥ〜コーヤンブットゥール線",
+"color": "#8d269b",
+"text": "ジョーラールペーッタイから、鉄のセーラム、繊維のティルップール、コーヤンブットゥールを通って、西ガーツ山脈の切れ目からケーララ州のパーラッカードへぬける幹線です。1861〜62年に、チェンナイからアラビア海の港ベープールまでの鉄道の一部として開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"パーラッカード〜シュールナールール〜エルナークラム線": {
+"name": "パーラッカード〜シュールナールール〜エルナークラム線",
+"color": "#824b16",
+"text": "パーラッカードから、シュールナールール、祭りの街トリシュールを通ってエルナークラム（コーチ）へ向かう線です。シュールナールール〜コーチは、1902年にコーチ藩王国が、寺の宝物の黄金を売ったお金で造ったと伝えられます。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シュールナールール〜コーリコード〜マンガルール線": {
+"name": "シュールナールール〜コーリコード〜マンガルール線",
+"color": "#225476",
+"text": "シュールナールールから、ヴァスコ・ダ・ガマが着いたコーリコード、カンヌールを通って、海にそってマンガルールへ向かう線です。ティルール〜ベープールは、1861年3月12日に開業したケーララ州で最初の鉄道です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シュールナールール〜ニランブール線": {
+"name": "シュールナールール〜ニランブール線",
+"color": "#822b6b",
+"text": "シュールナールールから、チークの森の町ニランブールへ向かう支線です。1927年に、イギリスの会社がチーク材を運ぶために造りました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"トリシュール〜グルヴァーユール線": {
+"name": "トリシュール〜グルヴァーユール線",
+"color": "#a8237d",
+"text": "トリシュールの近くから、クリシュナ神の寺で知られるグルヴァーユールへ向かう支線です。1994年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"エルナークラム〜コーッタヤム〜カーヤンクラム線": {
+"name": "エルナークラム〜コーッタヤム〜カーヤンクラム線",
+"color": "#321c86",
+"text": "エルナークラムから、ゴムの産地コーッタヤムを通ってカーヤンクラムへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"エルナークラム〜アーラップラ〜カーヤンクラム線": {
+"name": "エルナークラム〜アーラップラ〜カーヤンクラム線",
+"color": "#188a79",
+"text": "エルナークラムから、水郷めぐりの町アーラップラを通ってカーヤンクラムへ向かう、海の側の線です。1989〜92年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カーヤンクラム〜コッラム〜ティルヴァナンタプラム〜ナーガルコーイル線": {
+"name": "カーヤンクラム〜コッラム〜ティルヴァナンタプラム〜ナーガルコーイル線",
+"color": "#8a7622",
+"text": "カーヤンクラムから、コッラム、ケーララ州の中心ティルヴァナンタプラムを通ってナーガルコーイルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"エルナークラム〜コーチ港線": {
+"name": "エルナークラム〜コーチ港線",
+"color": "#562a6e",
+"text": "エルナークラムから、ウィリンドン島のコーチン・ハーバー・ターミナスへ向かう線です。昔は港の船と急行がつながりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ニールギリ山岳鉄道": {
+"name": "ニールギリ山岳鉄道",
+"color": "#2a6a8a",
+"text": "メートゥッパーラヤムから、標高約2,200mの避暑地ウダガマンダラム（ウーティー）まで約46kmを登る、線路の幅1mの山の鉄道です。インドでただ1つ、歯車をかみ合わせて急な坂を登る区間があります。1899年にクヌールまで、1908年に全線が開業し、2005年に世界遺産になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コーヤンブットゥール〜メートゥッパーラヤム線": {
+"name": "コーヤンブットゥール〜メートゥッパーラヤム線",
+"color": "#7a1e68",
+"text": "コーヤンブットゥールから、ニールギリ山岳鉄道が始まるメートゥッパーラヤムへ向かう線です。1873年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"セーラム〜カルール〜ディンディッカル線": {
+"name": "セーラム〜カルール〜ディンディッカル線",
+"color": "#381c86",
+"text": "セーラムから、ナーマッカル、カルールを通ってディンディッカルへ向かう線です。セーラム〜カルールは2013年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"イーロードゥ〜カルール〜ティルッチラーパッリ線": {
+"name": "イーロードゥ〜カルール〜ティルッチラーパッリ線",
+"color": "#1a567e",
+"text": "イーロードゥから、カーヴェーリ川にそって、カルールを通ってティルッチラーパッリへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"セーラム〜ヴルッダーチャラム〜カダルール線": {
+"name": "セーラム〜ヴルッダーチャラム〜カダルール線",
+"color": "#ada31e",
+"text": "セーラムから、ヴルッダーチャラムを通って港町カダルールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"セーラム〜メートゥール・ダム線": {
+"name": "セーラム〜メートゥール・ダム線",
+"color": "#8a2d9e",
+"text": "セーラムから、カーヴェーリ川の大きなダムと発電所のあるメートゥールへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴィッルプラム〜ティルヴァンナーマライ〜カートパーディ線": {
+"name": "ヴィッルプラム〜ティルヴァンナーマライ〜カートパーディ線",
+"color": "#249288",
+"text": "ヴィッルプラムから、火の神殿の町ティルヴァンナーマライ、城と病院の街ヴェールールを通ってカートパーディへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴィッルプラム〜プドゥッチェーリ線": {
+"name": "ヴィッルプラム〜プドゥッチェーリ線",
+"color": "#6e612a",
+"text": "ヴィッルプラムから、フランスの植民地だった海の街プドゥッチェーリへ向かう線です。1879年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チェンガルパットゥ〜アラッコーナム線": {
+"name": "チェンガルパットゥ〜アラッコーナム線",
+"color": "#26899b",
+"text": "チェンガルパットゥから、絹と寺の都カーンチープラムを通ってアラッコーナムへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"タンジャーヴール〜ナーガパッティナム〜カーライッカール線": {
+"name": "タンジャーヴール〜ナーガパッティナム〜カーライッカール線",
+"color": "#29528e",
+"text": "タンジャーヴールから、ティルヴァールール、昔の港町ナーガパッティナムを通って、カーライッカールと、カトリックの巡礼地ヴェーラーンカンニへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マイラードゥトゥライ〜ティルヴァールール〜カーライックディ線": {
+"name": "マイラードゥトゥライ〜ティルヴァールール〜カーライックディ線",
+"color": "#482276",
+"text": "マイラードゥトゥライから、ティルヴァールール、パットゥッコーッタイを通ってカーライックディへ向かう線です。1919年ごろに、海にそったデルタの線として開業し、広い幅に直して2019年に再開しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"タンジャーヴールの近くの線（ニーダーマンガラム〜マンナールグディ）": {
+"name": "タンジャーヴールの近くの線（ニーダーマンガラム〜マンナールグディ）",
+"color": "#468627",
+"text": "ニーダーマンガラムから、大きな寺の町マンナールグディへ向かう支線です。いちど廃止され、2011年に復活しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリー〜アンバーラー〜カールカー線（パーニーパト経由）": {
+"name": "デリー〜アンバーラー〜カールカー線（パーニーパト経由）",
+"color": "#1a7e43",
+"text": "デリーから、歴史の合戦の地パーニーパト、クルクシェートラ、アンバーラー、計画都市チャンディーガルを通ってカールカーへ向かう線です。1891年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カールカー〜シムラー鉄道": {
+"name": "カールカー〜シムラー鉄道",
+"color": "#1a7a5a",
+"text": "線路の幅76cmの小さな列車が、カールカーから、イギリス領インドの夏の都シムラーまで約96kmを登る山の鉄道です。1903年11月に開業しました。102のトンネルと800をこえる橋があり、石を何段にも積んだローマの水道橋のような橋が見どころです。2008年に世界遺産になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリー〜メーラト〜サハーランプル〜アンバーラー線": {
+"name": "デリー〜メーラト〜サハーランプル〜アンバーラー線",
+"color": "#9b266e",
+"text": "ガーズィヤーバードから、メーラト、ムザッファルナガル、サハーランプルを通ってアンバーラーへ向かう線です。1870年までに、デリーとパンジャーブを結ぶ最初の鉄道として開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリー〜シャームリー〜サハーランプル線": {
+"name": "デリー〜シャームリー〜サハーランプル線",
+"color": "#922446",
+"text": "デリーのシャーダラーから、シャームリーを通ってサハーランプルへ向かう線です。1907年に、マーティン社の線路の幅76cmの軽便鉄道として開業し、1970年に廃止されたあと、広い幅の線になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"メーラト〜ハープル〜クルジャー線": {
+"name": "メーラト〜ハープル〜クルジャー線",
+"color": "#1c2086",
+"text": "メーラトから、ハープルを通って、焼き物の町クルジャーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ガジュラウラー〜ナジーバーバード線": {
+"name": "ガジュラウラー〜ナジーバーバード線",
+"color": "#9f217f",
+"text": "ガジュラウラーから、ビジノールを通ってナジーバーバードの近くへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アンバーラー〜ルディヤーナー〜アムリトサル線": {
+"name": "アンバーラー〜ルディヤーナー〜アムリトサル線",
+"color": "#1da0a4",
+"text": "アンバーラーから、工業の街ルディヤーナー、ジャランダルを通って、シク教の総本山「黄金寺院」のあるアムリトサルへ向かう幹線です。1870年にラホールまでつながりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アムリトサル〜アターリー線（パキスタン国境）": {
+"name": "アムリトサル〜アターリー線（パキスタン国境）",
+"color": "#26899b",
+"text": "アムリトサルから、パキスタンとの国境のアターリーへ向かう線です。ラホールへの「サムジャウター（合意）急行」が1976年から走りましたが、2019年に止まりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アムリトサル〜パターンコート線": {
+"name": "アムリトサル〜パターンコート線",
+"color": "#2f7d71",
+"text": "アムリトサルから、バターラー、グルダースプルを通ってパターンコートへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アムリトサル〜ケーム・カラン線": {
+"name": "アムリトサル〜ケーム・カラン線",
+"color": "#72262a",
+"text": "アムリトサルから、国境に近いケーム・カランへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャランダル〜パターンコート〜ジャンムー線": {
+"name": "ジャランダル〜パターンコート〜ジャンムー線",
+"color": "#358c3e",
+"text": "ジャランダルから、パターンコートを通って、ジャンムーへ向かう線です。インドの側の新しい道として、ジャンムーへは1972年に開業しました。それまでは、パキスタンのシアールコートから鉄道が来ていました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャンムー〜ウダンプル〜カトラー〜シュリーナガル〜バーラームラー線（カシミール鉄道）": {
+"name": "ジャンムー〜ウダンプル〜カトラー〜シュリーナガル〜バーラームラー線（カシミール鉄道）",
+"color": "#2844a3",
+"text": "ジャンムーから、ヒマラヤの山をぬけてカシミール盆地のシュリーナガル、バーラームラーへ向かう線です。シヴァーリク山地と深い谷の難しい工事が続き、2025年6月6日に最後のカトラー〜サンガルダーンが開業して全線がつながりました。川から高さ359mのチェナーブ橋は、世界でいちばん高い鉄道のアーチ橋です。ピール・パンジャール・トンネルは長さ約11.2kmです。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"パターンコート〜ジョーギンダルナガル線（カーングラー谷鉄道）": {
+"name": "パターンコート〜ジョーギンダルナガル線（カーングラー谷鉄道）",
+"color": "#342082",
+"text": "線路の幅76cmの小さな列車が、ヒマラヤの雪の山を見ながら、カーングラーの谷を約164km走ります。水力発電所を造るために、1926〜29年に造られました。途中のアーフジュー駅は標高約1,290mです。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ルディヤーナー〜フィーローズプル線": {
+"name": "ルディヤーナー〜フィーローズプル線",
+"color": "#219f84",
+"text": "ルディヤーナーから、モーガーを通って、国境の町フィーローズプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ルディヤーナー〜チャンディーガル線": {
+"name": "ルディヤーナー〜チャンディーガル線",
+"color": "#2b9650",
+"text": "ルディヤーナーと、州の中心チャンディーガルを直接結ぶ新しい線です。2013年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シルヒンド〜アーナンドプル・サーヒブ〜ウーナー〜ダウラトプル線": {
+"name": "シルヒンド〜アーナンドプル・サーヒブ〜ウーナー〜ダウラトプル線",
+"color": "#1e7a28",
+"text": "シルヒンドから、シク教の聖地アーナンドプル・サーヒブ、大きなダムの町ナンガルを通って、ヒマーチャル・プラデーシュ州のウーナーの方へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "タルワーラーを通ってジャンムーの方へつなぐ工事が続いています。"
+},
+"ルディヤーナー〜ドゥーリー〜ジャーカル〜ヒサール線": {
+"name": "ルディヤーナー〜ドゥーリー〜ジャーカル〜ヒサール線",
+"color": "#1e777a",
+"text": "ルディヤーナーから、ドゥーリー、ジャーカルを通ってヒサールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アンバーラー〜パティヤーラー〜バティンダー線": {
+"name": "アンバーラー〜パティヤーラー〜バティンダー線",
+"color": "#448e29",
+"text": "アンバーラーの近くのラージプラーから、藩王の都パティヤーラーを通ってバティンダーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリー〜ローフタク〜バティンダー〜フィーローズプル線": {
+"name": "デリー〜ローフタク〜バティンダー〜フィーローズプル線",
+"color": "#1da43b",
+"text": "デリーから、ローフタク、ジーンド、バティンダーを通ってフィーローズプルへ向かう線です。バティンダーは、いくつもの線が集まる大きな乗りかえの駅です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"フィーローズプル〜ジャランダル線": {
+"name": "フィーローズプル〜ジャランダル線",
+"color": "#4e2f7d",
+"text": "フィーローズプルから、サトラジ川を渡り、ローヒヤーン・カースを通ってジャランダルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ローヒヤーン・カース〜ナコーダル〜フィッラウル線": {
+"name": "ローヒヤーン・カース〜ナコーダル〜フィッラウル線",
+"color": "#245892",
+"text": "ナコーダルから、ローヒヤーン・カース、フィッラウル、ジャランダルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャランダル〜ホシアールプル線・ナワーンシャハル線": {
+"name": "ジャランダル〜ホシアールプル線・ナワーンシャハル線",
+"color": "#8c4a35",
+"text": "ジャランダルから、木の細工の町ホシアールプルと、ファグワーラーから、ナワーンシャハルの方へ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"フィーローズプル〜ファージルカー〜シュリー・ガンガーナガル線": {
+"name": "フィーローズプル〜ファージルカー〜シュリー・ガンガーナガル線",
+"color": "#7b9720",
+"text": "フィーローズプルから、国境にそってファージルカー、アボーハルを通ってシュリー・ガンガーナガルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コートカプーラー〜ファージルカー線": {
+"name": "コートカプーラー〜ファージルカー線",
+"color": "#362f7d",
+"text": "コートカプーラーから、ムクトサルを通ってファージルカーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バティンダー〜アボーハル〜シュリー・ガンガーナガル線": {
+"name": "バティンダー〜アボーハル〜シュリー・ガンガーナガル線",
+"color": "#a86d23",
+"text": "バティンダーから、綿の産地のアボーハルを通ってシュリー・ガンガーナガルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バティンダー〜ハヌマーンガル〜スーラトガル〜ビーカーネール線": {
+"name": "バティンダー〜ハヌマーンガル〜スーラトガル〜ビーカーネール線",
+"color": "#832b96",
+"text": "バティンダーから、インダス文明のカーリーバンガン遺跡に近いハヌマーンガル、スーラトガルを通って、砂漠の都ビーカーネールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハヌマーンガル〜シュリー・ガンガーナガル〜スーラトガル線": {
+"name": "ハヌマーンガル〜シュリー・ガンガーナガル〜スーラトガル線",
+"color": "#a41d3e",
+"text": "国境に近い、運河で開かれた農地を走る線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハヌマーンガル〜サードゥルプル線": {
+"name": "ハヌマーンガル〜サードゥルプル線",
+"color": "#659720",
+"text": "ハヌマーンガルから、ノーハルを通ってサードゥルプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バティンダー〜シルサー〜ヒサール線": {
+"name": "バティンダー〜シルサー〜ヒサール線",
+"color": "#6b2082",
+"text": "バティンダーから、シルサーを通ってヒサールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヒサール〜サードゥルプル〜ラタンガル〜ビーカーネール線": {
+"name": "ヒサール〜サードゥルプル〜ラタンガル〜ビーカーネール線",
+"color": "#1d65a4",
+"text": "ヒサールから、サードゥルプル、絵のかかれた屋敷の町チュールーを通ってビーカーネールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"レーワーリー〜ビワーニー〜ヒサール線": {
+"name": "レーワーリー〜ビワーニー〜ヒサール線",
+"color": "#2f6e2a",
+"text": "レーワーリーから、ボクシングで知られるビワーニーを通ってヒサールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"レーワーリー〜ロハールー〜サードゥルプル線": {
+"name": "レーワーリー〜ロハールー〜サードゥルプル線",
+"color": "#821645",
+"text": "レーワーリーから、ロハールーを通ってサードゥルプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ローフタク〜ビワーニー線・ローフタク〜レーワーリー線・ローフタク〜パーニーパト線": {
+"name": "ローフタク〜ビワーニー線・ローフタク〜レーワーリー線・ローフタク〜パーニーパト線",
+"color": "#791ead",
+"text": "ローフタクから、ビワーニー、レーワーリー、パーニーパトの3つの方へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジーンド〜パーニーパト線・ソーニーパト線": {
+"name": "ジーンド〜パーニーパト線・ソーニーパト線",
+"color": "#58931a",
+"text": "ジーンドから、パーニーパトとソーニーパトへ向かう線です。ジーンド〜ソーニーパトでは、インドで初めての水素で走る列車が走ることになっています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナルワーナー〜クルクシェートラ線": {
+"name": "ナルワーナー〜クルクシェートラ線",
+"color": "#82167a",
+"text": "ナルワーナーから、カイタルを通ってクルクシェートラへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ローフタク〜ハーンシー線（メハム経由）": {
+"name": "ローフタク〜ハーンシー線（メハム経由）",
+"color": "#8a1882",
+"text": "ローフタクから、メハムを通ってハーンシーへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デリー〜レーワーリー〜アルワル〜ジャイプル線": {
+"name": "デリー〜レーワーリー〜アルワル〜ジャイプル線",
+"color": "#763222",
+"text": "デリーから、グルグラーム、レーワーリー、アルワルを通って、ピンク色の街ジャイプルへ向かう線です。1874年ごろに、線路の幅1mのラージプーターナー・マールワー鉄道として開業しました。レーワーリーには、古い蒸気機関車の機関庫があります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャイプル〜アジメール〜マールワール〜アフマダーバード線": {
+"name": "ジャイプル〜アジメール〜マールワール〜アフマダーバード線",
+"color": "#822b2b",
+"text": "ジャイプルから、イスラム教の聖者の廟のあるアジメール、避暑地マウント・アーブーのふもとのアーブー・ロードを通ってアフマダーバードへ向かう幹線です。1881年ごろに開業し、1990年代に広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"レーワーリー〜リーンガス〜プレーラー線": {
+"name": "レーワーリー〜リーンガス〜プレーラー線",
+"color": "#28a353",
+"text": "レーワーリーから、リーンガスを通ってプレーラーへ向かう、アジメールへの近道です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャイプル〜リーンガス〜シーカル〜ロハールー線": {
+"name": "ジャイプル〜リーンガス〜シーカル〜ロハールー線",
+"color": "#762260",
+"text": "ジャイプルから、シーカル、絵のかかれた屋敷のならぶシェーカーワーティー地方のジュンジュヌーを通ってロハールーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シーカル〜チュールー線": {
+"name": "シーカル〜チュールー線",
+"color": "#216d9f",
+"text": "シーカルからチュールーへ向かう線です。2017年に広い幅で再開しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バーンディークイー〜バラトプル〜アーグラ線": {
+"name": "バーンディークイー〜バラトプル〜アーグラ線",
+"color": "#1e62ad",
+"text": "バーンディークイーから、水鳥の国立公園のあるバラトプルを通ってアーグラへ向かう線です。1873〜74年に、ラージャスターンで最初の鉄道として開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アルワル〜マトゥラー線": {
+"name": "アルワル〜マトゥラー線",
+"color": "#9f3121",
+"text": "アルワルとマトゥラーを結ぶ線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャイプル〜サワーイー・マードープル線": {
+"name": "ジャイプル〜サワーイー・マードープル線",
+"color": "#1e298f",
+"text": "ジャイプルから、トラのすむランタンボール国立公園のあるサワーイー・マードープルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ダウサー〜ガンガープル線": {
+"name": "ダウサー〜ガンガープル線",
+"color": "#21849f",
+"text": "ダウサーから、ガンガープル・シティへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プレーラー〜メールター・ロード〜ジョードプル線": {
+"name": "プレーラー〜メールター・ロード〜ジョードプル線",
+"color": "#9e882d",
+"text": "プレーラーから、塩の湖サーンバル、白い大理石の産地マクラーナー、メールター・ロードを通って、青い街ジョードプルへ向かう線です。タージ・マハルの大理石はマクラーナーから運ばれました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"メールター・ロード〜ナーガウル〜ビーカーネール線": {
+"name": "メールター・ロード〜ナーガウル〜ビーカーネール線",
+"color": "#48287a",
+"text": "メールター・ロードから、ナーガウル、ネズミの寺のあるデーシュノークを通ってビーカーネールへ向かう線です。1891年に、ジョードプル・ビーカーネール鉄道として開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"メールター・ロード〜メールター・シティ線": {
+"name": "メールター・ロード〜メールター・シティ線",
+"color": "#916c30",
+"text": "メールター・ロードから、女性詩人ミーラー・バーイーの生まれた町メールター・シティへ向かう短い支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デーガーナー〜ラタンガル線": {
+"name": "デーガーナー〜ラタンガル線",
+"color": "#2f417d",
+"text": "デーガーナーから、スジャーンガルを通ってラタンガル、サルダールシャハルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジョードプル〜ポーカラン〜ジャイサルメール線": {
+"name": "ジョードプル〜ポーカラン〜ジャイサルメール線",
+"color": "#861c1c",
+"text": "ジョードプルから、塩の町パローディー、ポーカランを通って、タール砂漠の金色の城の街ジャイサルメールへ向かう線です。1968年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"パローディー〜ビーカーネール線": {
+"name": "パローディー〜ビーカーネール線",
+"color": "#2d8981",
+"text": "パローディーから、湖のほとりの聖地コーラーヤトを通ってビーカーネールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジョードプル〜ルーニー〜マールワール線": {
+"name": "ジョードプル〜ルーニー〜マールワール線",
+"color": "#249274",
+"text": "ジョードプルから、ルーニー、布を染める町パーリーを通ってマールワールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ルーニー〜サムダリー〜バールメール〜ムナーバーオ線（パキスタン国境）": {
+"name": "ルーニー〜サムダリー〜バールメール〜ムナーバーオ線（パキスタン国境）",
+"color": "#79ad1e",
+"text": "ルーニーから、バーロートラー、バールメールを通って、パキスタンとの国境のムナーバーオへ向かう砂漠の線です。昔はパキスタンのハイダラーバードまで続く線でした。「タール・エクスプレス」が2006年に復活しましたが、2019年に止まりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サムダリー〜ビールディー線": {
+"name": "サムダリー〜ビールディー線",
+"color": "#869b26",
+"text": "サムダリーから、花こう岩のジャーロールを通ってビールディーへ向かう線です。グジャラートの港への貨物列車がたくさん走ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マールワール〜マーヴリー線（メーターゲージの観光列車）": {
+"name": "マールワール〜マーヴリー線（メーターゲージの観光列車）",
+"color": "#4a8f1e",
+"text": "マールワールから、アラーヴァリー山地のゴーラム・ガートを登る、ラージャスターンに残る線路の幅1mの線です。森の中を走る観光列車が、2023年に走り始めました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "マーヴリー〜デーオガルの区間は、広い幅に直す工事が進んでいます。"
+},
+"アジメール〜チットールガル〜ラトラーム線": {
+"name": "アジメール〜チットールガル〜ラトラーム線",
+"color": "#96742b",
+"text": "アジメールから、織物のビールワーラー、巨大な城のあるチットールガル、ニーマチを通ってラトラームへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チットールガル〜ウダイプル線": {
+"name": "チットールガル〜ウダイプル線",
+"color": "#622b82",
+"text": "チットールガルから、湖の都ウダイプルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ウダイプル〜ヒンマトナガル〜アフマダーバード線": {
+"name": "ウダイプル〜ヒンマトナガル〜アフマダーバード線",
+"color": "#242276",
+"text": "ウダイプルから、ドゥーンガルプル、ヒンマトナガルを通ってアフマダーバードへ向かう線です。線路の幅1mだった線を広い幅に直し、2022年10月に全線が再開しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コーター〜チットールガル線": {
+"name": "コーター〜チットールガル線",
+"color": "#96602b",
+"text": "コーターから、壁画の城の町ブーンディーを通ってチットールガルへ向かう線です。1989年ごろに開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コーター〜グナー〜ビーナー線": {
+"name": "コーター〜グナー〜ビーナー線",
+"color": "#2888a3",
+"text": "コーターから、グナーを通ってビーナーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラームガンジ・マンディー〜ジャーラーワール〜ボーパール線（建設中）": {
+"name": "ラームガンジ・マンディー〜ジャーラーワール〜ボーパール線（建設中）",
+"color": "#7a6a28",
+"text": "ラームガンジ・マンディーから、ジャーラーワールを通ってボーパールへ向かう新しい線です。両方の側から開業しています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "残りの区間は工事が続いています。"
+},
+"アジメール〜プシュカル線": {
+"name": "アジメール〜プシュカル線",
+"color": "#23a831",
+"text": "アジメールから、ラクダ市と湖の聖地プシュカルへ向かう短い支線です。2012年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラトラーム〜インドール〜マウ線": {
+"name": "ラトラーム〜インドール〜マウ線",
+"color": "#2b9671",
+"text": "ラトラームから、マディヤ・プラデーシュ州でいちばん大きな街インドールを通ってマウへ向かう線です。1870年代に、インドール藩王の貸したお金で造られたホールカル鉄道がもとです。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナーグダー〜ウッジャイン〜ボーパール線": {
+"name": "ナーグダー〜ウッジャイン〜ボーパール線",
+"color": "#358c7f",
+"text": "ナーグダーから、大祭クンブ・メーラーの開かれる聖地ウッジャインを通ってボーパールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ウッジャイン〜デーワース〜インドール線": {
+"name": "ウッジャイン〜デーワース〜インドール線",
+"color": "#477e24",
+"text": "ウッジャインから、お札の印刷所のあるデーワースを通ってインドールへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マクシー〜グナー線": {
+"name": "マクシー〜グナー線",
+"color": "#914230",
+"text": "マクシーから、シャージャープルを通ってグナーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"インドール〜ダーホード線（建設中）": {
+"name": "インドール〜ダーホード線（建設中）",
+"color": "#385893",
+"text": "インドールから、ダールを通ってダーホードへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "工事が続いています。"
+},
+"ヴァドーダラー〜アフマダーバード線": {
+"name": "ヴァドーダラー〜アフマダーバード線",
+"color": "#42822b",
+"text": "ヴァドーダラーから、協同組合の牛乳「アムール」の町アーナンドを通って、グジャラート州でいちばん大きな街アフマダーバードへ向かう線です。1863年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アーナンド〜ゴードラー線": {
+"name": "アーナンド〜ゴードラー線",
+"color": "#762c75",
+"text": "アーナンドから、ゴードラーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アーナンド〜カンバート線・ヴァドタール線": {
+"name": "アーナンド〜カンバート線・ヴァドタール線",
+"color": "#1e8f7d",
+"text": "アーナンドから、昔の港町カンバート（キャンベイ）へ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナディヤード〜モーダーサー線": {
+"name": "ナディヤード〜モーダーサー線",
+"color": "#a49a1d",
+"text": "ナディヤードから、モーダーサーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴァドーダラー〜チョーター・ウダイプル〜ダール線": {
+"name": "ヴァドーダラー〜チョーター・ウダイプル〜ダール線",
+"color": "#342492",
+"text": "ヴァドーダラーから、ダボーイを通って、チョーター・ウダイプル、アリーラージプルの方へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "ダールまで延ばす工事が続いています。"
+},
+"ミヤーガーム〜ダボーイ〜チャーンドード〜エークター・ナガル線": {
+"name": "ミヤーガーム〜ダボーイ〜チャーンドード〜エークター・ナガル線",
+"color": "#8c6035",
+"text": "ミヤーガームから、ダボーイを通って、高さ182mの世界でいちばん高い像「統一の像」のあるエークター・ナガル（ケーヴァディヤー）へ向かう線です。ダボーイ〜ミヤーガームは、1862年に牛が引いて走り始めた、インドで最初の線路の幅のせまい鉄道です。2021年1月に、像の前の駅まで広い幅の線が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バルーチ〜ダヘージ線": {
+"name": "バルーチ〜ダヘージ線",
+"color": "#602672",
+"text": "バルーチから、化学工場の港ダヘージへ向かう貨物の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アンクレーシュワル〜ラージピープラー線": {
+"name": "アンクレーシュワル〜ラージピープラー線",
+"color": "#2b5096",
+"text": "アンクレーシュワルから、ラージピープラーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"スーラト〜ジャルガーオン〜ブサーワル線（タープティー谷線）": {
+"name": "スーラト〜ジャルガーオン〜ブサーワル線（タープティー谷線）",
+"color": "#707d2f",
+"text": "スーラトのウドナーから、タープティー川の谷を東へ、ナンドゥルバールを通ってジャルガーオンへ向かう線です。1900年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チャーリスガーオン〜ドゥレー線": {
+"name": "チャーリスガーオン〜ドゥレー線",
+"color": "#4d8220",
+"text": "チャーリスガーオンから、織物の町ドゥレーへ向かう支線です。1900年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ビリモーラー〜ワガイー線・コーサンバー〜ウマルパーダー線（ナローゲージ）": {
+"name": "ビリモーラー〜ワガイー線・コーサンバー〜ウマルパーダー線（ナローゲージ）",
+"color": "#89882d",
+"text": "グジャラート州の南の森へ向かう、線路の幅76cmの小さな線です。藩王国の時代に、チーク材を運ぶために造られました。ビリモーラー〜ワガイー線は1914年ごろに開業し、いまは文化財の列車が走ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アフマダーバード〜ヴィーラムガーム〜ラージコート〜オーカー線": {
+"name": "アフマダーバード〜ヴィーラムガーム〜ラージコート〜オーカー線",
+"color": "#217c9f",
+"text": "アフマダーバードから、カーティヤーワール半島を横切って、ラージコート、ジャームナガル、クリシュナ神の聖地ドワールカーを通って、西の端の港オーカーへ向かう線です。いくつもの藩王国の線路の幅1mの線が、のちに広い幅になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"スレーンドラナガル〜バーヴナガル線": {
+"name": "スレーンドラナガル〜バーヴナガル線",
+"color": "#7a2879",
+"text": "スレーンドラナガルから、ボータード、ドーラーを通って、港町バーヴナガルへ向かう線です。1880年に、バーヴナガル藩王国の鉄道として開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シホール〜パーリーターナー線": {
+"name": "シホール〜パーリーターナー線",
+"color": "#934e38",
+"text": "シホールから、山の上に900近いジャイナ教の寺がならぶ聖地パーリーターナーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ドーラー〜ダーサー〜ラージュラー〜ピーパーヴァーヴ・マフワー線": {
+"name": "ドーラー〜ダーサー〜ラージュラー〜ピーパーヴァーヴ・マフワー線",
+"color": "#265d9b",
+"text": "ドーラーから、ラージュラーを通って、大きなコンテナ港のピーパーヴァーヴと、マフワーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アフマダーバード〜ボータード線": {
+"name": "アフマダーバード〜ボータード線",
+"color": "#998532",
+"text": "アフマダーバードのガーンディーグラームから、綿の町を通ってボータードへ向かう線です。広い幅に直して、2022年に再開しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ダーサー〜ジェータルサル線": {
+"name": "ダーサー〜ジェータルサル線",
+"color": "#188a5c",
+"text": "ダーサーから、ジェータルサルへ向かう線です。広い幅に直して、2023年ごろに再開しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラージコート〜ジューナーガド〜ソームナート線": {
+"name": "ラージコート〜ジューナーガド〜ソームナート線",
+"color": "#8e297a",
+"text": "ラージコートから、ジューナーガドを通って、アラビア海の波の打ちよせるソームナート寺院の町へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジェータルサル〜ワーンスジャーリヤー〜ポールバンダル線": {
+"name": "ジェータルサル〜ワーンスジャーリヤー〜ポールバンダル線",
+"color": "#85228a",
+"text": "ジェータルサルから、ガンディーの生まれた港町ポールバンダルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カーナールス〜ワーンスジャーリヤー線": {
+"name": "カーナールス〜ワーンスジャーリヤー線",
+"color": "#9f5821",
+"text": "カーナールスから、ワーンスジャーリヤーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴェーラーヴァル〜ジューナーガド・アムレーリー方面のメーターゲージ（ギルの森）": {
+"name": "ヴェーラーヴァル〜ジューナーガド・アムレーリー方面のメーターゲージ（ギルの森）",
+"color": "#899720",
+"text": "世界でただ1つ、アジアライオンが野生でくらすギルの森を走る、線路の幅1mの線です。森を守るために、広い幅にしないまま残されています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ワーンカーネール〜モールビー〜マーリヤー線": {
+"name": "ワーンカーネール〜モールビー〜マーリヤー線",
+"color": "#797d2f",
+"text": "ワーンカーネールから、時計とタイルの町モールビーを通ってマーリヤーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴィーラムガーム〜サーマーキヤーリー〜ガーンディーダーム線": {
+"name": "ヴィーラムガーム〜サーマーキヤーリー〜ガーンディーダーム線",
+"color": "#6c3285",
+"text": "ヴィーラムガームから、塩の広がるカッチ湿原のふちを通ってガーンディーダームへ向かう線です。カーンドラーなどの大きな港への貨物が、たくさん走ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ガーンディーダーム〜ブジ〜ナリヤー線": {
+"name": "ガーンディーダーム〜ブジ〜ナリヤー線",
+"color": "#826b2b",
+"text": "ガーンディーダームから、2001年の大地震から立ち直った、ししゅうの町ブジを通って、西の端に近いナリヤーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アーディープル〜ムンドラー線": {
+"name": "アーディープル〜ムンドラー線",
+"color": "#6e652a",
+"text": "アーディープルから、インドでいちばん大きな民間の港ムンドラーへ向かう貨物の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サーマーキヤーリー〜ラーダンプル〜ビールディー〜パーランプル線": {
+"name": "サーマーキヤーリー〜ラーダンプル〜ビールディー〜パーランプル線",
+"color": "#8f1e33",
+"text": "サーマーキヤーリーから、小カッチ湿原を渡り、ラーダンプル、ビールディーを通ってパーランプルへ向かう線です。港とデリーの方を結ぶ貨物の近道です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マヘーサーナー〜パータン〜ビールディー線": {
+"name": "マヘーサーナー〜パータン〜ビールディー線",
+"color": "#7d732f",
+"text": "マヘーサーナーから、世界遺産の階段井戸のあるパータンを通ってビールディーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マヘーサーナー〜ヴィーラムガーム線": {
+"name": "マヘーサーナー〜ヴィーラムガーム線",
+"color": "#939932",
+"text": "マヘーサーナーと、ヴィーラムガームを結ぶ線です。ホンダやスズキの工場のある地域に近く、できた自動車を運ぶ列車も走ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マヘーサーナー〜ヴァドナガル〜ヴァレーター線": {
+"name": "マヘーサーナー〜ヴァドナガル〜ヴァレーター線",
+"color": "#216d9f",
+"text": "マヘーサーナーから、古い町ヴァドナガルを通ってヴァレーターへ向かう線です。モーディー首相の父がチャイの店を出していたという、ヴァドナガル駅があります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "アンバージーを通ってアーブー・ロードまで延ばす工事が続いています。"
+},
+"カロール〜カトーサン・ロード〜ラヌージ線": {
+"name": "カロール〜カトーサン・ロード〜ラヌージ線",
+"color": "#448e29",
+"text": "カロールから、カトーサン・ロード、ベーチャラージーを通ってラヌージへ向かう線です。スズキの工場の近くを通ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カロール〜ガーンディーナガル〜カーンビヤーサン線": {
+"name": "カロール〜ガーンディーナガル〜カーンビヤーサン線",
+"color": "#216d9f",
+"text": "グジャラート州の新しい州都ガーンディーナガルを通る線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナルケール〜アムラーヴァティー線": {
+"name": "ナルケール〜アムラーヴァティー線",
+"color": "#276586",
+"text": "ナルケールから、オレンジの産地を通ってアムラーヴァティーへ向かう線です。2014年に全線が開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カルジャト〜コーポリー線・ネーラル〜マーテーラーン線": {
+"name": "カルジャト〜コーポリー線・ネーラル〜マーテーラーン線",
+"color": "#1b709c",
+"text": "カルジャトからコーポリーへ行く支線と、ネーラルから、車の入れない山の避暑地マーテーラーンへ登る、線路の幅61cmのトイ・トレインです。マーテーラーンの鉄道は、実業家のピールボーイ家が1907年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ディヴァー〜パンヴェール〜ローハー線": {
+"name": "ディヴァー〜パンヴェール〜ローハー線",
+"color": "#4d2a6e",
+"text": "ディヴァーから、パンヴェールを通って、コンカン鉄道が始まるローハーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴァサイー・ロード〜ディヴァー線": {
+"name": "ヴァサイー・ロード〜ディヴァー線",
+"color": "#673285",
+"text": "ムンバイの北を回り、西の線と中央の線をつなぐ線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"パンヴェール〜カルジャト線": {
+"name": "パンヴェール〜カルジャト線",
+"color": "#309170",
+"text": "パンヴェールから、カルジャトへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プネーの昔の線（シンダワネ・ガート）": {
+"name": "プネーの昔の線（シンダワネ・ガート）",
+"color": "#93651a",
+"text": "プネーから南へ山をこえる、シンダワネ・ガートの区間です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ワルダー〜バッラールシャーの支線・ラージュル線": {
+"name": "ワルダー〜バッラールシャーの支線・ラージュル線",
+"color": "#26909b",
+"text": "ワルダー谷の炭田の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナーグプル〜イトワーリー〜ウムレール〜ナーグビール線": {
+"name": "ナーグプル〜イトワーリー〜ウムレール〜ナーグビール線",
+"color": "#1a4493",
+"text": "ナーグプルのイトワーリーから、ウムレールを通ってナーグビールへ向かう線です。線路の幅76cmの線を、広い幅に直しています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シャクンタラー鉄道（ムルティザープル〜ヤワトマール・アチャルプル）": {
+"name": "シャクンタラー鉄道（ムルティザープル〜ヤワトマール・アチャルプル）",
+"color": "#857432",
+"text": "線路の幅76cmの線で、1913年ごろにイギリスの会社が綿花を運ぶために造りました。独立のあとも長い間、イギリスの会社の持ち物のままという、めずらしい鉄道でした。列車は止まり、広い幅にする計画があります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジャルガーオン〜ジャームネール線（ナローゲージ）": {
+"name": "ジャルガーオン〜ジャームネール線（ナローゲージ）",
+"color": "#286d7a",
+"text": "パーチョーラーから、ジャームネールへ向かう、線路の幅76cmの支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アヤッパの新しい線（アンガマーリー〜エルメーリ・建設中）": {
+"name": "アヤッパの新しい線（アンガマーリー〜エルメーリ・建設中）",
+"color": "#7e1a3f",
+"text": "アンガマーリーから、聖地サバリマラの入口エルメーリへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "長く止まっていましたが、続ける話が進められています。"
+},
+"ラームガンジ・マンディー〜ガトーリー線（ジャーラーワール経由）": {
+"name": "ラームガンジ・マンディー〜ガトーリー線（ジャーラーワール経由）",
+"color": "#449130",
+"text": "ラームガンジ・マンディーから、ジャーラーワールを通ってガトーリーへ向かう、ボーパールへの新しい線の北の側です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "ボーパールまでの残りの区間は工事が続いています。"
+},
+"サトナー〜カイマー〜リーワー線": {
+"name": "サトナー〜カイマー〜リーワー線",
+"color": "#892d72",
+"text": "セメントの町カイマーの近くを通る線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"トゥーンドラー〜アーグラ線": {
+"name": "トゥーンドラー〜アーグラ線",
+"color": "#822020",
+"text": "トゥーンドラーから、ヤムナー川を渡ってアーグラへ向かう線です。1862年にアーグラの川の東岸まで鉄道が来ました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ウッジャイン〜ファテーハーバード線": {
+"name": "ウッジャイン〜ファテーハーバード線",
+"color": "#728a22",
+"text": "ウッジャインとファテーハーバードを結ぶ短い線です。線路の幅1mの線を広い幅に直し、2022年に再開しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ニュー・ボーンガーイーガーオン〜ジョーギーゴーパー〜ドゥブリー線": {
+"name": "ニュー・ボーンガーイーガーオン〜ジョーギーゴーパー〜ドゥブリー線",
+"color": "#2b3482",
+"text": "ブラマプトラ川の北の岸で、川の港のジョーギーゴーパーやドゥブリーの方を通る線です。昔のアッサムへの幹線の区間もふくみます。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ドゥブリー線（ファキーラーグラーム〜ドゥブリー）": {
+"name": "ドゥブリー線（ファキーラーグラーム〜ドゥブリー）",
+"color": "#168271",
+"text": "ファキーラーグラームから、ゴーロークガンジを通って、川の港町ドゥブリーへ向かう線です。1947年の分離独立の前は、いまのバングラデシュのラルモニルハットからアッサムへ入る幹線でした。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アングル〜スキンダー線": {
+"name": "アングル〜スキンダー線",
+"color": "#2d4289",
+"text": "タールチェールの石炭と、スキンダーのクロム鉱石の産地を結んで、パーラーディープ港へつなぐ約100kmの新しい貨物の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バクティヤールプル〜ビハール・シャリーフ方面の支線（ファトゥハー経由）": {
+"name": "バクティヤールプル〜ビハール・シャリーフ方面の支線（ファトゥハー経由）",
+"color": "#22338a",
+"text": "ファトゥハーから、ダニヤーワーンを通ってビハール・シャリーフへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バルカーカーナー〜ラーンチー線（ターティーシルワイ経由）": {
+"name": "バルカーカーナー〜ラーンチー線（ターティーシルワイ経由）",
+"color": "#358c84",
+"text": "バルカーカーナーから、山を登ってラーンチーへ向かう新しい線です。ハザーリーバーグの方からラーンチーへ近く行けるようになりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ボーカーロー〜タルガリヤー〜ボージュディー線": {
+"name": "ボーカーロー〜タルガリヤー〜ボージュディー線",
+"color": "#4a8f1e",
+"text": "製鉄の街ボーカーローから、石炭を洗う工場のあるボージュディーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マールダー〜スィンガーバード線（バングラデシュ国境）": {
+"name": "マールダー〜スィンガーバード線（バングラデシュ国境）",
+"color": "#602c76",
+"text": "マールダーから、バングラデシュとの国境のスィンガーバードへ向かう線です。ロハンプルへ、貨物列車が国境をこえます。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マスラク〜ドゥラウンダー線": {
+"name": "マスラク〜ドゥラウンダー線",
+"color": "#21188a",
+"text": "マスラクとドゥラウンダーを結ぶ線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラクソール〜ナルカティヤーガンジ線": {
+"name": "ラクソール〜ナルカティヤーガンジ線",
+"color": "#938d38",
+"text": "ネパールとの国境にそって走る線です。広い幅に直して再開しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"スパウル〜アラリヤー・ガルガリヤー線": {
+"name": "スパウル〜アラリヤー・ガルガリヤー線",
+"color": "#3c7a1e",
+"text": "ネパールとの国境に近い平野を、アラリヤーを通ってタークルガンジの方へ向かう新しい線です。狭い「ニワトリの首」と呼ばれる地域を通らないで北東インドへ行ける、もう1つの道になります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バンマンキー〜ビハーリーガンジ線": {
+"name": "バンマンキー〜ビハーリーガンジ線",
+"color": "#572f7d",
+"text": "バンマンキーから、ビハーリーガンジへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハージープル〜ゴースワル〜ヴァイシャーリー線": {
+"name": "ハージープル〜ゴースワル〜ヴァイシャーリー線",
+"color": "#1ead8e",
+"text": "ハージープルから、仏教とジャイナ教の聖地ヴァイシャーリーへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴァイシャーリー〜スガウリー線（建設中）": {
+"name": "ヴァイシャーリー〜スガウリー線（建設中）",
+"color": "#398532",
+"text": "ヴァイシャーリーから、世界でも大きな仏塔のあるケーサリヤーを通って、スガウリーの方へ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シーターマリー〜モーティーハーリー方面線（建設中）": {
+"name": "シーターマリー〜モーティーハーリー方面線（建設中）",
+"color": "#24447e",
+"text": "シーターマリーから、シヴハルを通ってモーティーハーリーへ向かう計画の新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハンスディハー〜ゴッダー〜ピールパインティー線": {
+"name": "ハンスディハー〜ゴッダー〜ピールパインティー線",
+"color": "#825f16",
+"text": "ハンスディハーから、ゴッダーを通ってピールパインティーへ向かう新しい線です。ゴッダーまで2021年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デーオガル〜モーハンプル〜ハンスディハー線": {
+"name": "デーオガル〜モーハンプル〜ハンスディハー線",
+"color": "#725a26",
+"text": "デーオガルから、モーハンプルを通ってハンスディハーへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"トーリー〜シヴプル〜カタウティヤー線（石炭）": {
+"name": "トーリー〜シヴプル〜カタウティヤー線（石炭）",
+"color": "#2b298e",
+"text": "大きな炭田から石炭を運び出すための、新しい複線の貨物の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チャーパルムク〜シルガート線": {
+"name": "チャーパルムク〜シルガート線",
+"color": "#2c3476",
+"text": "チャーパルムクから、ナガーオンを通って、ブラマプトラ川の港シルガートへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"センチョーア〜マイラーバーリー線": {
+"name": "センチョーア〜マイラーバーリー線",
+"color": "#727e1a",
+"text": "ナガーオンの近くから、マイラーバーリーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バライグラーム〜ドゥラブチェラー線": {
+"name": "バライグラーム〜ドゥラブチェラー線",
+"color": "#9e2d5e",
+"text": "バラク谷の茶畑の間を走る支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ドゥードナイ〜メーンディパタール線（メーガーラヤ州で最初の鉄道）": {
+"name": "ドゥードナイ〜メーンディパタール線（メーガーラヤ州で最初の鉄道）",
+"color": "#472b82",
+"text": "アッサムのドゥードナイから、メーガーラヤ州のメーンディパタールへ向かう約20kmの線です。2014年11月に開業し、メーガーラヤ州で初めての鉄道になりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"フルカティン〜ジョールハート〜マリヤーニー線": {
+"name": "フルカティン〜ジョールハート〜マリヤーニー線",
+"color": "#72762c",
+"text": "フルカティンから、茶の研究所のあるジョールハートを通ってマリヤーニーへ向かう線です。もとは、1880年代にできた線路の幅61cmのジョールハート地方鉄道でした。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シマルグリー〜モーラーンハート〜ディブルーガル線": {
+"name": "シマルグリー〜モーラーンハート〜ディブルーガル線",
+"color": "#93471a",
+"text": "シマルグリーから、昔のアホム王国の都シヴサーガルの近くを通ってディブルーガルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マークム〜ダーンガリー線（デーホーリヤー・サディヤー方面）": {
+"name": "マークム〜ダーンガリー線（デーホーリヤー・サディヤー方面）",
+"color": "#839e2d",
+"text": "茶畑の中をダーンガリーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マークム〜ディグボイ〜レードー線": {
+"name": "マークム〜ディグボイ〜レードー線",
+"color": "#522d9e",
+"text": "マークムから、1889年に油が出た、アジアで最初の石油の町ディグボイを通って、石炭の町レードーへ向かう線です。1880年代に、イギリスのアッサム鉄道会社が造りました。レードーは、第二次世界大戦のとき、連合軍が中国へ物を送った「レド公路」の始まりの町です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"テーズプル〜バールクポーン線（ランガーパラー・北の支線）": {
+"name": "テーズプル〜バールクポーン線（ランガーパラー・北の支線）",
+"color": "#5a1da4",
+"text": "ランガーパラーから、アルナーチャル・プラデーシュ州の入口のバールクポーンと、テーズプルの近くのデーカルガーオンへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"トゥプル〜インパール線（建設中）": {
+"name": "トゥプル〜インパール線（建設中）",
+"color": "#23a8a4",
+"text": "マニプル州の中心インパールへ向かう、山をぬける建設中の区間です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "開業は2028年ごろをめざしています。"
+},
+"ダルマヴァラム〜プッタパルティ〜ペヌコンダー線": {
+"name": "ダルマヴァラム〜プッタパルティ〜ペヌコンダー線",
+"color": "#182b8a",
+"text": "ダルマヴァラムから、聖者サイ・ババの町プッタパルティの近くを通ってペヌコンダーへ向かう線です。2000年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グンタカル〜カッルール線": {
+"name": "グンタカル〜カッルール線",
+"color": "#569224",
+"text": "グンタカルから、カッルールへ向かって南へぬける線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハイデラーバードの北の新しい線（マノーハラーバード〜ガジュウェール）": {
+"name": "ハイデラーバードの北の新しい線（マノーハラーバード〜ガジュウェール）",
+"color": "#522d9e",
+"text": "ハイデラーバードの北の、ガジュウェールへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アルナーヴァル〜アンベーワーディー線（ダーンデーリ方面）": {
+"name": "アルナーヴァル〜アンベーワーディー線（ダーンデーリ方面）",
+"color": "#2e9c1b",
+"text": "アルナーヴァルから、紙の工場のあるダーンデーリの近くへ向かう支線です。長く止まっていましたが、2019年に列車が復活しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バドラーチャラム〜サットゥパッリ・コッヴール線（建設中）": {
+"name": "バドラーチャラム〜サットゥパッリ・コッヴール線（建設中）",
+"color": "#4e1682",
+"text": "石炭を運ぶために造られた新しい線です。サットゥパッリまで2022年に貨物が走り始めました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "ゴーダーヴァリ川の近くのコッヴールまで延ばす工事と計画があります。"
+},
+"アーンブリヤーサン〜ヴィジャープル・アードラジ・モーティー線": {
+"name": "アーンブリヤーサン〜ヴィジャープル・アードラジ・モーティー線",
+"color": "#2c4b76",
+"text": "アーンブリヤーサンから、ヴィジャープルへ向かう線です。線路の幅1mのまま残った線を、広い幅に直しています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アフマドナガル〜ビード〜パルリー線": {
+"name": "アフマドナガル〜ビード〜パルリー線",
+"color": "#1e7a77",
+"text": "アフマドナガルから、アーシュティーを通ってビードへ向かう新しい線です。長く待たれた線で、2025年9月17日にビードまで列車が走り始めました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "パルリー・ヴァイジナートまでの残りの工事が続いています。"
+},
+"ドールプル〜シルムットラー・タントプル線（ナローゲージ）": {
+"name": "ドールプル〜シルムットラー・タントプル線（ナローゲージ）",
+"color": "#30188a",
+"text": "ドールプルの藩王が、赤い砂岩を運ぶために1908年ごろに造った、線路の幅76cmの線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "広い幅に直して、ガンガープルまで延ばす工事が進められています。"
+},
+"マーヴリー〜バリー・サードリー線": {
+"name": "マーヴリー〜バリー・サードリー線",
+"color": "#7a5128",
+"text": "マーヴリーから、バリー・サードリーへ向かう線です。線路の幅1mの線を広い幅に直しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アムリトサル〜タルン・タールン〜ビアース線": {
+"name": "アムリトサル〜タルン・タールン〜ビアース線",
+"color": "#1e8f5a",
+"text": "シク教の聖地タルン・タールンから、ビアースへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ピーパール・ロード〜ビラーラー線": {
+"name": "ピーパール・ロード〜ビラーラー線",
+"color": "#228a5a",
+"text": "ピーパール・ロードから、ビラーラーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マクラーナー〜パルバトサル線": {
+"name": "マクラーナー〜パルバトサル線",
+"color": "#1ead50",
+"text": "大理石の町マクラーナーから、家畜の市で知られるパルバトサルへ向かう短い支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バターラー〜カーディヤーン線": {
+"name": "バターラー〜カーディヤーン線",
+"color": "#1a9326",
+"text": "バターラーから、アフマディーヤの発祥の町カーディヤーンへ向かう支線です。1928年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"シェーオプル〜シーリープル〜サバルガル線（グワーリヤルのナローゲージ）": {
+"name": "シェーオプル〜シーリープル〜サバルガル線（グワーリヤルのナローゲージ）",
+"color": "#321c86",
+"text": "グワーリヤルの藩王が造った、線路の幅61cmの軽便鉄道の、残った区間です。2020年に列車が終わりました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "広い幅の新しい線に造り直す工事が進んでいます。"
+},
+"ボーパール〜ラージガル〜ビヤーワラー線（建設中）": {
+"name": "ボーパール〜ラージガル〜ビヤーワラー線（建設中）",
+"color": "#6e322a",
+"text": "ボーパールから、ラージガルを通ってラームガンジ・マンディーへ向かう新しい線の南の側です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "コーターの方への近道として工事が続いています。"
+},
+"チョーパン〜アンパラー〜シャクティナガル線": {
+"name": "チョーパン〜アンパラー〜シャクティナガル線",
+"color": "#7a4728",
+"text": "大きな炭田と発電所のならぶシングラウリー地方へ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"コーパーガンジ〜ドーハリーガート線": {
+"name": "コーパーガンジ〜ドーハリーガート線",
+"color": "#723926",
+"text": "マウーの近くから、サラユー川の岸のドーハリーガートへ向かう線です。線路の幅1mの線を広い幅に直して、2023年に再開しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"デーオバンド〜ルールキー線": {
+"name": "デーオバンド〜ルールキー線",
+"color": "#922476",
+"text": "デリーの方からハリドワールへ近く行けるようにする、約27kmの新しい線です。2025年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラージャー・カー・サハスプル〜サンバル線": {
+"name": "ラージャー・カー・サハスプル〜サンバル線",
+"color": "#9c1b63",
+"text": "サンバルへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マネーンドラガル〜チルミリー線": {
+"name": "マネーンドラガル〜チルミリー線",
+"color": "#442672",
+"text": "炭鉱の町チルミリーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ガーズィープル〜ターリーガート線（ガンジス川の橋）": {
+"name": "ガーズィープル〜ターリーガート線（ガンジス川の橋）",
+"color": "#82562b",
+"text": "ガーズィープルから、2024年にできたガンジス川の橋を渡って、対岸のターリーガート、ディルダールナガルへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バルハジ・バーザール線": {
+"name": "バルハジ・バーザール線",
+"color": "#9b6e26",
+"text": "サレームプルから、バルハジ・バーザールへ向かう短い支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ボーンダームンダー〜キリブル・バルスアーン線（鉄鉱石）": {
+"name": "ボーンダームンダー〜キリブル・バルスアーン線（鉄鉱石）",
+"color": "#82163e",
+"text": "ラウルケーラーの近くから、山の上の鉄鉱石の鉱山キリブル、バルスアーンへ向かう線です。鉄鉱石は、日本の援助と取り決めもあって、1960年代から輸出されました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"マールダー〜バールルガート線": {
+"name": "マールダー〜バールルガート線",
+"color": "#82712b",
+"text": "マールダーの近くのエークラーキーから、州の東のバールルガートへ向かう線です。2004年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"アンダール〜バラーチャク〜イクラ線（ラーニーガンジ炭田）": {
+"name": "アンダール〜バラーチャク〜イクラ線（ラーニーガンジ炭田）",
+"color": "#1a747e",
+"text": "1774年に石炭がほられ始めた、インドで最初の炭田ラーニーガンジの中を走る線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ランジガル・ロード〜ジュナーガル線": {
+"name": "ランジガル・ロード〜ジュナーガル線",
+"color": "#9f2148",
+"text": "ランジガル・ロードから、バワーニーパトナを通ってジュナーガルへ向かう新しい線です。2014年に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"タールチェール〜カーマル線（建設中）": {
+"name": "タールチェール〜カーマル線（建設中）",
+"color": "#28a41d",
+"text": "タールチェールから、北のビムラーガルの方へ向かう約150kmの新しい線の、最初の区間です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハウラー〜アームター線（バルガーチヤー経由）": {
+"name": "ハウラー〜アームター線（バルガーチヤー経由）",
+"color": "#848a18",
+"text": "ハウラーの西の村々を通ってアームターへ向かう通勤の線です。昔のマーティン軽便鉄道のあとをつぎ、1980年代から順に開業しました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バーラング〜ラーダーキショールプル線": {
+"name": "バーラング〜ラーダーキショールプル線",
+"color": "#20827f",
+"text": "カタックの街を通らずに、石炭列車を通す近道です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ハトゥワー〜パンチデーオーリー線": {
+"name": "ハトゥワー〜パンチデーオーリー線",
+"color": "#168278",
+"text": "ハトゥワーから、フルワーリヤーを通る新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プラダーンカンター〜パーテルディー・シンドリー線": {
+"name": "プラダーンカンター〜パーテルディー・シンドリー線",
+"color": "#7a241e",
+"text": "ジャリヤー炭田の東を通り、肥料の町シンドリーへ向かう線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ラウルケーラー〜ビラミトラプル線": {
+"name": "ラウルケーラー〜ビラミトラプル線",
+"color": "#265d9b",
+"text": "石灰岩の町ビラミトラプルへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"モートゥマーリ〜ヴィシュヌプラム線": {
+"name": "モートゥマーリ〜ヴィシュヌプラム線",
+"color": "#5e247e",
+"text": "クリシュナ川の北で、混んだヴィジャヤワーダを通らずに、北と南を結ぶ新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"チェンナイ・エグモア〜ターンバラム〜チェンガルパットゥ線": {
+"name": "チェンナイ・エグモア〜ターンバラム〜チェンガルパットゥ線",
+"color": "#892d4a",
+"text": "チェンナイの中心から南へ、空港の近くを通って走る線です。1931年に、線路の幅1mの電車が走り始めた、南インドで最初の電車の区間です。いまも通勤の電車がたくさん走ります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"バッラーリの鉄鉱石の線（トーラナガッル〜ランジトプラ・スワーミハッリ）": {
+"name": "バッラーリの鉄鉱石の線（トーラナガッル〜ランジトプラ・スワーミハッリ）",
+"color": "#269b97",
+"text": "ホサペーテの南の、鉄鉱石の鉱山へ向かう貨物の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ナディクディ〜マーチェルラ線": {
+"name": "ナディクディ〜マーチェルラ線",
+"color": "#7c298e",
+"text": "ナディクディから、大きなナーガールジュナサーガル・ダムに近いマーチェルラへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ベンガルールの東の近道（イェラハンカ〜チャンナサンドラー）": {
+"name": "ベンガルールの東の近道（イェラハンカ〜チャンナサンドラー）",
+"color": "#1a3d7e",
+"text": "ベンガルールの中心を通らずに、北と東を結ぶ線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"トゥマクール〜パーヴァガダ〜ラーヤドゥルガ線（建設中）": {
+"name": "トゥマクール〜パーヴァガダ〜ラーヤドゥルガ線（建設中）",
+"color": "#5d9c1b",
+"text": "トゥマクールから、世界でも大きな太陽光発電所のあるパーヴァガダを通ってラーヤドゥルガへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ギニゲラ〜シンダヌール〜ラーイチュール線（建設中）": {
+"name": "ギニゲラ〜シンダヌール〜ラーイチュール線（建設中）",
+"color": "#2c3876",
+"text": "マハブーブナガル〜ギニゲラの新しい線の、残っている区間です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ダーヴァナゲレ〜チトラドゥルガ〜トゥマクール線（建設中）": {
+"name": "ダーヴァナゲレ〜チトラドゥルガ〜トゥマクール線（建設中）",
+"color": "#9b2660",
+"text": "ダーヴァナゲレから、チトラドゥルガを通ってトゥマクールへ向かう約190kmの新しい線です。ベンガルールからフッバッリへの近道になります。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グジャラートのナローゲージ：サムニー〜ジャンブーサル〜ヴィシュヴァーミトリー線": {
+"name": "グジャラートのナローゲージ：サムニー〜ジャンブーサル〜ヴィシュヴァーミトリー線",
+"color": "#3a8220",
+"text": "バルーチの北の綿の産地を走った、線路の幅76cmの線です。藩王国の時代の1890〜1910年代に造られました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "広い幅に直す計画があります。"
+},
+"グジャラートのナローゲージ：ミヤーガーム〜マールサル・モーティー・コーラル線": {
+"name": "グジャラートのナローゲージ：ミヤーガーム〜マールサル・モーティー・コーラル線",
+"color": "#298e5f",
+"text": "ミヤーガームの近くの村を結んだ、線路の幅76cmの線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グジャラートのナローゲージ：サムラーヤー〜ティンバー・ロード線": {
+"name": "グジャラートのナローゲージ：サムラーヤー〜ティンバー・ロード線",
+"color": "#99326b",
+"text": "ヴァドーダラーの東を走った、線路の幅76cmの線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"グジャラートのナローゲージ：ナディヤード〜バードラン線": {
+"name": "グジャラートのナローゲージ：ナディヤード〜バードラン線",
+"color": "#8e2961",
+"text": "アーナンド地方のタバコの産地を走った、線路の幅76cmの線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"プルガーオン〜アールヴィー線（ナローゲージ）": {
+"name": "プルガーオン〜アールヴィー線（ナローゲージ）",
+"color": "#82203e",
+"text": "ワルダー川の近くの綿の町アールヴィーへ向かった、線路の幅76cmの線です。1917年ごろに、イギリスの会社が造りました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ワルダー〜ヤワトマール線（建設中）": {
+"name": "ワルダー〜ヤワトマール線（建設中）",
+"color": "#356e8c",
+"text": "ワルダーから、ヤワトマール、ナーンデードへ向かう約284kmの新しい線の、最初の区間です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"サーバルマティー〜ヒンマトナガル〜ケードブラフマー線": {
+"name": "サーバルマティー〜ヒンマトナガル〜ケードブラフマー線",
+"color": "#69962b",
+"text": "ヒンマトナガルから、ブラフマー神の古い寺のあるケードブラフマーへ向かう線です。線路の幅1mの線を広い幅に直しています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ヴァーサド〜カターナー線": {
+"name": "ヴァーサド〜カターナー線",
+"color": "#569720",
+"text": "ヴァーサドから、カターナーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"カーンハン〜ラームテーク線": {
+"name": "カーンハン〜ラームテーク線",
+"color": "#4e8216",
+"text": "ナーグプルの北から、ラーマ王子の寺のある丘の町ラームテークへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ジュンド〜カーラーゴーダー線": {
+"name": "ジュンド〜カーラーゴーダー線",
+"color": "#8f1e64",
+"text": "カッチ湿原の塩の町カーラーゴーダーへ向かう支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"ダヒンサラー〜ナヴラキー線": {
+"name": "ダヒンサラー〜ナヴラキー線",
+"color": "#16823c",
+"text": "石炭などを運ぶナヴラキー港への支線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Abhayapuri - Mainguri Railway Line": {
+"name": "ニュー・ボーンガーイーガーオン〜ジョーギーゴーパー〜ドゥブリー線",
+"color": "#2b3482",
+"text": "ブラマプトラ川の北の岸で、川の港のジョーギーゴーパーやドゥブリーの方を通る線です。昔のアッサムへの幹線の区間もふくみます。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Abhaypuri - Mainguri": {
+"name": "ニュー・ボーンガーイーガーオン〜ジョーギーゴーパー〜ドゥブリー線",
+"color": "#2b3482",
+"text": "ブラマプトラ川の北の岸で、川の港のジョーギーゴーパーやドゥブリーの方を通る線です。昔のアッサムへの幹線の区間もふくみます。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Agartala - Karimganj": {
+"name": "カリームガンジの川の渡し場への線（廃線）",
+"color": "#7a7a7a",
+"text": "船の着く川岸へ向かった短い線の跡です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Dimapur - Kohima New Line": {
+"name": "ディーマープル〜コヒマ線（ナガランド州・建設中）",
+"color": "#8f781e",
+"text": "ナガランド州の中心コヒマへ向かう、山の中の新しい線です。最初の区間のシュークヴィーまで、2022年に旅客列車が走り始めました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"future": "残りの区間は工事が続いています。"
+},
+"Furkating - Jorhat - Mariani railway line": {
+"name": "フルカティン〜ジョールハート〜マリヤーニー線",
+"color": "#72762c",
+"text": "フルカティンから、茶の研究所のあるジョールハートを通ってマリヤーニーへ向かう線です。もとは、1880年代にできた線路の幅61cmのジョールハート地方鉄道でした。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Ghat line": {
+"name": "カリームガンジの川の渡し場への線（廃線）",
+"color": "#7a7a7a",
+"text": "船の着く川岸へ向かった短い線の跡です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Line-1: Dharapur-Narangi (22.6 km)": {
+"name": "グワーハーティーの電車（計画）",
+"color": "#7a7a9a",
+"text": "グワーハーティーに、4本のメトロを造る計画です。まだ工事は始まっていません。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Line-2: MG Road to Khanapara (10 km)": {
+"name": "グワーハーティーの電車（計画）",
+"color": "#7a7a9a",
+"text": "グワーハーティーに、4本のメトロを造る計画です。まだ工事は始まっていません。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Line-2: MG Road to Khanapara (10 km)": {
+"name": "グワーハーティーの電車（計画）",
+"color": "#7a7a9a",
+"text": "グワーハーティーに、4本のメトロを造る計画です。まだ工事は始まっていません。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Line-3: Jalukbari to Khanapara (19.4 km)": {
+"name": "グワーハーティーの電車（計画）",
+"color": "#7a7a9a",
+"text": "グワーハーティーに、4本のメトロを造る計画です。まだ工事は始まっていません。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Line-4: ISBT to Paltan Bazar (9.4 km)": {
+"name": "グワーハーティーの電車（計画）",
+"color": "#7a7a9a",
+"text": "グワーハーティーに、4本のメトロを造る計画です。まだ工事は始まっていません。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Lumding - Silchar MG Line": {
+"name": "ルムディン〜シルチャル線の昔の山の線路（廃線）",
+"color": "#8a5a2a",
+"text": "1903年ごろに開業した、線路の幅1mの山の鉄道です。バラーイル山地を、37のトンネルとたくさんの橋、急なカーブでこえました。世界遺産の候補になるほどの景色でしたが、広い幅の新しい線ができて、2014年に最後の列車が走りました。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Old MG Alignment": {
+"name": "線路の幅を直したときの古い線路の跡",
+"color": "#8a8078",
+"text": "インドでは、線路の幅1mや76cmの線を、広い幅（1,676mm）にそろえる工事が長く続けられてきました。そのとき、まっすぐな新しい線路に移って使われなくなった、昔の線路の跡です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Pasighat - Murkongkselek": {
+"name": "ムルコンセレク〜パーシーガート線（建設中）",
+"color": "#5a7a5a",
+"text": "アッサム州から、アルナーチャル・プラデーシュ州のいちばん古い町パーシーガートへ向かう新しい線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Rupai - Parusaram Kund Railway Link (Proposed)": {
+"name": "ルーパーイー〜パルシュラーム・クンド線（計画）",
+"color": "#5a8a5a",
+"text": "アルナーチャル・プラデーシュ州の東の端の、ヒンドゥー教の聖地パルシュラーム・クンドの方へ向かう計画の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Rupai - Parusaram Kund Railway Link (proposed)": {
+"name": "ルーパーイー〜パルシュラーム・クンド線（計画）",
+"color": "#5a8a5a",
+"text": "アルナーチャル・プラデーシュ州の東の端の、ヒンドゥー教の聖地パルシュラーム・クンドの方へ向かう計画の線です。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Tetelia - Shillong new line": {
+"name": "テーテーリヤー〜バーニーハート線（建設中・シロン方面）",
+"color": "#7a5a7a",
+"text": "メーガーラヤ州の中心シロンへの線の、最初の区間です。地元の反対があり、州に入る先の工事は止まっています。",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+]
+},
+"Agartala - Sabroom Railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Agthori - Kamakhya - Guwahati railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Akhaura–Agartala line": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Alipur Duar - Bongaigon railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Azara - Kamakhya railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Bhairabi - Sairang Railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Bogibeel Bridge": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Bogibeel Bridge North Block Hut - Tangani": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Bongaigon-Goalpara-Azara railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Bongaigon-Rangia-Agthori railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Chaparmukh - Silghat railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Chaulkhowa - Sripuriagaon": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Dhansiri - Kohima railway line": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Guwahati - Lumding railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Harmuti - Naharlagun railway line": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Jiribam - Tupul Railway Link (u/c)": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Lumding - Dibrugarh railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Lumding - Silchar BG Line": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Lumding - Silchar Conversion": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Rangapara North Junction - Rangiya Junction": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Rangiya - Bogibeel Bridge North Block Hut railway line": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Silchar - Imphal railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Simaluguri Junction - Dibrugarh": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Simaluguri Junction - Sripuriagaon": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Sripuriagaon - Makum Junction": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"BBNB/Bogibeel Bridge North Block Hut - MZS/Murkongselek railway": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Baraigram Junction - Dullabcherra Branch": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Dudhnai - Mendipathar": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Gauripur - Bilasipara - Abhayapuri railway line": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Makum Junction - Dangari": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Makum Junction - Tirap Siding": {
+"name": "短い線・近道の線（インド北東部）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+}
+},
+"stations": {
+"Bidyadabri": {
+"name": "ビドヤダブリ"
+},
+"Agomoni": {
+"name": "アゴモニ"
+},
+"Nilambazar": {
+"name": "ニラーンバージャール"
+},
+"Kayasthagram": {
+"name": "カヤスタグラム"
+},
+"Baraigram Junction": {
+"name": "バラーイーグラーム・ジャンクション"
+},
+"Kanaibazar": {
+"name": "カーナーイーバージャール"
+},
+"Patharkandi": {
+"name": "パータールカーンディ"
+},
+"Kalkalighat": {
+"name": "カラクリーガート"
+},
+"Chandkhira Bagn": {
+"name": "チャーンダキーラ・バーガーン"
+},
+"Tilbhum": {
+"name": "ティルブム"
+},
+"Kathaltali Halt": {
+"name": "カタルタリ"
+},
+"Churaibari": {
+"name": "チュラーイーバーリー"
+},
+"Dharmanagar": {
+"name": "ダルムナガル"
+},
+"Panisagar": {
+"name": "パニサガル"
+},
+"Pencharthal": {
+"name": "ペンチャルタル"
+},
+"Kumarghat": {
+"name": "クマルガト"
+},
+"Nalkata": {
+"name": "ナルカタ"
+},
+"Manu": {
+"name": "マヌ"
+},
+"SK Para": {
+"name": "SK・パラ"
+},
+"Jawaharnagar": {
+"name": "ジャワハルナガル"
+},
+"Ambassa": {
+"name": "アンバッサ"
+},
+"Ambassa Railway Station": {
+"name": "アンバッサ"
+},
+"Mungiakami": {
+"name": "ムンギアカミ"
+},
+"Teliamura": {
+"name": "テリアムラ"
+},
+"Jirania": {
+"name": "ジラニア"
+},
+"Jogendranagar": {
+"name": "ジョゲンドラナガル"
+},
+"Agartala": {
+"name": "アガルタラ"
+},
+"Sekerkote": {
+"name": "セケルコテ"
+},
+"Bishalgarh": {
+"name": "ビシャルガル"
+},
+"Bishramganj": {
+"name": "ビシュラムガンジ"
+},
+"Bagma": {
+"name": "バグマ"
+},
+"Udaipur": {
+"name": "ウダイプル"
+},
+"Garjee": {
+"name": "ガルジー"
+},
+"Shantirbazar Railway Station": {
+"name": "シャンティルバザル"
+},
+"Belonia": {
+"name": "ベロニア"
+},
+"Jolaibari": {
+"name": "ジョライバリ"
+},
+"Thailik Twisa": {
+"name": "タイリク・トゥウィサ"
+},
+"Manu Bazar": {
+"name": "マヌ・バザル"
+},
+"Sabroom": {
+"name": "サブルーム"
+},
+"Agthori": {
+"name": "アグトリ"
+},
+"Kamakhya Junction": {
+"name": "カーマークヤ・ジャンクション"
+},
+"Guwahati": {
+"name": "グワーハーティー"
+},
+"Nischintapur": {
+"name": "ニシュチントプル"
+},
+"Srirampur Assam": {
+"name": "スリランプル・アッサム"
+},
+"Gossaigaon Hat": {
+"name": "ゴーサーイーガーオン・ハート"
+},
+"Guabari": {
+"name": "グアバリ"
+},
+"Chautara": {
+"name": "チャウタラ"
+},
+"Fakiragram Junction": {
+"name": "ファキラーグラーム・ジャンクション"
+},
+"Sesapani": {
+"name": "セサパニ"
+},
+"Kokrajhar": {
+"name": "コークラージャール"
+},
+"Salakati": {
+"name": "サーラーカーティー"
+},
+"Basugaon": {
+"name": "バスガオン"
+},
+"Dangtal": {
+"name": "ダーンガタル"
+},
+"New Bongaigaon Junction": {
+"name": "ニュー・バンガーイーガーオン・ジャンクション"
+},
+"Sairang": {
+"name": "サイラン"
+},
+"Mualkhang": {
+"name": "ムアルカン"
+},
+"Kawnpui": {
+"name": "カウンプイ"
+},
+"Hortoki": {
+"name": "ハラトキー"
+},
+"Tangni": {
+"name": "タンガーニー"
+},
+"New Sisibargaon": {
+"name": "ニュー・シシバルガオン"
+},
+"Goalpara Town": {
+"name": "ゴールパーラー・タウン"
+},
+"Mirza": {
+"name": "ミルジャ"
+},
+"Azara": {
+"name": "アージラ"
+},
+"Chaygaon": {
+"name": "チャイガーオン"
+},
+"Bamunigaon": {
+"name": "バームニー・ガーンヴ"
+},
+"Boko": {
+"name": "ボーコー"
+},
+"Singra": {
+"name": "シンガラ"
+},
+"Dhupdhara": {
+"name": "ドゥーパドラ"
+},
+"Rangjuli": {
+"name": "ランジュリ"
+},
+"Amronga": {
+"name": "アムロンガ"
+},
+"Dudhnai": {
+"name": "ドゥードナイ"
+},
+"Krishnai": {
+"name": "クリシュナイ"
+},
+"Pancharatna": {
+"name": "パンチャラトナ"
+},
+"Jogighopa": {
+"name": "ジョギゴパ"
+},
+"Abhayapuri": {
+"name": "アブヤープリー"
+},
+"Majgaon Assam": {
+"name": "マジガオン・アッサム"
+},
+"Guagachha Halt": {
+"name": "グアガチャ"
+},
+"Nizsariha Halt": {
+"name": "ニズサリハ"
+},
+"Tihu": {
+"name": "ティフ"
+},
+"Kaithalkuchi": {
+"name": "カイタルクチ"
+},
+"Changsari": {
+"name": "チャンサリ"
+},
+"Baihata": {
+"name": "バイハタ"
+},
+"Kendukona": {
+"name": "ケンドゥコナ"
+},
+"Rangiya Junction": {
+"name": "ランギヤ・ジャンクション"
+},
+"Ghograpar": {
+"name": "ゴグラパル"
+},
+"Nalbari": {
+"name": "ナルバリ"
+},
+"Pathsala": {
+"name": "パトサラ"
+},
+"Sorupeta": {
+"name": "ソルペタ"
+},
+"Barpeta Road": {
+"name": "バルペータ・ロード"
+},
+"Sorbhog": {
+"name": "ソルボグ"
+},
+"Patiladaha": {
+"name": "パティラダハ"
+},
+"Bijni": {
+"name": "ビジニー"
+},
+"Chaprakata": {
+"name": "チャープラーカータ"
+},
+"Bongaigaon": {
+"name": "バンガーイーガーオン"
+},
+"Raha": {
+"name": "ラハ"
+},
+"Phulaguri": {
+"name": "フラグリ"
+},
+"Bebejia": {
+"name": "ベベジア"
+},
+"Senchoa Junction": {
+"name": "センチョア・ジャンクション"
+},
+"Nagaon": {
+"name": "ナガオン"
+},
+"Samaguri": {
+"name": "サマグリ"
+},
+"Amoni": {
+"name": "アモニ"
+},
+"Jakhalabandha": {
+"name": "ジャカラバンダ"
+},
+"Silghat Town": {
+"name": "シルガト・タウン"
+},
+"New Tinsukia Junction": {
+"name": "ニュー・ティンスキヤ・ジャンクション"
+},
+"Panitola": {
+"name": "パーニートーラ"
+},
+"Chabua": {
+"name": "チャブア"
+},
+"Dikom": {
+"name": "ディコム"
+},
+"Lahoal": {
+"name": "ラーホーワール"
+},
+"Mohanbari": {
+"name": "モハンバリ"
+},
+"Sukhovi": {
+"name": "ショークヴィ"
+},
+"Dhansiripar": {
+"name": "ダンシリーパール"
+},
+"Dhansiri": {
+"name": "ダンシリー"
+},
+"New Guwahati": {
+"name": "ニュー・グワーハーティー"
+},
+"Narangi": {
+"name": "ナーランギー"
+},
+"Panikhaiti": {
+"name": "パーニーカーイーティ"
+},
+"Thakurkuchi": {
+"name": "タクルクチ"
+},
+"Barahu": {
+"name": "バラフ"
+},
+"Kampur railway station": {
+"name": "カームプル・ライルワイ"
+},
+"Jugijan railway station": {
+"name": "ジュギジャーン・ライルワイ"
+},
+"Hojai": {
+"name": "ホージャーイー"
+},
+"Lumding Junction": {
+"name": "ラームディング・ジャンクション"
+},
+"Patharkhola": {
+"name": "パタルコラ"
+},
+"Lamsakhang": {
+"name": "ラムサカン"
+},
+"Habaipur": {
+"name": "ハバイプル"
+},
+"Lanka": {
+"name": "ランカ"
+},
+"Dhalpukhuri": {
+"name": "ダルプクリ"
+},
+"Jamunamukh": {
+"name": "ジャムナムク"
+},
+"Laopani": {
+"name": "ラオパニ"
+},
+"Chaparmukh Junction": {
+"name": "チャパルムク・ジャンクション"
+},
+"Thekeraguri": {
+"name": "テケラグリ"
+},
+"Dharamtul": {
+"name": "ダラムトゥル"
+},
+"Sonuabari": {
+"name": "ソヌアバリ"
+},
+"Aujari": {
+"name": "アウジャリ"
+},
+"Jagi Road": {
+"name": "ジャギ・ロード"
+},
+"Kamrup Khetri": {
+"name": "カムルプ・ケトリ"
+},
+"Tetelia": {
+"name": "テテリア"
+},
+"Digaru": {
+"name": "ディガール"
+},
+"Panbari": {
+"name": "パーンバーリー"
+},
+"Gumto": {
+"name": "グムト"
+},
+"Khongsang": {
+"name": "コーンガサーング"
+},
+"Thingu": {
+"name": "ティング"
+},
+"Haipo Jadonang": {
+"name": "ハイポ・ジャドナン"
+},
+"Rani Gaidinliu station": {
+"name": "ラーニー・ガーイディンルユー"
+},
+"Vangaichungpao": {
+"name": "ヴァンガイチュンパオ"
+},
+"Dibrugarh": {
+"name": "ディブルーガル"
+},
+"Dhamalgaon Junction": {
+"name": "ダマル・ガーンヴ・ジャンクション"
+},
+"Lepetkata": {
+"name": "レーペータクタ"
+},
+"Khowang": {
+"name": "コーワーング"
+},
+"Moranhat": {
+"name": "モランハト"
+},
+"Moran": {
+"name": "モラン"
+},
+"Sepon": {
+"name": "セポン"
+},
+"MohKhuti": {
+"name": "マフクーティー"
+},
+"Kharahat": {
+"name": "カラハト"
+},
+"Desang": {
+"name": "ディーサーン"
+},
+"Sibsagar Town": {
+"name": "シヴサーガル・タウン"
+},
+"Simaluguri Junction": {
+"name": "シマルグリー・ジャンクション"
+},
+"Nazira": {
+"name": "ナージラ"
+},
+"Mezenga": {
+"name": "メゼンガ"
+},
+"Namti": {
+"name": "ナムティ"
+},
+"Amguri Junction": {
+"name": "アームグリー・ジャンクション"
+},
+"Seleng Hat": {
+"name": "セーレーンガハート"
+},
+"Lahing": {
+"name": "ラーヒング"
+},
+"Nakachari": {
+"name": "ナクチャーリー"
+},
+"Meleng": {
+"name": "メーレーング"
+},
+"Mariani Junction": {
+"name": "マリヤーニー・ジャンクション"
+},
+"Titabar": {
+"name": "ティターバル"
+},
+"Chakiting": {
+"name": "チャキティング"
+},
+"Kamarbandha Ali": {
+"name": "カマールバンダ・アーリ"
+},
+"Furkating Junction": {
+"name": "ファルカーティング・ジャンクション"
+},
+"Oating": {
+"name": "オーティング"
+},
+"Jamuguri": {
+"name": "ジャームグリー"
+},
+"Bhilgaon": {
+"name": "ビルガーオン"
+},
+"Barpathar": {
+"name": "バラプタール"
+},
+"Sarupathar": {
+"name": "サルパタル"
+},
+"Naojan": {
+"name": "ナオジャン"
+},
+"Bokajan": {
+"name": "ボカジャン"
+},
+"Khotkhoti": {
+"name": "コトコティ"
+},
+"Dimapur": {
+"name": "ディマプル"
+},
+"Rangapahar": {
+"name": "ランガパハル"
+},
+"Daldali": {
+"name": "ダルダリ"
+},
+"Diphu": {
+"name": "ディフ"
+},
+"Nailalung railway station": {
+"name": "ナイラルン・ライルワイ"
+},
+"Langcholiet railway station": {
+"name": "ランチョリエト・ライルワイ"
+},
+"Bar Langfer S railway station": {
+"name": "バル・ランフェル・S・ライルワイ"
+},
+"Damchara": {
+"name": "ダーマチラ"
+},
+"Bandarkhal": {
+"name": "バンダルカール"
+},
+"Ditokcherra": {
+"name": "ディトカチラ"
+},
+"New Harangajao": {
+"name": "ニュー・ハーラーンガージャーオー"
+},
+"Jatinga Lampur": {
+"name": "ジャーティンガ・ラームプル"
+},
+"New Haflong": {
+"name": "ニュー・ハーフラング"
+},
+"Migrendisa": {
+"name": "ミグレーンディサ"
+},
+"Mahur": {
+"name": "マーフル"
+},
+"Phiding": {
+"name": "ファーイディング"
+},
+"Daotuhaja": {
+"name": "ダーオートゥハージャ"
+},
+"Wadrengdisa": {
+"name": "ワドレンディサ"
+},
+"Maibang": {
+"name": "マーイーバーング"
+},
+"Kalachand": {
+"name": "カラチャンド"
+},
+"Mupa": {
+"name": "ンパ"
+},
+"Dihakho": {
+"name": "ディハーク"
+},
+"Langting": {
+"name": "ラーンガティング"
+},
+"Dijaobra": {
+"name": "ディジャオブラ"
+},
+"Dibolong": {
+"name": "ディバーラング"
+},
+"Hathikali": {
+"name": "ハーティーカーリー"
+},
+"Manderdisa": {
+"name": "マーンダルディサ"
+},
+"Chandranathpur": {
+"name": "チャンドラナートプル"
+},
+"Bihara": {
+"name": "ビハーラ"
+},
+"Hilara": {
+"name": "ヒラーラ"
+},
+"Khandikar": {
+"name": "カンディカル"
+},
+"Goreswar": {
+"name": "ゴレスワル"
+},
+"Khoirabari": {
+"name": "コイラバリ"
+},
+"Tangla": {
+"name": "タンラ"
+},
+"Harisinga": {
+"name": "ハリシンガ"
+},
+"Udalguri": {
+"name": "ウダルグリ"
+},
+"Rowta Bagan": {
+"name": "ロウタ・バガン"
+},
+"Mazbat": {
+"name": "マズバト"
+},
+"Hugrajuli Halt": {
+"name": "フグラジュリ"
+},
+"Dhekiajuli Road": {
+"name": "デキアジュリ・ロード"
+},
+"Belsiri Halt": {
+"name": "ベルシリ"
+},
+"New Misamari": {
+"name": "ニュー・ミサマリ"
+},
+"Misamari Halt": {
+"name": "ミサマリ"
+},
+"Rangpara North Junction": {
+"name": "ランパラ・北・ジャンクション"
+},
+"Balipara": {
+"name": "バリパラ"
+},
+"Dhalai Beel": {
+"name": "ダラーイービル"
+},
+"Niz Chatia": {
+"name": "ニジ・チャティヤ"
+},
+"Nizchatia": {
+"name": "ニズチャティア"
+},
+"Viswanath Charali": {
+"name": "ヴィスワナト・チャラリ"
+},
+"Monabari": {
+"name": "モナバリ"
+},
+"Nizbargang": {
+"name": "ニズバルガン"
+},
+"Bedetti": {
+"name": "ベデッティ"
+},
+"Helem": {
+"name": "ヘレム"
+},
+"Brahmajan": {
+"name": "ブラマジャン"
+},
+"Gohpur": {
+"name": "ゴプル"
+},
+"Dubia": {
+"name": "ドゥビア"
+},
+"Uttar Kathani": {
+"name": "ウッタル・カタニ"
+},
+"Tatibahar": {
+"name": "タティバハル"
+},
+"Tipling": {
+"name": "ティプリン"
+},
+"Harmuti Junction": {
+"name": "ハルムティ・ジャンクション"
+},
+"Tanijan Halt": {
+"name": "タニジャン"
+},
+"Kathalpukhari": {
+"name": "カタルプカリ"
+},
+"Silanibari": {
+"name": "シラニバリ"
+},
+"North Lakhimpur": {
+"name": "北・ラキンプル"
+},
+"Lilabari": {
+"name": "リラバリ"
+},
+"Siajuli": {
+"name": "シアジュリ"
+},
+"Baginadi": {
+"name": "バギナディ"
+},
+"Subansiri": {
+"name": "スバンシリ"
+},
+"Gogamukh": {
+"name": "ゴガムク"
+},
+"Na Nadi": {
+"name": "ナ・ナディ"
+},
+"Bordoloni": {
+"name": "ボルドロニ"
+},
+"Jiadhal": {
+"name": "ジアダル"
+},
+"Dhemaji": {
+"name": "デマジ"
+},
+"Moridhal": {
+"name": "モリダル"
+},
+"Sripani": {
+"name": "スリパニ"
+},
+"Arunachal Junction": {
+"name": "アルナーチャル・ジャンクション"
+},
+"New Silchar": {
+"name": "ニュー・シルチャル"
+},
+"Moinarband": {
+"name": "マイナールバンド"
+},
+"Shribar": {
+"name": "シュリバル"
+},
+"Kamranga": {
+"name": "カムランガ"
+},
+"Jirighat": {
+"name": "ジリガト"
+},
+"Jiribam": {
+"name": "ジリバム"
+},
+"Mahutgaon": {
+"name": "マーフト・ガーンヴ"
+},
+"Lakswa": {
+"name": "ラークワ"
+},
+"Safrai": {
+"name": "サフラーイー"
+},
+"Bhojo": {
+"name": "ボージョー"
+},
+"Longpatia": {
+"name": "ランガプティーヤ"
+},
+"Sapekhati": {
+"name": "サーペーカーティー"
+},
+"Borhat": {
+"name": "ボラト"
+},
+"Namrup": {
+"name": "ナムルプ"
+},
+"Naharkatiya": {
+"name": "ナハルカティヤ"
+},
+"Duliajan": {
+"name": "ドゥリアジャン"
+},
+"Bordubi Road": {
+"name": "ボルドゥビ・ロード"
+},
+"Bahadur Chariali": {
+"name": "バハドゥル・チャリアリ"
+},
+"Tinsukia Junction": {
+"name": "ティンスキア・ジャンクション"
+},
+"Sisiborgaon": {
+"name": "シシボルガオン"
+},
+"Silapathar": {
+"name": "シラパタル"
+},
+"Archipathar": {
+"name": "アルチパタル"
+},
+"Dipa Halt": {
+"name": "ディパ"
+},
+"Simen Chapori": {
+"name": "シメン・チャポリ"
+},
+"Telem": {
+"name": "テレム"
+},
+"Laimekuri": {
+"name": "ライメクリ"
+},
+"Jonekarang": {
+"name": "ジョネカラン"
+},
+"Murkongselek": {
+"name": "ムルコンセレク"
+},
+"Dullabcherra": {
+"name": "ドゥルラバチ"
+},
+"Anipur": {
+"name": "アニプル"
+},
+"Ratabari": {
+"name": "ラーターバーリー"
+},
+"Phakhoagram": {
+"name": "ファークーワーグラーム"
+},
+"Eraligul": {
+"name": "エーラーリーグル"
+},
+"Molvom": {
+"name": "モールウォーム"
+},
+"Nolbari": {
+"name": "ノルバリ"
+},
+"Mendipathar": {
+"name": "メンディパタル"
+},
+"Cinnamara": {
+"name": "シナーマーラ"
+},
+"Daklongia": {
+"name": "ダクロンギア"
+},
+"Jorhat Town": {
+"name": "ジョールハート・タウン"
+},
+"Rowriah Sdg": {
+"name": "ロウリア"
+},
+"Bhalukmara": {
+"name": "バルクマラ"
+},
+"Moabund": {
+"name": "モアブンド"
+},
+"Barua Bamungaon": {
+"name": "バルワ・バームン・ガーンヴ"
+},
+"Rangaliting": {
+"name": "ランガーリーティング"
+},
+"Badulipar": {
+"name": "バドゥリパール"
+},
+"Khumtai": {
+"name": "クムテー"
+},
+"Numaligarh": {
+"name": "ヌマリガル"
+},
+"Golaghat Railway Station": {
+"name": "ゴーラーガート"
+},
+"Alamganj": {
+"name": "アーラムガンジ"
+},
+"Bagribari": {
+"name": "バグリーバーリー"
+},
+"Gauripur": {
+"name": "ガウリープル"
+},
+"Bilasipara": {
+"name": "ビラーシーパーラ"
+},
+"Chapar": {
+"name": "チャパル"
+},
+"Bechimari": {
+"name": "ベチマリ"
+},
+"Harangajao": {
+"name": "ハランガジャオ"
+},
+"Longrangajao": {
+"name": "ロンランガジャオ"
+},
+"Mailongdisa": {
+"name": "マイロンディサ"
+},
+"Dangari": {
+"name": "ダーンガリー"
+},
+"Talap": {
+"name": "ターラープ"
+},
+"Rupai": {
+"name": "ルパーイー"
+},
+"Doomdooma": {
+"name": "ドゥームドゥーマ"
+},
+"Hansara": {
+"name": "ヘーンサーラ"
+},
+"Makum": {
+"name": "マクム"
+},
+"Tingrai": {
+"name": "ティンライ"
+},
+"Bogapani": {
+"name": "ボーガーパーニー"
+},
+"Digboi": {
+"name": "ディグボーイー"
+},
+"Powai": {
+"name": "パーワイ"
+},
+"Bargolai": {
+"name": "バルゴーラーイー"
+},
+"Ledo": {
+"name": "リードー"
+},
+"Sille": {
+"name": "シルレー"
+},
+"Pasighat": {
+"name": "パーシーガート"
+},
+"Kamalajari": {
+"name": "カマラジャリ"
+},
+"Lower Haflong": {
+"name": "ロウアー・ハフロン"
+},
+"Lekhapani": {
+"name": "レカパニ"
+},
+"Bihubar": {
+"name": "ビフバル"
+},
+"Naginimora": {
+"name": "ナギニモラ"
+},
+"Saikhoa Ghat": {
+"name": "サイコア・ガト"
+},
+"Santak": {
+"name": "サンタク"
+},
+"Tezpur": {
+"name": "テズプル"
+},
+"Pandu": {
+"name": "パンドゥ"
+},
+"Bagetar": {
+"name": "バゲタル"
+},
+"Hāflong Hill": {
+"name": "ハフロン・ヒル"
+},
+"Jatinga": {
+"name": "ジャティンガ"
+},
+"Lalaghat": {
+"name": "ララガト"
+},
+"Naharlagun": {
+"name": "ナハルラグン"
+},
+"Dekargaon": {
+"name": "デカルガオン"
+},
+"Imphal": {
+"name": "イムファル"
+},
+"Phayeng": {
+"name": "ファイェン"
+},
+"Haochong": {
+"name": "ハオチョン"
+},
+"Tupul": {
+"name": "トゥプール"
+},
+"Noney": {
+"name": "ノーニー"
+},
+"Awangkhal": {
+"name": "アワンカル"
+},
+"Bairabi": {
+"name": "バイルビー"
+},
+"Ramnathpur": {
+"name": "ラムナトプル"
+},
+"Jamira": {
+"name": "ジャミラ"
+},
+"Manipur Bagan": {
+"name": "マニプル・バーガーン"
+},
+"Katlicherra": {
+"name": "カートリーチラ"
+},
+"Mohammadpur": {
+"name": "モハンマドプル"
+},
+"Lalabazar": {
+"name": "ララバザル"
+},
+"Monacherra": {
+"name": "モナチェラ"
+},
+"Hailakandi": {
+"name": "ハイラカンディ"
+},
+"Maishashan": {
+"name": "マヒシャーサン"
+},
+"Algapur": {
+"name": "アルガプル"
+},
+"Longai": {
+"name": "ランガーイー"
+},
+"New Karimganj Junction": {
+"name": "ニュー・カリムガンジ・ジャンクション"
+},
+"Chargola": {
+"name": "チャルゴーラ"
+},
+"Karimganj Junction": {
+"name": "カリムガンジ・ジャンクション"
+},
+"Salchapra": {
+"name": "シャールチャープラ"
+},
+"Bhasha Shahid": {
+"name": "シルチャル"
+},
+"Margherita": {
+"name": "マールゲーリタ"
+},
+"Tuli": {
+"name": "トゥリ"
+},
+"Katakhal Junction": {
+"name": "カタカル・ジャンクション"
+},
+"Chalkhoa": {
+"name": "チャルコア"
+},
+"Dibrugarh Town": {
+"name": "ディブルーガル・タウン"
+},
+"Badarpur Ghat": {
+"name": "バダルプル・ガート"
+},
+"Badarpur Junction": {
+"name": "バダルプル・ジャンクション"
+},
+"Balajan": {
+"name": "バラジャン"
+},
+"Balikotia": {
+"name": "バリコティア"
+},
+"Basbari": {
+"name": "バスバリ"
+},
+"Batadrawa Road": {
+"name": "バタドラワ・ロード"
+},
+"Bhalukpong": {
+"name": "バルクポン"
+},
+"Bhanga": {
+"name": "バンガ"
+},
+"Bindukuri": {
+"name": "ビンドゥクリ"
+},
+"Charduar": {
+"name": "チャルドゥアル"
+},
+"Dahgaon": {
+"name": "ダガオン"
+},
+"Dhing Bazar": {
+"name": "ディン・バザル"
+},
+"Dhing Halt": {
+"name": "ディン"
+},
+"Dhubri": {
+"name": "ドゥブリー"
+},
+"Gamani": {
+"name": "ガマニ"
+},
+"Golakganj Junction": {
+"name": "ゴーラクガンジ・ジャンクション"
+},
+"Haibargaon": {
+"name": "ハイバルガオン"
+},
+"Juriagaon": {
+"name": "ジュリアガオン"
+},
+"Mairabari": {
+"name": "マイラバリ"
+},
+"Monglajhora Halt": {
+"name": "モンラジョラ"
+},
+"Moterjhar": {
+"name": "モテルジャル"
+},
+"Panchgram": {
+"name": "パンチグラム"
+},
+"Rupahigaon": {
+"name": "ルパヒガオン"
+},
+"Rupasibari": {
+"name": "ルプシーバーリー"
+},
+"Sapat Gram": {
+"name": "サープタグラーム"
+},
+"Sukritipur": {
+"name": "スキリティプル"
+},
+"Tarabari": {
+"name": "タラバリ"
+},
+"Thakurbari Railway Station": {
+"name": "タークルバーリー"
+},
+"Tipkai": {
+"name": "ティプカーイ"
+}
+},
+"drop": [],
+"addRaw": [
+{
+"name": "テーズプル〜バーリーパーラー軽便鉄道（廃線）",
+"operator": "テーズプル・バーリーパーラー軽便鉄道",
+"color": "#7a7a3a",
+"status": "abolished",
+"text": "ブラマプトラ川の港町テーズプルから、茶畑の中をバーリーパーラーへ向かった、線路の幅76cmの約32kmの鉄道です。1895年に開業し、1952年に国のものになって、線路の幅を広げられました。線と駅の位置はおおよそです。",
+"src": [],
+"stations": [
+[
+"テーズプル・ガート",
+[
+92.795,
+26.615
+]
+],
+[
+"ランガーパラー",
+[
+92.66,
+26.82
+]
+],
+[
+"バーリーパーラー",
+[
+92.775,
+26.835
+]
+]
+]
+},
+{
+"name": "シロン〜チェーラプンジー鉄道（造りかけ・廃線）",
+"operator": "チェーラ・カンパニーガンジ鉄道",
+"color": "#7a5a7a",
+"status": "abolished",
+"text": "世界でいちばん雨の多い町の1つチェーラプンジーの方へ、いまのバングラデシュのカンパニーガンジから登ろうとした小さな鉄道です。1886年ごろに一部が開業しましたが、山の区間は使われないまま、1897年の大地震で壊れて終わりました。線と駅の位置はおおよそです。",
+"src": [],
+"stations": [
+[
+"カンパニーガンジ",
+[
+91.755,
+25.075
+]
+],
+[
+"ボーラーガンジ",
+[
+91.745,
+25.16
+]
+],
+[
+"タリヤーガート",
+[
+91.76,
+25.185
+]
+]
+]
+}
+],
+"split": [],
+"addStations": {},
+"assign": [
+{
+"match": "(?!(?:Line\\-2: MG\\ Road\\ to\\ Khanapara\\ \\(10\\ km\\)|Tetelia\\ \\-\\ Shillong\\ new\\ line|Dimapur\\ \\-\\ Kohima\\ New\\ Line|Old\\ MG\\ Alignment|Line\\-1: Dharapur\\-Narangi\\ \\(22\\.6\\ km\\)|Rupai\\ \\-\\ Parusaram\\ Kund\\ Railway\\ Link\\ \\(proposed\\)|Agartala\\ \\-\\ Karimganj|Abhayapuri\\ \\-\\ Mainguri\\ Railway\\ Line|Pasighat\\ \\-\\ Murkongkselek|Rupai\\ \\-\\ Parusaram\\ Kund\\ Railway\\ Link\\ \\(Proposed\\)|Abhaypuri\\ \\-\\ Mainguri|Ghat\\ line|Lumding\\ \\-\\ Silchar\\ MG\\ Line|Line\\-4: ISBT\\ to\\ Paltan\\ Bazar\\ \\(9\\.4\\ km\\)|Line\\-3: Jalukbari\\ to\\ Khanapara\\ \\(19\\.4\\ km\\)|Furkating\\ \\-\\ Jorhat\\ \\-\\ Mariani\\ railway\\ line|Line\\-2:\\ MG\\ Road\\ to\\ Khanapara\\ \\(10\\ km\\)|名前の登録がない引込線・専用線（インド北東部）|名前の登録がない廃線（インド北東部）|名前の登録がない地下鉄（インド北東部）|名前の登録がないライトレール（インド北東部）|名前の登録がない路面電車（インド北東部）|名前の登録がないケーブルカー（インド北東部）|名前の登録がないモノレール（インド北東部）)$).*",
+"lines": [
+[
+"ニュー・ジャルパーイーグリー〜グワーハーティー線（北回り）",
+[
+[
+88.4433,
+26.6828
+],
+[
+88.4589,
+26.6838
+],
+[
+88.4669,
+26.6788
+],
+[
+88.4775,
+26.6754
+],
+[
+88.4978,
+26.6534
+],
+[
+88.5522,
+26.6015
+],
+[
+88.591,
+26.5892
+],
+[
+88.653,
+26.5401
+],
+[
+88.6576,
+26.5378
+],
+[
+88.6847,
+26.5434
+],
+[
+88.6881,
+26.546
+],
+[
+88.6931,
+26.5537
+],
+[
+88.7026,
+26.5582
+],
+[
+88.7245,
+26.562
+],
+[
+88.8107,
+26.5731
+],
+[
+88.8495,
+26.5914
+],
+[
+88.8697,
+26.6086
+],
+[
+88.8735,
+26.6105
+],
+[
+88.8943,
+26.614
+],
+[
+88.9326,
+26.6173
+],
+[
+88.9379,
+26.6156
+],
+[
+88.9833,
+26.5747
+],
+[
+89.0216,
+26.5736
+],
+[
+89.0257,
+26.5725
+],
+[
+89.0718,
+26.5335
+],
+[
+89.077,
+26.5345
+],
+[
+89.0903,
+26.5444
+],
+[
+89.1627,
+26.5509
+],
+[
+89.1735,
+26.5502
+],
+[
+89.2061,
+26.5293
+],
+[
+89.2701,
+26.4258
+],
+[
+89.29,
+26.4194
+],
+[
+89.37,
+26.4231
+],
+[
+89.3829,
+26.4217
+],
+[
+89.4738,
+26.3492
+],
+[
+89.4812,
+26.3458
+],
+[
+89.4848,
+26.3467
+],
+[
+89.4876,
+26.3494
+],
+[
+89.5263,
+26.4258
+],
+[
+89.5276,
+26.4319
+],
+[
+89.5272,
+26.4505
+],
+[
+89.5371,
+26.4622
+],
+[
+89.5423,
+26.4924
+],
+[
+89.5444,
+26.4955
+],
+[
+89.5483,
+26.4971
+],
+[
+89.5561,
+26.4965
+],
+[
+89.6094,
+26.4814
+],
+[
+89.6928,
+26.4887
+],
+[
+89.7695,
+26.4644
+],
+[
+89.7786,
+26.4557
+],
+[
+89.8308,
+26.4547
+],
+[
+89.9051,
+26.4273
+],
+[
+90.0232,
+26.4312
+],
+[
+90.1743,
+26.3609
+],
+[
+90.1826,
+26.3629
+],
+[
+90.2314,
+26.3882
+],
+[
+90.271,
+26.4043
+],
+[
+90.2676,
+26.4027
+],
+[
+90.2291,
+26.3867
+],
+[
+90.184,
+26.3634
+],
+[
+90.1921,
+26.3675
+],
+[
+90.2291,
+26.3867
+],
+[
+90.3105,
+26.4194
+],
+[
+90.3699,
+26.4506
+],
+[
+90.3947,
+26.4564
+],
+[
+90.4145,
+26.4594
+],
+[
+90.5222,
+26.4723
+],
+[
+90.5287,
+26.4757
+],
+[
+90.5338,
+26.4762
+],
+[
+90.5402,
+26.4746
+],
+[
+90.5535,
+26.4768
+],
+[
+90.6074,
+26.4913
+],
+[
+90.6499,
+26.5006
+],
+[
+90.7185,
+26.4968
+],
+[
+90.762,
+26.4906
+],
+[
+90.7678,
+26.4928
+],
+[
+90.7775,
+26.5031
+],
+[
+90.7827,
+26.5044
+],
+[
+90.8345,
+26.4857
+],
+[
+90.8477,
+26.4889
+],
+[
+90.9489,
+26.5026
+],
+[
+91.183,
+26.497
+],
+[
+91.3376,
+26.4506
+],
+[
+91.5998,
+26.4509
+],
+[
+91.6091,
+26.4452
+],
+[
+91.6124,
+26.4415
+],
+[
+91.6246,
+26.3847
+],
+[
+91.6267,
+26.3805
+],
+[
+91.6386,
+26.3722
+],
+[
+91.7078,
+26.3306
+],
+[
+91.7113,
+26.3263
+],
+[
+91.7113,
+26.3217
+],
+[
+91.6878,
+26.2403
+],
+[
+91.6899,
+26.2338
+],
+[
+91.6989,
+26.2262
+],
+[
+91.7,
+26.2209
+],
+[
+91.6978,
+26.2169
+],
+[
+91.6872,
+26.2074
+],
+[
+91.685,
+26.1947
+],
+[
+91.6741,
+26.1893
+],
+[
+91.6719,
+26.1866
+],
+[
+91.6737,
+26.1598
+],
+[
+91.678,
+26.156
+],
+[
+91.6958,
+26.1573
+],
+[
+91.6928,
+26.1581
+],
+[
+91.7048,
+26.1566
+],
+[
+91.7242,
+26.1701
+],
+[
+91.7379,
+26.1751
+],
+[
+91.7432,
+26.1815
+],
+[
+91.7502,
+26.1821
+]
+]
+],
+[
+"グワーハーティー〜ルムディン〜ディブルーガル線",
+[
+[
+91.7502,
+26.1821
+],
+[
+91.774,
+26.1832
+],
+[
+91.8256,
+26.1797
+],
+[
+91.8383,
+26.1838
+],
+[
+91.852,
+26.2003
+],
+[
+91.859,
+26.2045
+],
+[
+91.8649,
+26.2055
+],
+[
+91.8815,
+26.2146
+],
+[
+91.8915,
+26.2157
+],
+[
+91.9217,
+26.2334
+],
+[
+91.9378,
+26.2317
+],
+[
+91.9538,
+26.2259
+],
+[
+91.9609,
+26.2207
+],
+[
+91.9624,
+26.2185
+],
+[
+91.9638,
+26.2085
+],
+[
+91.9725,
+26.2022
+],
+[
+91.9937,
+26.1943
+],
+[
+91.994,
+26.192
+],
+[
+91.9916,
+26.1868
+],
+[
+91.9866,
+26.1805
+],
+[
+91.9791,
+26.1755
+],
+[
+91.9756,
+26.167
+],
+[
+91.9803,
+26.1491
+],
+[
+91.983,
+26.1458
+],
+[
+92.0102,
+26.1337
+],
+[
+92.0161,
+26.1277
+],
+[
+92.0258,
+26.1247
+],
+[
+92.0387,
+26.1243
+],
+[
+92.0636,
+26.1303
+],
+[
+92.073,
+26.1302
+],
+[
+92.1367,
+26.1159
+],
+[
+92.1776,
+26.1232
+],
+[
+92.2478,
+26.1304
+],
+[
+92.298,
+26.17
+],
+[
+92.3459,
+26.1816
+],
+[
+92.3837,
+26.195
+],
+[
+92.454,
+26.2104
+],
+[
+92.4901,
+26.2016
+],
+[
+92.5066,
+26.2045
+],
+[
+92.5194,
+26.2008
+],
+[
+92.5283,
+26.2005
+],
+[
+92.5403,
+26.2045
+],
+[
+92.5514,
+26.1996
+],
+[
+92.5626,
+26.2005
+],
+[
+92.5836,
+26.1956
+],
+[
+92.6033,
+26.2023
+],
+[
+92.6096,
+26.1979
+],
+[
+92.6153,
+26.1865
+],
+[
+92.6278,
+26.1733
+],
+[
+92.6525,
+26.1609
+],
+[
+92.6629,
+26.1603
+],
+[
+92.6754,
+26.1624
+],
+[
+92.6797,
+26.1621
+],
+[
+92.7051,
+26.148
+],
+[
+92.7447,
+26.1051
+],
+[
+92.7674,
+26.066
+],
+[
+92.7822,
+26.0573
+],
+[
+92.7898,
+26.0493
+],
+[
+92.9504,
+25.9262
+],
+[
+92.9974,
+25.8524
+],
+[
+93.013,
+25.841
+],
+[
+93.0279,
+25.815
+],
+[
+93.0343,
+25.8102
+],
+[
+93.0504,
+25.7926
+],
+[
+93.0534,
+25.7907
+],
+[
+93.0931,
+25.7792
+],
+[
+93.1022,
+25.7782
+],
+[
+93.1175,
+25.7693
+],
+[
+93.1338,
+25.7658
+],
+[
+93.1483,
+25.7661
+],
+[
+93.1583,
+25.7624
+],
+[
+93.1681,
+25.7519
+],
+[
+93.1835,
+25.7489
+],
+[
+93.2068,
+25.7539
+],
+[
+93.2134,
+25.7523
+],
+[
+93.2274,
+25.756
+],
+[
+93.2461,
+25.7547
+],
+[
+93.2509,
+25.756
+],
+[
+93.2545,
+25.7602
+],
+[
+93.2617,
+25.7622
+],
+[
+93.2745,
+25.7598
+],
+[
+93.2877,
+25.7613
+],
+[
+93.3077,
+25.7582
+],
+[
+93.3149,
+25.7592
+],
+[
+93.3206,
+25.7541
+],
+[
+93.3259,
+25.7525
+],
+[
+93.3382,
+25.758
+],
+[
+93.3524,
+25.7553
+],
+[
+93.358,
+25.7564
+],
+[
+93.3629,
+25.7606
+],
+[
+93.373,
+25.7624
+],
+[
+93.3909,
+25.775
+],
+[
+93.3976,
+25.7872
+],
+[
+93.4081,
+25.7927
+],
+[
+93.4129,
+25.8048
+],
+[
+93.4226,
+25.8076
+],
+[
+93.4276,
+25.8133
+],
+[
+93.4294,
+25.8178
+],
+[
+93.433,
+25.8213
+],
+[
+93.4333,
+25.8269
+],
+[
+93.4355,
+25.8336
+],
+[
+93.4402,
+25.8407
+],
+[
+93.4421,
+25.8418
+],
+[
+93.4481,
+25.8403
+],
+[
+93.4554,
+25.8285
+],
+[
+93.4633,
+25.8286
+],
+[
+93.4697,
+25.834
+],
+[
+93.4753,
+25.8342
+],
+[
+93.487,
+25.8259
+],
+[
+93.4932,
+25.8247
+],
+[
+93.4993,
+25.8181
+],
+[
+93.5405,
+25.8233
+],
+[
+93.5493,
+25.8187
+],
+[
+93.5842,
+25.815
+],
+[
+93.5906,
+25.8119
+],
+[
+93.6201,
+25.8113
+],
+[
+93.6817,
+25.8424
+],
+[
+93.6851,
+25.8457
+],
+[
+93.6925,
+25.8479
+],
+[
+93.7079,
+25.8551
+],
+[
+93.7117,
+25.8587
+],
+[
+93.7144,
+25.8657
+],
+[
+93.7154,
+25.8749
+],
+[
+93.7177,
+25.8768
+],
+[
+93.7225,
+25.878
+],
+[
+93.7244,
+25.8804
+],
+[
+93.725,
+25.893
+],
+[
+93.7355,
+25.9353
+],
+[
+93.7612,
+25.9586
+],
+[
+93.7624,
+25.9811
+],
+[
+93.7713,
+26.0111
+],
+[
+93.7809,
+26.0198
+],
+[
+93.7958,
+26.0238
+],
+[
+93.798,
+26.0255
+],
+[
+93.8291,
+26.0826
+],
+[
+93.846,
+26.1298
+],
+[
+93.851,
+26.148
+],
+[
+93.8516,
+26.1595
+],
+[
+93.8668,
+26.2105
+],
+[
+93.9014,
+26.2782
+],
+[
+93.9096,
+26.301
+],
+[
+93.9311,
+26.3714
+],
+[
+93.9344,
+26.3747
+],
+[
+93.9578,
+26.3839
+],
+[
+93.9624,
+26.3905
+],
+[
+93.9662,
+26.4008
+],
+[
+93.9927,
+26.4372
+],
+[
+93.9976,
+26.4539
+],
+[
+94.0037,
+26.469
+],
+[
+94.0005,
+26.4613
+],
+[
+94.0037,
+26.469
+],
+[
+94.0443,
+26.5207
+],
+[
+94.0666,
+26.537
+],
+[
+94.0989,
+26.5634
+],
+[
+94.1453,
+26.5777
+],
+[
+94.2103,
+26.6064
+],
+[
+94.2224,
+26.6081
+],
+[
+94.2691,
+26.6237
+],
+[
+94.313,
+26.6559
+],
+[
+94.3236,
+26.6591
+],
+[
+94.3584,
+26.6803
+],
+[
+94.4496,
+26.7507
+],
+[
+94.4938,
+26.7945
+],
+[
+94.5189,
+26.8058
+],
+[
+94.5271,
+26.8171
+],
+[
+94.5271,
+26.8195
+],
+[
+94.5278,
+26.8177
+],
+[
+94.606,
+26.8452
+],
+[
+94.6659,
+26.8734
+],
+[
+94.6758,
+26.8821
+],
+[
+94.6997,
+26.889
+],
+[
+94.7277,
+26.9065
+],
+[
+94.745,
+26.9141
+],
+[
+94.7609,
+26.9194
+],
+[
+94.8065,
+26.9814
+],
+[
+94.8354,
+27.0043
+],
+[
+94.8967,
+27.0067
+],
+[
+94.9177,
+27.0134
+],
+[
+94.9378,
+27.0267
+],
+[
+94.9583,
+27.0367
+],
+[
+94.9736,
+27.052
+],
+[
+94.9763,
+27.0533
+],
+[
+95.079,
+27.0723
+],
+[
+95.2919,
+27.1709
+],
+[
+95.3321,
+27.2179
+],
+[
+95.3343,
+27.2594
+],
+[
+95.3292,
+27.2923
+],
+[
+95.3204,
+27.3153
+],
+[
+95.3056,
+27.3317
+],
+[
+95.3071,
+27.388
+],
+[
+95.3089,
+27.3925
+],
+[
+95.3497,
+27.4402
+],
+[
+95.3524,
+27.4829
+],
+[
+95.3515,
+27.4843
+],
+[
+95.3397,
+27.4807
+],
+[
+95.3184,
+27.4768
+],
+[
+95.2937,
+27.4783
+],
+[
+95.2719,
+27.4921
+],
+[
+95.2468,
+27.4969
+],
+[
+95.2317,
+27.4967
+],
+[
+95.2154,
+27.4997
+],
+[
+95.1888,
+27.4931
+],
+[
+95.1761,
+27.4855
+],
+[
+95.1694,
+27.4783
+],
+[
+95.1627,
+27.4748
+],
+[
+95.1372,
+27.4739
+],
+[
+95.1131,
+27.4767
+],
+[
+95.0665,
+27.4584
+],
+[
+95.0404,
+27.4599
+],
+[
+94.9976,
+27.4527
+],
+[
+94.9812,
+27.4556
+],
+[
+94.9485,
+27.4712
+],
+[
+94.9443,
+27.4707
+],
+[
+94.9371,
+27.4649
+]
+]
+],
+[
+"ルムディン〜シルチャル線（バラク谷線）",
+[
+[
+93.1751,
+25.7507
+],
+[
+93.1679,
+25.7518
+],
+[
+93.1591,
+25.7614
+],
+[
+93.1487,
+25.7659
+],
+[
+93.1391,
+25.7662
+],
+[
+93.1333,
+25.7632
+],
+[
+93.1298,
+25.7459
+],
+[
+93.1313,
+25.7397
+],
+[
+93.1285,
+25.7318
+],
+[
+93.13,
+25.726
+],
+[
+93.1268,
+25.7169
+],
+[
+93.1268,
+25.713
+],
+[
+93.1224,
+25.7043
+],
+[
+93.1191,
+25.7011
+],
+[
+93.1179,
+25.6959
+],
+[
+93.1104,
+25.6877
+],
+[
+93.1098,
+25.6827
+],
+[
+93.1074,
+25.6798
+],
+[
+93.1064,
+25.6731
+],
+[
+93.1019,
+25.6654
+],
+[
+93.1025,
+25.6598
+],
+[
+93.0985,
+25.6532
+],
+[
+93.1021,
+25.6443
+],
+[
+93.1021,
+25.641
+],
+[
+93.0993,
+25.6378
+],
+[
+93.094,
+25.6362
+],
+[
+93.0913,
+25.6272
+],
+[
+93.0944,
+25.621
+],
+[
+93.0942,
+25.6171
+],
+[
+93.0912,
+25.6107
+],
+[
+93.0932,
+25.6054
+],
+[
+93.0917,
+25.6025
+],
+[
+93.0869,
+25.6002
+],
+[
+93.0856,
+25.5963
+],
+[
+93.0884,
+25.5892
+],
+[
+93.0848,
+25.5724
+],
+[
+93.0887,
+25.567
+],
+[
+93.0897,
+25.5633
+],
+[
+93.093,
+25.5602
+],
+[
+93.0928,
+25.553
+],
+[
+93.0958,
+25.5464
+],
+[
+93.0966,
+25.54
+],
+[
+93.0928,
+25.526
+],
+[
+93.097,
+25.5205
+],
+[
+93.097,
+25.5129
+],
+[
+93.0956,
+25.5094
+],
+[
+93.0963,
+25.5043
+],
+[
+93.1003,
+25.5002
+],
+[
+93.1069,
+25.5001
+],
+[
+93.1124,
+25.4955
+],
+[
+93.12,
+25.4928
+],
+[
+93.1226,
+25.4879
+],
+[
+93.1219,
+25.477
+],
+[
+93.1258,
+25.461
+],
+[
+93.1282,
+25.4575
+],
+[
+93.1241,
+25.4443
+],
+[
+93.1263,
+25.4279
+],
+[
+93.1241,
+25.4238
+],
+[
+93.1187,
+25.4213
+],
+[
+93.1181,
+25.4139
+],
+[
+93.111,
+25.4059
+],
+[
+93.1142,
+25.4002
+],
+[
+93.1124,
+25.395
+],
+[
+93.1169,
+25.3781
+],
+[
+93.1228,
+25.3736
+],
+[
+93.1238,
+25.3663
+],
+[
+93.1291,
+25.3623
+],
+[
+93.1343,
+25.3509
+],
+[
+93.133,
+25.3394
+],
+[
+93.1391,
+25.3362
+],
+[
+93.1405,
+25.3343
+],
+[
+93.1401,
+25.33
+],
+[
+93.1373,
+25.3256
+],
+[
+93.1323,
+25.3225
+],
+[
+93.1282,
+25.3167
+],
+[
+93.1309,
+25.3106
+],
+[
+93.1433,
+25.2958
+],
+[
+93.1482,
+25.2869
+],
+[
+93.1522,
+25.2827
+],
+[
+93.154,
+25.2773
+],
+[
+93.1618,
+25.2719
+],
+[
+93.1737,
+25.2718
+],
+[
+93.1774,
+25.2689
+],
+[
+93.1784,
+25.2579
+],
+[
+93.1766,
+25.2536
+],
+[
+93.1769,
+25.2499
+],
+[
+93.1731,
+25.2457
+],
+[
+93.1688,
+25.2364
+],
+[
+93.1645,
+25.2324
+],
+[
+93.1589,
+25.2235
+],
+[
+93.1572,
+25.2229
+],
+[
+93.155,
+25.224
+],
+[
+93.1549,
+25.226
+],
+[
+93.1638,
+25.2345
+],
+[
+93.1619,
+25.237
+],
+[
+93.158,
+25.2352
+],
+[
+93.1576,
+25.23
+],
+[
+93.1513,
+25.2242
+],
+[
+93.152,
+25.2182
+],
+[
+93.1429,
+25.2145
+],
+[
+93.1425,
+25.2114
+],
+[
+93.1452,
+25.2072
+],
+[
+93.1435,
+25.2029
+],
+[
+93.1393,
+25.2
+],
+[
+93.1301,
+25.1894
+],
+[
+93.118,
+25.18
+],
+[
+93.1158,
+25.1797
+],
+[
+93.107,
+25.1831
+],
+[
+93.1036,
+25.1876
+],
+[
+93.1011,
+25.189
+],
+[
+93.0905,
+25.1906
+],
+[
+93.0852,
+25.1886
+],
+[
+93.0776,
+25.1828
+],
+[
+93.0728,
+25.1818
+],
+[
+93.0624,
+25.1722
+],
+[
+93.057,
+25.1709
+],
+[
+93.0472,
+25.1654
+],
+[
+93.0375,
+25.1631
+],
+[
+93.0284,
+25.1406
+],
+[
+93.02,
+25.134
+],
+[
+93.005,
+25.1251
+],
+[
+92.9985,
+25.1176
+],
+[
+92.9886,
+25.1176
+],
+[
+92.9851,
+25.1151
+],
+[
+92.9811,
+25.1141
+],
+[
+92.9778,
+25.1076
+],
+[
+92.9757,
+25.1062
+],
+[
+92.9721,
+25.1078
+],
+[
+92.9694,
+25.1123
+],
+[
+92.9559,
+25.1143
+],
+[
+92.9513,
+25.1112
+],
+[
+92.9397,
+25.1098
+],
+[
+92.9366,
+25.1038
+],
+[
+92.9298,
+25.1029
+],
+[
+92.9217,
+25.1062
+],
+[
+92.9158,
+25.1065
+],
+[
+92.91,
+25.1045
+],
+[
+92.9051,
+25.1085
+],
+[
+92.8965,
+25.1113
+],
+[
+92.8934,
+25.1108
+],
+[
+92.8914,
+25.1081
+],
+[
+92.8883,
+25.1073
+],
+[
+92.8844,
+25.1112
+],
+[
+92.8708,
+25.114
+],
+[
+92.8683,
+25.1126
+],
+[
+92.8658,
+25.1068
+],
+[
+92.8554,
+25.1055
+],
+[
+92.844,
+25.095
+],
+[
+92.8405,
+25.0953
+],
+[
+92.8359,
+25.0992
+],
+[
+92.8224,
+25.0954
+],
+[
+92.8151,
+25.0995
+],
+[
+92.8131,
+25.0987
+],
+[
+92.8098,
+25.0946
+],
+[
+92.7982,
+25.0899
+],
+[
+92.7966,
+25.0874
+],
+[
+92.7975,
+25.0795
+],
+[
+92.8035,
+25.0652
+],
+[
+92.7991,
+25.0536
+],
+[
+92.7828,
+25.0439
+],
+[
+92.7757,
+25.0323
+],
+[
+92.768,
+25.0289
+],
+[
+92.7661,
+25.0224
+],
+[
+92.7639,
+25.0201
+],
+[
+92.7556,
+25.0184
+],
+[
+92.7516,
+25.0128
+],
+[
+92.7426,
+25.011
+],
+[
+92.7324,
+25.0069
+],
+[
+92.7285,
+24.9999
+],
+[
+92.7242,
+24.9971
+],
+[
+92.7188,
+24.9898
+],
+[
+92.7162,
+24.9832
+],
+[
+92.7187,
+24.9771
+],
+[
+92.7172,
+24.9725
+],
+[
+92.6582,
+24.9525
+],
+[
+92.6262,
+24.9538
+],
+[
+92.6044,
+24.9434
+],
+[
+92.597,
+24.9331
+],
+[
+92.5884,
+24.9257
+],
+[
+92.5845,
+24.9156
+],
+[
+92.5777,
+24.904
+],
+[
+92.5755,
+24.8821
+],
+[
+92.5773,
+24.8701
+],
+[
+92.5747,
+24.8682
+],
+[
+92.5627,
+24.868
+],
+[
+92.5617,
+24.8678
+],
+[
+92.5584,
+24.8666
+],
+[
+92.5628,
+24.868
+],
+[
+92.5762,
+24.8682
+],
+[
+92.5826,
+24.8743
+],
+[
+92.5884,
+24.8751
+],
+[
+92.5976,
+24.8699
+],
+[
+92.5997,
+24.8608
+],
+[
+92.6095,
+24.8541
+],
+[
+92.6126,
+24.8474
+],
+[
+92.6178,
+24.842
+],
+[
+92.6416,
+24.8241
+],
+[
+92.6613,
+24.8222
+],
+[
+92.6807,
+24.8306
+],
+[
+92.6949,
+24.8288
+],
+[
+92.7154,
+24.8397
+],
+[
+92.7212,
+24.8398
+],
+[
+92.7277,
+24.8425
+],
+[
+92.7421,
+24.855
+],
+[
+92.7496,
+24.8597
+],
+[
+92.7533,
+24.859
+],
+[
+92.762,
+24.8527
+],
+[
+92.778,
+24.831
+],
+[
+92.7812,
+24.8299
+],
+[
+92.7921,
+24.8305
+]
+]
+],
+[
+"バダルプル〜アガルタラ〜サブルーム線",
+[
+[
+92.5584,
+24.8666
+],
+[
+92.5598,
+24.8671
+],
+[
+92.5453,
+24.859
+],
+[
+92.5324,
+24.8555
+],
+[
+92.4969,
+24.8492
+],
+[
+92.4724,
+24.8564
+],
+[
+92.452,
+24.8569
+],
+[
+92.429,
+24.8481
+],
+[
+92.4012,
+24.8409
+],
+[
+92.3884,
+24.8458
+],
+[
+92.381,
+24.8518
+],
+[
+92.3777,
+24.8576
+],
+[
+92.3771,
+24.8583
+],
+[
+92.3726,
+24.8604
+],
+[
+92.3778,
+24.8572
+],
+[
+92.3787,
+24.8451
+],
+[
+92.3726,
+24.8256
+],
+[
+92.3766,
+24.8121
+],
+[
+92.3786,
+24.7884
+],
+[
+92.3754,
+24.7698
+],
+[
+92.3692,
+24.7534
+],
+[
+92.3509,
+24.7432
+],
+[
+92.3493,
+24.7411
+],
+[
+92.3476,
+24.7343
+],
+[
+92.3489,
+24.7242
+],
+[
+92.3423,
+24.6978
+],
+[
+92.3407,
+24.6751
+],
+[
+92.3319,
+24.6646
+],
+[
+92.3253,
+24.6535
+],
+[
+92.3218,
+24.6222
+],
+[
+92.3234,
+24.6132
+],
+[
+92.3192,
+24.6047
+],
+[
+92.3092,
+24.5978
+],
+[
+92.3038,
+24.5882
+],
+[
+92.2975,
+24.584
+],
+[
+92.2949,
+24.5789
+],
+[
+92.294,
+24.5688
+],
+[
+92.3028,
+24.5519
+],
+[
+92.2904,
+24.5338
+],
+[
+92.2866,
+24.5094
+],
+[
+92.2646,
+24.4787
+],
+[
+92.255,
+24.4746
+],
+[
+92.2499,
+24.474
+],
+[
+92.248,
+24.4722
+],
+[
+92.2444,
+24.4617
+],
+[
+92.2456,
+24.4495
+],
+[
+92.2442,
+24.44
+],
+[
+92.2264,
+24.3969
+],
+[
+92.1984,
+24.3828
+],
+[
+92.1927,
+24.3772
+],
+[
+92.1826,
+24.375
+],
+[
+92.1737,
+24.3752
+],
+[
+92.1672,
+24.3643
+],
+[
+92.1664,
+24.3506
+],
+[
+92.1562,
+24.3151
+],
+[
+92.1559,
+24.3066
+],
+[
+92.1514,
+24.2975
+],
+[
+92.1512,
+24.285
+],
+[
+92.1529,
+24.2799
+],
+[
+92.1475,
+24.269
+],
+[
+92.1467,
+24.2502
+],
+[
+92.145,
+24.2452
+],
+[
+92.1488,
+24.2277
+],
+[
+92.1445,
+24.2187
+],
+[
+92.144,
+24.2132
+],
+[
+92.1382,
+24.2067
+],
+[
+92.1197,
+24.1958
+],
+[
+92.1154,
+24.1944
+],
+[
+92.1067,
+24.1964
+],
+[
+92.1024,
+24.1955
+],
+[
+92.0959,
+24.185
+],
+[
+92.0912,
+24.1827
+],
+[
+92.0892,
+24.179
+],
+[
+92.0803,
+24.1764
+],
+[
+92.075,
+24.1736
+],
+[
+92.0715,
+24.169
+],
+[
+92.0602,
+24.1665
+],
+[
+92.0373,
+24.1541
+],
+[
+92.0304,
+24.1432
+],
+[
+92.032,
+24.1365
+],
+[
+92.0256,
+24.1162
+],
+[
+92.0136,
+24.1069
+],
+[
+92.0097,
+24.0988
+],
+[
+92.0089,
+24.0831
+],
+[
+91.9991,
+24.0699
+],
+[
+92.0014,
+24.0605
+],
+[
+91.9994,
+24.049
+],
+[
+92.0014,
+24.0408
+],
+[
+92.0034,
+24.0382
+],
+[
+92.0108,
+24.0338
+],
+[
+92.0155,
+24.0231
+],
+[
+92.0102,
+23.9985
+],
+[
+92.0076,
+23.9945
+],
+[
+92.0026,
+23.9918
+],
+[
+91.9945,
+23.9831
+],
+[
+91.9632,
+23.9741
+],
+[
+91.9575,
+23.9604
+],
+[
+91.9486,
+23.9514
+],
+[
+91.9326,
+23.9455
+],
+[
+91.9229,
+23.9251
+],
+[
+91.9211,
+23.9127
+],
+[
+91.9137,
+23.9114
+],
+[
+91.8819,
+23.9344
+],
+[
+91.8758,
+23.9353
+],
+[
+91.8536,
+23.9288
+],
+[
+91.8411,
+23.9275
+],
+[
+91.8272,
+23.9173
+],
+[
+91.7968,
+23.9191
+],
+[
+91.7909,
+23.9144
+],
+[
+91.7882,
+23.9137
+],
+[
+91.7395,
+23.919
+],
+[
+91.7374,
+23.9181
+],
+[
+91.7316,
+23.9104
+],
+[
+91.7191,
+23.9067
+],
+[
+91.7153,
+23.889
+],
+[
+91.7129,
+23.8856
+],
+[
+91.6678,
+23.8531
+],
+[
+91.6274,
+23.8629
+],
+[
+91.6038,
+23.8595
+],
+[
+91.5828,
+23.8588
+],
+[
+91.5768,
+23.8537
+],
+[
+91.5555,
+23.8441
+],
+[
+91.5497,
+23.842
+],
+[
+91.5349,
+23.8401
+],
+[
+91.5141,
+23.8316
+],
+[
+91.475,
+23.8324
+],
+[
+91.4678,
+23.8343
+],
+[
+91.4537,
+23.8279
+],
+[
+91.4206,
+23.8265
+],
+[
+91.4022,
+23.8282
+],
+[
+91.3962,
+23.8312
+],
+[
+91.386,
+23.8332
+],
+[
+91.3788,
+23.8306
+],
+[
+91.3748,
+23.8259
+],
+[
+91.3643,
+23.8224
+],
+[
+91.358,
+23.8183
+],
+[
+91.3401,
+23.8121
+],
+[
+91.3307,
+23.811
+],
+[
+91.3098,
+23.8118
+],
+[
+91.3016,
+23.8105
+],
+[
+91.2918,
+23.8061
+],
+[
+91.2823,
+23.805
+],
+[
+91.278,
+23.8007
+],
+[
+91.2803,
+23.7838
+],
+[
+91.2885,
+23.768
+],
+[
+91.2889,
+23.7639
+],
+[
+91.2874,
+23.7604
+],
+[
+91.2807,
+23.7552
+],
+[
+91.2788,
+23.7522
+],
+[
+91.2737,
+23.7177
+],
+[
+91.2638,
+23.7019
+],
+[
+91.2629,
+23.6978
+],
+[
+91.2642,
+23.6937
+],
+[
+91.2725,
+23.6811
+],
+[
+91.2728,
+23.6701
+],
+[
+91.2837,
+23.6548
+],
+[
+91.2899,
+23.6428
+],
+[
+91.2938,
+23.6383
+],
+[
+91.3317,
+23.6118
+],
+[
+91.343,
+23.6005
+],
+[
+91.3552,
+23.5995
+],
+[
+91.3657,
+23.5967
+],
+[
+91.371,
+23.594
+],
+[
+91.4868,
+23.5053
+],
+[
+91.4889,
+23.5025
+],
+[
+91.4879,
+23.4709
+],
+[
+91.496,
+23.4386
+],
+[
+91.4984,
+23.4108
+],
+[
+91.5026,
+23.398
+],
+[
+91.5043,
+23.3718
+],
+[
+91.5081,
+23.3648
+],
+[
+91.5316,
+23.3419
+],
+[
+91.5333,
+23.3364
+],
+[
+91.5313,
+23.3141
+],
+[
+91.5295,
+23.3087
+],
+[
+91.4838,
+23.2578
+],
+[
+91.4831,
+23.2542
+],
+[
+91.4866,
+23.2398
+],
+[
+91.4907,
+23.2366
+],
+[
+91.5281,
+23.2265
+],
+[
+91.5783,
+23.2073
+],
+[
+91.6031,
+23.1842
+],
+[
+91.6052,
+23.1789
+],
+[
+91.602,
+23.1476
+],
+[
+91.6181,
+23.116
+],
+[
+91.6336,
+23.0783
+],
+[
+91.6427,
+23.0681
+],
+[
+91.6569,
+23.0411
+],
+[
+91.6977,
+23.0159
+]
+]
+],
+[
+"アガルタラ〜アカウラ線（バングラデシュ方面）",
+[
+[
+91.2786,
+23.7929
+],
+[
+91.277,
+23.7994
+],
+[
+91.2719,
+23.8017
+],
+[
+91.2651,
+23.801
+],
+[
+91.2579,
+23.8035
+],
+[
+91.2442,
+23.7992
+],
+[
+91.2405,
+23.7992
+]
+]
+],
+[
+"バイラビー〜サイラン線（ミゾラム州）",
+[
+[
+92.6265,
+24.8354
+],
+[
+92.6249,
+24.8367
+],
+[
+92.6194,
+24.8406
+],
+[
+92.6325,
+24.8296
+],
+[
+92.6349,
+24.8252
+],
+[
+92.6345,
+24.8221
+],
+[
+92.6285,
+24.8071
+],
+[
+92.6134,
+24.7858
+],
+[
+92.5981,
+24.7689
+],
+[
+92.5928,
+24.7412
+],
+[
+92.5728,
+24.7053
+],
+[
+92.5639,
+24.6588
+],
+[
+92.5504,
+24.634
+],
+[
+92.5505,
+24.6044
+],
+[
+92.5756,
+24.593
+],
+[
+92.5983,
+24.5753
+],
+[
+92.607,
+24.564
+],
+[
+92.6166,
+24.559
+],
+[
+92.6184,
+24.5555
+],
+[
+92.5923,
+24.5084
+],
+[
+92.5884,
+24.4952
+],
+[
+92.5575,
+24.4745
+],
+[
+92.5473,
+24.4532
+],
+[
+92.5446,
+24.422
+],
+[
+92.5363,
+24.3749
+],
+[
+92.5279,
+24.3393
+],
+[
+92.5286,
+24.2679
+],
+[
+92.5267,
+24.2474
+],
+[
+92.5269,
+24.2239
+],
+[
+92.5312,
+24.2168
+],
+[
+92.53,
+24.2135
+],
+[
+92.5233,
+24.2064
+],
+[
+92.522,
+24.1985
+],
+[
+92.5233,
+24.1955
+],
+[
+92.5277,
+24.1941
+],
+[
+92.537,
+24.2043
+],
+[
+92.5393,
+24.2043
+],
+[
+92.5414,
+24.2027
+],
+[
+92.5421,
+24.2007
+],
+[
+92.5399,
+24.1856
+],
+[
+92.5549,
+24.1602
+],
+[
+92.5633,
+24.1514
+],
+[
+92.5841,
+24.1339
+],
+[
+92.5894,
+24.1251
+],
+[
+92.6248,
+24.0907
+],
+[
+92.6307,
+24.0666
+],
+[
+92.6373,
+24.0601
+],
+[
+92.6439,
+24.0488
+],
+[
+92.6448,
+24.0297
+],
+[
+92.6466,
+24.0236
+],
+[
+92.6456,
+24.0171
+],
+[
+92.6468,
+24.0016
+],
+[
+92.6435,
+23.9906
+],
+[
+92.6343,
+23.9707
+],
+[
+92.6338,
+23.9631
+],
+[
+92.6362,
+23.9554
+],
+[
+92.6355,
+23.9491
+],
+[
+92.6389,
+23.9383
+],
+[
+92.6491,
+23.9295
+],
+[
+92.6601,
+23.9223
+],
+[
+92.6651,
+23.9167
+],
+[
+92.6667,
+23.9056
+],
+[
+92.6596,
+23.8918
+],
+[
+92.6613,
+23.8866
+],
+[
+92.6651,
+23.8814
+],
+[
+92.6654,
+23.8718
+],
+[
+92.6703,
+23.8594
+],
+[
+92.6675,
+23.848
+],
+[
+92.6684,
+23.8384
+],
+[
+92.6652,
+23.8287
+],
+[
+92.6647,
+23.8146
+],
+[
+92.6472,
+23.7927
+]
+]
+],
+[
+"シルチャル〜ジリバーム〜インパール線（マニプル州）",
+[
+[
+92.7921,
+24.8305
+],
+[
+92.7796,
+24.8302
+],
+[
+92.7736,
+24.8363
+],
+[
+92.7708,
+24.8377
+],
+[
+92.7701,
+24.8471
+],
+[
+92.7725,
+24.8489
+],
+[
+92.7771,
+24.8617
+],
+[
+92.7802,
+24.8641
+],
+[
+92.7838,
+24.8645
+],
+[
+92.8208,
+24.8587
+],
+[
+92.9145,
+24.823
+],
+[
+92.958,
+24.8204
+],
+[
+92.9956,
+24.8145
+],
+[
+93.019,
+24.8182
+],
+[
+93.025,
+24.8243
+],
+[
+93.0288,
+24.8308
+],
+[
+93.0376,
+24.8346
+],
+[
+93.0578,
+24.8541
+],
+[
+93.0616,
+24.8551
+],
+[
+93.0715,
+24.8545
+],
+[
+93.0798,
+24.8596
+],
+[
+93.0829,
+24.8599
+],
+[
+93.085,
+24.8564
+],
+[
+93.0738,
+24.8211
+],
+[
+93.0735,
+24.816
+],
+[
+93.075,
+24.8136
+],
+[
+93.083,
+24.8099
+],
+[
+93.0948,
+24.8097
+],
+[
+93.1002,
+24.8036
+],
+[
+93.1122,
+24.8042
+],
+[
+93.1237,
+24.7989
+],
+[
+93.1335,
+24.7987
+],
+[
+93.1453,
+24.7862
+],
+[
+93.1495,
+24.7843
+],
+[
+93.155,
+24.785
+],
+[
+93.1649,
+24.7917
+],
+[
+93.1699,
+24.7924
+],
+[
+93.1867,
+24.778
+],
+[
+93.1875,
+24.7727
+],
+[
+93.1764,
+24.7532
+],
+[
+93.1688,
+24.7353
+],
+[
+93.1696,
+24.7316
+],
+[
+93.1716,
+24.7293
+],
+[
+93.1853,
+24.7218
+],
+[
+93.195,
+24.7247
+],
+[
+93.2089,
+24.7384
+],
+[
+93.2128,
+24.7459
+],
+[
+93.2174,
+24.7478
+],
+[
+93.2228,
+24.7474
+],
+[
+93.256,
+24.7356
+],
+[
+93.2746,
+24.7314
+],
+[
+93.2915,
+24.731
+],
+[
+93.3016,
+24.733
+],
+[
+93.3351,
+24.7573
+],
+[
+93.3405,
+24.7585
+],
+[
+93.3502,
+24.7565
+],
+[
+93.3795,
+24.7646
+],
+[
+93.3844,
+24.7669
+],
+[
+93.3859,
+24.7694
+],
+[
+93.3927,
+24.801
+],
+[
+93.4038,
+24.8075
+],
+[
+93.4096,
+24.8127
+],
+[
+93.4374,
+24.8176
+],
+[
+93.4827,
+24.8353
+],
+[
+93.4887,
+24.8357
+],
+[
+93.5125,
+24.8315
+],
+[
+93.522,
+24.8235
+],
+[
+93.5373,
+24.8167
+],
+[
+93.5508,
+24.8174
+],
+[
+93.5596,
+24.8266
+],
+[
+93.5675,
+24.8398
+],
+[
+93.5727,
+24.8603
+],
+[
+93.5765,
+24.8644
+],
+[
+93.581,
+24.8655
+],
+[
+93.5926,
+24.8629
+],
+[
+93.5986,
+24.8655
+],
+[
+93.6109,
+24.8658
+],
+[
+93.6177,
+24.8694
+],
+[
+93.623,
+24.8683
+],
+[
+93.6315,
+24.8613
+],
+[
+93.6352,
+24.8551
+],
+[
+93.6476,
+24.8437
+],
+[
+93.6509,
+24.8169
+],
+[
+93.6539,
+24.8065
+],
+[
+93.6597,
+24.7987
+],
+[
+93.663,
+24.7974
+],
+[
+93.6666,
+24.7983
+],
+[
+93.6758,
+24.8059
+]
+]
+],
+[
+"ランギヤー〜ボーギービール〜ムルコンセレク線（ブラマプトラ川の北岸）",
+[
+[
+91.607,
+26.4468
+],
+[
+91.6114,
+26.444
+],
+[
+91.615,
+26.4443
+],
+[
+91.6227,
+26.4514
+],
+[
+91.6522,
+26.4697
+],
+[
+91.8424,
+26.6283
+],
+[
+91.8937,
+26.6556
+],
+[
+91.9086,
+26.6576
+],
+[
+91.9158,
+26.6599
+],
+[
+91.979,
+26.7216
+],
+[
+91.9835,
+26.7242
+],
+[
+92.0205,
+26.7369
+],
+[
+92.1176,
+26.7464
+],
+[
+92.1632,
+26.7365
+],
+[
+92.1846,
+26.7294
+],
+[
+92.1927,
+26.73
+],
+[
+92.2328,
+26.7435
+],
+[
+92.2476,
+26.755
+],
+[
+92.2557,
+26.7589
+],
+[
+92.2811,
+26.7774
+],
+[
+92.2937,
+26.7916
+],
+[
+92.3423,
+26.801
+],
+[
+92.3902,
+26.8148
+],
+[
+92.447,
+26.8111
+],
+[
+92.48,
+26.8023
+],
+[
+92.52,
+26.8
+],
+[
+92.5321,
+26.804
+],
+[
+92.5809,
+26.8115
+],
+[
+92.6212,
+26.8133
+],
+[
+92.6665,
+26.8194
+],
+[
+92.6776,
+26.8186
+],
+[
+92.6814,
+26.8192
+],
+[
+92.6822,
+26.8209
+],
+[
+92.6902,
+26.826
+],
+[
+92.7077,
+26.8234
+],
+[
+92.72,
+26.8235
+],
+[
+92.7328,
+26.8243
+],
+[
+92.7414,
+26.8285
+],
+[
+92.7629,
+26.8198
+],
+[
+92.8173,
+26.8174
+],
+[
+92.8371,
+26.8119
+],
+[
+92.8873,
+26.8133
+],
+[
+92.9524,
+26.7738
+],
+[
+92.9762,
+26.7641
+],
+[
+93.0088,
+26.7564
+],
+[
+93.0302,
+26.7471
+],
+[
+93.08,
+26.7501
+],
+[
+93.1267,
+26.7571
+],
+[
+93.2364,
+26.7937
+],
+[
+93.2761,
+26.8145
+],
+[
+93.2788,
+26.8177
+],
+[
+93.2886,
+26.8391
+],
+[
+93.3115,
+26.8502
+],
+[
+93.389,
+26.8502
+],
+[
+93.4357,
+26.8724
+],
+[
+93.4751,
+26.8736
+],
+[
+93.5483,
+26.8515
+],
+[
+93.5545,
+26.8516
+],
+[
+93.6302,
+26.9027
+],
+[
+93.7824,
+26.9315
+],
+[
+93.8007,
+26.9433
+],
+[
+93.8151,
+26.9727
+],
+[
+93.8306,
+26.9976
+],
+[
+93.8326,
+27.0517
+],
+[
+93.8441,
+27.0751
+],
+[
+93.8402,
+27.0856
+],
+[
+93.8355,
+27.0915
+],
+[
+93.8349,
+27.0947
+],
+[
+93.8462,
+27.114
+],
+[
+93.8491,
+27.1159
+],
+[
+93.9226,
+27.1359
+],
+[
+93.9494,
+27.1569
+],
+[
+93.9919,
+27.1952
+],
+[
+94.0261,
+27.1983
+],
+[
+94.0767,
+27.2243
+],
+[
+94.0901,
+27.2412
+],
+[
+94.1178,
+27.2591
+],
+[
+94.119,
+27.2632
+],
+[
+94.1166,
+27.2668
+],
+[
+94.1017,
+27.2719
+],
+[
+94.0871,
+27.2732
+],
+[
+94.0714,
+27.2871
+],
+[
+94.0711,
+27.2915
+],
+[
+94.0777,
+27.3038
+],
+[
+94.0746,
+27.3234
+],
+[
+94.0751,
+27.3263
+],
+[
+94.1018,
+27.3416
+],
+[
+94.1232,
+27.36
+],
+[
+94.127,
+27.3705
+],
+[
+94.1291,
+27.373
+],
+[
+94.1376,
+27.3765
+],
+[
+94.1505,
+27.3852
+],
+[
+94.1873,
+27.4016
+],
+[
+94.1891,
+27.4052
+],
+[
+94.1865,
+27.4219
+],
+[
+94.1874,
+27.4251
+],
+[
+94.2051,
+27.4365
+],
+[
+94.2095,
+27.4453
+],
+[
+94.2259,
+27.4575
+],
+[
+94.2315,
+27.4581
+],
+[
+94.2881,
+27.4404
+],
+[
+94.3376,
+27.4422
+],
+[
+94.3508,
+27.4342
+],
+[
+94.3697,
+27.4293
+],
+[
+94.3764,
+27.4261
+],
+[
+94.3863,
+27.4251
+],
+[
+94.3999,
+27.4214
+],
+[
+94.4754,
+27.4258
+],
+[
+94.6007,
+27.5451
+],
+[
+94.6051,
+27.5468
+],
+[
+94.6247,
+27.5492
+],
+[
+94.6281,
+27.552
+],
+[
+94.6386,
+27.5676
+],
+[
+94.6473,
+27.572
+],
+[
+94.6555,
+27.5724
+],
+[
+94.6684,
+27.5612
+],
+[
+94.6716,
+27.5603
+],
+[
+94.6748,
+27.5611
+],
+[
+94.7456,
+27.6132
+],
+[
+94.7774,
+27.6473
+],
+[
+94.7844,
+27.6781
+],
+[
+94.7875,
+27.6817
+],
+[
+94.8013,
+27.6827
+],
+[
+94.8332,
+27.7
+],
+[
+94.8924,
+27.7263
+],
+[
+94.9105,
+27.7462
+],
+[
+94.9236,
+27.7537
+],
+[
+95.009,
+27.767
+],
+[
+95.0193,
+27.7718
+],
+[
+95.0635,
+27.7501
+],
+[
+95.0683,
+27.749
+],
+[
+95.1333,
+27.7672
+],
+[
+95.2114,
+27.8171
+],
+[
+95.2218,
+27.8342
+]
+]
+],
+[
+"ボーギービール橋の線",
+[
+[
+94.8423,
+27.3901
+],
+[
+94.8077,
+27.3711
+],
+[
+94.7999,
+27.3711
+],
+[
+94.7121,
+27.4549
+]
+]
+],
+[
+"ニュー・ボーンガーイーガーオン〜ゴールパーラー〜グワーハーティー線（南回り）",
+[
+[
+90.5375,
+26.4752
+],
+[
+90.541,
+26.4726
+],
+[
+90.5484,
+26.4513
+],
+[
+90.5744,
+26.4306
+],
+[
+90.5864,
+26.4072
+],
+[
+90.6165,
+26.372
+],
+[
+90.6351,
+26.3629
+],
+[
+90.6465,
+26.353
+],
+[
+90.6485,
+26.3479
+],
+[
+90.6435,
+26.3243
+],
+[
+90.6244,
+26.2997
+],
+[
+90.6091,
+26.2764
+],
+[
+90.6059,
+26.2742
+],
+[
+90.5969,
+26.2735
+],
+[
+90.5933,
+26.2712
+],
+[
+90.5713,
+26.2333
+],
+[
+90.5611,
+26.2232
+],
+[
+90.5589,
+26.1845
+],
+[
+90.5468,
+26.1719
+],
+[
+90.5457,
+26.1685
+],
+[
+90.5464,
+26.1647
+],
+[
+90.5498,
+26.1613
+],
+[
+90.5654,
+26.154
+],
+[
+90.5838,
+26.1519
+],
+[
+90.5883,
+26.1503
+],
+[
+90.6569,
+26.1011
+],
+[
+90.672,
+26.0964
+],
+[
+90.6747,
+26.0932
+],
+[
+90.6842,
+26.0653
+],
+[
+90.6865,
+26.0613
+],
+[
+90.6932,
+26.0547
+],
+[
+90.7482,
+26.0182
+],
+[
+90.7727,
+25.9899
+],
+[
+90.7769,
+25.9875
+],
+[
+90.7969,
+25.9888
+],
+[
+90.8131,
+25.9828
+],
+[
+90.8472,
+25.9814
+],
+[
+90.9293,
+25.9903
+],
+[
+91.065,
+25.9801
+],
+[
+91.1108,
+25.9798
+],
+[
+91.1249,
+25.9851
+],
+[
+91.1553,
+25.9856
+],
+[
+91.1765,
+25.995
+],
+[
+91.2077,
+25.9995
+],
+[
+91.2376,
+26.0004
+],
+[
+91.306,
+26.0179
+],
+[
+91.3398,
+26.0326
+],
+[
+91.3789,
+26.0615
+],
+[
+91.4028,
+26.0657
+],
+[
+91.4256,
+26.0739
+],
+[
+91.439,
+26.0738
+],
+[
+91.4642,
+26.0791
+],
+[
+91.4768,
+26.0762
+],
+[
+91.5068,
+26.0781
+],
+[
+91.5274,
+26.0689
+],
+[
+91.5819,
+26.0716
+],
+[
+91.6227,
+26.1066
+],
+[
+91.6349,
+26.1083
+],
+[
+91.6483,
+26.1123
+],
+[
+91.6599,
+26.1124
+],
+[
+91.6663,
+26.1109
+],
+[
+91.6706,
+26.1124
+],
+[
+91.6747,
+26.1167
+],
+[
+91.6754,
+26.1205
+],
+[
+91.6659,
+26.1348
+],
+[
+91.6661,
+26.1376
+],
+[
+91.6741,
+26.1437
+],
+[
+91.679,
+26.1551
+],
+[
+91.6958,
+26.1573
+],
+[
+91.6928,
+26.1581
+]
+]
+],
+[
+"ハルムティー〜ナハルラグン線（アルナーチャル・プラデーシュ州）",
+[
+[
+93.8585,
+27.1184
+],
+[
+93.8736,
+27.1227
+],
+[
+93.8748,
+27.1244
+],
+[
+93.8745,
+27.1268
+],
+[
+93.8712,
+27.1286
+],
+[
+93.8412,
+27.1266
+],
+[
+93.8319,
+27.1297
+],
+[
+93.8256,
+27.1296
+],
+[
+93.8028,
+27.1355
+],
+[
+93.7963,
+27.1354
+],
+[
+93.7858,
+27.1385
+],
+[
+93.7716,
+27.1344
+],
+[
+93.7658,
+27.1338
+],
+[
+93.7562,
+27.136
+],
+[
+93.7528,
+27.1385
+],
+[
+93.7503,
+27.1428
+],
+[
+93.748,
+27.1436
+],
+[
+93.7317,
+27.1417
+],
+[
+93.71,
+27.1313
+]
+]
+],
+[
+"セアルダー〜ラーナーガート〜クリシュナナガル〜ラールゴーラー線",
+[
+[
+88.3708,
+22.5683
+],
+[
+88.3804,
+22.5722
+],
+[
+88.3859,
+22.5786
+],
+[
+88.3897,
+22.5871
+],
+[
+88.3937,
+22.6063
+],
+[
+88.3907,
+22.6535
+],
+[
+88.3691,
+22.7731
+],
+[
+88.3791,
+22.8257
+],
+[
+88.4096,
+22.8727
+],
+[
+88.4501,
+22.9441
+],
+[
+88.4753,
+22.9801
+],
+[
+88.526,
+23.0687
+],
+[
+88.5293,
+23.0765
+],
+[
+88.5357,
+23.1045
+],
+[
+88.5563,
+23.1544
+],
+[
+88.579,
+23.1904
+],
+[
+88.5804,
+23.1969
+],
+[
+88.5777,
+23.2032
+],
+[
+88.5544,
+23.228
+],
+[
+88.5468,
+23.253
+],
+[
+88.5298,
+23.2902
+],
+[
+88.5177,
+23.3414
+],
+[
+88.4996,
+23.3662
+],
+[
+88.4922,
+23.3924
+],
+[
+88.4879,
+23.3967
+],
+[
+88.4768,
+23.4013
+],
+[
+88.472,
+23.4084
+],
+[
+88.4685,
+23.4171
+],
+[
+88.4673,
+23.4324
+],
+[
+88.427,
+23.5128
+],
+[
+88.4132,
+23.553
+],
+[
+88.4078,
+23.5868
+],
+[
+88.4059,
+23.5917
+],
+[
+88.4026,
+23.5958
+],
+[
+88.3135,
+23.6725
+],
+[
+88.3093,
+23.678
+],
+[
+88.308,
+23.6828
+],
+[
+88.3043,
+23.749
+],
+[
+88.2733,
+23.7954
+],
+[
+88.2715,
+23.8163
+],
+[
+88.2517,
+23.8746
+],
+[
+88.2552,
+23.8892
+],
+[
+88.2437,
+23.9246
+],
+[
+88.2406,
+23.9715
+],
+[
+88.2474,
+24.053
+],
+[
+88.249,
+24.0569
+],
+[
+88.2631,
+24.0726
+],
+[
+88.2627,
+24.082
+],
+[
+88.2644,
+24.0913
+],
+[
+88.2697,
+24.1019
+],
+[
+88.2675,
+24.1268
+],
+[
+88.2863,
+24.1441
+],
+[
+88.2884,
+24.1492
+],
+[
+88.2809,
+24.1804
+],
+[
+88.2714,
+24.235
+],
+[
+88.2726,
+24.2383
+],
+[
+88.2818,
+24.2507
+],
+[
+88.2923,
+24.2722
+],
+[
+88.2954,
+24.2937
+],
+[
+88.315,
+24.3204
+],
+[
+88.3164,
+24.3249
+],
+[
+88.3137,
+24.3305
+],
+[
+88.2867,
+24.3506
+],
+[
+88.2638,
+24.3866
+],
+[
+88.2591,
+24.3967
+],
+[
+88.255,
+24.4128
+],
+[
+88.2585,
+24.4224
+],
+[
+88.258,
+24.4214
+]
+]
+],
+[
+"ラーナーガート〜ゲーデー線（バングラデシュ国境）",
+[
+[
+88.569,
+23.1748
+],
+[
+88.6328,
+23.2716
+],
+[
+88.6347,
+23.277
+],
+[
+88.6466,
+23.3386
+],
+[
+88.6489,
+23.3447
+],
+[
+88.6593,
+23.3607
+],
+[
+88.6758,
+23.3771
+],
+[
+88.7045,
+23.3939
+],
+[
+88.7091,
+23.3982
+],
+[
+88.7148,
+23.4094
+],
+[
+88.7186,
+23.4139
+],
+[
+88.7335,
+23.4222
+],
+[
+88.7391,
+23.427
+],
+[
+88.7794,
+23.4713
+],
+[
+88.7837,
+23.4796
+],
+[
+88.7877,
+23.4937
+],
+[
+88.7866,
+23.4901
+]
+]
+],
+[
+"セアルダー〜バラサート〜ボンガーオン・ハスナーバード線",
+[
+[
+88.4128,
+22.638
+],
+[
+88.4365,
+22.6791
+],
+[
+88.5092,
+22.7485
+],
+[
+88.6479,
+22.8393
+],
+[
+88.6534,
+22.8408
+],
+[
+88.6927,
+22.8429
+],
+[
+88.7515,
+22.8583
+],
+[
+88.7551,
+22.8605
+],
+[
+88.7626,
+22.8713
+],
+[
+88.7592,
+22.8872
+],
+[
+88.7596,
+22.8899
+],
+[
+88.7787,
+22.9265
+],
+[
+88.7877,
+22.9747
+],
+[
+88.8242,
+23.0317
+],
+[
+88.8294,
+23.0331
+],
+[
+88.8324,
+23.0307
+]
+]
+],
+[
+"ラーナーガート〜ボンガーオン線",
+[
+[
+88.569,
+23.1748
+],
+[
+88.5704,
+23.1765
+],
+[
+88.5657,
+23.169
+],
+[
+88.5677,
+23.1654
+],
+[
+88.7194,
+23.0942
+],
+[
+88.7498,
+23.0584
+],
+[
+88.7973,
+23.0463
+],
+[
+88.8189,
+23.0441
+],
+[
+88.8221,
+23.0421
+],
+[
+88.8324,
+23.0307
+]
+]
+],
+[
+"シリーグリー〜アリープルドゥアール線（ドゥアールス線）",
+[
+[
+88.4135,
+26.7237
+],
+[
+88.4092,
+26.7316
+],
+[
+88.3989,
+26.799
+],
+[
+88.4188,
+26.8123
+],
+[
+88.4402,
+26.8423
+],
+[
+88.4531,
+26.8535
+],
+[
+88.4544,
+26.8594
+],
+[
+88.4603,
+26.8712
+],
+[
+88.4607,
+26.8773
+],
+[
+88.4625,
+26.8789
+],
+[
+88.4721,
+26.881
+],
+[
+88.4834,
+26.8816
+],
+[
+88.4912,
+26.877
+],
+[
+88.4977,
+26.8759
+],
+[
+88.5084,
+26.8696
+],
+[
+88.5201,
+26.8698
+],
+[
+88.5268,
+26.8721
+],
+[
+88.5352,
+26.872
+],
+[
+88.5408,
+26.8742
+],
+[
+88.551,
+26.8688
+],
+[
+88.5729,
+26.867
+],
+[
+88.6071,
+26.8765
+],
+[
+88.6143,
+26.8743
+],
+[
+88.6285,
+26.8653
+],
+[
+88.6566,
+26.8625
+],
+[
+88.6723,
+26.8589
+],
+[
+88.6919,
+26.864
+],
+[
+88.7033,
+26.8631
+],
+[
+88.7123,
+26.8688
+],
+[
+88.7184,
+26.8702
+],
+[
+88.7298,
+26.8765
+],
+[
+88.7392,
+26.8783
+],
+[
+88.7481,
+26.8836
+],
+[
+88.7753,
+26.8862
+],
+[
+88.7841,
+26.8817
+],
+[
+88.8076,
+26.8827
+],
+[
+88.8155,
+26.8851
+],
+[
+88.8251,
+26.8846
+],
+[
+88.8309,
+26.8865
+],
+[
+88.8364,
+26.8858
+],
+[
+88.8447,
+26.8879
+],
+[
+88.857,
+26.8881
+],
+[
+88.866,
+26.8961
+],
+[
+88.8765,
+26.9003
+],
+[
+88.89,
+26.8973
+],
+[
+88.8987,
+26.8971
+],
+[
+88.9096,
+26.887
+],
+[
+88.9825,
+26.8782
+],
+[
+88.9868,
+26.8767
+],
+[
+88.9901,
+26.8716
+],
+[
+88.9995,
+26.8682
+],
+[
+89.0092,
+26.8576
+],
+[
+89.0143,
+26.8323
+],
+[
+89.0413,
+26.7541
+],
+[
+89.045,
+26.7509
+],
+[
+89.0986,
+26.7269
+],
+[
+89.1205,
+26.7212
+],
+[
+89.1618,
+26.7034
+],
+[
+89.1956,
+26.6911
+],
+[
+89.2161,
+26.6876
+],
+[
+89.2807,
+26.6953
+],
+[
+89.2824,
+26.6975
+],
+[
+89.2886,
+26.7308
+],
+[
+89.2912,
+26.7335
+],
+[
+89.3366,
+26.7318
+],
+[
+89.3611,
+26.7197
+],
+[
+89.3786,
+26.7179
+],
+[
+89.3836,
+26.7137
+],
+[
+89.3879,
+26.7058
+],
+[
+89.399,
+26.6926
+],
+[
+89.4019,
+26.6908
+],
+[
+89.4121,
+26.6881
+],
+[
+89.4407,
+26.6912
+],
+[
+89.4441,
+26.6905
+],
+[
+89.4675,
+26.6752
+],
+[
+89.4989,
+26.6417
+],
+[
+89.5012,
+26.6351
+],
+[
+89.5047,
+26.6313
+],
+[
+89.5251,
+26.6286
+],
+[
+89.5281,
+26.6263
+],
+[
+89.5293,
+26.6137
+],
+[
+89.525,
+26.5968
+],
+[
+89.5246,
+26.5892
+],
+[
+89.5288,
+26.5816
+],
+[
+89.5329,
+26.5524
+],
+[
+89.5365,
+26.5396
+],
+[
+89.5339,
+26.5236
+]
+]
+],
+[
+"ニュー・マール〜チャングラバンダー〜ニュー・クーチベハール線",
+[
+[
+88.7235,
+26.873
+],
+[
+88.7252,
+26.8738
+],
+[
+88.7192,
+26.8699
+],
+[
+88.7202,
+26.866
+],
+[
+88.7387,
+26.8657
+],
+[
+88.7418,
+26.8641
+],
+[
+88.7433,
+26.861
+],
+[
+88.7386,
+26.7557
+],
+[
+88.7472,
+26.7418
+],
+[
+88.7593,
+26.7381
+],
+[
+88.7699,
+26.7282
+],
+[
+88.7721,
+26.7236
+],
+[
+88.7627,
+26.6529
+],
+[
+88.7709,
+26.5694
+],
+[
+88.7937,
+26.5408
+],
+[
+88.7987,
+26.5362
+],
+[
+88.8013,
+26.5194
+],
+[
+88.8058,
+26.5134
+],
+[
+88.8115,
+26.5096
+],
+[
+88.8223,
+26.4854
+],
+[
+88.8923,
+26.4501
+],
+[
+88.8974,
+26.445
+],
+[
+88.9057,
+26.4329
+],
+[
+88.9211,
+26.4109
+],
+[
+88.9211,
+26.4108
+],
+[
+88.9057,
+26.4329
+],
+[
+88.9121,
+26.43
+],
+[
+88.9247,
+26.4328
+],
+[
+88.9269,
+26.4352
+],
+[
+88.9359,
+26.4546
+],
+[
+88.9395,
+26.4579
+],
+[
+88.9821,
+26.4676
+],
+[
+89.0614,
+26.4523
+],
+[
+89.0934,
+26.4355
+],
+[
+89.1509,
+26.4278
+],
+[
+89.2031,
+26.3597
+],
+[
+89.2065,
+26.3575
+],
+[
+89.2103,
+26.3578
+],
+[
+89.2384,
+26.3739
+],
+[
+89.2439,
+26.3748
+],
+[
+89.2682,
+26.3719
+],
+[
+89.2843,
+26.357
+],
+[
+89.2883,
+26.355
+],
+[
+89.3606,
+26.3465
+],
+[
+89.3657,
+26.3484
+],
+[
+89.4017,
+26.3757
+],
+[
+89.4066,
+26.377
+],
+[
+89.4607,
+26.3598
+],
+[
+89.4691,
+26.353
+]
+]
+],
+[
+"アリープルドゥアール〜バーマンハート線",
+[
+[
+89.5339,
+26.5236
+],
+[
+89.5319,
+26.5137
+],
+[
+89.5203,
+26.476
+],
+[
+89.5187,
+26.4671
+],
+[
+89.5193,
+26.4603
+],
+[
+89.5119,
+26.4251
+],
+[
+89.4979,
+26.4048
+],
+[
+89.4958,
+26.391
+],
+[
+89.4921,
+26.3846
+],
+[
+89.4873,
+26.367
+],
+[
+89.4831,
+26.364
+],
+[
+89.4631,
+26.3643
+],
+[
+89.4605,
+26.3621
+],
+[
+89.4617,
+26.3592
+],
+[
+89.4746,
+26.3474
+],
+[
+89.4672,
+26.3323
+],
+[
+89.4566,
+26.321
+],
+[
+89.4548,
+26.2906
+],
+[
+89.4574,
+26.2832
+],
+[
+89.455,
+26.2736
+],
+[
+89.4854,
+26.2307
+],
+[
+89.4802,
+26.1834
+],
+[
+89.4662,
+26.1458
+],
+[
+89.4763,
+26.0343
+],
+[
+89.4794,
+26.0312
+],
+[
+89.4837,
+26.0315
+],
+[
+89.5405,
+26.0674
+],
+[
+89.5854,
+26.0705
+]
+]
+],
+[
+"ニュー・ジャルパーイーグリー〜ハルディバーリー線（バングラデシュ方面）",
+[
+[
+88.4433,
+26.6828
+],
+[
+88.4589,
+26.6838
+],
+[
+88.4669,
+26.6788
+],
+[
+88.4775,
+26.6754
+],
+[
+88.4978,
+26.6534
+],
+[
+88.5522,
+26.6015
+],
+[
+88.591,
+26.5892
+],
+[
+88.6639,
+26.5316
+],
+[
+88.7193,
+26.5215
+],
+[
+88.7236,
+26.519
+],
+[
+88.7312,
+26.4989
+],
+[
+88.7291,
+26.4845
+],
+[
+88.73,
+26.478
+],
+[
+88.742,
+26.4658
+],
+[
+88.7442,
+26.4615
+],
+[
+88.7588,
+26.4193
+],
+[
+88.7614,
+26.3939
+],
+[
+88.7759,
+26.3778
+],
+[
+88.7825,
+26.3353
+]
+]
+],
+[
+"ニュー・ボーンガーイーガーオン〜ジョーギーゴーパー〜ドゥブリー線",
+[
+[
+90.5375,
+26.4752
+],
+[
+90.541,
+26.4726
+],
+[
+90.5484,
+26.4513
+],
+[
+90.5744,
+26.4306
+],
+[
+90.5864,
+26.4072
+],
+[
+90.6165,
+26.372
+],
+[
+90.6351,
+26.3629
+],
+[
+90.6465,
+26.353
+],
+[
+90.6485,
+26.3488
+],
+[
+90.6435,
+26.3243
+],
+[
+90.6244,
+26.2997
+],
+[
+90.6091,
+26.2764
+],
+[
+90.6059,
+26.2742
+],
+[
+90.5969,
+26.2735
+],
+[
+90.5933,
+26.2712
+],
+[
+90.578,
+26.2448
+]
+]
+],
+[
+"ニュー・ボーンガーイーガーオン〜ジョーギーゴーパー〜ドゥブリー線",
+[
+[
+90.578,
+26.2448
+],
+[
+90.5933,
+26.2712
+],
+[
+90.5969,
+26.2735
+],
+[
+90.6059,
+26.2742
+],
+[
+90.6091,
+26.2764
+],
+[
+90.6244,
+26.2997
+],
+[
+90.6435,
+26.3243
+],
+[
+90.645,
+26.3277
+],
+[
+90.6484,
+26.3471
+],
+[
+90.6474,
+26.3519
+],
+[
+90.6354,
+26.3625
+],
+[
+90.6194,
+26.3695
+],
+[
+90.6118,
+26.377
+],
+[
+90.608,
+26.3787
+],
+[
+90.587,
+26.3759
+],
+[
+90.5568,
+26.3781
+],
+[
+90.5532,
+26.3769
+],
+[
+90.5468,
+26.3714
+],
+[
+90.5286,
+26.3645
+],
+[
+90.5032,
+26.3343
+],
+[
+90.4777,
+26.3256
+],
+[
+90.4637,
+26.3147
+],
+[
+90.4308,
+26.2663
+],
+[
+90.3973,
+26.2553
+],
+[
+90.3596,
+26.232
+],
+[
+90.303,
+26.2144
+],
+[
+90.2962,
+26.2169
+],
+[
+90.2637,
+26.2435
+],
+[
+90.2587,
+26.2441
+],
+[
+90.2298,
+26.2418
+],
+[
+90.1125,
+26.2018
+],
+[
+90.1084,
+26.1977
+],
+[
+90.1023,
+26.1813
+],
+[
+90.0596,
+26.1575
+],
+[
+89.9853,
+26.0729
+],
+[
+89.9807,
+26.0706
+],
+[
+89.9687,
+26.0695
+],
+[
+89.9602,
+26.0753
+],
+[
+89.954,
+26.0774
+]
+]
+],
+[
+"ドゥブリー線（ファキーラーグラーム〜ドゥブリー）",
+[
+[
+90.184,
+26.3634
+],
+[
+90.1304,
+26.3475
+],
+[
+90.0431,
+26.2918
+],
+[
+89.9623,
+26.2586
+],
+[
+89.9245,
+26.2237
+],
+[
+89.9047,
+26.2011
+],
+[
+89.8965,
+26.1649
+],
+[
+89.8936,
+26.1593
+],
+[
+89.8399,
+26.1112
+],
+[
+89.8293,
+26.1077
+],
+[
+89.8368,
+26.1094
+],
+[
+89.9598,
+26.0756
+],
+[
+89.9626,
+26.0732
+],
+[
+89.964,
+26.0696
+],
+[
+89.9637,
+26.0489
+],
+[
+89.9785,
+26.0215
+]
+]
+],
+[
+"チャーパルムク〜シルガート線",
+[
+[
+92.5109,
+26.2036
+],
+[
+92.5171,
+26.2016
+],
+[
+92.5199,
+26.2035
+],
+[
+92.5209,
+26.2141
+],
+[
+92.5192,
+26.2224
+],
+[
+92.5349,
+26.2407
+],
+[
+92.542,
+26.2454
+],
+[
+92.5957,
+26.2718
+],
+[
+92.6537,
+26.3209
+],
+[
+92.6728,
+26.3565
+],
+[
+92.6547,
+26.3222
+],
+[
+92.6537,
+26.3209
+],
+[
+92.6529,
+26.3203
+],
+[
+92.6565,
+26.3223
+],
+[
+92.6734,
+26.3247
+],
+[
+92.6852,
+26.334
+],
+[
+92.687,
+26.3391
+],
+[
+92.6929,
+26.3466
+],
+[
+92.7017,
+26.3491
+],
+[
+92.7045,
+26.3487
+],
+[
+92.709,
+26.3446
+],
+[
+92.7275,
+26.3361
+],
+[
+92.7462,
+26.3381
+],
+[
+92.798,
+26.37
+],
+[
+92.817,
+26.3864
+],
+[
+92.8271,
+26.4025
+],
+[
+92.8566,
+26.4204
+],
+[
+92.8935,
+26.4343
+],
+[
+92.9258,
+26.4512
+],
+[
+92.9541,
+26.4502
+],
+[
+92.9654,
+26.4483
+],
+[
+92.9757,
+26.4539
+],
+[
+92.9854,
+26.4818
+],
+[
+92.9943,
+26.5282
+],
+[
+92.9915,
+26.545
+],
+[
+92.9904,
+26.5862
+],
+[
+92.988,
+26.5886
+],
+[
+92.9788,
+26.59
+],
+[
+92.9716,
+26.5969
+],
+[
+92.9572,
+26.5982
+],
+[
+92.9379,
+26.5975
+],
+[
+92.9309,
+26.5996
+],
+[
+92.9286,
+26.6031
+],
+[
+92.9306,
+26.6093
+]
+]
+],
+[
+"センチョーア〜マイラーバーリー線",
+[
+[
+92.6426,
+26.3114
+],
+[
+92.6547,
+26.3222
+],
+[
+92.6857,
+26.3803
+],
+[
+92.7176,
+26.3939
+],
+[
+92.7268,
+26.4009
+],
+[
+92.7413,
+26.4064
+],
+[
+92.7425,
+26.4096
+],
+[
+92.7393,
+26.4195
+],
+[
+92.7297,
+26.4225
+],
+[
+92.707,
+26.421
+],
+[
+92.7017,
+26.4233
+],
+[
+92.6873,
+26.4359
+],
+[
+92.6245,
+26.4436
+],
+[
+92.6157,
+26.4428
+],
+[
+92.595,
+26.4592
+],
+[
+92.5756,
+26.4676
+],
+[
+92.55,
+26.4698
+],
+[
+92.5446,
+26.4675
+],
+[
+92.5108,
+26.4664
+],
+[
+92.4881,
+26.4567
+],
+[
+92.455,
+26.4542
+],
+[
+92.4457,
+26.4512
+],
+[
+92.4212,
+26.4514
+]
+]
+],
+[
+"バライグラーム〜ドゥラブチェラー線",
+[
+[
+92.3412,
+24.6826
+],
+[
+92.3409,
+24.6786
+],
+[
+92.341,
+24.6795
+],
+[
+92.3411,
+24.6789
+],
+[
+92.3415,
+24.678
+],
+[
+92.3426,
+24.6772
+],
+[
+92.3656,
+24.6763
+],
+[
+92.384,
+24.6674
+],
+[
+92.4043,
+24.6622
+],
+[
+92.4118,
+24.6615
+],
+[
+92.4136,
+24.6602
+],
+[
+92.4089,
+24.647
+],
+[
+92.4046,
+24.6403
+],
+[
+92.3953,
+24.6036
+],
+[
+92.4002,
+24.5919
+],
+[
+92.4004,
+24.5827
+],
+[
+92.4116,
+24.568
+],
+[
+92.4205,
+24.5644
+],
+[
+92.4279,
+24.552
+],
+[
+92.4285,
+24.5427
+],
+[
+92.4248,
+24.5215
+],
+[
+92.4267,
+24.508
+],
+[
+92.432,
+24.4986
+],
+[
+92.4328,
+24.4898
+]
+]
+],
+[
+"ドゥードナイ〜メーンディパタール線（メーガーラヤ州で最初の鉄道）",
+[
+[
+90.762,
+26.0015
+],
+[
+90.7707,
+25.9918
+],
+[
+90.7719,
+25.9888
+],
+[
+90.7689,
+25.97
+],
+[
+90.7663,
+25.9666
+],
+[
+90.733,
+25.9596
+],
+[
+90.719,
+25.9544
+],
+[
+90.6997,
+25.9498
+],
+[
+90.6822,
+25.9426
+],
+[
+90.6717,
+25.9341
+],
+[
+90.6467,
+25.9254
+],
+[
+90.6298,
+25.9115
+]
+]
+],
+[
+"フルカティン〜ジョールハート〜マリヤーニー線",
+[
+[
+94.0005,
+26.4613
+],
+[
+94.0037,
+26.469
+],
+[
+94.043,
+26.5195
+],
+[
+94.0666,
+26.537
+],
+[
+94.097,
+26.5624
+],
+[
+94.1453,
+26.5777
+],
+[
+94.2103,
+26.6064
+],
+[
+94.2224,
+26.6081
+],
+[
+94.2666,
+26.6223
+],
+[
+94.3133,
+26.6564
+],
+[
+94.3131,
+26.6607
+],
+[
+94.306,
+26.6738
+],
+[
+94.304,
+26.6763
+],
+[
+94.3003,
+26.6781
+],
+[
+94.2794,
+26.6869
+],
+[
+94.2772,
+26.6879
+],
+[
+94.2744,
+26.6917
+],
+[
+94.2735,
+26.6925
+],
+[
+94.2576,
+26.7005
+],
+[
+94.2337,
+26.7085
+],
+[
+94.2331,
+26.7095
+],
+[
+94.2331,
+26.7143
+],
+[
+94.2329,
+26.7153
+],
+[
+94.229,
+26.7242
+],
+[
+94.2275,
+26.727
+],
+[
+94.227,
+26.7282
+],
+[
+94.2256,
+26.7384
+],
+[
+94.2247,
+26.7408
+],
+[
+94.2246,
+26.7415
+],
+[
+94.2243,
+26.7435
+],
+[
+94.2231,
+26.7478
+],
+[
+94.2209,
+26.751
+],
+[
+94.2178,
+26.7509
+],
+[
+94.2198,
+26.7514
+],
+[
+94.2209,
+26.751
+],
+[
+94.2217,
+26.7502
+],
+[
+94.2231,
+26.7478
+],
+[
+94.227,
+26.7282
+],
+[
+94.229,
+26.7242
+],
+[
+94.2329,
+26.7153
+],
+[
+94.2331,
+26.7095
+],
+[
+94.2334,
+26.709
+],
+[
+94.2337,
+26.7085
+],
+[
+94.2347,
+26.708
+],
+[
+94.2576,
+26.7005
+],
+[
+94.2729,
+26.6928
+],
+[
+94.2735,
+26.6925
+],
+[
+94.2772,
+26.6879
+],
+[
+94.3003,
+26.6781
+],
+[
+94.3028,
+26.677
+],
+[
+94.304,
+26.6763
+],
+[
+94.3048,
+26.6757
+],
+[
+94.306,
+26.6738
+],
+[
+94.3108,
+26.6639
+],
+[
+94.3131,
+26.6607
+],
+[
+94.314,
+26.6585
+],
+[
+94.3133,
+26.6564
+],
+[
+94.3085,
+26.6528
+]
+]
+],
+[
+"シマルグリー〜モーラーンハート〜ディブルーガル線",
+[
+[
+94.756,
+26.9174
+],
+[
+94.7539,
+26.9168
+],
+[
+94.7608,
+26.9194
+],
+[
+94.7643,
+26.9235
+],
+[
+94.7647,
+26.9317
+],
+[
+94.7629,
+26.9346
+],
+[
+94.7475,
+26.9419
+],
+[
+94.7413,
+26.9464
+],
+[
+94.717,
+26.9552
+],
+[
+94.678,
+26.9794
+],
+[
+94.6614,
+26.9828
+],
+[
+94.6457,
+26.9879
+],
+[
+94.6436,
+26.9896
+],
+[
+94.6433,
+26.9922
+],
+[
+94.6501,
+27.0003
+],
+[
+94.6578,
+27.0054
+],
+[
+94.6685,
+27.0209
+],
+[
+94.671,
+27.0339
+],
+[
+94.6757,
+27.0454
+],
+[
+94.6891,
+27.0596
+],
+[
+94.7556,
+27.0715
+],
+[
+94.8054,
+27.1054
+],
+[
+94.8511,
+27.1128
+],
+[
+94.8753,
+27.1319
+],
+[
+94.9319,
+27.1974
+],
+[
+94.9322,
+27.2006
+],
+[
+94.895,
+27.3027
+],
+[
+94.8922,
+27.3056
+],
+[
+94.8608,
+27.322
+],
+[
+94.856,
+27.3256
+],
+[
+94.8226,
+27.3699
+],
+[
+94.8211,
+27.3745
+],
+[
+94.822,
+27.3776
+],
+[
+94.825,
+27.3805
+],
+[
+94.872,
+27.4066
+],
+[
+94.8759,
+27.4106
+],
+[
+94.8892,
+27.4309
+],
+[
+94.9024,
+27.4381
+],
+[
+94.9132,
+27.4504
+],
+[
+94.9269,
+27.4565
+],
+[
+94.9371,
+27.4649
+]
+]
+],
+[
+"マークム〜ダーンガリー線（デーホーリヤー・サディヤー方面）",
+[
+[
+95.4393,
+27.4871
+],
+[
+95.4422,
+27.4877
+],
+[
+95.4625,
+27.5004
+],
+[
+95.4748,
+27.506
+],
+[
+95.4949,
+27.534
+],
+[
+95.5384,
+27.5535
+],
+[
+95.5549,
+27.5699
+],
+[
+95.557,
+27.5885
+],
+[
+95.5587,
+27.6361
+],
+[
+95.5602,
+27.6438
+],
+[
+95.5624,
+27.6477
+],
+[
+95.5635,
+27.6568
+],
+[
+95.5619,
+27.6962
+],
+[
+95.568,
+27.7093
+]
+]
+],
+[
+"マークム〜ディグボイ〜レードー線",
+[
+[
+95.4393,
+27.4871
+],
+[
+95.4377,
+27.4871
+],
+[
+95.5899,
+27.451
+],
+[
+95.6049,
+27.4427
+],
+[
+95.608,
+27.4376
+],
+[
+95.6104,
+27.4149
+],
+[
+95.613,
+27.4114
+],
+[
+95.6134,
+27.4065
+],
+[
+95.6167,
+27.3994
+],
+[
+95.6161,
+27.3874
+],
+[
+95.6184,
+27.379
+],
+[
+95.6181,
+27.3737
+],
+[
+95.6208,
+27.3706
+],
+[
+95.6392,
+27.3678
+],
+[
+95.6462,
+27.3565
+],
+[
+95.6589,
+27.2906
+],
+[
+95.6686,
+27.2863
+],
+[
+95.6799,
+27.2935
+],
+[
+95.6925,
+27.2958
+],
+[
+95.7034,
+27.288
+],
+[
+95.7144,
+27.2827
+],
+[
+95.7302,
+27.2907
+],
+[
+95.7386,
+27.2911
+]
+]
+],
+[
+"テーズプル〜バールクポーン線（ランガーパラー・北の支線）",
+[
+[
+92.6822,
+26.8209
+],
+[
+92.6902,
+26.826
+],
+[
+92.7077,
+26.8234
+],
+[
+92.72,
+26.8235
+],
+[
+92.7328,
+26.8243
+],
+[
+92.7414,
+26.8285
+],
+[
+92.7618,
+26.82
+],
+[
+92.7836,
+26.8197
+],
+[
+92.7888,
+26.8272
+],
+[
+92.7811,
+26.8492
+],
+[
+92.7886,
+26.8562
+],
+[
+92.7948,
+26.8701
+],
+[
+92.8071,
+26.9328
+],
+[
+92.8039,
+26.9442
+],
+[
+92.7935,
+26.9523
+],
+[
+92.7836,
+26.9647
+],
+[
+92.7764,
+26.969
+],
+[
+92.7614,
+26.9705
+],
+[
+92.7526,
+26.9775
+],
+[
+92.7105,
+26.9785
+],
+[
+92.6763,
+26.9825
+],
+[
+92.6592,
+26.9878
+],
+[
+92.6465,
+26.9945
+],
+[
+92.645,
+26.9968
+]
+]
+],
+[
+"テーズプル〜バールクポーン線（ランガーパラー・北の支線）",
+[
+[
+92.6822,
+26.8209
+],
+[
+92.6803,
+26.8161
+],
+[
+92.6813,
+26.8142
+],
+[
+92.684,
+26.8113
+],
+[
+92.6977,
+26.803
+],
+[
+92.704,
+26.7875
+],
+[
+92.708,
+26.7815
+],
+[
+92.7197,
+26.7739
+],
+[
+92.721,
+26.7659
+],
+[
+92.7258,
+26.7519
+],
+[
+92.7264,
+26.7152
+],
+[
+92.754,
+26.6927
+],
+[
+92.7645,
+26.6779
+]
+]
+],
+[
+"トゥプル〜インパール線（建設中）",
+[
+[
+93.4887,
+24.8357
+],
+[
+93.5133,
+24.8312
+],
+[
+93.522,
+24.8235
+],
+[
+93.5373,
+24.8167
+],
+[
+93.5493,
+24.8168
+],
+[
+93.5555,
+24.8212
+],
+[
+93.5667,
+24.8384
+],
+[
+93.5714,
+24.857
+],
+[
+93.5732,
+24.8611
+],
+[
+93.5765,
+24.8644
+],
+[
+93.5825,
+24.8655
+],
+[
+93.5926,
+24.8629
+],
+[
+93.5986,
+24.8655
+],
+[
+93.6109,
+24.8658
+],
+[
+93.6157,
+24.8689
+],
+[
+93.6206,
+24.8694
+],
+[
+93.6306,
+24.8622
+],
+[
+93.6352,
+24.8551
+],
+[
+93.6476,
+24.8437
+],
+[
+93.6507,
+24.8175
+],
+[
+93.6533,
+24.8078
+],
+[
+93.6597,
+24.7987
+],
+[
+93.6639,
+24.7975
+],
+[
+93.667,
+24.7985
+],
+[
+93.693,
+24.8187
+],
+[
+93.7005,
+24.8233
+],
+[
+93.7084,
+24.8261
+],
+[
+93.7132,
+24.8297
+],
+[
+93.7165,
+24.8343
+],
+[
+93.7207,
+24.8476
+],
+[
+93.7262,
+24.8544
+],
+[
+93.73,
+24.8552
+],
+[
+93.7884,
+24.8229
+],
+[
+93.7929,
+24.8229
+],
+[
+93.8018,
+24.8282
+],
+[
+93.8064,
+24.8284
+],
+[
+93.8151,
+24.8215
+],
+[
+93.841,
+24.8106
+],
+[
+93.8433,
+24.8063
+],
+[
+93.8518,
+24.7732
+],
+[
+93.8557,
+24.769
+],
+[
+93.862,
+24.7656
+]
+]
+],
+[
+"マールダー〜バールルガート線",
+[
+[
+88.0976,
+25.1699
+],
+[
+88.0934,
+25.1743
+],
+[
+88.0921,
+25.1782
+],
+[
+88.0932,
+25.1822
+],
+[
+88.0964,
+25.1852
+],
+[
+88.1257,
+25.1967
+],
+[
+88.1328,
+25.1983
+],
+[
+88.2045,
+25.2275
+],
+[
+88.2174,
+25.2285
+],
+[
+88.287,
+25.2669
+],
+[
+88.2998,
+25.28
+],
+[
+88.3072,
+25.294
+],
+[
+88.3308,
+25.324
+],
+[
+88.3475,
+25.3425
+],
+[
+88.3542,
+25.3537
+],
+[
+88.3592,
+25.3569
+],
+[
+88.3724,
+25.3594
+],
+[
+88.3746,
+25.3616
+],
+[
+88.381,
+25.3772
+],
+[
+88.3834,
+25.3797
+],
+[
+88.4137,
+25.3911
+],
+[
+88.4546,
+25.3954
+],
+[
+88.4598,
+25.3944
+],
+[
+88.4768,
+25.3833
+],
+[
+88.4799,
+25.3826
+],
+[
+88.5322,
+25.3942
+],
+[
+88.5365,
+25.3941
+],
+[
+88.6227,
+25.3505
+],
+[
+88.649,
+25.3301
+],
+[
+88.7182,
+25.3175
+],
+[
+88.7218,
+25.3134
+],
+[
+88.7283,
+25.2969
+],
+[
+88.7491,
+25.266
+],
+[
+88.7585,
+25.2317
+]
+]
+]
+],
+"tol": 0.02
+}
+]
+}
