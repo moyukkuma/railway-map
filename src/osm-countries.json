@@ -82,8 +82,7 @@
   "name": "江蘇省",
   "url": "https://download.geofabrik.de/asia/china/jiangsu/jiangsu-latest.osm.pbf",
   "spurs": true,
-  "routes": true,
-  "hold": true
+  "routes": true
  },
  "sh": {
   "name": "上海市",

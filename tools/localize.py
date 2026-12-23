@@ -41,6 +41,7 @@ def apply(root,region,ls):
             q=re.search('[(（]([^)）]+)',s['name']);q=q[1] if q else s['name'];own=jn(re.sub('駅$','',q))
         old=v.get('old') if not v.get('on') or line in v['on'] else None;n=v.get('name') or own or han.get(k) or (jn(s['name']) if not HG.search(s['name']) else k)
         if HG.search(n): n=kana(re.sub(r'\(.*?\)|역$','',n).strip()) or n
+        if O.get('script')=='zh': n=re.sub(r'(駅|站)?[（(](在建|建設中|規劃中|規画中|計画中|预留|予留|封閉改造中)[)）]$','',n)
         r=dict(name=n,ll=s['ll'],status='abolished' if '폐지' in k else s['status'],rank=v.get('rank',s['rank']),_k=k)
         y=kana(re.sub(r'\(.*?\)|역$','',k).strip())
         if y and HG.search(k) and y!=n and O.get('script')!='zh': r['kana']=y
@@ -146,6 +147,6 @@ def apply(root,region,ls):
         for s in ss: s.pop('_k')
         out.append(dict(id=f"{region}-{hashlib.sha1(a['name'].encode()).hexdigest()[:8]}",name=a['name'],nickname=a.get('nickname',''),operator=a['operator'],kind='rail',color=a['color'],colorSource='custom',status=a['status'],region=region,summary=a['text'],paths=[dict(status=a['status'],approx=True,coords=[s['ll'] for s in ss])],branches=[dict(title='両端の駅',stations=ss)],sources=[[u.rsplit('/',1)[1].replace('_',' ')+' - Wikipedia',u] for u in a['wiki']]))
     for a in O.get('addRaw',[]):   # OSMに無い線を、駅の位置を指定して概略で描く
-        out.append(dict(id=f"{region}-{hashlib.sha1(a['name'].encode()).hexdigest()[:8]}",name=a['name'],operator=a['operator'],kind='rail',color=a['color'],colorSource='custom',status=a['status'],region=region,summary=a['text'],paths=[dict(status=a['status'],approx=True,coords=a.get('coords') or [c for _,c in a['stations']])],branches=[dict(title='駅跡（概略の位置）',stations=[dict(name=n,ll=c,status=a['status'],rank=2) for n,c in a['stations']])],sources=a['src']))
+        out.append(dict(id=f"{region}-{hashlib.sha1(a['name'].encode()).hexdigest()[:8]}",name=a['name'],operator=a['operator'],kind='rail',color=a['color'],colorSource='custom',status=a['status'],region=region,summary=a['text'],paths=[dict(status=a['status'],approx=True,coords=a.get('coords') or [c for _,c in a['stations']])],branches=[dict(title='駅跡（概略の位置）',stations=[dict(name=n,ll=c,status=a['status'],rank=2) for n,c in a['stations']])],sources=a.get('src') or []))
     if miss: print(f'日本語名が付いていないもの（{region}）:',len(miss),' '.join(sorted(miss)))
     return out
