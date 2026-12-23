@@ -50,7 +50,7 @@ function railLayers(){
  const L=[],T=I.tilesets.map(t=>t.id),src=t=>({source:'r-'+t,'source-layer':'lines'}),ss=t=>({source:'r-'+t,'source-layer':'stations'});
  for(const t of T)L.push({id:'hi-'+t,type:'line',...src(t),filter:['==',['get','id'],curLine],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#ffd400','line-width':width(17),'line-opacity':.85}});
  for(const s of ORDER)STYLE[s].forEach(([c,w,da,round],i)=>{for(const t of T)L.push({id:`l-${s}-${i}-${t}`,type:'line',...src(t),filter:['all',['==',['get','s'],s],kindF()],
-   layout:{'line-cap':da&&!round?'butt':'round','line-join':'round'},paint:{'line-color':c||['get','c'],'line-width':width(w),...(da?{'line-dasharray':da.map(v=>v/w)}:{}),...(c?{}:{'line-opacity':['case',['has','a'],.75,1]})}})});
+   layout:{'line-cap':da&&!round?'butt':'round','line-join':'round','line-sort-key':['case',['has','u'],0,1]},paint:{'line-color':c||['get','c'],'line-width':width(w),...(da?{'line-dasharray':da.map(v=>v/w)}:{}),...(c?{}:{'line-opacity':['case',['has','a'],.75,1]})}})});
  for(const t of T)L.push({id:'st-'+t,type:'circle',...ss(t),minzoom:5.4,filter:stF(),paint:{
    'circle-radius':['interpolate',['linear'],['zoom'],5.4,['match',['get','r'],0,3,1.5],9,['match',['get','r'],0,5.5,1,4,2.6],13,['match',['get','r'],0,8,1,6.5,5]],
    'circle-color':['match',['get','s'],'abolished',INK,['suspended','planned','construction','unbuilt'],'#7b8886','#fff'],
@@ -61,7 +61,7 @@ function railLayers(){
  const stName=(t,k,f,z,size)=>({id:`${k}-${t}`,type:'symbol',...ss(t),minzoom:z,filter:['all',f,stF()],layout:{'text-field':['get','l'],'text-font':FONT,'text-size':size,'text-variable-anchor':['left','right','bottom','top'],'text-radial-offset':.75,'text-justify':'auto','text-padding':3,'text-max-width':20,'symbol-sort-key':['get','r']},paint:{'text-color':['match',['get','s'],'brt',['get','c'],'abolished','#51605d',INK],'text-halo-color':'#fff','text-halo-width':1.8}});
  for(const t of T)L.push(stName(t,'n3',['==',['get','r'],3],13.4,12));
  for(const t of T)L.push(stName(t,'n2',['==',['get','r'],2],9.6,['interpolate',['linear'],['zoom'],9.6,11.5,14,14.5]));
- for(const t of T)L.push({id:'ln-'+t,type:'symbol',...src(t),minzoom:7.2,filter:['all',kindF(),['!=',['get','s'],'road']],layout:{'symbol-placement':'line','symbol-spacing':330,'text-field':NAME,'text-font':FONT,'text-size':12.5,'text-max-angle':32,'text-padding':6},paint:{'text-color':['get','c'],'text-halo-color':'#fff','text-halo-width':2}});
+ for(const t of T)L.push({id:'ln-'+t,type:'symbol',...src(t),minzoom:7.2,filter:['all',kindF(),['!=',['get','s'],'road'],['!',['has','u']]],layout:{'symbol-placement':'line','symbol-spacing':330,'text-field':NAME,'text-font':FONT,'text-size':12.5,'text-max-angle':32,'text-padding':6},paint:{'text-color':['get','c'],'text-halo-color':'#fff','text-halo-width':2}});
  for(const t of T)L.push(stName(t,'n1',['<',['get','r'],2],5.6,['interpolate',['linear'],['zoom'],5.6,['match',['get','r'],0,12,11],12,['match',['get','r'],0,17,15]]));
  return L;
 }

@@ -1,6 +1,6 @@
 # 鉄道路線図マップ
 
-日本・樺太・台湾の鉄道を、現役線・廃線・計画線・未成線まで描き分けた路線図マップです。
+日本・樺太・台湾・北朝鮮の鉄道を、現役線・廃線・計画線・未成線まで描き分けた路線図マップです。
 MapLibre GL JS と PMTiles で作っていて、サーバーのプログラムは不要です。GitHub Pages にそのまま置けます。
 
 ## GitHub Pages に置く
@@ -31,6 +31,7 @@ MapLibre GL JS と PMTiles で作っていて、サーバーのプログラム�
 | `src/config.json` | 地域、表示範囲、利用条件の一覧 |
 | `src/regions/<地域>.<種類>.json` | 編集するもとのデータ |
 | `tools/build.py` | `src/` から `docs/tiles/` と `docs/data/` を作る |
+| `src/overrides/<地域>.json` | OSMから取り込んだ路線に付ける日本語名・旧名・歴史 |
 | `tools/osm2src.py` | OpenStreetMap の国別データを `src/` に取り込む |
 
 ## データを直す
@@ -49,14 +50,18 @@ MapLibre GL JS と PMTiles で作っていて、サーバーのプログラム�
 
 ## 国を足す
 
-例：韓国
+`src/osm-countries.json` に1行足して push すると、GitHub Actions（`.github/workflows/import-osm.yml`）が
+[Geofabrik](https://download.geofabrik.de/) から OpenStreetMap の国別データをダウンロードし、取り込みとビルドをして自動でコミットします。
 
-    wget https://download.geofabrik.de/asia/south-korea-latest.osm.pbf
-    python3 tools/osm2src.py south-korea-latest.osm.pbf --id kr --name 韓国
-    python3 tools/build.py
+    "kr": {"name": "韓国", "url": "https://download.geofabrik.de/asia/south-korea/south-korea-latest.osm.pbf"}
 
-地域の一覧と表示範囲は自動で増えます。鉄道の多い国は `--trunk-only` で幹線だけにできます。
-日本と台湾はすでに入っているので、この方法では足さないでください。二重になります。
+- URL は Geofabrik の各国ページにある `.osm.pbf` のリンクを使います。
+- 鉄道の多い国は `"trunkOnly": true` を付けると幹線だけになります。
+- 最新のデータに更新するときは、Actions の「OSM取り込み」を国idを指定して実行します。
+- 切り出しデータに隣の国が混ざるときは、`src/clip/<id>.geojson` に国の範囲（Polygon / MultiPolygon）を置きます。
+- 日本語名・昔の駅名・歴史は `src/overrides/<id>.json` に書きます。取り込み直しても消えません。
+- 手元で動かすときは `python3 tools/import_osm.py && python3 tools/build.py`。
+- 日本と台湾はすでに入っているので、この方法では足さないでください。二重になります。
 
 GitHub に置けるのは1ファイル100MBまで、サイト全体で1GBまでです。ビルドの最後に各ファイルの大きさが出ます。
 

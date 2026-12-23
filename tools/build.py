@@ -5,6 +5,8 @@
 import json,os,glob,subprocess,tempfile,collections,math,datetime,shutil,sys
 from shapely.geometry import LineString,MultiLineString
 from shapely.ops import linemerge
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import localize
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SRC=ROOT+'/src/';OUT=ROOT+'/docs/'
 cfg=json.load(open(SRC+'config.json'));SHARD=40
 J=lambda o,p:(os.makedirs(os.path.dirname(p),exist_ok=True),json.dump(o,open(p,'w'),ensure_ascii=False,separators=(',',':')))
@@ -39,7 +41,9 @@ files=sorted(glob.glob(SRC+'regions/*.json'),key=lambda f:RG.index(os.path.basen
 for f in files:
     region,ts=os.path.basename(f)[:-5].split('.')
     if ts not in TS: sys.exit(f'config.json の tilesets に無い種類です: {f}')
-    ls=json.load(open(f));cat=[];sh=collections.defaultdict(dict)
+    ls=json.load(open(f));cat=[]
+    if ts=='osm': ls=localize.apply(ROOT,region,ls)
+    sh=collections.defaultdict(dict)
     for i,L in enumerate(ls):
         if L['id'] in ids: sys.exit('路線idが重複しています: '+L['id'])
         ids.add(L['id']);bb=[180,90,-180,-90];tr=1 if L.get('trunk') else 0;brt=L['kind']=='brt'
@@ -48,6 +52,7 @@ for f in files:
             g='b' if brt else GROUP[s]
             pr=dict(id=L['id'],n=L['name'].replace('（廃止区間）',''),s='hsr' if L.get('hsr') and s=='active' else s,c=L['color'],g=g,t=tr)
             if a: pr['a']=1
+            if '登録がない' in L['name']: pr['u']=1
             feats[ts]['lines'].append(dict(type='Feature',properties=pr,tippecanoe=dict(minzoom=2 if tr and s!='abolished' else 5),geometry=dict(type='LineString',coordinates=cs)))
         n=i//SHARD;D={k:v for k,v in L.items() if k not in('paths','trunk')};D['bbox']=[round(v,4) for v in bb]
         for b in D.get('branches',[]):
