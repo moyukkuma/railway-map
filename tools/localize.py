@@ -145,5 +145,7 @@ def apply(root,region,ls):
         ss=[sta(raw[k]) for k in a['via']]
         for s in ss: s.pop('_k')
         out.append(dict(id=f"{region}-{hashlib.sha1(a['name'].encode()).hexdigest()[:8]}",name=a['name'],nickname=a.get('nickname',''),operator=a['operator'],kind='rail',color=a['color'],colorSource='custom',status=a['status'],region=region,summary=a['text'],paths=[dict(status=a['status'],approx=True,coords=[s['ll'] for s in ss])],branches=[dict(title='両端の駅',stations=ss)],sources=[[u.rsplit('/',1)[1].replace('_',' ')+' - Wikipedia',u] for u in a['wiki']]))
+    for a in O.get('addRaw',[]):   # OSMに無い線を、駅の位置を指定して概略で描く
+        out.append(dict(id=f"{region}-{hashlib.sha1(a['name'].encode()).hexdigest()[:8]}",name=a['name'],operator=a['operator'],kind='rail',color=a['color'],colorSource='custom',status=a['status'],region=region,summary=a['text'],paths=[dict(status=a['status'],approx=True,coords=[c for _,c in a['stations']])],branches=[dict(title='駅跡（概略の位置）',stations=[dict(name=n,ll=c,status=a['status'],rank=2) for n,c in a['stations']])],sources=a['src']))
     if miss: print(f'日本語名が付いていないもの（{region}）:',len(miss),' '.join(sorted(miss)))
     return out

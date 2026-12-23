@@ -32,7 +32,6 @@
   "name": "福建省",
   "url": "https://download.geofabrik.de/asia/china/fujian/fujian-latest.osm.pbf",
   "spurs": true,
-  "hold": true,
   "routes": true
  }
 }

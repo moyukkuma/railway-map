@@ -79,3 +79,7 @@ GitHub に置けるのは1ファイル100MBまで、サイト全体で1GBまで�
 3. `src/freight/moved.json` は、概略で描いていた線をOSMの位置に置き換えた路線の一覧です。
 
 `src/osm-countries.json` では、`area`（行政区域の wikidata 番号）で範囲をしぼり、`spurs` で引込線も取り込めます。`hold` を付けると、取り込むだけで公開はしません。
+
+## 香港・マカオ・深圳・福建省
+
+地下鉄やトラムは、OSMの運転系統（route リレーション）と停車順から作っています（`routes` の指定）。駅名と路線名は、現地の漢字を日本の字体に直したものです。`src/overrides/{hk,mo,sz,fj}.json` で直せます。
