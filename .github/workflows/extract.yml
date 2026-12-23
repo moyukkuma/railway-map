@@ -14,7 +14,7 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -yq osmium-tool
           mkdir -p extract
           UA="railway-map import (github.com/moyukkuma/railway-map)"
-          for r in asia/bangladesh:Q902 asia/sri-lanka:Q854; do
+          for r in asia/bhutan:Q917 asia/india/central-zone:Q668 asia/india/eastern-zone:Q668 asia/india/north-eastern-zone:Q668 asia/india/northern-zone:Q668 asia/india/southern-zone:Q668 asia/india/western-zone:Q668; do
             u=${r%%:*}; q=${r##*:}; n=$(basename $u)
             curl -4 -fsSL --retry 6 --retry-delay 15 --retry-all-errors -A "$UA" -o x.pbf https://download.geofabrik.de/$u-latest.osm.pbf
             osmium tags-filter -O -o extract/w-$n.osm.pbf x.pbf nwr/railway r/wikidata=$q nwr/disused:railway nwr/abandoned:railway nwr/razed:railway nwr/historic:railway nwr/construction:railway nwr/proposed:railway nwr/public_transport=stop_position,station r/route=railway,tracks,subway,light_rail,tram,monorail,funicular,train
