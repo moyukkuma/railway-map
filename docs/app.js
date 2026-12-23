@@ -177,6 +177,7 @@ $('bar').onsubmit=e=>{e.preventDefault();$('q').blur()};
 /* ---- 起動 ---- */
 async function start(){
  try{I=await fetch('data/index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()})}catch(e){toast('データを読み込めませんでした。再読み込みしてください');return}
+ if(!document.createElement('canvas').getContext('webgl2')){clearTimeout(tt);$('toast').textContent='このブラウザでは地図を描画できません（WebGL2が使えません）。別のブラウザで開くか、ハードウェアアクセラレーションを有効にしてください';$('toast').hidden=false;return}
  maplibregl.addProtocol('pmtiles',new pmtiles.Protocol().tile);
  const h=new URLSearchParams(location.hash.slice(1)),line=h.get('line'),v=I.views.find(x=>x[0]===I.defaultView)[2];curLine=line||'';
  map=new maplibregl.Map({container:'map',style:await applyStyle(),bounds:[[v[0],v[1]],[v[2],v[3]]],fitBoundsOptions:{padding:20},hash:'m',maxZoom:18,minZoom:1,attributionControl:false,dragRotate:false,pitchWithRotate:false,touchPitch:false,localIdeographFontFamily:'"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif'});
