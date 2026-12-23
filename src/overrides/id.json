@@ -1,0 +1,6526 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Jalur Kereta Cepat Jakarta–Bandung": {
+"name": "ジャカルタ〜バンドン高速鉄道「ウーシュ（Whoosh）」",
+"color": "#c0232c",
+"text": "東南アジアで最初の本格的な高速鉄道です。ジャカルタのハリムからバンドンの近くのテガルアールまでの約142kmを、最高時速350kmで走ります。中国の技術とお金で造られ、2023年10月に営業を始めました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+],
+[
+"Southeast Asia Railways Report（2026年）",
+"https://futuresoutheastasia.com/southeast-asia-railways-report-2026/"
+]
+],
+"future": "東のスラバヤまで延ばす計画がありますが、造るときの借金の問題で遅れています。"
+},
+"Kereta Cepat Jakarta–Bandung": {
+"name": "ジャカルタ〜バンドン高速鉄道「ウーシュ（Whoosh）」",
+"color": "#c0232c",
+"text": "東南アジアで最初の本格的な高速鉄道です。ジャカルタのハリムからバンドンの近くのテガルアールまでの約142kmを、最高時速350kmで走ります。中国の技術とお金で造られ、2023年10月に営業を始めました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+],
+[
+"Southeast Asia Railways Report（2026年）",
+"https://futuresoutheastasia.com/southeast-asia-railways-report-2026/"
+]
+],
+"future": "東のスラバヤまで延ばす計画がありますが、造るときの借金の問題で遅れています。"
+},
+"Bangil–Kertosono railway": {
+"name": "バンギル〜マラン〜ブリタル〜クルトソノ線",
+"color": "#7a5a2a",
+"text": "バンギルから、高原の街マラン、ブリタル、クディリをまわってクルトソノへ向かう線です。1879年にマランまで開業しました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur KA Lhokseumawe-Bireuen": {
+"name": "アチェの新しい線（チュット・ムティア号）",
+"color": "#2a8a5a",
+"text": "スマトラ島の北の端のアチェ州で、昔の軌道に代えて造られた、線路の幅1,435mmの新しい線です。ほかの線とはつながっていません。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur KA Panjang-Prabumulih": {
+"name": "南スマトラ線（パレンバン〜プラブムリ〜ランプン）",
+"color": "#2a4a8a",
+"text": "パレンバンのクルタパティから、プラブムリ、バトゥラジャを通って、島の南の端のランプンの港へ向かう線です。1914年から1927年にかけて造られました。山の炭鉱から港へ、60両もつながった長い石炭列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur KA Tanah Abang - Rangkasbitung": {
+"name": "タナアバン〜ランカスビトゥン〜ムラク線",
+"color": "#5a9a2a",
+"text": "ジャカルタのタナアバンから西へ、ランカスビトゥン、セランを通って、スマトラ島へ渡る船が出るムラクへ向かう線です。1900年前後に造られました。ランカスビトゥンまでは通勤電車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Bandung–Ciwidey": {
+"name": "バンドン〜チウィデイ線",
+"color": "#7a5a8a",
+"text": "バンドンから南の高原のチウィデイへ、茶やゴムを運んだ線です。1920年代に開業しました。1972年に大きな脱線事故があり、1982年ごろに廃止されました。",
+"src": [
+[
+"JawaPos（西ジャワの復活の計画）",
+"https://www.jawapos.com/berita-daerah/2504150361/dedi-mulyadi-akan-hidupkan-lagi-kereta-api-lokal-di-jawa-barat-ini-daftar-rutenya-ada-bandung-ciwidey-yang-legendaris"
+]
+]
+},
+"Jalur Kereta Api Belawan–Medan": {
+"name": "北スマトラの幹線（ブシタン〜メダン〜ランタウプラパット）",
+"color": "#1f5a9a",
+"text": "スマトラ島でいちばん大きな街メダンのまわりの線です。オランダのデリ鉄道会社が、タバコやゴム、油ヤシの農園のために1886年から造りました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "アチェや南のリアウへつなぐ、トランス・スマトラ鉄道の工事と計画があります。"
+},
+"Jalur Kereta Api Bogor–Padalarang": {
+"name": "ボゴール〜バンドン〜カスギハン線",
+"color": "#1f6e5a",
+"text": "ボゴールからスカブミ、チアンジュル、バンドン、タシクマラヤを通って南の海の側のカスギハンへ向かう山の線です。1880年代から1894年にかけて造られました。1882年完成のランペガン・トンネルや、深い谷をこえる鉄橋があります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Bogor–Padalarang–Kasugihan": {
+"name": "ボゴール〜バンドン〜カスギハン線",
+"color": "#1f6e5a",
+"text": "ボゴールからスカブミ、チアンジュル、バンドン、タシクマラヤを通って南の海の側のカスギハンへ向かう山の線です。1880年代から1894年にかけて造られました。1882年完成のランペガン・トンネルや、深い谷をこえる鉄橋があります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Brumbung–Gambringan": {
+"name": "スマラン〜ガンブリンガン〜スラバヤ・パサールトゥリ線",
+"color": "#2a5ab0",
+"text": "スマランの近くから東へ、チェプ、ボジョネゴロを通ってスラバヤのパサールトゥリ駅へ向かう、北回りの幹線です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Bukit Putus–Indarung": {
+"name": "ブキットプトゥス〜インダルン線（セメント）",
+"color": "#6a6a7a",
+"text": "パダンのセメント工場へ行く貨物線です。"
+},
+"Jalur Kereta Api Bukit Putus–Padang": {
+"name": "西スマトラの線（パダン〜ルブックアルン〜ナラス）",
+"color": "#a0502a",
+"text": "西スマトラのパダンから、海ぞいのパリアマン、ナラスや、空港へ向かう線です。山の側のカユタナム〜パダンパンジャンは、滝のそばを歯車の線路で登るアナイ谷の区間で、いまは列車が走っていません。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Cikampek–Cirebon–Kroya": {
+"name": "チカンペック〜チレボン〜クロヤ線",
+"color": "#8a3a8a",
+"text": "チカンペックから、港町のチレボンを通り、南へ曲がってプルウォクルト、クロヤへ向かう幹線です。1910年代に、ジャカルタとジョグジャカルタを近い道で結ぶために造られました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Cilacap–Yogyakarta": {
+"name": "チラチャップ〜クロヤ〜ジョグジャカルタ線",
+"color": "#2a8a4a",
+"text": "南の海の港チラチャップから、クロヤ、クトアルジョを通ってジョグジャカルタへ向かう線です。1887年に開業しました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Duri–Tanah Abang": {
+"name": "ジャカルタの環状の線（ドゥリ・タナアバン・マンガライ・ジャティネガラ）",
+"color": "#d9a000",
+"text": "ジャカルタの真ん中をまわる通勤線の、西と南の側です。日本から来た中古の電車がたくさん走ってきました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Duri–Tangerang": {
+"name": "ドゥリ〜タンゲラン線",
+"color": "#8a5a2a",
+"text": "ジャカルタの西のタンゲランへ向かう通勤線です。スカルノ・ハッタ空港への電車も途中まで通ります。1899年に開業しました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Gundih–Gambringan–Surabaya Pasarturi": {
+"name": "スマラン〜ガンブリンガン〜スラバヤ・パサールトゥリ線",
+"color": "#2a5ab0",
+"text": "スマランの近くから東へ、チェプ、ボジョネゴロを通ってスラバヤのパサールトゥリ駅へ向かう、北回りの幹線です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Gundih–Solo Balapan": {
+"name": "スマラン〜ソロ〜ジョグジャカルタ線（インドネシアで最初の鉄道）",
+"color": "#a02a2a",
+"text": "1864年6月にスマランで工事が始まり、1867年8月10日にスマラン〜タングンの約25kmが開業した、インドネシアで最初の鉄道です。1872〜73年に、王宮のある古い都のソロとジョグジャカルタまで通じました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+],
+[
+"History of rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Jakarta Kota–Bogor": {
+"name": "ジャカルタ・コタ〜ボゴール線",
+"color": "#d0342c",
+"text": "ジャカルタの古い街のコタから、ガンビル、マンガライ、デポックを通って、植物園のあるボゴールへ向かう線です。1873年に開業しました。日本から来た中古の通勤電車がたくさん走っています。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Jakarta Kota–Cikampek": {
+"name": "ジャカルタ・コタ〜チカンペック〜パダララン線",
+"color": "#1a4a9a",
+"text": "ジャカルタから東へ、ブカシ、カラワン、チカンペックを通り、南へ曲がって山を登りバンドンの方へ向かう幹線です。チカンペックから先は1906年に開業しました。谷をまたぐ大きな鉄橋と、国でいちばん長い鉄道トンネルの1つのササクサアット・トンネルがあります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Jakarta Kota–Cikampek–Padalarang": {
+"name": "ジャカルタ・コタ〜チカンペック〜パダララン線",
+"color": "#1a4a9a",
+"text": "ジャカルタから東へ、ブカシ、カラワン、チカンペックを通り、南へ曲がって山を登りバンドンの方へ向かう幹線です。チカンペックから先は1906年に開業しました。谷をまたぐ大きな鉄橋と、国でいちばん長い鉄道トンネルの1つのササクサアット・トンネルがあります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Jakarta Kota–Tanjung Priuk": {
+"name": "タンジュンプリオク線（ジャカルタ）",
+"color": "#e0609a",
+"text": "ジャカルタの港タンジュンプリオクへ向かう線です。1925年に、オランダ領東インドで最初の電車が、タンジュンプリオク〜ジャティネガラを走り始めました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kalisat–Ketapang": {
+"name": "カリサット〜クタパン線（バニュワンギ方面）",
+"color": "#3a7a5a",
+"text": "ジュンブルの東のカリサットから、山をこえて、バリ島へ渡る船が出るクタパンへ向かう線です。ムラワン・トンネルのある山の区間の景色が知られています。1903年ごろに開業しました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kampung Bandan–Angke–Duri": {
+"name": "ジャカルタの環状の線（ドゥリ・タナアバン・マンガライ・ジャティネガラ）",
+"color": "#d9a000",
+"text": "ジャカルタの真ん中をまわる通勤線の、西と南の側です。日本から来た中古の電車がたくさん走ってきました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kertapati–Prabumulih": {
+"name": "南スマトラ線（パレンバン〜プラブムリ〜ランプン）",
+"color": "#2a4a8a",
+"text": "パレンバンのクルタパティから、プラブムリ、バトゥラジャを通って、島の南の端のランプンの港へ向かう線です。1914年から1927年にかけて造られました。山の炭鉱から港へ、60両もつながった長い石炭列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kisaran–Rantau Prapat": {
+"name": "北スマトラの幹線（ブシタン〜メダン〜ランタウプラパット）",
+"color": "#1f5a9a",
+"text": "スマトラ島でいちばん大きな街メダンのまわりの線です。オランダのデリ鉄道会社が、タバコやゴム、油ヤシの農園のために1886年から造りました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "アチェや南のリアウへつなぐ、トランス・スマトラ鉄道の工事と計画があります。"
+},
+"Jalur Kereta Api Lubuk Alung–Naras": {
+"name": "西スマトラの線（パダン〜ルブックアルン〜ナラス）",
+"color": "#a0502a",
+"text": "西スマトラのパダンから、海ぞいのパリアマン、ナラスや、空港へ向かう線です。山の側のカユタナム〜パダンパンジャンは、滝のそばを歯車の線路で登るアナイ谷の区間で、いまは列車が走っていません。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Lubuk Linggau–Prabumulih": {
+"name": "プラブムリ〜ルブックリンガウ線・タンジュンエニム支線",
+"color": "#4a6a3a",
+"text": "プラブムリから西へ、ムアラエニム、ラハットを通ってルブックリンガウへ向かう線と、大きな炭鉱のあるタンジュンエニムへの支線です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Manggarai–Jatinegara": {
+"name": "ジャカルタの環状の線（ドゥリ・タナアバン・マンガライ・ジャティネガラ）",
+"color": "#d9a000",
+"text": "ジャカルタの真ん中をまわる通勤線の、西と南の側です。日本から来た中古の電車がたくさん走ってきました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Medan–Besitang": {
+"name": "北スマトラの幹線（ブシタン〜メダン〜ランタウプラパット）",
+"color": "#1f5a9a",
+"text": "スマトラ島でいちばん大きな街メダンのまわりの線です。オランダのデリ鉄道会社が、タバコやゴム、油ヤシの農園のために1886年から造りました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "アチェや南のリアウへつなぐ、トランス・スマトラ鉄道の工事と計画があります。"
+},
+"Jalur Kereta Api Medan–Tebing Tinggi": {
+"name": "北スマトラの幹線（ブシタン〜メダン〜ランタウプラパット）",
+"color": "#1f5a9a",
+"text": "スマトラ島でいちばん大きな街メダンのまわりの線です。オランダのデリ鉄道会社が、タバコやゴム、油ヤシの農園のために1886年から造りました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "アチェや南のリアウへつなぐ、トランス・スマトラ鉄道の工事と計画があります。"
+},
+"Jalur Kereta Api Padalarang–Kasugihan": {
+"name": "ボゴール〜バンドン〜カスギハン線",
+"color": "#1f6e5a",
+"text": "ボゴールからスカブミ、チアンジュル、バンドン、タシクマラヤを通って南の海の側のカスギハンへ向かう山の線です。1880年代から1894年にかけて造られました。1882年完成のランペガン・トンネルや、深い谷をこえる鉄橋があります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Panjang–Prabumulih": {
+"name": "南スマトラ線（パレンバン〜プラブムリ〜ランプン）",
+"color": "#2a4a8a",
+"text": "パレンバンのクルタパティから、プラブムリ、バトゥラジャを通って、島の南の端のランプンの港へ向かう線です。1914年から1927年にかけて造られました。山の炭鉱から港へ、60両もつながった長い石炭列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Pulau Aie–Padang Panjang": {
+"name": "西スマトラの線（パダン〜ルブックアルン〜ナラス）",
+"color": "#a0502a",
+"text": "西スマトラのパダンから、海ぞいのパリアマン、ナラスや、空港へ向かう線です。山の側のカユタナム〜パダンパンジャンは、滝のそばを歯車の線路で登るアナイ谷の区間で、いまは列車が走っていません。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Segitiga Mesigit": {
+"name": "スラバヤの街の中の線・港の線",
+"color": "#7a8090",
+"text": "スラバヤの駅どうしや、カリマスの港、車両の基地を結ぶ線です。"
+},
+"Jalur Kereta Api Semarang–Cirebon": {
+"name": "スマラン〜チレボン線（北の海岸線）",
+"color": "#2a7ab0",
+"text": "ジャワ海の岸に近い所を、テガル、プカロンガンを通って走る線です。1890年代に、サトウキビや人を運ぶ蒸気の軌道として始まり、のちに幹線に造り直されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Semarang–Yogyakarta": {
+"name": "スマラン〜ソロ〜ジョグジャカルタ線（インドネシアで最初の鉄道）",
+"color": "#a02a2a",
+"text": "1864年6月にスマランで工事が始まり、1867年8月10日にスマラン〜タングンの約25kmが開業した、インドネシアで最初の鉄道です。1872〜73年に、王宮のある古い都のソロとジョグジャカルタまで通じました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+],
+[
+"History of rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Solo Balapan–Wonokromo": {
+"name": "ソロ〜マディウン〜スラバヤ線",
+"color": "#b0702a",
+"text": "ソロから、鉄道の車両の工場があるマディウン、クルトソノ、モジョクルトを通って、スラバヤのウォノクロモへ向かう南回りの幹線です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Surabaya–Bangil–Kalisat": {
+"name": "スラバヤ〜バンギル〜カリサット線",
+"color": "#3a7a5a",
+"text": "スラバヤから東へ、パスルアン、プロボリンゴ、ジュンブルを通る線です。スラバヤ〜パスルアンは1878年に開業した、オランダ領東インドの国鉄（SS）の最初の線です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Tanah Abang–Manggarai": {
+"name": "ジャカルタの環状の線（ドゥリ・タナアバン・マンガライ・ジャティネガラ）",
+"color": "#d9a000",
+"text": "ジャカルタの真ん中をまわる通勤線の、西と南の側です。日本から来た中古の電車がたくさん走ってきました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Tanah Abang–Merak": {
+"name": "タナアバン〜ランカスビトゥン〜ムラク線",
+"color": "#5a9a2a",
+"text": "ジャカルタのタナアバンから西へ、ランカスビトゥン、セランを通って、スマトラ島へ渡る船が出るムラクへ向かう線です。1900年前後に造られました。ランカスビトゥンまでは通勤電車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Tanjung Priuk–Kemayoran": {
+"name": "タンジュンプリオク線（ジャカルタ）",
+"color": "#e0609a",
+"text": "ジャカルタの港タンジュンプリオクへ向かう線です。1925年に、オランダ領東インドで最初の電車が、タンジュンプリオク〜ジャティネガラを走り始めました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Tebing Tinggi–Kisaran": {
+"name": "北スマトラの幹線（ブシタン〜メダン〜ランタウプラパット）",
+"color": "#1f5a9a",
+"text": "スマトラ島でいちばん大きな街メダンのまわりの線です。オランダのデリ鉄道会社が、タバコやゴム、油ヤシの農園のために1886年から造りました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "アチェや南のリアウへつなぐ、トランス・スマトラ鉄道の工事と計画があります。"
+},
+"Jalur Kereta Api Tegal–Semarang–Brumbung": {
+"name": "スマラン〜チレボン線（北の海岸線）",
+"color": "#2a7ab0",
+"text": "ジャワ海の岸に近い所を、テガル、プカロンガンを通って走る線です。1890年代に、サトウキビや人を運ぶ蒸気の軌道として始まり、のちに幹線に造り直されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur kereta api Trans-Sulawesi": {
+"name": "トランス・スラウェシ鉄道（マカッサル〜パレパレ）",
+"color": "#2a6a8a",
+"text": "スラウェシ島の南で、マカッサルの近くから、マロス、バルを通って北のパレパレへ向かう新しい線です。ジャワやスマトラとちがい、線路の幅は日本の新幹線と同じ1,435mmです。2022年11月から一部で列車が走っています。",
+"src": [
+[
+"Trans-Sulawesi Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Trans-Sulawesi_Railway"
+],
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "マカッサルの街とパレパレまでの残りを造り、将来は島の北のマナドまで延ばす計画です。"
+},
+"Krueng Geukueh": {
+"name": "アチェの新しい線（チュット・ムティア号）",
+"color": "#2a8a5a",
+"text": "スマトラ島の北の端のアチェ州で、昔の軌道に代えて造られた、線路の幅1,435mmの新しい線です。ほかの線とはつながっていません。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Krueng Geukueh-Krueng Mane": {
+"name": "アチェの新しい線（チュット・ムティア号）",
+"color": "#2a8a5a",
+"text": "スマトラ島の北の端のアチェ州で、昔の軌道に代えて造られた、線路の幅1,435mmの新しい線です。ほかの線とはつながっていません。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segitiga Pembalik Bukit Putus": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Shortcut Surabaya Gubeng-Surabaya Pasarturi": {
+"name": "スラバヤの街の中の線・港の線",
+"color": "#7a8090",
+"text": "スラバヤの駅どうしや、カリマスの港、車両の基地を結ぶ線です。"
+},
+"1890 Diversion Line": {
+"name": "スマラン〜ソロ〜ジョグジャカルタ線（インドネシアで最初の鉄道）",
+"color": "#a02a2a",
+"text": "1864年6月にスマランで工事が始まり、1867年8月10日にスマラン〜タングンの約25kmが開業した、インドネシアで最初の鉄道です。1872〜73年に、王宮のある古い都のソロとジョグジャカルタまで通じました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+],
+[
+"History of rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Indonesia"
+]
+]
+},
+"Aeromovel": {
+"name": "観光用・試験用の小さな鉄道（インドネシア）",
+"color": "#8a7ab0",
+"text": "遊園地や公園、映画の撮影所などの、小さな鉄道をまとめたものです。"
+},
+"Bali LRT": {
+"name": "バリLRT・地下鉄（計画）",
+"color": "#1a8a7a",
+"text": "空港とリゾートのスミニャックの方を結ぶ計画です。2024年に始まりの式がありましたが、開業のめどは確かめられていません。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Bali Railway Project": {
+"name": "バリ島一周鉄道（計画）",
+"color": "#1a8a7a",
+"text": "いま鉄道のないバリ島を1周する構想です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Balloon Loop Cilacap": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Balloon Loop Stasiun Ketapang": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Bekas Jalur Rel KA Kabat-Banyuwangi": {
+"name": "ロゴジャンピ〜ブンチュルック線・旧バニュワンギ線",
+"color": "#7a4a5a",
+"text": "ジャワ島の東の端で、ロゴジャンピから南のブンチュルックへ向かった線と、いまの線に変わる前の、バニュワンギの街の駅へ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Bekas Jalur Rel Lori Perhutani Benculuk-Bangorejo": {
+"name": "チェプの森林鉄道",
+"color": "#5a7a3a",
+"text": "チーク材の産地チェプの森から、木を運んだ鉄道です。古い蒸気機関車が残り、一部で観光列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Bekas Jalur Rel Rogojampi-Benculuk": {
+"name": "ロゴジャンピ〜ブンチュルック線・旧バニュワンギ線",
+"color": "#7a4a5a",
+"text": "ジャワ島の東の端で、ロゴジャンピから南のブンチュルックへ向かった線と、いまの線に変わる前の、バニュワンギの街の駅へ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Bekas Percabangan ke Gudang Logistik (Gemeente Magazyn)": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Bekas Percabangan ke Pabrik Gas": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Bekas Percabangan ke Pabrik Gas dan Gudang Logistik": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Bekas Rel Stasiun Batang Lama": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Bekas rel Kabat-Banyuwangi": {
+"name": "ロゴジャンピ〜ブンチュルック線・旧バニュワンギ線",
+"color": "#7a4a5a",
+"text": "ジャワ島の東の端で、ロゴジャンピから南のブンチュルックへ向かった線と、いまの線に変わる前の、バニュワンギの街の駅へ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Bekasi Line (Jatimulya → Dukuh Atas)": {
+"name": "LRTジャボデベック（ジャカルタ近郊）",
+"color": "#1a7a3a",
+"text": "ジャカルタの中心のドゥクアタスから、東のブカシ方面と、南のチブブール方面へ走る、運転士のいない高架の電車です。2023年8月28日に開業しました。車両はインドネシア製です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+],
+[
+"Cibubur Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Cibubur_Line"
+]
+],
+"future": "チブブールからボゴールへ延ばす計画があります。"
+},
+"Cepu Decauville": {
+"name": "チェプの森林鉄道",
+"color": "#5a7a3a",
+"text": "チーク材の産地チェプの森から、木を運んだ鉄道です。古い蒸気機関車が残り、一部で観光列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Cepu Decauvlle": {
+"name": "チェプの森林鉄道",
+"color": "#5a7a3a",
+"text": "チーク材の産地チェプの森から、木を運んだ鉄道です。古い蒸気機関車が残り、一部で観光列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Cepu Forest Railway": {
+"name": "チェプの森林鉄道",
+"color": "#5a7a3a",
+"text": "チーク材の産地チェプの森から、木を運んだ鉄道です。古い蒸気機関車が残り、一部で観光列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Cibubur Line (Dukuh Atas → Harjamukti)": {
+"name": "LRTジャボデベック（ジャカルタ近郊）",
+"color": "#1a7a3a",
+"text": "ジャカルタの中心のドゥクアタスから、東のブカシ方面と、南のチブブール方面へ走る、運転士のいない高架の電車です。2023年8月28日に開業しました。車両はインドネシア製です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+],
+[
+"Cibubur Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Cibubur_Line"
+]
+],
+"future": "チブブールからボゴールへ延ばす計画があります。"
+},
+"Depo BBM Pertamina": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Eks Jalur KA Boyolali - Kartasura": {
+"name": "ソロ〜ボヨラリ軌道",
+"color": "#8a5a8a",
+"text": "1892年に馬が引く軌道としてソロで始まり、のちに蒸気でボヨラリへ走った線です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Eks Jalur KA Japanan-Bangil": {
+"name": "モジョクルトの蒸気軌道（OJS・クリアン〜プロソ〜ゴロ〜ジャパナン）",
+"color": "#4a6a8a",
+"text": "モジョクルトのまわりの、製糖工場や町を結んだ、東ジャワ蒸気軌道（OJS）の線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Eks Jalur KA Mojokerto-Japanan": {
+"name": "モジョクルトの蒸気軌道（OJS・クリアン〜プロソ〜ゴロ〜ジャパナン）",
+"color": "#4a6a8a",
+"text": "モジョクルトのまわりの、製糖工場や町を結んだ、東ジャワ蒸気軌道（OJS）の線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Eks Jalur KA Porong-Japanan": {
+"name": "モジョクルトの蒸気軌道（OJS・クリアン〜プロソ〜ゴロ〜ジャパナン）",
+"color": "#4a6a8a",
+"text": "モジョクルトのまわりの、製糖工場や町を結んだ、東ジャワ蒸気軌道（OJS）の線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalan Pare": {
+"name": "クディリの蒸気軌道（KSM・ジョンバン〜パレ〜クディリ）",
+"color": "#6a5a3a",
+"text": "クディリ、パレ、ジョンバンのまわりの、製糖工場や町を結んだ軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Ex Jalur Kereta Lanud Iswahjudi": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Ex MMS Gold Mining Rail - Air Tenang - Lebong Tandai": {
+"name": "ルボンタンダイ金山鉄道（モレック）",
+"color": "#a0803a",
+"text": "ブンクル州の山の中の金山の村ルボンタンダイへ行く、線路の幅60cmの小さな鉄道です。オランダの時代に造られ、1948年に村の人が復活させました。いまも「モレック」という小さな車両が、村の人を運びます。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Ex Rel Gudang PUSRI": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Gudang": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Inclinator": {
+"name": "観光用・試験用の小さな鉄道（インドネシア）",
+"color": "#8a7ab0",
+"text": "遊園地や公園、映画の撮影所などの、小さな鉄道をまとめたものです。"
+},
+"Indramayu Monorail": {
+"name": "観光用・試験用の小さな鉄道（インドネシア）",
+"color": "#8a7ab0",
+"text": "遊園地や公園、映画の撮影所などの、小さな鉄道をまとめたものです。"
+},
+"Jakarta Tram Display": {
+"name": "観光用・試験用の小さな鉄道（インドネシア）",
+"color": "#8a7ab0",
+"text": "遊園地や公園、映画の撮影所などの、小さな鉄道をまとめたものです。"
+},
+"Jalur Cabang Kleine Boom": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur Cilacap - Cilacap Pelabuhan": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur Dwiganda Bekasi–Cikarang": {
+"name": "ブカシ〜チカラン複々線（計画）",
+"color": "#7a7a8a",
+"text": "通勤電車と長距離列車を分けるために、線路を4本に増やす区間です。"
+},
+"Jalur Ex Perkalongan - Wonopringgo": {
+"name": "プカロンガン〜ウォノプリンゴ線",
+"color": "#8a7a3a",
+"text": "OpenStreetMapに廃線として登録されています。使われた時期は、くわしく確かめられていません。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur KA Banjar-Cijulang": {
+"name": "バンジャル〜チジュラン線（廃線）",
+"color": "#2a7a9a",
+"text": "バンジャルから、海のリゾートのパンガンダランを通ってチジュランへ向かった、約83kmの線です。1910〜20年代に開業し、1980年代の初めに廃止されました。長さ約1,116mのウィルヘルミナ・トンネルと、高い鉄橋が残っています。",
+"src": [
+[
+"Bisnis.com（復活させる13の線・2025年9月）",
+"https://ekonomi.bisnis.com/read/20250930/98/1916069/daftar-13-jalur-kereta-yang-akan-direaktivasi-djka-kemenhub"
+],
+[
+"detik（廃線の長さ・2017年）",
+"https://finance.detik.com/berita-ekonomi-bisnis/3501896/rencana-hidupkan-1600-km-rel-mati-di-jawa"
+]
+],
+"future": "国の計画で、復活させたい線の1つに入っています。"
+},
+"Jalur KA Cirebon Prujakan-Kegiren": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur KA Cirebon-Kadipaten": {
+"name": "チレボン〜カディパテン線",
+"color": "#9a6a3a",
+"text": "チレボンから西へ、製糖工場のあるカディパテンへ向かった47kmの軌道の線です。",
+"src": [
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "国の計画で、復活させたい線の1つに入っています。"
+},
+"Jalur KA Cirebon-Kegiren-Pelabuhan": {
+"name": "チレボン〜クギレン〜港線",
+"color": "#5a7a3a",
+"text": "OpenStreetMapに廃線として登録されています。使われた時期は、くわしく確かめられていません。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur KA Citayam-Nambo": {
+"name": "チタヤム〜ナンボ線",
+"color": "#d0342c",
+"text": "ボゴール線のチタヤムから分かれて、セメント工場のあるナンボへ向かう支線です。2015年に旅客列車が復活しました。"
+},
+"Jalur KA Kalibodri - Kendal": {
+"name": "カリボドリ〜クンダル線",
+"color": "#8a5a2a",
+"text": "OpenStreetMapに廃線として登録されています。使われた時期は、くわしく確かめられていません。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur KA Kutoarjo-Purworejo": {
+"name": "クトアルジョ〜プルウォレジョ線",
+"color": "#7a7a5a",
+"text": "クトアルジョから、プルウォレジョの町へ向かった短い支線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur KA Linkar Timur Nambo - Cikarang": {
+"name": "ジャカルタの貨物の計画線（チカラン方面）",
+"color": "#7a7a8a",
+"text": "ジャカルタの東の工業地帯と港を結ぶ計画の線です。"
+},
+"Jalur KA Manggarai-Jatinegara": {
+"name": "ジャカルタの環状の線（ドゥリ・タナアバン・マンガライ・ジャティネガラ）",
+"color": "#d9a000",
+"text": "ジャカルタの真ん中をまわる通勤線の、西と南の側です。日本から来た中古の電車がたくさん走ってきました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur KA Merakurak - Babat": {
+"name": "ババット〜トゥバン〜ムラクラック線",
+"color": "#3a5a7a",
+"text": "ババットから、海の古い町トゥバンへ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur KA Padalarang-Kasugihan": {
+"name": "ボゴール〜バンドン〜カスギハン線",
+"color": "#1f6e5a",
+"text": "ボゴールからスカブミ、チアンジュル、バンドン、タシクマラヤを通って南の海の側のカスギハンへ向かう山の線です。1880年代から1894年にかけて造られました。1882年完成のランペガン・トンネルや、深い谷をこえる鉄橋があります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur KA Padang Panjang-Payakumbuh-Limbanang": {
+"name": "パダンパンジャン〜ブキッティンギ〜リンバナン線",
+"color": "#6a4a8a",
+"text": "高原の街ブキッティンギ、パヤクンブを通ってリンバナンへ向かった線です。歯車の線路の区間がありました。1970年代までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur KA Pangkalan Brandan-Besitang": {
+"name": "北スマトラの幹線（ブシタン〜メダン〜ランタウプラパット）",
+"color": "#1f5a9a",
+"text": "スマトラ島でいちばん大きな街メダンのまわりの線です。オランダのデリ鉄道会社が、タバコやゴム、油ヤシの農園のために1886年から造りました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "アチェや南のリアウへつなぐ、トランス・スマトラ鉄道の工事と計画があります。"
+},
+"Jalur KA Prupuk-Kroya": {
+"name": "チカンペック〜チレボン〜クロヤ線",
+"color": "#8a3a8a",
+"text": "チカンペックから、港町のチレボンを通り、南へ曲がってプルウォクルト、クロヤへ向かう幹線です。1910年代に、ジャカルタとジョグジャカルタを近い道で結ぶために造られました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur KA Prupuk-Kroya Lama": {
+"name": "チカンペック〜チレボン〜クロヤ線",
+"color": "#8a3a8a",
+"text": "チカンペックから、港町のチレボンを通り、南へ曲がってプルウォクルト、クロヤへ向かう幹線です。1910年代に、ジャカルタとジョグジャカルタを近い道で結ぶために造られました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api BBM Pertamina Rewulu": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Kereta Api Babakanjawa-Pirusa": {
+"name": "カンダンガン〜グルシック線",
+"color": "#5a5a6a",
+"text": "スラバヤの西の、肥料やセメントの工場のある港町グルシックへ向かう線です。昔はスマリの方まで続いていました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Babat–Merakurak": {
+"name": "ババット〜トゥバン〜ムラクラック線",
+"color": "#3a5a7a",
+"text": "ババットから、海の古い町トゥバンへ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Bandar Tinggi–Kuala Tanjung": {
+"name": "バンダル・ティンギ〜クアラ・タンジュン線",
+"color": "#a0603a"
+},
+"Jalur Kereta Api Bandara Adisumarmo": {
+"name": "ソロ空港線（アディスマルモ）",
+"color": "#2a9a9a",
+"text": "ソロ・バラパン駅と空港を結ぶ線です。2019年12月に開業しました。"
+},
+"Jalur Kereta Api Bandara Internasional Kualanamu": {
+"name": "クアラナム空港線（メダン）",
+"color": "#2a9a9a",
+"text": "メダンの国際空港へ行く線です。2013年7月に開業した、インドネシアで最初の空港鉄道です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Bandara Internasional Minangkabau": {
+"name": "西スマトラの線（パダン〜ルブックアルン〜ナラス）",
+"color": "#a0502a",
+"text": "西スマトラのパダンから、海ぞいのパリアマン、ナラスや、空港へ向かう線です。山の側のカユタナム〜パダンパンジャンは、滝のそばを歯車の線路で登るアナイ谷の区間で、いまは列車が走っていません。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Bandara Internasional Yogyakarta": {
+"name": "ジョグジャカルタ国際空港線",
+"color": "#2a9a9a",
+"text": "街から西へ約40km離れた、海に近い新しい国際空港へ行く線です。2021年に開業しました。"
+},
+"Jalur Kereta Api Bandara Soekarno-Hatta": {
+"name": "スカルノ・ハッタ空港線（ジャカルタ）",
+"color": "#2a9a9a",
+"text": "ジャカルタの国際空港へ行く線です。2018年1月に開業しました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Bandung–Ciroyom–Andir": {
+"name": "バンドン〜チロヨム〜アンディル線",
+"color": "#6a5a9a"
+},
+"Jalur Kereta Api Banjar-Cijulang": {
+"name": "バンジャル〜チジュラン線（廃線）",
+"color": "#2a7a9a",
+"text": "バンジャルから、海のリゾートのパンガンダランを通ってチジュランへ向かった、約83kmの線です。1910〜20年代に開業し、1980年代の初めに廃止されました。長さ約1,116mのウィルヘルミナ・トンネルと、高い鉄橋が残っています。",
+"src": [
+[
+"Bisnis.com（復活させる13の線・2025年9月）",
+"https://ekonomi.bisnis.com/read/20250930/98/1916069/daftar-13-jalur-kereta-yang-akan-direaktivasi-djka-kemenhub"
+],
+[
+"detik（廃線の長さ・2017年）",
+"https://finance.detik.com/berita-ekonomi-bisnis/3501896/rencana-hidupkan-1600-km-rel-mati-di-jawa"
+]
+],
+"future": "国の計画で、復活させたい線の1つに入っています。"
+},
+"Jalur Kereta Api Banjarsari–Purbalingga": {
+"name": "スラユ谷の軌道（マオス〜プルウォクルト〜ウォノソボ）",
+"color": "#7a8a2a",
+"text": "セラユ川の谷を、マオスからプルウォクルト、バンジャルヌガラを通って、高原の町ウォノソボへ登った軌道です。1890年代から1917年にかけて造られ、1970年代の終わりに廃止されました。",
+"src": [
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "国の計画で、復活させたい線の1つに入っています。"
+},
+"Jalur Kereta Api Binjai–Kuala": {
+"name": "デリ鉄道の支線（北スマトラの廃線）",
+"color": "#7a4a3a",
+"text": "メダンのまわりの農園や町へ向かった、デリ鉄道の支線の跡です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Cibatu–Cikajang": {
+"name": "チバトゥ〜ガルット〜チカジャン線",
+"color": "#6a7a2a",
+"text": "チバトゥから、火山に囲まれたガルットへ向かう線です。1889年に開業し、1983年に廃止されましたが、ガルットまでが2022年3月に復活しました。ガルットの先の、標高1,246mのチカジャン駅は、インドネシアの鉄道でいちばん高い駅でした。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Cikudapateuh–Ciwidey": {
+"name": "バンドン〜チウィデイ線",
+"color": "#7a5a8a",
+"text": "バンドンから南の高原のチウィデイへ、茶やゴムを運んだ線です。1920年代に開業しました。1972年に大きな脱線事故があり、1982年ごろに廃止されました。",
+"src": [
+[
+"JawaPos（西ジャワの復活の計画）",
+"https://www.jawapos.com/berita-daerah/2504150361/dedi-mulyadi-akan-hidupkan-lagi-kereta-api-lokal-di-jawa-barat-ini-daftar-rutenya-ada-bandung-ciwidey-yang-legendaris"
+]
+]
+},
+"Jalur Kereta Api Cilacap–Cilacap Pelabuhan": {
+"name": "チラチャップ〜チラチャップ港線",
+"color": "#3a6a5a"
+},
+"Jalur Kereta Api Cilacap–Maos": {
+"name": "チラチャップ〜クロヤ〜ジョグジャカルタ線",
+"color": "#2a8a4a",
+"text": "南の海の港チラチャップから、クロヤ、クトアルジョを通ってジョグジャカルタへ向かう線です。1887年に開業しました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Cipatat–Sasaksaat": {
+"name": "そのほかの計画線（インドネシア）",
+"color": "#8a8a9a",
+"text": "登録されている短い計画線をまとめたものです。"
+},
+"Jalur Kereta Api Citayam–Nambo": {
+"name": "チタヤム〜ナンボ線",
+"color": "#d0342c",
+"text": "ボゴール線のチタヤムから分かれて、セメント工場のあるナンボへ向かう支線です。2015年に旅客列車が復活しました。"
+},
+"Jalur Kereta Api Cligir–Tiparwaja": {
+"name": "カンダンガン〜グルシック線",
+"color": "#5a5a6a",
+"text": "スラバヤの西の、肥料やセメントの工場のある港町グルシックへ向かう線です。昔はスマリの方まで続いていました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Dayeuhkolot–Majalaya": {
+"name": "ダユーコロット〜マジャラヤ線",
+"color": "#8a7a5a",
+"text": "バンドンの南の、織物の町マジャラヤへ向かった支線です。1922年に開業し、第二次世界大戦のとき、日本軍がレールを外したとされます。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Jakarta-Cikampek": {
+"name": "ジャカルタ・コタ〜チカンペック〜パダララン線",
+"color": "#1a4a9a",
+"text": "ジャカルタから東へ、ブカシ、カラワン、チカンペックを通り、南へ曲がって山を登りバンドンの方へ向かう幹線です。チカンペックから先は1906年に開業しました。谷をまたぐ大きな鉄橋と、国でいちばん長い鉄道トンネルの1つのササクサアット・トンネルがあります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kalimas–Sidotopo": {
+"name": "スラバヤの街の中の線・港の線",
+"color": "#7a8090",
+"text": "スラバヤの駅どうしや、カリマスの港、車両の基地を結ぶ線です。"
+},
+"Jalur Kereta Api Kalisat–Panarukan": {
+"name": "カリサット〜ボンドウォソ〜パナルカン線",
+"color": "#5a5a9a",
+"text": "カリサットから、ボンドウォソ、シトゥボンドを通って、タバコや砂糖を船に積む港のパナルカンへ向かった線です。1897年に開業し、2004年ごろに列車が止まりました。ボンドウォソ駅は鉄道の博物館になっています。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kamalpier - Bangkalan - Kwanyar": {
+"name": "マドゥラ島の軌道（カマル〜カリアングット）",
+"color": "#2a8a8a",
+"text": "スラバヤの向かいのマドゥラ島を、西のカマルの港から、東のカリアングットの港まで横切った軌道です。1900年前後に造られ、島の塩を運びました。1980年代に廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kamalpier - Kwanyar": {
+"name": "マドゥラ島の軌道（カマル〜カリアングット）",
+"color": "#2a8a8a",
+"text": "スラバヤの向かいのマドゥラ島を、西のカマルの港から、東のカリアングットの港まで横切った軌道です。1900年前後に造られ、島の塩を運びました。1980年代に廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kampung Bandan–Jakarta Gudang": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Kereta Api Kandangan–Gresik–Sumari": {
+"name": "カンダンガン〜グルシック線",
+"color": "#5a5a6a",
+"text": "スラバヤの西の、肥料やセメントの工場のある港町グルシックへ向かう線です。昔はスマリの方まで続いていました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kandangan–Indro": {
+"name": "カンダンガン〜グルシック線",
+"color": "#5a5a6a",
+"text": "スラバヤの西の、肥料やセメントの工場のある港町グルシックへ向かう線です。昔はスマリの方まで続いていました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Karangtalun–Gumilir": {
+"name": "カランタルン〜グミリル線",
+"color": "#8a5a2a"
+},
+"Jalur Kereta Api Kedungjati–Ambarawa–Secang": {
+"name": "クドゥンジャティ〜アンバラワ〜スチャン線（アンバラワ鉄道博物館）",
+"color": "#2a6a3a",
+"text": "クドゥンジャティから、軍隊の町アンバラワを通ってスチャンへ向かった線です。1873年にアンバラワまで開業し、1976年に廃止されました。アンバラワ駅は鉄道博物館になり、蒸気機関車などの観光列車が、湖ぞいのトゥンタンや、歯車の線路の山の駅ブドノの方へ走ります。",
+"src": [
+[
+"Tirto（廃線の歴史）",
+"https://tirto.id/jalur-jalur-mati-kereta-api-bNz4"
+],
+[
+"Kedungjati railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Kedungjati_railway_station"
+]
+]
+},
+"Jalur Kereta Api Kiaracondong–Karees": {
+"name": "キアラチョンドン〜カレース線",
+"color": "#a0603a",
+"text": "OpenStreetMapに廃線として登録されています。使われた時期は、くわしく確かめられていません。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kilometertiga–Tarahan": {
+"name": "南スマトラ線（パレンバン〜プラブムリ〜ランプン）",
+"color": "#2a4a8a",
+"text": "パレンバンのクルタパティから、プラブムリ、バトゥラジャを通って、島の南の端のランプンの港へ向かう線です。1914年から1927年にかけて造られました。山の炭鉱から港へ、60両もつながった長い石炭列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kisaran–Tanjung Balai": {
+"name": "キサラン〜タンジュン・バライ線",
+"color": "#3a6a5a"
+},
+"Jalur Kereta Api Klakah–Lumajang–Pasirian": {
+"name": "ルマジャン〜パシリアン・バルン・アンブル線",
+"color": "#3a8a6a",
+"text": "クラカから、ルマジャンを通ってパシリアンへ、また東のバルンやアンブルへ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Krakatau Steel": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Kereta Api Krenceng–Anyerkidul": {
+"name": "クルンチェン〜アニェルキドゥル線",
+"color": "#5a6a8a",
+"text": "チレゴンの近くから、西の海の製鉄所やアニェルの方へ向かった線です。製鉄所の側は貨物列車が使います。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kutoarjo–Purworejo": {
+"name": "クトアルジョ〜プルウォレジョ線",
+"color": "#7a7a5a",
+"text": "クトアルジョから、プルウォレジョの町へ向かった短い支線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Kwanyar - Kalianget": {
+"name": "マドゥラ島の軌道（カマル〜カリアングット）",
+"color": "#2a8a8a",
+"text": "スラバヤの向かいのマドゥラ島を、西のカマルの港から、東のカリアングットの港まで横切った軌道です。1900年前後に造られ、島の塩を運びました。1980年代に廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Labakkang–Mangilu": {
+"name": "トランス・スラウェシ鉄道（マカッサル〜パレパレ）",
+"color": "#2a6a8a",
+"text": "スラウェシ島の南で、マカッサルの近くから、マロス、バルを通って北のパレパレへ向かう新しい線です。ジャワやスマトラとちがい、線路の幅は日本の新幹線と同じ1,435mmです。2022年11月から一部で列車が走っています。",
+"src": [
+[
+"Trans-Sulawesi Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Trans-Sulawesi_Railway"
+],
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "マカッサルの街とパレパレまでの残りを造り、将来は島の北のマナドまで延ばす計画です。"
+},
+"Jalur Kereta Api Lubuk Alung–Padang Panjang": {
+"name": "西スマトラの線（パダン〜ルブックアルン〜ナラス）",
+"color": "#a0502a",
+"text": "西スマトラのパダンから、海ぞいのパリアマン、ナラスや、空港へ向かう線です。山の側のカユタナム〜パダンパンジャンは、滝のそばを歯車の線路で登るアナイ谷の区間で、いまは列車が走っていません。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Lubuk Pakam–Bangung Purba": {
+"name": "デリ鉄道の支線（北スマトラの廃線）",
+"color": "#7a4a3a",
+"text": "メダンのまわりの農園や町へ向かった、デリ鉄道の支線の跡です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Lumajang–Balung": {
+"name": "ルマジャン〜パシリアン・バルン・アンブル線",
+"color": "#3a8a6a",
+"text": "クラカから、ルマジャンを通ってパシリアンへ、また東のバルンやアンブルへ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Medan–Batu": {
+"name": "デリ鉄道の支線（北スマトラの廃線）",
+"color": "#7a4a3a",
+"text": "メダンのまわりの農園や町へ向かった、デリ鉄道の支線の跡です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Merakurak - Babat": {
+"name": "ババット〜トゥバン〜ムラクラック線",
+"color": "#3a5a7a",
+"text": "ババットから、海の古い町トゥバンへ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Muara Enim–Tanjung Enim": {
+"name": "プラブムリ〜ルブックリンガウ線・タンジュンエニム支線",
+"color": "#4a6a3a",
+"text": "プラブムリから西へ、ムアラエニム、ラハットを通ってルブックリンガウへ向かう線と、大きな炭鉱のあるタンジュンエニムへの支線です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Muaro Kalaban–Muaro–Pekanbaru": {
+"name": "プカンバル鉄道（ムアロ〜プカンバル・日本軍の「死の鉄道」）",
+"color": "#8a2a2a",
+"text": "第二次世界大戦のとき、日本軍がスマトラ島の真ん中のジャングルに造った、約220kmの鉄道です。連合軍の捕虜と、ジャワ島などから集められた「ロームシャ」が働かされ、数万人が亡くなったとされます。1945年8月15日、戦争が終わった日にほぼ完成し、すぐに使われなくなりました。",
+"src": [
+[
+"Pekanbaru Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Pakan_Baroe_Railway"
+]
+]
+},
+"Jalur Kereta Api Muaro Kalaban–Pekanbaru": {
+"name": "プカンバル鉄道（ムアロ〜プカンバル・日本軍の「死の鉄道」）",
+"color": "#8a2a2a",
+"text": "第二次世界大戦のとき、日本軍がスマトラ島の真ん中のジャングルに造った、約220kmの鉄道です。連合軍の捕虜と、ジャワ島などから集められた「ロームシャ」が働かされ、数万人が亡くなったとされます。1945年8月15日、戦争が終わった日にほぼ完成し、すぐに使われなくなりました。",
+"src": [
+[
+"Pekanbaru Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Pakan_Baroe_Railway"
+]
+]
+},
+"Jalur Kereta Api Padang Panjang–Payakumbuh–Limbanang": {
+"name": "パダンパンジャン〜ブキッティンギ〜リンバナン線",
+"color": "#6a4a8a",
+"text": "高原の街ブキッティンギ、パヤクンブを通ってリンバナンへ向かった線です。歯車の線路の区間がありました。1970年代までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Padang Panjang–Sawahlunto": {
+"name": "パダンパンジャン〜サワルント線（歯車の山の鉄道）",
+"color": "#8a3a1a",
+"text": "サワルントの炭鉱の石炭を港へ運ぶために、1890年代に造られた線です。一部は歯車の線路です。炭鉱が終わり、2000年代の初めに列車が止まりました。サワルントの炭鉱と鉄道は、2019年に世界遺産になりました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Papar–Pare": {
+"name": "クディリの蒸気軌道（KSM・ジョンバン〜パレ〜クディリ）",
+"color": "#6a5a3a",
+"text": "クディリ、パレ、ジョンバンのまわりの、製糖工場や町を結んだ軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Pertokimia Gresik": {
+"name": "カンダンガン〜グルシック線",
+"color": "#5a5a6a",
+"text": "スラバヤの西の、肥料やセメントの工場のある港町グルシックへ向かう線です。昔はスマリの方まで続いていました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Probolinggo Pelabuhan–Jati": {
+"name": "プロボリンゴ港〜ジャティ線",
+"color": "#6a5a9a",
+"text": "OpenStreetMapに廃線として登録されています。使われた時期は、くわしく確かめられていません。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Probolinggo–Jati": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur Kereta Api Purwakarta–Jatiluhur": {
+"name": "プルワカルタ〜ジャティルフル線",
+"color": "#a0603a",
+"text": "OpenStreetMapに廃線として登録されています。使われた時期は、くわしく確かめられていません。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Purwokerto–Wonosobo": {
+"name": "スラユ谷の軌道（マオス〜プルウォクルト〜ウォノソボ）",
+"color": "#7a8a2a",
+"text": "セラユ川の谷を、マオスからプルウォクルト、バンジャルヌガラを通って、高原の町ウォノソボへ登った軌道です。1890年代から1917年にかけて造られ、1970年代の終わりに廃止されました。",
+"src": [
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "国の計画で、復活させたい線の1つに入っています。"
+},
+"Jalur Kereta Api Purwosari–Boyolali": {
+"name": "ソロ〜ボヨラリ軌道",
+"color": "#8a5a8a",
+"text": "1892年に馬が引く軌道としてソロで始まり、のちに蒸気でボヨラリへ走った線です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Purwosari–Wonogiri": {
+"name": "ソロ〜ウォノギリ〜バトゥルトノ線",
+"color": "#9a5a2a",
+"text": "ソロのプルウォサリから、街の大通りの真ん中を通って、南のウォノギリへ向かう線です。先のバトゥルトノへの区間は、ガジャムンクル・ダムの湖に沈み、1970年代に廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Rambipuji–Balung": {
+"name": "ルマジャン〜パシリアン・バルン・アンブル線",
+"color": "#3a8a6a",
+"text": "クラカから、ルマジャンを通ってパシリアンへ、また東のバルンやアンブルへ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Rancaekek–Tanjungsari": {
+"name": "ランチャエケック〜タンジュンサリ線",
+"color": "#8a5a6a",
+"text": "バンドンの東から、タンジュンサリへ向かった線です。1921年に開業し、第二次世界大戦のとき、日本軍がレールを外したとされます。大学の近くに、高い石の橋が残っています。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+],
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "国の計画で、復活させたい線の1つに入っています。"
+},
+"Jalur Kereta Api Rangkasbitung–Labuan": {
+"name": "ランカスビトゥン〜ラブアン線",
+"color": "#4a7a5a",
+"text": "ランカスビトゥンから、パンデグランを通って西の海の町ラブアンへ向かった56kmの線です。1906年に開業し、1980年代に廃止されました。",
+"src": [
+[
+"detik（廃線の長さ・2017年）",
+"https://finance.detik.com/berita-ekonomi-bisnis/3501896/rencana-hidupkan-1600-km-rel-mati-di-jawa"
+]
+]
+},
+"Jalur Kereta Api Rantau Prapat–Kotapinang": {
+"name": "ランタウプラパット〜コタピナン線（建設中）",
+"color": "#1f5a9a",
+"text": "北スマトラの線を南へ延ばす、トランス・スマトラ鉄道の区間です。"
+},
+"Jalur Kereta Api Rembang–Bojonegoro": {
+"name": "レンバン〜ジャティロゴ〜ボジョネゴロ線",
+"color": "#7a6a8a",
+"text": "北の海のレンバンから、ジャティロゴを通ってボジョネゴロへ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Saketi–Bayah": {
+"name": "サクティ〜バヤ線（日本軍の石炭の鉄道）",
+"color": "#8a2a4a",
+"text": "第二次世界大戦のとき、日本軍が、南の海に近いバヤの石炭を運ぶために造った約90kmの線です。1942年に工事を始め、1944年に開業しました。ジャワ島の各地から集められた「ロームシャ」がたくさん亡くなりました。戦後まもなく使われなくなりました。",
+"src": [
+[
+"detik（廃線の長さ・2017年）",
+"https://finance.detik.com/berita-ekonomi-bisnis/3501896/rencana-hidupkan-1600-km-rel-mati-di-jawa"
+]
+]
+},
+"Jalur Kereta Api Samarang–Tanggung": {
+"name": "スマラン〜ソロ〜ジョグジャカルタ線（インドネシアで最初の鉄道）",
+"color": "#a02a2a",
+"text": "1864年6月にスマランで工事が始まり、1867年8月10日にスマラン〜タングンの約25kmが開業した、インドネシアで最初の鉄道です。1872〜73年に、王宮のある古い都のソロとジョグジャカルタまで通じました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+],
+[
+"History of rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Secang–Parakan": {
+"name": "ジョグジャカルタ〜マゲラン〜パラカン線",
+"color": "#a0602a",
+"text": "ジョグジャカルタから、マゲランの街の中を通ってスチャンへ、さらにタバコの産地のトゥマングン、パラカンへ向かった線です。ボロブドゥール遺跡の近くを通りました。1970年代に廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Sidoarjo–Tarik": {
+"name": "シドアルジョ〜タリク線",
+"color": "#7a5a4a",
+"text": "スラバヤの南をまわる近道の線です。戦争のころに外されましたが、一部が直されました。",
+"src": [
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "国の計画で、復活させたい線の1つに入っています。"
+},
+"Jalur Kereta Api Situbondo–Panji": {
+"name": "カリサット〜ボンドウォソ〜パナルカン線",
+"color": "#5a5a9a",
+"text": "カリサットから、ボンドウォソ、シトゥボンドを通って、タバコや砂糖を船に積む港のパナルカンへ向かった線です。1897年に開業し、2004年ごろに列車が止まりました。ボンドウォソ駅は鉄道の博物館になっています。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Stasiun Merak Lama": {
+"name": "タナアバン〜ランカスビトゥン〜ムラク線",
+"color": "#5a9a2a",
+"text": "ジャカルタのタナアバンから西へ、ランカスビトゥン、セランを通って、スマトラ島へ渡る船が出るムラクへ向かう線です。1900年前後に造られました。ランカスビトゥンまでは通勤電車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Surabaya Gubeng–Benteng": {
+"name": "スラバヤの街の中の線・港の線",
+"color": "#7a8090",
+"text": "スラバヤの駅どうしや、カリマスの港、車両の基地を結ぶ線です。"
+},
+"Jalur Kereta Api Surabaya Kota–Sidotopo": {
+"name": "スラバヤの街の中の線・港の線",
+"color": "#7a8090",
+"text": "スラバヤの駅どうしや、カリマスの港、車両の基地を結ぶ線です。"
+},
+"Jalur Kereta Api Surabaya Pasarturi–Mesigit": {
+"name": "スラバヤの街の中の線・港の線",
+"color": "#7a8090",
+"text": "スラバヤの駅どうしや、カリマスの港、車両の基地を結ぶ線です。"
+},
+"Jalur Kereta Api Tanjung Priok-Cikarang": {
+"name": "ジャカルタの貨物の計画線（チカラン方面）",
+"color": "#7a7a8a",
+"text": "ジャカルタの東の工業地帯と港を結ぶ計画の線です。"
+},
+"Jalur Kereta Api Tebing Tinggi–Siantar": {
+"name": "トゥビンティンギ〜シアンタル線",
+"color": "#5a7a2a",
+"text": "トバ湖へ行く途中の街プマタンシアンタルへ向かう支線です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Tegal–Prupuk": {
+"name": "テガル〜プルプック線",
+"color": "#4a8a5a",
+"text": "北の海岸のテガルと、内陸のプルプックを結ぶ線です。"
+},
+"Jalur Kereta Api Telang - Kwanyar": {
+"name": "マドゥラ島の軌道（カマル〜カリアングット）",
+"color": "#2a8a8a",
+"text": "スラバヤの向かいのマドゥラ島を、西のカマルの港から、東のカリアングットの港まで横切った軌道です。1900年前後に造られ、島の塩を運びました。1980年代に廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Tuban - Pabrik Kapur Ronggolawe": {
+"name": "ババット〜トゥバン〜ムラクラック線",
+"color": "#3a5a7a",
+"text": "ババットから、海の古い町トゥバンへ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Wonogiri–Baturetno": {
+"name": "ソロ〜ウォノギリ〜バトゥルトノ線",
+"color": "#9a5a2a",
+"text": "ソロのプルウォサリから、街の大通りの真ん中を通って、南のウォノギリへ向かう線です。先のバトゥルトノへの区間は、ガジャムンクル・ダムの湖に沈み、1970年代に廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Yogyakarta–Palbapang–Sewugalur": {
+"name": "ジョグジャカルタの南の線（パルバパン・スウガルル・プンドン）",
+"color": "#6a8a5a",
+"text": "ジョグジャカルタから南へ、砂糖の工場が並ぶバントゥルの方へ向かった線です。一部は第二次世界大戦のとき日本軍がレールを外し、残りも1970年代までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Api Yogyakarta–Secang": {
+"name": "ジョグジャカルタ〜マゲラン〜パラカン線",
+"color": "#a0602a",
+"text": "ジョグジャカルタから、マゲランの街の中を通ってスチャンへ、さらにタバコの産地のトゥマングン、パラカンへ向かった線です。ボロブドゥール遺跡の近くを通りました。1970年代に廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Kereta Lanud Iswahjudi": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur Kereta Lanud. Iswahyudi": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur Kereta Petrokimia Gresik dan Semen Gresik": {
+"name": "カンダンガン〜グルシック線",
+"color": "#5a5a6a",
+"text": "スラバヤの西の、肥料やセメントの工場のある港町グルシックへ向かう線です。昔はスマリの方まで続いていました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Percabangan Indralaya": {
+"name": "南スマトラ線（パレンバン〜プラブムリ〜ランプン）",
+"color": "#2a4a8a",
+"text": "パレンバンのクルタパティから、プラブムリ、バトゥラジャを通って、島の南の端のランプンの港へ向かう線です。1914年から1927年にかけて造られました。山の炭鉱から港へ、60両もつながった長い石炭列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Percabangan Simpang-Indralaya": {
+"name": "南スマトラ線（パレンバン〜プラブムリ〜ランプン）",
+"color": "#2a4a8a",
+"text": "パレンバンのクルタパティから、プラブムリ、バトゥラジャを通って、島の南の端のランプンの港へ向かう線です。1914年から1927年にかけて造られました。山の炭鉱から港へ、60両もつながった長い石炭列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Pusri": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Segitiga Pembalik Solo Balapan": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Simpang Aek Pala": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur Simpang Balai Yasa Yogyakarta": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Simpang Dawuan–Pupuk Kujang": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur Simpang Dolok Ilir": {
+"name": "デリ鉄道の支線（北スマトラの廃線）",
+"color": "#7a4a3a",
+"text": "メダンのまわりの農園や町へ向かった、デリ鉄道の支線の跡です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Simpang Gunungbayu": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Simpang PT Smart": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Simpang PT TEL": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Simpang PT. RMK": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Simpang Pabrik Kertas Padalarang": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur Simpang Pertamina Malang": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Simpang Sei Mangke": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Simpang Terminal BBM Kertapati Lama": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Jalur Trem Babat–Jombang": {
+"name": "ババット〜ジョンバン軌道",
+"color": "#6a3a3a",
+"text": "ババットから南へ、山をこえてジョンバンへ向かった軌道です。第二次世界大戦のころに一部がなくなり、残りも1980年代の初めまでに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Balung–Ambulu": {
+"name": "ルマジャン〜パシリアン・バルン・アンブル線",
+"color": "#3a8a6a",
+"text": "クラカから、ルマジャンを通ってパシリアンへ、また東のバルンやアンブルへ向かった線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Blimbing–Tumpang": {
+"name": "マランの蒸気軌道（MS）",
+"color": "#8a7a2a",
+"text": "高原の街マランのまわりの、ディノヨ、トゥンパン、ダンピットなどへ走った軌道です。コーヒーや砂糖を運びました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Brenggolo–Plosoklaten": {
+"name": "クディリの蒸気軌道（KSM・ジョンバン〜パレ〜クディリ）",
+"color": "#6a5a3a",
+"text": "クディリ、パレ、ジョンバンのまわりの、製糖工場や町を結んだ軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Cikampek–Cilamaya": {
+"name": "カラワンの軌道（ワダス〜チラマヤ・レンガスデンクロック）",
+"color": "#8a6a5a",
+"text": "ジャカルタの東の米どころの、カラワンやチカンペックから海の方へ向かった、線路の幅60cmの軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Demak–Purwodadi–Blora": {
+"name": "スマラン〜ジュワナ軌道の線（スマラン・ドゥマック・レンバン・ブロラ）",
+"color": "#8a6a1a",
+"text": "オランダの会社（スマラン・ジュワナ蒸気軌道、SJS）が、スマランから東の、ドゥマック、クドゥス、レンバン、ブロラの方へ広げた軌道です。1880年代から造られ、チーク材や砂糖、人を運びました。1980年代の後半までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+],
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "スマラン〜レンバンは、復活させたい線の1つに入っています。"
+},
+"Jalur Trem Gamplong Studio": {
+"name": "観光用・試験用の小さな鉄道（インドネシア）",
+"color": "#8a7ab0",
+"text": "遊園地や公園、映画の撮影所などの、小さな鉄道をまとめたものです。"
+},
+"Jalur Trem Gemekan–Ngoro": {
+"name": "モジョクルトの蒸気軌道（OJS・クリアン〜プロソ〜ゴロ〜ジャパナン）",
+"color": "#4a6a8a",
+"text": "モジョクルトのまわりの、製糖工場や町を結んだ、東ジャワ蒸気軌道（OJS）の線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Gondanglegi–Dampit": {
+"name": "マランの蒸気軌道（MS）",
+"color": "#8a7a2a",
+"text": "高原の街マランのまわりの、ディノヨ、トゥンパン、ダンピットなどへ走った軌道です。コーヒーや砂糖を運びました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Gurah–Kawarasan": {
+"name": "クディリの蒸気軌道（KSM・ジョンバン〜パレ〜クディリ）",
+"color": "#6a5a3a",
+"text": "クディリ、パレ、ジョンバンのまわりの、製糖工場や町を結んだ軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Jatibarang–Indramayu": {
+"name": "ジャティバラン〜インドラマユ・カランアンペル軌道",
+"color": "#4a8a9a",
+"text": "幹線のジャティバランから、海に近いインドラマユと、カランアンペルへ向かった2つの軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Jatibarang–Karangampel": {
+"name": "ジャティバラン〜インドラマユ・カランアンペル軌道",
+"color": "#4a8a9a",
+"text": "幹線のジャティバランから、海に近いインドラマユと、カランアンペルへ向かった2つの軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Jombang–Kediri": {
+"name": "クディリの蒸気軌道（KSM・ジョンバン〜パレ〜クディリ）",
+"color": "#6a5a3a",
+"text": "クディリ、パレ、ジョンバンのまわりの、製糖工場や町を結んだ軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Jurnatan–Rembang": {
+"name": "スマラン〜ジュワナ軌道の線（スマラン・ドゥマック・レンバン・ブロラ）",
+"color": "#8a6a1a",
+"text": "オランダの会社（スマラン・ジュワナ蒸気軌道、SJS）が、スマランから東の、ドゥマック、クドゥス、レンバン、ブロラの方へ広げた軌道です。1880年代から造られ、チーク材や砂糖、人を運びました。1980年代の後半までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+],
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "スマラン〜レンバンは、復活させたい線の1つに入っています。"
+},
+"Jalur Trem Karawang–Rengasdengklok": {
+"name": "カラワンの軌道（ワダス〜チラマヤ・レンガスデンクロック）",
+"color": "#8a6a5a",
+"text": "ジャカルタの東の米どころの、カラワンやチカンペックから海の方へ向かった、線路の幅60cmの軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Kediri–Wates": {
+"name": "クディリの蒸気軌道（KSM・ジョンバン〜パレ〜クディリ）",
+"color": "#6a5a3a",
+"text": "クディリ、パレ、ジョンバンのまわりの、製糖工場や町を結んだ軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Kepanjen–Gondanglegi": {
+"name": "マランの蒸気軌道（MS）",
+"color": "#8a7a2a",
+"text": "高原の街マランのまわりの、ディノヨ、トゥンパン、ダンピットなどへ走った軌道です。コーヒーや砂糖を運びました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Kradenan–Wirosari": {
+"name": "スマラン〜ジュワナ軌道の線（スマラン・ドゥマック・レンバン・ブロラ）",
+"color": "#8a6a1a",
+"text": "オランダの会社（スマラン・ジュワナ蒸気軌道、SJS）が、スマランから東の、ドゥマック、クドゥス、レンバン、ブロラの方へ広げた軌道です。1880年代から造られ、チーク材や砂糖、人を運びました。1980年代の後半までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+],
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "スマラン〜レンバンは、復活させたい線の1つに入っています。"
+},
+"Jalur Trem Krian–Ploso": {
+"name": "モジョクルトの蒸気軌道（OJS・クリアン〜プロソ〜ゴロ〜ジャパナン）",
+"color": "#4a6a8a",
+"text": "モジョクルトのまわりの、製糖工場や町を結んだ、東ジャワ蒸気軌道（OJS）の線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Madiun–Slahung": {
+"name": "マディウン〜ポノロゴ〜スラフン軌道",
+"color": "#a04a6a",
+"text": "マディウンから南へ、伝統の踊りで知られるポノロゴを通ってスラフンへ向かった軌道です。1907年ごろに開業し、1980年代に廃止されました。",
+"src": [
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "国の計画で、復活させたい線の1つに入っています。"
+},
+"Jalur Trem Malang Kotalama–Blimbing–Singosari": {
+"name": "マランの蒸気軌道（MS）",
+"color": "#8a7a2a",
+"text": "高原の街マランのまわりの、ディノヨ、トゥンパン、ダンピットなどへ走った軌道です。コーヒーや砂糖を運びました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Malang Kotalama–Gondanglegi": {
+"name": "マランの蒸気軌道（MS）",
+"color": "#8a7a2a",
+"text": "高原の街マランのまわりの、ディノヨ、トゥンパン、ダンピットなどへ走った軌道です。コーヒーや砂糖を運びました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Maos–Purwokerto Timur": {
+"name": "スラユ谷の軌道（マオス〜プルウォクルト〜ウォノソボ）",
+"color": "#7a8a2a",
+"text": "セラユ川の谷を、マオスからプルウォクルト、バンジャルヌガラを通って、高原の町ウォノソボへ登った軌道です。1890年代から1917年にかけて造られ、1970年代の終わりに廃止されました。",
+"src": [
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "国の計画で、復活させたい線の1つに入っています。"
+},
+"Jalur Trem Mayong-Pecangaan": {
+"name": "スマラン〜ジュワナ軌道の線（スマラン・ドゥマック・レンバン・ブロラ）",
+"color": "#8a6a1a",
+"text": "オランダの会社（スマラン・ジュワナ蒸気軌道、SJS）が、スマランから東の、ドゥマック、クドゥス、レンバン、ブロラの方へ広げた軌道です。1880年代から造られ、チーク材や砂糖、人を運びました。1980年代の後半までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+],
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "スマラン〜レンバンは、復活させたい線の1つに入っています。"
+},
+"Jalur Trem Mayong-Welahan": {
+"name": "スマラン〜ジュワナ軌道の線（スマラン・ドゥマック・レンバン・ブロラ）",
+"color": "#8a6a1a",
+"text": "オランダの会社（スマラン・ジュワナ蒸気軌道、SJS）が、スマランから東の、ドゥマック、クドゥス、レンバン、ブロラの方へ広げた軌道です。1880年代から造られ、チーク材や砂糖、人を運びました。1980年代の後半までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+],
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "スマラン〜レンバンは、復活させたい線の1つに入っています。"
+},
+"Jalur Trem Mojokerto–Gemekan": {
+"name": "モジョクルトの蒸気軌道（OJS・クリアン〜プロソ〜ゴロ〜ジャパナン）",
+"color": "#4a6a8a",
+"text": "モジョクルトのまわりの、製糖工場や町を結んだ、東ジャワ蒸気軌道（OJS）の線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Mojokerto–Japanan": {
+"name": "モジョクルトの蒸気軌道（OJS・クリアン〜プロソ〜ゴロ〜ジャパナン）",
+"color": "#4a6a8a",
+"text": "モジョクルトのまわりの、製糖工場や町を結んだ、東ジャワ蒸気軌道（OJS）の線です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Pare–Kandangan": {
+"name": "クディリの蒸気軌道（KSM・ジョンバン〜パレ〜クディリ）",
+"color": "#6a5a3a",
+"text": "クディリ、パレ、ジョンバンのまわりの、製糖工場や町を結んだ軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Pare–Kepung": {
+"name": "クディリの蒸気軌道（KSM・ジョンバン〜パレ〜クディリ）",
+"color": "#6a5a3a",
+"text": "クディリ、パレ、ジョンバンのまわりの、製糖工場や町を結んだ軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Ponorogo–Badegan": {
+"name": "マディウン〜ポノロゴ〜スラフン軌道",
+"color": "#a04a6a",
+"text": "マディウンから南へ、伝統の踊りで知られるポノロゴを通ってスラフンへ向かった軌道です。1907年ごろに開業し、1980年代に廃止されました。",
+"src": [
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "国の計画で、復活させたい線の1つに入っています。"
+},
+"Jalur Trem Pulorejo–Kandangan": {
+"name": "クディリの蒸気軌道（KSM・ジョンバン〜パレ〜クディリ）",
+"color": "#6a5a3a",
+"text": "クディリ、パレ、ジョンバンのまわりの、製糖工場や町を結んだ軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Purwodadi–Gundih": {
+"name": "スマラン〜ジュワナ軌道の線（スマラン・ドゥマック・レンバン・ブロラ）",
+"color": "#8a6a1a",
+"text": "オランダの会社（スマラン・ジュワナ蒸気軌道、SJS）が、スマランから東の、ドゥマック、クドゥス、レンバン、ブロラの方へ広げた軌道です。1880年代から造られ、チーク材や砂糖、人を運びました。1980年代の後半までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+],
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "スマラン〜レンバンは、復活させたい線の1つに入っています。"
+},
+"Jalur Trem Rembang–Blora–Cepu": {
+"name": "スマラン〜ジュワナ軌道の線（スマラン・ドゥマック・レンバン・ブロラ）",
+"color": "#8a6a1a",
+"text": "オランダの会社（スマラン・ジュワナ蒸気軌道、SJS）が、スマランから東の、ドゥマック、クドゥス、レンバン、ブロラの方へ広げた軌道です。1880年代から造られ、チーク材や砂糖、人を運びました。1980年代の後半までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+],
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "スマラン〜レンバンは、復活させたい線の1つに入っています。"
+},
+"Jalur Trem Sedayu–Turen": {
+"name": "マランの蒸気軌道（MS）",
+"color": "#8a7a2a",
+"text": "高原の街マランのまわりの、ディノヨ、トゥンパン、ダンピットなどへ走った軌道です。コーヒーや砂糖を運びました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Semarang–Cirebon": {
+"name": "スマラン〜チレボン線（北の海岸線）",
+"color": "#2a7ab0",
+"text": "ジャワ海の岸に近い所を、テガル、プカロンガンを通って走る線です。1890年代に、サトウキビや人を運ぶ蒸気の軌道として始まり、のちに幹線に造り直されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur Trem Tasikmalaya–Singaparna": {
+"name": "タシクマラヤ〜シンガパルナ軌道",
+"color": "#a0603a",
+"text": "オランダの時代に各地に造られた、道ばたなどを走る簡単な鉄道（軌道）の1つとみられます。OpenStreetMapに廃線として登録されています。使われた時期は、くわしく確かめられていません。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur Trem Uap Surabaya": {
+"name": "スラバヤの路面電車",
+"color": "#a03a3a",
+"text": "1889年に蒸気で始まり、1923年から電車も走った、スラバヤの軌道の跡です。1970年代までになくなりました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur ke Sumur": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur ke arah Teluk Penyu": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jalur kereta api Muaro Kalaban–Muaro–Pekanbaru": {
+"name": "プカンバル鉄道（ムアロ〜プカンバル・日本軍の「死の鉄道」）",
+"color": "#8a2a2a",
+"text": "第二次世界大戦のとき、日本軍がスマトラ島の真ん中のジャングルに造った、約220kmの鉄道です。連合軍の捕虜と、ジャワ島などから集められた「ロームシャ」が働かされ、数万人が亡くなったとされます。1945年8月15日、戦争が終わった日にほぼ完成し、すぐに使われなくなりました。",
+"src": [
+[
+"Pekanbaru Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Pakan_Baroe_Railway"
+]
+]
+},
+"Jalur kereta api Ngabean–Pundong": {
+"name": "ジョグジャカルタの南の線（パルバパン・スウガルル・プンドン）",
+"color": "#6a8a5a",
+"text": "ジョグジャカルタから南へ、砂糖の工場が並ぶバントゥルの方へ向かった線です。一部は第二次世界大戦のとき日本軍がレールを外し、残りも1970年代までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur kereta api Pasarbutung–Takalar": {
+"name": "マカッサル〜タカラール軌道",
+"color": "#7a5a3a",
+"text": "スラウェシ島で最初の鉄道です。1922年に開業し、利用が少なくて1930年に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jalur kereta api Rantau Prapat–Kotapinang": {
+"name": "ランタウプラパット〜コタピナン線（建設中）",
+"color": "#1f5a9a",
+"text": "北スマトラの線を南へ延ばす、トランス・スマトラ鉄道の区間です。"
+},
+"Jalur trem Kudus–Mayong–Pecangaan": {
+"name": "スマラン〜ジュワナ軌道の線（スマラン・ドゥマック・レンバン・ブロラ）",
+"color": "#8a6a1a",
+"text": "オランダの会社（スマラン・ジュワナ蒸気軌道、SJS）が、スマランから東の、ドゥマック、クドゥス、レンバン、ブロラの方へ広げた軌道です。1880年代から造られ、チーク材や砂糖、人を運びました。1980年代の後半までに廃止されました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+],
+[
+"Kumparan（廃線の復活の計画）",
+"https://kumparan.com/kumparanbisnis/pemerintah-mau-aktifkan-lagi-jalur-ka-yang-mati-salah-satunya-semarang-rembang-25y2ZNzauk2"
+]
+],
+"future": "スマラン〜レンバンは、復活させたい線の1つに入っています。"
+},
+"Jalur trem segmen Karawang–Wadas": {
+"name": "カラワンの軌道（ワダス〜チラマヤ・レンガスデンクロック）",
+"color": "#8a6a5a",
+"text": "ジャカルタの東の米どころの、カラワンやチカンペックから海の方へ向かった、線路の幅60cmの軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jalur trem segmen Wadas–Cikampek": {
+"name": "カラワンの軌道（ワダス〜チラマヤ・レンガスデンクロック）",
+"color": "#8a6a5a",
+"text": "ジャカルタの東の米どころの、カラワンやチカンペックから海の方へ向かった、線路の幅60cmの軌道です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Jaur Kereta Api Stasiun Merak Lama": {
+"name": "タナアバン〜ランカスビトゥン〜ムラク線",
+"color": "#5a9a2a",
+"text": "ジャカルタのタナアバンから西へ、ランカスビトゥン、セランを通って、スマトラ島へ渡る船が出るムラクへ向かう線です。1900年前後に造られました。ランカスビトゥンまでは通勤電車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Jembatan Demmeni": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Jembatan Serayu Lama": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Kalayang Bandar Udara (Terminal 3 → Terminal 1)": {
+"name": "スカルノ・ハッタ空港の中の電車（カラヤン）",
+"color": "#6a8aa0",
+"text": "空港のターミナルの間を走る、自動運転の電車です。2017年に走り始めました。"
+},
+"Kereta Lori CIMTROP": {
+"name": "観光用・試験用の小さな鉄道（インドネシア）",
+"color": "#8a7ab0",
+"text": "遊園地や公園、映画の撮影所などの、小さな鉄道をまとめたものです。"
+},
+"Kereta Wisata Ancol": {
+"name": "観光用・試験用の小さな鉄道（インドネシア）",
+"color": "#8a7ab0",
+"text": "遊園地や公園、映画の撮影所などの、小さな鉄道をまとめたものです。"
+},
+"Konstruksi Rel Kereta Api": {
+"name": "そのほかの計画線（インドネシア）",
+"color": "#8a8a9a",
+"text": "登録されている短い計画線をまとめたものです。"
+},
+"LRT Jabodebek": {
+"name": "LRTジャボデベック（ジャカルタ近郊）",
+"color": "#1a7a3a",
+"text": "ジャカルタの中心のドゥクアタスから、東のブカシ方面と、南のチブブール方面へ走る、運転士のいない高架の電車です。2023年8月28日に開業しました。車両はインドネシア製です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+],
+[
+"Cibubur Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Cibubur_Line"
+]
+],
+"future": "チブブールからボゴールへ延ばす計画があります。"
+},
+"LRT Jakarta": {
+"name": "LRTジャカルタ（クラパガディン〜マンガライ）",
+"color": "#d0342c",
+"text": "ジャカルタの東を走る小さな高架の電車です。2019年12月に開業しました。2026年9月16日に、ベロドロームから通勤電車の乗りかえの中心マンガライまで延びました。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"mapa-metro（ジャカルタLRT）",
+"https://mapa-metro.com/en/indonesia/jakarta/jakarta-lrt-map.htm"
+]
+]
+},
+"LRT Jakarta Kalapa Gading - Velodrome Line": {
+"name": "LRTジャカルタ（クラパガディン〜マンガライ）",
+"color": "#d0342c",
+"text": "ジャカルタの東を走る小さな高架の電車です。2019年12月に開業しました。2026年9月16日に、ベロドロームから通勤電車の乗りかえの中心マンガライまで延びました。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"mapa-metro（ジャカルタLRT）",
+"https://mapa-metro.com/en/indonesia/jakarta/jakarta-lrt-map.htm"
+]
+]
+},
+"LRT Palembang (DJKA -> Bandara)": {
+"name": "LRTパレンバン（南スマトラ）",
+"color": "#b0302a",
+"text": "インドネシアで最初のLRTです。2018年の夏、アジア競技大会に合わせて、空港とジャカバリンの競技場を結んで開業しました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Lin Selatan: Manggarai → Kelapa Gading": {
+"name": "LRTジャカルタ（クラパガディン〜マンガライ）",
+"color": "#d0342c",
+"text": "ジャカルタの東を走る小さな高架の電車です。2019年12月に開業しました。2026年9月16日に、ベロドロームから通勤電車の乗りかえの中心マンガライまで延びました。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"mapa-metro（ジャカルタLRT）",
+"https://mapa-metro.com/en/indonesia/jakarta/jakarta-lrt-map.htm"
+]
+]
+},
+"Lokomotif Pembalik": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Lori PLTA Ketenger (N.V. Algemeene Nederlandsch-Indische Electriciteits-Maatschappij)": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"MRT Jakarta Jalur Timur-Barat": {
+"name": "MRTジャカルタ東西線（計画）",
+"color": "#e07a1a",
+"text": "ジャカルタを東西につらぬく計画の線です。日本の援助で進められています。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"MRT Jakarta Jalur Utara-Selatan": {
+"name": "MRTジャカルタ南北線",
+"color": "#0a5a9a",
+"text": "日本の援助と技術で造られた、インドネシアで最初の地下鉄です。2019年3月24日に、ルバックブルス〜ブンダランHIが開業しました。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "北へ延ばす工事が進んでいます。モナスまでが2027年末、古い街のコタまでが2029年末の開業をめざしています。"
+},
+"MRT North-South Line (Lebak Bulus → Bundaran HI)": {
+"name": "MRTジャカルタ南北線",
+"color": "#0a5a9a",
+"text": "日本の援助と技術で造られた、インドネシアで最初の地下鉄です。2019年3月24日に、ルバックブルス〜ブンダランHIが開業しました。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "北へ延ばす工事が進んでいます。モナスまでが2027年末、古い街のコタまでが2029年末の開業をめざしています。"
+},
+"North-South Line (Bundaran HI → Lebak Bulus)": {
+"name": "MRTジャカルタ南北線",
+"color": "#0a5a9a",
+"text": "日本の援助と技術で造られた、インドネシアで最初の地下鉄です。2019年3月24日に、ルバックブルス〜ブンダランHIが開業しました。",
+"src": [
+[
+"東南アジアの都市鉄道レポート（2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "北へ延ばす工事が進んでいます。モナスまでが2027年末、古い街のコタまでが2029年末の開業をめざしています。"
+},
+"Percabangan Balloon Loop Cilacap": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Percabangan Perhutani Cepu": {
+"name": "チェプの森林鉄道",
+"color": "#5a7a3a",
+"text": "チーク材の産地チェプの森から、木を運んだ鉄道です。古い蒸気機関車が残り、一部で観光列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Percabangan ke Lapangan Udara Ngipik (Grisee Airstrip)": {
+"name": "カンダンガン〜グルシック線",
+"color": "#5a5a6a",
+"text": "スラバヤの西の、肥料やセメントの工場のある港町グルシックへ向かう線です。昔はスマリの方まで続いていました。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Percabangan menuju Pelabuhan Makassar": {
+"name": "トランス・スラウェシ鉄道（マカッサル〜パレパレ）",
+"color": "#2a6a8a",
+"text": "スラウェシ島の南で、マカッサルの近くから、マロス、バルを通って北のパレパレへ向かう新しい線です。ジャワやスマトラとちがい、線路の幅は日本の新幹線と同じ1,435mmです。2022年11月から一部で列車が走っています。",
+"src": [
+[
+"Trans-Sulawesi Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Trans-Sulawesi_Railway"
+],
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "マカッサルの街とパレパレまでの残りを造り、将来は島の北のマナドまで延ばす計画です。"
+},
+"Perhutani Cepu Railway": {
+"name": "チェプの森林鉄道",
+"color": "#5a7a3a",
+"text": "チーク材の産地チェプの森から、木を運んだ鉄道です。古い蒸気機関車が残り、一部で観光列車が走ります。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Putatan": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Rel Kereta Api": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Rel bekas Tanjungbalai - Teluk Nibung": {
+"name": "デリ鉄道の支線（北スマトラの廃線）",
+"color": "#7a4a3a",
+"text": "メダンのまわりの農園や町へ向かった、デリ鉄道の支線の跡です。",
+"src": [
+[
+"インドネシアの廃線の一覧",
+"https://p2k.stekom.ac.id/ensiklopedia/Daftar_jalur_kereta_api_nonaktif_di_Indonesia"
+]
+]
+},
+"Relokasi Jalur Kereta Api Sidoarjo–Gununggangsir": {
+"name": "シドアルジョ〜グヌンガンシル線（泥をよける計画線）",
+"color": "#8a8a5a",
+"text": "2006年から泥がふき出し続けているシドアルジョの現場をよけて、線路を移す計画です。"
+},
+"Rencana Rel KA": {
+"name": "そのほかの計画線（インドネシア）",
+"color": "#8a8a9a",
+"text": "登録されている短い計画線をまとめたものです。"
+},
+"Saluran": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Segitiga Pembalik Semarang Poncol": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Segmen Banda Aceh–Lambaro": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Besitang–Pangkalan Susu": {
+"name": "北スマトラの幹線（ブシタン〜メダン〜ランタウプラパット）",
+"color": "#1f5a9a",
+"text": "スマトラ島でいちばん大きな街メダンのまわりの線です。オランダのデリ鉄道会社が、タバコやゴム、油ヤシの農園のために1886年から造りました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "アチェや南のリアウへつなぐ、トランス・スマトラ鉄道の工事と計画があります。"
+},
+"Segmen Beureunun–Lam Meulo (Kotabakti)": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Beureunun–Lhokseumawe": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Glekambing–Seulimeum": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Idi–Langsa": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Keude Breueh–Sigli": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Kotaradja–Ketapang Doea": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Kotaradja–Lam Joeng": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Kuala Simpang–Semadam": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Lam Jamoe-Lam Reng-Lambaro": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Lambaroe–Lam Joeng": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Lambaro–Glekambing (Indrapuri)": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Langsa–Kuala Langsa": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Langsa–Kuala Simpang": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Lhokseumawe–Idi": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Seulimeum–Keude Breueh (Padang Tiji)": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Sigli–Beureunun": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Segmen Ulee Lheue–Banda Aceh": {
+"name": "アチェ軌道（バンダアチェ〜ランサ〜ブシタン）",
+"color": "#8a4a2a",
+"text": "スマトラ島の北の端のバンダアチェから、東の海ぞいをランサ、ブシタンへ向かった、線路の幅75cm、長さ約500kmの軌道です。1870年代に、オランダ軍がアチェ戦争の物を運ぶために造り始めました。1970年代から順に廃止されました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Sepur Badug": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Sepur Simpang Kalimas–Pelabuhan": {
+"name": "スラバヤの街の中の線・港の線",
+"color": "#7a8090",
+"text": "スラバヤの駅どうしや、カリマスの港、車両の基地を結ぶ線です。"
+},
+"Sepur Simpang Pabik Gula Jatiroto": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Sepur Simpang TBBM Baturaja": {
+"name": "工場・港・石炭の積みこみ所などへの短い線（インドネシア）",
+"color": "#8a96a0",
+"text": "工場、港、石炭の積みこみ所、車庫などへの短い線をまとめたものです。"
+},
+"Shortcut Cibungur–Tanjungrasa": {
+"name": "そのほかの計画線（インドネシア）",
+"color": "#8a8a9a",
+"text": "登録されている短い計画線をまとめたものです。"
+},
+"Stasiun Banjarnegara Lama": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Stasiun Purbalingga": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Terowongan Notog Lama": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Terusan Jalur Kereta Api Tangerang (rencana)": {
+"name": "そのほかの計画線（インドネシア）",
+"color": "#8a8a9a",
+"text": "登録されている短い計画線をまとめたものです。"
+},
+"Test Track Kereta Api Politeknik Negeri Madiun": {
+"name": "観光用・試験用の小さな鉄道（インドネシア）",
+"color": "#8a7ab0",
+"text": "遊園地や公園、映画の撮影所などの、小さな鉄道をまとめたものです。"
+},
+"Tram Rasuna Epicentrum": {
+"name": "観光用・試験用の小さな鉄道（インドネシア）",
+"color": "#8a7ab0",
+"text": "遊園地や公園、映画の撮影所などの、小さな鉄道をまとめたものです。"
+},
+"Trase Jalur KA Pangkalanbrandan - Sungai Liput": {
+"name": "北スマトラの幹線（ブシタン〜メダン〜ランタウプラパット）",
+"color": "#1f5a9a",
+"text": "スマトラ島でいちばん大きな街メダンのまわりの線です。オランダのデリ鉄道会社が、タバコやゴム、油ヤシの農園のために1886年から造りました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"future": "アチェや南のリアウへつなぐ、トランス・スマトラ鉄道の工事と計画があります。"
+},
+"Trase Lama Jalur Kereta Api Gambringan–Surabaya Pasarturi": {
+"name": "スマラン〜ガンブリンガン〜スラバヤ・パサールトゥリ線",
+"color": "#2a5ab0",
+"text": "スマランの近くから東へ、チェプ、ボジョネゴロを通ってスラバヤのパサールトゥリ駅へ向かう、北回りの幹線です。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Trase Lama Jalur Kereta Api Kertosono-Bangil": {
+"name": "バンギル〜マラン〜ブリタル〜クルトソノ線",
+"color": "#7a5a2a",
+"text": "バンギルから、高原の街マラン、ブリタル、クディリをまわってクルトソノへ向かう線です。1879年にマランまで開業しました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Trase Lama Jalur Kereta Api Kroya–Kutoarjo": {
+"name": "チラチャップ〜クロヤ〜ジョグジャカルタ線",
+"color": "#2a8a4a",
+"text": "南の海の港チラチャップから、クロヤ、クトアルジョを通ってジョグジャカルタへ向かう線です。1887年に開業しました。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+]
+},
+"Trase Lama Jalur Kereta Api Tanah Abang–Merak": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Unknown Track": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"rel emplasemen": {
+"name": "そのほかの短い廃線（インドネシア）",
+"color": "#8a7a5a",
+"text": "駅の構内や工場、港への短い線の跡をまとめたものです。"
+},
+"Bekas Lori": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Bekas Percabangan PG Pandakan": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Bekas Rel Lori PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Bekas Rel PG Sentanan Lor": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Bekas jalur lori PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Bekas jalur lori tebu PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Decauvile": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Decauville": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Decauville Tracks": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Eks PG Kalibagor Lori (Ex Suikerfabriek Kalibagor Lorry)": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Eks PG Kalibagor Lori (Ex Suikerfabriek KalibagorLorry)": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Eks PG Purwokerto Lori (Ex Suikerfabriek Purwokerto Lorry)": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Emplasemen lori PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Ex Jalur PG Kalibagor": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Ex Jalur ke PG Rejoagung": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Ex PG Kalibagor Lori (Ex Suikerfabriek Kalibagor Lorry)": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Ex PG Poerwokerto Lori (Ex Suikerfabriek Poerwokerto Lorry)": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Ex Rel ke PG Kalibagor": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur Cabang Rejoso–Pabrik Gula Kedawung": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur Lama SF Padokan": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur Lori PG Jenar...": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur Lori PG Rejoagung": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur Lori Pabrik Gula Jatiroto–Semboro": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur Lori Pabrik Gula Kedawung": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur Lori Pabrik Gula Prajekan": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur Lori Pabrik Gula Semboro": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur Lori Pabrik Gula Semboro–Tanggul": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur Lori Pabrik Gula Wringin Anom": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Jalur ke PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Lori Pabrik Gula Purwodadie": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Lorry Tracks": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Lorry Tracks Decauville": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"PG Petarukan": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"PG Tjepiring rail": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Percabangan Ke Pabrik Gula Arjawinangun": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Percabangan PG Tasikmadu (Sf. Tasikmadoe)": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Rel Lori Tebu Madukismo": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Sepur Simpang PG Gondangwinangun": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Tasikmadoe Suikerfabriek , Brugkraan te Ngidjo Koelon": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"Tempat Lori PG Gondangwinangun": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"bekas jalur Lori PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"bekas jalur lori PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"bekas jalur lori pg jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"bekas rel Lori PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"bekas rel lori PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"bekas rel lori PG Jenarr": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"bekas rel lori Pg Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"bekas rel lori pg jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"decauville": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"emplasemen lori PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"rel lori PG Jenar": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（ジャワの外）",
+"color": "#9a8a3a",
+"text": "農園などに敷かれた小さな鉄道の跡です。"
+},
+"製糖工場のサトウキビ鉄道（ジャワ）": {
+"name": "製糖工場のサトウキビ鉄道（ジャワ）",
+"color": "#8a7a1a",
+"text": "畑から工場へサトウキビを運ぶ、線路の幅60〜70cmほどの小さな鉄道です。ジャワ島には昔たくさんありました。東ジャワのスンボロなどの工場の線が、使われている線として登録されています。"
+},
+"サトウキビを運んだ鉄道・トロッコの跡（西ジャワ）": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（西ジャワ）",
+"color": "#9a8a3a",
+"text": "製糖工場のまわりの畑などに敷かれた、線路の幅60〜70cmほどの小さな鉄道（ドコービル）の跡をまとめたものです。オランダの時代、ジャワ島は世界でも指折りの砂糖の産地で、工場ごとに長い線路がありました。"
+},
+"サトウキビを運んだ鉄道・トロッコの跡（中部ジャワ）": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（中部ジャワ）",
+"color": "#9a8a3a",
+"text": "製糖工場のまわりの畑などに敷かれた、線路の幅60〜70cmほどの小さな鉄道（ドコービル）の跡をまとめたものです。オランダの時代、ジャワ島は世界でも指折りの砂糖の産地で、工場ごとに長い線路がありました。"
+},
+"サトウキビを運んだ鉄道・トロッコの跡（東ジャワ）": {
+"name": "サトウキビを運んだ鉄道・トロッコの跡（東ジャワ）",
+"color": "#9a8a3a",
+"text": "製糖工場のまわりの畑などに敷かれた、線路の幅60〜70cmほどの小さな鉄道（ドコービル）の跡をまとめたものです。オランダの時代、ジャワ島は世界でも指折りの砂糖の産地で、工場ごとに長い線路がありました。"
+}
+},
+"stations": {
+"Padalarang": {
+"name": "パダララン"
+},
+"Tegalluar Summarecon": {
+"name": "テガルアール"
+},
+"Halim": {
+"name": "ハリム"
+},
+"Jatibening Baru": {
+"name": "ジャティベニン・バル"
+},
+"Cikunir 1": {
+"name": "チクニル1"
+},
+"Bekasi Barat": {
+"name": "ブカシ西"
+},
+"Jatimulya": {
+"name": "ジャティムルヤ"
+},
+"Karawang": {
+"name": "カラワン"
+},
+"Gadobangkong": {
+"name": "ガドバンコン"
+},
+"Bangil": {
+"name": "バンギル"
+},
+"Wonokerto": {
+"name": "ウォノケルト"
+},
+"Sukorejo": {
+"name": "スコレジョ"
+},
+"Sengon": {
+"name": "センゴン"
+},
+"Lawang": {
+"name": "ラワン"
+},
+"Singosari": {
+"name": "シンゴサリ"
+},
+"Blimbing": {
+"name": "ブリンビン"
+},
+"Malang": {
+"name": "マラン"
+},
+"Malang Kotalama": {
+"name": "マラン・コタラマ"
+},
+"Pakisaji": {
+"name": "パキサジ"
+},
+"Kepanjen": {
+"name": "クパンジェン"
+},
+"Ngebruk": {
+"name": "グブルック"
+},
+"Sumberpucung": {
+"name": "スンベルプチュン"
+},
+"Karangkates": {
+"name": "カランカテス"
+},
+"Pogajih": {
+"name": "ポガジ"
+},
+"Plampangan": {
+"name": "プランパンガン"
+},
+"Kesamben": {
+"name": "クサンベン"
+},
+"Wlingi": {
+"name": "ウリンギ"
+},
+"Talun": {
+"name": "タルン"
+},
+"Garum": {
+"name": "ガルム"
+},
+"Gebang": {
+"name": "グバン"
+},
+"Blitar": {
+"name": "ブリタル"
+},
+"Bendosendung": {
+"name": "ブンドセンドゥン"
+},
+"Rejotangan": {
+"name": "ルジョタンガン"
+},
+"Ngunut": {
+"name": "グヌット"
+},
+"Sumbergempol": {
+"name": "スンベルゲンポル"
+},
+"Tulungagung": {
+"name": "トゥルンガグン"
+},
+"Ngujang": {
+"name": "グジャン"
+},
+"Kras": {
+"name": "クラス"
+},
+"Ngadiluwih": {
+"name": "ガディルウィ"
+},
+"Kediri": {
+"name": "クディリ"
+},
+"Susuhan": {
+"name": "ススハン"
+},
+"Minggiran": {
+"name": "ミンギラン"
+},
+"Papar": {
+"name": "パパル"
+},
+"Purwoasri": {
+"name": "プルウォアスリ"
+},
+"Kertosono": {
+"name": "クルトソノ"
+},
+"Kutablang": {
+"name": "クタブラン"
+},
+"Geurugok": {
+"name": "グルゴック"
+},
+"Bungkaih": {
+"name": "ブンカイ"
+},
+"Krueng Geukueh": {
+"name": "クルエン・グクエ"
+},
+"Krueng Mane": {
+"name": "クルエン・マネ"
+},
+"Cikudapateuh": {
+"name": "チクダパトゥ"
+},
+"Pulu Brayan": {
+"name": "プル・ブラヤン"
+},
+"Titi Papan": {
+"name": "ティティ・パパン"
+},
+"Kampung Besar": {
+"name": "カンプン・ブサール"
+},
+"Labuan": {
+"name": "ラブアン"
+},
+"Belawan": {
+"name": "ブラワン"
+},
+"Bogor Paledang": {
+"name": "ボゴール・パレダン"
+},
+"Andir": {
+"name": "アンディル"
+},
+"Batutulis": {
+"name": "バトゥトゥリス"
+},
+"Cianjur": {
+"name": "チアンジュル"
+},
+"Cibadak": {
+"name": "チバダック"
+},
+"Cibeber": {
+"name": "チベベル"
+},
+"Cicalengka": {
+"name": "チチャレンカ"
+},
+"Cicurug": {
+"name": "チチュルグ"
+},
+"Cigombong": {
+"name": "チゴンボン"
+},
+"Cilaku": {
+"name": "チラク"
+},
+"Cimahi": {
+"name": "チマヒ"
+},
+"Cimekar": {
+"name": "チメカル"
+},
+"Cimindi": {
+"name": "チミンディ"
+},
+"Ciomas": {
+"name": "チオマス"
+},
+"Cipatat": {
+"name": "チパタット"
+},
+"Cipeuyeum": {
+"name": "チプユム"
+},
+"Ciranjang": {
+"name": "チランジャン"
+},
+"Cireungas": {
+"name": "チルンガス"
+},
+"Ciroyom": {
+"name": "チロヨム"
+},
+"Cisaat": {
+"name": "チサアット"
+},
+"Gandasoli": {
+"name": "ガンダソリ"
+},
+"Gedebage": {
+"name": "グデバゲ"
+},
+"Haurpugur": {
+"name": "ハウルプグル"
+},
+"Karangtengah": {
+"name": "カランテンガ"
+},
+"Kiaracondong": {
+"name": "キアラチョンドン"
+},
+"Lampegan": {
+"name": "ランペガン"
+},
+"Maleber": {
+"name": "マレベル"
+},
+"Maseng": {
+"name": "マセン"
+},
+"Parungkuda": {
+"name": "パルンクダ"
+},
+"Pasir Hayam": {
+"name": "パシル・ハヤム"
+},
+"Rajamandala": {
+"name": "ラジャマンダラ"
+},
+"Rancaekek": {
+"name": "ランチャエケック"
+},
+"Selajambe": {
+"name": "スラジャンベ"
+},
+"Sindangresmi": {
+"name": "シンダンレスミ"
+},
+"Stasiun Parungkuda": {
+"name": "パルンクダ"
+},
+"Sukabumi": {
+"name": "スカブミ"
+},
+"ex Pondok Leungsir": {
+"name": "旧ポンドック・ルンシル"
+},
+"Bandung": {
+"name": "バンドン"
+},
+"Nagreg": {
+"name": "ナグレグ"
+},
+"Lebakjero": {
+"name": "ルバクジェロ"
+},
+"Leles": {
+"name": "レレス"
+},
+"Karangsari": {
+"name": "カランサリ"
+},
+"Leuwigoong": {
+"name": "ルウィグーン"
+},
+"Cibatu": {
+"name": "チバトゥ"
+},
+"Warungbandrek": {
+"name": "ワルンバンドゥレック"
+},
+"Bumiwaluya": {
+"name": "ブミワルヤ"
+},
+"Cipeundeuy": {
+"name": "チプンドゥイ"
+},
+"Cirahayu": {
+"name": "チラハユ"
+},
+"Ciawi": {
+"name": "チアウィ"
+},
+"Rajapolah": {
+"name": "ラジャポラ"
+},
+"Indihiang": {
+"name": "インディヒアン"
+},
+"Tasikmalaya": {
+"name": "タシクマラヤ"
+},
+"Awipari": {
+"name": "アウィパリ"
+},
+"Manonjaya": {
+"name": "マノンジャヤ"
+},
+"Ciamis": {
+"name": "チアミス"
+},
+"Pamalayan": {
+"name": "パマラヤン"
+},
+"Bojong": {
+"name": "ボジョン"
+},
+"Karangpucung": {
+"name": "カランプチュン"
+},
+"Banjar": {
+"name": "バンジャル"
+},
+"Langen": {
+"name": "ランゲン"
+},
+"Meluwung": {
+"name": "ムルウン"
+},
+"Cilongkrang": {
+"name": "チロンクラン"
+},
+"Cipari": {
+"name": "チパリ"
+},
+"Sidareja": {
+"name": "シダレジャ"
+},
+"Gandrungmangun": {
+"name": "ガンドゥルンマングン"
+},
+"Sitinggil": {
+"name": "シティンギル"
+},
+"Kawunganten": {
+"name": "カウンガンテン"
+},
+"Kubangkangkung": {
+"name": "クバンカンクン"
+},
+"Jeruklegi": {
+"name": "ジュルクレギ"
+},
+"Lebeng": {
+"name": "ルベン"
+},
+"Gambringan": {
+"name": "ガンブリンガン"
+},
+"Ngrombo": {
+"name": "グロンボ"
+},
+"Sedadi": {
+"name": "スダディ"
+},
+"Karangjati": {
+"name": "カランジャティ"
+},
+"Gubug": {
+"name": "グブグ"
+},
+"Tegowanu": {
+"name": "トゥゴワヌ"
+},
+"Brumbung": {
+"name": "ブルンブン"
+},
+"Bukit Putus": {
+"name": "ブキット・プトゥス"
+},
+"Kampung Juar": {
+"name": "カンプン・ジュアル"
+},
+"Indarung": {
+"name": "インダルン"
+},
+"Pauh Lima": {
+"name": "パウ・リマ"
+},
+"Padang": {
+"name": "パダン"
+},
+"Kroya": {
+"name": "クロヤ"
+},
+"Randegan": {
+"name": "ランデガン"
+},
+"Kebasen": {
+"name": "クバセン"
+},
+"Notog": {
+"name": "ノトグ"
+},
+"Purwokerto": {
+"name": "プルウォクルト"
+},
+"Karanggandul": {
+"name": "カランガンドゥル"
+},
+"Legok": {
+"name": "レゴック"
+},
+"Patuguran": {
+"name": "パトゥグラン"
+},
+"Kretek": {
+"name": "クルテック"
+},
+"Bumiayu": {
+"name": "ブミアユ"
+},
+"Linggapura": {
+"name": "リンガプラ"
+},
+"Prupuk": {
+"name": "プルプック"
+},
+"Songgom": {
+"name": "ソンゴム"
+},
+"Larangan": {
+"name": "ラランガン"
+},
+"Ketanggungan": {
+"name": "クタングンガン"
+},
+"Ketanggungan Barat": {
+"name": "クタングンガン西"
+},
+"Ciledug": {
+"name": "チレドゥグ"
+},
+"Karangsuwung": {
+"name": "カランスウン"
+},
+"Sindanglaut": {
+"name": "シンダンラウット"
+},
+"Luwung": {
+"name": "ルウン"
+},
+"Cirebon Prujakan": {
+"name": "チレボン・プルジャカン"
+},
+"Cirebon": {
+"name": "チレボン"
+},
+"Cangkring": {
+"name": "チャンクリン"
+},
+"Bangoduwa": {
+"name": "バンゴドゥワ"
+},
+"Arjawinangun": {
+"name": "アルジャウィナングン"
+},
+"Kaliwedi": {
+"name": "カリウェディ"
+},
+"Kertasemaya": {
+"name": "クルタセマヤ"
+},
+"Jatibarang": {
+"name": "ジャティバラン"
+},
+"Telagasari": {
+"name": "トゥラガサリ"
+},
+"Terisi": {
+"name": "トゥリシ"
+},
+"Kadokangabus": {
+"name": "カドカンガブス"
+},
+"Cilegeh": {
+"name": "チレゲ"
+},
+"Cipedang": {
+"name": "チペダン"
+},
+"Haurgeulis": {
+"name": "ハウルグリス"
+},
+"Cipunegara": {
+"name": "チプネガラ"
+},
+"Pegaden Baru": {
+"name": "プガデン・バル"
+},
+"Cikaum": {
+"name": "チカウム"
+},
+"Pasirbungur": {
+"name": "パシルブングル"
+},
+"Pringkasap": {
+"name": "プリンカサップ"
+},
+"Pabuaran": {
+"name": "パブアラン"
+},
+"Tanjungrasa": {
+"name": "タンジュンラサ"
+},
+"Cikampek": {
+"name": "チカンペック"
+},
+"Gumilir": {
+"name": "グミリル"
+},
+"Karangkandri": {
+"name": "カランカンドゥリ"
+},
+"Kasugihan": {
+"name": "カスギハン"
+},
+"Maos": {
+"name": "マオス"
+},
+"Sikampuh": {
+"name": "シカンプ"
+},
+"Kemranjen": {
+"name": "クムランジェン"
+},
+"Sumpiuh": {
+"name": "スンピウ"
+},
+"Tambak": {
+"name": "タンバック"
+},
+"Ijo": {
+"name": "イジョ"
+},
+"Gombong": {
+"name": "ゴンボン"
+},
+"Karanganyar": {
+"name": "カランガンヤル"
+},
+"Sruweng": {
+"name": "スルウェン"
+},
+"Soka": {
+"name": "ソカ"
+},
+"Kebumen": {
+"name": "クブメン"
+},
+"Wonosari": {
+"name": "ウォノサリ"
+},
+"Kutowinangun": {
+"name": "クトウィナングン"
+},
+"Prembun": {
+"name": "プルンブン"
+},
+"Butuh": {
+"name": "ブトゥ"
+},
+"Kutoarjo": {
+"name": "クトアルジョ"
+},
+"Jenar": {
+"name": "ジュナル"
+},
+"Wojo": {
+"name": "ウォジョ"
+},
+"Kedundang": {
+"name": "クドゥンダン"
+},
+"Wates": {
+"name": "ワテス"
+},
+"Kalimenur": {
+"name": "カリメヌル"
+},
+"Sentolo": {
+"name": "スントロ"
+},
+"Rewulu": {
+"name": "ルウル"
+},
+"Patukan": {
+"name": "パトゥカン"
+},
+"Yogyakarta": {
+"name": "ジョグジャカルタ"
+},
+"Tanah Abang": {
+"name": "タナ・アバン"
+},
+"Duri": {
+"name": "ドゥリ"
+},
+"Grogol": {
+"name": "グロゴル"
+},
+"Pesing": {
+"name": "プシン"
+},
+"Taman Kota": {
+"name": "タマン・コタ"
+},
+"Bojong Indah": {
+"name": "ボジョン・インダ"
+},
+"Rawa Buaya": {
+"name": "ラワ・ブアヤ"
+},
+"Kalideres": {
+"name": "カリデレス"
+},
+"Poris": {
+"name": "ポリス"
+},
+"Batu Ceper": {
+"name": "バトゥ・チュペル"
+},
+"Tanah Tinggi": {
+"name": "タナ・ティンギ"
+},
+"Tangerang": {
+"name": "タンゲラン"
+},
+"Gundih": {
+"name": "グンディ"
+},
+"Jambon": {
+"name": "ジャンボン"
+},
+"Panunggalan": {
+"name": "パヌンガラン"
+},
+"Kradenan": {
+"name": "クラデナン"
+},
+"Sulur": {
+"name": "スルル"
+},
+"Doplang": {
+"name": "ドプラン"
+},
+"Randublatung": {
+"name": "ランドゥブラトゥン"
+},
+"Wadu": {
+"name": "ワドゥ"
+},
+"Kapuan": {
+"name": "カプアン"
+},
+"Cepu": {
+"name": "チェプ"
+},
+"Tobo": {
+"name": "トボ"
+},
+"Kalitidu": {
+"name": "カリティドゥ"
+},
+"Bojonegoro": {
+"name": "ボジョネゴロ"
+},
+"Kapas": {
+"name": "カパス"
+},
+"Sumberrejo": {
+"name": "スンベルレジョ"
+},
+"Sroyo": {
+"name": "スロヨ"
+},
+"Bowerno": {
+"name": "ボウェルノ"
+},
+"Babat": {
+"name": "ババット"
+},
+"Gembong": {
+"name": "グンボン"
+},
+"Pucuk": {
+"name": "プチュック"
+},
+"Sumlaran": {
+"name": "スムララン"
+},
+"Surabayan": {
+"name": "スラバヤン"
+},
+"Lamongan": {
+"name": "ラモンガン"
+},
+"Duduk": {
+"name": "ドゥドゥック"
+},
+"Cerme": {
+"name": "チュルメ"
+},
+"Benowo": {
+"name": "ブノウォ"
+},
+"Kandangan": {
+"name": "カンダンガン"
+},
+"Tandes": {
+"name": "タンデス"
+},
+"Surabaya Pasarturi": {
+"name": "スラバヤ・パサールトゥリ"
+},
+"Kadipiro": {
+"name": "カディピロ"
+},
+"Cikini": {
+"name": "チキニ"
+},
+"Pegangsaan": {
+"name": "プガンサアン"
+},
+"Gambir": {
+"name": "ガンビル"
+},
+"Gondangdia": {
+"name": "ゴンダンディア"
+},
+"Sawah Besar": {
+"name": "サワ・ブサール"
+},
+"Jayakarta": {
+"name": "ジャヤカルタ"
+},
+"Jakarta Kota": {
+"name": "ジャカルタ・コタ"
+},
+"Juanda": {
+"name": "ジュアンダ"
+},
+"Mangga Besar": {
+"name": "マンガ・ブサール"
+},
+"Manggarai": {
+"name": "マンガライ"
+},
+"Pasar Minggu": {
+"name": "パサール・ミング"
+},
+"Universitas Indonesia": {
+"name": "インドネシア大学"
+},
+"Pondok Cina": {
+"name": "ポンドック・チナ"
+},
+"Depok Baru": {
+"name": "デポック・バル"
+},
+"Depok": {
+"name": "デポック"
+},
+"Citayam": {
+"name": "チタヤム"
+},
+"Bojonggede": {
+"name": "ボジョンゲデ"
+},
+"Bogor": {
+"name": "ボゴール"
+},
+"Cilebut": {
+"name": "チレブット"
+},
+"Universitas Pancasila": {
+"name": "パンチャシラ大学"
+},
+"Lenteng Agung": {
+"name": "ルンテン・アグン"
+},
+"Tanjung Barat": {
+"name": "タンジュン西"
+},
+"Pasar Minggu Baru": {
+"name": "パサール・ミング・バル"
+},
+"Duren Kalibata": {
+"name": "ドゥレン・カリバタ"
+},
+"Cawang": {
+"name": "チャワン"
+},
+"Tebet": {
+"name": "テベット"
+},
+"Bukit Duri": {
+"name": "ブキット・ドゥリ"
+},
+"Cikarang": {
+"name": "チカラン"
+},
+"Bekasi": {
+"name": "ブカシ"
+},
+"Bekasi Timur": {
+"name": "ブカシ東"
+},
+"Buaran": {
+"name": "ブアラン"
+},
+"Cakung": {
+"name": "チャクン"
+},
+"Cibungur": {
+"name": "チブングル"
+},
+"Ciganea": {
+"name": "チガネア"
+},
+"Cikadongdong": {
+"name": "チカドンドン"
+},
+"Cisomang": {
+"name": "チソマン"
+},
+"Dawuan": {
+"name": "ダウアン"
+},
+"Depo Lokomotif Cipinang": {
+"name": "チピナン機関区"
+},
+"Gang Sentiong": {
+"name": "ガン・スンティオン"
+},
+"Jatinegara": {
+"name": "ジャティネガラ"
+},
+"Kampung Bandan": {
+"name": "カンプン・バンダン"
+},
+"Kedunggedeh": {
+"name": "クドゥンゲデ"
+},
+"Kemayoran": {
+"name": "クマヨラン"
+},
+"Klari": {
+"name": "クラリ"
+},
+"Klender": {
+"name": "クルンデル"
+},
+"Klender Baru": {
+"name": "クルンデル・バル"
+},
+"Kosambi": {
+"name": "コサンビ"
+},
+"Kramat": {
+"name": "クラマット"
+},
+"Kranji": {
+"name": "クランジ"
+},
+"Lemahabang": {
+"name": "ルマハバン"
+},
+"Metland Telagamurni": {
+"name": "メトランド・トゥラガムルニ"
+},
+"Pasar Senen": {
+"name": "パサール・スネン"
+},
+"Plered": {
+"name": "プルレド"
+},
+"Pondok Jati": {
+"name": "ポンドック・ジャティ"
+},
+"Purwakarta": {
+"name": "プルワカルタ"
+},
+"Rajawali": {
+"name": "ラジャワリ"
+},
+"Sadang": {
+"name": "サダン"
+},
+"Sukatani": {
+"name": "スカタニ"
+},
+"Tambun": {
+"name": "タンブン"
+},
+"Cibitung": {
+"name": "チビトゥン"
+},
+"Rendeh": {
+"name": "ルンデ"
+},
+"Maswati": {
+"name": "マスワティ"
+},
+"Sasaksaat": {
+"name": "ササクサアット"
+},
+"Cilame": {
+"name": "チラメ"
+},
+"Ancol": {
+"name": "アンチョル"
+},
+"Jakarta International Stadium": {
+"name": "ジャカルタ国際スタジアム"
+},
+"Tanjung Priuk": {
+"name": "タンジュン・プリオク"
+},
+"Ledokombo": {
+"name": "ルドコンボ"
+},
+"Sumbersalak": {
+"name": "スンベルサラック"
+},
+"Sempolan": {
+"name": "スンポラン"
+},
+"Garahan": {
+"name": "ガラハン"
+},
+"Mrawan": {
+"name": "ムラワン"
+},
+"Kalibaru": {
+"name": "カリバル"
+},
+"Krikilan": {
+"name": "クリキラン"
+},
+"Glenmore": {
+"name": "グレンモア"
+},
+"Kempit": {
+"name": "クンピット"
+},
+"Sumberwadung": {
+"name": "スンベルワドゥン"
+},
+"Kalisetail": {
+"name": "カリセタイル"
+},
+"Temuguruh": {
+"name": "トゥムグル"
+},
+"Singojuruh": {
+"name": "シンゴジュル"
+},
+"Rogojampi": {
+"name": "ロゴジャンピ"
+},
+"Banyuwangi Kota": {
+"name": "バニュワンギ・コタ"
+},
+"Argopuro": {
+"name": "アルゴプロ"
+},
+"Ketapang": {
+"name": "クタパン"
+},
+"Angke": {
+"name": "アンケ"
+},
+"Prabumulih": {
+"name": "プラブムリ"
+},
+"Lembak": {
+"name": "ルンバック"
+},
+"Karangenda": {
+"name": "カランゲンダ"
+},
+"Glumbang": {
+"name": "グルンバン"
+},
+"Serdang": {
+"name": "スルダン"
+},
+"Payakabung": {
+"name": "パヤカブン"
+},
+"Simpang": {
+"name": "シンパン"
+},
+"Kramasan": {
+"name": "クラマサン"
+},
+"Kertapati": {
+"name": "クルタパティ"
+},
+"Rantau Prapat": {
+"name": "ランタウ・プラパット"
+},
+"Marbau": {
+"name": "マルバウ"
+},
+"Padang Halaban": {
+"name": "パダン・ハラバン"
+},
+"Pamingke": {
+"name": "パミンケ"
+},
+"Situngir": {
+"name": "シトゥンギル"
+},
+"Gunting Saga": {
+"name": "グンティン・サガ"
+},
+"Mambang Muda": {
+"name": "マンバン・ムダ"
+},
+"Aek Loba": {
+"name": "アエック・ロバ"
+},
+"Pulu Raja": {
+"name": "プル・ラジャ"
+},
+"Teluk Dalam": {
+"name": "トゥルック・ダラム"
+},
+"Hengelo": {
+"name": "ヘンゲロー"
+},
+"Kisaran": {
+"name": "キサラン"
+},
+"Naras": {
+"name": "ナラス"
+},
+"Pariaman": {
+"name": "パリアマン"
+},
+"Cimparuh": {
+"name": "チンパル"
+},
+"Kurai Taji": {
+"name": "クライ・タジ"
+},
+"Pauh Kambar": {
+"name": "パウ・カンバル"
+},
+"Lubuk Alung": {
+"name": "ルブック・アルン"
+},
+"Belimbing Pendopo": {
+"name": "ブリンビン・プンドポ"
+},
+"Gunung Megang": {
+"name": "グヌン・ムガン"
+},
+"Muara Enim": {
+"name": "ムアラ・エニム"
+},
+"Muara Gula": {
+"name": "ムアラ・グラ"
+},
+"Muara Lawai": {
+"name": "ムアラ・ラワイ"
+},
+"Niru": {
+"name": "ニル"
+},
+"Penanggiran": {
+"name": "プナンギラン"
+},
+"Penimur": {
+"name": "プニムル"
+},
+"Tanjung Terang": {
+"name": "タンジュン・トゥラン"
+},
+"Ujan Mas": {
+"name": "ウジャン・マス"
+},
+"Banjarsari": {
+"name": "バンジャルサリ"
+},
+"Merapi": {
+"name": "ムラピ"
+},
+"Suka Cinta": {
+"name": "スカ・チンタ"
+},
+"Lahat": {
+"name": "ラハット"
+},
+"Bunga Mas": {
+"name": "ブンガ・マス"
+},
+"Sukaraja": {
+"name": "スカラジャ"
+},
+"Saung Naga": {
+"name": "サウン・ナガ"
+},
+"Tebing Tinggi": {
+"name": "トゥビン・ティンギ"
+},
+"Muara Saling": {
+"name": "ムアラ・サリン"
+},
+"Kota Padang": {
+"name": "コタ・パダン"
+},
+"Lubuk Linggau": {
+"name": "ルブック・リンガウ"
+},
+"Kebon Pala": {
+"name": "クボン・パラ"
+},
+"Matraman": {
+"name": "マトラマン"
+},
+"Medan": {
+"name": "メダン"
+},
+"Binjai": {
+"name": "ビンジャイ"
+},
+"Kuala Bingai": {
+"name": "クアラ・ビンガイ"
+},
+"Stabat": {
+"name": "スタバット"
+},
+"Tanjung Selamat": {
+"name": "タンジュン・スラマット"
+},
+"Tanjung Pura": {
+"name": "タンジュン・プラ"
+},
+"Pangkalan Brandan": {
+"name": "パンカラン・ブランダン"
+},
+"Besitang": {
+"name": "ブシタン"
+},
+"Bandar Khalipah": {
+"name": "バンダル・カリパ"
+},
+"Batang Kuis": {
+"name": "バタン・クイス"
+},
+"Araskabu": {
+"name": "アラスカブ"
+},
+"Lubuk Pakam": {
+"name": "ルブック・パカム"
+},
+"Perbaungan": {
+"name": "プルバウンガン"
+},
+"Lidah Tanah": {
+"name": "リダ・タナ"
+},
+"Bulu": {
+"name": "ブル"
+},
+"Teluk Mengkudu": {
+"name": "トゥルック・ムンクドゥ"
+},
+"Rampah": {
+"name": "ランパ"
+},
+"Bamban": {
+"name": "バンバン"
+},
+"Rambutan": {
+"name": "ランブータン"
+},
+"Rantau Laban": {
+"name": "ランタウ・ラバン"
+},
+"Air Asam": {
+"name": "アイル・アサム"
+},
+"Airtuba": {
+"name": "アイルトゥバ"
+},
+"Baturaja": {
+"name": "バトゥラジャ"
+},
+"Belatung": {
+"name": "ブラトゥン"
+},
+"Belimbing Airkaka": {
+"name": "ブリンビン・アイルカカ"
+},
+"Durian": {
+"name": "ドゥリアン"
+},
+"Gilas": {
+"name": "ギラス"
+},
+"Kemelak": {
+"name": "クメラック"
+},
+"Kepayang": {
+"name": "クパヤン"
+},
+"Kotabaru": {
+"name": "コタバル"
+},
+"Lubuk Batang": {
+"name": "ルブック・バタン"
+},
+"Lubuk Rukam": {
+"name": "ルブック・ルカム"
+},
+"Martapura": {
+"name": "マルタプラ"
+},
+"Metur": {
+"name": "ムトゥル"
+},
+"Pagergunung": {
+"name": "パゲルグヌン"
+},
+"Peninjawan": {
+"name": "プニンジャワン"
+},
+"Sepancar": {
+"name": "スパンチャル"
+},
+"Sukamerindu": {
+"name": "スカメリンドゥ"
+},
+"Sungai Tuha": {
+"name": "スンガイ・トゥハ"
+},
+"Talang Baru": {
+"name": "タラン・バル"
+},
+"Tanjung Rambang": {
+"name": "タンジュン・ランバン"
+},
+"Tanjungrajo": {
+"name": "タンジュンラジョ"
+},
+"Tigagajah": {
+"name": "ティガガジャ"
+},
+"Way Pisang": {
+"name": "ワイ・ピサン"
+},
+"Waytuba": {
+"name": "ワイトゥバ"
+},
+"Giham": {
+"name": "ギハム"
+},
+"Blambangan Umpu": {
+"name": "ブランバンガン・ウンプ"
+},
+"Negeri Agung": {
+"name": "ヌゲリ・アグン"
+},
+"Tulungbuyut": {
+"name": "トゥルンブユット"
+},
+"Negara Ratu": {
+"name": "ヌガラ・ラトゥ"
+},
+"Cempaka": {
+"name": "チュンパカ"
+},
+"Kotabumi": {
+"name": "コタブミ"
+},
+"Bekri": {
+"name": "ブクリ"
+},
+"Blambangan Pagar": {
+"name": "ブランバンガン・パガル"
+},
+"Branti": {
+"name": "ブランティ"
+},
+"Candimas": {
+"name": "チャンディマス"
+},
+"Garuntang": {
+"name": "ガルンタン"
+},
+"Gedungratu": {
+"name": "グドゥンラトゥ"
+},
+"Haji Pemanggilan": {
+"name": "ハジ・プマンギラン"
+},
+"Kalibalangan": {
+"name": "カリバランガン"
+},
+"Labuhanratu": {
+"name": "ラブハンラトゥ"
+},
+"Panjang": {
+"name": "パンジャン"
+},
+"Rejosari": {
+"name": "ルジョサリ"
+},
+"Rengas": {
+"name": "ルンガス"
+},
+"Sulusuban": {
+"name": "スルスバン"
+},
+"Tanjungkarang": {
+"name": "タンジュンカラン"
+},
+"Tegineneng": {
+"name": "トゥギネネン"
+},
+"Pulau Aie": {
+"name": "プラウ・アイエ"
+},
+"Tarandam": {
+"name": "タランダム"
+},
+"Alai": {
+"name": "アライ"
+},
+"Air Tawar": {
+"name": "アイル・タワル"
+},
+"Tabing": {
+"name": "タビン"
+},
+"Lubuk Buaya": {
+"name": "ルブック・ブアヤ"
+},
+"Duku": {
+"name": "ドゥク"
+},
+"Pasar Usang": {
+"name": "パサール・ウサン"
+},
+"Parit Malintang": {
+"name": "パリット・マリンタン"
+},
+"Sicincin": {
+"name": "シチンチン"
+},
+"Kayu Tanam": {
+"name": "カユ・タナム"
+},
+"Waruduwur": {
+"name": "ワルドゥウル"
+},
+"Babakan": {
+"name": "ババカン"
+},
+"Losari": {
+"name": "ロサリ"
+},
+"Tanjung": {
+"name": "タンジュン"
+},
+"Bulakamba": {
+"name": "ブラカンバ"
+},
+"Brebes": {
+"name": "ブルブス"
+},
+"Tegal": {
+"name": "テガル"
+},
+"Surodadi": {
+"name": "スロダディ"
+},
+"Pemalang": {
+"name": "プマラン"
+},
+"Petarukan": {
+"name": "プタルカン"
+},
+"Ujunggede": {
+"name": "ウジュンゲデ"
+},
+"Comal": {
+"name": "チョマル"
+},
+"Sragi": {
+"name": "スラギ"
+},
+"Pekalongan": {
+"name": "プカロンガン"
+},
+"Batang": {
+"name": "バタン"
+},
+"Ujungnegoro": {
+"name": "ウジュンネゴロ"
+},
+"Kuripan": {
+"name": "クリパン"
+},
+"Plabuan": {
+"name": "プラブアン"
+},
+"Krengseng": {
+"name": "クルンセン"
+},
+"Weleri": {
+"name": "ウェレリ"
+},
+"Kalibodri": {
+"name": "カリボドリ"
+},
+"Kaliwungu": {
+"name": "カリウング"
+},
+"Mangkang": {
+"name": "マンカン"
+},
+"Jerakah": {
+"name": "ジュラカ"
+},
+"Pendrikan Lor": {
+"name": "プンドゥリカン・ロル"
+},
+"Semarang Poncol": {
+"name": "スマラン・ポンチョル"
+},
+"Semarang Tawang": {
+"name": "スマラン・タワン"
+},
+"Alastua": {
+"name": "アラストゥア"
+},
+"Tanggung": {
+"name": "タングン"
+},
+"Kedungjati": {
+"name": "クドゥンジャティ"
+},
+"Padas": {
+"name": "パダス"
+},
+"Gedangan": {
+"name": "グダンガン"
+},
+"Telawa": {
+"name": "トゥラワ"
+},
+"Jetis": {
+"name": "ジュティス"
+},
+"Karangsono": {
+"name": "カランソノ"
+},
+"Goprak": {
+"name": "ゴプラック"
+},
+"Sumberlawang": {
+"name": "スンベルラワン"
+},
+"Salem": {
+"name": "サレム"
+},
+"Brambanan": {
+"name": "プランバナン"
+},
+"Ceper": {
+"name": "チュペル"
+},
+"Delanggu": {
+"name": "ドゥラング"
+},
+"Gawok": {
+"name": "ガウォック"
+},
+"Kalasan": {
+"name": "カラサン"
+},
+"Kalioso": {
+"name": "カリオソ"
+},
+"Klaten": {
+"name": "クラテン"
+},
+"Lempuyangan": {
+"name": "ルンプヤンガン"
+},
+"Maguwo": {
+"name": "マグウォ"
+},
+"Maguwo Lama": {
+"name": "マグウォ旧"
+},
+"Purwosari": {
+"name": "プルウォサリ"
+},
+"Solo Balapan": {
+"name": "ソロ・バラパン"
+},
+"Srowot": {
+"name": "スロウォット"
+},
+"Sepanjang": {
+"name": "スパンジャン"
+},
+"Kumendung": {
+"name": "クメンドゥン"
+},
+"Boharan": {
+"name": "ボハラン"
+},
+"Krian": {
+"name": "クリアン"
+},
+"Kedinding": {
+"name": "クディンディン"
+},
+"Tarik": {
+"name": "タリック"
+},
+"Mojokerto": {
+"name": "モジョクルト"
+},
+"Curahmalang": {
+"name": "チュラマラン"
+},
+"Sumobito": {
+"name": "スモビト"
+},
+"Peterongan": {
+"name": "プテロンガン"
+},
+"Jombang": {
+"name": "ジョンバン"
+},
+"Sembung": {
+"name": "スンブン"
+},
+"Baron": {
+"name": "バロン"
+},
+"Sukomoro": {
+"name": "スコモロ"
+},
+"Nganjuk": {
+"name": "ガンジュック"
+},
+"Bagor": {
+"name": "バゴル"
+},
+"Wilangan": {
+"name": "ウィランガン"
+},
+"Saradan": {
+"name": "サラダン"
+},
+"Caruban": {
+"name": "チャルバン"
+},
+"Babadan": {
+"name": "ババダン"
+},
+"Madiun": {
+"name": "マディウン"
+},
+"Magetan": {
+"name": "マゲタン"
+},
+"Geneng": {
+"name": "グネン"
+},
+"Ngawi": {
+"name": "ガウィ"
+},
+"Kedunggalar": {
+"name": "クドゥンガラル"
+},
+"Walikukun": {
+"name": "ワリククン"
+},
+"Kedungbanteng": {
+"name": "クドゥンバンテン"
+},
+"Kebonromo": {
+"name": "クボンロモ"
+},
+"Sragen": {
+"name": "スラゲン"
+},
+"Masaran": {
+"name": "マサラン"
+},
+"Kemiri": {
+"name": "クミリ"
+},
+"Palur": {
+"name": "パルル"
+},
+"Solo Jebres": {
+"name": "ソロ・ジュブレス"
+},
+"Surabaya Kota": {
+"name": "スラバヤ・コタ"
+},
+"Surabaya Gubeng": {
+"name": "スラバヤ・グブン"
+},
+"Ngagel": {
+"name": "ガゲル"
+},
+"Wonokromo": {
+"name": "ウォノクロモ"
+},
+"Margorejo": {
+"name": "マルゴレジョ"
+},
+"Jemursari": {
+"name": "ジュムルサリ"
+},
+"Kertomenanggal": {
+"name": "クルトメナンガル"
+},
+"Waru": {
+"name": "ワル"
+},
+"Sawotratap": {
+"name": "サウォトラタップ"
+},
+"Banjarkemantren": {
+"name": "バンジャルケマントレン"
+},
+"Buduran": {
+"name": "ブドゥラン"
+},
+"Pagerwojo": {
+"name": "パゲルウォジョ"
+},
+"Sidoarjo": {
+"name": "シドアルジョ"
+},
+"Tanggulangin": {
+"name": "タングランギン"
+},
+"Porong": {
+"name": "ポロン"
+},
+"Gununggangsir": {
+"name": "グヌンガンシル"
+},
+"Pasuruan": {
+"name": "パスルアン"
+},
+"Rejoso": {
+"name": "ルジョソ"
+},
+"Grati": {
+"name": "グラティ"
+},
+"Nguling": {
+"name": "グリン"
+},
+"Bayeman": {
+"name": "バイェマン"
+},
+"Probolinggo": {
+"name": "プロボリンゴ"
+},
+"Jati": {
+"name": "ジャティ"
+},
+"Halte Jorongan": {
+"name": "ジョロンガン"
+},
+"Leces": {
+"name": "ルチェス"
+},
+"Malasan": {
+"name": "マラサン"
+},
+"Ranuyoso": {
+"name": "ラヌヨソ"
+},
+"Lumajang": {
+"name": "ルマジャン"
+},
+"Halte Buwek": {
+"name": "ブウェック"
+},
+"Randuagung": {
+"name": "ランドゥアグン"
+},
+"Kaliboto": {
+"name": "カリボト"
+},
+"Jatiroto": {
+"name": "ジャティロト"
+},
+"Sumberbaru": {
+"name": "スンベルバル"
+},
+"Tanggul": {
+"name": "タングル"
+},
+"Bangsalsari": {
+"name": "バンサルサリ"
+},
+"Petung": {
+"name": "プトゥン"
+},
+"Rambipuji": {
+"name": "ランビプジ"
+},
+"Mangli": {
+"name": "マンリ"
+},
+"Jember": {
+"name": "ジュンブル"
+},
+"Arjasa": {
+"name": "アルジャサ"
+},
+"Kotok": {
+"name": "コトック"
+},
+"Kalisat": {
+"name": "カリサット"
+},
+"Karet": {
+"name": "カレット"
+},
+"BNI City": {
+"name": "BNIシティ"
+},
+"Sudirman": {
+"name": "スディルマン"
+},
+"Mampang": {
+"name": "マンパン"
+},
+"Cilegon": {
+"name": "チレゴン"
+},
+"Karangantu": {
+"name": "カランガントゥ"
+},
+"Krenceng": {
+"name": "クルンチェン"
+},
+"Sangkamila": {
+"name": "サンカミラ"
+},
+"Serang": {
+"name": "セラン"
+},
+"Tegalwangi": {
+"name": "トゥガルワンギ"
+},
+"Tonjong Baru": {
+"name": "トンジョン・バル"
+},
+"Citeras": {
+"name": "チテラス"
+},
+"Maja": {
+"name": "マジャ"
+},
+"Cilejit": {
+"name": "チレジット"
+},
+"Jatake": {
+"name": "ジャタケ"
+},
+"Pondok Betung": {
+"name": "ポンドック・ブトゥン"
+},
+"Kebayoran": {
+"name": "クバヨラン"
+},
+"Palmerah": {
+"name": "パルメラ"
+},
+"Pondok Ranji": {
+"name": "ポンドック・ランジ"
+},
+"Jurangmangu": {
+"name": "ジュランマング"
+},
+"Sudimara": {
+"name": "スディマラ"
+},
+"Rawa Buntu": {
+"name": "ラワ・ブントゥ"
+},
+"Serpong": {
+"name": "セルポン"
+},
+"Cisauk": {
+"name": "チサウック"
+},
+"Cicayur": {
+"name": "チチャユル"
+},
+"Parungpanjang": {
+"name": "パルンパンジャン"
+},
+"Daru": {
+"name": "ダル"
+},
+"Tenjo": {
+"name": "トゥンジョ"
+},
+"Tigaraksa": {
+"name": "ティガラクサ"
+},
+"Cikoya": {
+"name": "チコヤ"
+},
+"Catang": {
+"name": "チャタン"
+},
+"Cikeusal": {
+"name": "チクサル"
+},
+"Jambu Baru": {
+"name": "ジャンブ・バル"
+},
+"Walantaka": {
+"name": "ワランタカ"
+},
+"Rangkasbitung": {
+"name": "ランカスビトゥン"
+},
+"Bunut": {
+"name": "ブヌット"
+},
+"Sei Bejangkar": {
+"name": "セイ・ブジャンカル"
+},
+"Dusun": {
+"name": "ドゥスン"
+},
+"Lima Puluh": {
+"name": "リマ・プル"
+},
+"Perlanaan": {
+"name": "プルラナアン"
+},
+"Bahlias": {
+"name": "バリアス"
+},
+"Bandar Tinggi": {
+"name": "バンダル・ティンギ"
+},
+"Laut Tador": {
+"name": "ラウット・タドル"
+},
+"Mandai": {
+"name": "マンダイ"
+},
+"Maros": {
+"name": "マロス"
+},
+"Rammang-Rammang": {
+"name": "ランマン・ランマン"
+},
+"Pangkajene": {
+"name": "パンカジェネ"
+},
+"Labakkang": {
+"name": "ラバクカン"
+},
+"Ma'rang": {
+"name": "マラン"
+},
+"Mandalle": {
+"name": "マンダルレ"
+},
+"Tanete Rilau": {
+"name": "タネテ・リラウ"
+},
+"Barru": {
+"name": "バル"
+},
+"Garongkong": {
+"name": "ガロンコン"
+},
+"Mangkoso": {
+"name": "マンコソ"
+},
+"Palanro": {
+"name": "パランロ"
+},
+"Takkalasi": {
+"name": "タクカラシ"
+},
+"Taman Budaya": {
+"name": "タマン・ブダヤ"
+},
+"Taman Bunga": {
+"name": "タマン・ブンガ"
+},
+"Taman Wisata": {
+"name": "タマン・ウィサタ"
+},
+"Taman Burung": {
+"name": "タマン・ブルン"
+},
+"Taman Anggrek": {
+"name": "タマン・アングレック"
+},
+"Taman Nusa": {
+"name": "タマン・ヌサ"
+},
+"Kabat": {
+"name": "カバット"
+},
+"Eks Stasiun Dadapan": {
+"name": "旧ダダパン"
+},
+"Stasiun Banyuwangi Lama": {
+"name": "旧バニュワンギ"
+},
+"Eks Stasiun Srono": {
+"name": "旧スロノ"
+},
+"Benculuk": {
+"name": "ブンチュルック"
+},
+"Sendang": {
+"name": "スンダン"
+},
+"Cikunir 2": {
+"name": "チクニル2"
+},
+"Ciliwung": {
+"name": "チリウン"
+},
+"Cikoko": {
+"name": "チココ"
+},
+"Pancoran": {
+"name": "パンチョラン"
+},
+"Kuningan": {
+"name": "クニンガン"
+},
+"Rasuna Said": {
+"name": "ラスナ・サイド"
+},
+"Setiabudi": {
+"name": "スティアブディ"
+},
+"Dukuh Atas Bank Syariah Indonesia": {
+"name": "ドゥク・アタス"
+},
+"Taman Mini": {
+"name": "タマン・ミニ"
+},
+"Kampung Rambutan": {
+"name": "カンプン・ランブータン"
+},
+"Ciracas": {
+"name": "チラチャス"
+},
+"Harjamukti": {
+"name": "ハルジャムクティ"
+},
+"Sulang": {
+"name": "スラン"
+},
+"Former Eastern Purwokerto Railway Station": {
+"name": "旧プルウォクルト東"
+},
+"Former Sokaraja Station": {
+"name": "旧ソカラジャ"
+},
+"Kleine Boom": {
+"name": "クライネ・ボーム"
+},
+"Gunung Putri": {
+"name": "グヌン・プトリ"
+},
+"Nambo": {
+"name": "ナンボ"
+},
+"Payakumbuh": {
+"name": "パヤクンブ"
+},
+"Padang Tarab": {
+"name": "パダン・タラブ"
+},
+"Pirusa": {
+"name": "ピルサ"
+},
+"Babakanjawa": {
+"name": "ババカンジャワ"
+},
+"Plumpang": {
+"name": "プルンパン"
+},
+"Kepet": {
+"name": "クペット"
+},
+"Dawung": {
+"name": "ダウン"
+},
+"Palang": {
+"name": "パラン"
+},
+"Panyuran": {
+"name": "パンユラン"
+},
+"Tanjung Gading": {
+"name": "タンジュン・ガディン"
+},
+"Lalang": {
+"name": "ララン"
+},
+"Kuala Tanjung": {
+"name": "クアラ・タンジュン"
+},
+"Adi Soemarmo": {
+"name": "アディスマルモ空港"
+},
+"Kualanamu": {
+"name": "クアラナム空港"
+},
+"Bandara Internasional Minangkabau": {
+"name": "ミナンカバウ国際空港"
+},
+"Yogyakarta International Airport": {
+"name": "ジョグジャカルタ国際空港"
+},
+"Bandara Soekarno Hatta": {
+"name": "スカルノ・ハッタ空港"
+},
+"Cibangkong Lor": {
+"name": "チバンコン・ロル"
+},
+"Cibangkong": {
+"name": "チバンコン"
+},
+"Dayeuhkolot": {
+"name": "ダユコロット"
+},
+"Pameungpeuk": {
+"name": "パムンプック"
+},
+"Banjaran": {
+"name": "バンジャラン"
+},
+"Soreang": {
+"name": "ソレアン"
+},
+"Cisondari": {
+"name": "チソンダリ"
+},
+"Ciwidey": {
+"name": "チウィデイ"
+},
+"Cijulang": {
+"name": "チジュラン"
+},
+"Pangandaran": {
+"name": "パンガンダラン"
+},
+"Purbalingga": {
+"name": "プルバリンガ"
+},
+"Former Kalimanah Station": {
+"name": "旧カリマナ"
+},
+"Former Jompo Station": {
+"name": "旧ジョンポ"
+},
+"Pasirjengkol": {
+"name": "パシルジェンコル"
+},
+"Wanaraja": {
+"name": "ワナラジャ"
+},
+"Garut": {
+"name": "ガルット"
+},
+"Pamoyanan": {
+"name": "パモヤナン"
+},
+"Cireungit": {
+"name": "チルンギット"
+},
+"Kamojan": {
+"name": "カモジャン"
+},
+"Cioyod": {
+"name": "チオヨド"
+},
+"Bayongbong": {
+"name": "バヨンボン"
+},
+"Cipelah": {
+"name": "チペラ"
+},
+"Cisurupan": {
+"name": "チスルパン"
+},
+"Cidatar": {
+"name": "チダタル"
+},
+"Patrol Girang": {
+"name": "パトロル・ギラン"
+},
+"Cikajang": {
+"name": "チカジャン"
+},
+"Cilacap": {
+"name": "チラチャップ"
+},
+"Pondok Rajeg": {
+"name": "ポンドック・ラジェグ"
+},
+"Cibinong": {
+"name": "チビノン"
+},
+"Cligir": {
+"name": "チリギル"
+},
+"Kalimas": {
+"name": "カリマス"
+},
+"Ajung": {
+"name": "アジュン"
+},
+"Sukosari": {
+"name": "スコサリ"
+},
+"Sukowono": {
+"name": "スコウォノ"
+},
+"Tamanan": {
+"name": "タマナン"
+},
+"Grujugan": {
+"name": "グルジュガン"
+},
+"Nangkaan": {
+"name": "ナンカアン"
+},
+"Bondowoso": {
+"name": "ボンドウォソ"
+},
+"Tangsil": {
+"name": "タンシル"
+},
+"Bonosaren": {
+"name": "ボノサレン"
+},
+"Tapen": {
+"name": "タペン"
+},
+"Prajekan": {
+"name": "プラジェカン"
+},
+"Widuri": {
+"name": "ウィドゥリ"
+},
+"Kalibagor": {
+"name": "カリバゴル"
+},
+"Situbondo": {
+"name": "シトゥボンド"
+},
+"Tribungan": {
+"name": "トリブンガン"
+},
+"Panarukan": {
+"name": "パナルカン"
+},
+"Telang": {
+"name": "トゥラン"
+},
+"Kwanyar": {
+"name": "クワニャル"
+},
+"Kamal": {
+"name": "カマル"
+},
+"Jakarta Gudang": {
+"name": "ジャカルタ・グダン"
+},
+"Gresik": {
+"name": "グルシック"
+},
+"Indro": {
+"name": "インドゥロ"
+},
+"Karangtalun": {
+"name": "カランタルン"
+},
+"Tuntang": {
+"name": "トゥンタン"
+},
+"Ambarawa": {
+"name": "アンバラワ"
+},
+"Jambu": {
+"name": "ジャンブ"
+},
+"Kelurahan": {
+"name": "クルラハン"
+},
+"Bedono": {
+"name": "ブドノ"
+},
+"Candi Umbul": {
+"name": "チャンディ・ウンブル"
+},
+"Gemawang": {
+"name": "グマワン"
+},
+"Grabag Merbabu": {
+"name": "グラバグ・ムルバブ"
+},
+"Secang": {
+"name": "スチャン"
+},
+"Bringin": {
+"name": "ブリンギン"
+},
+"Gogodalem": {
+"name": "ゴゴダレム"
+},
+"Tempuran": {
+"name": "トゥンプラン"
+},
+"Ngombak": {
+"name": "ゴンバック"
+},
+"Karees": {
+"name": "カレース"
+},
+"Sukamenanti": {
+"name": "スカメナンティ"
+},
+"Tarahan": {
+"name": "タラハン"
+},
+"Tanjungbalai": {
+"name": "タンジュンバライ"
+},
+"Tempeh": {
+"name": "トゥンペ"
+},
+"Pasirian": {
+"name": "パシリアン"
+},
+"Cigading": {
+"name": "チガディン"
+},
+"Ciwandan": {
+"name": "チワンダン"
+},
+"Anyer Kidul": {
+"name": "アニェル・キドゥル"
+},
+"Mangilu": {
+"name": "マンギル"
+},
+"Kandang Ampat": {
+"name": "カンダン・アンパット"
+},
+"Kampung Tangah": {
+"name": "カンプン・タンガ"
+},
+"Balung": {
+"name": "バルン"
+},
+"Kencong": {
+"name": "クンチョン"
+},
+"Yosowilangun": {
+"name": "ヨソウィラングン"
+},
+"Helvetia": {
+"name": "ヘルヴェティア"
+},
+"Latsari": {
+"name": "ラトサリ"
+},
+"Merakurak": {
+"name": "ムラクラック"
+},
+"Mondokan": {
+"name": "モンドカン"
+},
+"Trosobo": {
+"name": "トロソボ"
+},
+"Tuban": {
+"name": "トゥバン"
+},
+"Tanjung Enim Baru": {
+"name": "タンジュン・エニム・バル"
+},
+"Tanjung Enim": {
+"name": "タンジュン・エニム"
+},
+"Padang Sibusuk": {
+"name": "パダン・シブスック"
+},
+"Muaro": {
+"name": "ムアロ"
+},
+"Padang Panjang": {
+"name": "パダン・パンジャン"
+},
+"Pasar Rebo": {
+"name": "パサール・ルボ"
+},
+"Koto Baru": {
+"name": "コト・バル"
+},
+"Padang Luar": {
+"name": "パダン・ルアル"
+},
+"Bukittingi": {
+"name": "ブキッティンギ"
+},
+"Tanjung Alam": {
+"name": "タンジュン・アラム"
+},
+"Biaro": {
+"name": "ビアロ"
+},
+"Baso": {
+"name": "バソ"
+},
+"Ujung Guguk": {
+"name": "ウジュン・ググック"
+},
+"Simpang Padang Tarab (Eks)": {
+"name": "旧シンパン・パダンタラブ"
+},
+"Piladang": {
+"name": "ピラダン"
+},
+"Pakan Sinayan": {
+"name": "パカン・シナヤン"
+},
+"Simalanggang": {
+"name": "シマランガン"
+},
+"Dangung Dangung": {
+"name": "ダングン・ダングン"
+},
+"Limbanang": {
+"name": "リンバナン"
+},
+"Kubukrambil": {
+"name": "クブクランビル"
+},
+"Sumpur": {
+"name": "スンプル"
+},
+"Batu Tabal": {
+"name": "バトゥ・タバル"
+},
+"Batu Limbak": {
+"name": "バトゥ・リンバック"
+},
+"Kacang": {
+"name": "カチャン"
+},
+"Singkarak": {
+"name": "シンカラック"
+},
+"Solok": {
+"name": "ソロック"
+},
+"Sungai Lassi": {
+"name": "スンガイ・ラッシ"
+},
+"Silungkang": {
+"name": "シルンカン"
+},
+"Sawahlunto": {
+"name": "サワルント"
+},
+"Muaro Kalaban": {
+"name": "ムアロ・カラバン"
+},
+"Pasar Wage": {
+"name": "パサール・ワゲ"
+},
+"Wonosobo": {
+"name": "ウォノソボ"
+},
+"Solo Kota": {
+"name": "ソロ・コタ"
+},
+"Sukoharjo": {
+"name": "スコハルジョ"
+},
+"Pasarnguter": {
+"name": "パサルグテル"
+},
+"Wonogiri": {
+"name": "ウォノギリ"
+},
+"Gumelar": {
+"name": "グメラル"
+},
+"Stasiun Tanjungsari": {
+"name": "タンジュンサリ"
+},
+"Warunggunung": {
+"name": "ワルングヌン"
+},
+"Cibuah": {
+"name": "チブア"
+},
+"Pasirtangkil": {
+"name": "パシルタンキル"
+},
+"Pandeglang": {
+"name": "パンデグラン"
+},
+"Cibiuk": {
+"name": "チビウック"
+},
+"Kadukacang": {
+"name": "カドゥカチャン"
+},
+"Sekong": {
+"name": "スコン"
+},
+"Cipeucang": {
+"name": "チプチャン"
+},
+"Cikaduwen": {
+"name": "チカドゥウェン"
+},
+"Saketi": {
+"name": "サクティ"
+},
+"Sodong": {
+"name": "ソドン"
+},
+"Kananga": {
+"name": "カナンガ"
+},
+"Menes": {
+"name": "メネス"
+},
+"Babakanlor": {
+"name": "ババカンロル"
+},
+"Rantau Prapat Baru": {
+"name": "ランタウ・プラパット・バル"
+},
+"Bojonegoro Kota": {
+"name": "ボジョネゴロ・コタ"
+},
+"Bangilan": {
+"name": "バンギラン"
+},
+"Jatirogo": {
+"name": "ジャティロゴ"
+},
+"Pamotan": {
+"name": "パモタン"
+},
+"Lasem": {
+"name": "ラセム"
+},
+"Bayah": {
+"name": "バヤ"
+},
+"Samarang": {
+"name": "スマラン"
+},
+"Kranggan": {
+"name": "クランガン"
+},
+"Temanggung": {
+"name": "トゥマングン"
+},
+"Eks Stasiun Parakan": {
+"name": "旧パラカン"
+},
+"Tulangan": {
+"name": "トゥランガン"
+},
+"Panji": {
+"name": "パンジ"
+},
+"Benteng": {
+"name": "ブンテン"
+},
+"Sidotopo": {
+"name": "シドトポ"
+},
+"Naga Kesiangan": {
+"name": "ナガ・クシアンガン"
+},
+"Bajalinggei": {
+"name": "バジャリンゲイ"
+},
+"Dolok Merangir": {
+"name": "ドロック・ムランギル"
+},
+"Sinaksak": {
+"name": "シナクサック"
+},
+"Siantar": {
+"name": "シアンタル"
+},
+"Kudaile": {
+"name": "クダイレ"
+},
+"Slawi": {
+"name": "スラウィ"
+},
+"Somohulun": {
+"name": "ソモフルン"
+},
+"Nguntoronadi": {
+"name": "グントロナディ"
+},
+"Gamping": {
+"name": "ガンピン"
+},
+"Baturetno": {
+"name": "バトゥレトノ"
+},
+"Ngabean": {
+"name": "ガベアン"
+},
+"Dongkelan": {
+"name": "ドンケラン"
+},
+"Payaman": {
+"name": "パヤマン"
+},
+"Magelang Kota": {
+"name": "マゲラン・コタ"
+},
+"Magelang Pasar": {
+"name": "マゲラン・パサール"
+},
+"Lembah Tidar": {
+"name": "ルンバ・ティダール"
+},
+"Mertoyudan": {
+"name": "ムルトユダン"
+},
+"Blondo": {
+"name": "ブロンド"
+},
+"Blabak": {
+"name": "ブラバック"
+},
+"Muntilan": {
+"name": "ムンティラン"
+},
+"Dangeyan": {
+"name": "ダンゲヤン"
+},
+"Tegalsari": {
+"name": "トゥガルサリ"
+},
+"Tempel": {
+"name": "トゥンペル"
+},
+"Medari": {
+"name": "ムダリ"
+},
+"Sleman": {
+"name": "スルマン"
+},
+"Beran": {
+"name": "ブラン"
+},
+"Eks Stasiun Beran": {
+"name": "旧ブラン"
+},
+"Eks Halte Mlati": {
+"name": "旧ムラティ停留所"
+},
+"Mlati": {
+"name": "ムラティ"
+},
+"Kutu": {
+"name": "クトゥ"
+},
+"Kricak": {
+"name": "クリチャック"
+},
+"Indralaya": {
+"name": "インドゥララヤ"
+},
+"Jombang Kota": {
+"name": "ジョンバン・コタ"
+},
+"Tumpang": {
+"name": "トゥンパン"
+},
+"Pangulah Simpang": {
+"name": "パングラ・シンパン"
+},
+"Ngawen": {
+"name": "ガウェン"
+},
+"Kunduran": {
+"name": "クンドゥラン"
+},
+"Purwodadi": {
+"name": "プルウォダディ"
+},
+"Godong": {
+"name": "ゴドン"
+},
+"Stasiun Trem Gamplong Studio": {
+"name": "ガンプロン・スタジオ"
+},
+"Dampit": {
+"name": "ダンピット"
+},
+"Gondanglegi": {
+"name": "ゴンダンレギ"
+},
+"Gurah": {
+"name": "グラ"
+},
+"Indramayu": {
+"name": "インドゥラマユ"
+},
+"Pare": {
+"name": "パレ"
+},
+"Bendo": {
+"name": "ブンド"
+},
+"Gayam": {
+"name": "ガヤム"
+},
+"Pesantren": {
+"name": "プサントレン"
+},
+"Batu": {
+"name": "バトゥ"
+},
+"Buyaran": {
+"name": "ブヤラン"
+},
+"Daleman": {
+"name": "ダレマン"
+},
+"Demak": {
+"name": "ドゥマック"
+},
+"Genuk": {
+"name": "グヌック"
+},
+"Kemijen": {
+"name": "クミジェン"
+},
+"Sayung": {
+"name": "サユン"
+},
+"Juwana": {
+"name": "ジュワナ"
+},
+"Rembang": {
+"name": "レンバン"
+},
+"Kanigoro": {
+"name": "カニゴロ"
+},
+"Pagotan": {
+"name": "パゴタン"
+},
+"Ponorogo": {
+"name": "ポノロゴ"
+},
+"Balong": {
+"name": "バロン"
+},
+"Slahung": {
+"name": "スラフン"
+},
+"Cepu Kota": {
+"name": "チェプ・コタ"
+},
+"Pasarsore": {
+"name": "パサルソレ"
+},
+"Cabak": {
+"name": "チャバック"
+},
+"Blora": {
+"name": "ブロラ"
+},
+"Terminal 3": {
+"name": "ターミナル3"
+},
+"Terminal 2": {
+"name": "ターミナル2"
+},
+"Stasiun Kereta Api Bandara": {
+"name": "空港鉄道駅"
+},
+"Terminal 1": {
+"name": "ターミナル1"
+},
+"Marina": {
+"name": "マリーナ"
+},
+"Dunia Fantasi": {
+"name": "ドゥニア・ファンタシ"
+},
+"Pasar Seni": {
+"name": "パサール・スニ"
+},
+"Sea World": {
+"name": "シー・ワールド"
+},
+"Gerbang Timur": {
+"name": "グルバン東"
+},
+"Beach Pool": {
+"name": "ビーチ・プール"
+},
+"Bende": {
+"name": "ブンデ"
+},
+"Latuharhari": {
+"name": "ラトゥハルハリ"
+},
+"Kelapa Gading": {
+"name": "クラパ・ガディン"
+},
+"DJKA": {
+"name": "DJKA（鉄道総局）"
+},
+"Jakabaring": {
+"name": "ジャカバリン"
+},
+"Polresta": {
+"name": "ポルレスタ"
+},
+"Ampera": {
+"name": "アンペラ"
+},
+"Cinde": {
+"name": "チンデ"
+},
+"Dishub": {
+"name": "ディスフブ"
+},
+"Bumi Sriwijaya": {
+"name": "ブミ・スリウィジャヤ"
+},
+"Demang": {
+"name": "ドゥマン"
+},
+"Garuda Dempo": {
+"name": "ガルーダ・デンポ"
+},
+"RSUD": {
+"name": "RSUD（病院）"
+},
+"Punti Kayu": {
+"name": "プンティ・カユ"
+},
+"Asrama Haji": {
+"name": "アスラマ・ハジ"
+},
+"Stasiun LRT Asrama Haji": {
+"name": "アスラマ・ハジ"
+},
+"Bandara": {
+"name": "空港"
+},
+"Proklamasi": {
+"name": "プロクラマシ"
+},
+"Pramuka": {
+"name": "プラムカ"
+},
+"Rawamangun": {
+"name": "ラワマングン"
+},
+"Velodrome": {
+"name": "ベロドローム"
+},
+"Equestrian": {
+"name": "エクエストリアン"
+},
+"Pulomas": {
+"name": "プロマス"
+},
+"Boulevard Selatan": {
+"name": "ブールバード南"
+},
+"Boulevard Utara Summarecon Mall": {
+"name": "ブールバード北"
+},
+"Medan Satria": {
+"name": "メダン・サトリア"
+},
+"Ujung Menteng": {
+"name": "ウジュン・ムンテン"
+},
+"Pulogebang": {
+"name": "プロゲバン"
+},
+"Cakung Barat": {
+"name": "チャクン西"
+},
+"Penggilingan": {
+"name": "プンギリンガン"
+},
+"Pulogadung": {
+"name": "プロガドゥン"
+},
+"Perintis": {
+"name": "プリンティス"
+},
+"Pakulonan Barat": {
+"name": "パクロナン西"
+},
+"Sumur Batu": {
+"name": "スムル・バトゥ"
+},
+"Cempaka Putih": {
+"name": "チュンパカ・プティ"
+},
+"Galur": {
+"name": "ガルル"
+},
+"Kwitang": {
+"name": "クウィタン"
+},
+"Kebon Sirih": {
+"name": "クボン・シリ"
+},
+"Thamrin": {
+"name": "タムリン"
+},
+"Cideng": {
+"name": "チデン"
+},
+"Petojo": {
+"name": "プトジョ"
+},
+"Roxy": {
+"name": "ロクシー"
+},
+"Tomang": {
+"name": "トマン"
+},
+"Bundaran HI Bank Jakarta": {
+"name": "ブンダランHI"
+},
+"Monas": {
+"name": "モナス"
+},
+"Harmoni": {
+"name": "ハルモニ"
+},
+"Glodok": {
+"name": "グロドック"
+},
+"Lebak Bulus Bank Syariah Indonesia": {
+"name": "ルバック・ブルス"
+},
+"Fatmawati Indomaret": {
+"name": "ファトマワティ"
+},
+"Cipete Raya TUKU": {
+"name": "チペテ・ラヤ"
+},
+"Haji Nawi": {
+"name": "ハジ・ナウィ"
+},
+"Blok A VISA": {
+"name": "ブロックA"
+},
+"Blok M BCA": {
+"name": "ブロックM"
+},
+"ASEAN Headquarters": {
+"name": "ASEAN本部"
+},
+"Senayan Mastercard": {
+"name": "スナヤン"
+},
+"Istora Mandiri": {
+"name": "イストラ"
+},
+"Bendungan Hilir": {
+"name": "ブンドゥンガン・ヒリル"
+},
+"Setiabudi Astra": {
+"name": "スティアブディ"
+},
+"Dukuh Atas BNI": {
+"name": "ドゥク・アタス"
+},
+"Madu Candhya": {
+"name": "マドゥ・チャンディヤ"
+},
+"Madukismo": {
+"name": "マドゥキスモ"
+},
+"Besitang Lama": {
+"name": "ブシタン旧"
+},
+"Sungai Liput": {
+"name": "スンガイ・リプット"
+},
+"Salemba": {
+"name": "サレンバ"
+},
+"Karangtalun Lama": {
+"name": "カランタルン旧"
+},
+"Margasari": {
+"name": "マルガサリ"
+},
+"Semarang Gudang": {
+"name": "スマラン・グダン"
+},
+"Bukit Selamat": {
+"name": "ブキット・スラマット"
+},
+"Merak": {
+"name": "ムラク"
+},
+"Muara Satu": {
+"name": "ムアラ・サトゥ"
+}
+},
+"drop": [],
+"addRaw": [
+{
+"name": "ジャカルタの路面電車",
+"operator": "バタビア電気軌道",
+"color": "#a03a3a",
+"status": "abolished",
+"text": "1869年に馬が引く車で始まり、1881年に蒸気、1899年には電車が走りました。独立のあと、街の景色に合わないとして、1960年代の初めまでになくなりました。地図では、古い街のコタとカンプンムラユを結んだ線だけを描いています。線と駅の位置はおおよそです。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"stations": [
+[
+"パサールイカン（海の側）",
+[
+106.811,
+-6.126
+]
+],
+[
+"コタ",
+[
+106.8145,
+-6.137
+]
+],
+[
+"ハルモニ",
+[
+106.8205,
+-6.1655
+]
+],
+[
+"パサールスネン",
+[
+106.844,
+-6.176
+]
+],
+[
+"クラマット",
+[
+106.849,
+-6.19
+]
+],
+[
+"マトラマン",
+[
+106.858,
+-6.207
+]
+],
+[
+"カンプンムラユ",
+[
+106.866,
+-6.2245
+]
+]
+]
+},
+{
+"name": "ジャカルタ〜スラバヤ高速鉄道（計画）",
+"operator": "",
+"color": "#c0232c",
+"status": "planned",
+"text": "ジャカルタ〜バンドン高速鉄道を、東のスラバヤまで延ばす計画です。ウーシュの借金の問題で遅れています。通る道は決まっていません。線と駅の位置はおおよそです。",
+"src": [
+[
+"Southeast Asia Railways Report（2026年）",
+"https://futuresoutheastasia.com/southeast-asia-railways-report-2026/"
+]
+],
+"stations": [
+[
+"テガルアール（バンドン）",
+[
+107.716,
+-6.985
+]
+],
+[
+"クルタジャティ",
+[
+108.16,
+-6.66
+]
+],
+[
+"プルウォクルト",
+[
+109.23,
+-7.45
+]
+],
+[
+"ジョグジャカルタ",
+[
+110.3,
+-7.83
+]
+],
+[
+"ソロ",
+[
+110.82,
+-7.53
+]
+],
+[
+"マディウン",
+[
+111.52,
+-7.62
+]
+],
+[
+"スラバヤ",
+[
+112.72,
+-7.33
+]
+]
+]
+},
+{
+"name": "バリクパパンの石油の鉄道",
+"operator": "",
+"color": "#6a5a4a",
+"status": "abolished",
+"text": "カリマンタン（ボルネオ島のインドネシア側）で最初の鉄道です。油田の町バリクパパンのまわりを走り、1950年に廃止されました。位置はおおよそで、線の形は分かっていません。",
+"src": [
+[
+"Rail transport in Indonesia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Indonesia"
+]
+],
+"stations": [
+[
+"バリクパパン",
+[
+116.81,
+-1.265
+]
+],
+[
+"山の側",
+[
+116.85,
+-1.235
+]
+]
+]
+}
+],
+"split": [
+{
+"match": "(?!.*Perhutani|.*CIMTROP|Cepu|.*PLTA).*(?:PG|Pg|pg|[Ll]ori|Lorry|Lorr|[Dd]ecau|Pabrik Gula|Suikerfabriek|SF Padokan).*",
+"status": "freight",
+"box": [
+95,
+-11,
+141,
+6
+],
+"name": "製糖工場のサトウキビ鉄道（ジャワ）"
+},
+{
+"match": "(?!.*Perhutani|.*CIMTROP|Cepu|.*PLTA).*(?:PG|Pg|pg|[Ll]ori|Lorry|Lorr|[Dd]ecau|Pabrik Gula|Suikerfabriek|SF Padokan).*",
+"status": "active",
+"box": [
+95,
+-11,
+141,
+6
+],
+"name": "製糖工場のサトウキビ鉄道（ジャワ）"
+},
+{
+"match": "(?!.*Perhutani|.*CIMTROP|Cepu|.*PLTA).*(?:PG|Pg|pg|[Ll]ori|Lorry|Lorr|[Dd]ecau|Pabrik Gula|Suikerfabriek|SF Padokan).*",
+"status": "abolished",
+"box": [
+104.6,
+-9,
+108.6,
+-5
+],
+"name": "サトウキビを運んだ鉄道・トロッコの跡（西ジャワ）"
+},
+{
+"match": "(?!.*Perhutani|.*CIMTROP|Cepu|.*PLTA).*(?:PG|Pg|pg|[Ll]ori|Lorry|Lorr|[Dd]ecau|Pabrik Gula|Suikerfabriek|SF Padokan).*",
+"status": "abolished",
+"box": [
+108.6,
+-9,
+111.3,
+-5
+],
+"name": "サトウキビを運んだ鉄道・トロッコの跡（中部ジャワ）"
+},
+{
+"match": "(?!.*Perhutani|.*CIMTROP|Cepu|.*PLTA).*(?:PG|Pg|pg|[Ll]ori|Lorry|Lorr|[Dd]ecau|Pabrik Gula|Suikerfabriek|SF Padokan).*",
+"status": "abolished",
+"box": [
+111.3,
+-9,
+116,
+-5
+],
+"name": "サトウキビを運んだ鉄道・トロッコの跡（東ジャワ）"
+}
+]
+}

@@ -305,5 +305,12 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "id": {
+  "name": "インドネシア",
+  "url": "https://download.geofabrik.de/asia/indonesia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
  }
 }

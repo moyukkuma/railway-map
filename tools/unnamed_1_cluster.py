@@ -12,7 +12,7 @@ S=[(s['name'],s['ll'],s['status'],L['name'],r) for r in CN for L in D[r] if '地
 H=[]
 for r in CN:
     for L in D[r]:
-        if '登録がない' in L['name'] or any(w in L['name'] for w in('地下鉄','地鉄','短い','短絡線','工場・','メトロ','ハイスピード','トラム','路面電車','高速線','客運専線','客専','都市間','連絡線','専用線','車庫','観光','小さな','そのほか','市内','軌道','モノレール','リニア')): continue
+        if '登録がない' in L['name'] or any(w in L['name'] for w in('地下鉄','地鉄','短い','短絡線','工場・','メトロ','ハイスピード','トラム','路面電車','高速線','客運専線','客専','都市間','連絡線','専用線','車庫','観光','小さな','そのほか','市内','トロッコ',*(() if r=='id' else ('軌道',)),'モノレール','リニア')): continue
         P=[p['coords'] for p in L['paths'] if p['status'] in('active','freight','abolished') and not p.get('approx')]
         if P: H.append((L['name'].replace('（廃止区間）',''),MultiLineString(P),sum(map(km,P)),r,L['status']))
 from shapely.strtree import STRtree
