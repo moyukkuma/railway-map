@@ -5,7 +5,8 @@
 現役線のほか、OSMに登録されている建設中・計画・廃線も取り込む。出力は ODbL 1.0 の対象。"""
 import argparse,collections,hashlib,json,math,os,re,sys
 import osmium
-from shapely.geometry import LineString,MultiLineString
+from shapely.geometry import LineString,MultiLineString,Point,shape
+from shapely.prepared import prep
 from shapely.ops import linemerge
 ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument('pbf');ap.add_argument('--id',required=True,help='地域id（英小文字。例: kr）');ap.add_argument('--name',required=True,help='画面に出す名前（例: 韓国）')
@@ -13,9 +14,16 @@ ap.add_argument('--lang',default='ja',help='優先する言語（既定: ja。�
 A=ap.parse_args()
 if not re.fullmatch('[a-z][a-z0-9-]*',A.id): sys.exit('--id は英小文字・数字・ハイフンで指定してください')
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# src/clip/<id>.geojson があれば、その範囲だけを取り込む（切り出しデータに混ざる隣の国を除くため）
+_c=f'{ROOT}/src/clip/{A.id}.geojson';CLIP=prep(shape(json.load(open(_c)))) if os.path.exists(_c) else None
+def inside(x,y): return CLIP is None or CLIP.contains(Point(x,y))
 RAIL={'rail':'鉄道','light_rail':'ライトレール','subway':'地下鉄','tram':'路面電車','narrow_gauge':'狭軌の鉄道','monorail':'モノレール','funicular':'ケーブルカー'}
 COL={'rail':'#4a5a68','light_rail':'#1d8a7a','subway':'#2f6fc0','tram':'#b0591d','narrow_gauge':'#7a5a3a','monorail':'#7a4fb0','funicular':'#8a6d1f'}
 LIFE=[('construction','construction'),('proposed','planned'),('planned','planned'),('disused','abolished'),('abandoned','abolished'),('razed','abolished'),('demolished','abolished'),('historic','abolished')]
+HAN=('name:ko-Hani','name:hanja','name:ko_Hani','name:zh-Hant','name:zh')
+def alt(t):
+    """現地名・漢字・英語名を控えておく（あとで日本語名を付けるときの手がかり）"""
+    return {k:v for k,v in dict(native=t.get('name'),han=next((t[k] for k in HAN if t.get(k)),None),en=t.get('name:en') or t.get('name:ko-Latn')).items() if v}
 def nm(t): return t.get('name:'+A.lang) or t.get('name') or t.get('name:en')
 def status(t):
     """(種類, 状態) を返す。鉄道でなければ None"""
@@ -37,7 +45,7 @@ for o in osmium.FileProcessor(A.pbf,osmium.osm.RELATION):
     # 方向ごとに分かれた系統は「：」「→」などの前だけを使って1本にまとめる
     n=re.split(r'\s*(?:[:：]|→|=>|⇒|[(（])',nm(t))[0].strip() or nm(t)
     for m in o.members:
-        if m.type=='w' and (m.ref not in rel or pr<rel[m.ref][0]): rel[m.ref]=(pr,n,color(t.get('colour')),t.get('operator:'+A.lang) or t.get('operator'))
+        if m.type=='w' and (m.ref not in rel or pr<rel[m.ref][0]): rel[m.ref]=(pr,n,color(t.get('colour')),t.get('operator:'+A.lang) or t.get('operator'),alt(t))
 # 2周目：線路と駅
 G=collections.OrderedDict();ST=[]
 def simp(cs): return [[round(x,5),round(y,5)] for x,y in LineString(cs).simplify(.00003).coords]
@@ -46,8 +54,8 @@ for o in osmium.FileProcessor(A.pbf,osmium.osm.NODE|osmium.osm.WAY).with_locatio
     t=dict(o.tags)
     if o.is_node():
         r=t.get('railway');dead=next((t.get(k+':railway') for k in('disused','abandoned','razed','demolished','historic') if t.get(k+':railway') in('station','halt','tram_stop')),None)
-        if (r in('station','halt','tram_stop') or dead) and nm(t) and t.get('station')!='miniature':
-            ST.append((o.location.lon,o.location.lat,nm(t),'abolished' if dead and r not in('station','halt','tram_stop') else 'active',3 if (r or dead)=='tram_stop' else 2,t.get('train')=='yes' or bool(t.get('uic_ref'))))
+        if (r in('station','halt','tram_stop') or dead) and nm(t) and t.get('station')!='miniature' and inside(o.location.lon,o.location.lat):
+            ST.append((o.location.lon,o.location.lat,nm(t),'abolished' if dead and r not in('station','halt','tram_stop') else 'active',3 if (r or dead)=='tram_stop' else 2,t.get('train')=='yes' or bool(t.get('uic_ref')),alt(t)))
         continue
     k=status(t)
     if not k or t.get('service') in('yard','siding','spur','crossover') or t.get('usage')=='tourism' and t.get('railway')=='miniature': continue
@@ -55,14 +63,14 @@ for o in osmium.FileProcessor(A.pbf,osmium.osm.NODE|osmium.osm.WAY).with_locatio
     if A.trunk_only and not tr: continue
     try: cs=[(n.lon,n.lat) for n in o.nodes if n.location.valid()]
     except osmium.InvalidLocationError: continue
-    if len(cs)<2: continue
+    if len(cs)<2 or not inside(*cs[len(cs)//2]): continue
     R=rel.get(o.id) if s in('active','freight') else None
     if R and R[0]==2 and ty=='rail': R=None
     # 廃線跡が道路になっている所では name は道路の名前なので使わない
     own=nm(t) if not(s=='abolished' and (t.get('highway') or t.get('building'))) else next((t[k] for k in('railway:name','abandoned:name','razed:name','old_railway_name','old_name') if t.get(k)),None)
     n=(R and R[1]) or own or '';op=(R and R[3]) or t.get('operator:'+A.lang) or t.get('operator') or ''
     dead='x' if s=='abolished' else 'p' if s in('construction','planned') else 'a'
-    e=G.setdefault((n,ty if not n else '',dead),dict(ty=ty,op=collections.Counter(),col=None,hs=0,tr=0,len=0,ways=collections.defaultdict(list)))
+    e=G.setdefault((n,ty if not n else '',dead),dict(ty=ty,op=collections.Counter(),col=None,hs=0,tr=0,len=0,ways=collections.defaultdict(list),alt=(R and R[4]) or alt(t)))
     L=LineString(cs).length;e['op'][op]+=L;e['len']+=L;e['hs']+=L*hs;e['tr']+=L*tr;e['col']=e['col'] or (R and R[2]) or color(t.get('colour'));e['ways'][s].append(simp(cs))
 # 駅を、近く（約150m以内）を通る路線に割り当てる
 C=.004;grid=collections.defaultdict(list)
@@ -76,7 +84,7 @@ def dist(p,a,b):
     f=math.cos(math.radians(p[1]));ax,ay,bx,by=(a[0]-p[0])*f,a[1]-p[1],(b[0]-p[0])*f,b[1]-p[1];dx,dy=bx-ax,by-ay;q=dx*dx+dy*dy
     u=0 if not q else max(0,min(1,-(ax*dx+ay*dy)/q));return math.hypot(ax+u*dx,ay+u*dy)*111320
 SL=collections.defaultdict(dict)
-for x,y,n,s,r,big in ST:
+for x,y,n,s,r,big,al in ST:
     near={}
     for i in(-1,0,1):
         for j in(-1,0,1):
@@ -88,7 +96,7 @@ for x,y,n,s,r,big in ST:
         # 廃駅は廃線へ、現役の駅は現役の線へ。すぐ隣を通るだけの線は除く
         if d>m+60 or (s=='abolished')!=(k[2]=='x') and any((s=='abolished')==(q[2]=='x') for q in near): continue
         o=SL[k].get(n)
-        if not o or r<o['rank']: SL[k][n]=dict(name=n,ll=[round(x,5),round(y,5)],status=s,rank=1 if big and len(near)>2 else r)
+        if not o or r<o['rank']: SL[k][n]=dict(name=n,ll=[round(x,5),round(y,5)],status=s,rank=1 if big and len(near)>2 else r,**al)
 out=[];SRC_=[['OpenStreetMap（ODbL）','https://www.openstreetmap.org/copyright']];pre={'x':'廃線','p':'計画・建設中の線','a':''}
 for (n,ty,d),e in G.items():
     km=0;paths=[]
@@ -105,7 +113,7 @@ for (n,ty,d),e in G.items():
         ss.sort(key=lambda s:g.project(LineString([s['ll'],s['ll'][:1]+[s['ll'][1]+1e-9]]).centroid))
     ops='、'.join(o for o,_ in e['op'].most_common(2) if o)
     L=dict(id=f"{A.id}-{hashlib.sha1('|'.join((n,ty,d)).encode()).hexdigest()[:8]}",name=nn,operator=ops,kind='rail',color=e['col'] or COL[e['ty']],colorSource='osm' if e['col'] else 'custom',status=st,region=A.id,
-      summary=f"{A.name}の{RAIL[e['ty']]}。OpenStreetMapに登録されている線をそのまま取り込んだもので、複線は線路ごとに描いています。",paths=paths,branches=[dict(title='駅' if d!='x' else '近くの廃駅',stations=ss)] if ss else [],sources=SRC_)
+      summary=f"{A.name}の{RAIL[e['ty']]}。OpenStreetMapに登録されている線をそのまま取り込んだもので、複線は線路ごとに描いています。",paths=paths,branches=[dict(title='駅' if d!='x' else '近くの廃駅',stations=ss)] if ss else [],sources=SRC_,**(e['alt'] if n else {}))
     if e['hs']>e['len']/2 and d=='a': L['hsr']=True
     if e['tr']>e['len']/2 and d=='a' and n: L['trunk']=True
     out.append(L)
