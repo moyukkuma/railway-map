@@ -10,14 +10,29 @@ from shapely.prepared import prep
 from shapely.ops import linemerge
 ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument('pbf');ap.add_argument('--id',required=True,help='地域id（英小文字。例: kr）');ap.add_argument('--name',required=True,help='画面に出す名前（例: 韓国）')
-ap.add_argument('--lang',default='ja',help='優先する言語（既定: ja。無ければ現地名）');ap.add_argument('--trunk-only',action='store_true',help='幹線と高速鉄道だけにする')
+ap.add_argument('--lang',default='ja',help='優先する言語（既定: ja。無ければ現地名）');ap.add_argument('--area',help='この wikidata 番号か名前の行政区域の中だけを取り込む（例: Q15174）');ap.add_argument('--spurs',action='store_true',help='引込線・専用線（service=spur）も貨物線として取り込む');ap.add_argument('--trunk-only',action='store_true',help='幹線と高速鉄道だけにする')
 A=ap.parse_args()
 if not re.fullmatch('[a-z][a-z0-9-]*',A.id): sys.exit('--id は英小文字・数字・ハイフンで指定してください')
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # src/clip/<id>.geojson があれば、その範囲だけを取り込む（切り出しデータに混ざる隣の国を除くため）
 _c=f'{ROOT}/src/clip/{A.id}.geojson';CLIP=prep(shape(json.load(open(_c)))) if os.path.exists(_c) else None
+if A.area:   # 行政区域の形をデータの中から取り出して使う（localize.py も使うので src/clip に残す）
+    from shapely import wkb
+    from shapely.ops import unary_union
+    fab=osmium.geom.WKBFactory();best=None
+    fp=osmium.FileProcessor(A.pbf).with_areas(osmium.filter.TagFilter(('boundary','administrative')))
+    for o in fp:
+        if o.is_area() and o.tags.get('boundary')=='administrative' and (o.tags.get('wikidata')==A.area or A.area in(o.tags.get('name',''),o.tags.get('name:zh',''))):
+            g=wkb.loads(fab.create_multipolygon(o),hex=True);print('範囲:',o.tags.get('name'),o.tags.get('admin_level'),[round(v,2) for v in g.bounds])
+            if best is None or g.area>best.area: best=g
+    if best is None: print('行政区域が見つからないので、切り出しデータの全体を使います:',A.area)
+    else:
+        best=best.simplify(.0005).buffer(.0005,join_style=2).simplify(.0002);CLIP=prep(best);os.makedirs(ROOT+'/src/clip',exist_ok=True)
+        from shapely.geometry import mapping
+        json.dump(mapping(best),open(_c,'w'),separators=(',',':'))
 def inside(x,y): return CLIP is None or CLIP.contains(Point(x,y))
 RAIL={'rail':'鉄道','light_rail':'ライトレール','subway':'地下鉄','tram':'路面電車','narrow_gauge':'狭軌の鉄道','monorail':'モノレール','funicular':'ケーブルカー'}
+SPUR='引込線・専用線'
 COL={'rail':'#4a5a68','light_rail':'#1d8a7a','subway':'#2f6fc0','tram':'#b0591d','narrow_gauge':'#7a5a3a','monorail':'#7a4fb0','funicular':'#8a6d1f'}
 LIFE=[('construction','construction'),('proposed','planned'),('planned','planned'),('disused','abolished'),('abandoned','abolished'),('razed','abolished'),('demolished','abolished'),('historic','abolished')]
 HAN=('name:ko-Hani','name:hanja','name:ko_Hani','name:zh-Hant','name:zh')
@@ -58,8 +73,10 @@ for o in osmium.FileProcessor(A.pbf,osmium.osm.NODE|osmium.osm.WAY).with_locatio
             ST.append((o.location.lon,o.location.lat,nm(t),'abolished' if dead and r not in('station','halt','tram_stop') else 'active',3 if (r or dead)=='tram_stop' else 2,t.get('train')=='yes' or bool(t.get('uic_ref')),alt(t)))
         continue
     k=status(t)
-    if not k or t.get('service') in('yard','siding','spur','crossover') or t.get('usage')=='tourism' and t.get('railway')=='miniature': continue
-    ty,s=k;hs=t.get('highspeed')=='yes';tr=ty=='rail' and s=='active' and (hs or t.get('usage')=='main')
+    if not k or t.get('service') in('yard','siding','crossover') or t.get('service')=='spur' and not(A.spurs and k[0] in('rail','narrow_gauge')) or t.get('usage')=='tourism' and t.get('railway')=='miniature': continue
+    ty,s=k;sp=t.get('service')=='spur'
+    if sp and s=='active': s='freight'
+    hs=t.get('highspeed')=='yes';tr=ty=='rail' and s=='active' and (hs or t.get('usage')=='main')
     if A.trunk_only and not tr: continue
     try: cs=[(n.lon,n.lat) for n in o.nodes if n.location.valid()]
     except osmium.InvalidLocationError: continue
@@ -70,7 +87,7 @@ for o in osmium.FileProcessor(A.pbf,osmium.osm.NODE|osmium.osm.WAY).with_locatio
     own=nm(t) if not(s=='abolished' and (t.get('highway') or t.get('building'))) else next((t[k] for k in('railway:name','abandoned:name','razed:name','old_railway_name','old_name') if t.get(k)),None)
     n=(R and R[1]) or own or '';op=(R and R[3]) or t.get('operator:'+A.lang) or t.get('operator') or ''
     dead='x' if s=='abolished' else 'p' if s in('construction','planned') else 'a'
-    e=G.setdefault((n,ty if not n else '',dead),dict(ty=ty,op=collections.Counter(),col=None,hs=0,tr=0,len=0,ways=collections.defaultdict(list),alt=(R and R[4]) or alt(t)))
+    e=G.setdefault((n,('spur' if sp and s=='freight' else ty) if not n else '',dead),dict(ty=ty,op=collections.Counter(),col=None,hs=0,tr=0,len=0,ways=collections.defaultdict(list),alt=(R and R[4]) or alt(t)))
     L=LineString(cs).length;e['op'][op]+=L;e['len']+=L;e['hs']+=L*hs;e['tr']+=L*tr;e['col']=e['col'] or (R and R[2]) or color(t.get('colour'));e['ways'][s].append(simp(cs))
 # 駅を、近く（約150m以内）を通る路線に割り当てる
 C=.004;grid=collections.defaultdict(list)
@@ -106,7 +123,7 @@ for (n,ty,d),e in G.items():
             cs=[list(c) for c in g.coords];paths.append(dict(status=s,coords=cs));km+=sum(dist(a,b,b) for a,b in zip(cs,cs[1:]))/1000
     if not n and km<1: continue   # 名前のない短い線（引き込み線の残りなど）は省く
     st='abolished' if d=='x' else max(e['ways'],key=lambda s:sum(len(w) for w in e['ways'][s]))
-    nn=n or f'名前の登録がない{pre[d] or RAIL[e["ty"]]}（{A.name}）';ss=sorted(SL.get((n,ty,d),{}).values(),key=lambda s:s['name'])
+    nn=n or f'名前の登録がない{pre[d] or (SPUR if ty=="spur" else RAIL[e["ty"]])}（{A.name}）';ss=sorted(SL.get((n,ty,d),{}).values(),key=lambda s:s['name'])
     # 並び順は、いちばん長い線に沿った順
     if ss:
         g=LineString(max(paths,key=lambda p:len(p['coords']))['coords'])

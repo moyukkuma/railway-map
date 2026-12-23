@@ -8,11 +8,12 @@ def get(u,p):
     subprocess.run(['curl','-4','-fsSL','--retry','6','--retry-delay','15','--retry-all-errors','-A','railway-map import (github.com/moyukkuma/railway-map)','-o',p,u],check=True)
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));C=json.load(open(R+'/src/osm-countries.json'));re_=os.environ.get('REFRESH','').strip()
 if re_ and re_ not in C and not (os.path.exists(R+'/src/osm-freight.json') and re_ in json.load(open(R+'/src/osm-freight.json'))): sys.exit('osm-countries.json に無い国です: '+re_)
+CACHE=tempfile.mkdtemp()
 for i,c in C.items():
     if os.path.exists(f'{R}/src/regions/{i}.osm.json') and i!=re_: continue
-    with tempfile.TemporaryDirectory() as t:
-        get(c['url'],t+'/a.osm.pbf')
-        subprocess.run([sys.executable,R+'/tools/osm2src.py',t+'/a.osm.pbf','--id',i,'--name',c['name'],*(['--trunk-only'] if c.get('trunkOnly') else [])],check=True)
+    f=os.path.join(CACHE,c['url'].rsplit('/',1)[1])   # 同じ切り出しを何度もダウンロードしない
+    if not os.path.exists(f): get(c['url'],f)
+    subprocess.run([sys.executable,R+'/tools/osm2src.py',f,'--id',i,'--name',c['name'],*(['--trunk-only'] if c.get('trunkOnly') else []),*(['--spurs'] if c.get('spurs') else []),*(['--area',c['area']] if c.get('area') else [])],check=True)
 
 F=json.load(open(R+'/src/osm-freight.json')) if os.path.exists(R+'/src/osm-freight.json') else {}
 for i,c in F.items():

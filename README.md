@@ -69,3 +69,13 @@ GitHub に置けるのは1ファイル100MBまで、サイト全体で1GBまで�
 ## 利用条件
 
 [DATA_LICENSE.md](DATA_LICENSE.md) を必ず読んでください。**このままの形では商用利用できません。**
+
+## 貨物線（日本・台湾）
+
+旅客線のデータを別に持っている日本と台湾は、OSMから貨物線だけを取り出しています。
+
+1. Actions の「OSM取り込み」が `tools/osm_freight.py` で候補を `src/freight/` に書き出します（設定は `src/osm-freight.json`）。
+2. `python3 tools/freight2src.py`（日本）と `python3 tools/freight2src_tw.py`（台湾）で、名前ごとにまとめて `src/regions/<地方>.osm.json` に書きます。説明文や除外の指定は `src/overrides/jp-freight.json` と `taiwan-freight.json` です。
+3. `src/freight/moved.json` は、概略で描いていた線をOSMの位置に置き換えた路線の一覧です。
+
+`src/osm-countries.json` では、`area`（行政区域の wikidata 番号）で範囲をしぼり、`spurs` で引込線も取り込めます。`hold` を付けると、取り込むだけで公開はしません。

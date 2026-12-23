@@ -24,3 +24,5 @@
 ## プログラム
 
 - MapLibre GL JS、PMTiles：BSD-3-Clause（`docs/vendor/`）
+
+- 日本と台湾の貨物線・専用線（`src/freight/`、`src/regions/*.osm.json`）は OpenStreetMap から取り出したもので、ODbL 1.0 の対象です。

@@ -36,6 +36,7 @@ def stations(lines):
     return out
 _h=SRC+'osm-countries.json';HOLD={k for k,v in json.load(open(_h)).items() if v.get('hold')} if os.path.exists(_h) else set()   # 準備中の国は公開しない
 cfg['regions']=[r for r in cfg['regions'] if r['id'] not in HOLD];cfg['viewGroups']=[g for g in cfg['viewGroups'] if not set(g[1])&HOLD]
+_m=SRC+'freight/moved.json';MOVED=set(json.load(open(_m))) if os.path.exists(_m) else set()   # 位置をOSMのものに置き換えた路線
 feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set();allst=[];tot=collections.Counter()
 for d in('data','tiles'): shutil.rmtree(OUT+d,ignore_errors=True);os.makedirs(OUT+d)
 TS={t['id'] for t in cfg['tilesets']};RG=[r['id'] for r in cfg['regions']]
@@ -43,7 +44,7 @@ files=sorted([f for f in glob.glob(SRC+'regions/*.json') if os.path.basename(f).
 for f in files:
     region,ts=os.path.basename(f)[:-5].split('.')
     if ts not in TS: sys.exit(f'config.json の tilesets に無い種類です: {f}')
-    ls=json.load(open(f));cat=[]
+    ls=[L for L in json.load(open(f)) if ts=='osm' or L['id'] not in MOVED];cat=[]
     if ts=='osm': ls=localize.apply(ROOT,region,ls)
     sh=collections.defaultdict(dict)
     for i,L in enumerate(ls):
