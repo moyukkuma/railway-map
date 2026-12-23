@@ -12,27 +12,29 @@
   "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
   "area": "Q8646",
   "spurs": true,
-  "hold": true
+  "routes": true
  },
  "mo": {
   "name": "マカオ",
   "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
   "area": "Q14773",
   "spurs": true,
-  "hold": true
+  "hold": true,
+  "routes": true
  },
  "sz": {
   "name": "深圳",
   "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
   "area": "Q15174",
   "spurs": true,
-  "hold": true
+  "hold": true,
+  "routes": true
  },
  "fj": {
   "name": "福建省",
   "url": "https://download.geofabrik.de/asia/china/fujian/fujian-latest.osm.pbf",
-  "area": "Q41705",
   "spurs": true,
-  "hold": true
+  "hold": true,
+  "routes": true
  }
 }

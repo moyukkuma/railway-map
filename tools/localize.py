@@ -6,6 +6,7 @@ from hangul import kana
 import json,math,os,re,hashlib
 from shapely.geometry import LineString,MultiLineString,Point,shape
 from shapely.prepared import prep
+from shapely.ops import linemerge,unary_union
 Z='豐臺灣鐵萬華龍雙園圍區來歸會關驛廣縣澤溪鷄嶺櫻樓樹醫藥學實寶國圓當處號蘆舊體鹽麥黃點齊莊勝勞榮橫樂權歡歷歲氣沒淺淨滿潛濱濕瀧燒狀畫疊發眞稱經續總綠緣縱聲聽腦臟藝虛蟲觀譯證變讓賣輕邊郞鄕錢鎭鑄鑛隨靈靜顯餘驗髮鷗齒德惠內兩冷劍勸嚴圖團壓增壽奧寬對專將尙屬峯峽巖帶廢廳應戰拂收數斷晚條步淸溫爲甁產硏碎禮祕靑兒隱曺煕溏眾敎舘強靈瀋韓澁營舍佛莖藏衞戶曆黑爐豫寢煉壤穩濟假彌盡龜榮擴'
 J='豊台湾鉄万華龍双園囲区来帰会関駅広県沢渓鶏嶺桜楼樹医薬学実宝国円当処号蘆旧体塩麦黄点斉荘勝労栄横楽権歓歴歳気没浅浄満潜浜湿滝焼状画畳発真称経続総緑縁縦声聴脳臓芸虚虫観訳証変譲売軽辺郎郷銭鎮鋳鉱随霊静顕余験髪鴎歯徳恵内両冷剣勧厳図団圧増寿奥寛対専将尚属峰峡巌帯廃庁応戦払収数断晩条歩清温為瓶産研砕礼秘青児隠曹熙溏衆教館強霊瀋韓渋営舎仏茎蔵衛戸暦黒炉予寝錬壌穏済仮弥尽亀栄拡'
 assert len(Z)==len(J)
@@ -32,7 +33,7 @@ def order(ss):
 def apply(root,region,ls):
     f=f'{root}/src/overrides/{region}.json'
     if not os.path.exists(f): return ls
-    O=json.load(open(f));SO=O.get('stations',{});LO=O.get('lines',{});miss=set();c=f'{root}/src/clip/{region}.geojson';CL=prep(shape(json.load(open(c))).buffer(-.014)) if os.path.exists(c) else None
+    O=json.load(open(f));SO=O.get('stations',{});LO=O.get('lines',{});miss=set();c=f'{root}/src/clip/{region}.geojson';CL=prep(shape(json.load(open(c))).buffer(-O.get('clipShrink',.014))) if os.path.exists(c) else None
     han={s.get('native') or s['name']:jn(s['han']) for L in ls for b in L['branches'] for s in b['stations'] if s.get('han') and not HG.search(s['han'])}
     def sta(s,line=None):
         k=s.get('native') or s['name'];v=SO.get(k,{});own=jn(s['han']) if s.get('han') and not HG.search(s['han']) else None
@@ -43,13 +44,23 @@ def apply(root,region,ls):
         r=dict(name=n,ll=s['ll'],status='abolished' if '폐지' in k else s['status'],rank=v.get('rank',s['rank']),_k=k)
         y=kana(re.sub(r'\(.*?\)|역$','',k).strip())
         if y and HG.search(k) and y!=n: r['kana']=y
-        r['note']='、'.join(x for x in[f"旧名は{old}" if old and old!=n else '',f"{O['native']}：{k.replace('(폐지)','')}" if k!=n else ''] if x)
+        r['note']='、'.join(x for x in[f"旧名は{old}" if old and old!=n else '',f"{O['native']}：{k.replace('(폐지)','')}" if k!=n and k!=n+'駅' else ''] if x)
         return r
     city=lambda L:any(w in LO.get(L.get('native') or L['name'],{}).get('name','') for w in('地下鉄','路面電車'));CITY={}
     for L in ls:
         if city(L):
             for b in L['branches']:
                 for s in b['stations']: CITY.setdefault(s.get('native') or s['name'],[]).append(s['ll'])
+    for r in O.get('split',[]):   # 名前のない線のまとまりから、場所で分かるものを取り出して名前を付ける
+        new=[]
+        for L in ls:
+            if not re.fullmatch(r['match'],L.get('native') or L['name']) or r.get('status') and L['status']!=r['status']: new.append(L);continue
+            hit=lambda x,y:r['box'][0]<=x<=r['box'][2] and r['box'][1]<=y<=r['box'][3]
+            mid=lambda p:LineString(p['coords']).interpolate(.5,normalized=True);a=[p for p in L['paths'] if hit(mid(p).x,mid(p).y)];st=[s for b in L['branches'] for s in b['stations'] if hit(*s['ll'])]
+            if a: new.append(dict(L,name=r['name'],native=r['name'],han=None,paths=a,branches=[dict(title='駅',stations=st)]))
+            z=[p for p in L['paths'] if not hit(mid(p).x,mid(p).y)]
+            if z: new.append(dict(L,paths=z,branches=[dict(b,stations=[s for s in b['stations'] if not hit(*s['ll'])]) for b in L['branches']]))
+        ls=new
     G={}
     for L in ls:
         k=L.get('native') or L['name']
@@ -71,11 +82,17 @@ def apply(root,region,ls):
         for t in('trunk','hsr'):
             if L.get(t): e[t]=True
         if v.get('color'): e.update(color=v['color'],colorSource='custom')
-        for a in('text','nickname','wiki','src','future'):
+        for a in('text','nickname','wiki','src','future','operator'):
             if v.get(a): e[a]=v[a]
+        if L.get('route'):   # 運転系統の停車順がある路線は、その順番のまま使う
+            many=v.get('branch')
+            for i,b in enumerate(L['branches']):
+                q=[sta(s,k) for s in b['stations'] if (s.get('native') or s['name']) not in O.get('dropStations',[])];e.setdefault('_r',[]).append([(many if not i else many+' '+b['title']) if many else b['title'],q])
+            continue
         for b in L['branches']:
             for s in b['stations']:
                 if (s.get('native') or s['name']) in O.get('dropStations',[]): continue
+                if L['status'] in('construction','planned') and s['status']=='active': s=dict(s,_tie=1)
                 # 地下鉄・路面電車の駅が、すぐそばを通る鉄道の駅に混ざらないようにする
                 if not city(L) and any(d(s['ll'],q)<.006 for q in CITY.get(s.get('native') or s['name'],())): continue
                 s=sta(s,k)
@@ -93,7 +110,22 @@ def apply(root,region,ls):
         ss=order([s for s in e.pop('_s').values() if not(un and s['_k'] in named)])
         g=MultiLineString([p['coords'] for p in e['paths']]);ss=[s for s in ss if g.distance(Point(s['ll']))<.01]   # 線から離れた駅は除く
         for s in ss: s.pop('_k')
-        nat=e.pop('_n');e['operator']='朝鮮鉄道省' if region=='kp' and not dead and not un and e['kind']=='rail' and '地下鉄' not in n and '路面電車' not in n and 'ケーブル' not in n and 'モノレール' not in n else '、'.join(dict.fromkeys(x for x in(O.get('ops',{}).get(x,x) for y in e['_o'] for x in y.split(';')) if not HG.search(x)));e.pop('_o')
+        rb=e.pop('_r',None)
+        if rb:
+            br=[];seen=set()
+            if any(t_=='駅' for t_,q in rb): rb.sort(key=lambda b:(b[0]!='駅',-len(b[1])))
+            else: rb.sort(key=lambda b:b[0])
+            for t_,q in rb:
+                for s in q: s.pop('_k',None)
+                nw=[s['name'] for s in q if s['name'] not in seen]
+                if not nw or (t_ in('駅','支線・ほかの系統の駅') and br and len(nw)<1): continue
+                br.append(dict(title=t_ if br or t_!='支線・ほかの系統の駅' else '駅',stations=q));seen.update(s['name'] for s in q)
+            ex=[s for s in ss if s['name'] not in seen and s['status'] in('construction','planned')]
+            if ex: br.append(dict(title='計画・建設中の区間の駅',stations=ex))
+            u=unary_union([LineString(p['coords']) for p in e['paths'] if p['status']=='active']);u=linemerge(u) if u.geom_type=='MultiLineString' else u
+            e['paths']=[dict(status='active',coords=[list(c) for c in g_.coords]) for g_ in(u.geoms if u.geom_type=='MultiLineString' else [u])]+[p for p in e['paths'] if p['status']!='active']
+        elif O.get('script')=='zh' and e['status'] in('construction','planned'): ss=[s for s in ss]
+        nat=e.pop('_n');e['operator']=e['operator'] if any(LO.get(x,{}).get('operator') for x in nat) else '朝鮮鉄道省' if region=='kp' and not dead and not un and e['kind']=='rail' and '地下鉄' not in n and '路面電車' not in n and 'ケーブル' not in n and 'モノレール' not in n else '、'.join(dict.fromkeys(x for x in(O.get('ops',{}).get(x,x) for y in e['_o'] for x in y.split(';')) if not HG.search(x)));e.pop('_o')
         t=e.pop('text','');w=e.pop('wiki',[]) or [];src=e.pop('src',[]) or []
         if un: t={'廃線':'OpenStreetMapに名前なしで登録されている廃線をまとめたものです。','狭軌':'OpenStreetMapに名前なしで登録されている狭軌の線をまとめたものです。鉱山などの専用線が多く含まれます。'}.get('廃線' if '廃線' in n else '狭軌' if '狭軌' in n else '','OpenStreetMapに名前なしで登録されている線をまとめたものです。工場や鉱山への専用線、駅の側線などを含みます。')
         elif dead and alive: t=f'{n}のうち、いまは使われていない区間です。'+t
@@ -102,11 +134,11 @@ def apply(root,region,ls):
         x=sorted((k for k in nat if HG.search(k)),key=lambda k:(k[:1] in '구옛(' ,len(k)))[:2 if len(nat)<3 else 1]
         if x and not e.get('nickname'): e['nickname']='、'.join(dict.fromkeys(x)) if len(x)<3 else x[0]
         elif x: e['nickname']+='　'+x[0]
-        e['branches']=[dict(title='駅（もう使われていない駅を含む）' if dead else '駅',stations=ss)] if ss else []
+        e['branches']=br if rb else [dict(title='駅（もう使われていない駅を含む）' if dead else '駅',stations=ss)] if ss else []
         e['sources']=[['OpenStreetMap（ODbL）','https://www.openstreetmap.org/copyright']]+[[u.rsplit('/',1)[1].replace('_',' ')+' - Wikipedia',u] for u in w]+src
         if region=='kp' and n=='金剛山電気鉄道': e['sources'].append(['金剛山電気鉄道 - Wikipedia','https://ja.wikipedia.org/wiki/%E9%87%91%E5%89%9B%E5%B1%B1%E9%9B%BB%E6%B0%97%E9%89%84%E9%81%93'])
         e['id']=f"{region}-{hashlib.sha1((n+str(dead)).encode()).hexdigest()[:8]}"
-        for k in('native','han','en'): e.pop(k,None)
+        for k in('native','han','en','route'): e.pop(k,None)
         out.append(e)
     raw={s.get('native') or s['name']:s for L in ls for b in L['branches'] for s in b['stations']}
     for a in O.get('add',[]):

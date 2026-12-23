@@ -1,0 +1,162 @@
+{
+ "script": "zh",
+ "native": "現地の表記",
+ "clipShrink": 0,
+ "lines": {
+  "氹仔線 Linha da Taipa（氹仔碼頭 Terminal Marítimo da Taipa → 媽閣 Barra）": {
+   "name": "マカオLRT 氹仔線",
+   "color": "#6fa21d",
+   "nickname": "タイパ線",
+   "text": "媽閣〜氹仔碼頭。2019年12月に開業したマカオで最初の鉄道です。2023年12月に西湾大橋を渡ってマカオ半島の媽閣まで延びました。",
+   "src": [
+    [
+     "マカオ立法会の書面質問（2026年6月）",
+     "https://al.gov.mo/uploads/attachment/2026-06/08da88c437e82d4d0a7ccab3c633f0d4.pdf"
+    ]
+   ]
+  },
+  "澳門輕軌氹仔線 Linha de Taipa do ML M": {
+   "name": "マカオLRT 氹仔線",
+   "color": "#6fa21d",
+   "nickname": "タイパ線",
+   "text": "媽閣〜氹仔碼頭。2019年12月に開業したマカオで最初の鉄道です。2023年12月に西湾大橋を渡ってマカオ半島の媽閣まで延びました。",
+   "src": [
+    [
+     "マカオ立法会の書面質問（2026年6月）",
+     "https://al.gov.mo/uploads/attachment/2026-06/08da88c437e82d4d0a7ccab3c633f0d4.pdf"
+    ]
+   ]
+  },
+  "澳門輕軌石排灣線 Linha de Seac Pai Van（石排灣 Seac Pai Van → 協和醫院 Hospital Union）": {
+   "name": "マカオLRT 石排湾線",
+   "color": "#8966C3",
+   "text": "協和医院〜石排湾の支線です。2024年11月に開業しました。"
+  },
+  "澳門輕軌石排灣線 Linha de Seac Pai Van do ML M": {
+   "name": "マカオLRT 石排湾線",
+   "color": "#8966C3",
+   "text": "協和医院〜石排湾の支線です。2024年11月に開業しました。"
+  },
+  "橫琴線 Linha de Hengqin (橫琴 Hengqin → 蓮花 Lótus)": {
+   "name": "マカオLRT 横琴線",
+   "color": "#B82A3C",
+   "nickname": "ヘンチン線",
+   "text": "蓮花〜横琴。2024年12月に開業しました。川の下をくぐって中国本土（珠海市）の横琴口岸へ入ります。",
+   "src": [
+    [
+     "マカオ立法会の書面質問（2026年6月）",
+     "https://al.gov.mo/uploads/attachment/2026-06/08da88c437e82d4d0a7ccab3c633f0d4.pdf"
+    ]
+   ]
+  },
+  "澳門輕軌橫琴線 Linha de Hengqin do ML M": {
+   "name": "マカオLRT 横琴線",
+   "color": "#B82A3C",
+   "nickname": "ヘンチン線",
+   "text": "蓮花〜横琴。2024年12月に開業しました。川の下をくぐって中国本土（珠海市）の横琴口岸へ入ります。",
+   "src": [
+    [
+     "マカオ立法会の書面質問（2026年6月）",
+     "https://al.gov.mo/uploads/attachment/2026-06/08da88c437e82d4d0a7ccab3c633f0d4.pdf"
+    ]
+   ]
+  },
+  "澳門輕軌東線 (興建中)": {
+   "name": "マカオLRT 東線",
+   "color": "#e07b00",
+   "text": "氹仔碼頭から海底トンネルで新城A区を通り、中国本土との境の関閘へ向かう建設中の線です。2029年の完成が見込まれています。",
+   "src": [
+    [
+     "マカオ立法会の書面質問（2026年6月）",
+     "https://al.gov.mo/uploads/attachment/2026-06/08da88c437e82d4d0a7ccab3c633f0d4.pdf"
+    ]
+   ]
+  },
+  "澳門輕軌東線延伸線 (興建中)": {
+   "name": "マカオLRT 東線 延伸線",
+   "color": "#e0a000",
+   "text": "関閘の近くの駅（ES1）から青茂口岸を通って市民公園へ向かう、地下の延伸線です。2026年に工事の契約が決まり、2030年の完成予定です。",
+   "src": [
+    [
+     "PLATAFORMA（2026年7月）",
+     "https://www.plataformamedia.com/zh-hant/2026/07/08/%e8%bc%95%e8%bb%8c%e6%9d%b1%e7%b7%9a%e5%bb%b6%e4%bc%b8%e7%b7%9a17-4%e5%84%84%e5%b7%a5%e7%a8%8b%e5%88%a4%e7%b5%a6-%e6%96%b0%e5%8f%a3%e5%b2%b8%e6%94%bf%e5%ba%9c%e5%a4%a7%e6%a8%93%e9%a0%90%e8%a8%882028/"
+    ]
+   ]
+  },
+  "名前の登録がない計画・建設中の線（マカオ）": {
+   "name": "マカオLRT 東線南段（計画）",
+   "color": "#c06a30",
+   "text": "マカオ半島の南側を通って新城A区方面と媽閣を結ぶ計画の線です。",
+   "src": [
+    [
+     "マカオ立法会の書面質問（2025年12月）",
+     "https://www.al.gov.mo/uploads/attachment/2026-01/c87daf2d73209c0cc57d9a6f1c268717.pdf"
+    ]
+   ]
+  }
+ },
+ "stations": {
+  "橫琴 Hengqin": {
+   "name": "横琴"
+  },
+  "蓮花 Lótus": {
+   "name": "蓮花"
+  },
+  "氹仔碼頭 Terminal Marítimo da Taipa": {
+   "name": "氹仔碼頭"
+  },
+  "機場 Aeroporto": {
+   "name": "機場"
+  },
+  "科大 UCTM": {
+   "name": "科大"
+  },
+  "路氹東 Cotai Leste": {
+   "name": "路氹東"
+  },
+  "東亞運 Jogos da Ásia Oriental": {
+   "name": "東亜運"
+  },
+  "協和醫院 Hospital Union": {
+   "name": "協和医院"
+  },
+  "路氹西 Cotai Oeste": {
+   "name": "路氹西"
+  },
+  "排角 Pai Kok": {
+   "name": "排角"
+  },
+  "運動場 Estádio": {
+   "name": "運動場"
+  },
+  "馬會 Jockey Clube": {
+   "name": "馬会"
+  },
+  "海洋 Oceano": {
+   "name": "海洋"
+  },
+  "媽閣 Barra": {
+   "name": "媽閣"
+  },
+  "石排灣 Seac Pai Van": {
+   "name": "石排湾"
+  }
+ },
+ "drop": [
+  "斜行電梯L3",
+  "斜行電梯L4"
+ ],
+ "ops": {
+  "香港鐵路有限公司 MTR Corporation Limited": "香港鉄路（MTR）",
+  "香港鐵路有限公司 MTR Corporation": "香港鉄路（MTR）",
+  "香港電車有限公司 Hongkong Tramways, Limited": "香港電車",
+  "山頂纜車有限公司 Peak Tramways Co Ltd": "山頂纜車",
+  "中国铁路广州局集团有限公司": "中国鉄路広州局",
+  "中国铁路": "中国鉄路",
+  "中国铁路南昌局集团有限公司": "中国鉄路南昌局",
+  "中国铁路南昌局": "中国鉄路南昌局",
+  "港鐵軌道營運（澳門） MTR Operations (Macau)": "香港鉄路（MTR）マカオ",
+  "广东城际铁路运营有限公司": "広東城際鉄路",
+  "港鐵軌道營運（澳門） MTR Operações Ferroviárias (Macau)": "香港鉄路（MTR）マカオ"
+ }
+}

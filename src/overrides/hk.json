@@ -1,0 +1,1340 @@
+{
+ "script": "zh",
+ "native": "現地の表記",
+ "clipShrink": 0,
+ "lines": {
+  "東鐵綫 East Rail Line (旺角東 Mong Kok East → 落馬洲 Lok Ma Chau)": {
+   "name": "東鉄線",
+   "color": "#53b7e8",
+   "text": "金鐘〜羅湖・落馬洲。1910年10月に開業した九広鉄路の英国側（英段）が始まりで、香港でいちばん古い鉄道です。1983年に全線が電化され、2007年に落馬洲への支線が、2022年5月15日に海を渡って香港島の金鐘までの区間が開業しました。羅湖と落馬洲で深圳へ歩いて出られます。沙田競馬の開催日は、火炭のかわりに馬場駅を通る列車があります。",
+   "future": "上水〜落馬洲の途中に古洞駅を造っています。立法会の報告では2027年の完成予定です。",
+   "src": [
+    [
+     "香港立法会 鉄道事宜小組委員会の報告",
+     "https://www.legco.gov.hk/yr2025/chinese/panels/tp/tp_rsc/reports/tp_rsccb3-1452-c.pdf"
+    ]
+   ]
+  },
+  "港鐵東鐵 MTR East Rail Lines": {
+   "name": "東鉄線",
+   "color": "#53b7e8",
+   "text": "金鐘〜羅湖・落馬洲。1910年10月に開業した九広鉄路の英国側（英段）が始まりで、香港でいちばん古い鉄道です。1983年に全線が電化され、2007年に落馬洲への支線が、2022年5月15日に海を渡って香港島の金鐘までの区間が開業しました。羅湖と落馬洲で深圳へ歩いて出られます。沙田競馬の開催日は、火炭のかわりに馬場駅を通る列車があります。",
+   "future": "上水〜落馬洲の途中に古洞駅を造っています。立法会の報告では2027年の完成予定です。",
+   "src": [
+    [
+     "香港立法会 鉄道事宜小組委員会の報告",
+     "https://www.legco.gov.hk/yr2025/chinese/panels/tp/tp_rsc/reports/tp_rsccb3-1452-c.pdf"
+    ]
+   ]
+  },
+  "港鐵東鐵綫 MTR East Rail Line": {
+   "name": "東鉄線",
+   "color": "#53b7e8",
+   "text": "金鐘〜羅湖・落馬洲。1910年10月に開業した九広鉄路の英国側（英段）が始まりで、香港でいちばん古い鉄道です。1983年に全線が電化され、2007年に落馬洲への支線が、2022年5月15日に海を渡って香港島の金鐘までの区間が開業しました。羅湖と落馬洲で深圳へ歩いて出られます。沙田競馬の開催日は、火炭のかわりに馬場駅を通る列車があります。",
+   "future": "上水〜落馬洲の途中に古洞駅を造っています。立法会の報告では2027年の完成予定です。",
+   "src": [
+    [
+     "香港立法会 鉄道事宜小組委員会の報告",
+     "https://www.legco.gov.hk/yr2025/chinese/panels/tp/tp_rsc/reports/tp_rsccb3-1452-c.pdf"
+    ]
+   ]
+  },
+  "港鐵屯馬綫 MTR Tuen Ma Line": {
+   "name": "屯馬線",
+   "color": "#923011",
+   "text": "屯門〜烏渓沙。2003年開業の西鉄線と2004年開業の馬鞍山線を、沙田〜九龍を結ぶ新しい線でつないだ路線です。2021年6月27日に全線がつながりました。",
+   "future": "屯門から南へ、第16区と屯門南まで延ばす工事が進んでいます。立法会の報告では2030年の完成予定です。洪水橋駅も2030年の予定です。",
+   "src": [
+    [
+     "香港立法会 鉄道事宜小組委員会の報告",
+     "https://www.legco.gov.hk/yr2025/chinese/panels/tp/tp_rsc/reports/tp_rsccb3-1452-c.pdf"
+    ]
+   ]
+  },
+  "港鐵觀塘綫 MTR Kwun Tong Line": {
+   "name": "観塘線",
+   "color": "#00ab4e",
+   "text": "黄埔〜調景嶺。1979年10月1日に石硤尾〜観塘が開業した、地下鉄として香港で最初の路線です。黄埔までは2016年10月に延びました。"
+  },
+  "港鐵荃灣綫 MTR Tsuen Wan Line (南行 Southbound)": {
+   "name": "荃湾線",
+   "color": "#ed1d24",
+   "text": "中環〜荃湾。1982年5月に開業しました。海底トンネルで九龍と香港島を結びます。"
+  },
+  "港鐵港島綫 MTR Island Line": {
+   "name": "港島線",
+   "color": "#007dc5",
+   "text": "堅尼地城〜柴湾。1985年5月31日に開業し、香港島の北岸を東西に走ります。西の堅尼地城までは2014年12月に延びました。"
+  },
+  "港鐵將軍澳綫 MTR Tseung Kwan O Line": {
+   "name": "将軍澳線",
+   "color": "#7d499d",
+   "text": "北角〜宝琳・康城。2002年8月に開業しました。康城への支線は2009年7月の開業です。"
+  },
+  "新建東涌線分支 New Tracks of Tung Chung Line": {
+   "name": "東涌線",
+   "color": "#f7943e",
+   "text": "香港〜東涌。1998年6月に開業し、空港のある大嶼山（ランタオ島）と市街地を結びます。",
+   "future": "東涌東と東涌西の駅を造る延伸工事が進んでいて、立法会の報告では2029年の完成予定です。途中の小蠔湾駅は2030年の予定です。",
+   "src": [
+    [
+     "香港立法会 鉄道事宜小組委員会の報告",
+     "https://www.legco.gov.hk/yr2025/chinese/panels/tp/tp_rsc/reports/tp_rsccb3-1452-c.pdf"
+    ]
+   ]
+  },
+  "東涌綫 Tung Chung Line": {
+   "name": "東涌線",
+   "color": "#f7943e",
+   "text": "香港〜東涌。1998年6月に開業し、空港のある大嶼山（ランタオ島）と市街地を結びます。",
+   "future": "東涌東と東涌西の駅を造る延伸工事が進んでいて、立法会の報告では2029年の完成予定です。途中の小蠔湾駅は2030年の予定です。",
+   "src": [
+    [
+     "香港立法会 鉄道事宜小組委員会の報告",
+     "https://www.legco.gov.hk/yr2025/chinese/panels/tp/tp_rsc/reports/tp_rsccb3-1452-c.pdf"
+    ]
+   ]
+  },
+  "港鐵東涌綫 MTR Tung Chung Line": {
+   "name": "東涌線",
+   "color": "#f7943e",
+   "text": "香港〜東涌。1998年6月に開業し、空港のある大嶼山（ランタオ島）と市街地を結びます。",
+   "future": "東涌東と東涌西の駅を造る延伸工事が進んでいて、立法会の報告では2029年の完成予定です。途中の小蠔湾駅は2030年の予定です。",
+   "src": [
+    [
+     "香港立法会 鉄道事宜小組委員会の報告",
+     "https://www.legco.gov.hk/yr2025/chinese/panels/tp/tp_rsc/reports/tp_rsccb3-1452-c.pdf"
+    ]
+   ]
+  },
+  "機場快綫 Airport Express": {
+   "name": "機場快線（エアポート・エクスプレス）",
+   "color": "#00888a",
+   "text": "香港〜機場〜博覧館。香港国際空港の開港に合わせて1998年7月に開業しました。博覧館駅は2005年に加わりました。"
+  },
+  "港鐵機場快綫 MTR Airport Express": {
+   "name": "機場快線（エアポート・エクスプレス）",
+   "color": "#00888a",
+   "text": "香港〜機場〜博覧館。香港国際空港の開港に合わせて1998年7月に開業しました。博覧館駅は2005年に加わりました。"
+  },
+  "港鐵迪士尼綫 (下) MTR Disneyland Resort Line (南行 Southbound)": {
+   "name": "迪士尼線（ディズニーランド・リゾートライン）",
+   "color": "#f173ac",
+   "text": "欣澳〜迪士尼。香港ディズニーランドへの路線で、2005年8月に開業しました。無人運転です。"
+  },
+  "南港島綫 South Island Line (金鐘 Admiralty → 海怡半島 South Horizons)": {
+   "name": "南港島線",
+   "color": "#B6BD00",
+   "text": "金鐘〜海怡半島。2016年12月28日に開業した無人運転の路線です。"
+  },
+  "港鐵南港島綫 MTR South Island Line": {
+   "name": "南港島線",
+   "color": "#B6BD00",
+   "text": "金鐘〜海怡半島。2016年12月28日に開業した無人運転の路線です。"
+  },
+  "港鐵南港島綫（西段） MTR South Island Line (West)": {
+   "name": "南港島線（西段）",
+   "color": "#7a8a00",
+   "text": "香港大学〜香港仔〜黄竹坑を結ぶ計画線です。",
+   "nickname": "計画"
+  },
+  "港鐵北港島綫 MTR North Island Line": {
+   "name": "北港島線",
+   "color": "#6a7a88",
+   "text": "香港島の北岸で、東涌線と将軍澳線をつなぐ計画線です。会展と永興街などに駅を置く案があります。"
+  },
+  "港鐵北環綫 MTR Northern Link": {
+   "name": "北環線",
+   "color": "#8b4f9e",
+   "text": "錦上路〜古洞の本線と、古洞の近くから落馬洲の河套を通って深圳の皇崗口岸へ向かう支線を建設しています。本線は2034年の完成を目標にしています。",
+   "src": [
+    [
+     "香港立法会 鉄道事宜小組委員会の報告",
+     "https://www.legco.gov.hk/yr2025/chinese/panels/tp/tp_rsc/reports/tp_rsccb3-1452-c.pdf"
+    ],
+    [
+     "香港政府 立法会への回答（2026年5月）",
+     "https://gia.info.gov.hk/general/202605/27/P2026052700206_544235_1_1779853087370.pdf"
+    ]
+   ]
+  },
+  "港鐵北環綫主綫 MTR Northern Link Main Line": {
+   "name": "北環線",
+   "color": "#8b4f9e",
+   "text": "錦上路〜古洞の本線と、古洞の近くから落馬洲の河套を通って深圳の皇崗口岸へ向かう支線を建設しています。本線は2034年の完成を目標にしています。",
+   "src": [
+    [
+     "香港立法会 鉄道事宜小組委員会の報告",
+     "https://www.legco.gov.hk/yr2025/chinese/panels/tp/tp_rsc/reports/tp_rsccb3-1452-c.pdf"
+    ],
+    [
+     "香港政府 立法会への回答（2026年5月）",
+     "https://gia.info.gov.hk/general/202605/27/P2026052700206_544235_1_1779853087370.pdf"
+    ]
+   ]
+  },
+  "港鐵北環綫支綫 MTR Northern Link Spur Line": {
+   "name": "北環線",
+   "color": "#8b4f9e",
+   "text": "錦上路〜古洞の本線と、古洞の近くから落馬洲の河套を通って深圳の皇崗口岸へ向かう支線を建設しています。本線は2034年の完成を目標にしています。",
+   "src": [
+    [
+     "香港立法会 鉄道事宜小組委員会の報告",
+     "https://www.legco.gov.hk/yr2025/chinese/panels/tp/tp_rsc/reports/tp_rsccb3-1452-c.pdf"
+    ],
+    [
+     "香港政府 立法会への回答（2026年5月）",
+     "https://gia.info.gov.hk/general/202605/27/P2026052700206_544235_1_1779853087370.pdf"
+    ]
+   ]
+  },
+  "港深西部鐵路 Hong Kong-Shenzhen Western Rail Link": {
+   "name": "港深西部鉄道",
+   "color": "#a0622d",
+   "text": "香港の洪水橋と深圳の前海を結ぶ計画線です。"
+  },
+  "東九龍智慧綠色集體運輸系統 Smart and Green Mass Transit System in East Kowloon": {
+   "name": "東九龍スマートグリーン交通システム",
+   "color": "#2f8f5b",
+   "text": "彩虹東〜油塘東の高架の計画線です。"
+  },
+  "啟德智慧綠色集體運輸 Kai Tak Smart and Green Mass Transit": {
+   "name": "啓徳スマートグリーン交通システム",
+   "color": "#2f8f8f",
+   "text": "旧啓徳空港の跡地で、クルーズターミナルと啓徳駅を結ぶ計画線です。"
+  },
+  "广深港高速线 廣深港高速綫 Guangshengang Highspeed Line": {
+   "name": "広深港高速線（香港区間）",
+   "color": "#6b7a88",
+   "text": "香港西九龍〜深圳方面の高速鉄道です。香港側はほぼ全線が地下で、2018年9月23日に開業しました。西九龍駅の中で中国側の出入境審査も行います。"
+  },
+  "广深线": {
+   "name": "広深線",
+   "color": "#4a5a68",
+   "text": "羅湖橋で東鉄線とつながる、広州〜深圳の在来線です。"
+  },
+  "山頂纜車 Peak Tram": {
+   "name": "ピークトラム（山頂纜車）",
+   "color": "#8a3b2f",
+   "text": "花園道〜山頂のケーブルカーです。1888年5月30日に開業した、香港で最初の公共交通のひとつです。2022年に新しい車両に切り替わりました。"
+  },
+  "海洋列車 Ocean Express": {
+   "name": "海洋列車（オーシャン・エクスプレス）",
+   "color": "#3f7fb0",
+   "text": "遊園地「海洋公園」の中を走るケーブル式の列車です。"
+  },
+  "Light Rail 615 (元朗 Yuen Long → 屯門碼頭 Tuen Mun Ferry Pier)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "615系統"
+  },
+  "Light Rail 706 輕鐵706綫 (天水圍循環綫 Tin Shui Wai Circular)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "706系統"
+  },
+  "輕鐵 Light Rail": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。"
+  },
+  "輕鐵505綫 Light Rail 505 (兆康 Siu Hong → 三聖 Sam Shing)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "505系統"
+  },
+  "輕鐵507綫 Light Rail 507 (屯門碼頭 Tuen Mun Ferry Pier → 田景 Tin King)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "507系統"
+  },
+  "輕鐵610綫 Light Rail 610 (屯門碼頭 Tuen Mun Ferry Pier → 元朗 Yuen Long)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "610系統"
+  },
+  "輕鐵614P綫 Light Rail 614P (兆康 Siu Hong → 屯門碼頭 Tuen Mun Ferry Pier)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "614P系統"
+  },
+  "輕鐵614綫 Light Rail 614 (元朗 Yuen Long → 屯門碼頭 Tuen Mun Ferry Pier)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "614系統"
+  },
+  "輕鐵615P綫 Light Rail 615P (兆康 Siu Hong → 屯門碼頭 Tuen Mun Ferry Pier)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "615P系統"
+  },
+  "輕鐵615綫 Light Rail 615 (屯門碼頭 Tuen Mun Ferry Pier → 元朗 Yuen Long)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "615系統"
+  },
+  "輕鐵705綫 Light Rail 705 (天水圍循環綫 Tin Shui Wai Circular)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "705系統"
+  },
+  "輕鐵751P綫 Light Rail 751P (天逸 Tin Yat → 天水圍 Tin Shui Wai)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "751P系統"
+  },
+  "輕鐵751綫 Light Rail 751 (天逸 Tin Yat → 友愛 Yau Oi)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "751系統"
+  },
+  "輕鐵761P綫 Light Rail 761P (元朗 Yuen Long → 天逸 Tin Yat)": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。",
+   "branch": "761P系統"
+  },
+  "香港電車北角至石塘咀 Hong Kont Tramways North Point to Shek Tong Tsui": {
+   "branch": "北角〜石塘咀",
+   "name": "香港電車（トラム）",
+   "color": "#1f7a3a",
+   "text": "香港島の北岸を走る2階建ての路面電車です。1904年7月30日に開業しました。駅の一覧は系統ごとに分けています。"
+  },
+  "香港電車筲箕灣至上環 Hong Kong Tramways Shau Kei Wan to Sheung Wan": {
+   "branch": "筲箕湾〜上環",
+   "name": "香港電車（トラム）",
+   "color": "#1f7a3a",
+   "text": "香港島の北岸を走る2階建ての路面電車です。1904年7月30日に開業しました。駅の一覧は系統ごとに分けています。"
+  },
+  "香港電車筲箕灣至堅尼地城 Hong Kong Tramways Shau Kei Wan to Kennedy Town": {
+   "branch": "筲箕湾〜堅尼地城",
+   "name": "香港電車（トラム）",
+   "color": "#1f7a3a",
+   "text": "香港島の北岸を走る2階建ての路面電車です。1904年7月30日に開業しました。駅の一覧は系統ごとに分けています。"
+  },
+  "香港電車筲箕灣至跑馬地 Hong Kong Tramways Shau Kei Wan to Happy Valley": {
+   "branch": "筲箕湾〜跑馬地",
+   "name": "香港電車（トラム）",
+   "color": "#1f7a3a",
+   "text": "香港島の北岸を走る2階建ての路面電車です。1904年7月30日に開業しました。駅の一覧は系統ごとに分けています。"
+  },
+  "香港電車跑馬地至堅尼地城 Hong Kong Tramways Happy Valley to Kennedy Town": {
+   "branch": "跑馬地〜堅尼地城",
+   "name": "香港電車（トラム）",
+   "color": "#1f7a3a",
+   "text": "香港島の北岸を走る2階建ての路面電車です。1904年7月30日に開業しました。駅の一覧は系統ごとに分けています。"
+  },
+  "香港電車銅鑼灣至石塘咀 Hong Kong Tramways Causeway Bay to Shek Tong Tsui": {
+   "branch": "銅鑼湾〜石塘咀",
+   "name": "香港電車（トラム）",
+   "color": "#1f7a3a",
+   "text": "香港島の北岸を走る2階建ての路面電車です。1904年7月30日に開業しました。駅の一覧は系統ごとに分けています。"
+  },
+  "APM T1: Midfield Concourse => West Hall": {
+   "name": "香港国際空港の旅客輸送システム",
+   "color": "#5a8f8a",
+   "text": "香港国際空港のターミナルの中を走る無人の列車です。建設中の線は、第2ターミナルや新しい搭乗棟への線です。"
+  },
+  "香港國際機場旅客捷運系統 Hong Kong International Airport Automated People Mover": {
+   "name": "香港国際空港の旅客輸送システム",
+   "color": "#5a8f8a",
+   "text": "香港国際空港のターミナルの中を走る無人の列車です。建設中の線は、第2ターミナルや新しい搭乗棟への線です。"
+  },
+  "九廣鐵路 Kowloon-Canton Railway": {
+   "name": "九広鉄路 旧線",
+   "color": "#7a5f3a",
+   "text": "九広鉄路（いまの東鉄線）の古い線路の跡です。"
+  },
+  "沙頭角支線": {
+   "name": "沙頭角支線",
+   "color": "#8a5a2b",
+   "operator": "九広鉄路",
+   "text": "粉嶺〜沙頭角の軽便鉄道（軌間610mm、11.67km）です。九広鉄路を造るときの工事用の線路や車両を使い、1911年12月に石涌凹まで、1912年4月に沙頭角まで開業しました。平行する道路にバスが走るようになって利用が減り、1928年4月1日に廃止されました。洪嶺駅の建物が残っています。",
+   "src": [
+    [
+     "Sha Tau Kok Branch - Wikipedia",
+     "https://en.wikipedia.org/wiki/Sha_Tau_Kok_Branch"
+    ],
+    [
+     "Gwulo",
+     "https://gwulo.com/node/62607"
+    ]
+   ]
+  },
+  "九広鉄路 旧線": {
+   "name": "九広鉄路 旧線",
+   "color": "#7a5f3a",
+   "text": "九広鉄路（いまの東鉄線）の古い線路の跡です。"
+  },
+  "北港島線": {
+   "name": "北港島線",
+   "color": "#6a7a88",
+   "text": "香港島の北岸で、東涌線と将軍澳線をつなぐ計画線です。会展と永興街などに駅を置く案があります。"
+  },
+  "軽鉄（ライトレール）": {
+   "name": "軽鉄（ライトレール）",
+   "color": "#d0a200",
+   "text": "屯門・元朗・天水囲を走るライトレールです。1988年9月に開業しました。駅の一覧は系統ごとに分けています。"
+  }
+ },
+ "stations": {
+  "香港西九龍 Hong Kong West Kowloon": {
+   "name": "香港西九龍"
+  },
+  "旺角東 Mong Kok East": {
+   "name": "旺角東"
+  },
+  "九龍塘 Kowloon Tong": {
+   "name": "九龍塘"
+  },
+  "大圍 Tai Wai": {
+   "name": "大囲"
+  },
+  "沙田 Sha Tin": {
+   "name": "沙田"
+  },
+  "火炭 Fo Tan": {
+   "name": "火炭"
+  },
+  "大學 University": {
+   "name": "大学"
+  },
+  "大埔墟 Tai Po Market": {
+   "name": "大埔墟"
+  },
+  "太和 Tai Wo": {
+   "name": "太和"
+  },
+  "粉嶺 Fanling": {
+   "name": "粉嶺"
+  },
+  "上水 Sheung Shui": {
+   "name": "上水"
+  },
+  "落馬洲 Lok Ma Chau": {
+   "name": "落馬洲"
+  },
+  "屯門 Tuen Mun": {
+   "name": "屯門"
+  },
+  "兆康 Siu Hong": {
+   "name": "兆康"
+  },
+  "天水圍 Tin Shui Wai": {
+   "name": "天水囲"
+  },
+  "朗屏 Long Ping": {
+   "name": "朗屏"
+  },
+  "元朗 Yuen Long": {
+   "name": "元朗"
+  },
+  "錦上路 Kam Sheung Road": {
+   "name": "錦上路"
+  },
+  "荃灣西 Tsuen Wan West": {
+   "name": "荃湾西"
+  },
+  "美孚 Mei Foo": {
+   "name": "美孚"
+  },
+  "南昌 Nam Cheong": {
+   "name": "南昌"
+  },
+  "柯士甸 Austin": {
+   "name": "柯士甸"
+  },
+  "尖東 East Tsim Sha Tsui": {
+   "name": "尖東"
+  },
+  "紅磡 Hung Hom": {
+   "name": "紅磡"
+  },
+  "何文田 Ho Man Tin": {
+   "name": "何文田"
+  },
+  "土瓜灣 To Kwa Wan": {
+   "name": "土瓜湾"
+  },
+  "宋皇臺 Sung Wong Toi": {
+   "name": "宋皇台"
+  },
+  "啟德 Kai Tak": {
+   "name": "啓徳"
+  },
+  "鑽石山 Diamond Hill": {
+   "name": "鑽石山"
+  },
+  "顯徑 Hin Keng": {
+   "name": "顕径"
+  },
+  "車公廟 Che Kung Temple": {
+   "name": "車公廟"
+  },
+  "沙田圍 Sha Tin Wai": {
+   "name": "沙田囲"
+  },
+  "第一城 City One": {
+   "name": "第一城"
+  },
+  "石門 Shek Mun": {
+   "name": "石門"
+  },
+  "大水坑 Tai Shui Hang": {
+   "name": "大水坑"
+  },
+  "恆安 Heng On": {
+   "name": "恒安"
+  },
+  "馬鞍山 Ma On Shan": {
+   "name": "馬鞍山"
+  },
+  "烏溪沙 Wu Kai Sha": {
+   "name": "烏渓沙"
+  },
+  "羅湖 Lo Wu": {
+   "name": "羅湖"
+  },
+  "馬場 Racecourse": {
+   "name": "馬場"
+  },
+  "會展 Exhibition Centre": {
+   "name": "会展"
+  },
+  "金鐘 Admiralty": {
+   "name": "金鐘"
+  },
+  "T1 中場客運廊 T1 Midfield Concourse": {
+   "name": "T1 中場客運廊"
+  },
+  "T1 西大堂 T1 West Hall": {
+   "name": "T1 西大堂"
+  },
+  "T1 東大堂 T1 East Hall": {
+   "name": "T1 東大堂"
+  },
+  "大棠路 Tai Tong Road": {
+   "name": "大棠路"
+  },
+  "康樂路 Hong Lok Road": {
+   "name": "康楽路"
+  },
+  "豐年路 Fung Nin Road": {
+   "name": "豊年路"
+  },
+  "水邊圍 Shui Pin Wai": {
+   "name": "水辺囲"
+  },
+  "屏山 Ping Shan": {
+   "name": "屏山"
+  },
+  "塘坊村 Tong Fong Tsuen": {
+   "name": "塘坊村"
+  },
+  "洪水橋 Hung Shui Kiu": {
+   "name": "洪水橋"
+  },
+  "鍾屋村 Chung Uk Tsuen": {
+   "name": "鍾屋村"
+  },
+  "泥圍 Nai Wai": {
+   "name": "泥囲"
+  },
+  "藍地 Lam Tei": {
+   "name": "藍地"
+  },
+  "青松 Ching Chung": {
+   "name": "青松"
+  },
+  "建生 Kin Sang": {
+   "name": "建生"
+  },
+  "田景 Tin King": {
+   "name": "田景"
+  },
+  "良景 Leung King": {
+   "name": "良景"
+  },
+  "新圍 San Wai": {
+   "name": "新囲"
+  },
+  "石排 Shek Pai": {
+   "name": "石排"
+  },
+  "鳴琴 Ming Kum": {
+   "name": "鳴琴"
+  },
+  "青雲 Tsing Wun": {
+   "name": "青雲"
+  },
+  "青山村 Tsing Shan Tsuen": {
+   "name": "青山村"
+  },
+  "龍門 Lung Mun": {
+   "name": "龍門"
+  },
+  "輕鐵車廠 Light Rail Depot": {
+   "name": "軽鉄車廠"
+  },
+  "蝴蝶 Butterfly": {
+   "name": "蝴蝶"
+  },
+  "美樂 Melody Garden": {
+   "name": "美楽"
+  },
+  "屯門碼頭 Tuen Mun Ferry Pier": {
+   "name": "屯門碼頭"
+  },
+  "天耀 Tin Yiu": {
+   "name": "天耀"
+  },
+  "樂湖 Locwood": {
+   "name": "楽湖"
+  },
+  "天瑞 Tin Shui": {
+   "name": "天瑞"
+  },
+  "頌富 Chung Fu": {
+   "name": "頌富"
+  },
+  "天富 Tin Fu": {
+   "name": "天富"
+  },
+  "天逸 Tin Yat": {
+   "name": "天逸"
+  },
+  "天恒 Tin Heng": {
+   "name": "天恒"
+  },
+  "濕地公園 Wetland Park": {
+   "name": "湿地公園"
+  },
+  "天秀 Tin Sau": {
+   "name": "天秀"
+  },
+  "天悅 Tin Yuet": {
+   "name": "天悦"
+  },
+  "天榮 Tin Wing": {
+   "name": "天栄"
+  },
+  "銀座 Ginza": {
+   "name": "銀座"
+  },
+  "天湖 Tin Wu": {
+   "name": "天湖"
+  },
+  "天慈 Tin Tsz": {
+   "name": "天慈"
+  },
+  "海洋公園 Ocean Park": {
+   "name": "海洋公園"
+  },
+  "黃竹坑 Wong Chuk Hang": {
+   "name": "黄竹坑"
+  },
+  "利東 Lei Tung": {
+   "name": "利東"
+  },
+  "海怡半島 South Horizons": {
+   "name": "海怡半島"
+  },
+  "洪嶺 Hung Leng": {
+   "name": "洪嶺"
+  },
+  "永興街 Wing Hing Street": {
+   "name": "永興街"
+  },
+  "三聖 Sam Shing": {
+   "name": "三聖"
+  },
+  "啟德郵輪碼頭 Kai Tak Cruise TerminalGarden": {
+   "name": "啓徳郵輪碼頭"
+  },
+  "承景街 Shing king Street": {
+   "name": "承景街"
+  },
+  "啟德空中花園 Kai Tak Sky Garden": {
+   "name": "啓徳空中花園"
+  },
+  "承豐道公園 Shing Fung Road Park": {
+   "name": "承豊道公園"
+  },
+  "啟德體育園 Kai Tak Sports Park": {
+   "name": "啓徳体育園"
+  },
+  "啟德車站廣場 Kai Tak Station Square": {
+   "name": "啓徳車站広場"
+  },
+  "山頂 The Peak": {
+   "name": "山頂"
+  },
+  "白加道 Barker Road": {
+   "name": "白加道"
+  },
+  "梅道 May Road": {
+   "name": "梅道"
+  },
+  "麥當勞道 MacDonnell Road": {
+   "name": "麦当労道"
+  },
+  "堅尼地道 Kennedy Road": {
+   "name": "堅尼地道"
+  },
+  "花園道 Garden Road": {
+   "name": "花園道"
+  },
+  "小蠔灣 Oyster Bay": {
+   "name": "小蠔湾"
+  },
+  "彩虹東 Choi Hung East": {
+   "name": "彩虹東"
+  },
+  "彩雲 Choi Wan": {
+   "name": "彩雲"
+  },
+  "順利 Shun Lee": {
+   "name": "順利"
+  },
+  "順安 Shun On": {
+   "name": "順安"
+  },
+  "秀茂坪 Sau Mau Ping": {
+   "name": "秀茂坪"
+  },
+  "寶達 Po Tat": {
+   "name": "宝達"
+  },
+  "馬游塘 Ma Yau Tong": {
+   "name": "馬游塘"
+  },
+  "藍田北 Lam Tin North": {
+   "name": "藍田北"
+  },
+  "油塘東 Yau Tong East": {
+   "name": "油塘東"
+  },
+  "東涌 Tung Chung": {
+   "name": "東涌"
+  },
+  "欣澳 Sunny Bay": {
+   "name": "欣澳"
+  },
+  "青衣 Tsing Yi": {
+   "name": "青衣"
+  },
+  "荔景 Lai King": {
+   "name": "荔景"
+  },
+  "奧運 Olympic": {
+   "name": "奥運"
+  },
+  "九龍 Kowloon": {
+   "name": "九龍"
+  },
+  "香港 Hong Kong": {
+   "name": "香港"
+  },
+  "博覽館 AsiaWorld-Expo": {
+   "name": "博覧館"
+  },
+  "機場 Airport": {
+   "name": "機場"
+  },
+  "高峰 Summit": {
+   "name": "高峰"
+  },
+  "海濱 Waterfront": {
+   "name": "海浜"
+  },
+  "牛潭尾 Ngau Tam Mei": {
+   "name": "牛潭尾"
+  },
+  "凹頭 Au Tau": {
+   "name": "凹頭"
+  },
+  "新田 San Tin": {
+   "name": "新田"
+  },
+  "河套 The Loop": {
+   "name": "河套"
+  },
+  "洲頭 Chau Tau": {
+   "name": "洲頭"
+  },
+  "香港大學 HKU": {
+   "name": "香港大学"
+  },
+  "瑪麗醫院 Queen Mary Hospital": {
+   "name": "瑪麗医院"
+  },
+  "數碼港 Cyberport": {
+   "name": "数碼港"
+  },
+  "華富 Wah Fu": {
+   "name": "華富"
+  },
+  "華貴 Wah Kwai": {
+   "name": "華貴"
+  },
+  "田灣 Tin Wan": {
+   "name": "田湾"
+  },
+  "香港仔 Aberdeen": {
+   "name": "香港仔"
+  },
+  "北角 North Point": {
+   "name": "北角"
+  },
+  "鰂魚涌 Quarry Bay": {
+   "name": "鰂魚涌"
+  },
+  "油塘 Yau Tong": {
+   "name": "油塘"
+  },
+  "調景嶺 Tiu Keng Leng": {
+   "name": "調景嶺"
+  },
+  "將軍澳 Tseung Kwan O": {
+   "name": "将軍澳"
+  },
+  "坑口 Hang Hau": {
+   "name": "坑口"
+  },
+  "寶琳 Po Lam": {
+   "name": "宝琳"
+  },
+  "康城 LOHAS Park": {
+   "name": "康城"
+  },
+  "屯門南 Tuen Mun South": {
+   "name": "屯門南"
+  },
+  "第16區 A16": {
+   "name": "第16区"
+  },
+  "東涌西 Tung Chung West": {
+   "name": "東涌西"
+  },
+  "東涌東 Tung Chung East": {
+   "name": "東涌東"
+  },
+  "柴灣 Chai Wan": {
+   "name": "柴湾"
+  },
+  "杏花邨 Heng Fa Chuen": {
+   "name": "杏花邨"
+  },
+  "筲箕灣 Shau Kei Wan": {
+   "name": "筲箕湾"
+  },
+  "西灣河 Sai Wan Ho": {
+   "name": "西湾河"
+  },
+  "太古 Tai Koo": {
+   "name": "太古"
+  },
+  "炮台山 Fortress Hill": {
+   "name": "炮台山"
+  },
+  "天后 Tin Hau": {
+   "name": "天后"
+  },
+  "銅鑼灣 Causeway Bay": {
+   "name": "銅鑼湾"
+  },
+  "灣仔 Wan Chai": {
+   "name": "湾仔"
+  },
+  "中環 Central": {
+   "name": "中環"
+  },
+  "上環 Sheung Wan": {
+   "name": "上環"
+  },
+  "西營盤 Sai Ying Pun": {
+   "name": "西営盤"
+  },
+  "堅尼地城 Kennedy Town": {
+   "name": "堅尼地城"
+  },
+  "荃灣": {
+   "name": "荃湾"
+  },
+  "大窩口 Tai Wo Hau": {
+   "name": "大窩口"
+  },
+  "葵興 Kwai Hing": {
+   "name": "葵興"
+  },
+  "葵芳 Kwai Fong": {
+   "name": "葵芳"
+  },
+  "荔枝角 Lai Chi Kok": {
+   "name": "荔枝角"
+  },
+  "長沙灣 Cheung Sha Wan": {
+   "name": "長沙湾"
+  },
+  "深水埗 Sham Shui Po": {
+   "name": "深水埗"
+  },
+  "太子 Prince Edward": {
+   "name": "太子"
+  },
+  "旺角 Mong Kok": {
+   "name": "旺角"
+  },
+  "油麻地 Yau Ma Tei": {
+   "name": "油麻地"
+  },
+  "佐敦 Jordan": {
+   "name": "佐敦"
+  },
+  "尖沙咀 Tsim Sha Tsui": {
+   "name": "尖沙咀"
+  },
+  "藍田 Lam Tin": {
+   "name": "藍田"
+  },
+  "觀塘 Kwun Tong": {
+   "name": "観塘"
+  },
+  "牛頭角 Ngau Tau Kok": {
+   "name": "牛頭角"
+  },
+  "九龍灣 Kowloon Bay": {
+   "name": "九龍湾"
+  },
+  "彩虹 Choi Hung": {
+   "name": "彩虹"
+  },
+  "黃大仙 Wong Tai Sin": {
+   "name": "黄大仙"
+  },
+  "樂富 Lok Fu": {
+   "name": "楽富"
+  },
+  "石硤尾 Shek Kip Mei": {
+   "name": "石硤尾"
+  },
+  "黃埔 Whampoa": {
+   "name": "黄埔"
+  },
+  "迪士尼 Disneyland Resort": {
+   "name": "迪士尼"
+  },
+  "市中心 Town Centre": {
+   "name": "市中心"
+  },
+  "兆麟 Siu Lun": {
+   "name": "兆麟"
+  },
+  "安定 On Ting": {
+   "name": "安定"
+  },
+  "建安 Kin On": {
+   "name": "建安"
+  },
+  "山景 (南) Shan King (South)": {
+   "name": "山景 (南)"
+  },
+  "山景 (北) Shan King (North)": {
+   "name": "山景 (北)"
+  },
+  "麒麟 Kei Lun": {
+   "name": "麒麟"
+  },
+  "兆禧 Siu Hei": {
+   "name": "兆禧"
+  },
+  "海皇路 Hoi Wong Road": {
+   "name": "海皇路"
+  },
+  "豐景園 Goodview Garden": {
+   "name": "豊景園"
+  },
+  "河田 Ho Tin": {
+   "name": "河田"
+  },
+  "蔡意橋 Choy Yee Bridge": {
+   "name": "蔡意橋"
+  },
+  "銀圍 Ngan Wai": {
+   "name": "銀囲"
+  },
+  "大興 (南) Tai Hing (South)": {
+   "name": "大興 (南)"
+  },
+  "大興 (北) Tai Hing (North)": {
+   "name": "大興 (北)"
+  },
+  "澤豐 Affluence": {
+   "name": "沢豊"
+  },
+  "屯門醫院 Tuen Mun Hospital": {
+   "name": "屯門医院"
+  },
+  "杯渡 Pui To": {
+   "name": "杯渡"
+  },
+  "何福堂 Hoh Fuk Tong": {
+   "name": "何福堂"
+  },
+  "新墟 San Hui": {
+   "name": "新墟"
+  },
+  "景峰 Prime View": {
+   "name": "景峰"
+  },
+  "鳳地 Fung Tei": {
+   "name": "鳳地"
+  },
+  "翠湖 Chestwood": {
+   "name": "翠湖"
+  },
+  "坑尾村 Hang Mei Tsuen": {
+   "name": "坑尾村"
+  },
+  "友愛 Yau Oi": {
+   "name": "友愛"
+  },
+  "海天客運碼頭 SkyPier": {
+   "name": "海天客運碼頭"
+  },
+  "二號客運大樓 Terminal 2": {
+   "name": "二号客運大楼"
+  },
+  "北角總站 North Point Terminus": {
+   "name": "北角総站"
+  },
+  "春秧街 Chun Yeung Street": {
+   "name": "春秧街"
+  },
+  "北角道 North Point Road": {
+   "name": "北角道"
+  },
+  "木星街 Jupiter Street": {
+   "name": "木星街"
+  },
+  "興發街 Hing Fat Street": {
+   "name": "興発街"
+  },
+  "琉璃街 Lau Li Street": {
+   "name": "琉璃街"
+  },
+  "留仙街 Lau Sin Street": {
+   "name": "留仙街"
+  },
+  "維多利亞公園 Victoria Park": {
+   "name": "維多利亜公園"
+  },
+  "信德街 Shelter Street": {
+   "name": "信徳街"
+  },
+  "邊寧頓街 Pennington Street": {
+   "name": "辺寧頓街"
+  },
+  "百德新街 Paterson Street": {
+   "name": "百徳新街"
+  },
+  "波斯富街 Percival Street": {
+   "name": "波斯富街"
+  },
+  "堅拿道西 Canal Road West": {
+   "name": "堅拿道西"
+  },
+  "杜老誌道 Tonnochy Road": {
+   "name": "杜老誌道"
+  },
+  "菲林明道 Fleming Road": {
+   "name": "菲林明道"
+  },
+  "巴路士街 Burrows Street": {
+   "name": "巴路士街"
+  },
+  "柯布連道 O'Brien Road": {
+   "name": "柯布連道"
+  },
+  "盧押道 Luard Road": {
+   "name": "盧押道"
+  },
+  "分域街 Fenwick Street": {
+   "name": "分域街"
+  },
+  "汕頭街 Swatow Street": {
+   "name": "汕頭街"
+  },
+  "機利臣街 Gresson Street": {
+   "name": "機利臣街"
+  },
+  "軍器廠街 Arsenal Street": {
+   "name": "軍器廠街"
+  },
+  "金鐘港鐵站 Admiralty MTR Station": {
+   "name": "金鐘"
+  },
+  "美利道 Murray Road": {
+   "name": "美利道"
+  },
+  "紅棉道 Cotton Tree Drive": {
+   "name": "紅棉道"
+  },
+  "銀行街 Bank Street": {
+   "name": "銀行街"
+  },
+  "雪廠街 Ice House Street": {
+   "name": "雪廠街"
+  },
+  "畢打街 Pedder Street": {
+   "name": "畢打街"
+  },
+  "租庇利街 Jubilee Street": {
+   "name": "租庇利街"
+  },
+  "砵典乍街 Pottinger Street": {
+   "name": "砵典乍街"
+  },
+  "機利文街 Gilman Street": {
+   "name": "機利文街"
+  },
+  "禧利街 Hillier Street": {
+   "name": "禧利街"
+  },
+  "文華里 Man Wa Lane": {
+   "name": "文華里"
+  },
+  "上環街市 Western Market": {
+   "name": "上環街市"
+  },
+  "港澳碼頭 Macau Ferry Terminal": {
+   "name": "港澳碼頭"
+  },
+  "皇后街 Queen Street": {
+   "name": "皇后街"
+  },
+  "干諾道西 Connaught Road West": {
+   "name": "干諾道西"
+  },
+  "修打蘭街 Sutherland Street": {
+   "name": "修打蘭街"
+  },
+  "東邊街 Eastern Street": {
+   "name": "東辺街"
+  },
+  "西邊街 Western Street": {
+   "name": "西辺街"
+  },
+  "水街 Water Street": {
+   "name": "水街"
+  },
+  "屈地街 Whitty Street": {
+   "name": "屈地街"
+  },
+  "石塘咀總站‎ Shek Tong Tsui Terminus": {
+   "name": "石塘咀総站"
+  },
+  "上環（西港城）總站 Western Market Terminus": {
+   "name": "上環（西港城）総站"
+  },
+  "書局街 Shu Kuk Street": {
+   "name": "書局街"
+  },
+  "電照街 Tin Chiu Street": {
+   "name": "電照街"
+  },
+  "健康西街 Healthy Street West": {
+   "name": "健康西街"
+  },
+  "健康東街 Healthy Street East": {
+   "name": "健康東街"
+  },
+  "渣華道 Java Road": {
+   "name": "渣華道"
+  },
+  "芬尼街 Finnie Street": {
+   "name": "芬尼街"
+  },
+  "柏架山道 Mount Parker Road": {
+   "name": "柏架山道"
+  },
+  "船塢里 Shipyard Lane": {
+   "name": "船塢里"
+  },
+  "康山 Kornhill": {
+   "name": "康山"
+  },
+  "太古城道 Tai Koo Shing Road": {
+   "name": "太古城道"
+  },
+  "太康街 Tai Hong Street": {
+   "name": "太康街"
+  },
+  "聖十字徑 Holy Cross Path": {
+   "name": "聖十字径"
+  },
+  "太安街 Tai On Street": {
+   "name": "太安街"
+  },
+  "海富街 Hoi Foo Street": {
+   "name": "海富街"
+  },
+  "新成街 Sun Sing Street": {
+   "name": "新成街"
+  },
+  "南康街 Nam Hong Street": {
+   "name": "南康街"
+  },
+  "柴灣道 Chai Wan Road": {
+   "name": "柴湾道"
+  },
+  "筲箕灣總站 Shau Kei Wan Terminus": {
+   "name": "筲箕湾総站"
+  },
+  "山道 Hill Road": {
+   "name": "山道"
+  },
+  "皇后大道西‎ Queen's Road West": {
+   "name": "皇后大道西"
+  },
+  "堅彌地城海旁 Kennedy Town Praya": {
+   "name": "堅弥地城海旁"
+  },
+  "山市街 Sands Street": {
+   "name": "山市街"
+  },
+  "士美菲路 Smithfield": {
+   "name": "士美菲路"
+  },
+  "爹核士街 Davis Street": {
+   "name": "爹核士街"
+  },
+  "堅尼地城總站 Kennedy Town Terminus": {
+   "name": "堅尼地城総站"
+  },
+  "北街 North Street": {
+   "name": "北街"
+  },
+  "荷蘭街 Holland Street": {
+   "name": "荷蘭街"
+  },
+  "跑馬地總站 Happy Valley Terminus": {
+   "name": "跑馬地総站"
+  },
+  "香港墳場 Hong Kong Cemetery": {
+   "name": "香港墳場"
+  },
+  "皇后大道東 Queen's Road East": {
+   "name": "皇后大道東"
+  },
+  "摩理臣山道 Morrison Hill Road": {
+   "name": "摩理臣山道"
+  },
+  "天樂里 Tin Lok Lane": {
+   "name": "天楽里"
+  },
+  "富明街 Foo Ming Street": {
+   "name": "富明街"
+  },
+  "禮頓道 Leighton Road": {
+   "name": "礼頓道"
+  },
+  "黃泥涌道 Wong Nai Chung Road": {
+   "name": "黄泥涌道"
+  },
+  "樂活道 Broadwood Road": {
+   "name": "楽活道"
+  },
+  "銅鑼灣總站 Causeway Bay Terminus": {
+   "name": "銅鑼湾総站"
+  }
+ },
+ "drop": [
+  "A线 A線 ALine",
+  "B线 B線 BLine",
+  "地鐵東九龍綫 (1970年方案) MTR East Kowloon Line (1970)",
+  "攀山電梯 Incline Lift",
+  "港鐵市區綫 MTR Urban Lines"
+ ],
+ "ops": {
+  "香港鐵路有限公司 MTR Corporation Limited": "香港鉄路（MTR）",
+  "香港鐵路有限公司 MTR Corporation": "香港鉄路（MTR）",
+  "香港電車有限公司 Hongkong Tramways, Limited": "香港電車",
+  "山頂纜車有限公司 Peak Tramways Co Ltd": "山頂纜車",
+  "中国铁路广州局集团有限公司": "中国鉄路広州局",
+  "中国铁路": "中国鉄路",
+  "中国铁路南昌局集团有限公司": "中国鉄路南昌局",
+  "中国铁路南昌局": "中国鉄路南昌局",
+  "港鐵軌道營運（澳門） MTR Operations (Macau)": "香港鉄路（MTR）マカオ",
+  "广东城际铁路运营有限公司": "広東城際鉄路",
+  "山頂纜車有限公司 Peak Tramways Company Limited": "山頂纜車",
+  "香港電車有限公司 Hongkong Tramways Limited": "香港電車"
+ },
+ "split": [
+  {
+   "match": "名前の登録がない廃線（香港）",
+   "status": "abolished",
+   "box": [
+    114.137,
+    22.48,
+    114.24,
+    22.56
+   ],
+   "name": "沙頭角支線"
+  },
+  {
+   "match": "名前の登録がない廃線（香港）",
+   "status": "abolished",
+   "box": [
+    114.165,
+    22.33,
+    114.181,
+    22.366
+   ],
+   "name": "九広鉄路 旧線"
+  },
+  {
+   "match": "名前の登録がない廃線（香港）",
+   "status": "abolished",
+   "box": [
+    114.16,
+    22.42,
+    114.21,
+    22.451
+   ],
+   "name": "九広鉄路 旧線"
+  },
+  {
+   "match": "名前の登録がない計画・建設中の線（香港）",
+   "box": [
+    114.15,
+    22.27,
+    114.21,
+    22.3
+   ],
+   "name": "北港島線"
+  },
+  {
+   "match": "名前の登録がない計画・建設中の線（香港）",
+   "box": [
+    113.95,
+    22.36,
+    114.03,
+    22.48
+   ],
+   "name": "軽鉄（ライトレール）"
+  }
+ ]
+}
