@@ -1,0 +1,6443 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"シベリア鉄道（ウラジオストク〜ハバロフスク）": {
+"name": "シベリア鉄道（ウラジオストク〜ハバロフスク）",
+"color": "#c0392b",
+"text": "モスクワから9,288km、世界でいちばん長い鉄道「シベリア鉄道」の東の端の区間です。1891年に、ロシアの皇太子（のちのニコライ2世）がウラジオストクの起工式に出ました。日本を旅していて、大津で警官に切りつけられた「大津事件」のすぐあとのことです。ハバロフスクまでは1897年に開業しました。モスクワ〜ウラジオストクの急行「ロシア号」は約7日かかります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シベリア鉄道（ハバロフスク〜チタ・アムール鉄道）": {
+"name": "シベリア鉄道（ハバロフスク〜チタ・アムール鉄道）",
+"color": "#c0392b",
+"text": "アムール川の北を通る区間です。はじめの急行は、中国の東北（満洲）を通る東清鉄道を近道にしていました。日露戦争のあと、ロシアの土地だけを通る線が必要になり、1916年に、長さ約2.6kmのアムール川の鉄橋の完成で全線がつながりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シベリア鉄道（チタ〜イルクーツク・バイカル湖の南）": {
+"name": "シベリア鉄道（チタ〜イルクーツク・バイカル湖の南）",
+"color": "#c0392b",
+"text": "チタから、仏教の寺のあるブリヤート共和国のウラン・ウデを通り、世界でいちばん深いバイカル湖の岸を約200km走って、イルクーツクへ向かう区間です。湖の南の岸の難しい工事が終わる1904〜05年までは、砕氷船「バイカル号」が列車を載せて湖を渡り、冬には氷の上に線路を敷いたこともありました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シベリア鉄道（イルクーツク〜クラスノヤルスク）": {
+"name": "シベリア鉄道（イルクーツク〜クラスノヤルスク）",
+"color": "#c0392b",
+"text": "イルクーツクから、森の中をタイシェトを通ってクラスノヤルスクへ向かう区間です。1898〜99年に開業しました。クラスノヤルスクでは、大きなエニセイ川を渡ります。最初の鉄橋は、1900年のパリ万国博覧会で金賞を取りました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シベリア鉄道（クラスノヤルスク〜ノヴォシビルスク）": {
+"name": "シベリア鉄道（クラスノヤルスク〜ノヴォシビルスク）",
+"color": "#c0392b",
+"text": "クラスノヤルスクから、マリインスク、タイガを通ってノヴォシビルスクへ向かう区間です。1890年代の終わりに開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シベリア鉄道（ノヴォシビルスク〜オムスク〜チュメニ）": {
+"name": "シベリア鉄道（ノヴォシビルスク〜オムスク〜チュメニ）",
+"color": "#c0392b",
+"text": "ノヴォシビルスクから、湿原と平野をほとんどまっすぐに走り、オムスクを通ってチュメニへ向かう区間です。いまはシベリアでいちばん大きな街のノヴォシビルスクは、1893年に、オビ川の鉄橋を造る人たちの村として生まれました。オムスクのあたりは、貨物列車の多さで世界でも指折りです。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シベリア鉄道（チュメニ〜エカテリンブルク〜ペルミ）": {
+"name": "シベリア鉄道（チュメニ〜エカテリンブルク〜ペルミ）",
+"color": "#c0392b",
+"text": "チュメニからウラル山脈をこえて、エカテリンブルク、ペルミへ向かう区間です。ペルヴォウラリスクの近くには、ヨーロッパとアジアの境目の記念の柱が線路ぞいに立っています。エカテリンブルク〜チュメニは1885年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シベリア鉄道（ペルミ〜キーロフ〜ニジニー・ノヴゴロド）": {
+"name": "シベリア鉄道（ペルミ〜キーロフ〜ニジニー・ノヴゴロド）",
+"color": "#c0392b",
+"text": "ペルミから、キーロフを通ってニジニー・ノヴゴロドへ向かう区間です。いまの急行「ロシア号」が通る道です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シベリア鉄道（ニジニー・ノヴゴロド〜ヴラジーミル〜モスクワ）": {
+"name": "シベリア鉄道（ニジニー・ノヴゴロド〜ヴラジーミル〜モスクワ）",
+"color": "#c0392b",
+"text": "ニジニー・ノヴゴロドから、白い石の教会の古い都ヴラジーミルを通ってモスクワへ向かう線です。1862年に全線が開業しました。高速列車「ラーストチカ」「ストリーシュ」が走ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バイカル湖岸鉄道（スリュジャンカ〜バイカル港）": {
+"name": "バイカル湖岸鉄道（スリュジャンカ〜バイカル港）",
+"color": "#8e297a",
+"text": "バイカル湖の南西の岸を走る約84kmの線です。1905年に開業したシベリア鉄道の昔の本線で、断崖に40ほどのトンネルと、石のアーチの橋がならび、「シベリア鉄道の黄金のバックル」と呼ばれました。1950年代に、アンガラ川のダムで途中の区間が水に沈み、行き止まりになりました。いまは観光列車が走ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バム鉄道（タイシェト〜ブラーツク〜セヴェロバイカリスク〜タクシモ）": {
+"name": "バム鉄道（タイシェト〜ブラーツク〜セヴェロバイカリスク〜タクシモ）",
+"color": "#1a6a9a",
+"text": "シベリア鉄道の北を、もう1本の道で太平洋へ向かう「バイカル・アムール鉄道（バム）」の西の区間です。タイシェト〜レナは、第二次世界大戦のあと、強制収容所の人たちや、日本人の抑留者も働いて造られ、多くの人が亡くなりました。レナから先は1974年から、全国から集まった若者の「世紀の工事」として造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バム鉄道（タクシモ〜ティンダ〜ノーヴイ・ウルガル）": {
+"name": "バム鉄道（タクシモ〜ティンダ〜ノーヴイ・ウルガル）",
+"color": "#1a6a9a",
+"text": "永久凍土と高い山の中を進む、バム鉄道の真ん中の区間です。1984年にレールがつながり、1989年に全部が使えるようになりました。長さ15.3kmの北ムヤ・トンネルは、水のふき出す難しい工事のため、2003年まで完成しませんでした。それまでは、「悪魔の橋」のある急な回り道を通りました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"future": "線路を2本にする工事が進められていて、2本目の北ムヤ・トンネルも計画されています。"
+},
+"バム鉄道（ノーヴイ・ウルガル〜コムソモリスク・ナ・アムーレ）": {
+"name": "バム鉄道（ノーヴイ・ウルガル〜コムソモリスク・ナ・アムーレ）",
+"color": "#1a6a9a",
+"text": "ノーヴイ・ウルガルから、アムール川の街コムソモリスク・ナ・アムーレへ向かう区間です。コムソモリスクは、1932年に若者たちが森の中に造り始めた街で、戦闘機の工場があります。1979年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バム鉄道（コムソモリスク・ナ・アムーレ〜ソヴェツカヤ・ガヴァニ）": {
+"name": "バム鉄道（コムソモリスク・ナ・アムーレ〜ソヴェツカヤ・ガヴァニ）",
+"color": "#1a6a9a",
+"text": "アムール川を渡り、シホテ・アリニ山脈をこえて日本海（間宮海峡）の港ワニノ、ソヴェツカヤ・ガヴァニへ向かう区間です。1945年7月に、日本との戦争にそなえて大急ぎで開業しました。ワニノからサハリンのホルムスクへは、貨車を載せる船が渡ります。2012年に、急な山の区間を新しいクズネツォフスキー・トンネルに変えました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ハバロフスク〜コムソモリスク・ナ・アムーレ線": {
+"name": "ハバロフスク〜コムソモリスク・ナ・アムーレ線",
+"color": "#62269b",
+"text": "ハバロフスクの近くのヴォロチャエフカから北へ、コムソモリスク・ナ・アムーレへ向かう線です。1940年に、バム鉄道の一部として開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"イズヴェストコヴァヤ〜ノーヴイ・ウルガル〜チェグドムィン線": {
+"name": "イズヴェストコヴァヤ〜ノーヴイ・ウルガル〜チェグドムィン線",
+"color": "#287a59",
+"text": "シベリア鉄道とバム鉄道を結ぶ線です。戦争の前に造りかけ、1942年にレールを外してスターリングラードの戦いのための線路に使ったあと、1951年に、日本人の抑留者なども働いて造り直されました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バモフスカヤ〜ティンダ線（小バム）": {
+"name": "バモフスカヤ〜ティンダ線（小バム）",
+"color": "#7d2f73",
+"text": "シベリア鉄道のバモフスカヤから、バム鉄道の中心の街ティンダへ向かう線です。戦前に1度開業しましたが、1942年にレールを外され、1975年に造り直されました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アムール・ヤクーツク鉄道（ティンダ〜ネリュングリ〜トンモト〜ニジニー・ベスチャフ）": {
+"name": "アムール・ヤクーツク鉄道（ティンダ〜ネリュングリ〜トンモト〜ニジニー・ベスチャフ）",
+"color": "#292097",
+"text": "ティンダから北へ、石炭のネリュングリ、金のアルダンを通って、世界でいちばん寒い大都市ヤクーツクの川の向かいのニジニー・ベスチャフへ向かう線です。2011年11月に最後のレールがつながり、2019年から旅客列車が終点まで走っています。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"future": "レナ川の橋は道路だけの橋として工事中で、列車でヤクーツクの街へ渡る計画は決まっていません。"
+},
+"ウラク〜エリガ線（炭鉱鉄道）": {
+"name": "ウラク〜エリガ線（炭鉱鉄道）",
+"color": "#82662b",
+"text": "バム鉄道のウラクから、ロシアでも指折りの大きな炭田のエリガへ向かう約320kmの私鉄です。2010年代の初めに、鉱山の会社が造りました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"太平洋鉄道（エリガ炭鉱〜オホーツク海のエリガ港）": {
+"name": "太平洋鉄道（エリガ炭鉱〜オホーツク海のエリガ港）",
+"color": "#659c1b",
+"text": "エリガの炭鉱から、オホーツク海の岸のマノルスキー岬の近くの新しい港へ、石炭を運ぶ約531kmの私鉄です。2024年10月にレールがつながりました。シベリア鉄道、バム鉄道に次ぐ、太平洋への3本目の道とも言われます。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ウラジオストク〜ナホトカ〜ヴォストーチヌイ港線": {
+"name": "ウラジオストク〜ナホトカ〜ヴォストーチヌイ港線",
+"color": "#28a41d",
+"text": "ウラジオストクの北のウゴーリナヤから、炭鉱のパルチザンスクを通って、ナホトカへ向かう線です。ウラジオストクが外国人に閉ざされていた1992年までは、日本からの旅行者は横浜から船でナホトカのチホオケアンスカヤ駅へ来て、シベリア鉄道に乗りました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ナホトカ〜ヴォストーチヌイ港線": {
+"name": "ナホトカ〜ヴォストーチヌイ港線",
+"color": "#9c1b3b",
+"text": "石炭やコンテナを積み出す、ロシアの太平洋側でいちばん大きな港の1つ、ヴォストーチヌイ港への線です。1970年代に、日本の協力で造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ウラジオストク空港線": {
+"name": "ウラジオストク空港線",
+"color": "#86291c",
+"text": "ウラジオストクの空港へ行く線です。2012年のAPEC会議に合わせて開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スモリャニノヴォ〜ドゥナイ線": {
+"name": "スモリャニノヴォ〜ドゥナイ線",
+"color": "#1d5da4",
+"text": "軍港のある、ウスリー湾の東の岸へ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ウスリースク〜グロデコヴォ線（中国方面）": {
+"name": "ウスリースク〜グロデコヴォ線（中国方面）",
+"color": "#226476",
+"text": "ウスリースクから、中国の綏芬河との国境のグロデコヴォへ向かう線です。東清鉄道につながる線として1897〜1901年に開業し、ウラジオストク〜ハルビン〜モスクワの近道の一部でした。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バラノフスキー〜ハサン線（北朝鮮方面）": {
+"name": "バラノフスキー〜ハサン線（北朝鮮方面）",
+"color": "#1a7e1e",
+"text": "バラノフスキーから南へ、中国の国境にそって、北朝鮮との国境のハサンへ向かう線です。豆満江の「友情の橋」を渡って、北朝鮮の羅津まで、広い幅の線路がのびています。1950年代の初めに全線が開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"マハリノ〜琿春線（中国方面）": {
+"name": "マハリノ〜琿春線（中国方面）",
+"color": "#93741a",
+"text": "マハリノから、中国の琿春へつながる線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シビルツェヴォ〜ノヴォチュグエフカ線": {
+"name": "シビルツェヴォ〜ノヴォチュグエフカ線",
+"color": "#1e861c",
+"text": "シベリア鉄道のシビルツェヴォから、ヘリコプター工場の町アルセーニエフを通って、山の中のノヴォチュグエフカへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シビルツェヴォ〜トゥーリー・ローグ線": {
+"name": "シビルツェヴォ〜トゥーリー・ローグ線",
+"color": "#993932",
+"text": "ハンカ湖の西の岸の農村へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ビロビジャン〜レニンスコエ〜同江線（中国方面・アムール川の鉄橋）": {
+"name": "ビロビジャン〜レニンスコエ〜同江線（中国方面・アムール川の鉄橋）",
+"color": "#a8233c",
+"text": "ユダヤ自治州の中心ビロビジャンから、アムール川の岸のニジネレニンスコエへ向かう線です。2022年11月に、中国の同江とつなぐ、ロシアと中国の間で最初のアムール川の鉄道橋が開通しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ベロゴルスク〜ブラゴヴェシチェンスク線": {
+"name": "ベロゴルスク〜ブラゴヴェシチェンスク線",
+"color": "#8d9c1b",
+"text": "ベロゴルスクから、アムール川をはさんで中国の黒河と向かい合う街ブラゴヴェシチェンスクへ向かう支線です。1913年ごろに開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カルィムスカヤ〜ザバイカリスク線（中国の満洲里方面）": {
+"name": "カルィムスカヤ〜ザバイカリスク線（中国の満洲里方面）",
+"color": "#393893",
+"text": "カルィムスカヤから、草原を通って、中国の満洲里との国境のザバイカリスクへ向かう線です。1901年に、東清鉄道へつながる道として開業しました。モスクワ〜北京の列車が通りました。国境では、線路の幅がちがうため、車両を持ち上げて台車を取りかえます。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ボルジャ〜ソロヴィヨフスク線（モンゴル方面）": {
+"name": "ボルジャ〜ソロヴィヨフスク線（モンゴル方面）",
+"color": "#8f1e7f",
+"text": "ボルジャから、モンゴルの東の町チョイバルサンへ向かう線です。1939年のノモンハン事件（ハルハ川の戦い）のとき、ソ連軍の荷物を運ぶために急いで造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ボルジャ〜クラスノカメンスク〜プリアルグンスク線": {
+"name": "ボルジャ〜クラスノカメンスク〜プリアルグンスク線",
+"color": "#7b8f1e",
+"text": "ウランの鉱山のクラスノカメンスクへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ナルィン1〜ガジムルスキー・ザヴォード線": {
+"name": "ナルィン1〜ガジムルスキー・ザヴォード線",
+"color": "#209758",
+"text": "銅や鉄の鉱山を開くために、2012年ごろに造られた新しい線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"プリイスコーヴァヤ〜ネルチンスク線": {
+"name": "プリイスコーヴァヤ〜ネルチンスク線",
+"color": "#972096",
+"text": "1689年に、ロシアと清の間で国境の条約が結ばれたネルチンスクへ向かう短い支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"クエンガ〜スレーチェンスク線": {
+"name": "クエンガ〜スレーチェンスク線",
+"color": "#8bad1e",
+"text": "アムール川の支流シルカ川の船着き場スレーチェンスクへ向かう線です。アムール鉄道ができるまでは、ここで船に乗りかえてハバロフスクへ下りました。1900年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ウラン・ウデ〜ナウシキ線（モンゴル方面）": {
+"name": "ウラン・ウデ〜ナウシキ線（モンゴル方面）",
+"color": "#82204b",
+"text": "ウラン・ウデの近くから、グシノエ湖を通って、モンゴルとの国境のナウシキへ向かう線です。1949年にウランバートルまで、1956年に北京までつながりました。モスクワ〜ウランバートル〜北京の国際列車が通る道です。日本人の抑留者も、この線やモンゴルの線の工事で働きました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ノーヴァヤ・チャラ〜チナ線（銅と鉄の鉱山）": {
+"name": "ノーヴァヤ・チャラ〜チナ線（銅と鉄の鉱山）",
+"color": "#207697",
+"text": "バム鉄道のノーヴァヤ・チャラから、世界でも大きなウドカン銅山の近くと、チナの鉱山へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"フレブトーヴァヤ〜ウスチ・イリムスク線": {
+"name": "フレブトーヴァヤ〜ウスチ・イリムスク線",
+"color": "#853232",
+"text": "大きな水力発電所とパルプ工場の街ウスチ・イリムスクへ向かう約215kmの線です。1970年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バム鉄道：ブラーツクのまわり": {
+"name": "バム鉄道：ブラーツクのまわり",
+"color": "#1a6a9a",
+"text": "世界でも大きなブラーツク・ダムの近くを通る区間です。ダムの湖に昔の線が沈むため、1961年に新しい道に移りました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"レショーティ〜カラブーラ線": {
+"name": "レショーティ〜カラブーラ線",
+"color": "#892d2d",
+"text": "森の木材と、アンガラ川のアルミ工場のために、カラブーラへ向かう約257kmの線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カラブーラ〜アンガラ川の下流の新線（ボグチャニ）": {
+"name": "カラブーラ〜アンガラ川の下流の新線（ボグチャニ）",
+"color": "#86291c",
+"text": "アンガラ川を渡り、ボグチャニの工場へ向かう新しい線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アバカン〜タイシェト線": {
+"name": "アバカン〜タイシェト線",
+"color": "#2f4b7d",
+"text": "サヤン山脈の深い谷をぬける、約650kmの線です。1965年に開業し、1960年代の「若者の工事」として歌にもなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アバカン〜ノヴォクズネツク線": {
+"name": "アバカン〜ノヴォクズネツク線",
+"color": "#853260",
+"text": "アバカンから、山の中を、製鉄の街ノヴォクズネツクへ向かう線です。1959年ごろに全線が開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アチンスク〜アバカン線": {
+"name": "アチンスク〜アバカン線",
+"color": "#1ead50",
+"text": "アチンスクから南へ、湖の多い草原を通って、ハカシア共和国の中心アバカンへ向かう線です。1925年ごろに開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ウジュル〜シャルィポヴォ〜クラスナヤ・ソプカ線": {
+"name": "ウジュル〜シャルィポヴォ〜クラスナヤ・ソプカ線",
+"color": "#22766e",
+"text": "カンスク・アチンスク炭田の、大きな露天掘りの炭鉱と発電所へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アチンスク〜レソシビルスク線": {
+"name": "アチンスク〜レソシビルスク線",
+"color": "#a32883",
+"text": "アチンスクから北へ、エニセイ川の木材の町レソシビルスクへ向かう約275kmの線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"クラギノ〜クズル線（トゥヴァ共和国・計画）": {
+"name": "クラギノ〜クズル線（トゥヴァ共和国・計画）",
+"color": "#188a6a",
+"text": "鉄道のないトゥヴァ共和国の中心クズルへ向かう約410kmの線です。2011年に始まりの式がありましたが、何度も延期されています。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ノリリスク鉄道": {
+"name": "ノリリスク鉄道",
+"color": "#358c4e",
+"text": "北極圏のニッケルの街ノリリスクと、エニセイ川の港ドゥジンカを結ぶ、ほかの線とつながっていない鉄道です。1937年に、強制収容所の人たちが造りました。旅客列車は1998年ごろになくなり、鉱石や石油を運びます。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ノヴォシビルスク〜バルナウル〜セミパラチンスク線（トルクシブ鉄道）": {
+"name": "ノヴォシビルスク〜バルナウル〜セミパラチンスク線（トルクシブ鉄道）",
+"color": "#82302b",
+"text": "ノヴォシビルスクから、アルタイ地方の中心バルナウルを通って、カザフスタンのセメイ（セミパラチンスク）へ向かう線です。バルナウルまでは1915年に開業しました。その先は、中央アジアの綿とシベリアの麦や木材を運び合う「トルクシブ鉄道」として、1930年につながりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"オムスク〜カラスク〜バルナウル線（中部シベリア鉄道）": {
+"name": "オムスク〜カラスク〜バルナウル線（中部シベリア鉄道）",
+"color": "#32994a",
+"text": "シベリア鉄道の南を通って、カザフスタンの方からバルナウルへ向かう線です。石炭列車のために、1960年代に全部がつながりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アルタイスカヤ〜アルティシタ〜ノヴォクズネツク線": {
+"name": "アルタイスカヤ〜アルティシタ〜ノヴォクズネツク線",
+"color": "#7e1a7d",
+"text": "アルタイ地方から、山をこえて、石炭のクズバス地方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バルナウル〜ビイスク線": {
+"name": "バルナウル〜ビイスク線",
+"color": "#9c9a1b",
+"text": "アルタイ山脈の入口の町ビイスクへ向かう線です。1915年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"future": "リゾートのゴルノ・アルタイスクの方へ延ばす構想があります。"
+},
+"タタールスカヤ〜カラスク〜クルンダー線": {
+"name": "タタールスカヤ〜カラスク〜クルンダー線",
+"color": "#7d2f7c",
+"text": "タタールスカヤから南へ、塩の湖の多い草原を通ってクルンダーへ向かう線です。1917年ごろに開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カラスク〜スラヴゴロド〜クルンダー線": {
+"name": "カラスク〜スラヴゴロド〜クルンダー線",
+"color": "#328582",
+"text": "草原の町スラヴゴロドを通る線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バルナウル〜クルンダー線": {
+"name": "バルナウル〜クルンダー線",
+"color": "#3f861c",
+"text": "バルナウルから西へ、草原のクルンダーへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ノヴォシビルスク〜インスカヤ〜ベロヴォ〜ノヴォクズネツク線": {
+"name": "ノヴォシビルスク〜インスカヤ〜ベロヴォ〜ノヴォクズネツク線",
+"color": "#8f1e4f",
+"text": "ノヴォシビルスクから、ロシアでいちばん大きな石炭の産地クズバスへ向かう線です。1930年代に造られ、石炭列車がとても多く走ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ユルガ〜レニンスク・クズネツキー〜ベロヴォ〜ノヴォクズネツク線": {
+"name": "ユルガ〜レニンスク・クズネツキー〜ベロヴォ〜ノヴォクズネツク線",
+"color": "#229720",
+"text": "シベリア鉄道のユルガから、炭鉱の町が続くクズバスを南へ、製鉄の街ノヴォクズネツクへ向かう線です。1910年代から造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"トプキ〜ケメロヴォ〜アンジェルスカヤ線": {
+"name": "トプキ〜ケメロヴォ〜アンジェルスカヤ線",
+"color": "#353299",
+"text": "クズバスの中心ケメロヴォを通って、シベリア鉄道のアンジェルスカヤへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ノヴォクズネツク〜タシュタゴル線": {
+"name": "ノヴォクズネツク〜タシュタゴル線",
+"color": "#8a7418",
+"text": "スキー場で人気のシェレゲシュに近い、鉄鉱石の町タシュタゴルへ向かう山の線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"タイガ〜トムスク〜ベールィ・ヤール線": {
+"name": "タイガ〜トムスク〜ベールィ・ヤール線",
+"color": "#282082",
+"text": "シベリア鉄道から外れた大学の街トムスクへの線です。1896年に支線として開業しました。その先は、森の木材の町ベールィ・ヤールへ続きます。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ノヴォシビルスクの南の科学の町と近郊の線": {
+"name": "ノヴォシビルスクの南の科学の町と近郊の線",
+"color": "#8a5118",
+"text": "ノヴォシビルスクの操車場と空港の方をつなぐ線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"オムスク〜イルティシ方面線": {
+"name": "オムスク〜イルティシ方面線",
+"color": "#915a30",
+"text": "オムスクから、カザフスタンとの国境のイルティシスコエへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"オムスク〜ペトロパヴロフスク〜クルガン線（カザフスタン経由の本線）": {
+"name": "オムスク〜ペトロパヴロフスク〜クルガン線（カザフスタン経由の本線）",
+"color": "#9b2660",
+"text": "オムスクから、カザフスタンのペトロパブルを通ってクルガンへ向かう、1896年に開業した、いちばん古いシベリア鉄道の区間です。いまは一部がカザフスタンの中を通ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"チェリャビンスク〜クルガン線（シベリア鉄道の昔の始まり）": {
+"name": "チェリャビンスク〜クルガン線（シベリア鉄道の昔の始まり）",
+"color": "#6c3285",
+"text": "チェリャビンスクは、1892年からシベリア鉄道を東へ造るときの始まりの駅でした。クルガンまでは1893〜94年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"チュメニ〜トボリスク〜スルグト線": {
+"name": "チュメニ〜トボリスク〜スルグト線",
+"color": "#29658e",
+"text": "チュメニから、昔のシベリアの都トボリスクを通って、石油の街スルグトへ向かう線です。湿原の上に、1960〜70年代に、石油の開発のために造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スルグト〜ノヤブリスク〜ノーヴイ・ウレンゴイ〜ヤンブルグ線": {
+"name": "スルグト〜ノヤブリスク〜ノーヴイ・ウレンゴイ〜ヤンブルグ線",
+"color": "#6a219f",
+"text": "スルグトから北へ、北極に近い、世界でも最大級のガス田の街ノーヴイ・ウレンゴイへ向かう線です。1980年代に造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ウルト・ヤグン〜ニジネヴァルトフスク線": {
+"name": "ウルト・ヤグン〜ニジネヴァルトフスク線",
+"color": "#23a88b",
+"text": "ロシアでいちばん大きなサモトロール油田の街、ニジネヴァルトフスクへ向かう線です。1976年ごろに開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"コロトチャエヴォ〜ノーヴイ・ウレンゴイ〜ナディム・サレハルド方面（スターリンの「死の道」）": {
+"name": "コロトチャエヴォ〜ノーヴイ・ウレンゴイ〜ナディム・サレハルド方面（スターリンの「死の道」）",
+"color": "#278677",
+"text": "1947〜53年に、スターリンの命令で、北極圏のサレハルドからイガルカまで約1,300kmの鉄道が造られ、数万人の囚人が働かされました。スターリンが亡くなると工事は止まり、線路は凍土に沈んでいき、「死の道」と呼ばれます。この区間は、その一部を造り直して使っています。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"future": "ナディム〜サレハルド〜ラビトナンギを、オビ川の橋とともに造り直す「北緯度鉄道」の計画がありますが、延期が続いています。"
+},
+"エカテリンブルク〜セーロフ〜イヴデリ〜オビ川線": {
+"name": "エカテリンブルク〜セーロフ〜イヴデリ〜オビ川線",
+"color": "#5d8532",
+"text": "エカテリンブルクから北へ、鉄の街ニジニー・タギル、修道院のヴェルホトゥーリエ、セーロフを通って、オビ川の岸のプリオビエへ向かう線です。ニジニー・タギルでは、1834年に、チェレパーノフ親子がロシアで最初の蒸気機関車を造りました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ゴロブラゴダツカヤ〜チュソフスカヤ〜ペルミ線（ウラル鉱山鉄道）": {
+"name": "ゴロブラゴダツカヤ〜チュソフスカヤ〜ペルミ線（ウラル鉱山鉄道）",
+"color": "#389363",
+"text": "1878年に、ペルミ〜エカテリンブルクを結んで開業した、ウラルで最初の幹線「ウラル鉱山鉄道」の区間です。ヨーロッパとアジアの境目の山をこえます。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ニジニー・タギル〜アラパエフスク〜エゴルシノ〜カメンスク・ウラリスキー線": {
+"name": "ニジニー・タギル〜アラパエフスク〜エゴルシノ〜カメンスク・ウラリスキー線",
+"color": "#8c3576",
+"text": "ニジニー・タギルの東を回って、カメンスク・ウラリスキーへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"エカテリンブルク〜エゴルシノ〜トゥリンスク〜タフダ線": {
+"name": "エカテリンブルク〜エゴルシノ〜トゥリンスク〜タフダ線",
+"color": "#1e8f84",
+"text": "エカテリンブルクから、オートバイの町イルビト、トゥリンスクを通ってタフダへ向かう線です。1910年代に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"トゥリンスク〜ウスチ・アハ（メジドゥレチェンスキー）線": {
+"name": "トゥリンスク〜ウスチ・アハ（メジドゥレチェンスキー）線",
+"color": "#82205d",
+"text": "タフダから、油田と木材の町メジドゥレチェンスキーの方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"エカテリンブルク〜クルガン線": {
+"name": "エカテリンブルク〜クルガン線",
+"color": "#3e8e29",
+"text": "エカテリンブルクから、カメンスク・ウラリスキー、シャドリンスクを通ってクルガンへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"エカテリンブルク〜チェリャビンスク線": {
+"name": "エカテリンブルク〜チェリャビンスク線",
+"color": "#5e2786",
+"text": "エカテリンブルクから、ヴェルフニー・ウファレイ、キシティムを通ってチェリャビンスクへ向かう線です。1896年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カメンスク・ウラリスキー〜チェリャビンスク線": {
+"name": "カメンスク・ウラリスキー〜チェリャビンスク線",
+"color": "#a32830",
+"text": "カメンスク・ウラリスキーとチェリャビンスクを結ぶ線です。2013年2月15日に、チェリャビンスクの空で大きな隕石が爆発しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"エカテリンブルク〜ドルジニノ〜カザン線": {
+"name": "エカテリンブルク〜ドルジニノ〜カザン線",
+"color": "#9b7d26",
+"text": "エカテリンブルクから、クラスノウフィムスク、ヤナウル、アグルィズを通ってカザンへ向かう、モスクワへの南よりの近道です。1920年ごろに全線が開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ドルジニノ〜ベルジャウシ線": {
+"name": "ドルジニノ〜ベルジャウシ線",
+"color": "#4b9e2d",
+"text": "ウラルの山の西側を南北につなぐ線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"チェリャビンスク〜ズラトウスト〜ウファ〜サマーラ線（シベリア鉄道の昔の本線）": {
+"name": "チェリャビンスク〜ズラトウスト〜ウファ〜サマーラ線（シベリア鉄道の昔の本線）",
+"color": "#569224",
+"text": "チェリャビンスクから、刀の町ズラトウスト、ウラル山脈の谷を通って、ウファ、サマーラへ向かう線です。1892年までに開業した、シベリア鉄道の最初の道でした。1989年6月に、ガスの爆発で2本の列車が燃え、500人以上が亡くなった、ソ連で最悪の鉄道事故がウファの近くでありました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"チェリャビンスク〜トロイツク〜オルスク線": {
+"name": "チェリャビンスク〜トロイツク〜オルスク線",
+"color": "#2f7d5e",
+"text": "チェリャビンスクから、カザフスタンの国境にそって南へ、オルスクへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カルタルィ〜マグニトゴルスク〜ベロレツク〜ウファ線": {
+"name": "カルタルィ〜マグニトゴルスク〜ベロレツク〜ウファ線",
+"color": "#1e8f3e",
+"text": "カルタルィから、ソ連の最大の製鉄所の街マグニトゴルスクを通って、南ウラルの山をこえてウファへ向かう線です。マグニトゴルスクまでは1930年、ベロレツク〜カルラマンは1970年代に開業しました。もとのベロレツクには、長い狭軌の鉄道がありました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"トロイツク〜ゾロタヤ・ソプカ方面線": {
+"name": "トロイツク〜ゾロタヤ・ソプカ方面線",
+"color": "#9b9926",
+"text": "トロイツクから、カザフスタンの方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サラヴァト〜クメルタウ〜オレンブルク線（ウファ〜オレンブルク）": {
+"name": "サラヴァト〜クメルタウ〜オレンブルク線（ウファ〜オレンブルク）",
+"color": "#1a4493",
+"text": "ウファから、化学工場の街ステルリタマク、サラヴァトを通ってオレンブルクへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"チュソフスカヤ〜ソリカムスク線": {
+"name": "チュソフスカヤ〜ソリカムスク線",
+"color": "#893e2d",
+"text": "チュソフスカヤから、昔の炭鉱の町キゼル、肥料の街ベレズニキを通って、塩の町ソリカムスクへ向かう線です。1879年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"セーロフ〜ソシヴァ〜アラパエフスク線": {
+"name": "セーロフ〜ソシヴァ〜アラパエフスク線",
+"color": "#7e28a3",
+"text": "セーロフの東の森を通る線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ラビトナンギ〜ボヴァネンコヴォ〜カルスカヤ線（ヤマル鉄道）": {
+"name": "ラビトナンギ〜ボヴァネンコヴォ〜カルスカヤ線（ヤマル鉄道）",
+"color": "#861c5e",
+"text": "北緯70度をこえるヤマル半島のガス田へ、ガスの会社が造った約570kmの、世界でいちばん北を走る鉄道です。湿原の上の長さ約3.9kmのユリベイ川の橋があります。2010年にボヴァネンコヴォまで開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"セイダ〜ラビトナンギ線": {
+"name": "セイダ〜ラビトナンギ線",
+"color": "#9b267d",
+"text": "極北ウラルの山をこえて、オビ川の岸のラビトナンギへ向かう線です。1948年に、囚人を使って造られた「死の道」の最初の区間です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜ムーロム〜アルザマス〜カザン線": {
+"name": "モスクワ〜ムーロム〜アルザマス〜カザン線",
+"color": "#8c7b35",
+"text": "モスクワから東へ、ムーロム、アルザマス、カナシを通って、タタールスタン共和国の都カザンへ向かう線です。1912〜18年ごろに全部がつながりました。カザンの手前で、ヴォルガ川を長い鉄橋で渡ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ニジニー・ノヴゴロド〜アルザマス〜ポチンキ〜ペンザ線": {
+"name": "ニジニー・ノヴゴロド〜アルザマス〜ポチンキ〜ペンザ線",
+"color": "#9f3921",
+"text": "ニジニー・ノヴゴロドから南へ、アルザマス、ルザエフカを通ってペンザへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜リャザン〜サランスク方面〜サマーラ線（ルザエフカ経由）": {
+"name": "モスクワ〜リャザン〜サランスク方面〜サマーラ線（ルザエフカ経由）",
+"color": "#797e24",
+"text": "リャザンから、サソヴォ、ルザエフカ、スィズラニを通ってサマーラへ向かう幹線です。1890年代に、モスクワ・カザン鉄道として造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スィズラニ〜トリヤッチ〜サマーラ線（ヴォルガの鉄橋）": {
+"name": "スィズラニ〜トリヤッチ〜サマーラ線（ヴォルガの鉄橋）",
+"color": "#294c8e",
+"text": "スィズラニの近くで、ヴォルガ川を長さ約1.4kmのスィズラニ橋で渡ります。1880年に開通したときは、ヨーロッパでいちばん長い鉄橋でした。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スィズラニ〜ジグリョフスク〜トリヤッチ線": {
+"name": "スィズラニ〜ジグリョフスク〜トリヤッチ線",
+"color": "#811c86",
+"text": "自動車「ラーダ」の街トリヤッチを通る線です。ジグリョフスカヤの水力発電所のダムの上を渡ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ルザエフカ〜サランスク〜クラスヌィ・ウーゼル〜カナシ線": {
+"name": "ルザエフカ〜サランスク〜クラスヌィ・ウーゼル〜カナシ線",
+"color": "#9b2659",
+"text": "モルドヴィア共和国の中心サランスク、アラトィリを通ってカナシへ向かう線です。1894年にカザンの対岸まで開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カナシ〜チェボクサルィ線": {
+"name": "カナシ〜チェボクサルィ線",
+"color": "#931a3f",
+"text": "チュヴァシ共和国の中心で、トラクターの街チェボクサルィへ向かう支線です。1939年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"インザ〜ウリヤノフスク〜チシムィ〜ウファ線": {
+"name": "インザ〜ウリヤノフスク〜チシムィ〜ウファ線",
+"color": "#a41d57",
+"text": "インザから、レーニンの生まれた街ウリヤノフスク、石油のブグルマを通って、ウファの方へ向かう線です。ウリヤノフスクでは、ヴォルガ川を約2.8kmの橋で渡ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スィズラニ〜ウリヤノフスク〜カザン線（ヴォルガ岸の線）": {
+"name": "スィズラニ〜ウリヤノフスク〜カザン線（ヴォルガ岸の線）",
+"color": "#6e247e",
+"text": "第二次世界大戦のとき、スターリングラードの戦いのために、1942年に大急ぎで造られた、ヴォルガ川にそった「ヴォルガ・ロカーダ線」の北の区間です。バム鉄道から外したレールも使われました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スィズラニ〜サラトフ〜スターリングラード線（ヴォルガ・ロカーダ）": {
+"name": "スィズラニ〜サラトフ〜スターリングラード線（ヴォルガ・ロカーダ）",
+"color": "#1d5da4",
+"text": "1942年に、スターリングラードの戦いの軍隊と荷物を運ぶために、約半年で造られた、ヴォルガ川の西の岸の線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カザン〜ゼリョヌィ・ドル〜ヨシュカル・オラ線": {
+"name": "カザン〜ゼリョヌィ・ドル〜ヨシュカル・オラ線",
+"color": "#751e7a",
+"text": "マリ・エル共和国の中心ヨシュカル・オラを通って、ヤランスクへ向かう線です。1928年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アグルィズ〜ナーベレジヌィエ・チェルヌィ〜ブグルマ線": {
+"name": "アグルィズ〜ナーベレジヌィエ・チェルヌィ〜ブグルマ線",
+"color": "#778c35",
+"text": "アグルィズから、大型トラック「カマズ」の街ナーベレジヌィエ・チェルヌィを通って、石油の町ブグルマへ向かう線です。1970年代に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アグルィズ〜イジェフスク〜ヴォトキンスク・バレジノ線": {
+"name": "アグルィズ〜イジェフスク〜ヴォトキンスク・バレジノ線",
+"color": "#28a33c",
+"text": "自動小銃「カラシニコフ」の街イジェフスクから、作曲家チャイコフスキーの生まれた町ヴォトキンスクと、北のバレジノへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"キーロフ〜コトラス線": {
+"name": "キーロフ〜コトラス線",
+"color": "#808532",
+"text": "キーロフから北へ、ドヴィナ川の川港コトラスへ向かう線です。1899年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"キーロフ〜ゴーリキー方面線・ヤールィ〜ヴェルフネカムスカヤ線": {
+"name": "キーロフ〜ゴーリキー方面線・ヤールィ〜ヴェルフネカムスカヤ線",
+"color": "#2f7e1a",
+"text": "ヤールから北へ、リン鉱石と森林の地方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"コテリニチ〜キーロフ〜ヴォログダ方面線（シャーリャ経由）": {
+"name": "コテリニチ〜キーロフ〜ヴォログダ方面線（シャーリャ経由）",
+"color": "#93387c",
+"text": "コテリニチから、シャーリャ、ガーリチを通ってブイへ向かう、シベリア鉄道の昔の本線です。1906年に、サンクトペテルブルク〜ヴャトカの線として開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サマーラ〜オレンブルク線（中央アジア方面）": {
+"name": "サマーラ〜オレンブルク線（中央アジア方面）",
+"color": "#966d2b",
+"text": "キネリから、ブズルクを通って、ウラル川の街オレンブルクへ向かう線です。1877年に開業しました。そこからタシケントへの線が、1906年に造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"オレンブルク〜オルスク線": {
+"name": "オレンブルク〜オルスク線",
+"color": "#362672",
+"text": "オレンブルクから、ウラル山脈の南の端をこえてオルスクへ向かう線です。1914年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"オレンブルク〜イレーツク線（カザフスタン方面）": {
+"name": "オレンブルク〜イレーツク線（カザフスタン方面）",
+"color": "#2f7a28",
+"text": "塩の湖のソリ・イレーツクへ向かい、カザフスタンのアクトベへ続く線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ペンザ〜スィズラニ線": {
+"name": "ペンザ〜スィズラニ線",
+"color": "#85327f",
+"text": "ペンザから、クズネツクを通ってスィズラニへ向かう線です。1874年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"リャージスク〜モルシャンスク〜ペンザ線": {
+"name": "リャージスク〜モルシャンスク〜ペンザ線",
+"color": "#2c3876",
+"text": "リャージスクから、モルシャンスクを通ってペンザへ向かう線です。1870年代に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ルティシチェヴォ〜ペンザ線": {
+"name": "ルティシチェヴォ〜ペンザ線",
+"color": "#2b4982",
+"text": "ルティシチェヴォから、セルドプスクを通ってペンザへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"タンボフ〜ルティシチェヴォ〜サラトフ線": {
+"name": "タンボフ〜ルティシチェヴォ〜サラトフ線",
+"color": "#9e2d8f",
+"text": "タンボフから、ルティシチェヴォ、アトカルスクを通って、ヴォルガ川の街サラトフへ向かう線です。1871年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ポヴォリノ〜ルティシチェヴォ・バラショフ線": {
+"name": "ポヴォリノ〜ルティシチェヴォ・バラショフ線",
+"color": "#224d8a",
+"text": "ルティシチェヴォから、バラショフを通ってポヴォリノへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バラショフ〜カムィシン線": {
+"name": "バラショフ〜カムィシン線",
+"color": "#459e2d",
+"text": "ヴォルガ川の町カムィシンへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サラトフ〜エルショフ〜オジンキ線（カザフスタン方面）": {
+"name": "サラトフ〜エルショフ〜オジンキ線（カザフスタン方面）",
+"color": "#97203d",
+"text": "サラトフから、ヴォルガ川を渡り、カザフスタンのオラルの方へ向かう線です。1890年代に、線路の幅1mで開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"エルショフ〜プガチョフ〜チャパエフスク線": {
+"name": "エルショフ〜プガチョフ〜チャパエフスク線",
+"color": "#29848e",
+"text": "エルショフと、サマーラの近くのチャパエフスクを結ぶ線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アニソフカ〜アストラハン線（ヴォルガ川の東の岸）": {
+"name": "アニソフカ〜アストラハン線（ヴォルガ川の東の岸）",
+"color": "#892d4f",
+"text": "サラトフの近くから、カザフスタンの国境にそって南へ、チョウザメの街アストラハンへ向かう線です。1907年に開業しました。塩の湖バスクンチャクを通ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アクサライスカヤ〜カザフスタン線": {
+"name": "アクサライスカヤ〜カザフスタン線",
+"color": "#246b7e",
+"text": "アストラハンの北から、カザフスタンのアティラウの方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アストラハン〜キズリャル線（カスピ海の西の岸）": {
+"name": "アストラハン〜キズリャル線（カスピ海の西の岸）",
+"color": "#2a6e57",
+"text": "アストラハンから、カルムイク共和国のカスピ海の近くの草原を通ってキズリャルへ向かう線です。1942年に、コーカサスの石油を運ぶために大急ぎで造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜サンクトペテルブルク線（十月鉄道・ニコライ鉄道）": {
+"name": "モスクワ〜サンクトペテルブルク線（十月鉄道・ニコライ鉄道）",
+"color": "#2f7d59",
+"text": "2つの都を、ほとんどまっすぐに結ぶ約650kmの幹線です。皇帝ニコライ1世が造らせ、1851年11月1日（新しい暦で13日）に全線が開業しました。2009年から高速列車「サプサン」が最高時速250kmで走ります。皇帝が定規で線を引いたとき、指の所だけ曲がったという言い伝えがありますが、作り話です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜ツァールスコエ・セロー〜パヴロフスク線（ロシアで最初の鉄道）": {
+"name": "サンクトペテルブルク〜ツァールスコエ・セロー〜パヴロフスク線（ロシアで最初の鉄道）",
+"color": "#208f1e",
+"text": "1837年10月30日（新しい暦で11月11日）に開業した、ロシアで最初の旅客鉄道です。サンクトペテルブルクと、皇帝の離宮のあるツァールスコエ・セロー、音楽会で人気のパヴロフスクを結びました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜ドノー〜ノヴォソコーリニキ〜ネーヴェリ線（ベラルーシ方面）": {
+"name": "サンクトペテルブルク〜ドノー〜ノヴォソコーリニキ〜ネーヴェリ線（ベラルーシ方面）",
+"color": "#85324c",
+"text": "サンクトペテルブルクから南へ、ドノーを通ってベラルーシのヴィテプスクへ向かう線です。1901〜04年に開業しました。1917年3月、最後の皇帝ニコライ2世は、ドノー駅で道をさえぎられ、プスコフへ向かって退位しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜ルーガ〜プスコフ線（ワルシャワ鉄道）": {
+"name": "サンクトペテルブルク〜ルーガ〜プスコフ線（ワルシャワ鉄道）",
+"color": "#995832",
+"text": "サンクトペテルブルクからプスコフを通って、ラトヴィアやポーランドのワルシャワへ向かう、1853〜62年に造られた古い幹線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜ヴィボルグ線（フィンランド方面）": {
+"name": "サンクトペテルブルク〜ヴィボルグ線（フィンランド方面）",
+"color": "#283ca3",
+"text": "サンクトペテルブルクから、昔はフィンランドだったヴィボルグを通って国境へ向かう線です。1870年に開業しました。1917年4月にレーニンが帰ってきたのが、始まりのフィンランド駅です。ヘルシンキへの高速列車「アレグロ」は、2022年3月に止まりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜プリオゼルスク〜ヒートラ〜ソルタヴァラ線": {
+"name": "サンクトペテルブルク〜プリオゼルスク〜ヒートラ〜ソルタヴァラ線",
+"color": "#388093",
+"text": "ラドガ湖の西の岸を通って、カレリアのソルタヴァラへ向かう線です。1917〜19年ごろまでに開業し、北の部分は第二次世界大戦の前はフィンランドの線でした。古い車両の観光列車「ルスケアラ急行」が、大理石の谷へ走ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ソルタヴァラ〜スオヤルヴィ〜ペトロザヴォーツク線": {
+"name": "ソルタヴァラ〜スオヤルヴィ〜ペトロザヴォーツク線",
+"color": "#1a5393",
+"text": "フィンランドの時代の線を、ペトロザヴォーツクの方へつないだ線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"マトカセリキャ〜ヴャルツィリャ線（フィンランド国境）": {
+"name": "マトカセリキャ〜ヴャルツィリャ線（フィンランド国境）",
+"color": "#8a8918",
+"text": "フィンランドとの国境のヴャルツィリャへ向かう短い線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スオヤルヴィ〜ユシュコゼロ線": {
+"name": "スオヤルヴィ〜ユシュコゼロ線",
+"color": "#68a823",
+"text": "カレリアの森の奥へ、木材を運ぶために造られた長い支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ムルマンスク鉄道（サンクトペテルブルク〜ペトロザヴォーツク〜ムルマンスク）": {
+"name": "ムルマンスク鉄道（サンクトペテルブルク〜ペトロザヴォーツク〜ムルマンスク）",
+"color": "#298e52",
+"text": "冬も凍らない北極海の港ムルマンスクへ向かう、約1,450kmの幹線です。第一次世界大戦のとき、イギリスやフランスから武器を受け取るために、戦争の捕虜など多くの人を使って、1916年11月までに大急ぎで造られました。ムルマンスク駅は、北極圏にある大きな駅の1つです。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜ヴォルホフストロイ〜ヴォログダ線": {
+"name": "サンクトペテルブルク〜ヴォルホフストロイ〜ヴォログダ線",
+"color": "#72219f",
+"text": "サンクトペテルブルクから東へ、製鉄の街チェレポヴェッツを通ってヴォログダへ向かう幹線です。1905〜06年に開業しました。第二次世界大戦でレニングラードがドイツ軍に囲まれたとき、町へ物を運ぶ命の道の一部になりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜ムガー〜ソンコヴォ方面線（モスクワ・サヴョーロフ鉄道）": {
+"name": "サンクトペテルブルク〜ムガー〜ソンコヴォ方面線（モスクワ・サヴョーロフ鉄道）",
+"color": "#298e78",
+"text": "サンクトペテルブルクとモスクワを、本線の東の森の中で結ぶ、もう1本の線です。1920年代までに全部がつながりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ベロモルスク〜オボゼルスカヤ線": {
+"name": "ベロモルスク〜オボゼルスカヤ線",
+"color": "#913078",
+"text": "白海の南の岸を通って、ムルマンスク鉄道とアルハンゲリスクの線をつなぐ線です。1941年に開業し、サンクトペテルブルク（レニングラード）が囲まれたあとも、ムルマンスクに着いた連合国の物を運ぶ道になりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カンダラクシャ〜アラクルッティ〜サッラ方面線": {
+"name": "カンダラクシャ〜アラクルッティ〜サッラ方面線",
+"color": "#163582",
+"text": "カンダラクシャから、フィンランドの国境へ向かう線です。1939〜41年に、戦争のあとの取り決めで造られました。国境の手前の区間は使われていません。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アパティトィ〜キロフスク線・オレネゴルスク〜モンチェゴルスク線": {
+"name": "アパティトィ〜キロフスク線・オレネゴルスク〜モンチェゴルスク線",
+"color": "#269b6c",
+"text": "肥料の原料のリン灰石や、ニッケルを運ぶ支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"コラ〜ニケリ・ザポリャールヌィ線": {
+"name": "コラ〜ニケリ・ザポリャールヌィ線",
+"color": "#7a5128",
+"text": "昔フィンランドの町だったペチェンガと、ニッケルのニケリへ向かう線です。ロシアの広い幅の鉄道で、いちばん北西の端の線です。1968年ごろに開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヴォログダ〜アルハンゲリスク線": {
+"name": "ヴォログダ〜アルハンゲリスク線",
+"color": "#46892d",
+"text": "ヴォログダから北へ、白海の古い港アルハンゲリスクへ向かう線です。1898年に、線路の幅1,067mmで開業し、1916年ごろに広い幅になりました。プレセツクには、ロシアの大きな宇宙基地があります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"イサコゴルカ〜セヴェロドヴィンスク〜ネノクサ線": {
+"name": "イサコゴルカ〜セヴェロドヴィンスク〜ネノクサ線",
+"color": "#84188a",
+"text": "原子力潜水艦の工場の街セヴェロドヴィンスクへの線です。その先は、小さな列車がニョノクサへ走ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アルハンゲリスク〜カルポゴルィ線": {
+"name": "アルハンゲリスク〜カルポゴルィ線",
+"color": "#916c30",
+"text": "ピネガ川の森へ向かう線です。1970年代に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"future": "コミ共和国の方までつないで、海へ近い道にする「ベルコムール」の計画がありますが、進んでいません。"
+},
+"コノーシャ〜コトラス〜ウフタ〜ペチョラ〜ヴォルクタ線（ペチョラ鉄道）": {
+"name": "コノーシャ〜コトラス〜ウフタ〜ペチョラ〜ヴォルクタ線（ペチョラ鉄道）",
+"color": "#747e24",
+"text": "ヨーロッパの北東の端の、永久凍土の上の炭鉱の街ヴォルクタへ向かう、約1,560kmの線です。ウクライナの炭田をドイツ軍に取られたため、1937〜42年に、囚人たちを使って大急ぎで造られ、とても多くの人が亡くなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ミクニ〜スィクティフカル線・ミクニ〜コスラン線": {
+"name": "ミクニ〜スィクティフカル線・ミクニ〜コスラン線",
+"color": "#5e2786",
+"text": "コミ共和国の中心スィクティフカルと、木材の町コスランへ向かう線です。コスランの近くには、1997年まで、ブルガリアの人たちが木を切りに来ていました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ソスノゴルスク〜トロイツコ・ペチョルスク線": {
+"name": "ソスノゴルスク〜トロイツコ・ペチョルスク線",
+"color": "#1e228f",
+"text": "森の奥のペチョラ川の岸へ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヴォログダ〜ブイ線": {
+"name": "ヴォログダ〜ブイ線",
+"color": "#309164",
+"text": "ヴォログダとブイを結ぶ線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヴォログダ〜ダニロフ〜ヤロスラヴリ線": {
+"name": "ヴォログダ〜ダニロフ〜ヤロスラヴリ線",
+"color": "#8a8922",
+"text": "ヤロスラヴリからヴォログダへ向かう線です。1872年に、線路の幅のせまい線として開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜イヴァンゴロド線（エストニア方面）": {
+"name": "サンクトペテルブルク〜イヴァンゴロド線（エストニア方面）",
+"color": "#5a1da4",
+"text": "エストニアのナルヴァとの国境のイヴァンゴロドへ向かう線です。1870年に、タリンへの「バルト鉄道」として開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜オラニエンバウム〜カリシチェ線・ウスチ・ルーガ線": {
+"name": "サンクトペテルブルク〜オラニエンバウム〜カリシチェ線・ウスチ・ルーガ線",
+"color": "#1a7e62",
+"text": "噴水の宮殿ペテルゴフの近くを通って、フィンランド湾の南の岸を西へ向かう線です。ペテルゴフまでは1857年に開業しました。先には、2000年代から広げられた大きな港ウスチ・ルーガがあります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜ガッチナ〜ルーガ・トスノ線": {
+"name": "サンクトペテルブルク〜ガッチナ〜ルーガ・トスノ線",
+"color": "#162882",
+"text": "宮殿の町ガッチナへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ノヴゴロド線（チュードヴォ〜ノヴゴロド〜ルーガ・スターラヤ・ルッサ）": {
+"name": "ノヴゴロド線（チュードヴォ〜ノヴゴロド〜ルーガ・スターラヤ・ルッサ）",
+"color": "#277d86",
+"text": "ロシアでいちばん古い町の1つ、世界遺産のヴェリーキー・ノヴゴロドへ向かう線です。1871年に、線路の幅1,067mmの、ロシアで長い狭軌の鉄道の一部として開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ボロゴエ〜ドノー〜プスコフ〜ペチョルィ線": {
+"name": "ボロゴエ〜ドノー〜プスコフ〜ペチョルィ線",
+"color": "#8a224f",
+"text": "ボロゴエから、湖のヴァルダイ、作家ドストエフスキーが住んだスターラヤ・ルッサを通ってプスコフ、エストニアとの国境へ向かう線です。1895〜97年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ボロゴエ〜ヴェリーキエ・ルーキ〜ポロツク線": {
+"name": "ボロゴエ〜ヴェリーキエ・ルーキ〜ポロツク線",
+"color": "#328569",
+"text": "ボロゴエから、セリゲル湖のオスタシコフ、ヴェリーキエ・ルーキを通ってベラルーシのポロツクへ向かう線です。1907年に、軍隊のために造られました。信号や水の塔など、昔の姿がよく残る「歴史の線」として知られ、蒸気機関車の列車も走ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヴェリーキエ・ルーキ〜ノヴォソコーリニキ〜ルジェフ・ゼイルケ方面線": {
+"name": "ヴェリーキエ・ルーキ〜ノヴォソコーリニキ〜ルジェフ・ゼイルケ方面線",
+"color": "#a41d70",
+"text": "リガへ向かう線で、ラトヴィアとの国境のセベジを通ります。1901年に、モスクワ・ヴィンダウ鉄道として開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ペトロザヴォーツク〜コンドポガ方面の近郊・メドヴェジエゴルスク": {
+"name": "ペトロザヴォーツク〜コンドポガ方面の近郊・メドヴェジエゴルスク",
+"color": "#9c5b1b",
+"text": "スヴィリ川の発電所の近くを通る線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カリーニングラードの線（チェルニャホフスク〜カリーニングラード〜バルチースク）": {
+"name": "カリーニングラードの線（チェルニャホフスク〜カリーニングラード〜バルチースク）",
+"color": "#2d3789",
+"text": "ポーランドとリトアニアにはさまれた、ロシアの飛び地カリーニングラード州の線です。もとはドイツの東プロイセンで、ベルリン〜ケーニヒスベルクの幹線の一部として、1860〜65年に開業しました。ロシアの広い幅と、ヨーロッパの1,435mm幅の線路の両方があります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カリーニングラード〜ゼレノグラツク・スヴェトロゴルスク線": {
+"name": "カリーニングラード〜ゼレノグラツク・スヴェトロゴルスク線",
+"color": "#ad531e",
+"text": "バルト海の保養地へ向かう線です。ドイツの時代の1885〜1906年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カリーニングラード〜ソヴェツク線": {
+"name": "カリーニングラード〜ソヴェツク線",
+"color": "#286d7a",
+"text": "昔のティルジットで、ナポレオンの条約で知られるソヴェツクへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カリーニングラード〜マモノヴォ・バグラチオノフスク線（ポーランド方面）": {
+"name": "カリーニングラード〜マモノヴォ・バグラチオノフスク線（ポーランド方面）",
+"color": "#a41d8a",
+"text": "ポーランドとの国境へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜リャザン線": {
+"name": "モスクワ〜リャザン線",
+"color": "#1e2dad",
+"text": "モスクワから、コロムナを通ってリャザンへ向かう線です。1862〜64年に開業しました。ロシアでいちばん列車の多い線の1つです。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"リャザン〜リャージスク〜ミチュリンスク〜タンボフ線": {
+"name": "リャザン〜リャージスク〜ミチュリンスク〜タンボフ線",
+"color": "#619338",
+"text": "リャザンから、リャージスク、果物の研究の町ミチュリンスクを通ってタンボフへ向かう線です。1860年代に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ミチュリンスク〜グリャージ〜ヴォロネジ〜ロッソシ線": {
+"name": "ミチュリンスク〜グリャージ〜ヴォロネジ〜ロッソシ線",
+"color": "#30914c",
+"text": "ミチュリンスクから、ヴォロネジの近くのリースキ、ロッソシを通ってロストフの方へ向かう幹線です。1871年ごろに全線が開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ジュラフカ〜ミレロヴォ迂回線": {
+"name": "ジュラフカ〜ミレロヴォ迂回線",
+"color": "#278630",
+"text": "ウクライナの中を通っていた幹線の約37kmをさけるために、ロシアの中だけに造られた約137kmの新しい複線です。2017年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜パヴェレツ〜ミチュリンスク方面線（パヴェレツ鉄道）": {
+"name": "モスクワ〜パヴェレツ〜ミチュリンスク方面線（パヴェレツ鉄道）",
+"color": "#85324c",
+"text": "モスクワのパヴェレツ駅から南へ向かう線です。1900年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"パヴェレツ〜イェレツ〜ヴァルイキ線": {
+"name": "パヴェレツ〜イェレツ〜ヴァルイキ線",
+"color": "#5128a3",
+"text": "古い町イェレツ、鉄鉱石のスタールィ・オスコルを通って南へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜トゥーラ〜オリョール〜クルスク〜ベルゴロド線（クルスク鉄道）": {
+"name": "モスクワ〜トゥーラ〜オリョール〜クルスク〜ベルゴロド線（クルスク鉄道）",
+"color": "#a8239e",
+"text": "モスクワから南へ、サモワールと銃の街トゥーラ、オリョール、クルスクを通って、ウクライナとの国境に近いベルゴロドへ向かう幹線です。1866〜69年に開業しました。クルスクのまわりは、1943年に、史上最大の戦車の戦いがあった所です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜カルーガ〜ブリャンスク〜ゼルノヴォ線（キエフ鉄道）": {
+"name": "モスクワ〜カルーガ〜ブリャンスク〜ゼルノヴォ線（キエフ鉄道）",
+"color": "#898e29",
+"text": "モスクワのキエフ駅から、ブリャンスクを通ってウクライナのキーウへ向かう線です。1899年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ブリャンスク〜オリョール〜イェレツ〜リペツク〜グリャージ線": {
+"name": "ブリャンスク〜オリョール〜イェレツ〜リペツク〜グリャージ線",
+"color": "#917e30",
+"text": "昔のオリョール・ヴィテプスク鉄道と、オリョール・グリャージ鉄道の線です。1868〜70年に開業しました。リペツクには、とても大きな製鉄所があります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"グリャージ〜ボリソグレプスク〜ポヴォリノ〜ヴォルゴグラード線": {
+"name": "グリャージ〜ボリソグレプスク〜ポヴォリノ〜ヴォルゴグラード線",
+"color": "#828e29",
+"text": "グリャージから、ドン川の草原を通って、スターリングラードの戦いの街ヴォルゴグラードへ向かう線です。1871年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"リースキ〜ポヴォリノ〜バラショフ線（南東鉄道）": {
+"name": "リースキ〜ポヴォリノ〜バラショフ線（南東鉄道）",
+"color": "#4228a3",
+"text": "リースキからポヴォリノへ向かう線です。1890年代に、ハルキウ〜バラショフの線として開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヴァルイキ〜リースキ線": {
+"name": "ヴァルイキ〜リースキ線",
+"color": "#93386b",
+"text": "ヴァルイキとリースキを結ぶ線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヴォロネジ〜カストルナヤ〜クルスク線": {
+"name": "ヴォロネジ〜カストルナヤ〜クルスク線",
+"color": "#509338",
+"text": "ヴォロネジとクルスクを結ぶ線です。1894年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ベルゴロド〜スタールィ・オスコル・ヴォルチャンスク方面の線": {
+"name": "ベルゴロド〜スタールィ・オスコル・ヴォルチャンスク方面の線",
+"color": "#2ba328",
+"text": "世界でも最大級の「クルスク磁気異常」の鉄鉱石の鉱山を通る線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜スモレンスク〜クラスノエ線（ベラルーシ方面）": {
+"name": "モスクワ〜スモレンスク〜クラスノエ線（ベラルーシ方面）",
+"color": "#411da4",
+"text": "モスクワのベラルーシ駅から、ナポレオンとの戦いのボロジノ、宇宙飛行士ガガーリンの町、スモレンスクを通って、ベラルーシ、ポーランドの方へ向かう幹線です。1870年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヴャジマ〜カルーガ〜トゥーラ〜ウズロヴァヤ〜リャージスク線": {
+"name": "ヴャジマ〜カルーガ〜トゥーラ〜ウズロヴァヤ〜リャージスク線",
+"color": "#968e2b",
+"text": "ヴャジマから、カルーガ、トゥーラを通ってリャージスクへ向かう線です。1874年に、スィズラニ・ヴャジマ鉄道として開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヴャジマ〜ルジェフ〜トルジョーク〜リホスラヴリ線": {
+"name": "ヴャジマ〜ルジェフ〜トルジョーク〜リホスラヴリ線",
+"color": "#85324c",
+"text": "ヴャジマから、第二次世界大戦の長い戦いのルジェフ、金のししゅうのトルジョークを通ってリホスラヴリへ向かう線です。1870〜88年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜ルジェフ〜ヴェリーキエ・ルーキ線（リガ鉄道）": {
+"name": "モスクワ〜ルジェフ〜ヴェリーキエ・ルーキ線（リガ鉄道）",
+"color": "#9e8f2d",
+"text": "モスクワのリガ駅から、ルジェフ、ヴェリーキエ・ルーキを通ってラトヴィアのリガへ向かう線です。1901年に、モスクワ・ヴィンダウ鉄道として開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スモレンスク〜ブリャンスク線・ロースラヴリ線": {
+"name": "スモレンスク〜ブリャンスク線・ロースラヴリ線",
+"color": "#209776",
+"text": "スモレンスクから、人類で最初の宇宙飛行士ガガーリンが学んだ地方の近くのロースラヴリを通って、ブリャンスクへ向かう線です。1868年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スモレンスク〜ルドニャ〜ヴィテプスク線・スモレンスクの支線": {
+"name": "スモレンスク〜ルドニャ〜ヴィテプスク線・スモレンスクの支線",
+"color": "#42247e",
+"text": "スモレンスクから、ベラルーシのヴィテプスクへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スヒニチ〜コゼリスク〜トゥーラ・ベリョフ線": {
+"name": "スヒニチ〜コゼリスク〜トゥーラ・ベリョフ線",
+"color": "#913048",
+"text": "スヒニチから、大きな修道院オプチナ・プスティニの近くのコゼリスクを通って東へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ブリャンスク〜ノヴォズィプコフ線（ベラルーシ方面）": {
+"name": "ブリャンスク〜ノヴォズィプコフ線（ベラルーシ方面）",
+"color": "#797d2f",
+"text": "ブリャンスクから、ベラルーシのホメリの方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ブリャンスク〜リゴフ線": {
+"name": "ブリャンスク〜リゴフ線",
+"color": "#913054",
+"text": "ブリャンスクから南へ、クルスク州のリゴフへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"クルスク〜リゴフ〜スジャ・グルシコヴォ線": {
+"name": "クルスク〜リゴフ〜スジャ・グルシコヴォ線",
+"color": "#427a1e",
+"text": "クルスクから、ウクライナとの国境の方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜ヤロスラヴリ線（ヤロスラヴリ鉄道）": {
+"name": "モスクワ〜ヤロスラヴリ線（ヤロスラヴリ鉄道）",
+"color": "#a34728",
+"text": "モスクワのヤロスラヴリ駅から、修道院の町セルギエフ・ポサード、古い都ロストフ・ヴェリーキーを通ってヤロスラヴリへ向かう線です。1862〜70年に開業しました。昔のシベリア鉄道の急行は、この道でした。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヤロスラヴリ〜コストロマ〜ガーリチ線": {
+"name": "ヤロスラヴリ〜コストロマ〜ガーリチ線",
+"color": "#29528e",
+"text": "ヤロスラヴリから、ロマノフ家のゆかりの町コストロマを通ってガーリチへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヤロスラヴリ〜ダニロフ〜ブイ線": {
+"name": "ヤロスラヴリ〜ダニロフ〜ブイ線",
+"color": "#2b6982",
+"text": "ヤロスラヴリからヴォルガ川を渡り、ブイへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヤロスラヴリ〜ルィビンスク〜ソンコヴォ〜ボロゴエ線": {
+"name": "ヤロスラヴリ〜ルィビンスク〜ソンコヴォ〜ボロゴエ線",
+"color": "#a84423",
+"text": "ヴォルガ川の船の荷物をサンクトペテルブルクへ運ぶために、1870年に開業したルィビンスク〜ボロゴエの線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ネレフタ〜イヴァノヴォ〜ノーフキ線": {
+"name": "ネレフタ〜イヴァノヴォ〜ノーフキ線",
+"color": "#adab1e",
+"text": "女の人がたくさん働いた織物の街イヴァノヴォを通る線です。1868〜71年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アレクサンドロフ〜イヴァノヴォ〜キネシマ線": {
+"name": "アレクサンドロフ〜イヴァノヴォ〜キネシマ線",
+"color": "#3e2d9e",
+"text": "アレクサンドロフから、イヴァノヴォを通って、ヴォルガ川の町キネシマへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"コヴロフ〜ムーロム線・ヴラジーミル〜トゥーマ線": {
+"name": "コヴロフ〜ムーロム線・ヴラジーミル〜トゥーマ線",
+"color": "#411a7e",
+"text": "コヴロフからムーロム、またヴラジーミルから、ガラスの町グシ・フルスターリヌィへ向かう線です。トゥーマの先には、長い狭軌の鉄道がありました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ大環状鉄道": {
+"name": "モスクワ大環状鉄道",
+"color": "#284ca3",
+"text": "モスクワの外側を大きく回る約584kmの環状の線です。戦争で大事な役目をはたし、1944年までに急いでつながれました。貨物列車が、モスクワの街を通らないようにします。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ中央環状線（MCC・小環状鉄道）": {
+"name": "モスクワ中央環状線（MCC・小環状鉄道）",
+"color": "#249274",
+"text": "1908年に開業した、モスクワの街を回る約54kmの線です。長く貨物だけでしたが、2016年9月10日に、地下鉄のように乗れる旅客の線になりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜サヴョーロヴォ線・ドゥブナ線": {
+"name": "モスクワ〜サヴョーロヴォ線・ドゥブナ線",
+"color": "#327c99",
+"text": "モスクワのサヴョーロフ駅から、モスクワ運河にそって北へ向かう線です。原子核の研究の町ドゥブナへも走ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"モスクワ〜クロフスカヤ〜チェルスチ線": {
+"name": "モスクワ〜クロフスカヤ〜チェルスチ線",
+"color": "#247e4f",
+"text": "モスクワから、青い焼き物の村グジェリ、クロフスカヤを通って東へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"フリャジノ・シチョルコヴォ・モニノ線（モスクワ近郊）": {
+"name": "フリャジノ・シチョルコヴォ・モニノ線（モスクワ近郊）",
+"color": "#a41d25",
+"text": "モスクワの北東の、研究所や空軍の博物館の町へ向かう通勤の線です。モスクワ〜ムィティシチは1929年に、モスクワで最初の電車が走った区間です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シェレメーチエヴォ・ドモジェドヴォ・ヴヌーコヴォ空港線": {
+"name": "シェレメーチエヴォ・ドモジェドヴォ・ヴヌーコヴォ空港線",
+"color": "#717a28",
+"text": "モスクワの空港へ行く「アエロエクスプレス」の線です。2002〜08年に順に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"オジェレリエ〜イェレツ・エフレモフ線": {
+"name": "オジェレリエ〜イェレツ・エフレモフ線",
+"color": "#1da465",
+"text": "ウズロヴァヤ、エフレモフを通って南へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"トゥーラ〜コゼリスク線（狭軌から）・トゥーラの支線": {
+"name": "トゥーラ〜コゼリスク線（狭軌から）・トゥーラの支線",
+"color": "#96872b",
+"text": "1905年に開業した、線路の幅のせまい線の跡をふくむ線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スターリノゴルスク方面・諸支線（トゥーラ州）": {
+"name": "スターリノゴルスク方面・諸支線（トゥーラ州）",
+"color": "#8a5818",
+"text": "化学の街ノヴォモスコフスクへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"タンボフ〜オブロフカ〜バラショフ線": {
+"name": "タンボフ〜オブロフカ〜バラショフ線",
+"color": "#2b6982",
+"text": "タンボフから南東へ、バラショフへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"タロヴァヤ〜カラーチ線": {
+"name": "タロヴァヤ〜カラーチ線",
+"color": "#27866b",
+"text": "ひまわりの畑の広がるカラーチへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ロストフ・ナ・ドヌーへの本線（ミレロヴォ〜リハヤ〜ロストフ）": {
+"name": "ロストフ・ナ・ドヌーへの本線（ミレロヴォ〜リハヤ〜ロストフ）",
+"color": "#623091",
+"text": "炭鉱の町シャフトゥイ、コサックの都ノヴォチェルカッスクを通って、ドン川の大きな街ロストフ・ナ・ドヌーへ向かう幹線です。1871年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ロストフ〜チホレツカヤ〜アルマヴィル〜ミネラーリヌィエ・ヴォードィ〜ベスラン線（ウラジカフカス鉄道）": {
+"name": "ロストフ〜チホレツカヤ〜アルマヴィル〜ミネラーリヌィエ・ヴォードィ〜ベスラン線（ウラジカフカス鉄道）",
+"color": "#7d2f34",
+"text": "ロストフから、カフカス山脈のふもとへ向かう幹線です。1875年に、ウラジカフカスまで開業しました。温泉の町や、ヨーロッパでいちばん高い山エルブルス山への入口を通ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ベスラン〜グローズヌィ〜グデルメス〜マハチカラ〜デルベント線": {
+"name": "ベスラン〜グローズヌィ〜グデルメス〜マハチカラ〜デルベント線",
+"color": "#346e2a",
+"text": "チェチェン、ダゲスタンを通って、カスピ海の岸を、世界遺産の古い城の街デルベント、アゼルバイジャンのバクーの方へ向かう線です。1890年代に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ベスラン〜ナズラン〜グローズヌィ〜グデルメス線": {
+"name": "ベスラン〜ナズラン〜グローズヌィ〜グデルメス線",
+"color": "#491da4",
+"text": "チェチェン共和国の中心グローズヌィを通る線です。1893年に開業し、1990年代からの戦争で壊れましたが、直されました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ベスラン〜ウラジカフカス線": {
+"name": "ベスラン〜ウラジカフカス線",
+"color": "#89552d",
+"text": "北オセチア共和国の中心で、昔の軍用道路の入口のウラジカフカスへ向かう短い線です。1875年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カルギノフスカヤ〜キズリャル線": {
+"name": "カルギノフスカヤ〜キズリャル線",
+"color": "#1c931a",
+"text": "チェチェンの北の草原を通って、キズリャルへ向かう線です。1997年ごろに、チェチェンを通らない新しい線も造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ミネラーリヌィエ・ヴォードィ〜キスロヴォーツク線（温泉の線）": {
+"name": "ミネラーリヌィエ・ヴォードィ〜キスロヴォーツク線（温泉の線）",
+"color": "#8c8b35",
+"text": "ロシアの帝国の時代からの温泉の町、ピャチゴルスク、エッセントゥキ、キスロヴォーツクを結ぶ線です。1894年に開業し、電車がたくさん走ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"コトリャレフスカヤ〜ナリチク線": {
+"name": "コトリャレフスカヤ〜ナリチク線",
+"color": "#892d5b",
+"text": "カバルダ・バルカル共和国の中心ナリチクへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"チホレツカヤ〜クラスノダール〜ノヴォロシースク線": {
+"name": "チホレツカヤ〜クラスノダール〜ノヴォロシースク線",
+"color": "#927d24",
+"text": "チホレツカヤから、クバン地方の中心クラスノダールを通って、黒海の大きな港ノヴォロシースクへ向かう線です。1888年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ロストフ〜ティマショフスカヤ〜クラスノダール線": {
+"name": "ロストフ〜ティマショフスカヤ〜クラスノダール線",
+"color": "#4dad1e",
+"text": "アゾフ海の近くの麦の畑を通って、クラスノダールへ向かう近道です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アルマヴィル〜トゥアプセ〜ソチ〜アドレル線（黒海の海岸の線）": {
+"name": "アルマヴィル〜トゥアプセ〜ソチ〜アドレル線（黒海の海岸の線）",
+"color": "#8d1b9c",
+"text": "カフカス山脈をこえて黒海に出て、海のすぐそばを、保養地のソチ、アドレルへ向かう線です。トゥアプセまでは1910年代、ソチまでは1920年代に開業し、アブハジアのスフミの方へ続きます。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"クラスノダール〜ゴリャーチー・クリューチ〜トゥアプセ線": {
+"name": "クラスノダール〜ゴリャーチー・クリューチ〜トゥアプセ線",
+"color": "#5c3091",
+"text": "クラスノダールから、温泉のゴリャーチー・クリューチを通って黒海へぬける線です。1978年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アドレル〜クラスナヤ・ポリャーナ線（ローザ・フートル）": {
+"name": "アドレル〜クラスナヤ・ポリャーナ線（ローザ・フートル）",
+"color": "#24547e",
+"text": "2014年のソチ冬季オリンピックのために造られた、海からスキー場の山へ登る約48kmの線です。長いトンネルと高い橋がならびます。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"クルィムスカヤ〜アナパ・タマン線（クリミア橋方面）": {
+"name": "クルィムスカヤ〜アナパ・タマン線（クリミア橋方面）",
+"color": "#629f21",
+"text": "保養地アナパと、黒海の港タマンへ向かう線です。2019年12月から、ロシアが造った橋で、クリミア半島へ列車が渡っています。クリミアはウクライナの領土で、国連総会はロシアへの編入を認めていません。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ティマショフスカヤ〜クルィムスカヤ・プロトカ線": {
+"name": "ティマショフスカヤ〜クルィムスカヤ・プロトカ線",
+"color": "#652097",
+"text": "コメの産地のクバン川の下流を通る線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ティマショフスカヤ〜アフタリ港線": {
+"name": "ティマショフスカヤ〜アフタリ港線",
+"color": "#8f721e",
+"text": "アゾフ海の町プリモルスコ・アフタルスクへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スターロミンスカヤ〜エイスク線": {
+"name": "スターロミンスカヤ〜エイスク線",
+"color": "#9f2196",
+"text": "アゾフ海の保養地エイスクへ向かう線です。1911年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カフカスカヤ〜スタヴロポリ〜エリスタ線": {
+"name": "カフカスカヤ〜スタヴロポリ〜エリスタ線",
+"color": "#6f962b",
+"text": "クロポトキンのカフカスカヤ駅から、スタヴロポリを通って、チベット仏教の寺のあるカルムイク共和国の中心エリスタへ向かう線です。エリスタまでは1969年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カフカスカヤ〜クラスノダール線": {
+"name": "カフカスカヤ〜クラスノダール線",
+"color": "#67a328",
+"text": "カフカスカヤとクラスノダールを結ぶ線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スヴェトログラード〜ブジョンノフスク〜ゲオルギエフスク線": {
+"name": "スヴェトログラード〜ブジョンノフスク〜ゲオルギエフスク線",
+"color": "#619932",
+"text": "スタヴロポリの草原の町へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ネヴィノムィスカヤ〜ウスチ・ジェグタ線": {
+"name": "ネヴィノムィスカヤ〜ウスチ・ジェグタ線",
+"color": "#85327a",
+"text": "カラチャイ・チェルケス共和国の中心チェルケッスクを通る支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サリスク〜チホレツカヤ〜ヴォルゴグラード線（北カフカス〜ヴォルガ）": {
+"name": "サリスク〜チホレツカヤ〜ヴォルゴグラード線（北カフカス〜ヴォルガ）",
+"color": "#7a2847",
+"text": "チホレツカヤから、サリスク、ドン川の草原を通ってヴォルゴグラードへ向かう線です。1899年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バタイスク〜サリスク線": {
+"name": "バタイスク〜サリスク線",
+"color": "#8e7429",
+"text": "ロストフの近くから、麦の町ゼルノグラードを通ってサリスクへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サリスク〜スヴェトログラード・エゴルルイク方面線": {
+"name": "サリスク〜スヴェトログラード・エゴルルイク方面線",
+"color": "#975320",
+"text": "サリスクから西へ、アゾフ海の方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"クベルレ〜モロゾフスカヤ線": {
+"name": "クベルレ〜モロゾフスカヤ線",
+"color": "#482276",
+"text": "原子力の街ヴォルゴドンスクを通って、ツィムリャンスク湖の近くを走る線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"リハヤ〜モロゾフスカヤ〜ヴォルゴグラード線": {
+"name": "リハヤ〜モロゾフスカヤ〜ヴォルゴグラード線",
+"color": "#411da4",
+"text": "ドンバス炭田と、ヴォルゴグラードを結ぶ線です。1900年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ロストフ〜タガンログ〜ウスペンスカヤ線（ウクライナ方面）": {
+"name": "ロストフ〜タガンログ〜ウスペンスカヤ線（ウクライナ方面）",
+"color": "#211ead",
+"text": "作家チェーホフの生まれた港町タガンログを通って、ウクライナのドネツク地方へ向かう線です。1869年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヴォルゴグラード〜アストラハン線": {
+"name": "ヴォルゴグラード〜アストラハン線",
+"color": "#168256",
+"text": "ヴォルガ川の発電所のダムを渡り、ロケットの試験場カプースチン・ヤールの近くを通って、アストラハンの方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ザヴィターヤ〜ポヤルコヴォ線（アムール川方面）": {
+"name": "ザヴィターヤ〜ポヤルコヴォ線（アムール川方面）",
+"color": "#892d4f",
+"text": "シベリア鉄道から、アムール川の岸のポヤルコヴォへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バルナウルの西の支線（ミハイロフカ・クルンダー）": {
+"name": "バルナウルの西の支線（ミハイロフカ・クルンダー）",
+"color": "#442672",
+"text": "塩やソーダの工場の町へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アバカン〜サヤノゴルスク線": {
+"name": "アバカン〜サヤノゴルスク線",
+"color": "#7c962b",
+"text": "大きなアルミニウム工場の町サヤノゴルスクへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"イルティシスコエ〜チェルラク線": {
+"name": "イルティシスコエ〜チェルラク線",
+"color": "#993252",
+"text": "オムスク州の南へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ディヴノゴルスク線（クラスノヤルスク）": {
+"name": "ディヴノゴルスク線（クラスノヤルスク）",
+"color": "#867f27",
+"text": "エニセイ川の岸を、大きなダムの町ディヴノゴルスクへ向かう線です。奇岩の「ストルブィ」の近くを通ります。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ベロヴォ〜グリエフスク線": {
+"name": "ベロヴォ〜グリエフスク線",
+"color": "#892d83",
+"text": "昔からの製鉄の町グリエフスクへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バイカル線：シェレホフ・イルクーツクの回り道": {
+"name": "バイカル線：シェレホフ・イルクーツクの回り道",
+"color": "#7a1e46",
+"text": "アルミニウム工場の町シェレホフを通る区間です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"イヴデリ〜ポルノーチノエ線": {
+"name": "イヴデリ〜ポルノーチノエ線",
+"color": "#8c6b35",
+"text": "ウラルの北の、昔のマンガン鉱山へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バジェーノヴォ〜アスベスト線": {
+"name": "バジェーノヴォ〜アスベスト線",
+"color": "#678c35",
+"text": "世界でも最大級の石綿（アスベスト）の露天掘りの鉱山へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ニジネヴァルトフスク1〜2線": {
+"name": "ニジネヴァルトフスク1〜2線",
+"color": "#853732",
+"text": "サモトロール油田の街の、貨物の駅へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"プガチョフスク〜クラスノグヴァルデーエツ線（サマーラ〜オレンブルクの南）": {
+"name": "プガチョフスク〜クラスノグヴァルデーエツ線（サマーラ〜オレンブルクの南）",
+"color": "#917e30",
+"text": "サラトフ州の東から、ブズルクの近くへ向かう長い線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"クラースヌィ・クート〜アレクサンドロフ・ガイ線": {
+"name": "クラースヌィ・クート〜アレクサンドロフ・ガイ線",
+"color": "#18248a",
+"text": "カザフスタンの草原へ向かう線です。1895年に、線路の幅1mで開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サマーラ〜ボリシャヤ・チェルニゴフカ線": {
+"name": "サマーラ〜ボリシャヤ・チェルニゴフカ線",
+"color": "#222b76",
+"text": "サマーラ州の南の草原へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シャトキ〜ペルヴォマイスク〜サロフ線": {
+"name": "シャトキ〜ペルヴォマイスク〜サロフ線",
+"color": "#2d9e6a",
+"text": "ソ連で最初の原子爆弾が造られた、いまも許可がないと入れない町サロフへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ニジニー・ノヴゴロド〜バラフナ〜ザヴォールジエ線": {
+"name": "ニジニー・ノヴゴロド〜バラフナ〜ザヴォールジエ線",
+"color": "#1a8093",
+"text": "ヴォルガ川の岸を、紙の町バラフナ、自動車部品の町ザヴォールジエへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アトカルスク〜カリーニンスク線": {
+"name": "アトカルスク〜カリーニンスク線",
+"color": "#762260",
+"text": "サラトフ州の支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"クロトフカ〜セールヌィエ・ヴォードィ線": {
+"name": "クロトフカ〜セールヌィエ・ヴォードィ線",
+"color": "#7a2856",
+"text": "硫黄の温泉の保養地へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"マグニトゴルスク〜シバイ線": {
+"name": "マグニトゴルスク〜シバイ線",
+"color": "#1e7a55",
+"text": "銅の鉱山の町シバイへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"スホベズヴォードノエ〜ラプシャンガ線": {
+"name": "スホベズヴォードノエ〜ラプシャンガ線",
+"color": "#923924",
+"text": "ヴォルガ川の北の森へ向かう線です。昔は、強制収容所の森林鉄道がつながっていました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カーマ川の岸の線（チャイコフスキー・ネフテカムスク）": {
+"name": "カーマ川の岸の線（チャイコフスキー・ネフテカムスク）",
+"color": "#972053",
+"text": "化学と石油の町へ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ムラプタロヴォ〜チュリガン線": {
+"name": "ムラプタロヴォ〜チュリガン線",
+"color": "#272a86",
+"text": "褐炭の町チュリガンへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カレリア地峡の線（ヴィボルグ〜ヒートラ・スヴェトゴルスク・ロセヴォ）": {
+"name": "カレリア地峡の線（ヴィボルグ〜ヒートラ・スヴェトゴルスク・ロセヴォ）",
+"color": "#2d3789",
+"text": "昔はフィンランドだったカレリア地峡の、製紙の町や湖をつなぐ線です。ロセヴォ〜カメンノゴルスクは、高速列車と貨物を分けるために2010年代に造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヤニスヤルヴィ〜ピトキャランタ〜ロデイノエ・ポーレ線": {
+"name": "ヤニスヤルヴィ〜ピトキャランタ〜ロデイノエ・ポーレ線",
+"color": "#6e2672",
+"text": "ラドガ湖の北の岸を回る線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"コチコマ〜レドモゼロ〜コストムクシャ〜キヴィヤルヴィ線": {
+"name": "コチコマ〜レドモゼロ〜コストムクシャ〜キヴィヤルヴィ線",
+"color": "#7e2435",
+"text": "フィンランドとの国境に近い、鉄鉱石の町コストムクシャへの線です。1970年代に、フィンランドと協力して造られました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜ゼレノゴルスク〜プリモルスク〜ヴィボルグ線": {
+"name": "サンクトペテルブルク〜ゼレノゴルスク〜プリモルスク〜ヴィボルグ線",
+"color": "#8c3576",
+"text": "フィンランド湾の岸を通る線です。プリモルスクは、ロシアのバルト海側の大きな石油の港です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜セストロレツク線": {
+"name": "サンクトペテルブルク〜セストロレツク線",
+"color": "#1a9379",
+"text": "フィンランド湾の海水浴場を通る線です。1870〜90年代に開業しました。1921年に、ソ連が捕まえた船の事件で知られるクロンシュタットの島が見えます。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"サンクトペテルブルク〜ラドガ湖線・ネフスカヤ・ドゥブロフカ線（命の道）": {
+"name": "サンクトペテルブルク〜ラドガ湖線・ネフスカヤ・ドゥブロフカ線（命の道）",
+"color": "#861c7e",
+"text": "第二次世界大戦のレニングラード包囲のとき、凍ったラドガ湖の氷の上を渡ってきた食べ物を、町へ運んだ「命の道」の鉄道です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"パヴロフスク〜ノヴォリシノ〜フォルノソヴォ・ヴェリーキー・ノヴゴロド線": {
+"name": "パヴロフスク〜ノヴォリシノ〜フォルノソヴォ・ヴェリーキー・ノヴゴロド線",
+"color": "#309170",
+"text": "サンクトペテルブルクから南へ、森をぬけてノヴゴロドへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ムドゥヴィン・ヴォルクタの環状線": {
+"name": "ムドゥヴィン・ヴォルクタの環状線",
+"color": "#8a224f",
+"text": "炭鉱の町ヴォルクタのまわりを回る、炭鉱の村を結ぶ線です。炭鉱がとじて、村の多くがだれも住まない町になりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ピャオゼロ・レンデルィ方面線": {
+"name": "ピャオゼロ・レンデルィ方面線",
+"color": "#788a22",
+"text": "フィンランドの国境に近い森へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ネーベロフスキー〜ポドボロヴィエ〜ブドゴシチ線": {
+"name": "ネーベロフスキー〜ポドボロヴィエ〜ブドゴシチ線",
+"color": "#9f7f21",
+"text": "レニングラード州の東の森の線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"リュバン・ルィバツコエ〜ムガー線": {
+"name": "リュバン・ルィバツコエ〜ムガー線",
+"color": "#99327e",
+"text": "ネヴァ川の岸を通る線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ウグロフカ〜ボロヴィチ線": {
+"name": "ウグロフカ〜ボロヴィチ線",
+"color": "#778220",
+"text": "耐火れんがの町ボロヴィチへ向かう支線です。1877年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"セベジ〜ポシニ線（ラトヴィア方面）": {
+"name": "セベジ〜ポシニ線（ラトヴィア方面）",
+"color": "#537d2f",
+"text": "ラトヴィアとの国境へ向かう区間です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"コラ〜ヴァエンガ（セヴェロモルスク）線": {
+"name": "コラ〜ヴァエンガ（セヴェロモルスク）線",
+"color": "#2b8234",
+"text": "北方艦隊の基地の町セヴェロモルスクへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ゴトニャ〜ベルゴロド・スームィ方面線": {
+"name": "ゴトニャ〜ベルゴロド・スームィ方面線",
+"color": "#292d8e",
+"text": "クルスク州とベルゴロド州を通って、ウクライナの方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"マルムィジ〜ヴェルホヴィエ線": {
+"name": "マルムィジ〜ヴェルホヴィエ線",
+"color": "#6e6e2a",
+"text": "リヴヌィを通る線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ウネーチャ〜スタロドゥープ〜スゼムカ線": {
+"name": "ウネーチャ〜スタロドゥープ〜スゼムカ線",
+"color": "#822044",
+"text": "ブリャンスク州の南の、森と農地の線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"グラフスカヤ〜アンナ線": {
+"name": "グラフスカヤ〜アンナ線",
+"color": "#9b6026",
+"text": "ヴォロネジの東の黒土の農地へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ボブロフ〜パヴロフスク方面線（ヴォロネジ州）": {
+"name": "ボブロフ〜パヴロフスク方面線（ヴォロネジ州）",
+"color": "#388b93",
+"text": "ドン川の町へ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カシーモフ線": {
+"name": "カシーモフ線",
+"color": "#299720",
+"text": "イスラムの王の都だった古い町カシーモフへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"オホチェフカ〜コルプヌィ線": {
+"name": "オホチェフカ〜コルプヌィ線",
+"color": "#2f287a",
+"text": "クルスク州の支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"カリャジン〜ウグリチ線": {
+"name": "カリャジン〜ウグリチ線",
+"color": "#8a2242",
+"text": "水に沈んだ鐘楼のカリャジンから、古い町ウグリチへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ポニャトフカ〜ロースラヴリ線（ベラルーシ方面）": {
+"name": "ポニャトフカ〜ロースラヴリ線（ベラルーシ方面）",
+"color": "#8a2289",
+"text": "ベラルーシのクリチャウの方へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ジュコフカ〜クレトニャ線": {
+"name": "ジュコフカ〜クレトニャ線",
+"color": "#49a328",
+"text": "ブリャンスク州の森の支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"オヴィニシチェ〜ヴェシエゴンスク線": {
+"name": "オヴィニシチェ〜ヴェシエゴンスク線",
+"color": "#1a1e7e",
+"text": "ルィビンスク湖の岸の古い町ヴェシエゴンスクへ向かう支線です。湖ができる前は、チェレポヴェッツの方へのびる計画がありました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ゴルトヴィン〜オジョールィ線": {
+"name": "ゴルトヴィン〜オジョールィ線",
+"color": "#2b9296",
+"text": "オカ川の町オジョールィへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"イノーコフカ〜インジャヴィノ線・オボヤニ線": {
+"name": "イノーコフカ〜インジャヴィノ線・オボヤニ線",
+"color": "#358c38",
+"text": "中央黒土地方の短い支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"レシェトニコヴォ〜コナコヴォ線": {
+"name": "レシェトニコヴォ〜コナコヴォ線",
+"color": "#8c3565",
+"text": "焼き物と発電所の町コナコヴォへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"セミブラートヴォ〜ガヴリロフ・ヤム線": {
+"name": "セミブラートヴォ〜ガヴリロフ・ヤム線",
+"color": "#21949f",
+"text": "亜麻布の町ガヴリロフ・ヤムへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"タマン・テムリュク方面の新しい貨物線": {
+"name": "タマン・テムリュク方面の新しい貨物線",
+"color": "#227625",
+"text": "クラスノダールを通らずに、黒海の港やクリミア橋の方へ貨物を通す新しい線です。2019年ごろに開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"クルガンナヤ〜シェドク線": {
+"name": "クルガンナヤ〜シェドク線",
+"color": "#7b8532",
+"text": "カフカス山脈のふもとの、石こうと木材の町へ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ベロレチェンスカヤ〜マイコープ〜ハジョフ線": {
+"name": "ベロレチェンスカヤ〜マイコープ〜ハジョフ線",
+"color": "#287a59",
+"text": "アディゲ共和国の中心マイコープを通って、滝と谷のハジョフへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"バタイスク〜アゾフ線": {
+"name": "バタイスク〜アゾフ線",
+"color": "#8628a3",
+"text": "昔の砦の町アゾフへ向かう支線です。1911年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヤンドィキ〜オーリャ港線": {
+"name": "ヤンドィキ〜オーリャ港線",
+"color": "#9c1b72",
+"text": "カスピ海のオーリャ港へ向かう線です。イランやインドとの「南北輸送回廊」のために、2004年に開業しました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ミハイロ・レオンチエフスカヤ〜ネスヴェタイ線": {
+"name": "ミハイロ・レオンチエフスカヤ〜ネスヴェタイ線",
+"color": "#548216",
+"text": "ロストフ州の炭鉱の線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アレクシコヴォ〜ウリュピンスク線": {
+"name": "アレクシコヴォ〜ウリュピンスク線",
+"color": "#913036",
+"text": "ロシアの小ばなしに「いなか町」として出てくるウリュピンスクへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"パラソフカ〜カイサツカヤ〜バスクンチャク線": {
+"name": "パラソフカ〜カイサツカヤ〜バスクンチャク線",
+"color": "#8c8635",
+"text": "カザフスタンの国境に近い草原を走る区間です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ペテルスブルクスコエ〜ブラゴダールノエ線": {
+"name": "ペテルスブルクスコエ〜ブラゴダールノエ線",
+"color": "#2d859e",
+"text": "スタヴロポリの草原の支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ペレドヴァーヤ〜クラースナヤ・グヴァルジヤ線": {
+"name": "ペレドヴァーヤ〜クラースナヤ・グヴァルジヤ線",
+"color": "#7a6a28",
+"text": "スタヴロポリの北の支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"シャムハル〜ブイナクスク線": {
+"name": "シャムハル〜ブイナクスク線",
+"color": "#328999",
+"text": "ダゲスタンの山のふもとの町ブイナクスクへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ミアッス〜ウチャルィ線": {
+"name": "ミアッス〜ウチャルィ線",
+"color": "#3f1c86",
+"text": "銅と亜鉛の鉱山の町ウチャルィへ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ベルジャウシ〜バカル線": {
+"name": "ベルジャウシ〜バカル線",
+"color": "#294c8e",
+"text": "1750年代からほられてきた鉄鉱石の町バカルへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"トルジョーク〜ソブラゴ線": {
+"name": "トルジョーク〜ソブラゴ線",
+"color": "#5828a3",
+"text": "トヴェリ州の森を走る線です。蒸気機関車の列車が走った、なつかしい雰囲気の線として知られます。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ヴャジマ〜ファヤンソヴァヤ〜ブリャンスク線": {
+"name": "ヴャジマ〜ファヤンソヴァヤ〜ブリャンスク線",
+"color": "#201e7a",
+"text": "焼き物の町ファヤンソヴァヤ（キーロフ）を通る線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アルブゾヴォ〜オリョール線": {
+"name": "アルブゾヴォ〜オリョール線",
+"color": "#8c3540",
+"text": "オリョール州とクルスク州の線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"クスタリョフカ〜ヴェルナドフカ線": {
+"name": "クスタリョフカ〜ヴェルナドフカ線",
+"color": "#722663",
+"text": "リャザン州とペンザ州を結ぶ支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ボゴヤヴレンスク〜チェルノヴァヤ線": {
+"name": "ボゴヤヴレンスク〜チェルノヴァヤ線",
+"color": "#223076",
+"text": "タンボフ州の線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ロウヒ〜ピャオゼロ線": {
+"name": "ロウヒ〜ピャオゼロ線",
+"color": "#782b82",
+"text": "カレリアの北の森と湖へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"チェルヌィシェフスク〜ブカチャチャ線": {
+"name": "チェルヌィシェフスク〜ブカチャチャ線",
+"color": "#62358c",
+"text": "昔の炭鉱の町ブカチャチャへ向かう支線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"アチンスク〜キヤ・シャルティリ線": {
+"name": "アチンスク〜キヤ・シャルティリ線",
+"color": "#165d82",
+"text": "アルミニウムの原料の鉱山へ向かう線です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"1": {
+"name": "炭鉱・工場・駅の中の線（カリーニングラード）",
+"color": "#6a6a72",
+"text": "露天掘りの炭鉱や工場、駅の中の線をまとめたものです。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"status": "freight"
+},
+"2": {
+"name": "炭鉱・工場・駅の中の線（カリーニングラード）",
+"color": "#6a6a72",
+"text": "露天掘りの炭鉱や工場、駅の中の線をまとめたものです。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"status": "freight"
+},
+"13": {
+"name": "炭鉱・工場・駅の中の線（カリーニングラード）",
+"color": "#6a6a72",
+"text": "露天掘りの炭鉱や工場、駅の中の線をまとめたものです。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"status": "freight"
+},
+"5": {
+"name": "炭鉱・工場・駅の中の線（カリーニングラード）",
+"color": "#6a6a72",
+"text": "露天掘りの炭鉱や工場、駅の中の線をまとめたものです。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"status": "freight"
+},
+"6": {
+"name": "炭鉱・工場・駅の中の線（カリーニングラード）",
+"color": "#6a6a72",
+"text": "露天掘りの炭鉱や工場、駅の中の線をまとめたものです。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"status": "freight"
+},
+"61": {
+"name": "炭鉱・工場・駅の中の線（カリーニングラード）",
+"color": "#6a6a72",
+"text": "露天掘りの炭鉱や工場、駅の中の線をまとめたものです。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+],
+"status": "freight"
+},
+"Bahnstrecke Gumbinnen–Goldap": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Bahnstrecke Lyck–Insterburg": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Bahnstrecke Wehlau-Bartenstein": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Barten – Gerdauen": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Elchniederungsbahn": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Fischhausener Kreisbahn": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Insterburg-Lyck": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Insterburg–Groß Skaisgirren/Kreuzingen": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Insterburg–Kraupischken/Breitenstein (Ostpr)": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Insterburg–Warnascheln/Warnheide–Trempen": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Juckeln/Buchhof (Ostpr) – Mehlauken/Liebenfelde (Ostpr)": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Kauschen/Horstenau–Wirbeln": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Kleinbahn Tharau–Kreuzburg": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Kleinbahn Tilsit–Mikieten": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Kraupischken/Breitenstein (Ostpr)–Ragnit": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Königsberg (Pr.) – Angerburg": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Königsberg narrow railway": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Königsberger Kleinbahn": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Pillkaller Kleinbahn": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Tilsit–Stallupönen (Ebenrode)": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Warnascheln/Warnheide–Nordenburg Kr. Gerdauen": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Warnascheln/Warnheide–Piontken/Waldkerme": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Wehlau–Friedländer Kreisbahnen": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"Кёнигсбергская малая железная дорога": {
+"name": "東プロイセンの鉄道の跡（カリーニングラード州・廃線）",
+"color": "#7a6a4a",
+"text": "ドイツの東プロイセンだった時代に、農村のすみずみまで走っていた、支線や狭軌の軽便鉄道の跡です。1945年にソ連領になったとき、多くのレールが持ち去られ、なくなりました。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"ウラジオストクの路面電車": {
+"name": "ウラジオストクの路面電車",
+"color": "#827316",
+"text": "ウラジオストクの街を走る路面電車です。1912年に開業しました。いまは1本の線だけが残っています。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ハバロフスクの路面電車": {
+"name": "ハバロフスクの路面電車",
+"color": "#3b1a7e",
+"text": "ハバロフスクの街を走る路面電車です。1956年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"コムソモリスク・ナ・アムーレの路面電車": {
+"name": "コムソモリスク・ナ・アムーレの路面電車",
+"color": "#219f8c",
+"text": "コムソモリスク・ナ・アムーレの街を走る路面電車です。1957年に開業し、2018年に廃止されました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ウラン・ウデの路面電車": {
+"name": "ウラン・ウデの路面電車",
+"color": "#21188a",
+"text": "ウラン・ウデの街を走る路面電車です。1958年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"イルクーツクの路面電車": {
+"name": "イルクーツクの路面電車",
+"color": "#822032",
+"text": "イルクーツクの街を走る路面電車です。1947年に開業しました。日本人の抑留者が線路の工事で働いたと伝えられます。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"アンガルスクの路面電車": {
+"name": "アンガルスクの路面電車",
+"color": "#913042",
+"text": "アンガルスクの街を走る路面電車です。1953年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ウソリエ・シビルスコエの路面電車": {
+"name": "ウソリエ・シビルスコエの路面電車",
+"color": "#326999",
+"text": "ウソリエ・シビルスコエの街を走る路面電車です。1967年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"クラスノヤルスクの路面電車": {
+"name": "クラスノヤルスクの路面電車",
+"color": "#5e247e",
+"text": "クラスノヤルスクの街を走る路面電車です。1958年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"アチンスクの路面電車": {
+"name": "アチンスクの路面電車",
+"color": "#379e2d",
+"text": "アチンスクの街を走る路面電車です。1967年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"チェリョムシキ（サヤノゴルスク）の路面電車": {
+"name": "チェリョムシキ（サヤノゴルスク）の路面電車",
+"color": "#8a5f18",
+"text": "チェリョムシキ（サヤノゴルスク）の街を走る路面電車です。世界でも大きなサヤノ・シュシェンスカヤ水力発電所へ、働く人を無料で運ぶ、めずらしい路面電車です。1991年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ノヴォシビルスクの路面電車": {
+"name": "ノヴォシビルスクの路面電車",
+"color": "#6f2b96",
+"text": "ノヴォシビルスクの街を走る路面電車です。1934年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"トムスクの路面電車": {
+"name": "トムスクの路面電車",
+"color": "#89332d",
+"text": "トムスクの街を走る路面電車です。1949年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ケメロヴォの路面電車": {
+"name": "ケメロヴォの路面電車",
+"color": "#65228a",
+"text": "ケメロヴォの街を走る路面電車です。1940年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ノヴォクズネツクの路面電車": {
+"name": "ノヴォクズネツクの路面電車",
+"color": "#1b589c",
+"text": "ノヴォクズネツクの街を走る路面電車です。1933年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"プロコピエフスクの路面電車": {
+"name": "プロコピエフスクの路面電車",
+"color": "#902b96",
+"text": "プロコピエフスクの街を走る路面電車です。1936年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"オシンニキの路面電車": {
+"name": "オシンニキの路面電車",
+"color": "#43287a",
+"text": "オシンニキの街を走る路面電車です。1960年ごろに開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"バルナウルの路面電車": {
+"name": "バルナウルの路面電車",
+"color": "#7e4024",
+"text": "バルナウルの街を走る路面電車です。1948年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ビイスクの路面電車": {
+"name": "ビイスクの路面電車",
+"color": "#894f2d",
+"text": "ビイスクの街を走る路面電車です。1960年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"オムスクの路面電車": {
+"name": "オムスクの路面電車",
+"color": "#1e2dad",
+"text": "オムスクの街を走る路面電車です。1936年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"エカテリンブルクの路面電車": {
+"name": "エカテリンブルクの路面電車",
+"color": "#20823c",
+"text": "エカテリンブルクの街を走る路面電車です。1929年に開業した、大きな路線網です。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ニジニー・タギルの路面電車": {
+"name": "ニジニー・タギルの路面電車",
+"color": "#40762c",
+"text": "ニジニー・タギルの街を走る路面電車です。1937年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ヴェルフニャヤ・プィシマの路面電車": {
+"name": "ヴェルフニャヤ・プィシマの路面電車",
+"color": "#309182",
+"text": "ヴェルフニャヤ・プィシマの街を走る路面電車です。2022年に、エカテリンブルクとつながる新しい線が開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ヴォルチャンスクの路面電車": {
+"name": "ヴォルチャンスクの路面電車",
+"color": "#168249",
+"text": "ヴォルチャンスクの街を走る路面電車です。人口1万人に満たない小さな町を走る、世界でもめずらしい路面電車です。1951年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"クラスノトゥリインスクの路面電車": {
+"name": "クラスノトゥリインスクの路面電車",
+"color": "#20823c",
+"text": "クラスノトゥリインスクの街を走る路面電車です。1954年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"カメンスク・ウラリスキーの路面電車": {
+"name": "カメンスク・ウラリスキーの路面電車",
+"color": "#9e2d88",
+"text": "カメンスク・ウラリスキーの街を走る路面電車です。昔の路面電車です。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"チェリャビンスクの路面電車": {
+"name": "チェリャビンスクの路面電車",
+"color": "#2c4f76",
+"text": "チェリャビンスクの街を走る路面電車です。1932年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"マグニトゴルスクの路面電車": {
+"name": "マグニトゴルスクの路面電車",
+"color": "#38937a",
+"text": "マグニトゴルスクの街を走る路面電車です。1935年に開業しました。製鉄所の街の、大きな路線網です。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ズラトウストの路面電車": {
+"name": "ズラトウストの路面電車",
+"color": "#1e1b9c",
+"text": "ズラトウストの街を走る路面電車です。1934年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ペルミの路面電車": {
+"name": "ペルミの路面電車",
+"color": "#2d4e89",
+"text": "ペルミの街を走る路面電車です。1929年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"イジェフスクの路面電車": {
+"name": "イジェフスクの路面電車",
+"color": "#462d89",
+"text": "イジェフスクの街を走る路面電車です。1935年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"カザンの路面電車": {
+"name": "カザンの路面電車",
+"color": "#698627",
+"text": "カザンの街を走る路面電車です。1875年に馬の軌道で始まり、1899年に電車になりました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ナーベレジヌィエ・チェルヌィの路面電車": {
+"name": "ナーベレジヌィエ・チェルヌィの路面電車",
+"color": "#743091",
+"text": "ナーベレジヌィエ・チェルヌィの街を走る路面電車です。1973年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ニジネカムスクの路面電車": {
+"name": "ニジネカムスクの路面電車",
+"color": "#7a291e",
+"text": "ニジネカムスクの街を走る路面電車です。1967年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ウファの路面電車": {
+"name": "ウファの路面電車",
+"color": "#2b1e7a",
+"text": "ウファの街を走る路面電車です。1937年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"サラヴァトの路面電車": {
+"name": "サラヴァトの路面電車",
+"color": "#298b8e",
+"text": "サラヴァトの街を走る路面電車です。1957年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"サマーラの路面電車": {
+"name": "サマーラの路面電車",
+"color": "#439f21",
+"text": "サマーラの街を走る路面電車です。1915年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ウリヤノフスクの路面電車": {
+"name": "ウリヤノフスクの路面電車",
+"color": "#854132",
+"text": "ウリヤノフスクの街を走る路面電車です。1954年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"サラトフの路面電車": {
+"name": "サラトフの路面電車",
+"color": "#865c27",
+"text": "サラトフの街を走る路面電車です。1908年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ニジニー・ノヴゴロドの路面電車": {
+"name": "ニジニー・ノヴゴロドの路面電車",
+"color": "#167e82",
+"text": "ニジニー・ノヴゴロドの街を走る路面電車です。1896年に、いまのロシアの土地で最初の路面電車として開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ジェルジンスクの路面電車": {
+"name": "ジェルジンスクの路面電車",
+"color": "#71287a",
+"text": "ジェルジンスクの街を走る路面電車です。1933年に開業し、2015年に廃止されました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"オルスクの路面電車": {
+"name": "オルスクの路面電車",
+"color": "#225976",
+"text": "オルスクの街を走る路面電車です。1948年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ノヴォトロイツクの路面電車": {
+"name": "ノヴォトロイツクの路面電車",
+"color": "#658a22",
+"text": "ノヴォトロイツクの街を走る路面電車です。1956年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"サンクトペテルブルクの路面電車": {
+"name": "サンクトペテルブルクの路面電車",
+"color": "#5c358c",
+"text": "サンクトペテルブルクの街を走る路面電車です。1907年9月に電車が開業しました。昔は世界でいちばん長い路面電車の路線網を持つ街でした。レニングラード包囲のとき、止まった電車が1942年4月にまた走り出し、人々をはげましました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"チェレポヴェッツの路面電車": {
+"name": "チェレポヴェッツの路面電車",
+"color": "#7d2f34",
+"text": "チェレポヴェッツの街を走る路面電車です。1956年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"カリーニングラードの路面電車": {
+"name": "カリーニングラードの路面電車",
+"color": "#677a28",
+"text": "カリーニングラードの街を走る路面電車です。ドイツの時代のケーニヒスベルクで、1895年に電車が走り始めました。線路の幅は1mです。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"アルハンゲリスクの路面電車": {
+"name": "アルハンゲリスクの路面電車",
+"color": "#7d3e2f",
+"text": "アルハンゲリスクの街を走る路面電車です。1916年に開業した、世界でいちばん北の路面電車の1つでした。2004年に廃止されました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"モスクワの路面電車": {
+"name": "モスクワの路面電車",
+"color": "#1e7a55",
+"text": "モスクワの街を走る路面電車です。1899年に電車が開業しました。新しい低い床の電車がたくさん走っています。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"トゥーラの路面電車": {
+"name": "トゥーラの路面電車",
+"color": "#724226",
+"text": "トゥーラの街を走る路面電車です。1927年に電車が開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"トヴェリの路面電車": {
+"name": "トヴェリの路面電車",
+"color": "#82502b",
+"text": "トヴェリの街を走る路面電車です。1901年に開業し、2018年に廃止されました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"スモレンスクの路面電車": {
+"name": "スモレンスクの路面電車",
+"color": "#269c1b",
+"text": "スモレンスクの街を走る路面電車です。1901年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"オリョールの路面電車": {
+"name": "オリョールの路面電車",
+"color": "#451b9c",
+"text": "オリョールの街を走る路面電車です。1898年に開業した、いまのロシアで古い路面電車の1つです。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"クルスクの路面電車": {
+"name": "クルスクの路面電車",
+"color": "#8e6129",
+"text": "クルスクの街を走る路面電車です。1898年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"リペツクの路面電車": {
+"name": "リペツクの路面電車",
+"color": "#219f3e",
+"text": "リペツクの街を走る路面電車です。1947年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"スタールィ・オスコルの路面電車": {
+"name": "スタールィ・オスコルの路面電車",
+"color": "#342786",
+"text": "スタールィ・オスコルの街を走る路面電車です。1981年に開業した、街と製鉄所を結ぶ速い路面電車です。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"コロムナの路面電車": {
+"name": "コロムナの路面電車",
+"color": "#99a823",
+"text": "コロムナの街を走る路面電車です。1948年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ノギンスクの路面電車": {
+"name": "ノギンスクの路面電車",
+"color": "#35538c",
+"text": "ノギンスクの街を走る路面電車です。1924年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"イヴァノヴォの路面電車": {
+"name": "イヴァノヴォの路面電車",
+"color": "#659720",
+"text": "イヴァノヴォの街を走る路面電車です。1934年に開業し、2008年に廃止されました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ヤロスラヴリの路面電車": {
+"name": "ヤロスラヴリの路面電車",
+"color": "#1b9c88",
+"text": "ヤロスラヴリの街を走る路面電車です。1900年に開業しました。民間の会社が、新しい電車に作りかえました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"リャザンの路面電車": {
+"name": "リャザンの路面電車",
+"color": "#722668",
+"text": "リャザンの街を走る路面電車です。1963年に開業し、2010年に廃止されました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ヴォロネジの路面電車": {
+"name": "ヴォロネジの路面電車",
+"color": "#993265",
+"text": "ヴォロネジの街を走る路面電車です。1926年に開業し、2009年に廃止されました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"クラスノダールの路面電車": {
+"name": "クラスノダールの路面電車",
+"color": "#382097",
+"text": "クラスノダールの街を走る路面電車です。1900年に開業しました。お客が多く、新しい線がどんどん延びています。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ロストフ・ナ・ドヌーの路面電車": {
+"name": "ロストフ・ナ・ドヌーの路面電車",
+"color": "#287a63",
+"text": "ロストフ・ナ・ドヌーの街を走る路面電車です。1902年に電車が開業しました。線路の幅は、ロシアではめずらしい1,435mmです。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"タガンログの路面電車": {
+"name": "タガンログの路面電車",
+"color": "#892d88",
+"text": "タガンログの街を走る路面電車です。1932年に開業しました。民間の会社が、2020年代に全部を新しくしました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ノヴォチェルカッスクの路面電車": {
+"name": "ノヴォチェルカッスクの路面電車",
+"color": "#682d89",
+"text": "ノヴォチェルカッスクの街を走る路面電車です。1954年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"シャフトゥイの路面電車": {
+"name": "シャフトゥイの路面電車",
+"color": "#269b56",
+"text": "シャフトゥイの街を走る路面電車です。1932年に開業し、2001年に廃止されました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ヴォルゴグラードの路面電車": {
+"name": "ヴォルゴグラードの路面電車",
+"color": "#972096",
+"text": "ヴォルゴグラードの街を走る路面電車です。1913年に開業しました。地下の区間を持つ「メトロトラム」が1984年に開業し、『フォーブス』誌に世界の面白い路面電車の1つとして選ばれました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ヴォルシスキーの路面電車": {
+"name": "ヴォルシスキーの路面電車",
+"color": "#8e2f29",
+"text": "ヴォルシスキーの街を走る路面電車です。1963年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"アストラハンの路面電車": {
+"name": "アストラハンの路面電車",
+"color": "#935438",
+"text": "アストラハンの街を走る路面電車です。1900年に開業し、2007年に廃止されました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ピャチゴルスクの路面電車": {
+"name": "ピャチゴルスクの路面電車",
+"color": "#2d2492",
+"text": "ピャチゴルスクの街を走る路面電車です。1903年に開業した、温泉の町の路面電車です。線路の幅は1mです。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ウラジカフカスの路面電車": {
+"name": "ウラジカフカスの路面電車",
+"color": "#29598e",
+"text": "ウラジカフカスの街を走る路面電車です。1904年に開業しました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"グローズヌィの路面電車": {
+"name": "グローズヌィの路面電車",
+"color": "#353e8c",
+"text": "グローズヌィの街を走る路面電車です。1932年に開業し、1994年からの戦争で壊れて、なくなりました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"ノヴォロシースクの路面電車": {
+"name": "ノヴォロシースクの路面電車",
+"color": "#741e8f",
+"text": "ノヴォロシースクの街を走る路面電車です。1934年に開業し、1968年に廃止されました。",
+"src": [
+[
+"Trams in Russia - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
+]
+]
+},
+"そのほかの路面電車（カリーニングラード）": {
+"name": "そのほかの路面電車（カリーニングラード）",
+"color": "#8a5a4a",
+"text": "街の路面電車のうち、上のどれにも入らないものです。"
+},
+"1ЧСП": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Bahnstrecke Kaliningrad – Insterburg": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Kaliningrad–Bagrationovsk railway line": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Klaipėda - Pagėgiai": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Korsze - Красновка": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Linia kolejowa nr 597: Mamonowo - Granica Państwa (Braniewo)": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Linia kolejowa nr 598: Mamonowo - Granica Państwa (Braniewo SZ)": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Довоенный железнодорожный мост": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Нестеров - Краснолесье": {
+"name": "ネステロフ〜クラスノレシエ線",
+"color": "#861c23",
+"text": "OpenStreetMapに登録されている線の、上の幹線・支線からはなれた区間です。",
+"src": [
+[
+"Russian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Russian_Railways"
+]
+]
+},
+"20В": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"4А": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"9 обв.": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Anschluss Brauerei": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Anschluss Ziegelei": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Пролетарская улица": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Linia kolejowa nr 596: Żeleznodorożnyj - Granica Państwa (Anielin Gradowo SZ)": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Довоенный путепровод": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Железнодорожный мост": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Северный железнодорожный мост": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Южный железнодорожный мост": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"улица 9-го Апреля": {
+"name": "短い線・近道の線（カリーニングラード）",
+"color": "#8a96a0",
+"text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+}
+},
+"stations": {
+"Лермонтово": {
+"name": "レルモントヴォ"
+},
+"Синявино": {
+"name": "シニャヴィノ"
+},
+"Чернышевское": {
+"name": "チェルヌイシェフスコエ"
+},
+"Дорожный": {
+"name": "ドロジヌイ"
+},
+"Рябиновка": {
+"name": "リャビノフカ"
+},
+"Каштановка": {
+"name": "カシュタノフカ"
+},
+"Муромское": {
+"name": "ムロムスコエ"
+},
+"Сосновка": {
+"name": "ソスノフカ"
+},
+"Зеленоградск 2": {
+"name": "ゼレノグラドスク・2"
+},
+"Зеленоградск-Новый": {
+"name": "ゼレノグラドスク・ノーヴイ"
+},
+"Пост-Восточный": {
+"name": "信号所・東"
+},
+"Малиновка": {
+"name": "マリノフカ"
+},
+"1192 км": {
+"name": "1192km地点"
+},
+"Междуречье": {
+"name": "メジドゥレチエ"
+},
+"Пастухово": {
+"name": "パストゥホヴォ"
+},
+"Черняховск": {
+"name": "チェルニャホフスク"
+},
+"Пушкарёво": {
+"name": "プシュカリョヴォ"
+},
+"Знаменск": {
+"name": "ズナメンスク"
+},
+"Гвардейск": {
+"name": "グヴァルデイスク"
+},
+"1252 км": {
+"name": "1252km地点"
+},
+"Озерки-Новые": {
+"name": "オゼルキ・ノヴィエ"
+},
+"Комсомольск-Западный": {
+"name": "コムソモリスク・西"
+},
+"1271 км": {
+"name": "1271km地点"
+},
+"Луговое-Новое": {
+"name": "ルゴヴォエ・ノヴォエ"
+},
+"Айвазовский": {
+"name": "アイヴァゾフスキー"
+},
+"Калининград-Пассажирский": {
+"name": "カリーニングラード・旅客駅"
+},
+"Ангарская": {
+"name": "アンガルスカヤ"
+},
+"Дзержинская-Новая": {
+"name": "ドゼルジンスカヤ・ノーヴァヤ"
+},
+"Новое Лесное": {
+"name": "ノヴォエ・レスノエ"
+},
+"Отважное": {
+"name": "オトヴァジノエ"
+},
+"Владимиров": {
+"name": "ヴラジミロフ"
+},
+"Хуторская": {
+"name": "フトルスカヤ"
+},
+"20 км": {
+"name": "20km地点"
+},
+"21 км": {
+"name": "21km地点"
+},
+"Стрельня-Новая": {
+"name": "ストレルニャ・ノーヴァヤ"
+},
+"Багратионовск": {
+"name": "バグラチオノフスク"
+},
+"Железнодорожный": {
+"name": "ジェレズノドロジヌイ"
+},
+"Озерки-Вольные": {
+"name": "オゼルキ・ヴォルヌイエ"
+},
+"Мозырь-Новый": {
+"name": "モズィリ・ノーヴイ"
+},
+"Фрунзенское": {
+"name": "フルンゼンスコエ"
+},
+"Листовое": {
+"name": "リストヴォエ"
+},
+"8 км": {
+"name": "8km地点"
+},
+"Красновка": {
+"name": "クラスノフカ"
+},
+"Мамоново": {
+"name": "マモノヴォ"
+},
+"Нестеров": {
+"name": "ネステロフ"
+},
+"Краснолесье": {
+"name": "クラスノレシエ"
+},
+"Szczurkowo / Szyrokoje": {
+"name": "Szczurkowo・Szyrokoje"
+},
+"Kotzlauken": {
+"name": "Kotzlauken"
+},
+"Arissau": {
+"name": "Arissau"
+},
+"Thierenberg": {
+"name": "Thierenberg"
+},
+"Norgau": {
+"name": "Norgau"
+},
+"Kallen": {
+"name": "Kallen"
+},
+"Парусное": {
+"name": "パルスノエ"
+},
+"Piplin": {
+"name": "Piplin"
+},
+"Schirwindt": {
+"name": "Schirwindt"
+},
+"Jodupönen": {
+"name": "Jodupönen"
+},
+"Groß Warrupönen (Lindenhof)": {
+"name": "Groß・Warrupönen"
+},
+"Lindicken (Kr Pillkallen)": {
+"name": "Lindicken"
+},
+"Groß Naujehnen": {
+"name": "Groß・Naujehnen"
+},
+"Kruschinehlen": {
+"name": "Kruschinehlen"
+},
+"Kailen": {
+"name": "Kailen"
+},
+"Willuhnen": {
+"name": "Willuhnen"
+},
+"Bilden": {
+"name": "Bilden"
+},
+"Heinrichshof": {
+"name": "Heinrichshof"
+},
+"Центральный парк": {
+"name": "中央・パルク"
+},
+"Кинотеатр \"Заря\"": {
+"name": "キノテアトル・ザリャ"
+},
+"Зоопарк": {
+"name": "ゾオパルク"
+},
+"Драматический театр": {
+"name": "ドラマチチェスキー・テアトル"
+},
+"улица Черняховского": {
+"name": "ウリツァ・チェルニャホフスコヴォ"
+},
+"Центральный рынок": {
+"name": "中央・ルイノク"
+},
+"Пролетарская улица": {
+"name": "プロレタルスカヤ・ウリツァ"
+},
+"улица 9 Апреля": {
+"name": "ウリツァ・9・アプレリャ"
+},
+"Областная больница": {
+"name": "オブラスナヤ・ボルニツァ"
+},
+"улица Фрунзе": {
+"name": "ウリツァ・フルンゼ"
+},
+"Улица Фрунзе": {
+"name": "ウリツァ・フルンゼ"
+},
+"универсам «Московский»": {
+"name": "ウニヴェルサム・モスコフスキー"
+},
+"Рыбная деревня": {
+"name": "ルイブナヤ・デレヴニャ"
+},
+"Набережная Ветеранов": {
+"name": "ナベレジナヤ・ヴェテラノフ"
+},
+"Улица Большая Песочная": {
+"name": "ウリツァ・ボルシャヤ・ペソチナヤ"
+},
+"Областная филармония": {
+"name": "オブラスナヤ・フィラルモニヤ"
+},
+"проспект Калинина": {
+"name": "プロスペクト・カリニナ"
+},
+"Южный вокзал": {
+"name": "南・駅"
+},
+"Бассейная улица (посадка)": {
+"name": "バッセイナヤ・ウリツァ"
+},
+"проспект Мира": {
+"name": "プロスペクト・ミラ"
+},
+"улица Каштановая аллея": {
+"name": "ウリツァ・カシュタノヴァヤ・アレヤ"
+},
+"Коммунальная улица": {
+"name": "コンムナルナヤ・ウリツァ"
+},
+"Красная улица": {
+"name": "クラスナヤ・ウリツァ"
+},
+"улица космонавта Леонова": {
+"name": "ウリツァ・コスモナフタ・レオノヴァ"
+},
+"улица лейтенанта Яналова": {
+"name": "ウリツァ・レイテナンタ・ヤナロヴァ"
+},
+"Нарвская улица": {
+"name": "ナルフスカヤ・ウリツァ"
+},
+"улица Кирова": {
+"name": "ウリツァ・キロヴァ"
+},
+"Северный вокзал": {
+"name": "北・駅"
+},
+"Рыбная Деревня": {
+"name": "ルイブナヤ・デレヴニャ"
+},
+"Набережная ветеранов": {
+"name": "ナベレジナヤ・ヴェテラノフ"
+},
+"Аллея смелых": {
+"name": "アレヤ・スメルイフ"
+},
+"ЖБИ-2": {
+"name": "ジビ・2"
+},
+"улица Дзержинского": {
+"name": "ウリツァ・ドゼルジンスコヴォ"
+},
+"улица Дюнная (высадка)": {
+"name": "ウリツァ・ジュンナヤ"
+},
+"ул. Гоголя": {
+"name": "ウル・ゴゴリャ"
+},
+"ул. Тельмана": {
+"name": "ウル・テルマナ"
+},
+"Взморье-Новое": {
+"name": "ヴズモリエ・ノヴォエ"
+},
+"Долгоруково-Западное": {
+"name": "ドルゴルコヴォ・ザパドノエ"
+},
+"Донское-Новое": {
+"name": "ドンスコエ・ノヴォエ"
+},
+"Отрадное": {
+"name": "オトラドノエ"
+},
+"Русское": {
+"name": "ルッスコエ"
+},
+"Walddorf": {
+"name": "Walddorf"
+},
+"Гусев": {
+"name": "グセフ"
+},
+"Западный-Новый": {
+"name": "西・ノーヴイ"
+},
+"Калининград-Мамоновский": {
+"name": "カリーニングラード・マモノフスキー"
+},
+"Кутузово-Новое": {
+"name": "クトゥゾヴォ・ノヴォエ"
+},
+"Советск": {
+"name": "ソヴェトスク"
+},
+"13 км": {
+"name": "13km地点"
+},
+"Переславское-Западное": {
+"name": "ペレスラフスコエ・ザパドノエ"
+},
+"Люблино-Новое": {
+"name": "リュブリノ・ノヴォエ"
+},
+"Кострово": {
+"name": "コストロヴォ"
+},
+"Балтийск (паром)": {
+"name": "バルチイスク"
+},
+"Балтийский Лес": {
+"name": "バルチイスキー・レス"
+},
+"Ленинский проспект": {
+"name": "レニンスキー・プロスペクト"
+},
+"Трамвайное депо": {
+"name": "トラムヴァイノエ・デポ"
+},
+"Гостиница «Калининград»": {
+"name": "ゴスチニツァ・カリーニングラード"
+},
+"Дворец бракосочетаний": {
+"name": "ドヴォレツ・ブラコソチェタニー"
+},
+"1298 км": {
+"name": "1298km地点"
+},
+"1333 км": {
+"name": "1333km地点"
+},
+"18 км": {
+"name": "18km地点"
+},
+"26 км": {
+"name": "26km地点"
+},
+"33 км": {
+"name": "33km地点"
+},
+"45 км": {
+"name": "45km地点"
+},
+"Perteltnicken": {
+"name": "Perteltnicken"
+},
+"Балтийск": {
+"name": "バルチイスク"
+},
+"Березовая": {
+"name": "ベレゾヴァヤ"
+},
+"Брусничная": {
+"name": "ブルスニチナヤ"
+},
+"Голубево": {
+"name": "ゴルベヴォ"
+},
+"Дружное-Западное": {
+"name": "ドルジノエ・ザパドノエ"
+},
+"Елизаветинская": {
+"name": "エリザヴェチンスカヤ"
+},
+"Застава": {
+"name": "ザスタヴァ"
+},
+"Знаменка-Новая": {
+"name": "ズナメンカ・ノーヴァヤ"
+},
+"Калининград-Северный": {
+"name": "カリーニングラード・北"
+},
+"Калининград-Сортировочный": {
+"name": "カリーニングラード・操車場"
+},
+"Калининградец": {
+"name": "カリニングラデツ"
+},
+"Киевская": {
+"name": "キエフスカヤ"
+},
+"Колосовка-Западная": {
+"name": "コロソフカ・西"
+},
+"Куликово": {
+"name": "クリコヴォ"
+},
+"Ладушкин": {
+"name": "ラドゥシュキン"
+},
+"Ласкино": {
+"name": "ラスキノ"
+},
+"Лесное-Новое": {
+"name": "レスノエ・ノヴォエ"
+},
+"Мечниково": {
+"name": "メチニコヴォ"
+},
+"Мушкино": {
+"name": "ムシュキノ"
+},
+"Ново-Московское": {
+"name": "ノヴォ・モスコフスコエ"
+},
+"Пионерский Курорт": {
+"name": "ピオネルスキー・クロルト"
+},
+"Приморск-Новый": {
+"name": "プリモルスク・ノーヴイ"
+},
+"Приморское-Новое": {
+"name": "プリモルスコエ・ノヴォエ"
+},
+"Прохладный": {
+"name": "プロフラドヌイ"
+},
+"Романово": {
+"name": "ロマノヴォ"
+},
+"Рощино": {
+"name": "ロシチノ"
+},
+"Светлогорcк-2": {
+"name": "スヴェトロゴルク・2"
+},
+"Светлогорск-1": {
+"name": "スヴェトロゴルスク・1"
+},
+"Светлое": {
+"name": "スヴェトロエ"
+},
+"Сосновый Бор": {
+"name": "ソスノヴィー・ボル"
+},
+"Улица генерала Челнокова": {
+"name": "ウリツァ・ゲネララ・チェルノコヴァ"
+},
+"Чкаловск-Западный": {
+"name": "チカロフスク・西"
+},
+"Шиповка": {
+"name": "シポフカ"
+},
+"Сокольники": {
+"name": "ソコルニキ"
+},
+"Сокольники-Новые": {
+"name": "ソコルニキ・ノヴィエ"
+},
+"Гурьевск-Центральный": {
+"name": "グリエフスク・中央"
+},
+"Гурьевск-Новый": {
+"name": "グリエフスク・ノーヴイ"
+},
+"Константиновка": {
+"name": "コンスタンチノフカ"
+},
+"Баевка-1": {
+"name": "バエフカ・1"
+},
+"Баевка-2": {
+"name": "バエフカ・2"
+},
+"Добрино": {
+"name": "ドブリノ"
+},
+"Славянское": {
+"name": "スラヴャンスコエ"
+},
+"Полесск": {
+"name": "ポレッスク"
+},
+"Шолохово": {
+"name": "ショロホヴォ"
+},
+"Петино": {
+"name": "ペチノ"
+},
+"Богатово": {
+"name": "ボガトヴォ"
+},
+"Залесье": {
+"name": "ザレシエ"
+},
+"Большаково": {
+"name": "ボルシャコヴォ"
+},
+"Орлиный Лес-2": {
+"name": "オルリヌイ・レス・2"
+},
+"Веселовка": {
+"name": "ヴェセロフカ"
+},
+"Овражная-Новая": {
+"name": "オヴラジナヤ・ノーヴァヤ"
+},
+"Орлиный Лес": {
+"name": "オルリヌイ・レス"
+},
+"Шувалово": {
+"name": "シュヴァロヴォ"
+},
+"Калужское": {
+"name": "カルジスコエ"
+},
+"Славск": {
+"name": "スラフスク"
+},
+"Щегловка-Новая": {
+"name": "シチェグロフカ・ノーヴァヤ"
+},
+"Ржевское": {
+"name": "ルジェフスコエ"
+},
+"119 км": {
+"name": "119km地点"
+},
+"Барсуковка": {
+"name": "バルスコフカ"
+},
+"Артемовка": {
+"name": "アルテモフカ"
+},
+"Вишневое": {
+"name": "ヴィシュネヴォエ"
+},
+"Жилино-Новое": {
+"name": "ジリノ・ノヴォエ"
+},
+"Дивное-Новое": {
+"name": "ジヴノエ・ノヴォエ"
+},
+"Липово": {
+"name": "リポヴォ"
+},
+"Неман-Новый": {
+"name": "ネマン・ノーヴイ"
+},
+"Подгоровка": {
+"name": "ポドゴロフカ"
+}
+},
+"dropStations": [],
+"near": [
+{
+"match": "(.*[Тт]рамва.*|.*登録がない(路面電車|ライトレール).*|\\d+: .*|2С|(Бештау|Белая ромашка|улица Георгиевская) - .*|.*(Маяковского|Западное кольцо).*)",
+"cities": [
+[
+"ウラジオストクの路面電車",
+131.93,
+43.13
+],
+[
+"ハバロフスクの路面電車",
+135.08,
+48.5
+],
+[
+"コムソモリスク・ナ・アムーレの路面電車",
+137.0,
+50.55
+],
+[
+"ウラン・ウデの路面電車",
+107.6,
+51.83
+],
+[
+"イルクーツクの路面電車",
+104.28,
+52.27
+],
+[
+"アンガルスクの路面電車",
+103.89,
+52.53
+],
+[
+"ウソリエ・シビルスコエの路面電車",
+103.64,
+52.75
+],
+[
+"クラスノヤルスクの路面電車",
+92.95,
+56.01
+],
+[
+"アチンスクの路面電車",
+90.5,
+56.27
+],
+[
+"チェリョムシキ（サヤノゴルスク）の路面電車",
+91.42,
+52.85
+],
+[
+"ノヴォシビルスクの路面電車",
+82.92,
+55.03
+],
+[
+"トムスクの路面電車",
+84.96,
+56.49
+],
+[
+"ケメロヴォの路面電車",
+86.09,
+55.35
+],
+[
+"ノヴォクズネツクの路面電車",
+87.13,
+53.77
+],
+[
+"プロコピエフスクの路面電車",
+86.75,
+53.89
+],
+[
+"オシンニキの路面電車",
+87.34,
+53.62
+],
+[
+"バルナウルの路面電車",
+83.77,
+53.35
+],
+[
+"ビイスクの路面電車",
+85.21,
+52.54
+],
+[
+"オムスクの路面電車",
+73.37,
+54.98
+],
+[
+"エカテリンブルクの路面電車",
+60.6,
+56.84
+],
+[
+"ニジニー・タギルの路面電車",
+59.97,
+57.92
+],
+[
+"ヴェルフニャヤ・プィシマの路面電車",
+60.58,
+56.97
+],
+[
+"ヴォルチャンスクの路面電車",
+60.08,
+59.94
+],
+[
+"クラスノトゥリインスクの路面電車",
+60.19,
+59.77
+],
+[
+"カメンスク・ウラリスキーの路面電車",
+61.93,
+56.41
+],
+[
+"チェリャビンスクの路面電車",
+61.4,
+55.16
+],
+[
+"マグニトゴルスクの路面電車",
+59.0,
+53.41
+],
+[
+"ズラトウストの路面電車",
+59.67,
+55.17
+],
+[
+"ペルミの路面電車",
+56.25,
+58.01
+],
+[
+"イジェフスクの路面電車",
+53.2,
+56.85
+],
+[
+"カザンの路面電車",
+49.12,
+55.79
+],
+[
+"ナーベレジヌィエ・チェルヌィの路面電車",
+52.4,
+55.74
+],
+[
+"ニジネカムスクの路面電車",
+51.82,
+55.63
+],
+[
+"ウファの路面電車",
+55.97,
+54.73
+],
+[
+"サラヴァトの路面電車",
+55.92,
+53.36
+],
+[
+"サマーラの路面電車",
+50.15,
+53.2
+],
+[
+"ウリヤノフスクの路面電車",
+48.4,
+54.32
+],
+[
+"サラトフの路面電車",
+46.03,
+51.53
+],
+[
+"ニジニー・ノヴゴロドの路面電車",
+44.0,
+56.32
+],
+[
+"ジェルジンスクの路面電車",
+43.45,
+56.24
+],
+[
+"オルスクの路面電車",
+58.56,
+51.2
+],
+[
+"ノヴォトロイツクの路面電車",
+58.33,
+51.2
+],
+[
+"サンクトペテルブルクの路面電車",
+30.32,
+59.95
+],
+[
+"チェレポヴェッツの路面電車",
+37.9,
+59.13
+],
+[
+"カリーニングラードの路面電車",
+20.5,
+54.71
+],
+[
+"アルハンゲリスクの路面電車",
+40.55,
+64.55
+],
+[
+"モスクワの路面電車",
+37.62,
+55.75
+],
+[
+"トゥーラの路面電車",
+37.62,
+54.19
+],
+[
+"トヴェリの路面電車",
+35.9,
+56.86
+],
+[
+"スモレンスクの路面電車",
+32.05,
+54.78
+],
+[
+"オリョールの路面電車",
+36.07,
+52.97
+],
+[
+"クルスクの路面電車",
+36.19,
+51.73
+],
+[
+"リペツクの路面電車",
+39.6,
+52.6
+],
+[
+"スタールィ・オスコルの路面電車",
+37.84,
+51.3
+],
+[
+"コロムナの路面電車",
+38.77,
+55.08
+],
+[
+"ノギンスクの路面電車",
+38.44,
+55.86
+],
+[
+"イヴァノヴォの路面電車",
+40.98,
+57.0
+],
+[
+"ヤロスラヴリの路面電車",
+39.89,
+57.63
+],
+[
+"リャザンの路面電車",
+39.7,
+54.63
+],
+[
+"ヴォロネジの路面電車",
+39.2,
+51.67
+],
+[
+"クラスノダールの路面電車",
+38.98,
+45.04
+],
+[
+"ロストフ・ナ・ドヌーの路面電車",
+39.7,
+47.23
+],
+[
+"タガンログの路面電車",
+38.9,
+47.22
+],
+[
+"ノヴォチェルカッスクの路面電車",
+40.1,
+47.42
+],
+[
+"シャフトゥイの路面電車",
+40.21,
+47.7
+],
+[
+"ヴォルゴグラードの路面電車",
+44.5,
+48.72
+],
+[
+"ヴォルシスキーの路面電車",
+44.77,
+48.79
+],
+[
+"アストラハンの路面電車",
+48.03,
+46.35
+],
+[
+"ピャチゴルスクの路面電車",
+43.06,
+44.04
+],
+[
+"ウラジカフカスの路面電車",
+44.68,
+43.03
+],
+[
+"グローズヌィの路面電車",
+45.69,
+43.32
+],
+[
+"ノヴォロシースクの路面電車",
+37.77,
+44.72
+]
+],
+"other": "そのほかの路面電車（カリーニングラード）",
+"radius": 0.45
+}
+],
+"assign": [
+{
+"match": "(?!(?:1|13|2|5|6|61|Bahnstrecke\\ Gumbinnen–Goldap|Bahnstrecke\\ Lyck–Insterburg|Bahnstrecke\\ Wehlau\\-Bartenstein|Barten\\ –\\ Gerdauen|Elchniederungsbahn|Fischhausener\\ Kreisbahn|Insterburg\\-Lyck|Insterburg–Groß\\ Skaisgirren/Kreuzingen|Insterburg–Kraupischken/Breitenstein\\ \\(Ostpr\\)|Insterburg–Warnascheln/Warnheide–Trempen|Juckeln/Buchhof\\ \\(Ostpr\\)\\ –\\ Mehlauken/Liebenfelde\\ \\(Ostpr\\)|Kauschen/Horstenau–Wirbeln|Kleinbahn\\ Tharau–Kreuzburg|Kleinbahn\\ Tilsit–Mikieten|Kraupischken/Breitenstein\\ \\(Ostpr\\)–Ragnit|Königsberg\\ \\(Pr\\.\\)\\ –\\ Angerburg|Königsberg\\ narrow\\ railway|Königsberger\\ Kleinbahn|Pillkaller\\ Kleinbahn|Tilsit–Stallupönen\\ \\(Ebenrode\\)|Warnascheln/Warnheide–Nordenburg\\ Kr\\.\\ Gerdauen|Warnascheln/Warnheide–Piontken/Waldkerme|Wehlau–Friedländer\\ Kreisbahnen|Кёнигсбергская\\ малая\\ железная\\ дорога|Трамвай\\ №\\ 3:\\ ЦПКИО\\ \\-\\ Южный\\ вокзал|Трамвай\\ №\\ 5:\\ улица\\ Бассейная\\ =>\\ улица\\ Дюнная|そのほかの路面電車（カリーニングラード）|アストラハンの路面電車|アチンスクの路面電車|アルハンゲリスクの路面電車|アンガルスクの路面電車|イジェフスクの路面電車|イルクーツクの路面電車|イヴァノヴォの路面電車|ウソリエ・シビルスコエの路面電車|ウファの路面電車|ウラジオストクの路面電車|ウラジカフカスの路面電車|ウラン・ウデの路面電車|ウリヤノフスクの路面電車|エカテリンブルクの路面電車|オシンニキの路面電車|オムスクの路面電車|オリョールの路面電車|オルスクの路面電車|カザンの路面電車|カメンスク・ウラリスキーの路面電車|カリーニングラードの路面電車|クラスノダールの路面電車|クラスノトゥリインスクの路面電車|クラスノヤルスクの路面電車|クルスクの路面電車|グローズヌィの路面電車|ケメロヴォの路面電車|コムソモリスク・ナ・アムーレの路面電車|コロムナの路面電車|サマーラの路面電車|サラトフの路面電車|サラヴァトの路面電車|サンクトペテルブルクの路面電車|シャフトゥイの路面電車|ジェルジンスクの路面電車|スタールィ・オスコルの路面電車|スモレンスクの路面電車|ズラトウストの路面電車|タガンログの路面電車|チェリャビンスクの路面電車|チェリョムシキ（サヤノゴルスク）の路面電車|チェレポヴェッツの路面電車|トゥーラの路面電車|トムスクの路面電車|トヴェリの路面電車|ナーベレジヌィエ・チェルヌィの路面電車|ニジニー・タギルの路面電車|ニジニー・ノヴゴロドの路面電車|ニジネカムスクの路面電車|ノギンスクの路面電車|ノヴォクズネツクの路面電車|ノヴォシビルスクの路面電車|ノヴォチェルカッスクの路面電車|ノヴォトロイツクの路面電車|ノヴォロシースクの路面電車|ハバロフスクの路面電車|バルナウルの路面電車|ビイスクの路面電車|ピャチゴルスクの路面電車|プロコピエフスクの路面電車|ペルミの路面電車|マグニトゴルスクの路面電車|モスクワの路面電車|ヤロスラヴリの路面電車|リペツクの路面電車|リャザンの路面電車|ロストフ・ナ・ドヌーの路面電車|ヴェルフニャヤ・プィシマの路面電車|ヴォルゴグラードの路面電車|ヴォルシスキーの路面電車|ヴォルチャンスクの路面電車|ヴォロネジの路面電車|名前の登録がない廃線（カリーニングラード）|名前の登録がない引込線・専用線（カリーニングラード）|名前の登録がない路面電車（カリーニングラード）)$).*",
+"lines": [
+[
+"カリーニングラードの線（チェルニャホフスク〜カリーニングラード〜バルチースク）",
+[
+[
+22.5771,
+54.6282
+],
+[
+22.5759,
+54.628
+],
+[
+22.5921,
+54.6306
+],
+[
+22.6995,
+54.6303
+],
+[
+22.7023,
+54.6304
+],
+[
+22.7036,
+54.6305
+],
+[
+22.7102,
+54.6312
+],
+[
+22.713,
+54.6316
+],
+[
+22.7168,
+54.6324
+],
+[
+22.7345,
+54.6369
+],
+[
+22.7151,
+54.632
+],
+[
+22.7003,
+54.6303
+],
+[
+22.5929,
+54.6306
+],
+[
+22.5866,
+54.6302
+],
+[
+22.5685,
+54.6269
+],
+[
+22.5316,
+54.6274
+],
+[
+22.4279,
+54.6068
+],
+[
+22.3313,
+54.6024
+],
+[
+22.2638,
+54.5859
+],
+[
+22.1608,
+54.5836
+],
+[
+21.9966,
+54.5887
+],
+[
+21.9247,
+54.5959
+],
+[
+21.9172,
+54.5976
+],
+[
+21.841,
+54.6251
+],
+[
+21.8063,
+54.63
+],
+[
+21.6613,
+54.6148
+],
+[
+21.4697,
+54.6234
+],
+[
+21.374,
+54.6217
+],
+[
+21.2924,
+54.6142
+],
+[
+21.2406,
+54.6125
+],
+[
+21.1882,
+54.6177
+],
+[
+21.1568,
+54.6187
+],
+[
+21.0783,
+54.6361
+],
+[
+21.0593,
+54.6347
+],
+[
+21.0395,
+54.6256
+],
+[
+21.0244,
+54.6237
+],
+[
+21.0151,
+54.625
+],
+[
+20.9882,
+54.6325
+],
+[
+20.9426,
+54.637
+],
+[
+20.8419,
+54.6228
+],
+[
+20.7977,
+54.619
+],
+[
+20.7843,
+54.6191
+],
+[
+20.7366,
+54.6285
+],
+[
+20.7066,
+54.6377
+],
+[
+20.6276,
+54.6507
+],
+[
+20.5483,
+54.6809
+],
+[
+20.5122,
+54.6838
+],
+[
+20.5081,
+54.6857
+],
+[
+20.5028,
+54.6915
+],
+[
+20.4985,
+54.6933
+]
+]
+],
+[
+"カリーニングラード〜ゼレノグラツク・スヴェトロゴルスク線",
+[
+[
+20.5006,
+54.7217
+],
+[
+20.5044,
+54.7258
+],
+[
+20.5051,
+54.7309
+],
+[
+20.5065,
+54.7329
+],
+[
+20.5208,
+54.7371
+],
+[
+20.5368,
+54.75
+],
+[
+20.5414,
+54.7673
+],
+[
+20.5178,
+54.8028
+],
+[
+20.5099,
+54.8186
+],
+[
+20.5028,
+54.8397
+],
+[
+20.5019,
+54.8507
+],
+[
+20.4922,
+54.8704
+],
+[
+20.4862,
+54.8914
+],
+[
+20.4911,
+54.9158
+],
+[
+20.4942,
+54.9214
+],
+[
+20.4944,
+54.9241
+],
+[
+20.4893,
+54.934
+],
+[
+20.4755,
+54.9449
+],
+[
+20.4728,
+54.9584
+],
+[
+20.4731,
+54.9553
+],
+[
+20.4706,
+54.9531
+],
+[
+20.4589,
+54.9506
+],
+[
+20.4458,
+54.9505
+],
+[
+20.4321,
+54.9482
+],
+[
+20.4018,
+54.941
+],
+[
+20.3837,
+54.9326
+],
+[
+20.3695,
+54.9289
+],
+[
+20.3179,
+54.9302
+],
+[
+20.3042,
+54.9332
+],
+[
+20.2792,
+54.9308
+],
+[
+20.2575,
+54.9325
+],
+[
+20.2305,
+54.9417
+],
+[
+20.2285,
+54.9434
+],
+[
+20.2281,
+54.9472
+],
+[
+20.2205,
+54.9506
+],
+[
+20.2052,
+54.9458
+],
+[
+20.1985,
+54.9407
+],
+[
+20.1776,
+54.9397
+],
+[
+20.1603,
+54.9333
+]
+]
+],
+[
+"カリーニングラード〜ゼレノグラツク・スヴェトロゴルスク線",
+[
+[
+20.5006,
+54.7217
+],
+[
+20.5046,
+54.7263
+],
+[
+20.5047,
+54.7288
+],
+[
+20.5025,
+54.7316
+],
+[
+20.4996,
+54.7334
+],
+[
+20.4848,
+54.7374
+],
+[
+20.4822,
+54.7437
+],
+[
+20.4652,
+54.7612
+],
+[
+20.4322,
+54.7671
+],
+[
+20.4174,
+54.7763
+],
+[
+20.3964,
+54.7787
+],
+[
+20.3804,
+54.7756
+],
+[
+20.3606,
+54.7773
+],
+[
+20.3312,
+54.7872
+],
+[
+20.3085,
+54.7979
+],
+[
+20.2957,
+54.8088
+],
+[
+20.2654,
+54.8279
+],
+[
+20.2546,
+54.8363
+],
+[
+20.2514,
+54.8424
+],
+[
+20.2509,
+54.8493
+],
+[
+20.2545,
+54.8616
+],
+[
+20.2429,
+54.8767
+],
+[
+20.2387,
+54.893
+],
+[
+20.2382,
+54.9083
+],
+[
+20.2305,
+54.921
+],
+[
+20.2341,
+54.9295
+],
+[
+20.2279,
+54.9397
+],
+[
+20.2286,
+54.9462
+],
+[
+20.2276,
+54.9476
+],
+[
+20.2229,
+54.9501
+],
+[
+20.2188,
+54.9505
+],
+[
+20.2052,
+54.9458
+],
+[
+20.1985,
+54.9407
+],
+[
+20.1776,
+54.9397
+],
+[
+20.1603,
+54.9333
+]
+]
+],
+[
+"カリーニングラード〜ソヴェツク線",
+[
+[
+20.4985,
+54.6933
+],
+[
+20.4936,
+54.6949
+],
+[
+20.4946,
+54.6953
+],
+[
+20.4916,
+54.6977
+],
+[
+20.4907,
+54.7028
+],
+[
+20.4865,
+54.7097
+],
+[
+20.4873,
+54.712
+],
+[
+20.5037,
+54.7239
+],
+[
+20.5066,
+54.7328
+],
+[
+20.5209,
+54.7371
+],
+[
+20.5401,
+54.7522
+],
+[
+20.5544,
+54.7575
+],
+[
+20.5586,
+54.7673
+],
+[
+20.6052,
+54.7887
+],
+[
+20.642,
+54.7942
+],
+[
+20.6796,
+54.8063
+],
+[
+20.7224,
+54.8096
+],
+[
+20.7499,
+54.8084
+],
+[
+20.8025,
+54.8137
+],
+[
+20.8356,
+54.8147
+],
+[
+20.8893,
+54.8139
+],
+[
+20.9594,
+54.8369
+],
+[
+21.0919,
+54.8567
+],
+[
+21.1712,
+54.841
+],
+[
+21.2138,
+54.8427
+],
+[
+21.2437,
+54.838
+],
+[
+21.3157,
+54.842
+],
+[
+21.4153,
+54.8507
+],
+[
+21.4666,
+54.842
+],
+[
+21.4866,
+54.8405
+],
+[
+21.4985,
+54.8409
+],
+[
+21.5184,
+54.8448
+],
+[
+21.6489,
+54.8841
+],
+[
+21.6526,
+54.8855
+],
+[
+21.6544,
+54.8877
+],
+[
+21.6481,
+54.9016
+],
+[
+21.6548,
+54.9291
+],
+[
+21.667,
+54.9475
+],
+[
+21.6754,
+55.016
+],
+[
+21.6653,
+55.0358
+],
+[
+21.6562,
+55.0477
+],
+[
+21.6432,
+55.0705
+],
+[
+21.6428,
+55.0738
+],
+[
+21.6449,
+55.0761
+],
+[
+21.6562,
+55.0819
+],
+[
+21.6734,
+55.0829
+],
+[
+21.7123,
+55.0751
+],
+[
+21.7364,
+55.0729
+],
+[
+21.7589,
+55.0754
+],
+[
+21.8076,
+55.0689
+],
+[
+21.8269,
+55.073
+],
+[
+21.8443,
+55.0719
+],
+[
+21.8555,
+55.0663
+],
+[
+21.8604,
+55.0655
+],
+[
+21.867,
+55.0675
+],
+[
+21.8796,
+55.0829
+]
+]
+],
+[
+"カリーニングラード〜マモノヴォ・バグラチオノフスク線（ポーランド方面）",
+[
+[
+20.4985,
+54.6933
+],
+[
+20.492,
+54.6952
+],
+[
+20.4859,
+54.6947
+],
+[
+20.482,
+54.6926
+],
+[
+20.4791,
+54.6886
+],
+[
+20.4655,
+54.6785
+],
+[
+20.4368,
+54.644
+],
+[
+20.387,
+54.5945
+],
+[
+20.375,
+54.5875
+],
+[
+20.3276,
+54.5662
+],
+[
+20.3173,
+54.5633
+],
+[
+20.3089,
+54.5625
+],
+[
+20.2455,
+54.563
+],
+[
+20.2365,
+54.5647
+],
+[
+20.2157,
+54.5748
+],
+[
+20.2026,
+54.576
+],
+[
+20.1884,
+54.5738
+],
+[
+20.1649,
+54.5677
+],
+[
+20.0981,
+54.5538
+],
+[
+20.0556,
+54.5433
+],
+[
+20.0459,
+54.5396
+],
+[
+20.0204,
+54.5254
+],
+[
+19.9937,
+54.5049
+],
+[
+19.9687,
+54.4963
+],
+[
+19.9417,
+54.4685
+],
+[
+19.9348,
+54.4641
+]
+]
+],
+[
+"カリーニングラード〜マモノヴォ・バグラチオノフスク線（ポーランド方面）",
+[
+[
+20.4985,
+54.6933
+],
+[
+20.5035,
+54.691
+],
+[
+20.5095,
+54.6848
+],
+[
+20.5224,
+54.6816
+],
+[
+20.5317,
+54.6742
+],
+[
+20.5361,
+54.6513
+],
+[
+20.5642,
+54.5805
+],
+[
+20.5612,
+54.5523
+],
+[
+20.5735,
+54.5199
+],
+[
+20.6481,
+54.4136
+],
+[
+20.6492,
+54.4093
+],
+[
+20.6477,
+54.3927
+]
+]
+],
+[
+"カリーニングラード〜マモノヴォ・バグラチオノフスク線（ポーランド方面）",
+[
+[
+21.8188,
+54.6286
+],
+[
+21.8291,
+54.6271
+],
+[
+21.8063,
+54.6299
+],
+[
+21.7936,
+54.6279
+],
+[
+21.7555,
+54.6072
+],
+[
+21.7502,
+54.6028
+],
+[
+21.733,
+54.5948
+],
+[
+21.6378,
+54.543
+],
+[
+21.5627,
+54.4917
+],
+[
+21.4938,
+54.4564
+],
+[
+21.4059,
+54.4044
+],
+[
+21.3731,
+54.3871
+],
+[
+21.3366,
+54.3698
+],
+[
+21.3308,
+54.3655
+],
+[
+21.3253,
+54.3582
+]
+]
+]
+],
+"tol": 0.02
+}
+],
+"drop": [],
+"addRaw": []
+}

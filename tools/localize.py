@@ -62,6 +62,19 @@ def apply(root,region,ls):
                 m=LineString(q['coords']).interpolate(.5,normalized=True);pp[min(gs,key=lambda g:min((l.distance(m) for l in g[2]),default=9))[0]].append(q)
             for n,bs,_ in gs: pp[n] and new.append(dict(L,name=n,native=n,han=None,paths=pp[n],branches=bs))
         ls=new
+    for r in O.get('near',[]):   # 街ごとに分ける（同じ番号の路面電車などが、街をまたいで混ざらないように）。重なった線路は1本にする
+        H={};new=[]
+        for L in ls:
+            if not re.fullmatch(r['match'],L.get('native') or L['name']): new.append(L);continue
+            for p in L['paths']:
+                m=p['coords'][len(p['coords'])//2];z=min(((d(m,c[1:3]),c[0]) for c in r['cities']),default=(9,''));h=H.setdefault((z[1] if z[0]<r.get('radius',.6) else r['other'],p['status']),dict(L=L,ps=[],st={}));h['ps'].append(p)
+            for b in L['branches']:
+                for s in b['stations']:
+                    z=min(((d(s['ll'],c[1:3]),c[0]) for c in r['cities']),default=(9,''));H.setdefault((z[1] if z[0]<r.get('radius',.6) else r['other'],s['status']),dict(L=L,ps=[],st={}))['st'].setdefault(s.get('native') or s['name'],s)
+        for (n,s),h in H.items():
+            if not h['ps']: continue
+            u=unary_union([LineString(p['coords']) for p in h['ps']]);u=linemerge(u) if u.geom_type=='MultiLineString' else u;L=dict(h['L'],name=n,native=n,han=None,en=None,status=s,paths=[dict(status=s,coords=[list(c) for c in g.coords]) for g in getattr(u,'geoms',[u])],branches=[dict(title='停留所',stations=list(h['st'].values()))] if h['st'] else []);L.pop('route',None);L.pop('trunk',None);new.append(L)
+        ls=new
     for r in O.get('assign',[]):   # 名前のない長い線のまとまりを、見本の線（名前と座標）のいちばん近いものごとに切り分ける
         from shapely.strtree import STRtree
         ref=[LineString(c) for _,c in r['lines']];nm=[n for n,_ in r['lines']];tol=r.get('tol',.02);TT=STRtree(ref);new=[]

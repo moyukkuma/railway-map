@@ -27,14 +27,15 @@ def load():
             if len(z)>1: W.append(z)
         T.append((a[0],W,a[2],a[3] if len(a)>3 else None))
     return T
-def graph():
+def graph(RS='inn inc ine ini ins inw',SKIP='Freight Corridor|High.speed|RRTS|Metro|Monorail|Silver Line|Harbour Line|^Line |Toy|登録がない地下鉄|路面電車',join=.02,F=None):
     ID={};N=[];E={};ends=[]
     def nid(p):
         if p not in ID: ID[p]=len(N);N.append(p)
         return ID[p]
-    for r in 'inn inc ine ini ins inw'.split():
+    for r in RS.split():
         for L in json.load(open(R+f'regions/{r}.osm.json')):
-            if L['status'] in('abolished','planned') or L['kind'] not in('rail','narrow_gauge') and '鉄道' not in L['name'] or L.get('route') or re.search('Freight Corridor|High.speed|RRTS|Metro|Monorail|Silver Line|Harbour Line|^Line |Toy|登録がない地下鉄|路面電車',L['name']): continue
+            if L['status'] in('abolished','planned') or L['kind'] not in('rail','narrow_gauge') and '鉄道' not in L['name'] or L.get('route') or re.search(SKIP,L['name']): continue
+            if F and not F(L): continue
             for p in L['paths']:
                 c=[tuple(p['coords'][0])]
                 for a,b in zip(p['coords'],p['coords'][1:]):
@@ -45,12 +46,13 @@ def graph():
                     if a!=b: w=d(N[a],N[b])*f+1e-9;E[(a,b)]=min(w,E.get((a,b),9))
     A=np.array(N);K=cKDTree(A)
     for a in set(ends):
-        for b in K.query_ball_point(A[a],.02):
+        for b in K.query_ball_point(A[a],join):
             if b!=a and (a,b) not in E and (b,a) not in E: w=d(N[a],N[b]);E[(a,b)]=w*4+(.0005 if w<.004 else .003)
     i=np.array(list(E));v=np.array(list(E.values()));G=csr_matrix((v,(i[:,0],i[:,1])),shape=(len(N),len(N)))
     print('節点',len(N),'辺',len(E));return A,K,G
-def ways():
-    T=load();A,K,G=graph();out=[];C={}
+def ways(T=None,A=None,K=None,G=None):
+    if T is None: T=load();A,K,G=graph()
+    out=[]
     for n,W,_,_ in T:
         for z in W:
             r=[]

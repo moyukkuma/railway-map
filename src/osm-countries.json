@@ -368,5 +368,68 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "rfe": {
+  "name": "ロシア極東",
+  "url": "https://download.geofabrik.de/russia/far-eastern-fed-district-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "rsi": {
+  "name": "ロシア・シベリア",
+  "url": "https://download.geofabrik.de/russia/siberian-fed-district-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "rur": {
+  "name": "ロシア・ウラル",
+  "url": "https://download.geofabrik.de/russia/ural-fed-district-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "rvo": {
+  "name": "ロシア・ヴォルガ",
+  "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "rnw": {
+  "name": "ロシア北西部",
+  "url": "https://download.geofabrik.de/russia/northwestern-fed-district-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "rkg": {
+  "name": "カリーニングラード",
+  "url": "https://download.geofabrik.de/russia/kaliningrad-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "rce": {
+  "name": "ロシア中央部",
+  "url": "https://download.geofabrik.de/russia/central-fed-district-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "rso": {
+  "name": "ロシア南部",
+  "url": "https://download.geofabrik.de/russia/south-fed-district-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "rnc": {
+  "name": "北カフカス",
+  "url": "https://download.geofabrik.de/russia/north-caucasus-fed-district-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
  }
 }

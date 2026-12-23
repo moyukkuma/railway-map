@@ -41,6 +41,9 @@ def stations(lines):
 _h=SRC+'osm-countries.json';HOLD={k for k,v in json.load(open(_h)).items() if v.get('hold')} if os.path.exists(_h) else set()   # 準備中の国は公開しない
 cfg['regions']=[r for r in cfg['regions'] if r['id'] not in HOLD];cfg['viewGroups']=[g for g in cfg['viewGroups'] if not set(g[1])&HOLD]
 _m=SRC+'freight/moved.json';MOVED=set(json.load(open(_m))) if os.path.exists(_m) else set()   # 位置をOSMのものに置き換えた路線
+# OSMのタイルは大きいので、地域のまとまりごとに分ける（1ファイル100MBまで。変わらないファイルは履歴も増えない）
+PART={**{r:'osm_in' for r in 'inn inc ine ini ins inw'.split()},**{r:'osm_ru' for r in 'rfe rsi rur rvo rnw rkg rce rso rnc'.split()},**{r:'osm_eu' for r in 'eng sct wls nir irl lu fr ch ua tr'.split()},**{r:'osm_am' for r in 'ny sf'.split()},**{r:'osm_oc' for r in 'nz syd'.split()}}
+tk=lambda ts,region:PART.get(region,ts) if ts=='osm' else ts
 feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set();allst=[];tot=collections.Counter()
 for d in('data','tiles'): shutil.rmtree(OUT+d,ignore_errors=True);os.makedirs(OUT+d)
 TS={t['id'] for t in cfg['tilesets']};RG=[r['id'] for r in cfg['regions']]
@@ -64,7 +67,7 @@ for f in files:
             pr=dict(id=L['id'],n=L['name'].replace('（廃止区間）',''),s='hsr' if L.get('hsr') and s=='active' else s,c=L['color'],g=g,t=tr)
             if a: pr['a']=1
             if '登録がない' in L['name']: pr['u']=1
-            feats[ts]['lines'].append(dict(type='Feature',properties=pr,tippecanoe=dict(minzoom=2 if tr and s!='abolished' else 3 if s in('construction','planned') and LP(L)>150 else 5),geometry=dict(type='LineString',coordinates=cs)))
+            feats[tk(ts,region)]['lines'].append(dict(type='Feature',properties=pr,tippecanoe=dict(minzoom=2 if tr and s!='abolished' else 3 if s in('construction','planned') and LP(L)>150 else 5),geometry=dict(type='LineString',coordinates=cs)))
         n=i//SHARD;D={k:v for k,v in L.items() if k not in('paths','trunk')};D['bbox']=[round(v,4) for v in bb]
         for b in D.get('branches',[]):
             for s in b['stations']: s['ll']=rd(s['ll'])
@@ -86,7 +89,7 @@ for m in sorted(allst,key=lambda m:(PR.get(m['st'],5),m['rank'])):
 sj=collections.defaultdict(list)
 for m in keep:
     z=5 if m['rank']<2 else 8 if m['rank']==2 else 12;xy=rd([m['x'],m['y']])
-    feats[m['ts']]['stations'].append(dict(type='Feature',properties=dict(l=m['label'],r=m['rank'],s=m['st'],c=m['c'],g=''.join(sorted(m['g'])),i=','.join(m['ids'])),tippecanoe=dict(minzoom=z),geometry=dict(type='Point',coordinates=xy)))
+    feats[tk(m['ts'],m['region'])]['stations'].append(dict(type='Feature',properties=dict(l=m['label'],r=m['rank'],s=m['st'],c=m['c'],g=''.join(sorted(m['g'])),i=','.join(m['ids'])),tippecanoe=dict(minzoom=z),geometry=dict(type='Point',coordinates=xy)))
     sj[m['region']+'.'+m['ts']].append([m['label'],*xy,m['kana'] or '',1 if m['st']=='abolished' else 0,','.join(m['ids'])])
 for c in cats: J(sj[c['key']],OUT+f"data/stations/{c['key']}.json");c['stations']=len(sj[c['key']])
 def tile(name,layers,args):
@@ -98,8 +101,9 @@ def tile(name,layers,args):
         subprocess.run(a,check=True)
 used=[]
 for t in cfg['tilesets']:
-    if t['id'] not in feats: continue
-    tile(t['id'],feats[t['id']],['-Z2','-z12','-r1','-pf','-pk','-pS']);used.append(dict(t,file=f"tiles/{t['id']}.pmtiles"))
+  for i in [t['id']]+(sorted(set(PART.values())) if t['id']=='osm' else []):
+    if i not in feats: continue
+    tile(i,feats[i],['-Z2','-z12','-r1','-pf','-pk','-pS']);used.append(dict(t,id=i,file=f"tiles/{i}.pmtiles"))
 land=SRC+'land.geojson'
 if os.path.exists(land):
     subprocess.run(['tippecanoe','-q','-f','-o',OUT+'tiles/land.pmtiles','-l','land','-Z0','-z8','-pf','-pk',land],check=True)
