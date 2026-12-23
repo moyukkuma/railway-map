@@ -48,6 +48,7 @@ for f in files:
     if ts=='osm': ls=localize.apply(ROOT,region,ls)
     sh=collections.defaultdict(dict)
     for i,L in enumerate(ls):
+        if not all(isinstance(x,dict) and 'text' in x for x in L.get('future') or []): sys.exit('future は {when,text} の並びにしてください: '+L['name'])
         if L['id'] in ids: sys.exit('路線idが重複しています: '+L['id'])
         ids.add(L['id']);bb=[180,90,-180,-90];tr=1 if L.get('trunk') else 0;brt=L['kind']=='brt'
         for s,a,cs in merged(L['paths']):

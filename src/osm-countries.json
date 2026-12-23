@@ -53,5 +53,11 @@
   "url": "https://download.geofabrik.de/asia/china/heilongjiang/heilongjiang-latest.osm.pbf",
   "spurs": true,
   "routes": true
+ },
+ "nm": {
+  "name": "内モンゴル東部",
+  "url": "https://download.geofabrik.de/asia/china/inner-mongolia/inner-mongolia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
  }
 }
