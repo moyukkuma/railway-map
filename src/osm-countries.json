@@ -95,5 +95,31 @@
   "url": "https://download.geofabrik.de/asia/china/shandong/shandong-latest.osm.pbf",
   "spurs": true,
   "routes": true
+ },
+ "zj": {
+  "name": "浙江省",
+  "url": "https://download.geofabrik.de/asia/china/zhejiang/zhejiang-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "gd": {
+  "name": "広東省",
+  "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "gx": {
+  "name": "広西",
+  "url": "https://download.geofabrik.de/asia/china/guangxi/guangxi-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "hold": true
+ },
+ "hi": {
+  "name": "海南省",
+  "url": "https://download.geofabrik.de/asia/china/hainan/hainan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "hold": true
  }
 }

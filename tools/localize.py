@@ -41,7 +41,7 @@ def apply(root,region,ls):
             q=re.search('[(（]([^)）]+)',s['name']);q=q[1] if q else s['name'];own=jn(re.sub('駅$','',q))
         old=v.get('old') if not v.get('on') or line in v['on'] else None;n=v.get('name') or own or han.get(k) or (jn(s['name']) if not HG.search(s['name']) else k)
         if HG.search(n): n=kana(re.sub(r'\(.*?\)|역$','',n).strip()) or n
-        if O.get('script')=='zh': n=re.sub(r'(駅|站)?[（(](在建|建設中|規劃中|規画中|計画中|预留|予留|封閉改造中)[)）]$','',n)
+        if O.get('script')=='zh': n=re.sub(r'(駅|站)?[（(](在建|建設中|規劃中|規画中|計画中|预留|予留|封閉改造中|待建|暂定|暫定|建设中|未開通)[)）]$','',n)
         r=dict(name=n,ll=s['ll'],status='abolished' if '폐지' in k else s['status'],rank=v.get('rank',s['rank']),_k=k)
         y=kana(re.sub(r'\(.*?\)|역$','',k).strip())
         if y and HG.search(k) and y!=n and O.get('script')!='zh': r['kana']=y
@@ -52,6 +52,16 @@ def apply(root,region,ls):
         if city(L):
             for b in L['branches']:
                 for s in b['stations']: CITY.setdefault(s.get('native') or s['name'],[]).append(s['ll'])
+    for r in O.get('cut',[]):   # 別の街の同じ番号の地下鉄がまとまっているとき、目印の駅が入っている運転系統ごとに分ける
+        new=[]
+        for L in ls:
+            if (L.get('native') or L['name'])!=r['line']: new.append(L);continue
+            gs=[(n,[b for b in L['branches'] if any((s.get('native') or s['name'])==m for s in b['stations'])]) for n,m in r['groups']]
+            gs=[(n,bs,[LineString([s['ll'] for s in b['stations']]) for b in bs if len(b['stations'])>1]) for n,bs in gs if bs];pp={n:[] for n,_,_ in gs}
+            for q in L['paths']:
+                m=LineString(q['coords']).interpolate(.5,normalized=True);pp[min(gs,key=lambda g:min((l.distance(m) for l in g[2]),default=9))[0]].append(q)
+            for n,bs,_ in gs: pp[n] and new.append(dict(L,name=n,native=n,han=None,paths=pp[n],branches=bs))
+        ls=new
     for r in O.get('split',[]):   # 名前のない線のまとまりから、場所で分かるものを取り出して名前を付ける
         new=[]
         for L in ls:
@@ -72,6 +82,7 @@ def apply(root,region,ls):
             h=L.get('han') or '';q=k[:-1] if k.endswith('선') else k
             n=L['name'] if un else jn(h) if h and not HG.search(h) else han[q]+'線' if q in han else jn(L['name'])
             if HG.search(n): miss.add('線:'+k);n=re.sub('ソン$','線',kana(n))
+        if v.get('status')=='unbuilt': L=dict(L,status='unbuilt',paths=[dict(p,status='unbuilt') for p in L['paths']],branches=[dict(b,stations=[dict(x,status='unbuilt') for x in b['stations']]) for b in L['branches']])
         if v.get('status') or un and O.get('unnamed') and L['status']=='active' and '地下鉄' not in L['name'] and 'レール' not in L['name'] and '路面電車' not in L['name']:   # 旅客列車のない線を貨物線にする
             z=v.get('status') or O['unnamed'];L=dict(L,status=z if L['status']=='active' else L['status'],paths=[dict(p,status=z) if p['status']=='active' else p for p in L['paths']]);L.pop('trunk',None)
         if un and CL: L=dict(L,paths=[p for p in L['paths'] if CL.contains(LineString(p['coords']).interpolate(.5,normalized=True))])
@@ -103,7 +114,7 @@ def apply(root,region,ls):
         un='登録がない' in n;alive=(n,False) in G
         if not e['paths']: continue
         if dead and alive and not un: e['name']=n+'（廃止区間）';e.pop('trunk',None);e.pop('future',None);e.pop('nickname',None)
-        e['status']=min(e.pop('_st'),key=lambda x:['active','freight','construction','planned','abolished'].index(x))
+        e['status']=min(e.pop('_st'),key=lambda x:['active','freight','construction','planned','unbuilt','abolished'].index(x))
         u=[]
         for s in e['_s'].values():   # 表記だけ違う同じ駅（대구／대구역 など）を1つにする
             if not any(o['name']==s['name'] and d(o['ll'],s['ll'])<.006 for o in u): u.append(s)
@@ -147,6 +158,6 @@ def apply(root,region,ls):
         for s in ss: s.pop('_k')
         out.append(dict(id=f"{region}-{hashlib.sha1(a['name'].encode()).hexdigest()[:8]}",name=a['name'],nickname=a.get('nickname',''),operator=a['operator'],kind='rail',color=a['color'],colorSource='custom',status=a['status'],region=region,summary=a['text'],paths=[dict(status=a['status'],approx=True,coords=[s['ll'] for s in ss])],branches=[dict(title='両端の駅',stations=ss)],sources=[[u.rsplit('/',1)[1].replace('_',' ')+' - Wikipedia',u] for u in a['wiki']]))
     for a in O.get('addRaw',[]):   # OSMに無い線を、駅の位置を指定して概略で描く
-        out.append(dict(id=f"{region}-{hashlib.sha1(a['name'].encode()).hexdigest()[:8]}",name=a['name'],operator=a['operator'],kind='rail',color=a['color'],colorSource='custom',status=a['status'],region=region,summary=a['text'],paths=[dict(status=a['status'],approx=True,coords=a.get('coords') or [c for _,c in a['stations']])],branches=[dict(title='駅跡（概略の位置）',stations=[dict(name=n,ll=c,status=a['status'],rank=2) for n,c in a['stations']])],sources=a.get('src') or []))
+        out.append(dict(id=f"{region}-{hashlib.sha1(a['name'].encode()).hexdigest()[:8]}",name=a['name'],operator=a['operator'],kind='rail',color=a['color'],colorSource='custom',status=a['status'],region=region,summary=a['text'],paths=[dict(status=a['status'],approx=True,coords=a.get('coords') or [c for _,c in a['stations']])],branches=[dict(title='駅（概略の位置）' if a['status']=='active' else '駅跡（概略の位置）',stations=[dict(name=n,ll=c,status=a['status'],rank=2) for n,c in a['stations']])],sources=a.get('src') or []))
     if miss: print(f'日本語名が付いていないもの（{region}）:',len(miss),' '.join(sorted(miss)))
     return out
