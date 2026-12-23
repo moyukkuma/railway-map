@@ -263,5 +263,17 @@
   "url": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf",
   "spurs": true,
   "routes": true
+ },
+ "kh": {
+  "name": "カンボジア",
+  "url": "https://download.geofabrik.de/asia/cambodia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "th": {
+  "name": "タイ",
+  "url": "https://download.geofabrik.de/asia/thailand-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
  }
 }

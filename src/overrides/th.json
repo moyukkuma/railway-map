@@ -1,0 +1,4388 @@
+{
+"script": "en",
+"native": "タイ語の表記",
+"clipShrink": 0,
+"lines": {
+"รถไฟความเร็วสูงเชื่อม 3 สนามบิน": {
+"name": "エアポート・レール・リンクと3空港高速鉄道",
+"color": "#8a1a4a",
+"text": "パヤタイ駅とスワンナプーム空港を結ぶエアポート・レール・リンク（2010年8月開業、約28km）と、それを延ばしてドーンムアン、スワンナプーム、ウタパオの3つの空港を結ぶ高速鉄道の計画です。"
+},
+"รถไฟฟ้าเอราวัน": {
+"name": "BTSスクムウィット線（バンコク スカイトレイン）",
+"color": "#7ab51d",
+"text": "1999年12月に開業した、バンコクで最初の高架の都市鉄道です。サイアムや繁華街のスクムウィット通りを通り、北のクーコットから南のケーハへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"ทางรถไฟสายตะวันออก": {
+"name": "東本線（バンコク〜アランヤプラテート）",
+"color": "#a03a2a",
+"text": "バンコクから東へ、カンボジアとの国境のアランヤプラテートへ向かう、長さ255kmの線です。1926年に開業しました。橋をこえてカンボジアのポイペトまで線路がつながっています。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Poipet - Wikipedia",
+"https://en.wikipedia.org/wiki/Poipet"
+]
+],
+"future": "2025年5月からのタイとカンボジアの国境の争いで、2026年11月の時点でも国境は閉じています。"
+},
+"ทางรถไฟสายแม่กลอง ช่วงบ้านแหลม - แม่กลอง": {
+"name": "メークローン線",
+"color": "#c05a1a",
+"text": "バンコクのウォンウィエンヤイ〜マハーチャイと、川をはさんだバーンレーム〜メークローンの、2つに分かれた線です。会社が1905年ごろに造り、のちに国鉄になりました。終点のメークローンでは、線路の上まで店が並び、列車が来るたびに日よけをたたむ「傘たたみ市場」が有名です。"
+},
+"ทางรถไฟสายแม่กลอง ช่วงวงเวียนใหญ่ - มหาชัย": {
+"name": "メークローン線",
+"color": "#c05a1a",
+"text": "バンコクのウォンウィエンヤイ〜マハーチャイと、川をはさんだバーンレーム〜メークローンの、2つに分かれた線です。会社が1905年ごろに造り、のちに国鉄になりました。終点のメークローンでは、線路の上まで店が並び、列車が来るたびに日よけをたたむ「傘たたみ市場」が有名です。"
+},
+"ทางรถไฟเลี่ยงเมืองชุมทางบ้านภาชี": {
+"name": "北本線（バンコク〜チェンマイ）",
+"color": "#2a6a3a",
+"text": "バンコクからアユタヤ、ピッサヌローク、ランパーンを通って、北の古い都チェンマイへ向かう、長さ約750km、線路の幅1mの幹線です。1897年にバンコク〜アユタヤが開業し、1922年にチェンマイまで通じました。1918年に完成したクンターン・トンネルは、長さ約1.4kmです。ロッブリーには、街をよけて走る新しい高架の線ができました。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Northern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Northern_Line_(Thailand)"
+]
+]
+},
+"รถไฟฟ้าชานเมืองสายสีแดงอ่อน": {
+"name": "SRTライトレッドライン（バンコク近郊）",
+"color": "#e05a5a",
+"text": "中央駅から西のタリンチャンへ走る近郊の電車です。2021年に開業しました。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้าชานเมืองสายสีแดงเข้ม": {
+"name": "SRTダークレッドライン（バンコク近郊）",
+"color": "#a01a1a",
+"text": "中央駅（クルンテープ・アピワット）から北のランシットへ、ドーンムアン空港の前を通って走る近郊の電車です。2021年に開業しました。日本製の電車が走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+],
+"future": "タンマサート大学ランシット校までの延長などが進められています。"
+},
+"รถไฟฟ้าแอร์พอร์ต เรล ลิงก์": {
+"name": "エアポート・レール・リンクと3空港高速鉄道",
+"color": "#8a1a4a",
+"text": "パヤタイ駅とスワンナプーム空港を結ぶエアポート・レール・リンク（2010年8月開業、約28km）と、それを延ばしてドーンムアン、スワンナプーム、ウタパオの3つの空港を結ぶ高速鉄道の計画です。"
+},
+"สายชายฝั่งทะเลตะวันออก": {
+"name": "東海岸線（パッタヤー・レムチャバン港方面）",
+"color": "#2a8a8a",
+"text": "チャチューンサオから、海のリゾートのパッタヤーを通って南へ向かう線です。コンテナの大きな港のレムチャバン港や、工業地帯のマープタープットへ、多くの貨物列車が走ります。"
+},
+"สายชุมทางทุ่งสง - กันตัง": {
+"name": "カンタン支線",
+"color": "#7a5a8a",
+"text": "トゥンソンから、アンダマン海の側の港町カンタンへ向かう、長さ93kmの支線です。1913年に開業しました。カンタンには、昔のままの木の駅舎が残っています。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+]
+},
+"สายชุมทางหาดใหญ่–ปาดังเบซาร์": {
+"name": "ハートヤイ〜パダンベサール線",
+"color": "#4a6aaa",
+"text": "ハートヤイから、マレーシアとの国境のパダンベサールへ向かう、長さ45kmの国際線です。1918年に開業しました。国境の駅でマレーシアの電車に乗りかえると、クアラルンプールやシンガポールの方へ行けます。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+]
+},
+"สายตะวันออกเฉียงเหนือ": {
+"name": "東北本線（ノーンカーイ方面）",
+"color": "#8a5a1a",
+"text": "ナコーンラーチャシーマー（コラート）から、コーンケーン、ウドーンターニーを通ってラオスとの国境のノーンカーイへ向かう線です。メコン川の橋をこえて、ラオスのビエンチャンまで国際列車が走ります。ビエンチャンでは、中国の昆明へ続く中国ラオス鉄道に乗りつげます。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Trackopedia（2026年9月）",
+"https://www.trackopedia.com/en/news/all-countries/srt-advances-double-track-expansion-for-market-opening-from-2028"
+]
+]
+},
+"สายธนบุรี": {
+"name": "南本線（バンコク〜ハートヤイ〜スンガイコーロク）",
+"color": "#2a5a9a",
+"text": "バンコクから、ホアヒン、スラートターニー、ハートヤイを通って、マレーシアとの国境のスンガイコーロクへ向かう、長さ約1,140kmのタイで最も長い幹線です。1903年にトンブリー〜ペッチャブリーが開業し、1921年に全線がつながりました。",
+"src": [
+[
+"Southern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Southern_Line_(Thailand)"
+],
+[
+"History of rail transport in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Thailand"
+]
+]
+},
+"สายนครศรีธรรมราช": {
+"name": "ナコーンシータンマラート支線",
+"color": "#5a6a9a",
+"text": "カオチュムトーンから、古い都ナコーンシータンマラートへ向かう、長さ35kmの支線です。1914年に開業しました。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+]
+},
+"สายบ้านไผ่-นครพนม": {
+"name": "バーンパイ〜ナコーンパノム線（建設中）",
+"color": "#9a7a1a",
+"text": "東北本線のバーンパイから、ムックダーハーンを通って、メコン川のほとりのナコーンパノムへ向かう、長さ355kmの新しい線です。",
+"src": [
+[
+"Trackopedia（2026年9月）",
+"https://www.trackopedia.com/en/news/all-countries/srt-advances-double-track-expansion-for-market-opening-from-2028"
+]
+],
+"future": "2026年6月の時点で3分の1ほどができていて、2029年11月の完成をめざしています。",
+"status": "construction"
+},
+"สายมรณะ": {
+"name": "ナムトック線（泰緬鉄道）",
+"color": "#8a2a2a",
+"text": "ノーンプラードゥックから、カンチャナブリーのクウェー川鉄橋を通ってナムトックへ向かう、長さ約130kmの線です。第二次世界大戦のとき、日本軍がタイとビルマを結ぶために造った泰緬鉄道の、いまも列車が走る部分です。連合軍の捕虜とアジアの各地から集められた多くの人が働かされ、病気や飢え、事故などで、捕虜は約1万2千人、アジアの労働者は9万人以上が亡くなったとされます。1943年10月につながり、戦後にタイの国鉄が買い取って、1958年までにナムトックまで復活しました。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Burma Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Burma_Railway"
+]
+]
+},
+"สายลำนารายณ์": {
+"name": "ラムナーラーイ線（ケンコーイ〜ブアヤイ）",
+"color": "#5a7a3a",
+"text": "ケンコーイから北へ、パーサック・チョンラシット・ダムの湖の上を渡ってブアヤイへ向かう線です。雨期の終わりから冬には、水の上を走るように見える観光列車が人気です。"
+},
+"สายสุพรรณบุรี": {
+"name": "スパンブリー支線",
+"color": "#7a7a2a",
+"text": "ノーンプラードゥックからスパンブリーへ向かう、長さ78kmの支線です。1963年に開業しました。列車は1日に1往復ほどです。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+]
+},
+"สายหนองคาย–เวียงจันทน์": {
+"name": "東北本線（ノーンカーイ方面）",
+"color": "#8a5a1a",
+"text": "ナコーンラーチャシーマー（コラート）から、コーンケーン、ウドーンターニーを通ってラオスとの国境のノーンカーイへ向かう線です。メコン川の橋をこえて、ラオスのビエンチャンまで国際列車が走ります。ビエンチャンでは、中国の昆明へ続く中国ラオス鉄道に乗りつげます。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Trackopedia（2026年9月）",
+"https://www.trackopedia.com/en/news/all-countries/srt-advances-double-track-expansion-for-market-opening-from-2028"
+]
+]
+},
+"สายหลักสุไหงโก-ลก (ช่วงกรุงเทพ-ทุ่งสง)": {
+"name": "南本線（バンコク〜ハートヤイ〜スンガイコーロク）",
+"color": "#2a5a9a",
+"text": "バンコクから、ホアヒン、スラートターニー、ハートヤイを通って、マレーシアとの国境のスンガイコーロクへ向かう、長さ約1,140kmのタイで最も長い幹線です。1903年にトンブリー〜ペッチャブリーが開業し、1921年に全線がつながりました。",
+"src": [
+[
+"Southern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Southern_Line_(Thailand)"
+],
+[
+"History of rail transport in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Thailand"
+]
+]
+},
+"สายหลักสุไหงโก-ลก": {
+"name": "南本線（バンコク〜ハートヤイ〜スンガイコーロク）",
+"color": "#2a5a9a",
+"text": "バンコクから、ホアヒン、スラートターニー、ハートヤイを通って、マレーシアとの国境のスンガイコーロクへ向かう、長さ約1,140kmのタイで最も長い幹線です。1903年にトンブリー〜ペッチャブリーが開業し、1921年に全線がつながりました。",
+"src": [
+[
+"Southern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Southern_Line_(Thailand)"
+],
+[
+"History of rail transport in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Thailand"
+]
+]
+},
+"สายหลักหนองคาย": {
+"name": "東北本線（ノーンカーイ方面）",
+"color": "#8a5a1a",
+"text": "ナコーンラーチャシーマー（コラート）から、コーンケーン、ウドーンターニーを通ってラオスとの国境のノーンカーイへ向かう線です。メコン川の橋をこえて、ラオスのビエンチャンまで国際列車が走ります。ビエンチャンでは、中国の昆明へ続く中国ラオス鉄道に乗りつげます。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Trackopedia（2026年9月）",
+"https://www.trackopedia.com/en/news/all-countries/srt-advances-double-track-expansion-for-market-opening-from-2028"
+]
+]
+},
+"สายหลักอรัญประเทศ": {
+"name": "東本線（バンコク〜アランヤプラテート）",
+"color": "#a03a2a",
+"text": "バンコクから東へ、カンボジアとの国境のアランヤプラテートへ向かう、長さ255kmの線です。1926年に開業しました。橋をこえてカンボジアのポイペトまで線路がつながっています。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Poipet - Wikipedia",
+"https://en.wikipedia.org/wiki/Poipet"
+]
+],
+"future": "2025年5月からのタイとカンボジアの国境の争いで、2026年11月の時点でも国境は閉じています。"
+},
+"สายหลักอุบลราชธานี": {
+"name": "東北本線（ウボンラーチャターニー方面）",
+"color": "#a06a2a",
+"text": "ナコーンラーチャシーマー（コラート）から、ブリーラム、スリンを通って東のウボンラーチャターニーへ向かう線です。バンコク〜コラートは1900年に開業した、タイの国鉄で最初の幹線です。1930年にウボンまで通じました。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+]
+},
+"สายหลักเชียงใหม่": {
+"name": "北本線（バンコク〜チェンマイ）",
+"color": "#2a6a3a",
+"text": "バンコクからアユタヤ、ピッサヌローク、ランパーンを通って、北の古い都チェンマイへ向かう、長さ約750km、線路の幅1mの幹線です。1897年にバンコク〜アユタヤが開業し、1922年にチェンマイまで通じました。1918年に完成したクンターン・トンネルは、長さ約1.4kmです。ロッブリーには、街をよけて走る新しい高架の線ができました。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Northern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Northern_Line_(Thailand)"
+]
+]
+},
+"สายอรัญประเทศ–ปอยเปต": {
+"name": "東本線（バンコク〜アランヤプラテート）",
+"color": "#a03a2a",
+"text": "バンコクから東へ、カンボジアとの国境のアランヤプラテートへ向かう、長さ255kmの線です。1926年に開業しました。橋をこえてカンボジアのポイペトまで線路がつながっています。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Poipet - Wikipedia",
+"https://en.wikipedia.org/wiki/Poipet"
+]
+],
+"future": "2025年5月からのタイとカンボジアの国境の争いで、2026年11月の時点でも国境は閉じています。"
+},
+"สายเลี่ยงเมืองลพบุรี": {
+"name": "北本線（バンコク〜チェンマイ）",
+"color": "#2a6a3a",
+"text": "バンコクからアユタヤ、ピッサヌローク、ランパーンを通って、北の古い都チェンマイへ向かう、長さ約750km、線路の幅1mの幹線です。1897年にバンコク〜アユタヤが開業し、1922年にチェンマイまで通じました。1918年に完成したクンターン・トンネルは、長さ約1.4kmです。ロッブリーには、街をよけて走る新しい高架の線ができました。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Northern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Northern_Line_(Thailand)"
+]
+]
+},
+"สายเหนือ": {
+"name": "北本線（バンコク〜チェンマイ）",
+"color": "#2a6a3a",
+"text": "バンコクからアユタヤ、ピッサヌローク、ランパーンを通って、北の古い都チェンマイへ向かう、長さ約750km、線路の幅1mの幹線です。1897年にバンコク〜アユタヤが開業し、1922年にチェンマイまで通じました。1918年に完成したクンターン・トンネルは、長さ約1.4kmです。ロッブリーには、街をよけて走る新しい高架の線ができました。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Northern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Northern_Line_(Thailand)"
+]
+]
+},
+"สายใต้": {
+"name": "南本線（バンコク〜ハートヤイ〜スンガイコーロク）",
+"color": "#2a5a9a",
+"text": "バンコクから、ホアヒン、スラートターニー、ハートヤイを通って、マレーシアとの国境のスンガイコーロクへ向かう、長さ約1,140kmのタイで最も長い幹線です。1903年にトンブリー〜ペッチャブリーが開業し、1921年に全線がつながりました。",
+"src": [
+[
+"Southern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Southern_Line_(Thailand)"
+],
+[
+"History of rail transport in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Thailand"
+]
+]
+},
+"ทางรถไฟสายเด่นชัย–เชียงราย–เชียงของ": {
+"name": "デンチャイ〜チェンラーイ〜チェンコーン線（建設中）",
+"color": "#2a7a4a",
+"text": "北本線のデンチャイから、チェンラーイを通って、メコン川のほとりのラオスとの国境チェンコーンへ向かう、長さ323kmの新しい線です。1960年に最初の調査があり、2018年に造ることが決まりました。",
+"src": [
+[
+"Trackopedia（2026年9月）",
+"https://www.trackopedia.com/en/news/all-countries/srt-advances-double-track-expansion-for-market-opening-from-2028"
+],
+[
+"Den Chai–Chiang Khong Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Den_Chai%E2%80%93Chiang_Khong_Line"
+]
+],
+"future": "2026年5月の時点で工事は57%まで進み、2028年に完成する予定です。",
+"status": "construction"
+},
+"デンチャイ - チェンコーン線": {
+"name": "デンチャイ〜チェンラーイ〜チェンコーン線（建設中）",
+"color": "#2a7a4a",
+"text": "北本線のデンチャイから、チェンラーイを通って、メコン川のほとりのラオスとの国境チェンコーンへ向かう、長さ323kmの新しい線です。1960年に最初の調査があり、2018年に造ることが決まりました。",
+"src": [
+[
+"Trackopedia（2026年9月）",
+"https://www.trackopedia.com/en/news/all-countries/srt-advances-double-track-expansion-for-market-opening-from-2028"
+],
+[
+"Den Chai–Chiang Khong Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Den_Chai%E2%80%93Chiang_Khong_Line"
+]
+],
+"future": "2026年5月の時点で工事は57%まで進み、2028年に完成する予定です。",
+"status": "construction"
+},
+"รถไฟฟ้าบีทีเอส สายสุขุมวิท (คูคต → เคหะ)": {
+"name": "BTSスクムウィット線（バンコク スカイトレイン）",
+"color": "#7ab51d",
+"text": "1999年12月に開業した、バンコクで最初の高架の都市鉄道です。サイアムや繁華街のスクムウィット通りを通り、北のクーコットから南のケーハへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"BTSスクムウィット線": {
+"name": "BTSスクムウィット線（バンコク スカイトレイン）",
+"color": "#7ab51d",
+"text": "1999年12月に開業した、バンコクで最初の高架の都市鉄道です。サイアムや繁華街のスクムウィット通りを通り、北のクーコットから南のケーハへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"Burma Railway": {
+"name": "泰緬鉄道の廃線（ナムトック〜スリーパゴダ峠）",
+"color": "#8a2a2a",
+"text": "日本軍が1942〜1943年に造った泰緬鉄道のうち、ナムトックからビルマとの国境のスリーパゴダ（三仏塔）峠へ向かった区間です。約15か月で、全長415kmがつながりました。捕虜やアジアの労働者が夜も岩を手で掘ったヘルファイア・パスには、記念館と歩く道があります。1947年2月に廃止され、一部はワチラーロンコーン・ダム（カオレーム・ダム）の湖に沈みました。",
+"src": [
+[
+"Burma Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Burma_Railway"
+]
+]
+},
+"Burma railway": {
+"name": "泰緬鉄道の廃線（ナムトック〜スリーパゴダ峠）",
+"color": "#8a2a2a",
+"text": "日本軍が1942〜1943年に造った泰緬鉄道のうち、ナムトックからビルマとの国境のスリーパゴダ（三仏塔）峠へ向かった区間です。約15か月で、全長415kmがつながりました。捕虜やアジアの労働者が夜も岩を手で掘ったヘルファイア・パスには、記念館と歩く道があります。1947年2月に廃止され、一部はワチラーロンコーン・ダム（カオレーム・ダム）の湖に沈みました。",
+"src": [
+[
+"Burma Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Burma_Railway"
+]
+]
+},
+"Turntable": {
+"name": "駅の中の線・専用線（タイ）",
+"color": "#8a96a0",
+"text": "駅の中の線や、工場・港などへの短い線をまとめたものです。"
+},
+"ขบวนเสริม รถไฟฟ้าบีทีเอส สายสีลม (กรุงธนบุรี → บางหว้า)": {
+"name": "BTSシーロム線（バンコク スカイトレイン）",
+"color": "#0a7a5a",
+"text": "1999年12月に開業しました。サイアムの隣の国立競技場から、ビジネス街のシーロムを通り、チャオプラヤー川を渡ってバーンワーへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"ขบวนเสริม รถไฟฟ้าบีทีเอส สายสีลม": {
+"name": "BTSシーロム線（バンコク スカイトレイン）",
+"color": "#0a7a5a",
+"text": "1999年12月に開業しました。サイアムの隣の国立競技場から、ビジネス街のシーロムを通り、チャオプラヤー川を渡ってバーンワーへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"ทางงรถไฟหมวดผลิตศิลาบ้านหมี่": {
+"name": "採石場・鉱山・工場への線",
+"color": "#7a6a5a",
+"text": "線路に敷く石を採る山や、石炭の鉱山、セメントや砂糖の工場へ入る線をまとめたものです。"
+},
+"ทางรถไฟท่าข้าวกำนันทรง": {
+"name": "メーナーム線・バンコク港の貨物線",
+"color": "#6a6a7a",
+"text": "マッカサンから、チャオプラヤー川の岸の港や石油の基地へ向かう貨物線です。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+]
+},
+"ทางรถไฟบ่อดินขาว": {
+"name": "採石場・鉱山・工場への線",
+"color": "#7a6a5a",
+"text": "線路に敷く石を採る山や、石炭の鉱山、セメントや砂糖の工場へ入る線をまとめたものです。"
+},
+"ทางรถไฟบ้านโพธิ์มูล": {
+"name": "採石場・鉱山・工場への線",
+"color": "#7a6a5a",
+"text": "線路に敷く石を採る山や、石炭の鉱山、セメントや砂糖の工場へ入る線をまとめたものです。"
+},
+"ทางรถไฟสยามคราฟต์": {
+"name": "採石場・鉱山・工場への線",
+"color": "#7a6a5a",
+"text": "線路に敷く石を採る山や、石炭の鉱山、セメントや砂糖の工場へ入る線をまとめたものです。"
+},
+"ทางรถไฟสายบางบัวทอง": {
+"name": "バーンブアトーン鉄道",
+"color": "#7a6a2a",
+"text": "バンコクの川の西のトンブリーから、ノンタブリーのバーンブアトーンへ走った小さな鉄道です。レンガや果物、人を運び、第二次世界大戦のころに廃止されました。"
+},
+"ทางรถไฟสายบ้านไผ่-นครพนม": {
+"name": "バーンパイ〜ナコーンパノム線（建設中）",
+"color": "#9a7a1a",
+"text": "東北本線のバーンパイから、ムックダーハーンを通って、メコン川のほとりのナコーンパノムへ向かう、長さ355kmの新しい線です。",
+"src": [
+[
+"Trackopedia（2026年9月）",
+"https://www.trackopedia.com/en/news/all-countries/srt-advances-double-track-expansion-for-market-opening-from-2028"
+]
+],
+"future": "2026年6月の時点で3分の1ほどができていて、2029年11月の完成をめざしています。",
+"status": "construction"
+},
+"ทางรถไฟสายประวัติศาสตร์": {
+"name": "観光用の小さな鉄道・試験の線（タイ）",
+"color": "#8a7ab0",
+"text": "ペッチャブリーのカオワン（山の上の宮殿）のケーブルカーなどをまとめたものです。"
+},
+"ทางรถไฟสายมรณะ": {
+"name": "泰緬鉄道の廃線（ナムトック〜スリーパゴダ峠）",
+"color": "#8a2a2a",
+"text": "日本軍が1942〜1943年に造った泰緬鉄道のうち、ナムトックからビルマとの国境のスリーパゴダ（三仏塔）峠へ向かった区間です。約15か月で、全長415kmがつながりました。捕虜やアジアの労働者が夜も岩を手で掘ったヘルファイア・パスには、記念館と歩く道があります。1947年2月に廃止され、一部はワチラーロンコーン・ダム（カオレーム・ダム）の湖に沈みました。",
+"src": [
+[
+"Burma Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Burma_Railway"
+]
+]
+},
+"ทางรถไฟสายหนองเต่า–เขาทับควาย": {
+"name": "採石場・鉱山・工場への線",
+"color": "#7a6a5a",
+"text": "線路に敷く石を採る山や、石炭の鉱山、セメントや砂糖の工場へ入る線をまとめたものです。"
+},
+"ทางรถไฟสายเขากระโดง": {
+"name": "採石場・鉱山・工場への線",
+"color": "#7a6a5a",
+"text": "線路に敷く石を採る山や、石炭の鉱山、セメントや砂糖の工場へ入る線をまとめたものです。"
+},
+"ทางรถไฟสายเหนือ/ตะวันออกเฉียงเหนือเดิม": {
+"name": "北本線（バンコク〜チェンマイ）",
+"color": "#2a6a3a",
+"text": "バンコクからアユタヤ、ピッサヌローク、ランパーンを通って、北の古い都チェンマイへ向かう、長さ約750km、線路の幅1mの幹線です。1897年にバンコク〜アユタヤが開業し、1922年にチェンマイまで通じました。1918年に完成したクンターン・トンネルは、長さ約1.4kmです。ロッブリーには、街をよけて走る新しい高架の線ができました。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Northern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Northern_Line_(Thailand)"
+]
+]
+},
+"ทางรถไฟสายแม่กลองเก่า": {
+"name": "メークローン線",
+"color": "#c05a1a",
+"text": "バンコクのウォンウィエンヤイ〜マハーチャイと、川をはさんだバーンレーム〜メークローンの、2つに分かれた線です。会社が1905年ごろに造り、のちに国鉄になりました。終点のメークローンでは、線路の上まで店が並び、列車が来るたびに日よけをたたむ「傘たたみ市場」が有名です。"
+},
+"ทางรถไฟสายแม่น้ำ": {
+"name": "メーナーム線・バンコク港の貨物線",
+"color": "#6a6a7a",
+"text": "マッカサンから、チャオプラヤー川の岸の港や石油の基地へ向かう貨物線です。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+]
+},
+"ทางรถไฟเหมืองแม่เมาะ": {
+"name": "採石場・鉱山・工場への線",
+"color": "#7a6a5a",
+"text": "線路に敷く石を採る山や、石炭の鉱山、セメントや砂糖の工場へ入る線をまとめたものです。"
+},
+"ทางรถไฟโรงน้ำตาลเกาะคา": {
+"name": "採石場・鉱山・工場への線",
+"color": "#7a6a5a",
+"text": "線路に敷く石を採る山や、石炭の鉱山、セメントや砂糖の工場へ入る線をまとめたものです。"
+},
+"ทางรถไฟโรงปูน": {
+"name": "採石場・鉱山・工場への線",
+"color": "#7a6a5a",
+"text": "線路に敷く石を採る山や、石炭の鉱山、セメントや砂糖の工場へ入る線をまとめたものです。"
+},
+"ทางรถไฟไอซีดีลาดกระบัง": {
+"name": "東海岸線（パッタヤー・レムチャバン港方面）",
+"color": "#2a8a8a",
+"text": "チャチューンサオから、海のリゾートのパッタヤーを通って南へ向かう線です。コンテナの大きな港のレムチャバン港や、工業地帯のマープタープットへ、多くの貨物列車が走ります。"
+},
+"บางขุนนนท์": {
+"name": "MRTオレンジライン（建設中）",
+"color": "#e07a1a",
+"text": "バンコクを東西につらぬく、長さ約36kmの地下鉄です。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Orange Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Orange_Line_(Bangkok)"
+]
+],
+"future": "東側のタイ文化センター〜ミンブリーは、2027年の開業をめざしています。西側はそのあとです。"
+},
+"รถรางวัดเขาตะเครา": {
+"name": "観光用の小さな鉄道・試験の線（タイ）",
+"color": "#8a7ab0",
+"text": "ペッチャブリーのカオワン（山の上の宮殿）のケーブルカーなどをまとめたものです。"
+},
+"รถรางไฟฟ้าเขาวัง": {
+"name": "観光用の小さな鉄道・試験の線（タイ）",
+"color": "#8a7ab0",
+"text": "ペッチャブリーのカオワン（山の上の宮殿）のケーブルカーなどをまとめたものです。"
+},
+"รถไฟความเร็วสายอีสาน": {
+"name": "タイ中国高速鉄道（バンコク〜ナコーンラーチャシーマー・建設中）",
+"color": "#c02a5a",
+"text": "中国の技術で造っている、タイで最初の高速鉄道です。最初の区間は長さ約251kmで、最高時速250kmの予定です。",
+"src": [
+[
+"Railway Gazette（2026年8月）",
+"https://www.railwaygazette.com/thailand/2026/08/15/thailand-double-tracking-programme-supports-market-opening/"
+]
+]
+},
+"รถไฟความเร็วสายเหนือ": {
+"name": "バンコクから北と南への高速鉄道（中央駅の近くの部分）",
+"color": "#c02a5a",
+"text": "チェンマイ方面と、マレーシア国境方面へ向かう高速鉄道の計画のうち、中央駅の近くに登録されている部分です。"
+},
+"รถไฟความเร็วสูง สายกรุงเทพฯ-นครราชสีมา": {
+"name": "タイ中国高速鉄道（バンコク〜ナコーンラーチャシーマー・建設中）",
+"color": "#c02a5a",
+"text": "中国の技術で造っている、タイで最初の高速鉄道です。最初の区間は長さ約251kmで、最高時速250kmの予定です。",
+"src": [
+[
+"Railway Gazette（2026年8月）",
+"https://www.railwaygazette.com/thailand/2026/08/15/thailand-double-tracking-programme-supports-market-opening/"
+]
+]
+},
+"รถไฟความเร็วสูง สายนครราชสีมา–หนองคาย": {
+"name": "タイ中国高速鉄道（ナコーンラーチャシーマー〜ノーンカーイ・計画）",
+"color": "#c02a5a",
+"text": "タイ中国高速鉄道の2つ目の区間です。ラオスのビエンチャンで中国ラオス鉄道につながると、バンコクから昆明まで鉄道で行けるようになります。"
+},
+"รถไฟความเร็วสูงสายใต้": {
+"name": "バンコクから北と南への高速鉄道（中央駅の近くの部分）",
+"color": "#c02a5a",
+"text": "チェンマイ方面と、マレーシア国境方面へ向かう高速鉄道の計画のうち、中央駅の近くに登録されている部分です。"
+},
+"รถไฟความเร็วสูงหนองคาย-เวียงจัน": {
+"name": "タイ中国高速鉄道（ナコーンラーチャシーマー〜ノーンカーイ・計画）",
+"color": "#c02a5a",
+"text": "タイ中国高速鉄道の2つ目の区間です。ラオスのビエンチャンで中国ラオス鉄道につながると、バンコクから昆明まで鉄道で行けるようになります。"
+},
+"รถไฟฟ้าชานเมืองสายสีแดงเข้ม ส่วนต่อขยายมหาวิทยาลัยธรรมศาสตร์ ศูนย์รังสิต - บ้านภาชี": {
+"name": "SRTダークレッドライン（バンコク近郊）",
+"color": "#a01a1a",
+"text": "中央駅（クルンテープ・アピワット）から北のランシットへ、ドーンムアン空港の前を通って走る近郊の電車です。2021年に開業しました。日本製の電車が走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+],
+"future": "タンマサート大学ランシット校までの延長などが進められています。"
+},
+"รถไฟฟ้าชานเมืองสายสีแดงเข้ม ส่วนต่อขยายรังสิต - มหาวิทยาลัยธรรมศาสตร์ ศูนย์รังสิต": {
+"name": "SRTダークレッドライン（バンコク近郊）",
+"color": "#a01a1a",
+"text": "中央駅（クルンテープ・アピワット）から北のランシットへ、ドーンムアン空港の前を通って走る近郊の電車です。2021年に開業しました。日本製の電車が走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+],
+"future": "タンマサート大学ランシット校までの延長などが進められています。"
+},
+"รถไฟฟ้าบีทีเอส สายสีลม (สนามกีฬาแห่งชาติ → บางหว้า)": {
+"name": "BTSシーロム線（バンコク スカイトレイン）",
+"color": "#0a7a5a",
+"text": "1999年12月に開業しました。サイアムの隣の国立競技場から、ビジネス街のシーロムを通り、チャオプラヤー川を渡ってバーンワーへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้าบีทีเอส สายสีลม": {
+"name": "BTSシーロム線（バンコク スカイトレイン）",
+"color": "#0a7a5a",
+"text": "1999年12月に開業しました。サイアムの隣の国立競技場から、ビジネス街のシーロムを通り、チャオプラヤー川を渡ってバーンワーへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้าบีทีเอส สายสีลม ส่วนต่อขยายบางหว้า - ตลิ่งชัน": {
+"name": "BTSシーロム線（バンコク スカイトレイン）",
+"color": "#0a7a5a",
+"text": "1999年12月に開業しました。サイアムの隣の国立競技場から、ビジネス街のシーロムを通り、チャオプラヤー川を渡ってバーンワーへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้าบีทีเอส สายสีลม ส่วนต่อขยายสนามกีฬาแห่งชาติ - ยศเส": {
+"name": "BTSシーロム線（バンコク スカイトレイン）",
+"color": "#0a7a5a",
+"text": "1999年12月に開業しました。サイアムの隣の国立競技場から、ビジネス街のシーロムを通り、チャオプラヤー川を渡ってバーンワーへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้าบีทีเอส สายสุขุมวิท": {
+"name": "BTSスクムウィット線（バンコク スカイトレイン）",
+"color": "#7ab51d",
+"text": "1999年12月に開業した、バンコクで最初の高架の都市鉄道です。サイアムや繁華街のスクムウィット通りを通り、北のクーコットから南のケーハへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้าบีทีเอส สายสุขุมวิท ส่วนต่อขยายคูคต - วงแหวนรอบนอกตะวันออก": {
+"name": "BTSスクムウィット線（バンコク スカイトレイン）",
+"color": "#7ab51d",
+"text": "1999年12月に開業した、バンコクで最初の高架の都市鉄道です。サイアムや繁華街のスクムウィット通りを通り、北のクーコットから南のケーハへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้าบีทีเอส สายสุขุมวิท ส่วนต่อขยายเคหะสมุทรปราการ - ตำหรุ": {
+"name": "BTSスクムウィット線（バンコク スカイトレイン）",
+"color": "#7ab51d",
+"text": "1999年12月に開業した、バンコクで最初の高架の都市鉄道です。サイアムや繁華街のスクムウィット通りを通り、北のクーコットから南のケーハへ走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้ามหานคร สายสีชมพู (ศูนย์ราชการนนทบุรี → มีนบุรี)": {
+"name": "MRTピンクライン（バンコクのモノレール）",
+"color": "#e0609a",
+"text": "ノンタブリーからミンブリーへ、街の北を走るモノレールです。2023年11月に試しの運転で開業しました。2025年5月に、ムアントーンターニーへの支線もできました。",
+"src": [
+[
+"Pink Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Pink_Line_(Bangkok)"
+]
+]
+},
+"รถไฟฟ้ามหานคร สายสีชมพู": {
+"name": "MRTピンクライン（バンコクのモノレール）",
+"color": "#e0609a",
+"text": "ノンタブリーからミンブリーへ、街の北を走るモノレールです。2023年11月に試しの運転で開業しました。2025年5月に、ムアントーンターニーへの支線もできました。",
+"src": [
+[
+"Pink Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Pink_Line_(Bangkok)"
+]
+]
+},
+"รถไฟฟ้ามหานคร สายสีน้ำเงิน": {
+"name": "MRTブルーライン（バンコク）",
+"color": "#1a4a9a",
+"text": "2004年7月に開業した、タイで最初の地下鉄です。2020年に延びて、数字の「9」に近い形の環状になりました。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้ามหานคร สายสีน้ำเงิน ส่วนต่อขยายด้านใต้ (หลักสอง-พุทธมณฑลสาย 4)": {
+"name": "MRTブルーライン（バンコク）",
+"color": "#1a4a9a",
+"text": "2004年7月に開業した、タイで最初の地下鉄です。2020年に延びて、数字の「9」に近い形の環状になりました。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้ามหานคร สายสีม่วง (คลองบางไผ่ → เตาปูน)": {
+"name": "MRTパープルライン（バンコク）",
+"color": "#7a2a8a",
+"text": "西北のクローンバーンパイから、タオプーンへ走る線です。2016年8月に開業しました。日本製の電車が走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้ามหานคร สายสีม่วง": {
+"name": "MRTパープルライン（バンコク）",
+"color": "#7a2a8a",
+"text": "西北のクローンバーンパイから、タオプーンへ走る線です。2016年8月に開業しました。日本製の電車が走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้ามหานคร สายสีส้ม": {
+"name": "MRTオレンジライン（建設中）",
+"color": "#e07a1a",
+"text": "バンコクを東西につらぬく、長さ約36kmの地下鉄です。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Orange Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Orange_Line_(Bangkok)"
+]
+],
+"future": "東側のタイ文化センター〜ミンブリーは、2027年の開業をめざしています。西側はそのあとです。"
+},
+"รถไฟฟ้ามหานคร สายสีเหลือง": {
+"name": "MRTイエローライン（バンコクのモノレール）",
+"color": "#d9b000",
+"text": "ラートプラーオからサムローンへ、街の東を走るモノレールです。2023年6月に開業した、タイで最初の本格的なモノレールです。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้ารางเบาสายสีน้ำเงิน": {
+"name": "地方の街の都市鉄道の計画線（プーケット・チェンマイほか）",
+"color": "#7a9a8a",
+"text": "プーケット、チェンマイ、ナコーンラーチャシーマー、ハートヤイ、パッタヤーなどに計画されている、路面電車やモノレールをまとめたものです。"
+},
+"รถไฟฟ้ารางเบาสายสีเขียว": {
+"name": "地方の街の都市鉄道の計画線（プーケット・チェンマイほか）",
+"color": "#7a9a8a",
+"text": "プーケット、チェンマイ、ナコーンラーチャシーマー、ハートヤイ、パッタヤーなどに計画されている、路面電車やモノレールをまとめたものです。"
+},
+"รถไฟฟ้ารางเบาสายสีแดง": {
+"name": "地方の街の都市鉄道の計画線（プーケット・チェンマイほか）",
+"color": "#7a9a8a",
+"text": "プーケット、チェンマイ、ナコーンラーチャシーマー、ハートヤイ、パッタヤーなどに計画されている、路面電車やモノレールをまとめたものです。"
+},
+"รถไฟฟ้าสายสีชมพู สายแยกเมืองทองธานี": {
+"name": "MRTピンクライン（バンコクのモノレール）",
+"color": "#e0609a",
+"text": "ノンタブリーからミンブリーへ、街の北を走るモノレールです。2023年11月に試しの運転で開業しました。2025年5月に、ムアントーンターニーへの支線もできました。",
+"src": [
+[
+"Pink Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Pink_Line_(Bangkok)"
+]
+]
+},
+"รถไฟฟ้าสายสีทอง": {
+"name": "BTSゴールドライン（バンコク）",
+"color": "#b8962a",
+"text": "チャオプラヤー川の西の、大きな商業施設のアイコンサイアムへ行く、自動運転の小さな電車です。2020年12月に開業しました。",
+"src": [
+[
+"Gold Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Gold_Line_(Bangkok)"
+]
+]
+},
+"รถไฟฟ้าสายสีทอง ส่วนต่อขยายช่วงที่ 2": {
+"name": "BTSゴールドライン（バンコク）",
+"color": "#b8962a",
+"text": "チャオプラヤー川の西の、大きな商業施設のアイコンサイアムへ行く、自動運転の小さな電車です。2020年12月に開業しました。",
+"src": [
+[
+"Gold Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Gold_Line_(Bangkok)"
+]
+]
+},
+"รถไฟฟ้าสายสีน้ำตาล": {
+"name": "バンコクの都市鉄道の計画線",
+"color": "#7a8aa0",
+"text": "バンコクに計画されている、グレー、ブラウン、シルバーなどの都市鉄道をまとめたものです。",
+"src": [
+[
+"Brown Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Brown_Line_(Bangkok)"
+]
+]
+},
+"รถไฟฟ้าสายสีฟ้า": {
+"name": "バンコクの都市鉄道の計画線",
+"color": "#7a8aa0",
+"text": "バンコクに計画されている、グレー、ブラウン、シルバーなどの都市鉄道をまとめたものです。",
+"src": [
+[
+"Brown Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Brown_Line_(Bangkok)"
+]
+]
+},
+"รถไฟฟ้าสายสีม่วงใต้ ช่วงเตาปูน–ราษฎร์บูรณะ-ครุใน": {
+"name": "MRTパープルライン南側（建設中）",
+"color": "#7a2a8a",
+"text": "タオプーンから、国会や王宮の近くの古い街の地下を通って、南へ延びる約23kmの線です。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Tao Poon MRT station - Wikipedia",
+"https://en.wikipedia.org/wiki/Tao_Poon_MRT_station"
+]
+],
+"future": "2030年に開業する予定です。"
+},
+"รถไฟฟ้าสายสีส้ม ส่วนต่อขยายตะวันตก ช่วงตลิ่งชัน - บางขุนนนท์": {
+"name": "MRTオレンジライン（建設中）",
+"color": "#e07a1a",
+"text": "バンコクを東西につらぬく、長さ約36kmの地下鉄です。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Orange Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Orange_Line_(Bangkok)"
+]
+],
+"future": "東側のタイ文化センター〜ミンブリーは、2027年の開業をめざしています。西側はそのあとです。"
+},
+"รถไฟฟ้าสายสีส้มตะวันตก ช่วงศูนย์วัฒนธรรมฯ-บางขุนนนท์": {
+"name": "MRTオレンジライン（建設中）",
+"color": "#e07a1a",
+"text": "バンコクを東西につらぬく、長さ約36kmの地下鉄です。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Orange Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Orange_Line_(Bangkok)"
+]
+],
+"future": "東側のタイ文化センター〜ミンブリーは、2027年の開業をめざしています。西側はそのあとです。"
+},
+"รถไฟฟ้าสายสีเงิน": {
+"name": "バンコクの都市鉄道の計画線",
+"color": "#7a8aa0",
+"text": "バンコクに計画されている、グレー、ブラウン、シルバーなどの都市鉄道をまとめたものです。",
+"src": [
+[
+"Brown Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Brown_Line_(Bangkok)"
+]
+]
+},
+"รถไฟฟ้าสายสีเทา": {
+"name": "バンコクの都市鉄道の計画線",
+"color": "#7a8aa0",
+"text": "バンコクに計画されている、グレー、ブラウン、シルバーなどの都市鉄道をまとめたものです。",
+"src": [
+[
+"Brown Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Brown_Line_(Bangkok)"
+]
+]
+},
+"รถไฟฟ้าสายสีเหลือง (ลาดพร้าว - สำโรง)": {
+"name": "MRTイエローライン（バンコクのモノレール）",
+"color": "#d9b000",
+"text": "ラートプラーオからサムローンへ、街の東を走るモノレールです。2023年6月に開業した、タイで最初の本格的なモノレールです。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้าสายสีเหลือง": {
+"name": "MRTイエローライン（バンコクのモノレール）",
+"color": "#d9b000",
+"text": "ラートプラーオからサムローンへ、街の東を走るモノレールです。2023年6月に開業した、タイで最初の本格的なモノレールです。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"รถไฟฟ้าสายสีเหลืองส่วนต่อขยาย": {
+"name": "MRTイエローライン（バンコクのモノレール）",
+"color": "#d9b000",
+"text": "ラートプラーオからサムローンへ、街の東を走るモノレールです。2023年6月に開業した、タイで最初の本格的なモノレールです。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"ระบบขนส่งผู้โดยสารอัตโนมัติ ท่าอากาศยานสุวรรณภูมิ": {
+"name": "スワンナプーム空港の中の電車（APM）",
+"color": "#6a8aa0",
+"text": "空港の本館と、新しい搭乗棟（SAT-1）を地下で結ぶ自動運転の電車です。2023年に使い始めました。"
+},
+"รางกระเช้าไฟฟ้าซิลวัลย์": {
+"name": "観光用の小さな鉄道・試験の線（タイ）",
+"color": "#8a7ab0",
+"text": "ペッチャブリーのカオワン（山の上の宮殿）のケーブルカーなどをまとめたものです。"
+},
+"รางต้นแบบรถไฟฟ้ารางเบา": {
+"name": "観光用の小さな鉄道・試験の線（タイ）",
+"color": "#8a7ab0",
+"text": "ペッチャブリーのカオワン（山の上の宮殿）のケーブルカーなどをまとめたものです。"
+},
+"รางรถรางสายบางคอแหลม": {
+"name": "道路に残る路面電車のレール（バンコク）",
+"color": "#a03a3a",
+"text": "昔の路面電車のレールが、道路にほんの少しだけ残っている所です。"
+},
+"ราชเทวี": {
+"name": "MRTオレンジライン（建設中）",
+"color": "#e07a1a",
+"text": "バンコクを東西につらぬく、長さ約36kmの地下鉄です。",
+"src": [
+[
+"Future Southeast Asia（都市鉄道・2026年12月）",
+"https://futuresoutheastasia.com/urban-rail-transit-report-2026/"
+],
+[
+"Orange Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Orange_Line_(Bangkok)"
+]
+],
+"future": "東側のタイ文化センター〜ミンブリーは、2027年の開業をめざしています。西側はそのあとです。"
+},
+"สายคีรีรัฐนิคม": {
+"name": "キーリーラットニコム支線",
+"color": "#4a8a6a",
+"text": "スラートターニーの近くから西へ向かう、長さ31kmの支線です。1956年に開業しました。西の海のプーケットの方まで延ばす計画がありました。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+]
+},
+"สายชุมทางคลองสิบเก้า–ชุมทางแก่งคอย": {
+"name": "クローンシップカーオ〜ケンコーイ線（貨物の近道）",
+"color": "#6a7a8a",
+"text": "バンコクを通らずに、東の海の港と東北・北の線を結ぶ近道です。貨物列車が多く走ります。"
+},
+"สายท่าเรือ": {
+"name": "メーナーム線・バンコク港の貨物線",
+"color": "#6a6a7a",
+"text": "マッカサンから、チャオプラヤー川の岸の港や石油の基地へ向かう貨物線です。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+]
+},
+"สายท่าเรือแหลมฉบัง": {
+"name": "東海岸線（パッタヤー・レムチャバン港方面）",
+"color": "#2a8a8a",
+"text": "チャチューンサオから、海のリゾートのパッタヤーを通って南へ向かう線です。コンテナの大きな港のレムチャバン港や、工業地帯のマープタープットへ、多くの貨物列車が走ります。"
+},
+"สายมาบตาพุด": {
+"name": "東海岸線（パッタヤー・レムチャバン港方面）",
+"color": "#2a8a8a",
+"text": "チャチューンサオから、海のリゾートのパッタヤーを通って南へ向かう線です。コンテナの大きな港のレムチャバン港や、工業地帯のマープタープットへ、多くの貨物列車が走ります。"
+},
+"สายสงขลา": {
+"name": "ソンクラー線",
+"color": "#3a7a9a",
+"text": "ハートヤイから海辺の古い街ソンクラーへ向かった、長さ約30kmの線です。1913年に開業し、バスとの競争に負けて1978年7月に廃止されました。線路の跡の土地は国鉄が持ち続けていて、家が多く建っています。",
+"src": [
+[
+"History of Thailand Railways",
+"https://mail.thairailways.com/history.intro.php"
+],
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+],
+"future": "電車の線として復活させる計画があります。"
+},
+"สายสวรรคโลก": {
+"name": "サワンカローク支線",
+"color": "#8a6a4a",
+"text": "北本線のバーンダーラーから、スコータイの遺跡に近いサワンカロークへ向かう、長さ29kmの支線です。"
+},
+"สายสีแดงอ่อน บางบำหรุ-มักกะสัน": {
+"name": "SRTライトレッドライン（バンコク近郊）",
+"color": "#e05a5a",
+"text": "中央駅から西のタリンチャンへ走る近郊の電車です。2021年に開業しました。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+]
+},
+"สายสีแดงเข้ม ส่วนต่อขยายด้านใต้": {
+"name": "SRTダークレッドライン（バンコク近郊）",
+"color": "#a01a1a",
+"text": "中央駅（クルンテープ・アピワット）から北のランシットへ、ドーンムアン空港の前を通って走る近郊の電車です。2021年に開業しました。日本製の電車が走ります。",
+"src": [
+[
+"Rail transport in Bangkok - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bangkok"
+]
+],
+"future": "タンマサート大学ランシット校までの延長などが進められています。"
+},
+"สายสุวรรณภูมิ - แพรกษา - สุขุมวิท": {
+"name": "バンコクの都市鉄道の計画線",
+"color": "#7a8aa0",
+"text": "バンコクに計画されている、グレー、ブラウン、シルバーなどの都市鉄道をまとめたものです。",
+"src": [
+[
+"Brown Line (Bangkok) - Wikipedia",
+"https://en.wikipedia.org/wiki/Brown_Line_(Bangkok)"
+]
+]
+},
+"สายเด่นชัย-เชียงราย-เชียงของ": {
+"name": "デンチャイ〜チェンラーイ〜チェンコーン線（建設中）",
+"color": "#2a7a4a",
+"text": "北本線のデンチャイから、チェンラーイを通って、メコン川のほとりのラオスとの国境チェンコーンへ向かう、長さ323kmの新しい線です。1960年に最初の調査があり、2018年に造ることが決まりました。",
+"src": [
+[
+"Trackopedia（2026年9月）",
+"https://www.trackopedia.com/en/news/all-countries/srt-advances-double-track-expansion-for-market-opening-from-2028"
+],
+[
+"Den Chai–Chiang Khong Line - Wikipedia",
+"https://en.wikipedia.org/wiki/Den_Chai%E2%80%93Chiang_Khong_Line"
+]
+],
+"future": "2026年5月の時点で工事は57%まで進み、2028年に完成する予定です。",
+"status": "construction"
+},
+"สายแม่น้ำ": {
+"name": "メーナーム線・バンコク港の貨物線",
+"color": "#6a6a7a",
+"text": "マッカサンから、チャオプラヤー川の岸の港や石油の基地へ向かう貨物線です。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+]
+]
+},
+"สายใต้เก่า": {
+"name": "南本線（バンコク〜ハートヤイ〜スンガイコーロク）",
+"color": "#2a5a9a",
+"text": "バンコクから、ホアヒン、スラートターニー、ハートヤイを通って、マレーシアとの国境のスンガイコーロクへ向かう、長さ約1,140kmのタイで最も長い幹線です。1903年にトンブリー〜ペッチャブリーが開業し、1921年に全線がつながりました。",
+"src": [
+[
+"Southern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Southern_Line_(Thailand)"
+],
+[
+"History of rail transport in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Thailand"
+]
+]
+},
+"สายใต้เดิม": {
+"name": "南本線（バンコク〜ハートヤイ〜スンガイコーロク）",
+"color": "#2a5a9a",
+"text": "バンコクから、ホアヒン、スラートターニー、ハートヤイを通って、マレーシアとの国境のスンガイコーロクへ向かう、長さ約1,140kmのタイで最も長い幹線です。1903年にトンブリー〜ペッチャブリーが開業し、1921年に全線がつながりました。",
+"src": [
+[
+"Southern Line (Thailand) - Wikipedia",
+"https://en.wikipedia.org/wiki/Southern_Line_(Thailand)"
+],
+[
+"History of rail transport in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/History_of_rail_transport_in_Thailand"
+]
+]
+},
+"ส่วนต่อขยายรถไฟฟ้ารางเบาสายสีแดง": {
+"name": "地方の街の都市鉄道の計画線（プーケット・チェンマイほか）",
+"color": "#7a9a8a",
+"text": "プーケット、チェンマイ、ナコーンラーチャシーマー、ハートヤイ、パッタヤーなどに計画されている、路面電車やモノレールをまとめたものです。"
+},
+"โครงการรถไฟฟ้ารางเดี่ยวหาดใหญ่": {
+"name": "地方の街の都市鉄道の計画線（プーケット・チェンマイほか）",
+"color": "#7a9a8a",
+"text": "プーケット、チェンマイ、ナコーンラーチャシーマー、ハートヤイ、パッタヤーなどに計画されている、路面電車やモノレールをまとめたものです。"
+},
+"โครงการระบบขนส่งมวลชนจังหวัดนครราชสีมา สายสีส้ม": {
+"name": "地方の街の都市鉄道の計画線（プーケット・チェンマイほか）",
+"color": "#7a9a8a",
+"text": "プーケット、チェンマイ、ナコーンラーチャシーマー、ハートヤイ、パッタヤーなどに計画されている、路面電車やモノレールをまとめたものです。"
+},
+"โครงการระบบขนส่งมวลชนจังหวัดภูเก็ต ช่วงท่าอากาศยานนานาชาติภูเก็ต – ห้าแยกฉลอง": {
+"name": "地方の街の都市鉄道の計画線（プーケット・チェンマイほか）",
+"color": "#7a9a8a",
+"text": "プーケット、チェンマイ、ナコーンラーチャシーマー、ハートヤイ、パッタヤーなどに計画されている、路面電車やモノレールをまとめたものです。"
+},
+"โครงการระบบขนส่งมวลชนจังหวัดภูเก็ต ส่วนต่อขยาย": {
+"name": "地方の街の都市鉄道の計画線（プーケット・チェンマイほか）",
+"color": "#7a9a8a",
+"text": "プーケット、チェンマイ、ナコーンラーチャシーマー、ハートヤイ、パッタヤーなどに計画されている、路面電車やモノレールをまとめたものです。"
+},
+"โมโนเรลพัทยา (สายสีเขียว)": {
+"name": "地方の街の都市鉄道の計画線（プーケット・チェンマイほか）",
+"color": "#7a9a8a",
+"text": "プーケット、チェンマイ、ナコーンラーチャシーマー、ハートヤイ、パッタヤーなどに計画されている、路面電車やモノレールをまとめたものです。"
+},
+"ផ្លូវរថភ្លើងកម្ពុជាភាគខាងជើង": {
+"name": "東本線（バンコク〜アランヤプラテート）",
+"color": "#a03a2a",
+"text": "バンコクから東へ、カンボジアとの国境のアランヤプラテートへ向かう、長さ255kmの線です。1926年に開業しました。橋をこえてカンボジアのポイペトまで線路がつながっています。",
+"src": [
+[
+"List of railway lines in Thailand - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Thailand"
+],
+[
+"Poipet - Wikipedia",
+"https://en.wikipedia.org/wiki/Poipet"
+]
+],
+"future": "2025年5月からのタイとカンボジアの国境の争いで、2026年11月の時点でも国境は閉じています。"
+}
+},
+"stations": {
+"พญาไท": {
+"name": "パヤータイ"
+},
+"ราชปรารภ": {
+"name": "ラットチャプラロップ"
+},
+"มักกะสัน": {
+"name": "マックカサン"
+},
+"อโศก": {
+"name": "アソーク"
+},
+"คลองตัน": {
+"name": "クローンタン"
+},
+"รามคำแหง": {
+"name": "ラームカムヘーン"
+},
+"สุขุมวิท 71": {
+"name": "スクムウィット71"
+},
+"หัวหมาก": {
+"name": "ホアマーク"
+},
+"บ้านทับช้าง": {
+"name": "バーンタップチャン"
+},
+"ซอยวัดลานบุญ": {
+"name": "ソイワットランブン"
+},
+"ลาดกระบัง": {
+"name": "ラートクラバン"
+},
+"สุวรรณภูมิ": {
+"name": "スワンナプーム"
+},
+"โรงพยาบาลรามาธิบดี": {
+"name": "ラマティボディ病院"
+},
+"จิตรลดา": {
+"name": "チットラダー"
+},
+"บ้านแหลม": {
+"name": "バーンレーム"
+},
+"โรงพยาบาลท่าฉลอม": {
+"name": "タチャロムシティ病院"
+},
+"ท่าฉลอม": {
+"name": "タチャロム"
+},
+"บ้านชีผ้าขาว": {
+"name": "バーンチパカオ"
+},
+"คลองนกเล็ก": {
+"name": "クローンノックレック"
+},
+"บางสีคต": {
+"name": "バーンシーコット"
+},
+"บางกระเจ้า": {
+"name": "バーンクラチャオ"
+},
+"บ้านบ่อ": {
+"name": "バーンボ"
+},
+"บางโทรัด": {
+"name": "バーントラット"
+},
+"บ้านกาหลง": {
+"name": "バーンカロン"
+},
+"บ้านนาขวาง": {
+"name": "バーンナークワーン"
+},
+"บ้านนาโคก": {
+"name": "バーンナーコック"
+},
+"เขตเมือง": {
+"name": "ケットムアン"
+},
+"ลาดใหญ่": {
+"name": "ラートヤイ"
+},
+"แม่กลอง": {
+"name": "メークローン"
+},
+"วงเวียนใหญ่": {
+"name": "ウォンウィアンヤイ"
+},
+"ตลาดพลู": {
+"name": "タラートプル"
+},
+"วุฒากาศ": {
+"name": "ウットタカット"
+},
+"คลองต้นไทร": {
+"name": "クローントンサイ"
+},
+"จอมทอง": {
+"name": "チョムトーン"
+},
+"วัดไทร": {
+"name": "ワットサイ"
+},
+"วัดสิงห์": {
+"name": "ワットシン"
+},
+"บางบอน": {
+"name": "バーンボン"
+},
+"การเคหะ": {
+"name": "カンケハ"
+},
+"รางสะแก": {
+"name": "ラーンサケー"
+},
+"รางโพธิ์": {
+"name": "ラーンポー"
+},
+"สามแยก": {
+"name": "サームイェーク"
+},
+"พรมแดน": {
+"name": "プロムデーン"
+},
+"ทุ่งสีทอง": {
+"name": "トゥンシートーン"
+},
+"บางน้ำจืด": {
+"name": "バーンナムチュット"
+},
+"คอกควาย": {
+"name": "コッククワイ"
+},
+"บ้านขอม": {
+"name": "バーンコム"
+},
+"คลองจาก": {
+"name": "クローンチャック"
+},
+"นิคมรถไฟมหาชัย": {
+"name": "ニコムロットファイマハチャイ"
+},
+"มหาชัย": {
+"name": "マハーチャイ"
+},
+"กรุงเทพอภิวัฒน์": {
+"name": "クルンテープ・アピワット中央駅"
+},
+"บางซื่อ": {
+"name": "バーンスー"
+},
+"ประดิพัทธ์": {
+"name": "プラディパット"
+},
+"รังสิต": {
+"name": "ランシット"
+},
+"หลักหก (ม.รังสิต)": {
+"name": "ラックホック"
+},
+"ดอนเมือง": {
+"name": "ドーンムアン"
+},
+"ตลาดใหม่ดอนเมือง": {
+"name": "ドーンムアン新市場"
+},
+"การเคหะ กม.19": {
+"name": "カーンケハ・19キロ"
+},
+"หลักสี่": {
+"name": "ラックシー"
+},
+"ทุ่งสองห้อง": {
+"name": "トゥンソンホン"
+},
+"บางเขน": {
+"name": "バーンケン"
+},
+"วัดเสมียนนารี": {
+"name": "ワットサミアンナリ"
+},
+"จตุจักร": {
+"name": "チャトゥチャック"
+},
+"นิคมรถไฟ กม.11": {
+"name": "鉄道住宅・11キロ"
+},
+"ชุมทางฉะเชิงเทรา": {
+"name": "チャチューンサオ・ジャンクション"
+},
+"แปดริ้ว": {
+"name": "ペートリオ"
+},
+"ดอนสีนนท์": {
+"name": "ドーンシーノーン"
+},
+"พานทอง": {
+"name": "パントーン"
+},
+"ชลบุรี": {
+"name": "チョンブリー"
+},
+"แสนสุข": {
+"name": "セーンスック"
+},
+"บางพระ": {
+"name": "バーンプラ"
+},
+"เขาพระบาท": {
+"name": "カオプラバット"
+},
+"ค่ายลูกเสือวชิราวุธ": {
+"name": "ワチラーウット・キャンプ"
+},
+"ชุมทางศรีราชา": {
+"name": "シーラチャ・ジャンクション"
+},
+"บางละมุง": {
+"name": "バーンラムン"
+},
+"พัทยา": {
+"name": "パッタヤー"
+},
+"พัทยาใต้": {
+"name": "パッタヤーターイ"
+},
+"ตลาดน้ำ 4 ภาค": {
+"name": "パッタヤー水上マーケット"
+},
+"บ้านห้วยขวาง": {
+"name": "バーンフアイクワーン"
+},
+"ญาณสังวราราม": {
+"name": "ヤナサンワララム"
+},
+"สวนนงนุช": {
+"name": "ノーンヌット庭園"
+},
+"ชุมทางเขาชีจรรย์": {
+"name": "カオチチャン・ジャンクション"
+},
+"บ้านพลูตาหลวง": {
+"name": "バーンプルタールアン"
+},
+"อู่ตะเภา": {
+"name": "ウータパオ"
+},
+"แสมสาร": {
+"name": "サメーサーン"
+},
+"แจมโบรี่": {
+"name": "チャムボリ"
+},
+"จุกเสม็ด": {
+"name": "チュックサメット"
+},
+"กันตัง": {
+"name": "カンタン"
+},
+"ตรัง": {
+"name": "トラン"
+},
+"ห้วยยอด": {
+"name": "フアイヨット"
+},
+"กะปาง": {
+"name": "カパン"
+},
+"ที่วัง": {
+"name": "ティワン"
+},
+"ปาดังเบซาร์ (ไทย)": {
+"name": "パダンベサール"
+},
+"คลองแงะ": {
+"name": "クローンゲー"
+},
+"ชุมทางหาดใหญ่": {
+"name": "ハートヤイ・ジャンクション"
+},
+"บางระมาด": {
+"name": "バーンラマット"
+},
+"จรัลสนิทวงศ์": {
+"name": "チャランサニットウォン"
+},
+"ธนบุรี": {
+"name": "トンブリ"
+},
+"บ้านเกยเชน": {
+"name": "バーンクーイチェン"
+},
+"บ้านทุ่งหล่อ": {
+"name": "バーントゥンロー"
+},
+"โคกคราม": {
+"name": "コッククラム"
+},
+"บ้านห้วยยูง": {
+"name": "バーンフアイユン"
+},
+"บ้านท่าช้าง": {
+"name": "バーンターチャン"
+},
+"วังวัว": {
+"name": "ワンウア"
+},
+"มะม่วงสองต้น": {
+"name": "マムアンソントン"
+},
+"นครศรีธรรมราช": {
+"name": "ナコーンシータンマラート"
+},
+"ชุมทางหนองปลาดุก": {
+"name": "ノーンプラドゥック・ジャンクション"
+},
+"ถนนทรงพล": {
+"name": "タノンソンポン"
+},
+"สระโกสินารายณ์": {
+"name": "サコシナライ"
+},
+"ลูกแก": {
+"name": "ルックケー"
+},
+"ท่าเรือน้อย": {
+"name": "タールアノイ"
+},
+"บ้านหนองเสือ": {
+"name": "バーンノーンスア"
+},
+"ท่าม่วง": {
+"name": "タームアン"
+},
+"ทุ่งทอง": {
+"name": "トゥントーン"
+},
+"ปากแพรก": {
+"name": "パークプレーク"
+},
+"กาญจนบุรี": {
+"name": "カンチャナブリー"
+},
+"สะพานแควใหญ่": {
+"name": "クウェー川鉄橋"
+},
+"เขาปูน": {
+"name": "カオプン"
+},
+"วิทยาลัยเกษตร": {
+"name": "ウィットタヤライカセート"
+},
+"วังลาน": {
+"name": "ワンラン"
+},
+"นากาญจน์": {
+"name": "ナーカン"
+},
+"วังเย็น": {
+"name": "ワンイェン"
+},
+"วังตะเคียน": {
+"name": "ワンタキアン"
+},
+"บ้านโป่งเสี้ยว": {
+"name": "バーンポーンシオ"
+},
+"บ้านเก่า": {
+"name": "バーンカーオ"
+},
+"ท่าตาเสือ": {
+"name": "タータースア"
+},
+"ท่ากิเลน": {
+"name": "ターキレン"
+},
+"วังสิงห์": {
+"name": "ワンシン"
+},
+"ลุ่มสุ่ม": {
+"name": "ルムスム"
+},
+"ถ้ำกระแซ": {
+"name": "タムクラセー橋"
+},
+"วังโพ": {
+"name": "ワンポー"
+},
+"เกาะมหามงคล": {
+"name": "コマハモンコン"
+},
+"ช่องแคบ": {
+"name": "チョンケープ"
+},
+"วังใหญ่": {
+"name": "ワンヤイ"
+},
+"บ้านพุพง": {
+"name": "バーンプーポン"
+},
+"น้ำตก": {
+"name": "ナムトック"
+},
+"น้ำตกไทรโยคน้อย": {
+"name": "ナムトックサイヨークノイ"
+},
+"ชุมทางแก่งคอย": {
+"name": "ケンコーイ・ジャンクション"
+},
+"บ้านช่องใต้": {
+"name": "バーンチョンターイ"
+},
+"เขาคอก": {
+"name": "カオコック"
+},
+"เขาหินดาด": {
+"name": "カオヒンダット"
+},
+"หินซ้อน": {
+"name": "ヒンソン"
+},
+"เขาสูง": {
+"name": "カオスーン"
+},
+"แก่งเสือเต้น": {
+"name": "ケンスアテン"
+},
+"เขื่อนป่าสักชลสิทธิ์": {
+"name": "パサックチョラシットダム"
+},
+"บ้านหนองบัว": {
+"name": "バーンノーンブア"
+},
+"โคกสลุง": {
+"name": "コックサルン"
+},
+"สุรนารายณ์": {
+"name": "スラナライ"
+},
+"โรงเรียนอัสสัมชัญคอนแวนต์": {
+"name": "アサンプション修道院学校"
+},
+"เขายายกะตา": {
+"name": "カオヤイカター"
+},
+"ตลาดลำนารายณ์": {
+"name": "タラートラムナライ"
+},
+"ลำนารายณ์": {
+"name": "ラムナライ"
+},
+"บ้านเกาะรัง": {
+"name": "バーンコラーン"
+},
+"แผ่นดินทอง": {
+"name": "ペーンディントーン"
+},
+"บ้านจงโก": {
+"name": "バーンチョンコ"
+},
+"โคกคลี": {
+"name": "コッククリ"
+},
+"ช่องสำราญ": {
+"name": "チョンサムラン"
+},
+"บ้านวะตะแบก (เทพสถิต)": {
+"name": "バーンワタベーク"
+},
+"ห้วยยายจิ๋ว": {
+"name": "フアイヤイチオ"
+},
+"บ้านปากจาบ": {
+"name": "バーンパークチャップ"
+},
+"บำเหน็จณรงค์": {
+"name": "バムネットナロン"
+},
+"บ้านกลอย": {
+"name": "バーンクロイ"
+},
+"วังกะอาม": {
+"name": "ワンカアム"
+},
+"โนนคร้อ": {
+"name": "ノーンクロ"
+},
+"จัตุรัส": {
+"name": "チャットトゥラット"
+},
+"หนองฉิม": {
+"name": "ノーンチム"
+},
+"บ้านตาเนิน": {
+"name": "バーンターヌーン"
+},
+"บ้านหนองขาม": {
+"name": "バーンノーンカム"
+},
+"บ้านเหลื่อม": {
+"name": "バーンルアム"
+},
+"บ้านโคกกระเบื้อง": {
+"name": "バーンコッククラブアン"
+},
+"บ้านหนองปรือโป่ง": {
+"name": "バーンノーンプルポーン"
+},
+"หนองพลวง": {
+"name": "ノーンプルアン"
+},
+"บ้านกกระพี้": {
+"name": "バーンクラピ"
+},
+"บ้านเก่างิ้ว": {
+"name": "バーンカーオギオ"
+},
+"บ้านสระครก": {
+"name": "バーンサクロック"
+},
+"บ้านโสกรัง": {
+"name": "バーンソックラーン"
+},
+"ทุ่งบัว": {
+"name": "トゥンブア"
+},
+"โรงเรียนการบิน": {
+"name": "飛行学校"
+},
+"ศรีสำราญ": {
+"name": "シーサムラン"
+},
+"ดอนทอง": {
+"name": "ドーントーン"
+},
+"สุพรรณบุรี": {
+"name": "スパンブリー"
+},
+"มาลัยแมน": {
+"name": "マライメーン"
+},
+"หนองคาย": {
+"name": "ノーンカーイ"
+},
+"สุไหงโก-ลก": {
+"name": "スンガイコーロク"
+},
+"โคกสยา": {
+"name": "コックサヤ"
+},
+"สุไหงปาดี": {
+"name": "スガイパディ"
+},
+"โต๊ะเด็ง": {
+"name": "トデン"
+},
+"ไอสะเตีย": {
+"name": "アイサティア"
+},
+"บูกิต": {
+"name": "ブキット"
+},
+"เจาะไอร้อง": {
+"name": "チョアイロン"
+},
+"ป่าไผ่": {
+"name": "パーパイ"
+},
+"ตันหยงมัส": {
+"name": "タンヨンマット"
+},
+"กะแด๊ะ": {
+"name": "カデー"
+},
+"มะรือโบ": {
+"name": "マルボ"
+},
+"ลาโละ": {
+"name": "ラロ"
+},
+"บ้านสะโลว์บูกิ๊ตยือแร": {
+"name": "バーンサロブキットユレー"
+},
+"รือเสาะ": {
+"name": "ルソ"
+},
+"บาลอ": {
+"name": "バロ"
+},
+"รามัน": {
+"name": "ラマン"
+},
+"บ้านปาแต": {
+"name": "バーンパテー"
+},
+"ไม้แก่น": {
+"name": "マイケーン"
+},
+"ยะลา": {
+"name": "ヤラー"
+},
+"บ้านยุโป": {
+"name": "バーンユポ"
+},
+"ตาเซะ": {
+"name": "タセ"
+},
+"คลองทราย": {
+"name": "クローンサイ"
+},
+"ป่าไร่": {
+"name": "パーラーイ"
+},
+"วัดช้างให้": {
+"name": "ワットチャンハイ"
+},
+"นาประดู่": {
+"name": "ナープラドゥ"
+},
+"ปัตตานี": {
+"name": "パットタニ"
+},
+"บ้านนิคม": {
+"name": "バーンニコム"
+},
+"ตาแปด": {
+"name": "ターペート"
+},
+"เทพา": {
+"name": "テパ"
+},
+"เกาะสะบ้า": {
+"name": "コサバ"
+},
+"ท่าแมงลัก": {
+"name": "ターメーンラック"
+},
+"จะนะ": {
+"name": "チャナ"
+},
+"วัดควนมีด": {
+"name": "ワットクアンミット"
+},
+"นาม่วง": {
+"name": "ナームアン"
+},
+"กระเบียด": {
+"name": "クラビアット"
+},
+"กุยบุรี": {
+"name": "クイブリー"
+},
+"คลองกุย": {
+"name": "クローンクイ"
+},
+"คลองขนาน": {
+"name": "クローンカナン"
+},
+"คลองขุด": {
+"name": "クローンクット"
+},
+"คลองจัง": {
+"name": "クローンチャン"
+},
+"คลองจันดี": {
+"name": "クローンチャンディ"
+},
+"คลองตาคด": {
+"name": "クローンターコット"
+},
+"คลองบางตาล": {
+"name": "クローンバーンタン"
+},
+"คลองปราบ": {
+"name": "クロンプラップ"
+},
+"คลองมหาสวัสดิ์": {
+"name": "クローンマハサワット"
+},
+"คลองยา": {
+"name": "クローンヤ"
+},
+"คลองวังช้าง": {
+"name": "クローンワンチャン"
+},
+"คลองสูญ": {
+"name": "クローンスン"
+},
+"คลองไทร": {
+"name": "クローンサイ"
+},
+"ควนพระ": {
+"name": "クアンプラ"
+},
+"ควนหนองคว้า": {
+"name": "クアンノーンクワ"
+},
+"ควนหินมุ้ย": {
+"name": "クアンヒンムイ"
+},
+"ควนเคี่ยม": {
+"name": "クアンキアム"
+},
+"ควนเนียง": {
+"name": "クアンニアン"
+},
+"คันธุลี": {
+"name": "カントゥリ"
+},
+"คั่นกระได": {
+"name": "カンクラダイ"
+},
+"ฉวาง": {
+"name": "チャワン"
+},
+"ชะม่วง": {
+"name": "チャムアン"
+},
+"ชะอวด": {
+"name": "チャウアット"
+},
+"ชะอำ": {
+"name": "チャアム"
+},
+"ชัยบุรี": {
+"name": "チャイブリー"
+},
+"ชุมทางตลิ่งชัน": {
+"name": "タリンチャン・ジャンクション"
+},
+"ชุมทางทุ่งสง": {
+"name": "トゥンソン・ジャンクション"
+},
+"ชุมทางบางซื่อ": {
+"name": "バーンスー・ジャンクション"
+},
+"ชุมทางบ้านทุ่งโพธิ์": {
+"name": "バーントゥンポー・ジャンクション"
+},
+"ชุมทางเขาชุมทอง": {
+"name": "カオチュムトーン・ジャンクション"
+},
+"ชุมพร": {
+"name": "チュンポン"
+},
+"ช่องเขา": {
+"name": "チョンカオ"
+},
+"ดอนทราย": {
+"name": "ドーンサイ"
+},
+"ดอนธูป": {
+"name": "ドーントゥップ"
+},
+"ต้นสำโรง": {
+"name": "トンサムローン"
+},
+"ทับสะแก": {
+"name": "タップサケー"
+},
+"ทานพอ": {
+"name": "タンポー"
+},
+"ทุ่งคา": {
+"name": "トゥンカ"
+},
+"ทุ่งประดู่": {
+"name": "トゥンプラドゥ"
+},
+"ทุ่งมะเม่า": {
+"name": "トゥンママオ"
+},
+"ท่าฉาง": {
+"name": "ターチャン"
+},
+"ท่าชนะ": {
+"name": "ターチャナ"
+},
+"ท่าทอง": {
+"name": "タートーン"
+},
+"ท่าแฉลบ": {
+"name": "ターチャレープ"
+},
+"นครชัยศรี": {
+"name": "ナコーンチャイシー"
+},
+"นครชุมน์": {
+"name": "ナコーンチュム"
+},
+"นครปฐม": {
+"name": "ナコーンパトム"
+},
+"นาชะอัง": {
+"name": "ナーチャアン"
+},
+"นาบอน": {
+"name": "ナーボン"
+},
+"นาปรือ": {
+"name": "ナープル"
+},
+"นาผักขวง": {
+"name": "ナーパッククアン"
+},
+"นาสาร": {
+"name": "ナーサン"
+},
+"บางกล่ำ": {
+"name": "バーンクラム"
+},
+"บางจาก": {
+"name": "バーンチャック"
+},
+"บางซ่อน": {
+"name": "バーンソン"
+},
+"บางบำหรุ": {
+"name": "バーンバムル"
+},
+"บางสะพานน้อย": {
+"name": "バーンサパーンノイ"
+},
+"บางสะพานใหญ่": {
+"name": "バーンサパーンヤイ"
+},
+"บางเค็ม": {
+"name": "バーンケム"
+},
+"บางแก้ว": {
+"name": "バーンケオ"
+},
+"บ่อกรัง": {
+"name": "ボクラン"
+},
+"บ่อตะคร้อ": {
+"name": "ボタクロ"
+},
+"บ่อนอก": {
+"name": "ボノック"
+},
+"บ้านกรูด": {
+"name": "バーンクルット"
+},
+"บ้านกล้วย": {
+"name": "バーンクルアイ"
+},
+"บ้านขอนหาด": {
+"name": "バーンコーンハート"
+},
+"บ้านครน": {
+"name": "バーンクロン"
+},
+"บ้านคอกม้า": {
+"name": "バーンコックマ"
+},
+"บ้านคูบัว": {
+"name": "バーンクーブア"
+},
+"บ้านค่ายไทย": {
+"name": "バーンカーイタイ"
+},
+"บ้านฉิมพลี": {
+"name": "バーンチンプリ"
+},
+"บ้านดวด": {
+"name": "バーンドゥアット"
+},
+"บ้านดินลาน": {
+"name": "バーンディンラン"
+},
+"บ้านตรอกแค": {
+"name": "バーントゥロックケー"
+},
+"บ้านตูล": {
+"name": "バーントゥン"
+},
+"บ้านต้นโดน": {
+"name": "バーントンドーン"
+},
+"บ้านทรัพย์สมบูรณ์": {
+"name": "バーンサップソムブン"
+},
+"บ้านทรายทอง": {
+"name": "バーンサイトーン"
+},
+"บ้านทุ่งค่าย": {
+"name": "バーントゥンカーイ"
+},
+"บ้านนา": {
+"name": "バーンナー"
+},
+"บ้านนางหลง": {
+"name": "バーンナンロン"
+},
+"บ้านป่าไก่": {
+"name": "バーンパーカイ"
+},
+"บ้านพรุกระแชง": {
+"name": "バーンプルクラチェーン"
+},
+"บ้านมะกอกใต้": {
+"name": "バーンマコックターイ"
+},
+"บ้านสุนทรา": {
+"name": "バーンスントラー"
+},
+"บ้านส้อง": {
+"name": "バーンソン"
+},
+"บ้านห้วยแตน": {
+"name": "バーンフアイテーン"
+},
+"บ้านเกาะปริง": {
+"name": "バーンコプリン"
+},
+"บ้านเกาะมุกข์": {
+"name": "バーンコムック"
+},
+"บ้านเกาะใหญ่": {
+"name": "バーンコヤイ"
+},
+"บ้านโป่ง": {
+"name": "バーンポーン"
+},
+"ประจวบคีรีขันธ์": {
+"name": "プラチュアップキーリーカン"
+},
+"ปราณบุรี": {
+"name": "プランブリー"
+},
+"ปะทิว": {
+"name": "パティオ"
+},
+"ปากคลอง": {
+"name": "パーククローン"
+},
+"ปากตะโก": {
+"name": "パークタコ"
+},
+"ปากท่อ": {
+"name": "パークト"
+},
+"พระราชวังสนามจันทร์": {
+"name": "サナームチャン宮殿"
+},
+"พรุพี": {
+"name": "プルピ"
+},
+"พัทลุง": {
+"name": "パッタルン"
+},
+"พุทธมณฑลสาย 2": {
+"name": "プットタモントンサイ2"
+},
+"พ่อท่านคล้ายวาจาสิทธิ์": {
+"name": "ポータンクライワチャシット"
+},
+"มะลวน": {
+"name": "マルアン"
+},
+"มาบอำมฤต": {
+"name": "マープアンマリット"
+},
+"ราชบุรี": {
+"name": "ラーチャブリー"
+},
+"ร่อนพิบูลย์": {
+"name": "ロンピブン"
+},
+"ละแม": {
+"name": "ラメー"
+},
+"วังก์พง": {
+"name": "ワンポン"
+},
+"วังด้วน": {
+"name": "ワンドゥアン"
+},
+"วัดควนเผยอ": {
+"name": "ワットクアンパユー"
+},
+"วัดงิ้วราย": {
+"name": "ワットギオラーイ"
+},
+"วัดสุวรรณ": {
+"name": "ワットスワン"
+},
+"วิสัย": {
+"name": "ウィサイ"
+},
+"ศาลาธรรมสพน์": {
+"name": "サラタンマソップ"
+},
+"ศาลายา": {
+"name": "サラヤ"
+},
+"สถานีรถไฟเจ็ดเสมียน": {
+"name": "チェットサミアン"
+},
+"สถานีรถไฟเจ็ดเสมียนเก่า": {
+"name": "チェットサミアン旧駅"
+},
+"สวนสนประดิพัทธ์": {
+"name": "スアンソンプラディパット"
+},
+"สวี": {
+"name": "サウィ"
+},
+"สะพลี": {
+"name": "サプリ"
+},
+"สามกระทาย": {
+"name": "サームクラタイ"
+},
+"สามร้อยยอด": {
+"name": "サームロイヨット"
+},
+"หนองคาง": {
+"name": "ノーンカン"
+},
+"หนองจอก": {
+"name": "ノーンチョック"
+},
+"หนองจิก": {
+"name": "ノーンチック"
+},
+"หนองปลาไหล": {
+"name": "ノーンプラライ"
+},
+"หนองมงคล": {
+"name": "ノーンモンコン"
+},
+"หนองศาลา": {
+"name": "ノーンサラ"
+},
+"หนองหิน": {
+"name": "ノーンヒン"
+},
+"หนองเนียน": {
+"name": "ノーンニアン"
+},
+"หนองแก": {
+"name": "ノーンケー"
+},
+"หนองไม้เหลือง": {
+"name": "ノーンマイルアン"
+},
+"หลักช้าง": {
+"name": "ラックチャン"
+},
+"หลังสวน": {
+"name": "ランスアン"
+},
+"หว้ากอ": {
+"name": "ワコ"
+},
+"หัวมาด": {
+"name": "ホアマット"
+},
+"หัวหิน": {
+"name": "ホアヒン"
+},
+"หารกง": {
+"name": "ハンコーン"
+},
+"หารเทา": {
+"name": "ハンタオ"
+},
+"หินกอง": {
+"name": "ヒンコーン"
+},
+"ห้วยขวาง": {
+"name": "フアイクワーン"
+},
+"ห้วยทรายเหนือ": {
+"name": "フアイサイヌア"
+},
+"ห้วยทรายใต้": {
+"name": "フアイサイターイ"
+},
+"ห้วยปริก": {
+"name": "フアイプリック"
+},
+"ห้วยมุด": {
+"name": "フアイムット"
+},
+"ห้วยยาง": {
+"name": "フアイヤーン"
+},
+"ห้วยสัก": {
+"name": "フアイサック"
+},
+"เขาชัยสน": {
+"name": "カオチャイソン"
+},
+"เขาทโมน": {
+"name": "カオタモン"
+},
+"เขาปีบ": {
+"name": "カオピップ"
+},
+"เขาพนมแบก": {
+"name": "カオパノムベーク"
+},
+"เขาพลู": {
+"name": "カオプル"
+},
+"เขาย้อย": {
+"name": "カオヨイ"
+},
+"เขาสวนทุเรียน": {
+"name": "カオスアントゥリアン"
+},
+"เขาหัวควาย": {
+"name": "カオホアクワイ"
+},
+"เขาเต่า": {
+"name": "カオタオ"
+},
+"เขาไชยราช": {
+"name": "カオチャイラット"
+},
+"เพชรบุรี": {
+"name": "ペッチャブリー"
+},
+"แสงแดด": {
+"name": "セーンデート"
+},
+"แหลมโตนด": {
+"name": "レームタノット"
+},
+"โคกตาหอม": {
+"name": "コックターホム"
+},
+"โคกทราย": {
+"name": "コックサイ"
+},
+"โพธาราม": {
+"name": "ポタラム"
+},
+"โพรงมะเดื่อ": {
+"name": "プロンマドゥア"
+},
+"ใสใหญ่": {
+"name": "サイヤイ"
+},
+"ไชยา": {
+"name": "チャイヤ"
+},
+"ชุมทางถนนจิระ": {
+"name": "タノンチラ・ジャンクション"
+},
+"บ้านเกาะ": {
+"name": "バーンコ"
+},
+"หนองไข่น้ำ": {
+"name": "ノーンカイナーム"
+},
+"บ้านกระโดน": {
+"name": "バーンクラドン"
+},
+"บ้านหนองกันงา": {
+"name": "バーンノーンカンガ"
+},
+"หนองแมว": {
+"name": "ノーンメオ"
+},
+"โนนสูง": {
+"name": "ノーンスーン"
+},
+"บ้านดงพลอง": {
+"name": "バーンドンプロン"
+},
+"บ้านมะค่า": {
+"name": "バーンマカ"
+},
+"เนินถั่วแปบ": {
+"name": "ヌーントゥアペープ"
+},
+"พลสงคราม": {
+"name": "ポンソンクラム"
+},
+"บ้านดอนใหญ่": {
+"name": "バーンドーンヤイ"
+},
+"เมืองคง": {
+"name": "ムアンコン"
+},
+"บ้านไร่": {
+"name": "バーンラーイ"
+},
+"โนนทองหลาง": {
+"name": "ノーントンラン"
+},
+"ห้วยระหัด": {
+"name": "フアイラハット"
+},
+"ชุมทางบัวใหญ่": {
+"name": "ブアヤイ・ジャンクション"
+},
+"เนินสวัสดิ์": {
+"name": "ヌーンサワット"
+},
+"หนองบัวลาย": {
+"name": "ノーンブアライ"
+},
+"ศาลาดิน": {
+"name": "サーラーディン"
+},
+"หนองมะเขือ": {
+"name": "ノーンマクア"
+},
+"เมืองพล": {
+"name": "ムアンポン"
+},
+"บ้านหัน": {
+"name": "バーンハン"
+},
+"บ้านไผ่": {
+"name": "バーンパイ"
+},
+"บ้านแฮด": {
+"name": "バーンヘート"
+},
+"ท่าพระ": {
+"name": "タープラ"
+},
+"ขอนแก่น": {
+"name": "コーンケーン"
+},
+"สำราญ": {
+"name": "サムラン"
+},
+"โนนพยอม": {
+"name": "ノーンパヨム"
+},
+"บ้านวังชัย": {
+"name": "バーンワンチャイ"
+},
+"น้ำพอง": {
+"name": "ナムポン"
+},
+"ห้วยเสียว": {
+"name": "フアイシオ"
+},
+"เขาสวนกวาง": {
+"name": "カオスアンクワン"
+},
+"โนนสะอาด": {
+"name": "ノーンサアット"
+},
+"ห้วยเกิ้ง": {
+"name": "フアイクーン"
+},
+"กุมภวาปี": {
+"name": "クンパワピ"
+},
+"ห้วยสามพาด": {
+"name": "フアイサームパット"
+},
+"หนองตะไก้": {
+"name": "ノーンタカイ"
+},
+"คำกลิ้ง": {
+"name": "カムクリン"
+},
+"หนองขอนกว้าง": {
+"name": "ノーンコーンクワン"
+},
+"อุดรธานี": {
+"name": "ウドーンターニー"
+},
+"พืชสวนโลกอุดรธานี": {
+"name": "ウドーンターニー園芸博"
+},
+"นาพู่": {
+"name": "ナープー"
+},
+"นาทา": {
+"name": "ナーター"
+},
+"คลองบางพระ": {
+"name": "クローンバーンプラ"
+},
+"คลองมอญ": {
+"name": "クローンモーン"
+},
+"คลองหลวงแพ่ง": {
+"name": "クローンルアンペーン"
+},
+"คลองอุดมชลจร": {
+"name": "クローンウドムチョンラチョーン"
+},
+"คลองแขวงกลั่น": {
+"name": "クローンクウェーンクラン"
+},
+"บางเตย": {
+"name": "バーントゥーイ"
+},
+"พระจอมเกล้า": {
+"name": "プラチョムクラオ"
+},
+"ยมราช": {
+"name": "ヨンマラット"
+},
+"หัวตะเข้": {
+"name": "ホアタケ"
+},
+"เปรง": {
+"name": "プレン"
+},
+"อุรุพงษ์": {
+"name": "ウルポン"
+},
+"กรุงเทพ": {
+"name": "バンコク（ホアランポーン）"
+},
+"โพรงอากาศ": {
+"name": "プロンアカット"
+},
+"บางน้ำเปรี้ยว": {
+"name": "バーンナムプリオ"
+},
+"ชุมทางคลองสิบเก้า": {
+"name": "クローンシップカーオ・ジャンクション"
+},
+"คลองยี่สิบเอ็ด": {
+"name": "クロンイシップエット"
+},
+"โยทะกา": {
+"name": "ヨタカ"
+},
+"บ้านสร้าง": {
+"name": "バーンサン"
+},
+"หนองน้ำขาว": {
+"name": "ノーンナムカオ"
+},
+"บ้านปากพลี": {
+"name": "バーンパークプリ"
+},
+"ปราจีนบุรี": {
+"name": "プラチンブリー"
+},
+"หนองกระจับ": {
+"name": "ノーンクラチャップ"
+},
+"โคกมะกอก": {
+"name": "コックマコック"
+},
+"ประจันตคาม": {
+"name": "プラチャンタカム"
+},
+"หนองแสง": {
+"name": "ノーンセアン"
+},
+"บ้านดงบัง": {
+"name": "バーンドンバーン"
+},
+"หนองศรีวิชัย": {
+"name": "ノーンシーウィチャイ"
+},
+"บ้านพรมแสง": {
+"name": "バーンプロムセーン"
+},
+"บ้านเกาะแดง": {
+"name": "バーンコデアン"
+},
+"กบินทร์บุรี": {
+"name": "カビンブリー"
+},
+"กบินทร์เก่า": {
+"name": "カビンカーオ"
+},
+"หนองสัง": {
+"name": "ノーンサン"
+},
+"พระปรง": {
+"name": "プラプロン"
+},
+"บ้านแก้ง": {
+"name": "バーンケン"
+},
+"ศาลาลำดวน": {
+"name": "サララムドゥアン"
+},
+"สระแก้ว": {
+"name": "サケオ"
+},
+"ศูนย์ราชการจังหวัดสระแก้ว": {
+"name": "サケーオ県庁"
+},
+"ท่าเกษม": {
+"name": "ターカセム"
+},
+"ห้วยโจด": {
+"name": "フアイチョット"
+},
+"วัฒนานคร": {
+"name": "ワットタナナコーン"
+},
+"บ้านโป่งคอม": {
+"name": "バーンポーンコム"
+},
+"ห้วยเดื่อ": {
+"name": "フアイドゥア"
+},
+"อรัญประเทศ": {
+"name": "アランヤプラテート"
+},
+"อุบลราชธานี": {
+"name": "ウボンラーチャターニー"
+},
+"บุ่งหวาย": {
+"name": "ブンワイ"
+},
+"บ้านถ่อน": {
+"name": "バーントン"
+},
+"ห้วยขยุง": {
+"name": "フアイカユン"
+},
+"บ้านโนนผึ้ง": {
+"name": "バーンノーンプン"
+},
+"กันทรารมย์": {
+"name": "カンタラロム"
+},
+"บ้านคล้อ": {
+"name": "バーンクロ"
+},
+"หนองแวง": {
+"name": "ノーンウェーン"
+},
+"เฉลิมกาญจนา": {
+"name": "チャルームカンチャナ"
+},
+"ศรีสะเกษ": {
+"name": "シーサケット"
+},
+"บ้านเนียม": {
+"name": "バーンニアム"
+},
+"บ้านแต้": {
+"name": "バーンテー"
+},
+"อุทุมพรพิสัย": {
+"name": "ウトゥンポンピサイ"
+},
+"หนองแคน": {
+"name": "ノーンケーン"
+},
+"ห้วยทับทัน": {
+"name": "フアイタップタン"
+},
+"สำโรงทาบ": {
+"name": "サムローンタップ"
+},
+"บ้านกะลัน": {
+"name": "バーンカラン"
+},
+"ศีขรภูมิ": {
+"name": "シコラプム"
+},
+"กะโดนค้อ": {
+"name": "カドンコ"
+},
+"เมืองที": {
+"name": "ムアンティ"
+},
+"บุฤๅษี": {
+"name": "ブルシ"
+},
+"สุรินทร์": {
+"name": "スリン"
+},
+"ลำชี": {
+"name": "ラムチ"
+},
+"หนองเต็ง": {
+"name": "ノーンテン"
+},
+"กระสัง": {
+"name": "クラサン"
+},
+"ห้วยราช": {
+"name": "フアイラット"
+},
+"บ้านตะโก": {
+"name": "バーンタコ"
+},
+"บุรีรัมย์": {
+"name": "ブリーラーム"
+},
+"บ้านหนองตาด": {
+"name": "バーンノーンタット"
+},
+"บ้านแสลงพัน": {
+"name": "バーンサレーンパン"
+},
+"ทะเมนชัย": {
+"name": "タメンチャイ"
+},
+"ลำปลายมาศ": {
+"name": "ラムプライマット"
+},
+"หนองกระทิง": {
+"name": "ノーンクラティン"
+},
+"ห้วยแถลง": {
+"name": "フアイタレーン"
+},
+"หินดาษ": {
+"name": "ヒンダット"
+},
+"บ้านหินโคน": {
+"name": "バーンヒンコーン"
+},
+"จักราช": {
+"name": "チャックカラット"
+},
+"หนองมโนรมย์": {
+"name": "ノーンマノロム"
+},
+"ท่าช้าง": {
+"name": "ターチャンN9"
+},
+"บ้านพระพุทธ": {
+"name": "バーンプラプット"
+},
+"บ้านพะเนา": {
+"name": "バーンパナオ"
+},
+"นครราชสีมา": {
+"name": "ナコーンラーチャシーマー（コラート）"
+},
+"ภูเขาลาด": {
+"name": "プカオラート"
+},
+"โคกกรวด": {
+"name": "コッククルアット"
+},
+"กุดจิก": {
+"name": "クットチック"
+},
+"สูงเนิน": {
+"name": "スーンヌーン"
+},
+"โคกสะอาด": {
+"name": "コックサアット"
+},
+"สีคิ้ว": {
+"name": "シキオ"
+},
+"หนองน้ำขุ่น": {
+"name": "ノーンナムクン"
+},
+"บ้านใหม่สำโรง": {
+"name": "バーンマイサムローン"
+},
+"ลาดบัวขาว": {
+"name": "ラートブアカオ"
+},
+"คลองไผ่": {
+"name": "クローンパイ"
+},
+"คลองขนานจิตร": {
+"name": "クローンカナンチット"
+},
+"จันทึก": {
+"name": "チャントゥック"
+},
+"ซับม่วง": {
+"name": "サップムアン"
+},
+"ปากช่อง": {
+"name": "パークチョン"
+},
+"บันไดม้า": {
+"name": "バンダイマ"
+},
+"ปางอโศก": {
+"name": "パンアソーク"
+},
+"กลางดง": {
+"name": "クラーンドン"
+},
+"มวกเหล็ก": {
+"name": "ムアックレック"
+},
+"มวกเหล็กใหม่": {
+"name": "ムワックレック新駅"
+},
+"หินลับ": {
+"name": "ヒンラップ"
+},
+"ผาเสด็จ": {
+"name": "パサデット"
+},
+"ชุมทางบ้านภาชี": {
+"name": "バーンパーチー・ジャンクション"
+},
+"ชุมทางหนองบัว": {
+"name": "ノーンブア・ジャンクション"
+},
+"บ้านป๊อกแป๊ก": {
+"name": "バーンポックペーク"
+},
+"มาบกะเบา": {
+"name": "マープカバオ"
+},
+"สระบุรี": {
+"name": "サラブリー"
+},
+"หนองกวย": {
+"name": "ノーンクアイ"
+},
+"หนองสีดา": {
+"name": "ノーンシダ"
+},
+"หนองแซง": {
+"name": "ノーンセーン"
+},
+"คลองพุทรา": {
+"name": "クローンプットサ"
+},
+"คลองหนึ่ง": {
+"name": "クローンヌン"
+},
+"ดอนหญ้านาง": {
+"name": "ドーンヤナン"
+},
+"ท่าเรือ": {
+"name": "タールア"
+},
+"ท่าแค": {
+"name": "ターケー"
+},
+"นวนคร": {
+"name": "ナワナコーン"
+},
+"บางปะอิน": {
+"name": "バーンパーイン"
+},
+"บ้านดอนกลาง": {
+"name": "バーンドーンクラーン"
+},
+"บ้านปลักแรด": {
+"name": "バーンプラックレート"
+},
+"บ้านป่าหวาย": {
+"name": "バーンパーワイ"
+},
+"บ้านหมอ": {
+"name": "バーンモー"
+},
+"บ้านโพ": {
+"name": "バーンポー"
+},
+"พระแก้ว": {
+"name": "プラケオ"
+},
+"มหาวิทยาลัยธรรมศาสตร์": {
+"name": "タンマサット大学"
+},
+"มาบพระจันทร์": {
+"name": "マーププラチャン"
+},
+"ลพบุรี": {
+"name": "ロップブリー"
+},
+"ลพบุรี 2": {
+"name": "ロップブリー2"
+},
+"สามเสน": {
+"name": "サームセン"
+},
+"หนองวิวัฒน์": {
+"name": "ノーンウィワット"
+},
+"หนองโดน": {
+"name": "ノーンドーン"
+},
+"เชียงราก": {
+"name": "チェンラック"
+},
+"เชียงรากน้อย": {
+"name": "チェンラックノイ"
+},
+"อยุธยา": {
+"name": "アユタヤ"
+},
+"ชุมทางบ้านกลับ": {
+"name": "バーンクラップ・ジャンクション"
+},
+"บ้านม้า": {
+"name": "バーンマ"
+},
+"ชุมทางโคกกะเทียม": {
+"name": "コックカティアム・ジャンクション"
+},
+"หนองเต่า": {
+"name": "ノーンタオ"
+},
+"หนองทรายขาว": {
+"name": "ノーンサイカオ"
+},
+"บ้านหมี่": {
+"name": "バーンミ"
+},
+"ห้วยแก้ว": {
+"name": "フアイケオ"
+},
+"ไผ่ใหญ่": {
+"name": "パイヤイ"
+},
+"โรงเรียนจันเสน": {
+"name": "ロンリアンチャンセン"
+},
+"จันเสน": {
+"name": "チャンセン"
+},
+"บ้านกกกว้าว": {
+"name": "バーンコッククワオ"
+},
+"ช่องแค": {
+"name": "チョンケー"
+},
+"ทะเลหว้า": {
+"name": "タレワ"
+},
+"โพนทอง": {
+"name": "ポントーン"
+},
+"บ้านตาคลี": {
+"name": "バーンタクリ"
+},
+"ดงมะกุ": {
+"name": "ドンマク"
+},
+"หัวหวาย": {
+"name": "ホアワイ"
+},
+"หนองโพ": {
+"name": "ノーンポー"
+},
+"หัวงิ้ว": {
+"name": "ホアギオ"
+},
+"เนินมะกอก": {
+"name": "ヌーンマコック"
+},
+"เขาทอง": {
+"name": "カオトーン"
+},
+"นครสวรรค์": {
+"name": "ナコーンサワン"
+},
+"ปากน้ำโพ": {
+"name": "パークナムポー"
+},
+"บึงบอระเพ็ด": {
+"name": "ブンボラペット"
+},
+"ทับกฤช": {
+"name": "タップクリット"
+},
+"คลองปลากด": {
+"name": "クローンプラコット"
+},
+"ชุมแสง": {
+"name": "チュムセーン"
+},
+"วังกร่าง": {
+"name": "ワンクラン"
+},
+"บางมูลนาก": {
+"name": "バーンムンナック"
+},
+"หอไกร": {
+"name": "ホクライ"
+},
+"ดงตะขบ": {
+"name": "ドンタコップ"
+},
+"ตะพานหิน": {
+"name": "タパンヒン"
+},
+"ห้วยเกตุ": {
+"name": "フアイケット"
+},
+"หัวดง": {
+"name": "ホアドン"
+},
+"วังกรด": {
+"name": "ワンクロット"
+},
+"พิจิตร": {
+"name": "ピチット"
+},
+"ท่าฬ่อ": {
+"name": "ターロー"
+},
+"บางกระทุ่ม": {
+"name": "バーンクラトゥム"
+},
+"แม่เทียบ": {
+"name": "メーティアップ"
+},
+"บ้านใหม่": {
+"name": "バーンマイ"
+},
+"บึงพระ": {
+"name": "ブンプラ"
+},
+"พิษณุโลก": {
+"name": "ピッサヌローク"
+},
+"บ้านเต็งหนาม": {
+"name": "バーンテンナム"
+},
+"บ้านตูม": {
+"name": "バーントゥム"
+},
+"แควน้อย": {
+"name": "クウェーノイ"
+},
+"พรหมพิราม": {
+"name": "プロムピラム"
+},
+"หนองตม": {
+"name": "ノーントム"
+},
+"บ้านบุ่ง": {
+"name": "バーンブン"
+},
+"บ้านโคน": {
+"name": "バーンコーン"
+},
+"พิชัย": {
+"name": "ピチャイ"
+},
+"ไร่อ้อย": {
+"name": "ラーイオイ"
+},
+"ชุมทางบ้านดารา": {
+"name": "バーンダラ・ジャンクション"
+},
+"ท่าสัก": {
+"name": "ターサック"
+},
+"ตรอน": {
+"name": "トゥロン"
+},
+"วังกะพี้": {
+"name": "ワンカピ"
+},
+"อุตรดิตถ์": {
+"name": "ウッタラディット"
+},
+"ศิลาอาสน์": {
+"name": "シラアット"
+},
+"ท่าเสา": {
+"name": "ターサオ"
+},
+"บ้านด่าน": {
+"name": "バーンダン"
+},
+"ปางต้นผึ้ง": {
+"name": "パントンプン"
+},
+"เขาพลึง": {
+"name": "カオプルン"
+},
+"ห้วยไร่": {
+"name": "フアイラーイ"
+},
+"ไร่เกล็ดดาว": {
+"name": "ラーイクレットダオ"
+},
+"แม่พวก": {
+"name": "メープアック"
+},
+"เด่นชัย": {
+"name": "デンチャイ"
+},
+"ปากปาน": {
+"name": "パークパン"
+},
+"แก่งหลวง": {
+"name": "ケンルアン"
+},
+"ห้วยแม่ต้า": {
+"name": "フアイメーター"
+},
+"บ้านปิน": {
+"name": "バーンピン"
+},
+"ผาคัน": {
+"name": "パカン"
+},
+"ผาคอ": {
+"name": "パコ"
+},
+"ปางป๋วย": {
+"name": "パンプアイ"
+},
+"แม่จาง": {
+"name": "メーチャン"
+},
+"แม่เมาะ": {
+"name": "メーモー"
+},
+"ห้วยรากไม้": {
+"name": "フアイラックマイ"
+},
+"ศาลาผาลาด": {
+"name": "サラパラート"
+},
+"แม่ทะ": {
+"name": "メーター"
+},
+"หนองวัวเฒ่า": {
+"name": "ノーンウアタオ"
+},
+"นครลำปาง": {
+"name": "ナコーンランパーン"
+},
+"บ่อแฮ้ว": {
+"name": "ボヘオ"
+},
+"ห้างฉัตร": {
+"name": "ハンチャット"
+},
+"ปางม่วง": {
+"name": "パンムアン"
+},
+"ห้วยเรียน": {
+"name": "フアイリアン"
+},
+"แม่ตานน้อย": {
+"name": "メータンノイ"
+},
+"ขุนตาน": {
+"name": "クンタン"
+},
+"ทาชมภู": {
+"name": "ターチョンプ"
+},
+"ศาลาแม่ทา": {
+"name": "サラメーター"
+},
+"หนองหล่ม": {
+"name": "ノーンロム"
+},
+"ลำพูน": {
+"name": "ランプーン"
+},
+"ป่าเส้า": {
+"name": "パーサオ"
+},
+"สารภี": {
+"name": "サラピ"
+},
+"เชียงใหม่": {
+"name": "チェンマイ"
+},
+"ด่านพรมแดนบ้านคลองลึก": {
+"name": "バーンクロンルックボンデン"
+},
+"สุราษฎร์ธานี": {
+"name": "スラートターニー"
+},
+"สูงเม่น": {
+"name": "スーンメン"
+},
+"เชียงราย": {
+"name": "チェンラーイ"
+},
+"คูคต": {
+"name": "クーコット"
+},
+"แยก คปอ.": {
+"name": "イェークコンポンアオン"
+},
+"พิพิธภัณฑ์กองทัพอากาศ": {
+"name": "空軍博物館"
+},
+"โรงพยาบาลภูมิพลอดุลยเดช": {
+"name": "プーミポン病院"
+},
+"สะพานใหม่": {
+"name": "サパーンマイ"
+},
+"สายหยุด": {
+"name": "サイユット"
+},
+"พหลโยธิน 59": {
+"name": "パホンヨティン59"
+},
+"วัดพระศรีมหาธาตุ": {
+"name": "ワットプラシーマハータート"
+},
+"กรมทหารราบที่ 11": {
+"name": "第11歩兵連隊"
+},
+"บางบัว": {
+"name": "バーンブア"
+},
+"กรมป่าไม้": {
+"name": "王立森林局"
+},
+"มหาวิทยาลัยเกษตรศาสตร์": {
+"name": "カセートサート大学"
+},
+"เสนานิคม": {
+"name": "セナニコム"
+},
+"รัชโยธิน": {
+"name": "ラットチャヨティン"
+},
+"พหลโยธิน 24": {
+"name": "パホンヨティン24"
+},
+"ห้าแยกลาดพร้าว": {
+"name": "ハーイェークラートプラーオ"
+},
+"หมอชิต": {
+"name": "モーチット"
+},
+"สะพานควาย": {
+"name": "サパーンクワイ"
+},
+"เสนาร่วม": {
+"name": "セナルアム"
+},
+"อารีย์": {
+"name": "アーリー"
+},
+"สนามเป้า": {
+"name": "サナームパオ"
+},
+"อนุสาวรีย์ชัยสมรภูมิ": {
+"name": "戦勝記念塔"
+},
+"ราชเทวี": {
+"name": "ラットチャテウィ"
+},
+"สยาม": {
+"name": "サイアム"
+},
+"ชิดลม": {
+"name": "チットロム"
+},
+"เพลินจิต": {
+"name": "プルーンチット"
+},
+"นานา": {
+"name": "ナナ"
+},
+"พร้อมพงษ์": {
+"name": "プロムポン"
+},
+"ทองหล่อ": {
+"name": "トーンロー"
+},
+"เอกมัย": {
+"name": "エカマイ"
+},
+"พระโขนง": {
+"name": "プラカノン"
+},
+"อ่อนนุช": {
+"name": "オンヌット"
+},
+"ปุณณวิถี": {
+"name": "プンナウィティ"
+},
+"อุดมสุข": {
+"name": "ウドムスック"
+},
+"บางนา": {
+"name": "バーンナー"
+},
+"แบริ่ง": {
+"name": "ベーリング"
+},
+"สำโรง": {
+"name": "サムローン"
+},
+"ปู่เจ้า": {
+"name": "プチャオ"
+},
+"ช้างเอราวัณ": {
+"name": "チャンエラワン"
+},
+"โรงเรียนนายเรือ": {
+"name": "王立タイ海軍士官学校"
+},
+"ปากน้ำ": {
+"name": "パークナム"
+},
+"ศรีนครินทร์": {
+"name": "シーナカリン"
+},
+"แพรกษา": {
+"name": "プレークサ"
+},
+"สายลวด": {
+"name": "サイルアット"
+},
+"เคหะฯ": {
+"name": "ケハ"
+},
+"กรุงธนบุรี": {
+"name": "クルントンブリー"
+},
+"โพธิ์นิมิตร": {
+"name": "ポーニミット"
+},
+"บางหว้า": {
+"name": "バーンワ"
+},
+"หมวดผลิตศิลาบ้านหมี่": {
+"name": "ムアットパリットシラバーンミ"
+},
+"บ้านโพธิ์มูล": {
+"name": "バーンポームーン"
+},
+"ภูเหล็ก": {
+"name": "プレック"
+},
+"เขาทับควาย": {
+"name": "カオタップクワーイ"
+},
+"แม่น้ำ": {
+"name": "メーナム"
+},
+"พระโขนงพิทยาลัย": {
+"name": "プラカノーン学校"
+},
+"โรงกลั่นน้ำมันบางจาก": {
+"name": "バーンチャーク製油所"
+},
+"บางขุนนนท์": {
+"name": "バーンクンノーン"
+},
+"พระที่นั่งเพชรภูมิไพโรจน์": {
+"name": "カオワン宮殿"
+},
+"สนามกีฬาแห่งชาติ": {
+"name": "国立スタジアム"
+},
+"ราชดำริ": {
+"name": "ラットチャダムリ"
+},
+"ศาลาแดง": {
+"name": "サラデーン"
+},
+"ช่องนนทรี": {
+"name": "チョンノンシー"
+},
+"セイント・ルイス": {
+"name": "セイント・ルイス"
+},
+"สุรศักดิ์": {
+"name": "スラサック"
+},
+"สะพานตากสิน": {
+"name": "サパーンタークシン"
+},
+"บางแวก": {
+"name": "バーンウェーク"
+},
+"บางเชือกหนัง": {
+"name": "バーンチェアウックナン"
+},
+"บางพรม": {
+"name": "バーンプロム"
+},
+"บรมราชชนนี": {
+"name": "ボロンマラットチャチョンナニ"
+},
+"ตลิ่งชัน": {
+"name": "タリンチャン"
+},
+"บางกรวย": {
+"name": "バーンクルアイ"
+},
+"พระราม 5": {
+"name": "ラマ5"
+},
+"บางกรวย-ไทรน้อย": {
+"name": "バーンクルアイサイノイ"
+},
+"เตรียมพัฒน์": {
+"name": "トゥリアムパット"
+},
+"อ้อมนนท์": {
+"name": "オムノーン"
+},
+"บางรักน้อย": {
+"name": "バーンラックノイ"
+},
+"ยศเส": {
+"name": "ヨットセ"
+},
+"คลองสาม": {
+"name": "クローンサーム"
+},
+"คลองสี่": {
+"name": "クローンシー"
+},
+"คลองห้า": {
+"name": "クローンハー"
+},
+"วงแหวน-ลำลูกกา": {
+"name": "イースタンリン通りラムルックカ"
+},
+"สวางคนิวาส": {
+"name": "サワンカニワット"
+},
+"เมืองโบราณ": {
+"name": "ムアンボラン"
+},
+"ศรีจันทร์ประดิษฐ์": {
+"name": "シーチャンプラディット"
+},
+"บางปู": {
+"name": "バーンプ"
+},
+"ตำหรุ": {
+"name": "タムル"
+},
+"ศูนย์ราชการนนทบุรี": {
+"name": "ノンタブリ市民センター"
+},
+"แคราย": {
+"name": "ケーラーイ"
+},
+"สนามบินน้ำ": {
+"name": "サナムビンナム"
+},
+"สามัคคี": {
+"name": "サマックキ"
+},
+"กรมชลประทาน": {
+"name": "灌漑局"
+},
+"แยกปากเกร็ด": {
+"name": "イェークパーククレット"
+},
+"เลี่ยงเมืองปากเกร็ด": {
+"name": "パーククレット・バイパス"
+},
+"แจ้งวัฒนะ-ปากเกร็ด 28": {
+"name": "チェーンワットタナパーククレット28"
+},
+"ศรีรัช": {
+"name": "シーラット"
+},
+"เมืองทองธานี": {
+"name": "ムアントーンターニー"
+},
+"แจ้งวัฒนะ 14": {
+"name": "チェーンワットタナ14"
+},
+"ศูนย์ราชการเฉลิมพระเกียรติ": {
+"name": "政府センター"
+},
+"โทรคมนาคมแห่งชาติ": {
+"name": "国立テレコム"
+},
+"ราชภัฏพระนคร": {
+"name": "ラーチャパット・プラナコーン大学"
+},
+"รามอินทรา 3": {
+"name": "ラームイントラー3"
+},
+"ลาดปลาเค้า": {
+"name": "ラートプラカオ"
+},
+"รามอินทรา กม.4": {
+"name": "ラームイントラーコンモー4"
+},
+"มัยลาภ": {
+"name": "マイヤラップ"
+},
+"วัชรพล": {
+"name": "ワチャラポン"
+},
+"รามอินทรา กม.6": {
+"name": "ラームイントラーコンモー6"
+},
+"คู้บอน": {
+"name": "クーボン"
+},
+"รามอินทรา กม.9": {
+"name": "ラームイントラー9キロ"
+},
+"วงแหวนรามอินทรา": {
+"name": "オウテンリン通りラームイントラー"
+},
+"นพรัตน์": {
+"name": "ノップパラット"
+},
+"บางชัน": {
+"name": "バーンチャン"
+},
+"เศรษฐบุตรบำเพ็ญ": {
+"name": "セットタブットバンペン"
+},
+"ตลาดมีนบุรี": {
+"name": "ミンブリー市場"
+},
+"มีนบุรี": {
+"name": "ミンブリー"
+},
+"อิมแพ็ค เมืองทองธานี": {
+"name": "インパクト・ムアントーンターニー"
+},
+"ทะเลสาบเมืองทองธานี": {
+"name": "ラケムアントーンターニー"
+},
+"จรัญฯ 13": {
+"name": "チャラン13"
+},
+"ไฟฉาย": {
+"name": "ファイチャイ"
+},
+"บางยี่ขัน": {
+"name": "バーンイカン"
+},
+"สิรินธร": {
+"name": "シリントーン"
+},
+"บางพลัด": {
+"name": "バーンプラット"
+},
+"บางอ้อ": {
+"name": "バーンオー"
+},
+"บางโพ": {
+"name": "バーンポ"
+},
+"เตาปูน": {
+"name": "タオプーン"
+},
+"กำแพงเพชร": {
+"name": "カンペーンペット"
+},
+"สวนจตุจักร": {
+"name": "チャトゥチャックパーク"
+},
+"พหลโยธิน": {
+"name": "パホンヨティン"
+},
+"ลาดพร้าว": {
+"name": "ラートプラーオ"
+},
+"รัชดาภิเษก": {
+"name": "ラットチャダピセック"
+},
+"สุทธิสาร": {
+"name": "スットティサン"
+},
+"ศูนย์วัฒนธรรมแห่งประเทศไทย": {
+"name": "タイ文化センター"
+},
+"พระราม 9": {
+"name": "プララーム9"
+},
+"สุขุมวิท": {
+"name": "スクムウィット"
+},
+"ศูนย์การประชุมแห่งชาติสิริกิติ์": {
+"name": "クイーンシリキット国立会議場センター"
+},
+"คลองเตย": {
+"name": "クローントゥーイ"
+},
+"ลุมพินี": {
+"name": "ルンピニ"
+},
+"สีลม": {
+"name": "シーロム"
+},
+"สามย่าน": {
+"name": "サームヤン"
+},
+"หัวลำโพง": {
+"name": "ホアランポーン"
+},
+"วัดมังกร": {
+"name": "ワットマンコン"
+},
+"สามยอด": {
+"name": "サームヨット"
+},
+"สนามไชย": {
+"name": "サナームチャイ"
+},
+"อิสรภาพ": {
+"name": "イットサラパップ"
+},
+"บางไผ่": {
+"name": "バーンパイ"
+},
+"เพชรเกษม 48": {
+"name": "ペットカセム48"
+},
+"ภาษีเจริญ": {
+"name": "パシチャルーン"
+},
+"บางแค": {
+"name": "バーンケー"
+},
+"หลักสอง": {
+"name": "ラックソン"
+},
+"พุทธมณฑลสาย 4": {
+"name": "プットタモントンサイ4"
+},
+"หนองแขม": {
+"name": "ノーンケーム"
+},
+"ทวีวัฒนา": {
+"name": "タウィワットタナ"
+},
+"คลองบางไผ่": {
+"name": "クローンバーンパイ"
+},
+"ตลาดบางใหญ่": {
+"name": "タラットバーンヤイ"
+},
+"สามแยกบางใหญ่": {
+"name": "サームイェークバーンヤイ"
+},
+"บางพลู": {
+"name": "バーンプル"
+},
+"บางรักใหญ่": {
+"name": "バーンラックヤイ"
+},
+"บางรักน้อยท่าอิฐ": {
+"name": "バーンラックノイターイット"
+},
+"ไทรม้า": {
+"name": "サイマ"
+},
+"สะพานพระนั่งเกล้า": {
+"name": "プラナンクラオ橋"
+},
+"แยกนนทบุรี 1": {
+"name": "イェークノンタブリ1"
+},
+"บางกระสอ": {
+"name": "バーンクラソン"
+},
+"กระทรวงสาธารณสุข": {
+"name": "保健省"
+},
+"แยกติวานนท์": {
+"name": "イェークティワノン"
+},
+"วงศ์สว่าง": {
+"name": "ウォンサワン"
+},
+"รฟม.": {
+"name": "MRTA"
+},
+"วัดพระราม 9": {
+"name": "ワットプララーム9"
+},
+"รามคำแหง 12": {
+"name": "ラームカムヘーン12"
+},
+"มหาวิทยาลัยรามคำแหง": {
+"name": "ラームカムヘーン大学"
+},
+"กกท.": {
+"name": "SAT"
+},
+"รามคำแหง 40": {
+"name": "ラームカムヘーン40"
+},
+"แยกลำสาลี": {
+"name": "イェークラムサリ"
+},
+"ศรีบูรพา": {
+"name": "シーブラパ"
+},
+"คลองบ้านม้า": {
+"name": "クローンバーンマ"
+},
+"สัมมากร": {
+"name": "サンマーコーン"
+},
+"น้อมเกล้า": {
+"name": "ノムクラオ"
+},
+"ราษฎร์พัฒนา": {
+"name": "ラットパットタナ"
+},
+"มีนพัฒนา": {
+"name": "ミンパットタナ"
+},
+"เคหะรามคำแหง": {
+"name": "ケハラームカムヘーン"
+},
+"แยกร่มเกล้า": {
+"name": "イェークロムクラオ"
+},
+"เจริญนคร": {
+"name": "チャルーンナコーン"
+},
+"คลองสาน": {
+"name": "クローンサン"
+},
+"งามวงศ์วาน 2 (อัคนี)": {
+"name": "ガムウォンワン2"
+},
+"งามวงศ์วาน 18 (จุฬาเกษม)": {
+"name": "ガムウォンワン18"
+},
+"ชินเขต": {
+"name": "チンナケット"
+},
+"แยกเกษตร": {
+"name": "カセート交差点"
+},
+"คลองบางบัว": {
+"name": "クローンバーンブア"
+},
+"ประเสริฐมนูกิจ-ลาดปลาเค้า": {
+"name": "プラスートマヌキットラートプラカオ"
+},
+"ประเสริฐมนูกิจ-เสนานิคม": {
+"name": "プラスートマヌキットセナニコム"
+},
+"สตรีวิทยา 2": {
+"name": "サトゥリウィットタヤ2"
+},
+"ทางต่างระดับฉลองรัช": {
+"name": "チャロンラットインテンチャゲ"
+},
+"คลองลำเจียก": {
+"name": "クローンラムチアック"
+},
+"นวลจันทร์": {
+"name": "ヌアンチャン"
+},
+"ประเสริฐมนูกิจ-นวมินทร์": {
+"name": "プラスートマヌーキット・ナワミン"
+},
+"โพธิ์แก้ว": {
+"name": "ポーケオ"
+},
+"อินทรารักษ์": {
+"name": "イントラーラック"
+},
+"สวนนวมินทร์ภิรมย์": {
+"name": "ナワミンピロムパーク"
+},
+"การเคหะแห่งชาติ": {
+"name": "住宅公団"
+},
+"ลำสาลี": {
+"name": "ラムサリ"
+},
+"สวนพลู": {
+"name": "スアンプル"
+},
+"รัฐสภา": {
+"name": "国会ホウセ"
+},
+"ศรีย่าน": {
+"name": "シーヤーン"
+},
+"วชิรพยาบาล": {
+"name": "ワチラ病院"
+},
+"หอสมุดแห่งชาติ": {
+"name": "国立図書館"
+},
+"บางขุนพรหม": {
+"name": "バーンクンプロム"
+},
+"อนุสาวรีย์ประชาธิปไตย": {
+"name": "民主記念塔"
+},
+"สะพานพุทธฯ": {
+"name": "メモリアン橋"
+},
+"โรงพยาบาลสมเด็จพระปิ่นเกล้า": {
+"name": "プラピンクラオ病院"
+},
+"มไหสวรรย์": {
+"name": "マハイサワン"
+},
+"ดาวคะนอง": {
+"name": "ダオカノン"
+},
+"บางปะแก้ว": {
+"name": "バーンパケオ"
+},
+"บางปะกอก": {
+"name": "バーンパコック"
+},
+"แยกประชาอุทิศ": {
+"name": "イェークプラチャウティット"
+},
+"ราษฎร์บูรณะ": {
+"name": "ラットブラナ"
+},
+"พระประแดง": {
+"name": "プラプラデーン"
+},
+"ครุใน": {
+"name": "クルナイ"
+},
+"ประชาสงเคราะห์": {
+"name": "プラチャソンクロ"
+},
+"ดินแดง": {
+"name": "ディンデーン"
+},
+"ประตูน้ำ": {
+"name": "プラトゥナム"
+},
+"หลานหลวง": {
+"name": "ランルアン"
+},
+"สนามหลวง": {
+"name": "サナームルアン"
+},
+"ธนบุรี (เดิม)": {
+"name": "トンブリ"
+},
+"ศิริราช": {
+"name": "シリラート"
+},
+"ประชาอุทิศ": {
+"name": "プラチャウティット"
+},
+"ประดิษฐ์มนูธรรม 15": {
+"name": "プラディットマヌタム15"
+},
+"ระดิษฐ์มนูธรรม 25": {
+"name": "プラディットマヌタム25"
+},
+"ลาดพร้าว 71": {
+"name": "ラートプラーオ71"
+},
+"ศรีวรา": {
+"name": "シーワラ"
+},
+"สังคมสงเคราะห์": {
+"name": "サンコムソンクロ"
+},
+"อยู่เย็น": {
+"name": "ユイェン"
+},
+"เพชรบุรี 47": {
+"name": "ペットチャブリ47"
+},
+"โยธินพัฒนา": {
+"name": "ヨティンパットタナ"
+},
+"บ้านกล้วยใต้": {
+"name": "バーンクルアイターイ"
+},
+"มหาวิทยาลัยกรุงเทพ": {
+"name": "バンコク大学"
+},
+"ทองหล่อ 10": {
+"name": "トーンロー10"
+},
+"แจ่มจันทร์": {
+"name": "チャムチャン"
+},
+"เกษมราษฎร์": {
+"name": "カセムラット"
+},
+"งามดูพลี": {
+"name": "ガームドゥプリ"
+},
+"นราธิวาสฯ": {
+"name": "ナラーティワート"
+},
+"มหาวิทยาลัยเทคโนโลยีราชมงคลกรุงเทพ": {
+"name": "ラーチャモンコン工科大学クルンテープ"
+},
+"นางลิ้นจี่": {
+"name": "ナンリンチ"
+},
+"รัชดา-นราธิวาส": {
+"name": "ラチャダー・ナラーティワート"
+},
+"คลองช่องนนทรี": {
+"name": "クローンチョンノンシー"
+},
+"พระราม 3": {
+"name": "プララーム3"
+},
+"คลองภูมิ": {
+"name": "クローンプム"
+},
+"คลองด่าน": {
+"name": "クローンダン"
+},
+"สาธุประดิษฐ์": {
+"name": "サトゥプラディット"
+},
+"สะพานพระราม 9": {
+"name": "ラマ9世橋"
+},
+"เจริญราษฎร์": {
+"name": "チャルーンラット"
+},
+"เจริญกรุง": {
+"name": "チャルーンクルン"
+},
+"ภาวนา": {
+"name": "パワナ"
+},
+"โชคชัย 4": {
+"name": "チョックチャイ4"
+},
+"ลาดพร้าว 83": {
+"name": "ラートプラーオ83"
+},
+"มหาดไทย": {
+"name": "マハットタイ"
+},
+"ลาดพร้าว 101": {
+"name": "ラートプラーオ101"
+},
+"บางกะปิ": {
+"name": "バンカピ"
+},
+"ศรีกรีฑา": {
+"name": "シークリタ"
+},
+"กลันตัน": {
+"name": "カランタン"
+},
+"ศรีนุช": {
+"name": "シーヌット"
+},
+"ศรีนครินทร์ 38": {
+"name": "シーナカリン38"
+},
+"สวนหลวง ร.9": {
+"name": "スアンルアンラマ9世"
+},
+"ศรีอุดม": {
+"name": "シーウドム"
+},
+"ศรีเอี่ยม": {
+"name": "シーイアム"
+},
+"ศรีลาซาล": {
+"name": "シーラサンレ"
+},
+"ศรีแบริ่ง": {
+"name": "シーベーリング"
+},
+"ศรีด่าน": {
+"name": "シーダン"
+},
+"ศรีเทพา": {
+"name": "シーテパ"
+},
+"ทิพวัล": {
+"name": "ティップパワン"
+},
+"อาคารเทียบเครื่องบินรองหลังที่ 1": {
+"name": "サテライト1"
+},
+"อาคารผู้โดยสารหลัก": {
+"name": "本館ターミナル"
+},
+"สถานี 1": {
+"name": "フニクラン1"
+},
+"สถานี 2": {
+"name": "フニクラン2"
+},
+"สถานี 3": {
+"name": "フニクラン3"
+},
+"สถานี 4": {
+"name": "フニクラン4"
+},
+"คีรีรัฐนิคม": {
+"name": "キーリーラットニコム"
+},
+"บ้านยาง": {
+"name": "バーンヤーン"
+},
+"เขาหลุง": {
+"name": "カオルン"
+},
+"คลองยัน": {
+"name": "クロンヤン"
+},
+"บ้านดอนเรียบ": {
+"name": "バーンドーンリアップ"
+},
+"บ้านขนาย": {
+"name": "バーンカナイ"
+},
+"บ้านทุ่งหลวง": {
+"name": "バーントゥンルアン"
+},
+"บ้านดอนรัก": {
+"name": "バーンドーンラック"
+},
+"องครักษ์": {
+"name": "オンカラック"
+},
+"วิหารแดง": {
+"name": "ウィハンデーン"
+},
+"บุใหญ่": {
+"name": "ブヤイ"
+},
+"ชุมทางบ้านไผ่นาบุญ": {
+"name": "バーンパイナーブン・ジャンクション"
+},
+"แหลมฉบัง": {
+"name": "レームチャバン"
+},
+"บ้านฉาง": {
+"name": "バーンチャン"
+},
+"มาบตาพุด": {
+"name": "マープタープット"
+},
+"คลองมะพลับ": {
+"name": "クローンマプラップ"
+},
+"สวรรคโลก": {
+"name": "サワンカローク"
+},
+"บ้านร้อง": {
+"name": "バーンローン"
+},
+"ป่าแงะ": {
+"name": "パーゲー"
+},
+"สันป่าเหียง": {
+"name": "サンパーヒアン"
+},
+"โป่งเกลือ": {
+"name": "ポーンクルア"
+},
+"ป่าแดด": {
+"name": "パーデート"
+},
+"สอง": {
+"name": "ソン"
+},
+"หนองเสี้ยว": {
+"name": "ノーンシアオ"
+},
+"แพร่": {
+"name": "プレー"
+},
+"แม่คำมี": {
+"name": "メーカムミ"
+},
+"ทุ่งก่อ": {
+"name": "トゥンコー"
+},
+"เวียงเชียงรุ้ง": {
+"name": "ウィアンチェンルン"
+},
+"บ้านป่าซาง": {
+"name": "バーンパーサン"
+},
+"ตลาดหนองคาย": {
+"name": "ノーンカーイ市場"
+}
+},
+"drop": [],
+"dropStations": [],
+"addRaw": [
+{
+"name": "泰緬鉄道の廃線（ミャンマー側・スリーパゴダ峠〜タンビュザヤ）",
+"operator": "日本軍",
+"color": "#8a2a2a",
+"status": "abolished",
+"text": "泰緬鉄道のうち、国境のスリーパゴダ（三仏塔）峠から、ビルマ（ミャンマー）のタンビュザヤへ向かった約110kmの区間です。1943年10月に全線がつながり、日本軍のビルマの戦いの物を運びました。1947年2月までに廃止されました。タンビュザヤには、亡くなった捕虜の墓地があります。線と駅の位置はおおよそです。",
+"src": [
+[
+"Burma Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Burma_Railway"
+]
+],
+"stations": [
+[
+"スリーパゴダ峠（三仏塔）",
+[
+98.377,
+15.302
+]
+],
+[
+"チャンガラヤ",
+[
+98.33,
+15.37
+]
+],
+[
+"アパロン",
+[
+98.14,
+15.62
+]
+],
+[
+"アナクイン",
+[
+98.02,
+15.73
+]
+],
+[
+"レトパウ",
+[
+97.86,
+15.88
+]
+],
+[
+"タンビュザヤ",
+[
+97.727,
+15.968
+]
+]
+]
+},
+{
+"name": "クラ地峡横断鉄道（チュムポーン〜カオファーチー）",
+"operator": "日本軍",
+"color": "#6a3a5a",
+"status": "abolished",
+"text": "マレー半島の最も細い所を、東のチュムポーンから西のクラブリー川の岸まで横切った、約90kmの鉄道です。日本軍が1943年に造りました。1943年11月に完成し、1945年3月の空襲で壊されて使われなくなりました。レールなどは泰緬鉄道へ移されました。線と駅の位置はおおよそです。",
+"src": [
+[
+"Kra Isthmus Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Kra_Isthmus_railway"
+]
+],
+"stations": [
+[
+"チュムポーン",
+[
+99.18,
+10.5
+]
+],
+[
+"ターサーン",
+[
+99.03,
+10.555
+]
+],
+[
+"クラブリー",
+[
+98.79,
+10.41
+]
+],
+[
+"カオファーチー（ラウン）",
+[
+98.75,
+10.15
+]
+]
+]
+},
+{
+"name": "パークナーム鉄道（タイで最初の鉄道）",
+"operator": "パークナーム鉄道会社",
+"color": "#b04a2a",
+"status": "abolished",
+"text": "バンコクのホアランポーンから、チャオプラヤー川の河口のパークナーム（サムットプラーカーン）まで21kmを走った、線路の幅1mの線です。1893年4月11日に開業した、タイで最初の鉄道です。のちに電車も走りました。1960年1月1日に廃止され、跡はラマ4世通りなどの大きな道路になりました。線と駅の位置はおおよそです。",
+"src": [
+[
+"Paknam Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Paknam_Railway"
+],
+[
+"アジア研究（タイの私鉄の歴史・日本語の論文）",
+"https://www.jstage.jst.go.jp/article/asianstudies/55/4/55_20/_article"
+]
+],
+"stations": [
+[
+"ホアランポーン",
+[
+100.5175,
+13.7365
+]
+],
+[
+"サラデーン",
+[
+100.537,
+13.729
+]
+],
+[
+"クローントゥーイ",
+[
+100.557,
+13.7185
+]
+],
+[
+"プラカノーン",
+[
+100.592,
+13.708
+]
+],
+[
+"バーンナー",
+[
+100.6,
+13.668
+]
+],
+[
+"サムローン",
+[
+100.598,
+13.646
+]
+],
+[
+"パークナーム",
+[
+100.5975,
+13.6
+]
+]
+]
+},
+{
+"name": "プラプッタバート軌道（タールア〜プラプッタバート）",
+"operator": "タールア軌道会社",
+"color": "#7a7a3a",
+"status": "abolished",
+"text": "北本線のタールアから、お釈迦様の足あとをまつる寺プラプッタバートへ、お参りの人を運んだ約20kmの小さな鉄道です。1900年代に開業し、第二次世界大戦のころに廃止されました。線と駅の位置はおおよそです。",
+"stations": [
+[
+"タールア",
+[
+100.72,
+14.557
+]
+],
+[
+"プラプッタバート",
+[
+100.79,
+14.718
+]
+]
+]
+},
+{
+"name": "バンコクの路面電車（バーンコーレーム線）",
+"operator": "サイアム電気会社ほか",
+"color": "#a03a3a",
+"status": "abolished",
+"text": "1888年に馬が引く車で始まり、1893〜94年に電車になりました。アジアの中でもとても早い電車です。多いときは王宮のまわりや中華街、チャルーンクルン通りなどに7つほどの線がありました。車のじゃまになるとして減らされ、1968年に全部なくなりました。地図では、最初のバーンコーレーム線だけを描いています。線と駅の位置はおおよそです。",
+"stations": [
+[
+"市の柱（王宮の近く）",
+[
+100.4938,
+13.7525
+]
+],
+[
+"サームイェーク",
+[
+100.512,
+13.7385
+]
+],
+[
+"バーンラック",
+[
+100.5155,
+13.7225
+]
+],
+[
+"バーンコーレーム",
+[
+100.499,
+13.697
+]
+]
+]
+}
+]
+}

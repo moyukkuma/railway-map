@@ -7,14 +7,15 @@ o=pickle.load(open(f'/tmp/un/{sys.argv[1]}.pkl' if UK else '/tmp/un/out2.pkl','r
 for x in o: x.setdefault('pa',[]);x.setdefault('pb',[])
 PL={}
 if UK and sys.argv[1]!='uk':   # 駅が遠いときに使う町の名前
-    import osmium;from make_uk_overrides import kana as ek;from make_sea_overrides import vkana,pkana
-    for r,f,K in(('irl','ireland-and-northern-ireland',ek),('vn','vietnam',vkana),('ph','philippines',pkana)):
-        PL[r]=[(q.location.lon,q.location.lat,q.tags.get('name:en') if r=='irl' and q.tags.get('name:en') else q.tags['name'],K) for q in osmium.FileProcessor(f'/home/claude/w/{f}-place.osm.pbf',osmium.osm.NODE) if q.tags.get('name') and (r!='irl' or q.tags.get('place')!='suburb')]
+    import osmium;from make_uk_overrides import kana as ek;from make_sea_overrides import vkana,pkana,tkana
+    for r,f,K in(('irl','ireland-and-northern-ireland',ek),('vn','vietnam',vkana),('ph','philippines',pkana),('kh','cambodia',tkana),('th','thailand',tkana)):
+        if r not in sys.argv[1].split(','): continue
+        PL[r]=[(q.location.lon,q.location.lat,q.tags.get('name:en') if r=='irl' and q.tags.get('name:en') else q.tags['name'],K) for q in osmium.FileProcessor(f'/home/claude/w/{f}-place.osm.pbf',osmium.osm.NODE) if q.tags.get('name') and (r not in('kh','th') or tkana(q.tags['name'])) and (r!='irl' or q.tags.get('place')!='suburb')]
     def town(r,p):
         q=min(PL[r],key=lambda t:math.hypot((t[0]-p[0])*math.cos(math.radians(p[1])),t[1]-p[1]));d=math.hypot((q[0]-p[0])*math.cos(math.radians(p[1])),q[1]-p[1])*111
         return (q[3](q[2]) or q[2]) if d<12 else None
 PR=dict(bj='北京',tj='天津',he='河北省',sx='山西省',nw='内モンゴル西部',nm='内モンゴル東部',ln='遼寧省',jl='吉林省',hl='黒竜江省',sh='上海',js='江蘇省',zj='浙江省',ah='安徽省',fj='福建省',jx='江西省',sd='山東省',ha='河南省',hb='湖北省',hn='湖南省',gd='広東省',gx='広西',hi='海南省',cq='重慶',sc='四川省',gz='貴州省',yn='雲南省',xz='チベット',sn='陝西省',gs='甘粛省',qh='青海省',nx='寧夏',xj='新疆')
-if UK: PR=dict(eng='イングランド',sct='スコットランド',wls='ウェールズ',nir='北アイルランド',irl='アイルランド',vn='ベトナム',ph='フィリピン')
+if UK: PR=dict(eng='イングランド',sct='スコットランド',wls='ウェールズ',nir='北アイルランド',irl='アイルランド',vn='ベトナム',ph='フィリピン',kh='カンボジア',th='タイ')
 def J(n):
     n=re.sub('[^一-龥].*$','',n.strip());n=re.sub('(街道|社区|林场)$','',n)
     return localize.jn(s2t.convert(n)).translate(str.maketrans('獨鄉裏勻晉','独郷里匀晋'))
@@ -47,7 +48,7 @@ SY=[W('許昌網（小さな鉄道の歴史）','http://www.21xc.com/content/202
 # 地域, 範囲[西,南,東,北], 名前, 色, 説明, 出典
 DL='タップチャム〜ダラット線（ダラットの登山鉄道）';NM_='北本線（マニラ〜ダグパン〜サンフェルナンド・PNR）';BG='ボード・ナ・モナの泥炭の鉄道';CL='キャヴァン・アンド・リートリム鉄道';SG='ネグロス島の砂糖工場の鉄道'
 WQ=[]
-for r_,b_,n_,c_,t_ in (('vn',[108.4,11.5,109,12.0],DL,None,None),('ph',[120.25,16.3,120.5,17.0],NM_,None,None),('ph',[120.3,15.85,120.46,16.25],NM_,None,None),('ph',[121.0,13.7,121.2,14.02],'バタンガス線',None,None),
+for r_,b_,n_,c_,t_ in (('th',[98.7,8.85,98.98,9.06],'キーリーラットニコム支線の西への延長の跡','#4a8a6a','キーリーラットニコムから西へ、アンダマン海の側へ線路を延ばそうとした跡とみられます。列車が走ったかどうかは確かめられていません。'),('vn',[108.4,11.5,109,12.0],DL,None,None),('ph',[120.25,16.3,120.5,17.0],NM_,None,None),('ph',[120.3,15.85,120.46,16.25],NM_,None,None),('ph',[121.0,13.7,121.2,14.02],'バタンガス線',None,None),
 ('ph',[120.5,15.44,121.05,16.0],'タルラックの東の支線（サンホセ線・サンキンティン線）','#5a6a2a','北本線のタルラックやパニキのあたりから東へ分かれ、米どころのサンホセやサンキンティンの方へ向かった線とみられます。'),
 ('ph',[121.22,14.1,121.5,14.35],'サンタクルス・パグサンハン線（ラグナ湖の南）','#3a7a6a','カレッジのあたりから、ラグナ湖の南の岸を通って、サンタクルスや、滝で知られるパグサンハンの方へ向かった線とみられます。'),
 ('ph',[122.5,10.7,123.2,11.6],SG,'#9a7a2a','ネグロス島のまわりで、サトウキビを工場へ運んだ小さな鉄道の跡とみられます。'),

@@ -1,0 +1,156 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ខ្សែភាគខាងត្បូង": {
+"name": "南線（プノンペン〜シアヌークビル）",
+"color": "#2a6a8a",
+"text": "プノンペンから、タケオ、カンポットを通って港町シアヌークビルへ向かう、長さ約260kmの線です。1960年代に造られ、1969年に全線が開業しました。内戦のあと旅客列車が14年間止まっていましたが、2016年に復活しました。",
+"src": [
+[
+"The Man in Seat 61（カンボジアの列車・2026年）",
+"https://www.seat61.com/Cambodia.htm"
+],
+[
+"Phnom Penh railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Phnom_Penh_railway_station"
+],
+[
+"Sihanoukville railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Sihanoukville_railway_station"
+]
+]
+},
+"ផ្លូវរថភ្លើងកម្ពុជាភាគខាងជើង": {
+"name": "北線（プノンペン〜ポイペト）",
+"color": "#a03a2a",
+"text": "プノンペンから、バッタンバンを通ってタイとの国境のポイペトへ向かう、線路の幅1m、長さ約388kmの線です。フランスの植民地の時代の1930年代に造られました。内戦で壊れ、2009年に列車がなくなりましたが、2018年に復活しました。バッタンバンの近くでは、竹の台に小さなエンジンを付けた「バンブートレイン（ノーリー）」が、住民の足として線路の上を走っていました。",
+"src": [
+[
+"The Man in Seat 61（カンボジアの列車・2026年）",
+"https://www.seat61.com/Cambodia.htm"
+],
+[
+"Rail transport in Cambodia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cambodia"
+],
+[
+"Poipet - Wikipedia",
+"https://en.wikipedia.org/wiki/Poipet"
+]
+],
+"future": "ポイペトまでの旅客列車は止まったままです。2025年5月からのタイとカンボジアの国境の争いで、2026年11月の時点でも国境は閉じています。プノンペンとポイペトを結ぶ高速鉄道の計画もあります。"
+},
+"ផ្លូវរថភ្លើងកម្ពុជាភាគខាងត្បូង": {
+"name": "南線（プノンペン〜シアヌークビル）",
+"color": "#2a6a8a",
+"text": "プノンペンから、タケオ、カンポットを通って港町シアヌークビルへ向かう、長さ約260kmの線です。1960年代に造られ、1969年に全線が開業しました。内戦のあと旅客列車が14年間止まっていましたが、2016年に復活しました。",
+"src": [
+[
+"The Man in Seat 61（カンボジアの列車・2026年）",
+"https://www.seat61.com/Cambodia.htm"
+],
+[
+"Phnom Penh railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Phnom_Penh_railway_station"
+],
+[
+"Sihanoukville railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Sihanoukville_railway_station"
+]
+]
+},
+"ព្រលានយន្តហោះឡាញ": {
+"name": "プノンペン空港線",
+"color": "#8a7a2a",
+"text": "プノンペン駅と昔のプノンペン国際空港を結んだ短い線です。道路の真ん中に線路を敷いて2018年に開業しましたが、2年ほどで止まりました。空港は2025年に新しい場所に移りました。"
+}
+},
+"stations": {
+"ស្ថានីយ៍ភ្នំពេញ": {
+"name": "プノンペン"
+},
+"ស្ថានីយ៍តាកែវ": {
+"name": "タケオ"
+},
+"ស្ថានីយ៍ទូកមាស": {
+"name": "トゥークミア"
+},
+"ស្ថានីយ៍កែប": {
+"name": "ケップ"
+},
+"ស្ថានីយ៍កំពត": {
+"name": "カンポット"
+},
+"ស្ថានីយ៍ព្រៃនប់": {
+"name": "プレイノップ"
+},
+"ស្ថានីយ៍ព្រះសីហនុ": {
+"name": "シアヌークビル"
+},
+"ស្ថានីយ៍ប៉ោយប៉ែត": {
+"name": "ポイペト"
+},
+"ស្ថានីយ៍សិរីសោភ័ណ": {
+"name": "シソポン（スレイサオポアン）"
+},
+"ស្ថានីយ៍មង្គលបូរី": {
+"name": "モンコルボレイ"
+},
+"បាត់ដំបង": {
+"name": "バッタンバン"
+},
+"Phnom Thipdey": {
+"name": "プノムティッパデイ"
+},
+"ស្រុកមោងឫស្សី": {
+"name": "モンルセイ"
+},
+"ស្ថានីយ៍ពោធិសាត់": {
+"name": "ポーサット"
+},
+"Kraing Skea": {
+"name": "クランスケア"
+},
+"Tbeng Khpos": {
+"name": "トベンクポス"
+},
+"Bat Doeng": {
+"name": "バットドゥーン"
+}
+},
+"drop": [],
+"dropStations": [],
+"addRaw": [
+{
+"name": "プノンクロム〜シェムリアップの小さな鉄道",
+"operator": "フランス領インドシナの鉄道",
+"color": "#7a6a3a",
+"status": "abolished",
+"text": "トンレサップ湖の船着き場のプノンクロムと、アンコールの遺跡に近いシェムリアップを結んだ、線路の幅60cmの小さな鉄道です。1890年代にフランスが造りました。線の位置はおおよそです。",
+"src": [
+[
+"Rail transport in Cambodia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cambodia"
+]
+],
+"stations": [
+[
+"プノンクロム",
+[
+103.822,
+13.287
+]
+],
+[
+"シェムリアップ",
+[
+103.857,
+13.358
+]
+]
+]
+}
+]
+}
