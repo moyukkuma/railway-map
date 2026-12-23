@@ -112,14 +112,12 @@
   "name": "広西",
   "url": "https://download.geofabrik.de/asia/china/guangxi/guangxi-latest.osm.pbf",
   "spurs": true,
-  "routes": true,
-  "hold": true
+  "routes": true
  },
  "hi": {
   "name": "海南省",
   "url": "https://download.geofabrik.de/asia/china/hainan/hainan-latest.osm.pbf",
   "spurs": true,
-  "routes": true,
-  "hold": true
+  "routes": true
  }
 }

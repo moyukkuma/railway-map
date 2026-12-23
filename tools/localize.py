@@ -67,6 +67,15 @@ def apply(root,region,ls):
         for L in ls:
             if not re.fullmatch(r['match'],L.get('native') or L['name']) or r.get('status') and L['status']!=r['status']: new.append(L);continue
             hit=lambda x,y:r['box'][0]<=x<=r['box'][2] and r['box'][1]<=y<=r['box'][3]
+            if r.get('clip'):   # 1本につながった線を、枠の境目で切る
+                q=[]
+                for p in L['paths']:
+                    run=[p['coords'][0]]
+                    for u,w in zip(p['coords'],p['coords'][1:]):
+                        run.append(w)
+                        if hit(*u)!=hit(*w): q.append(dict(p,coords=run));run=[w]
+                    len(run)>1 and q.append(dict(p,coords=run))
+                L=dict(L,paths=q)
             mid=lambda p:LineString(p['coords']).interpolate(.5,normalized=True);a=[p for p in L['paths'] if hit(mid(p).x,mid(p).y)];st=[s for b in L['branches'] for s in b['stations'] if hit(*s['ll'])]
             if a: new.append(dict(L,name=r['name'],native=r['name'],han=None,paths=a,branches=[dict(title='駅',stations=st)]))
             z=[p for p in L['paths'] if not hit(mid(p).x,mid(p).y)]
