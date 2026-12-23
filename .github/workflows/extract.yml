@@ -14,18 +14,12 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -yq osmium-tool
           mkdir -p extract
           UA="railway-map import (github.com/moyukkuma/railway-map)"
-          for r in anhui beijing chongqing fujian gansu guangdong guangxi guizhou hainan hebei heilongjiang henan inner-mongolia jiangsu jiangxi jilin liaoning ningxia qinghai shaanxi shandong shanghai shanxi sichuan tianjin tibet xinjiang yunnan zhejiang; do
-            curl -4 -fsSL --retry 6 --retry-delay 15 --retry-all-errors -A "$UA" -o $r.pbf https://download.geofabrik.de/asia/china/$r/$r-latest.osm.pbf || curl -4 -fsSL --retry 6 --retry-delay 15 --retry-all-errors -A "$UA" -o $r.pbf https://download.geofabrik.de/asia/china/$r-latest.osm.pbf
-            osmium tags-filter -O -o t.osm.pbf $r.pbf n/place=city,county,town,township,village,suburb,quarter,locality n/natural=peak w/landuse=quarry n/railway=station,halt
-            osmium tags-filter -O -o extract/$r-place.osm.pbf t.osm.pbf n/place
-            rm $r.pbf
+          for r in europe/ireland-and-northern-ireland:Q27 asia/vietnam:Q881 asia/philippines:Q928; do
+            u=${r%%:*}; q=${r##*:}; n=$(basename $u)
+            curl -4 -fsSL --retry 6 --retry-delay 15 --retry-all-errors -A "$UA" -o x.pbf https://download.geofabrik.de/$u-latest.osm.pbf
+            osmium tags-filter -O -o extract/w-$n.osm.pbf x.pbf nwr/railway r/wikidata=$q nwr/disused:railway nwr/abandoned:railway nwr/razed:railway nwr/historic:railway nwr/construction:railway nwr/proposed:railway nwr/public_transport=stop_position,station r/route=railway,tracks,subway,light_rail,tram,monorail,funicular,train
+            osmium tags-filter -O -o extract/$n-place.osm.pbf x.pbf n/place=city,town,municipality,suburb,village
+            ls -la extract/w-$n.osm.pbf extract/$n-place.osm.pbf; rm x.pbf
           done
-          for r in great-britain/scotland great-britain/wales great-britain/england ireland-and-northern-ireland; do
-            n=$(basename $r)
-            curl -4 -fsSL --retry 6 --retry-delay 15 --retry-all-errors -A "$UA" -o x.pbf https://download.geofabrik.de/europe/$r-latest.osm.pbf || curl -4 -fsSL --retry 6 --retry-delay 15 --retry-all-errors -A "$UA" -o x.pbf https://download.geofabrik.de/europe/united-kingdom/$n-latest.osm.pbf
-            osmium tags-filter -O -o extract/uk-$n.osm.pbf x.pbf nwr/railway r/wikidata=Q21,Q22,Q25,Q26,Q145,Q9676 nwr/disused:railway nwr/abandoned:railway nwr/razed:railway nwr/historic:railway nwr/construction:railway nwr/proposed:railway nwr/public_transport=stop_position,station r/route=railway,tracks,subway,light_rail,tram,monorail,funicular,train
-            ls -la extract/uk-$n.osm.pbf; rm x.pbf
-          done
-          ls -la extract
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f extract/*.osm.pbf; git commit -m "作業用の抜き出し"; git push
