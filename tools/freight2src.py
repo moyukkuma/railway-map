@@ -37,11 +37,13 @@ def norm(n):
     return n.strip()
 G=collections.OrderedDict();rep=collections.defaultdict(list)
 for w in D['ways']:
-    raw=w['n'] or (w['r'] or [''])[0];n=norm(raw);dead=w['s']=='abolished';un=bool(U.search(raw));ln=km(w['c'])
-    if raw and NO.search(raw): continue
+    fo=next((z for z in OV.get('force',[]) if w['n']==z['name'] and w['q']<=z['q'] and z['box'][0]<w['c'][0][0]<z['box'][2] and z['box'][1]<w['c'][0][1]<z['box'][3]),None)
+    raw=fo['to'] if fo else w['n'] or (w['r'] or [''])[0];n=norm(raw);dead=w['s']=='abolished';un=bool(U.search(raw));ln=km(w['c'])
+    if raw and NO.search(raw) and not fo: continue
     f=w['u'] in('freight','industrial','military') or w['m']=='freight' or bool(raw and FR.search(raw))
     if n in OV['replace']: rep[OV['replace'][n]].append(w);continue
-    if not dead:
+    if fo: pass
+    elif not dead:
         if raw and not FR.search(raw) and w['u'] in('main','branch','','tourism','test') : 
             if raw not in OV['keep']: continue
         elif raw and w['q']>=.4 and not FR.search(raw): continue
@@ -101,12 +103,16 @@ for i,ws in rep.items():
     print('置き換え',L['name'],round(a,1),'→',round(b,1))
     if b<a*.45: print('  短すぎるので見送り');continue
     st0=collections.Counter(p['status'] for p in L['paths']).most_common(1)[0][0]
-    L=dict(L,paths=[dict(status=st0,coords=w['c']) for w in ws],sources=L['sources']+S,summary=re.sub('線は[^。]*概略です。','線の位置はOpenStreetMapによります。',L['summary']))
+    L=dict(L,paths=[dict(status=st0,coords=w['c']) for w in ws],sources=L['sources']+S,summary=re.sub('線は[^。]*概略です。','線の位置はOpenStreetMapによります（登録のない区間は概略です）。',L['summary']))
     g=[LineString(w['c']) for w in ws]
     for br in L['branches']:
         for s in br['stations']:   # 概略の駅位置も、近ければ線の上へ寄せる
             p=Point(s['ll']);h=min(g,key=lambda x:x.distance(p))
             if .0015<h.distance(p)<.03 and s['status']!='active': q=h.interpolate(h.project(p));s['ll']=[round(q.x,5),round(q.y,5)]
+    from shapely.ops import unary_union,linemerge
+    u=unary_union(g).buffer(.012);left=unary_union([LineString(q['coords']) for q in byid[i][2]['paths']]).difference(u)   # OSMに無い区間は、いままでの概略の線を残す
+    for h in(left.geoms if hasattr(left,'geoms') else [left]):
+        if h.length>.02: L['paths'].append(dict(status=st0,approx=True,coords=[[round(x,5),round(y,5)] for x,y in h.coords]));print('  概略で残す',round(h.length*100,1),'km')
     out[r].append(L);moved.add(i)
 for r in RG:
     f=f'{R}src/regions/{r}.osm.json';keep=[L for L in json.load(open(f)) if L['id'].startswith('brt-')] if os.path.exists(f) else []

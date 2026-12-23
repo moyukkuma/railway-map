@@ -19,7 +19,6 @@
   "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
   "area": "Q14773",
   "spurs": true,
-  "hold": true,
   "routes": true
  },
  "sz": {
