@@ -233,7 +233,7 @@ def ways(A,WAY):
     return out
 def make(r):
     T,WAY,MA,K,NT,RAW,ADD=CF[r];A=json.load(open(R+f'regions/{r}.osm.json'));L={};S={};miss=[];ng=[]
-    wv={w[0]:{a:b for a,b in zip(('name','color','text','src','way','future'),w) if b and a!='way'} for w in WAY};L.update(wv);tv={}
+    wv={w[0]:{a:b for a,b in zip(('name','color','text','src','way','future'),w) if b and a!='way'} for w in WAY if w[1]};L.update(wv);tv={}
     for t in T:
         v={a:b for a,b in zip(('name','color','text','src','future','status'),t[1:]) if b}
         if len(v)>1: tv[v['name']]=v

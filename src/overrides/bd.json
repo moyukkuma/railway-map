@@ -1,0 +1,7908 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ダッカメトロ6号線": {
+"name": "ダッカメトロ6号線",
+"color": "#0a7a3a",
+"text": "日本の援助で造られた、バングラデシュで最初の都市鉄道です。2022年12月28日に北のウットラ〜アガルガオンが、2023年に南のモティジールまで開業しました。車両も日本製です。",
+"src": [
+[
+"MRT Line 6 - Wikipedia",
+"https://en.wikipedia.org/wiki/MRT_Line_6"
+],
+[
+"Dhaka Tribune（2026年12月）",
+"https://www.dhakatribune.com/bangladesh/dhaka/427609/kamalapur-waits-as-metro-rail-opening-slips-to"
+]
+],
+"future": "モティジールから、鉄道の中央駅のカマラプルまでの延長は、2027年7月の開業をめざしています。"
+},
+"ダッカメトロ5号線（建設中）": {
+"name": "ダッカメトロ5号線（建設中）",
+"color": "#1a5ab0",
+"text": "ダッカを東西に結ぶ線です。日本の援助で造られています。",
+"src": [
+[
+"Dhaka Metro Rail - Wikipedia",
+"https://en.wikipedia.org/wiki/Dhaka_Metro_Rail"
+]
+],
+"future": "2030年代の初めの完成が見こまれています。"
+},
+"ダッカ〜チッタゴン高速鉄道（計画）": {
+"name": "ダッカ〜チッタゴン高速鉄道（計画）",
+"color": "#c0232c",
+"text": "ダッカとチッタゴンを、コミラを通るまっすぐな道で結ぶ高速鉄道の構想です。進み方は確かめられていません。"
+},
+"アカウラ〜アガルタラ線（インド国境）": {
+"name": "アカウラ〜アガルタラ線（インド国境）",
+"color": "#b0702a",
+"text": "アカウラから、インドのトリプラ州の州都アガルタラへつながる国際線です。2023年11月1日に開通の式がありましたが、旅客列車が走り始めたかどうかは確かめられていません。",
+"src": [
+[
+"The Daily Star（新しい鉄道のつながり）",
+"https://www.thedailystar.net/news/bangladesh/transport/news/long-stride-rail-connectivity-3377621"
+],
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"ジャムナ橋（道路と一緒の橋）の昔の線路": {
+"name": "ジャムナ橋（道路と一緒の橋）の昔の線路",
+"color": "#8a7a7a",
+"text": "1998年に開通した、道路と鉄道が一緒の橋です。橋が弱っていたため、列車は時速20kmほどでゆっくり渡りました。2025年に隣の鉄道専用の橋に移り、使われなくなりました。",
+"src": [
+[
+"Jamuna Railway Bridge - Wikipedia",
+"https://en.wikipedia.org/wiki/Jamuna_Railway_Bridge"
+]
+]
+},
+"イシュワルディ〜ルププル線（原子力発電所）": {
+"name": "イシュワルディ〜ルププル線（原子力発電所）",
+"color": "#6a6a7a",
+"text": "ロシアの協力で造ったルププル原子力発電所へ、重い機械を運ぶための線です。"
+},
+"フェンチュガンジの肥料工場への線": {
+"name": "フェンチュガンジの肥料工場への線",
+"color": "#7a7a6a",
+"text": "シレットの近くの肥料工場へ行く貨物線です。"
+},
+"駅の中の線・短い線（バングラデシュ）": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"ダッカ〜チッタゴン線": {
+"name": "ダッカ〜チッタゴン線",
+"color": "#1f4e9a",
+"text": "首都ダッカから、バイラブ、アカウラ、コミラ、フェニを通って、最大の港町チッタゴン（チョットグラム）へ向かう、いちばん大事な幹線です。チッタゴンの側は1890年代に、アッサムの茶を港へ運ぶアッサム・ベンガル鉄道として造られました。複線にして、広い幅の列車も走れるようにする工事が進められてきました。",
+"src": [
+[
+"Banglapedia（鉄道の歴史）",
+"https://en.banglapedia.org/index.php/Railway"
+],
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"アカウラ〜シレット線": {
+"name": "アカウラ〜シレット線",
+"color": "#2a7a4a",
+"text": "アカウラから、茶の産地のスリモンゴル、クラウラを通って、北東の街シレットへ向かう線です。クラウラ〜シレットは1912〜15年に開業しました。茶畑や森の中を走る景色が知られています。",
+"src": [
+[
+"Banglapedia（鉄道の歴史）",
+"https://en.banglapedia.org/index.php/Railway"
+],
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"シレット〜チャタク線（休止中）": {
+"name": "シレット〜チャタク線（休止中）",
+"color": "#7a6a3a",
+"text": "シレットから、セメント工場や石灰岩のあるチャタクへ向かう線です。OpenStreetMapでは廃線として登録されています。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+],
+"status": "dead"
+},
+"クラウラ〜シャーバズプル線（復活の工事中）": {
+"name": "クラウラ〜シャーバズプル線（復活の工事中）",
+"color": "#a07a2a",
+"text": "クラウラから東へ、インドのアッサム州との国境に近いシャーバズプルへ向かう線です。2002年ごろに列車がなくなり、インドのお金で復活させる工事が続いています。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+],
+[
+"ESCAP（2020年ごろの計画の一覧）",
+"https://www.unescap.org/sites/default/files/Item5_Bangladesh.pdf"
+]
+]
+},
+"ダッカ〜ナラヤンガンジ線": {
+"name": "ダッカ〜ナラヤンガンジ線",
+"color": "#8a3a5a",
+"text": "ダッカから、ジュートの取引で栄えた川の港町ナラヤンガンジへ向かう線です。1885年に、ナラヤンガンジ〜ダッカ〜マイメンシンの鉄道の一部として開業しました。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+],
+[
+"Narayanganj–Bahadurabad Ghat line - Wikipedia",
+"https://en.wikipedia.org/wiki/Narayanganj%E2%80%93Bahadurabad_Ghat_line"
+]
+]
+},
+"トンギ〜マイメンシン〜バハドゥラバード・ガート線": {
+"name": "トンギ〜マイメンシン〜バハドゥラバード・ガート線",
+"color": "#7a3a8a",
+"text": "ダッカの北のトンギから、マイメンシン、ジャマルプルを通って、ジャムナ川の渡し場のバハドゥラバード・ガートへ向かう線です。1884〜85年にマイメンシンの方まで開業し、1912年に渡し場まで延びました。昔はここから、列車ごと船に載せて川を渡りました。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+],
+[
+"Narayanganj–Bahadurabad Ghat line - Wikipedia",
+"https://en.wikipedia.org/wiki/Narayanganj%E2%80%93Bahadurabad_Ghat_line"
+]
+]
+},
+"ジャマルプル〜ジャガンナートガンジ〜ジャムナ橋東線": {
+"name": "ジャマルプル〜ジャガンナートガンジ〜ジャムナ橋東線",
+"color": "#5a7a8a",
+"text": "ジャマルプルから南へ、昔の渡し場のジャガンナートガンジ・ガートを通り、ジャムナ川の橋の東側へつながる線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"マイメンシン〜モホンガンジ・ジャリア線": {
+"name": "マイメンシン〜モホンガンジ・ジャリア線",
+"color": "#4a8a6a",
+"text": "マイメンシンの東のゴウリプル、シャムガンジから、モホンガンジと、ジャリア・ジャンジャイルへ向かう2本の支線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"バイラブ〜ゴウリプル〜マイメンシン線": {
+"name": "バイラブ〜ゴウリプル〜マイメンシン線",
+"color": "#a0602a",
+"text": "バイラブ・バザールから北へ、キショルガンジを通ってゴウリプルへ向かう線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"ジョイデブプル〜ジャムナ鉄道橋〜イシュワルディ線": {
+"name": "ジョイデブプル〜ジャムナ鉄道橋〜イシュワルディ線",
+"color": "#c04a2a",
+"text": "ダッカの北のジョイデブプルから、大河ジャムナ川を渡って、西のイシュワルディへ向かう線です。東と西の線路は、1998年に開通した道路と一緒の橋で初めてつながりました。2025年3月18日に、日本の援助で造った長さ4.8kmのジャムナ鉄道橋が開業し、列車が速く、続けて渡れるようになりました。",
+"src": [
+[
+"Jamuna Railway Bridge - Wikipedia",
+"https://en.wikipedia.org/wiki/Jamuna_Railway_Bridge"
+],
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"チラハティ〜パルバティプル〜イシュワルディ〜ダルシャナ線": {
+"name": "チラハティ〜パルバティプル〜イシュワルディ〜ダルシャナ線",
+"color": "#2a5ab0",
+"text": "北のインドとの国境チラハティから、西の平野を縦に通って、南のダルシャナへ向かう幹線です。バングラデシュで最初の鉄道は、この線の南の区間とつながる、1862年11月15日開業のダルシャナ〜ジャガティ（クシュティア）です。コルカタとダージリンの方を結ぶ急行が走った道で、1915年にガンジス川（パドマ川）をこえるハーディング橋ができました。",
+"src": [
+[
+"Banglapedia（鉄道の歴史）",
+"https://en.banglapedia.org/index.php/Railway"
+],
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"ダルシャナ〜ジェショール〜クルナ線": {
+"name": "ダルシャナ〜ジェショール〜クルナ線",
+"color": "#3a8a3a",
+"text": "ダルシャナから、ジェショールを通って、南西の街クルナへ向かう線です。ジェショール〜クルナは1882〜84年に開業しました。",
+"src": [
+[
+"Banglapedia（鉄道の歴史）",
+"https://en.banglapedia.org/index.php/Railway"
+],
+[
+"Darshana–Jessore–Khulna line - Wikipedia",
+"https://en.wikipedia.org/wiki/Darshana%E2%80%93Jessore%E2%80%93Khulna_line"
+]
+]
+},
+"ジェショール〜ベナポール線": {
+"name": "ジェショール〜ベナポール線",
+"color": "#8a7a2a",
+"text": "ジェショールから、インドのコルカタへ向かう国境の町ベナポールへの線です。クルナ〜コルカタの国際列車が走っていましたが、2024年の夏から止まっています。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"クルナ〜モングラ港線": {
+"name": "クルナ〜モングラ港線",
+"color": "#2a8a8a",
+"text": "クルナの北のプルタラから、ルプシャ川の長い橋をこえて、国で2番目の港モングラへ向かう新しい線です。インドのお金で造られ、2023年11月に開業の式があり、2024年に列車が走り始めました。",
+"src": [
+[
+"The Daily Star（新しい鉄道のつながり）",
+"https://www.thedailystar.net/news/bangladesh/transport/news/long-stride-rail-connectivity-3377621"
+],
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"アブドゥルプル〜ラジシャヒ〜ロハンプル線": {
+"name": "アブドゥルプル〜ラジシャヒ〜ロハンプル線",
+"color": "#9a4a7a",
+"text": "アブドゥルプルから、マンゴーと絹の街ラジシャヒを通り、インドとの国境に近いロハンプルへ向かう線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"アムヌラ〜チャパイナワブガンジ線": {
+"name": "アムヌラ〜チャパイナワブガンジ線",
+"color": "#7a5a3a",
+"text": "アムヌラから、チャパイナワブガンジへ向かう短い支線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"アムヌラ〜ゴダガリ・ガート線（廃線）": {
+"name": "アムヌラ〜ゴダガリ・ガート線（廃線）",
+"color": "#7a5a3a",
+"text": "アムヌラから、パドマ川（ガンジス川）の渡し場ゴダガリ・ガートへ向かった線の跡です。昔は船で対岸のインドの側の鉄道とつながっていました。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"サンタハル〜ボグラ〜カウニア〜ラルモニルハット線": {
+"name": "サンタハル〜ボグラ〜カウニア〜ラルモニルハット線",
+"color": "#5a5aa0",
+"text": "サンタハルから、ボグラ、ガイバンダを通って、北のカウニア、ラルモニルハットへ向かう線です。サンタハル〜フルチャリの94kmは1899〜1900年に開業しました。",
+"src": [
+[
+"Banglapedia（鉄道の歴史）",
+"https://en.banglapedia.org/index.php/Railway"
+],
+[
+"Santahar–Kaunia line - Wikipedia",
+"https://en.wikipedia.org/wiki/Santahar%E2%80%93Kaunia_line"
+]
+]
+},
+"ジャムナ川の渡し場への線（フルチャリ・バラシ・ガート）": {
+"name": "ジャムナ川の渡し場への線（フルチャリ・バラシ・ガート）",
+"color": "#6a8a9a",
+"text": "ボナルパラとトリモホニから、ジャムナ川の渡し場のフルチャリ・ガート、バラシ・ガートへ向かった線です。対岸のバハドゥラバード・ガートまで、列車の車両や乗客を船で運びました。川の形が変わるたびに渡し場が動き、橋ができたあと使われなくなりました。",
+"src": [
+[
+"Santahar–Kaunia line - Wikipedia",
+"https://en.wikipedia.org/wiki/Santahar%E2%80%93Kaunia_line"
+],
+[
+"The Financial Express（鉄道の渡し船の跡）",
+"https://thefinancialexpress.com.bd/lifestyle/retracing-jamunas-defunct-rail-ferry-route"
+]
+]
+},
+"パルバティプル〜ロングプル〜カウニア線": {
+"name": "パルバティプル〜ロングプル〜カウニア線",
+"color": "#3a7a7a",
+"text": "パルバティプルから東へ、ロングプルを通ってカウニアへ向かう線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"ラルモニルハット〜ブリマリ線": {
+"name": "ラルモニルハット〜ブリマリ線",
+"color": "#8a4a2a",
+"text": "ラルモニルハットから、ブータンやインドとの貿易の国境の町ブリマリへ向かう線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"ラルモニルハット〜モガルハット線（廃線）": {
+"name": "ラルモニルハット〜モガルハット線（廃線）",
+"color": "#8a5a6a",
+"text": "ラルモニルハットから、インドとの国境のモガルハットへ向かった線です。昔は川の橋をこえてインドのアッサムの方へつながる幹線の一部でした。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"ティスタ〜クリグラム〜ロムナ線": {
+"name": "ティスタ〜クリグラム〜ロムナ線",
+"color": "#6a7a2a",
+"text": "ティスタから、クリグラムを通って、ブラマプトラ川に近いロムナへ向かう支線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"パルバティプル〜ディナジプル〜パンチャガル線": {
+"name": "パルバティプル〜ディナジプル〜パンチャガル線",
+"color": "#a03a3a",
+"text": "パルバティプルから、ディナジプル、タクルガオンを通って、国の北の端のパンチャガルへ向かう線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"ディナジプル〜ビロル線（インド国境）": {
+"name": "ディナジプル〜ビロル線（インド国境）",
+"color": "#7a6a5a",
+"text": "ディナジプルから西へ、インドのラディカプルとの国境のビロルへ向かう線です。貨物列車が国境をこえます。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"イシュワルディ〜パブナ〜ダラルチャル線": {
+"name": "イシュワルディ〜パブナ〜ダラルチャル線",
+"color": "#9a7a3a",
+"text": "イシュワルディの近くのマジュグラムから、パブナを通ってダラルチャルへ向かう新しい線です。2018年にパブナまで、2020年に全線が開業しました。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"ポラダハ〜クシュティア〜ゴアルンド・ガート線": {
+"name": "ポラダハ〜クシュティア〜ゴアルンド・ガート線",
+"color": "#4a6a9a",
+"text": "ポラダハから、クシュティア、ラジバリを通って、パドマ川の渡し場ゴアルンド・ガートへ向かう線です。西の端は1862年にできたバングラデシュで最初の鉄道の区間で、1871年にゴアルンドまで延びました。昔は、コルカタからダッカへ行く人がここで船に乗りかえました。",
+"src": [
+[
+"Banglapedia（鉄道の歴史）",
+"https://en.banglapedia.org/index.php/Railway"
+],
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"パチュリア〜ファリドプル〜バンガ線": {
+"name": "パチュリア〜ファリドプル〜バンガ線",
+"color": "#6a4a8a",
+"text": "パチュリアから、ファリドプルを通ってバンガへ向かう線です。1899年にファリドプルまで開業しました。1990年代に列車がなくなりましたが、直して2014年ごろから復活し、バンガでパドマ橋の線とつながりました。",
+"src": [
+[
+"Bhanga railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Bhanga_railway_station"
+]
+]
+},
+"カルカリ〜バティアパラ・ゴパルガンジ線": {
+"name": "カルカリ〜バティアパラ・ゴパルガンジ線",
+"color": "#8a6a4a",
+"text": "カルカリから、マドゥカリ、カシアニを通ってバティアパラ・ガートやゴパルガンジへ向かう線です。1990年代に止まりましたが、復活し、2018年にゴパルガンジのゴブラまで延びました。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"マドゥカリ〜マグラ線（建設中）": {
+"name": "マドゥカリ〜マグラ線（建設中）",
+"color": "#b07a4a",
+"text": "マドゥカリから西へ、マグラへ向かう新しい線です。"
+},
+"パドマ橋線（ダッカ〜バンガ〜ジェショール）": {
+"name": "パドマ橋線（ダッカ〜バンガ〜ジェショール）",
+"color": "#c0232c",
+"text": "ダッカから、ガンジス川の本流パドマ川を、道路と鉄道の2階建てのパドマ橋（6.15km、2022年開通）で渡り、バンガ、カシアニを通ってジェショールへ向かう約170kmの新しい線です。中国のお金と技術で造られ、2023年10月にバンガまで、2024年12月24日に全線が開業しました。クルナやベナポールへ、とても早く行けるようになりました。",
+"src": [
+[
+"Padmabila Junction railway station - Wikipedia",
+"https://en.wikipedia.org/wiki/Padmabila_Junction_railway_station"
+],
+[
+"The Daily Star（新しい鉄道のつながり）",
+"https://www.thedailystar.net/news/bangladesh/transport/news/long-stride-rail-connectivity-3377621"
+]
+]
+},
+"ラクサム〜チャンドプル線": {
+"name": "ラクサム〜チャンドプル線",
+"color": "#2a6a5a",
+"text": "ラクサムから、大きな川の合流する港町チャンドプルへ向かう線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"ラクサム〜ノアカリ線": {
+"name": "ラクサム〜ノアカリ線",
+"color": "#7a8a3a",
+"text": "ラクサムから南へ、ノアカリへ向かう線です。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"チッタゴン〜ドハザリ〜コックスバザール線": {
+"name": "チッタゴン〜ドハザリ〜コックスバザール線",
+"color": "#1a7aa0",
+"text": "チッタゴンから、ドハザリを通って、世界でも指折りの長い砂浜のあるコックスバザールへ向かう線です。ドハザリから先の約100kmは、2023年11月に開業しました。終点の駅は、貝の形をした大きな屋根が目印です。野生の象が通る道の上に、象のための橋もあります。",
+"src": [
+[
+"The Daily Star（新しい鉄道のつながり）",
+"https://www.thedailystar.net/news/bangladesh/transport/news/long-stride-rail-connectivity-3377621"
+],
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+],
+"future": "ラムから、ミャンマーとの国境のグンドゥムへ延ばす計画があります。"
+},
+"チッタゴン〜ナジルハット線": {
+"name": "チッタゴン〜ナジルハット線",
+"color": "#8a5a8a",
+"text": "チッタゴンから北へ、ナジルハットへ向かう支線です。途中から分かれるチッタゴン大学への線では、学生の専用列車が走ります。",
+"src": [
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"フェニ〜ベロニア線（休止中）": {
+"name": "フェニ〜ベロニア線（休止中）",
+"color": "#a07a5a",
+"text": "フェニから、インドのトリプラ州との国境のベロニアへ向かった約28kmの線です。1929年に開業し、1997年に列車がなくなりました。いまは荒れたままです。",
+"src": [
+[
+"The Daily Observer（2026年4月）",
+"https://observerbd.com/news/573574"
+],
+[
+"Banglapedia（鉄道の歴史）",
+"https://en.banglapedia.org/index.php/Railway"
+]
+],
+"future": "インドの側の鉄道とつなぐために、復活させる計画があります。",
+"status": "dead"
+},
+"ハビガンジ〜シャエスタガンジ〜バッラ線（廃線）": {
+"name": "ハビガンジ〜シャエスタガンジ〜バッラ線（廃線）",
+"color": "#7a7a4a",
+"text": "シャエスタガンジから、北のハビガンジと、茶畑の中を南のバッラへ向かった2本の支線です。1928〜29年に開業し、2003年に廃止されました。",
+"src": [
+[
+"Banglapedia（鉄道の歴史）",
+"https://en.banglapedia.org/index.php/Railway"
+],
+[
+"Habiganj Bazar–Shaistaganj–Balla line - Wikipedia",
+"https://en.wikipedia.org/wiki/Habiganj_Bazar%E2%80%93Shaistaganj%E2%80%93Balla_line"
+]
+]
+},
+"ナルシンディ〜マダンガンジ線（廃線）": {
+"name": "ナルシンディ〜マダンガンジ線（廃線）",
+"color": "#8a4a5a",
+"text": "ナルシンディから、ナラヤンガンジの対岸のマダンガンジの方へ向かった線です。1970年ごろに開業し、数年で列車がなくなったとされます。跡は道路になりました。"
+},
+"ルプシャ〜バゲルハット線（廃線）": {
+"name": "ルプシャ〜バゲルハット線（廃線）",
+"color": "#5a6a3a",
+"text": "クルナの川の向かいのルプシャから、世界遺産のモスクの町バゲルハットへ走った、線路の幅76cm、長さ約32kmの線です。1918年6月10日に開業しました。のちに広い幅に直されましたが、1990年代の終わりごろに廃止され、跡は道路になりました。OpenStreetMapでは一部が建設中になっていますが、廃線として描いています。",
+"src": [
+[
+"Khulna–Bagerhat Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Khulna%E2%80%93Bagerhat_Railway"
+],
+[
+"Banglapedia（鉄道の歴史）",
+"https://en.banglapedia.org/index.php/Railway"
+],
+[
+"The Daily Star（ルプシャ〜バゲルハットの列車）",
+"https://www.thedailystar.net/news-detail-82714"
+]
+],
+"status": "dead"
+},
+"シラジガンジ線": {
+"name": "シラジガンジ線",
+"color": "#6a7a9a",
+"text": "ジャムナ川のほとりの街シラジガンジへ向かう短い線です。昔はここにも渡し船の乗り場がありました。",
+"src": [
+[
+"Ishwardi–Sirajganj line - Wikipedia",
+"https://en.wikipedia.org/wiki/Ishwardi%E2%80%93Sirajganj_line"
+]
+]
+},
+"Ajampur - Shaestaganj Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Akhaura–Agartala line": {
+"name": "アカウラ〜アガルタラ線（インド国境）",
+"color": "#b0702a",
+"text": "アカウラから、インドのトリプラ州の州都アガルタラへつながる国際線です。2023年11月1日に開通の式がありましたが、旅客列車が走り始めたかどうかは確かめられていません。",
+"src": [
+[
+"The Daily Star（新しい鉄道のつながり）",
+"https://www.thedailystar.net/news/bangladesh/transport/news/long-stride-rail-connectivity-3377621"
+],
+[
+"List of railway lines in Bangladesh - Wikipedia",
+"https://en.wikipedia.org/wiki/List_of_railway_lines_in_Bangladesh"
+]
+]
+},
+"Azampur - Shaistaganj Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Bhairab - Sylhet Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Chandpur - Laksam Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Chittagong-Cox’s Bazar Railway Line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Chittagong-Cox’s Bazar railway line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Chittagong-Dohazari": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Chittagong-Dohazari Railway Line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Dhaka - Chittagong Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Dhaka - Jurain Railgate railway connection": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Dhaka Tangail Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Dhaka-Chattagram Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Dhaka-Chittagong Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Dhaka-sylhet-chittagong Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Dohazari-Cox's Bazar Railway Line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Faridpur - Dhaka Jurain Railgate railway line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Fenchuganj Railway Bridge": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Gorai Railway Bridge": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Jurain Railgate - Narayanganj railway line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Kamalapur-Tongi Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Khulna-Mongla Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Kulaura - Sylhet Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Main Line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Malda - Abdulpur railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Noakhali - Laksam Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Pangsha British Rail Bridge": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Rupsha Rail Bridge": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Shaistaganj - Sreemangal Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Siliguri Railway Line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Sreemongal - Kulaura Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Sreemongol - Kulaura Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Sylhet - Akhaura Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Train Crossing Track": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Train Track": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"কমলাপুর থেকে নারায়ণগঞ্জ রেল লাইন": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"কমলাপুর-টঙ্গী রেলওয়ে": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"কমলাপুর-টঙ্গী রেলওয়ে": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"কাউগাঁ রেল সেতু": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"খোয়াই রেলওয়ে ব্রিজ": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"ঘোড়াশাল রেলওয়ে সেতু": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"চাঁদপুর - লাকসাম রেলপথ": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"চিরিরবন্দর রেল সেতু": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"ঢাকা - কলকাতা রেল লাইন": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"ঢাকা খুলনা রেলওয়ে": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"ঢাকা-চট্টগ্রাম রেল লাইন": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"ঢাকা-চট্টগ্রাম রেলওয়ে": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"পদ্মা সেতু রেল সংযোগ": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"যমুনা রেল সেতু": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"রাজা ৬ষ্ট জর্জ সেতু": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Aligaon Rail Bridge, Joypurhat": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Bridge": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Burimari–Lalmonirhat–Parbatipur line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Chittagong to Nazirhut Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Gendaria Station": {
+"name": "ダッカ〜チッタゴン高速鉄道（計画）",
+"color": "#c0232c",
+"text": "ダッカとチッタゴンを、コミラを通るまっすぐな道で結ぶ高速鉄道の構想です。進み方は確かめられていません。"
+},
+"JAMALPUR-SARISHABARI RailLine": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Jamuna Multi-Purpose Bridge": {
+"name": "ジャムナ橋（道路と一緒の橋）の昔の線路",
+"color": "#8a7a7a",
+"text": "1998年に開通した、道路と鉄道が一緒の橋です。橋が弱っていたため、列車は時速20kmほどでゆっくり渡りました。2025年に隣の鉄道専用の橋に移り、使われなくなりました。",
+"src": [
+[
+"Jamuna Railway Bridge - Wikipedia",
+"https://en.wikipedia.org/wiki/Jamuna_Railway_Bridge"
+]
+]
+},
+"Lalmoni to Burimari Railroad": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Line Three": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Line Two": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"MRT Line 5": {
+"name": "ダッカメトロ5号線（建設中）",
+"color": "#1a5ab0",
+"text": "ダッカを東西に結ぶ線です。日本の援助で造られています。",
+"src": [
+[
+"Dhaka Metro Rail - Wikipedia",
+"https://en.wikipedia.org/wiki/Dhaka_Metro_Rail"
+]
+],
+"future": "2030年代の初めの完成が見こまれています。"
+},
+"Naogaon - Lalmonirhat railway line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Old Rail Line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Parbatipur - Kaunia railway line": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Railway Brigde": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Rupsha-Bagerhat Railway": {
+"name": "ルプシャ〜バゲルハット線（廃線）",
+"color": "#5a6a3a",
+"text": "クルナの川の向かいのルプシャから、世界遺産のモスクの町バゲルハットへ走った、線路の幅76cm、長さ約32kmの線です。1918年6月10日に開業しました。のちに広い幅に直されましたが、1990年代の終わりごろに廃止され、跡は道路になりました。OpenStreetMapでは一部が建設中になっていますが、廃線として描いています。",
+"src": [
+[
+"Khulna–Bagerhat Railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Khulna%E2%80%93Bagerhat_Railway"
+],
+[
+"Banglapedia（鉄道の歴史）",
+"https://en.banglapedia.org/index.php/Railway"
+],
+[
+"The Daily Star（ルプシャ〜バゲルハットの列車）",
+"https://www.thedailystar.net/news-detail-82714"
+]
+],
+"status": "dead"
+},
+"SFCL Railway": {
+"name": "フェンチュガンジの肥料工場への線",
+"color": "#7a7a6a",
+"text": "シレットの近くの肥料工場へ行く貨物線です。"
+},
+"Sylhet - Chatak Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Sylhet - Chhatak Railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"Valki Rail Bridge, Joypurhat - Akkelpur Hwy, Joypurhat": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"chittagong nazirhat narrow gauge railway": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"ঈশ্বরদী-রূপপুর রেলপথ": {
+"name": "イシュワルディ〜ルププル線（原子力発電所）",
+"color": "#6a6a7a",
+"text": "ロシアの協力で造ったルププル原子力発電所へ、重い機械を運ぶための線です。"
+},
+"এমআরটি লাইন ৬": {
+"name": "ダッカメトロ6号線",
+"color": "#0a7a3a",
+"text": "日本の援助で造られた、バングラデシュで最初の都市鉄道です。2022年12月28日に北のウットラ〜アガルガオンが、2023年に南のモティジールまで開業しました。車両も日本製です。",
+"src": [
+[
+"MRT Line 6 - Wikipedia",
+"https://en.wikipedia.org/wiki/MRT_Line_6"
+],
+[
+"Dhaka Tribune（2026年12月）",
+"https://www.dhakatribune.com/bangladesh/dhaka/427609/kamalapur-waits-as-metro-rail-opening-slips-to"
+]
+],
+"future": "モティジールから、鉄道の中央駅のカマラプルまでの延長は、2027年7月の開業をめざしています。"
+},
+"কালুরঘাট সেতু": {
+"name": "駅の中の線・短い線（バングラデシュ）",
+"color": "#8a96a0",
+"text": "駅や車庫の中の線、橋の部分などの短い線をまとめたものです。"
+},
+"ঢাকা মেট্রো লাইন ৬": {
+"name": "ダッカメトロ6号線",
+"color": "#0a7a3a",
+"text": "日本の援助で造られた、バングラデシュで最初の都市鉄道です。2022年12月28日に北のウットラ〜アガルガオンが、2023年に南のモティジールまで開業しました。車両も日本製です。",
+"src": [
+[
+"MRT Line 6 - Wikipedia",
+"https://en.wikipedia.org/wiki/MRT_Line_6"
+],
+[
+"Dhaka Tribune（2026年12月）",
+"https://www.dhakatribune.com/bangladesh/dhaka/427609/kamalapur-waits-as-metro-rail-opening-slips-to"
+]
+],
+"future": "モティジールから、鉄道の中央駅のカマラプルまでの延長は、2027年7月の開業をめざしています。"
+},
+"ঢাকা–চট্টগ্রাম উচ্চগতির রেলপথ": {
+"name": "ダッカ〜チッタゴン高速鉄道（計画）",
+"color": "#c0232c",
+"text": "ダッカとチッタゴンを、コミラを通るまっすぐな道で結ぶ高速鉄道の構想です。進み方は確かめられていません。"
+},
+"名前の登録がない地下鉄（バングラデシュ）": {
+"name": "ダッカメトロ6号線",
+"color": "#0a7a3a",
+"text": "日本の援助で造られた、バングラデシュで最初の都市鉄道です。2022年12月28日に北のウットラ〜アガルガオンが、2023年に南のモティジールまで開業しました。車両も日本製です。",
+"src": [
+[
+"MRT Line 6 - Wikipedia",
+"https://en.wikipedia.org/wiki/MRT_Line_6"
+],
+[
+"Dhaka Tribune（2026年12月）",
+"https://www.dhakatribune.com/bangladesh/dhaka/427609/kamalapur-waits-as-metro-rail-opening-slips-to"
+]
+],
+"future": "モティジールから、鉄道の中央駅のカマラプルまでの延長は、2027年7月の開業をめざしています。"
+}
+},
+"stations": {
+"শায়েস্তাগঞ্জ জংশন": {
+"name": "シャイスタガンジ・ジャンクション"
+},
+"শাহজি বাজার": {
+"name": "シャハジバザール"
+},
+"নোয়াপাড়া": {
+"name": "ノアパラ"
+},
+"মনতলা": {
+"name": "マンタラ"
+},
+"হরষপুর": {
+"name": "ハラシュプル"
+},
+"গঙ্গাসাগর": {
+"name": "ガンガサガル"
+},
+"মুকুন্দপুর": {
+"name": "ムクンダプル"
+},
+"মৈশাদী": {
+"name": "マイシャディ"
+},
+"মধুরোড স্টেশন": {
+"name": "マドゥ通り"
+},
+"হাজীগঞ্জ": {
+"name": "ハジガンジ"
+},
+"মেহের": {
+"name": "メヘル"
+},
+"চিতোষী": {
+"name": "チトシ"
+},
+"কক্সবাজার রেলওয়ে স্টেশন": {
+"name": "コックスバザール"
+},
+"চকরিয়া": {
+"name": "チャカリア"
+},
+"ডুলহাজারা": {
+"name": "ドゥラハザラ"
+},
+"ইসলামাবাদ": {
+"name": "イスラマバド"
+},
+"রামু": {
+"name": "ラム"
+},
+"জান আলী হাট": {
+"name": "ジャンアリハット"
+},
+"দোহাজারী নতুন রেলওয়ে স্টেশন": {
+"name": "ドハザリ新"
+},
+"হাশিমপুর": {
+"name": "ハシンプル"
+},
+"গেণ্ডারিয়া": {
+"name": "ゲンダリア"
+},
+"টাঙ্গাইল রেলওয়ে স্টেশন": {
+"name": "タンガイル"
+},
+"করটিয়া রেল ষ্টেশন": {
+"name": "コロティア"
+},
+"মির্জাপুর": {
+"name": "ミルジャプル"
+},
+"গুণবতী": {
+"name": "グンボティ"
+},
+"ফেনী জংশন": {
+"name": "フェニ・ジャンクション"
+},
+"শর্শদী রেল ষ্টেশন": {
+"name": "シャルシャディ"
+},
+"হাসানপুর": {
+"name": "ハサンプル"
+},
+"নাঙ্গলকোট": {
+"name": "ナンゴルコト"
+},
+"BaroTakia Railway Station Bazar, Mirsharai, Chittagong": {
+"name": "バロタキアバザール"
+},
+"Dewanhat Halt": {
+"name": "デワンハト"
+},
+"Mirersharai": {
+"name": "ミレルシャライ"
+},
+"Mondorbag Railway station": {
+"name": "モンドルバグ"
+},
+"আলীশ্বর রেলওয়ে স্টেশন": {
+"name": "アリシュワル"
+},
+"কসবা": {
+"name": "カスバ"
+},
+"কুমিরা রেলওয়ে স্টেশন": {
+"name": "クミラ"
+},
+"কুমিল্লা": {
+"name": "コミラ"
+},
+"কৈবল্যধাম রেলওয়ে স্টেশন": {
+"name": "カイバルヤダム"
+},
+"চট্টগ্রাম রেলওয়ে স্টেশন": {
+"name": "チッタゴン（チョットグラム）"
+},
+"চিনকি আস্তানা": {
+"name": "チンキアスタナ"
+},
+"পাহাড়তলী": {
+"name": "パハルトリ"
+},
+"ফৌজদারহাট": {
+"name": "ファウジダラト"
+},
+"বটতলি রেলওয়ে স্টেশন": {
+"name": "バッタリ"
+},
+"বাড়বকুণ্ড রেলওয়ে স্টেশন": {
+"name": "バラブクンダ"
+},
+"ময়নামতি রেলওয়ে স্টেশন": {
+"name": "マイナマティ"
+},
+"মুহরীগঞ্জ": {
+"name": "ムフリガン"
+},
+"লাকসাম": {
+"name": "ラクサム・ジャンクション"
+},
+"লালমাই": {
+"name": "ラルマイ"
+},
+"সদর রসুলপুর": {
+"name": "サダムラスルプル"
+},
+"আখাউড়া": {
+"name": "アカウラ"
+},
+"ভাতশালা": {
+"name": "バトシャラ"
+},
+"ব্রাহ্মণবাড়িয়া স্টেশন": {
+"name": "ブラフマンバリア"
+},
+"তাল শহর": {
+"name": "タルシャハル"
+},
+"আশুগঞ্জ রেলওয়ে স্টেশন": {
+"name": "アシュガンジ"
+},
+"Amirganj": {
+"name": "アミルガンジ"
+},
+"Hatubhanga": {
+"name": "ハトゥバンガ"
+},
+"Methikanda railway station, raipura": {
+"name": "メティカンダ"
+},
+"Srinidi Railstation": {
+"name": "スリニディ"
+},
+"আড়ীখোলা": {
+"name": "アリコラ"
+},
+"খানাবাড়ি রেল স্টেশন": {
+"name": "カナバリ"
+},
+"ঘোড়াশাল": {
+"name": "ゴラシャル"
+},
+"ঘোড়াশাল ফ্ল্যাগ": {
+"name": "ゴラシャルフラッグ"
+},
+"জিনারদী": {
+"name": "ジナルディ"
+},
+"নরসিংদী রেলওয়ে স্টেশন": {
+"name": "ナルシンディ"
+},
+"পুবাইল": {
+"name": "プバイル"
+},
+"ভৈরব জংশন রেলওয়ে স্টেশন": {
+"name": "バイラブ・バザール・ジャンクション"
+},
+"Satkania Railway Station": {
+"name": "サトカニア"
+},
+"লোহাগাড়া": {
+"name": "ロハガラ"
+},
+"হারবাং": {
+"name": "ハルバン"
+},
+"খানখানাপুর": {
+"name": "カンカナプル"
+},
+"বসন্তপুর": {
+"name": "バサンタプル"
+},
+"আমিরাবাদ": {
+"name": "アミラバド"
+},
+"ধূলদী": {
+"name": "ドゥルディ"
+},
+"অম্বিকাপুর": {
+"name": "アンビカプル"
+},
+"ফরিদপুর": {
+"name": "ファリドプル"
+},
+"ফরিদপুর কলেজ": {
+"name": "ファリドプルカレッジ"
+},
+"বাখুন্ডা": {
+"name": "バクンダ"
+},
+"তালমা": {
+"name": "タルマ"
+},
+"পুকুরিয়া": {
+"name": "プクリア"
+},
+"Bhanga": {
+"name": "バンガ"
+},
+"Bhanga Railway Station": {
+"name": "バンガ"
+},
+"ভাঙ্গা": {
+"name": "バンガ"
+},
+"ভাঙ্গা জংশন": {
+"name": "バンガ・ジャンクション"
+},
+"শিবচর": {
+"name": "シバチャル"
+},
+"পদ্মা রেল স্টেশন": {
+"name": "パドマ"
+},
+"মাওয়া": {
+"name": "マワ"
+},
+"Sreenagar Railway Station": {
+"name": "スリーナガル"
+},
+"Keraniganj Elevated Railway Station": {
+"name": "ケラニガンジ高架駅"
+},
+"কেরানীগঞ্জ": {
+"name": "ケラニガンジャ"
+},
+"নিমতলা": {
+"name": "ニマトラ"
+},
+"শ্যামপুর বড়ইতলা": {
+"name": "シュヤンプルバライトラ"
+},
+"নারায়ণগঞ্জ": {
+"name": "ナラヤンガンジ"
+},
+"চাষাড়া": {
+"name": "チャサラ"
+},
+"ফতুল্লা": {
+"name": "ファトゥルラ"
+},
+"Railway Residential Hotel Dhaka Railway Station": {
+"name": "ダッカ駅"
+},
+"কমলাপুর রেলওয়ে স্টেশন": {
+"name": "カマラプル（ダッカ駅）"
+},
+"ঢাকা সেনানিবাস": {
+"name": "ダッカ・カントンメント"
+},
+"বনানী রেল স্টেশন": {
+"name": "バナニ"
+},
+"বনানী রেলওয়ে স্টেশন": {
+"name": "バナニ"
+},
+"তেজগাঁও রেল ষ্টেশন": {
+"name": "テジガオン"
+},
+"আড়ংঘাটা": {
+"name": "アランガタ"
+},
+"ফুলতলা জংশন": {
+"name": "フルタラ・ジャンクション"
+},
+"মোহাম্মাদনগর": {
+"name": "モハンマドナガル"
+},
+"কাটাখালি": {
+"name": "カタカリ"
+},
+"চুলকাটি বাজার": {
+"name": "チュルカティバザール"
+},
+"ভাগা": {
+"name": "バガ"
+},
+"দিগরাজ": {
+"name": "ディグラジ"
+},
+"মোংলা": {
+"name": "モングラ"
+},
+"ফেঞ্চুগঞ্জ": {
+"name": "フェンチュガンジ"
+},
+"বরমচাল": {
+"name": "バラムチャル"
+},
+"মাইজগাঁও": {
+"name": "マイジガオン"
+},
+"মাইজগাঁও রেলওয়ে স্টেশন": {
+"name": "マイジガオン"
+},
+"মোগলাবাজার": {
+"name": "モグラバザル"
+},
+"কালুখালী জংশন": {
+"name": "カルカリ・ジャンクション"
+},
+"বেলগাছি": {
+"name": "ベルガチ"
+},
+"Surjonogor": {
+"name": "スルジョノゴル"
+},
+"রাজবাড়ী": {
+"name": "ラジバリ"
+},
+"আব্দুলপুর জংশন": {
+"name": "アブドゥルプル・ジャンクション"
+},
+"আড়ানী রেল ষ্টেশন": {
+"name": "アラニ"
+},
+"নন্দনগাছি রেল স্টেশন": {
+"name": "ナンダンガチ"
+},
+"সারদা": {
+"name": "サルダ"
+},
+"হরিয়ান": {
+"name": "ハリヤン"
+},
+"রাজশাহী বিশ্ববিদ্যালয় রেলওয়ে স্টেশন": {
+"name": "ラジシャヒ大学"
+},
+"রাজশাহী": {
+"name": "ラジシャヒ"
+},
+"রাজশাহী কোর্ট রেলওয়ে স্টেশন": {
+"name": "ラジシャヒコート"
+},
+"আমনুরা জংশন": {
+"name": "アムヌラ・ジャンクション"
+},
+"রহনপুর রেলওয়ে ষ্টেশন": {
+"name": "ロハンプル"
+},
+"শ্রীমঙ্গল": {
+"name": "スリモンゴル"
+},
+"শ্রীমঙ্গল রেলওয়ে স্টেশন": {
+"name": "スリモンゴル"
+},
+"রথনাপুর": {
+"name": "ラトナプル"
+},
+"Azim Nagar Railway Station, Gopalpur, Natore": {
+"name": "アジムナガル"
+},
+"আলমডাঙ্গা": {
+"name": "アラムダンガ"
+},
+"ঈশ্বরদী জংশন": {
+"name": "イシュワルディ・ジャンクション"
+},
+"ঈশ্বরদী বাইপাস": {
+"name": "イシュワルディバイパス"
+},
+"গাইদঘাট পুরান স্টেশন": {
+"name": "ガイドガト旧"
+},
+"চুয়াডাঙ্গা": {
+"name": "チュアダンガ"
+},
+"জয়রামপুর": {
+"name": "ジャヤランプル"
+},
+"দর্শনা রেলওয়ে জংশন": {
+"name": "ダルシャナ・ジャンクション"
+},
+"পাকশী": {
+"name": "パクシ"
+},
+"পোড়াদহ জংশন": {
+"name": "ポラダハ・ジャンクション"
+},
+"ভেড়ামারা": {
+"name": "ベラマラ"
+},
+"মমিনপুর": {
+"name": "モミンプル"
+},
+"মিরপুর": {
+"name": "ミルプル"
+},
+"মুন্সীগঞ্জ": {
+"name": "ムンシガンジ"
+},
+"হালসা": {
+"name": "ハルサ"
+},
+"Rajshahi - Dhaka Hwy, Natore": {
+"name": "ナトール（街道ぞい）"
+},
+"নাটোর রেলওয়ে স্টেশন": {
+"name": "ナトール"
+},
+"Basudebpur Station": {
+"name": "バスデブプル"
+},
+"Naldanga Hut Railway Station, Naogaon Highway, Naldanga, Natore": {
+"name": "ナルダンガフト"
+},
+"Madhnogor Railway Station": {
+"name": "マドノゴル"
+},
+"Birkutsa Railway Station, Durlabhpur, Natore": {
+"name": "ビルクトサ"
+},
+"আহসানগঞ্জ": {
+"name": "アハサンゴンジ"
+},
+"Shahagola Railway Station, Mirat, Naogaon": {
+"name": "シャハゴラ"
+},
+"Raninagar Railway Station": {
+"name": "ラニナガル"
+},
+"সান্তাহার জংশন": {
+"name": "サンタハル・ジャンクション"
+},
+"ছাতিয়ানগ্রাম": {
+"name": "チャティアンラム"
+},
+"Tilakpur Station": {
+"name": "ティラクプル"
+},
+"আক্কেলপুর": {
+"name": "アッケルプル"
+},
+"জামালগঞ্জ": {
+"name": "ジャマルガンジ"
+},
+"Joypurhat Railway Station": {
+"name": "ジョイプラト"
+},
+"জয়পুরহাট": {
+"name": "ジョイプラト"
+},
+"পাঁচবিবি": {
+"name": "パンチビビ"
+},
+"হিলি": {
+"name": "ヒリ"
+},
+"বিরামপুর রেলওয়ে স্টেশন": {
+"name": "ビランプル"
+},
+"ফুলবাড়ী": {
+"name": "フルバリ"
+},
+"Bhowanipur Railway Station": {
+"name": "ボワニプル"
+},
+"পার্বতীপুর জংশন": {
+"name": "パルバティプル・ジャンクション"
+},
+"সৈয়দপুর": {
+"name": "サイドプル"
+},
+"Nilphamari College Station, Train station": {
+"name": "ニルファマリカレッジ"
+},
+"নীলফামারী রেল স্টেশন": {
+"name": "ニルファマリ"
+},
+"Toronibari Railway Station, Train station": {
+"name": "トロニバリ"
+},
+"ডোমার": {
+"name": "ドマル"
+},
+"চিলাহাটি": {
+"name": "チラハティ"
+},
+"কুলাউড়া জংশন": {
+"name": "クラウラ・ジャンクション"
+},
+"টিলাগাঁও রেলওয়ে স্টেশন": {
+"name": "ティラガオン"
+},
+"ভানুগাছ রেল স্টেশন": {
+"name": "バヌガチ"
+},
+"মনু রেল স্টেশন": {
+"name": "モヌ"
+},
+"শমশেরনগর": {
+"name": "シャムシェルナガル"
+},
+"নাথেরপেটুয়া রেলওয়ে স্টেশন": {
+"name": "ナテルペトゥア"
+},
+"বোয়ালমারী": {
+"name": "ボアルマリ"
+},
+"সাতৈর": {
+"name": "サトイル"
+},
+"ঘোড়াখালী": {
+"name": "ゴラカリ"
+},
+"টঙ্গী জংশন": {
+"name": "トンギ・ジャンクション"
+},
+"ঢাকা বিমানবন্দর": {
+"name": "ダッカ空港"
+},
+"ঢাকা বিমানবন্দর রেলওয়ে স্টেশন": {
+"name": "ダッカ空港"
+},
+"চাঁদপুর": {
+"name": "チャンドプル"
+},
+"চাঁদপুর কোর্ট": {
+"name": "チャンドプルコート"
+},
+"শাহতলী": {
+"name": "シャハトリ"
+},
+"জামতৈল": {
+"name": "ジャムトイル"
+},
+"সলপ": {
+"name": "ソロプ"
+},
+"উল্লাপাড়া": {
+"name": "ウラプラ"
+},
+"মহিষাখোলা": {
+"name": "マヒシャコラ"
+},
+"লাহিড়ী মোহনপুর": {
+"name": "ラヒリモハンプル"
+},
+"দিলপাশার": {
+"name": "ディルパシャル"
+},
+"শরৎনগর": {
+"name": "シャラタナガル"
+},
+"বড়াল ব্রিজ": {
+"name": "バラルブリジ"
+},
+"শিরোমনি পুরাতন স্টেশন": {
+"name": "シロモニ旧"
+},
+"দৌলতপুর": {
+"name": "ダウラトプル"
+},
+"দৌলতপুর কলেজ": {
+"name": "ダウラトプルカレッジ"
+},
+"খুলনা জংশন": {
+"name": "クルナ・ジャンクション"
+},
+"খুলনা পুরান রেলওয়ে স্টেশন": {
+"name": "クルナ旧"
+},
+"বারৈয়াঢালা রেলওয়ে স্টেশন": {
+"name": "バライヤダラ"
+},
+"সীতাকুন্ড": {
+"name": "シタクンダ"
+},
+"Sitakund Railway Station": {
+"name": "シタクンド"
+},
+"ভাটিয়ারী রেলওয়ে স্টেশন": {
+"name": "バティアリ"
+},
+"পদ্মবিলা জংশন": {
+"name": "パドマビラ・ジャンクション"
+},
+"জামদিয়া": {
+"name": "ジャムディヤ"
+},
+"নড়াইল": {
+"name": "ナライル"
+},
+"লোহাগড়া": {
+"name": "ロハグラ"
+},
+"কাশিয়ানী জংশন": {
+"name": "カシアニ・ジャンクション"
+},
+"মহেশপুর": {
+"name": "マヘシュプル"
+},
+"মুকসুদপুর": {
+"name": "ムクスドプル"
+},
+"নগরকান্দা": {
+"name": "ナガルカンダ"
+},
+"হাতীবান্ধা": {
+"name": "ハティバンダ"
+},
+"হাতিবান্ধা": {
+"name": "ハティバンダ"
+},
+"বড়খাতা রেলওয়ে স্টেশন": {
+"name": "バラカタ"
+},
+"পাটগ্রাম রেলওয়ে স্টেশন": {
+"name": "パトグラム"
+},
+"বুড়িমাড়ী রেলওয়ে স্টেশন": {
+"name": "ブリマリ"
+},
+"চট্টগ্রাম ক্যান্টনমেন্ট": {
+"name": "チッタゴン・カントンメント"
+},
+"চৌধুরীরহাট": {
+"name": "チョウドゥリルハト"
+},
+"ফতেহাবাদ রেলওয়ে জংশন": {
+"name": "ファテハバド"
+},
+"জোবরা": {
+"name": "ジョブラ"
+},
+"আদিতমারী": {
+"name": "アディトマリ"
+},
+"আদিতমারী রেলওয়ে স্টেশন": {
+"name": "アディトマリ"
+},
+"কাকিনা রেল ষ্টেশন": {
+"name": "カキナ"
+},
+"কালিগঞ্জ": {
+"name": "カリゴンジ"
+},
+"তুষ ভাণ্ডার রেল ষ্টেশন": {
+"name": "トゥシュバンダル"
+},
+"শহীদ বোরহান নগর রেলওয়ে স্টেশন": {
+"name": "シャヒドボランナガル"
+},
+"Boliarpur": {
+"name": "ボリアルプル"
+},
+"Amin Bazar": {
+"name": "アミンバザール"
+},
+"Gabtoli": {
+"name": "ガブトリ"
+},
+"Dar-Us-Salam": {
+"name": "ダルウスサラム"
+},
+"Mirpur-1": {
+"name": "ミルプル1"
+},
+"Mirpur-14": {
+"name": "ミルプル14"
+},
+"Kochukhet": {
+"name": "コチュケト"
+},
+"Banani": {
+"name": "バナニ"
+},
+"Gulshan-2": {
+"name": "グルシャン2"
+},
+"Notun Bazar": {
+"name": "ノトゥンバザール"
+},
+"Vatara": {
+"name": "ワタラ"
+},
+"আদমদিঘী": {
+"name": "アダムディギ"
+},
+"Nasratpur Station": {
+"name": "ナスラトプル"
+},
+"নশরৎপুর": {
+"name": "ナシャラトプル"
+},
+"আলতাফনগর": {
+"name": "アルタファナガル"
+},
+"তালোড়া": {
+"name": "タロラ"
+},
+"পাঁচপীর মাজার রেলস্টেশন": {
+"name": "パンチピルマジャル"
+},
+"কাহালু": {
+"name": "カハル"
+},
+"বগুড়া রেলওয়ে স্টেশন": {
+"name": "ボグラ"
+},
+"গাবতলী": {
+"name": "ガバトリ"
+},
+"সুখানপুকুর": {
+"name": "スカンプクル"
+},
+"সৈয়দ আহমেদ কলেজ": {
+"name": "ソイヤドアフメドカレジ"
+},
+"ভেলুড়পাড়া": {
+"name": "ベルルパラ"
+},
+"সোনাতলা": {
+"name": "ソノタラ"
+},
+"শালমারা": {
+"name": "シャルマラ"
+},
+"মহিমাগঞ্জ": {
+"name": "マヒマガンジャ"
+},
+"বোনারপাড়া": {
+"name": "ボナルパラ"
+},
+"বাদিয়াখালী রোড": {
+"name": "バディヤカリロド"
+},
+"ত্রিমোহনী জংশন": {
+"name": "トリモフニ・ジャンクション"
+},
+"গাইবান্ধা": {
+"name": "ガイバンダ"
+},
+"Gaibandha Rail station": {
+"name": "ガイバンダ"
+},
+"কুপতলা রেলওয়ে স্টেশন": {
+"name": "クプタラ"
+},
+"কামারপাড়া": {
+"name": "カマルパラ"
+},
+"নলডাঙ্গা": {
+"name": "ナルダンガ"
+},
+"বামনডাঙ্গা": {
+"name": "バマンダンガ"
+},
+"হাসানগঞ্জ": {
+"name": "ハサナガンジャ"
+},
+"চৌধুরাণী": {
+"name": "チョウドゥラニ"
+},
+"পীরগাছা": {
+"name": "ピルガチャ"
+},
+"অন্নদানগর": {
+"name": "アンナダナガル"
+},
+"কাউনিয়া জংশন": {
+"name": "カウニア・ジャンクション"
+},
+"তিস্তা জংশন": {
+"name": "ティスタ・ジャンクション"
+},
+"মহেন্দ্রনগর রেলওয়ে স্টেশন": {
+"name": "マヘンドラナガル"
+},
+"লালমনিরহাট রেলওয়ে স্টেশন": {
+"name": "ラルモニルハット"
+},
+"লালমনিরহাট জংশন": {
+"name": "ラルモニルハット・ジャンクション"
+},
+"রংপুর": {
+"name": "ロングプル"
+},
+"Shyampur": {
+"name": "シュヤンプル"
+},
+"বদরগঞ্জ": {
+"name": "バダルガンジ"
+},
+"Badarganj Railway Station": {
+"name": "バダルガンジ"
+},
+"খোলাহাটী": {
+"name": "コラハティ"
+},
+"পূর্ব রূপসা": {
+"name": "プルバルプシャ"
+},
+"কর্ণপুর": {
+"name": "カルナプル"
+},
+"সামন্তসেনা": {
+"name": "サマンタセナ"
+},
+"বাহিরদিয়া": {
+"name": "バヒルディア"
+},
+"মূলঘর": {
+"name": "ムルガル"
+},
+"খানজাহানপুর": {
+"name": "カンジャハンプル"
+},
+"যাত্রাপুর": {
+"name": "ジャトラプル"
+},
+"ষাট গম্বুজ": {
+"name": "シャトガンブジ"
+},
+"বাগেরহাট কলেজ": {
+"name": "バゲルハット・カレッジ"
+},
+"বাগেরহাট": {
+"name": "バゲルハット"
+},
+"আফজালাবাদ": {
+"name": "アフザラバド"
+},
+"খাজাঞ্চিগাঁও": {
+"name": "カザンチガオン"
+},
+"চারিয়া মাদ্রাসা": {
+"name": "チャリヤマドラサ"
+},
+"সরকার হাট": {
+"name": "サルカルハト"
+},
+"কাটিরহাট": {
+"name": "カティルハト"
+},
+"নাজির হাট": {
+"name": "ナジルハット"
+},
+"উত্তরা উত্তর": {
+"name": "ウットラ北"
+},
+"উত্তরা মধ্য": {
+"name": "ウットラ中央"
+},
+"উত্তরা দক্ষিণ": {
+"name": "ウットラ南"
+},
+"পল্লবী": {
+"name": "パッラビ"
+},
+"মিরপুর ১১": {
+"name": "ミルプル11"
+},
+"মিরপুর ১০": {
+"name": "ミルプル10"
+},
+"কাজীপাড়া": {
+"name": "カジパラ"
+},
+"শেওড়াপাড়া": {
+"name": "シェウラパラ"
+},
+"আগারগাঁও": {
+"name": "アガルガオン"
+},
+"বিজয় সরণি": {
+"name": "ビジョイ・ショロニ"
+},
+"ফার্মগেট": {
+"name": "ファームゲート"
+},
+"কারওয়ান বাজার": {
+"name": "カウラン・バザール"
+},
+"শাহবাগ": {
+"name": "シャーバーグ"
+},
+"ঢাকা বিশ্ববিদ্যালয়": {
+"name": "ダッカ大学"
+},
+"বাংলাদেশ সচিবালয়": {
+"name": "バングラデシュ政府庁舎"
+},
+"মতিঝিল": {
+"name": "モティジール"
+},
+"Feni": {
+"name": "フェニ"
+},
+"Cumilla/Laksham": {
+"name": "コミラ・ラクサム"
+},
+"কমলাপুর রেলস্টেশন HSR": {
+"name": "ダッカ（高速鉄道）"
+},
+"আনন্দ বাজার": {
+"name": "アナンダバジャル"
+},
+"কাঞ্চিপাড়া": {
+"name": "カンチパラ"
+},
+"জগন্নাথগঞ্জ ঘাট": {
+"name": "ジャガンナトガンジガート"
+},
+"ফুলছড়ি": {
+"name": "フラチリ"
+},
+"বালাসী ঘাট": {
+"name": "バラシガト"
+},
+"ভরতখালী": {
+"name": "バラトカリ"
+},
+"সৎপুর": {
+"name": "サトプル"
+},
+"বাল্লা": {
+"name": "バラ"
+},
+"Mogalhat": {
+"name": "モガルハト"
+},
+"মোগলহাট": {
+"name": "モガルハト"
+},
+"ছাতক বাজার": {
+"name": "チャタクバザール"
+},
+"মূলাডুলি": {
+"name": "ムラドゥリ"
+},
+"চৌমুহনী": {
+"name": "チョウムハニ"
+},
+"আনন্দপুর": {
+"name": "アナンダプル"
+},
+"ফুলগাজী রেলওয়ে স্টেশন": {
+"name": "フルガジ"
+},
+"Khila Train Station": {
+"name": "キラ"
+},
+"পরশুরাম রেলওয়ে স্টেশন": {
+"name": "パルシュラム"
+},
+"Belonia Railway Station": {
+"name": "ベロニア"
+},
+"জয়দেবপুর জংশন": {
+"name": "ジョイデブプル・ジャンクション"
+},
+"নান্দিনা": {
+"name": "ナンディナ"
+},
+"মশাখালী": {
+"name": "マシャカリ"
+},
+"শ্রীপুর": {
+"name": "スリープル"
+},
+"মুড়াউল": {
+"name": "ムラウル"
+},
+"শাহবাজপুর": {
+"name": "シャバズプル"
+},
+"কামারখালী ঘাট": {
+"name": "カマルカリガート"
+},
+"জুড়ী": {
+"name": "ジュリ"
+},
+"দক্ষিণভাগ": {
+"name": "ダクシンバグ"
+},
+"কাঁঠালতলী": {
+"name": "カタラトリ"
+},
+"বড়লেখা": {
+"name": "バルレカ"
+},
+"Kismat Railway Station": {
+"name": "キスマト"
+},
+"Nayaniburuz Railway Station": {
+"name": "ナヤニブルズ"
+},
+"Panchagarh Railway Station": {
+"name": "パンチャガル"
+},
+"Ruhia Railway Station": {
+"name": "ルヒア"
+},
+"Shibganj Railway Station": {
+"name": "シブガンジ"
+},
+"Sultanpur School Railway Station": {
+"name": "スルタンプル学校"
+},
+"Thakurgaon Railway Station": {
+"name": "タクルガオン"
+},
+"আমনুরা বাইপাস": {
+"name": "アムヌラバイパス"
+},
+"উলিপুর": {
+"name": "ウリプル"
+},
+"কাউগাঁ": {
+"name": "カウガ"
+},
+"কাঞ্চন": {
+"name": "カンチャン"
+},
+"কুড়িগ্রাম": {
+"name": "クリグラム"
+},
+"গফুরাবাদ": {
+"name": "ガフラバド"
+},
+"চাঁপাইনবাবগঞ্জ": {
+"name": "チャパイナバブガンジ"
+},
+"চিরিরবন্দর": {
+"name": "チリルバンダル"
+},
+"দাশুরিয়া": {
+"name": "ダシュリア"
+},
+"পঞ্চগড়": {
+"name": "パンチャガル"
+},
+"পীরগঞ্জ": {
+"name": "ピルガンジ"
+},
+"বালাবাড়ী হাট": {
+"name": "バラバリハト"
+},
+"বিরল": {
+"name": "ビロル"
+},
+"মাঝগ্রাম জংশন": {
+"name": "マジグラム・ジャンクション"
+},
+"রমনা": {
+"name": "ロムナ"
+},
+"রাজারহাট": {
+"name": "ラジャラト"
+},
+"শিবগঞ্জ রেলওয়ে স্টেশন": {
+"name": "シバガンジャ"
+},
+"সেতাবগঞ্জ রেল ষ্টেশন": {
+"name": "セタバガンジャ"
+},
+"দিনাজপুর": {
+"name": "ディナジプル"
+},
+"দর্শনা হল্ট রেল স্টেশন": {
+"name": "ダルシャナ停留所"
+},
+"উথলী": {
+"name": "ウトリ"
+},
+"আনসার বাড়ীয়া": {
+"name": "アンサルバリア"
+},
+"জগতি": {
+"name": "ジャガティ"
+},
+"কুষ্টিয়া কোর্ট স্টেশন": {
+"name": "クシュティアコート"
+},
+"টেবুনিয়া": {
+"name": "テブニア"
+},
+"কুষ্টিয়া": {
+"name": "クシュティア"
+},
+"চাটমোহর": {
+"name": "チャトモハル"
+},
+"সাফদারপুর": {
+"name": "サフダルプル"
+},
+"কোটচাঁদপুর": {
+"name": "コチャドプル"
+},
+"সুন্দরপুর": {
+"name": "スンダルプル"
+},
+"চড়াইকোল": {
+"name": "チャライコル"
+},
+"পাবনা": {
+"name": "パブナ"
+},
+"কুমারখালী": {
+"name": "クマルカリ"
+},
+"গুয়াখড়া": {
+"name": "グヤクラ"
+},
+"ভাঙ্গুড়া": {
+"name": "バングラ"
+},
+"রাঘবপুর": {
+"name": "ラガブプル"
+},
+"বাহাদুরাবাদ ঘাট": {
+"name": "バハドゥラバドガート"
+},
+"দেওয়ানগঞ্জ": {
+"name": "デワンゴンジ"
+},
+"ইসলামপুর বাজার": {
+"name": "イスランプルバザール"
+},
+"খোকসা": {
+"name": "コクシャ"
+},
+"দুবলিয়া": {
+"name": "ドゥブリヤ"
+},
+"মেলান্দহ বাজার": {
+"name": "メランダハバザール"
+},
+"Narundi": {
+"name": "ナルンディ"
+},
+"ইব্রাহিমাবাদ রেল স্টেশন": {
+"name": "イブラヒマバド"
+},
+"কালিয়া হরিপুর": {
+"name": "カリヤハリプル"
+},
+"জগন্নাথগঞ্জ বাজার": {
+"name": "ジャガンナトガンジバザール"
+},
+"জামালপুর আদালত": {
+"name": "ジャマルプルコート"
+},
+"জামালপুর রেলওয়ে স্টেশন (জং)": {
+"name": "ジャマルプル"
+},
+"তাঁতীবন্দ": {
+"name": "タティバンダ"
+},
+"তারাকান্দি রেইল স্টেশন": {
+"name": "タラカンディ"
+},
+"পিয়ারপুর": {
+"name": "ピヤルプル"
+},
+"বয়ড়া": {
+"name": "ボイラ"
+},
+"ভূঞাপুর": {
+"name": "ブアプル"
+},
+"মাছপাড়া": {
+"name": "マチパラ"
+},
+"শহীদ নগর বারই পটল": {
+"name": "ピンナ"
+},
+"সরিষাবাড়ী": {
+"name": "サリシャバリ"
+},
+"সাঁথিয়া রাজাপুর": {
+"name": "サティヤラジャプル"
+},
+"সায়দাবাদ রেল স্টেশন": {
+"name": "サイダバド"
+},
+"সিরাজগঞ্জ": {
+"name": "シラジガンジ"
+},
+"সিরাজগঞ্জ বাজার": {
+"name": "シラジガンジバザール"
+},
+"সিরাজগঞ্জ রায়পুর": {
+"name": "シラジガンジライプル"
+},
+"হেমনগর": {
+"name": "ヘムナガル"
+},
+"Barhatta Railway Station": {
+"name": "バラッタ"
+},
+"Elenga railway station": {
+"name": "エレンガ"
+},
+"ঈশ্বরগঞ্জ": {
+"name": "イシュワルガンジ"
+},
+"কাশীনাথপুর": {
+"name": "カシナトプル"
+},
+"কৃষি বিশ্ববিদ্যালয় রেলওয়ে স্টেশন": {
+"name": "農業大学（BAU）"
+},
+"গৌরীপুর জংশন": {
+"name": "ゴウリプル・ジャンクション"
+},
+"জারিয়া ঝাঞ্জাইল": {
+"name": "ジャリアザンジャイル"
+},
+"ঠাকুরাকোণা রেলওয়ে স্টেশন": {
+"name": "タクロコナ"
+},
+"নেত্রকোনা কোর্ট": {
+"name": "ネトロコナコート"
+},
+"নেত্রকোনা বড় স্টেশন": {
+"name": "ネトロコナバラ"
+},
+"পাংশা": {
+"name": "パンシャ"
+},
+"বাঁধেরহাট": {
+"name": "バデルハト"
+},
+"ময়মনসিংহ রেলওয়ে স্টেশন": {
+"name": "マイメンシン・ジャンクション"
+},
+"শ্যামগঞ্জ জংশন": {
+"name": "シャムゴンジ・ジャンクション"
+},
+"হিরনপুর রেলওয়ে স্টেশন": {
+"name": "ヒロンプル"
+},
+"ঢালারচর": {
+"name": "ダララチャル"
+},
+"Mubarakganj Railway Station": {
+"name": "ンバラクガンジ"
+},
+"Atharabari": {
+"name": "アタラバリ"
+},
+"মোহনগঞ্জ": {
+"name": "モハンガンジ"
+},
+"রামদিয়া": {
+"name": "ラムディヤ"
+},
+"Kaoraid": {
+"name": "カオライド"
+},
+"গফরগাঁও রেলওয়ে স্টেশন": {
+"name": "ガファルガオン"
+},
+"বহরপুর": {
+"name": "バハルプル"
+},
+"হাইটেক পার্ক রেল ষ্টেশন": {
+"name": "ハイテクパーク"
+},
+"আড়কান্দি": {
+"name": "アルカンディ"
+},
+"গোয়ালন্দ ঘাট": {
+"name": "ゴアルンドガート"
+},
+"নলিয়াগ্রাম": {
+"name": "ナリヤグラム"
+},
+"পাঁচুরিয়া জংশন": {
+"name": "パチュリア"
+},
+"গোয়ালন্দ বাজার": {
+"name": "ゴアランダバザール"
+},
+"বারোবাজার রেলওয়ে স্টেশন": {
+"name": "バロバザル"
+},
+"বেনাপোল": {
+"name": "ベナポール"
+},
+"মেহেরুল্লাহ নগর": {
+"name": "メヘルラナガル"
+},
+"যশোর সেনানিবাস রেলওয়ে স্টেশন": {
+"name": "ジェショール・カントンメント"
+},
+"গদখালী": {
+"name": "ガドカリ"
+},
+"নাভারন": {
+"name": "ナワロン"
+},
+"ধোপাখোলা": {
+"name": "ドパコラ"
+},
+"রূপদিয়া": {
+"name": "ルプディア"
+},
+"সিঙ্গিয়া": {
+"name": "シンギア"
+},
+"মধুখালী": {
+"name": "マドゥカリ"
+},
+"কিশোরগঞ্জ রেলওয়ে স্টেশন": {
+"name": "キショルガンジ"
+},
+"মৌচাক": {
+"name": "モウチャク"
+},
+"গচিহাটা": {
+"name": "ガチハタ"
+},
+"মানিক খালী": {
+"name": "マニクカリ"
+},
+"কুলিয়ারচর": {
+"name": "クリアルチャル"
+},
+"বাজিতপুর": {
+"name": "バジトプル"
+},
+"সরারচর": {
+"name": "サラルチャル"
+},
+"সিলেট রেলওয়ে স্টেশন": {
+"name": "シレット"
+},
+"বনমালীপুর-নড়াইল": {
+"name": "バンマリプルナライル"
+},
+"সহস্রাইল": {
+"name": "サハスライル"
+},
+"চেঙ্গুটিয়া": {
+"name": "チェングティア"
+},
+"নওয়াপাড়া রেলওয়ে স্টেশন": {
+"name": "ノアパラ"
+},
+"তালতলার হাট পুরান স্টেশন": {
+"name": "タルトラルハット旧"
+},
+"বেজেরডাঙ্গা": {
+"name": "ベジェルダンガ"
+},
+"Imambari Railway Station": {
+"name": "イマンバリ"
+},
+"Shashidal Railway Station": {
+"name": "シャシダル"
+},
+"আজমপুর": {
+"name": "アザンプル"
+},
+"কাঞ্চননগর": {
+"name": "カンチャンナガル"
+},
+"ক্রিকেট স্টেডিয়াম রেলওয়ে স্টেশন": {
+"name": "クリケットスタジアム"
+},
+"খরনা": {
+"name": "カルナ"
+},
+"খান মোহনা": {
+"name": "カンモフナ"
+},
+"খানহাট": {
+"name": "カンハト"
+},
+"গোপালগঞ্জ": {
+"name": "ゴパルガンジ"
+},
+"গোবরা": {
+"name": "ゴブラ"
+},
+"গোমদণ্ডী": {
+"name": "ゴムダンディ"
+},
+"চক্রশালা": {
+"name": "チャクラシャラ"
+},
+"চট্টগ্রাম বিশ্ববিদ্যালয় রেলওয়ে স্টেশন": {
+"name": "チッタゴン大学"
+},
+"চন্দ্র দিঘলিয়া": {
+"name": "チャンドラディガリア"
+},
+"চাপতা": {
+"name": "チャプタ"
+},
+"ছোট বাহিরবাগ": {
+"name": "チョトバヒルバグ"
+},
+"দোহাজারী": {
+"name": "ドハザリ"
+},
+"ধলঘাট": {
+"name": "ダルガト"
+},
+"পটিয়া": {
+"name": "ポティヤ"
+},
+"পলিটেকনিক হল্ট": {
+"name": "工科学校"
+},
+"বজরা": {
+"name": "バジラ"
+},
+"বিপুলাসার স্টেশন": {
+"name": "ビプラシャル"
+},
+"বেঙ্গুরা": {
+"name": "ベングラ"
+},
+"বোড়াশী": {
+"name": "ボラシ"
+},
+"ব্যাসপুর": {
+"name": "バシュプル"
+},
+"ভাটিয়াপাড়া ঘাট রেলওয়ে স্টেশন": {
+"name": "バティアパラガート"
+},
+"মহিলা পলিটেকনিক": {
+"name": "モヒラ工科学校"
+},
+"মাইজদী কোর্ট": {
+"name": "マイジディーコート"
+},
+"রাজাপুর": {
+"name": "ラジャプル"
+},
+"ষোলশহর জংশন": {
+"name": "ショラショホル・ジャンクション"
+},
+"সোনাইমুড়ি": {
+"name": "ソナイムリ"
+},
+"সোনাপুর": {
+"name": "ソナプル"
+},
+"হাটহাজারী": {
+"name": "ハトハジャリ"
+},
+"হালিশহর রেলওয়ে স্টেশন": {
+"name": "ハリシャハル"
+},
+"খুলনা রেলওয়ে স্টেশন": {
+"name": "クルナ"
+}
+},
+"drop": [],
+"addRaw": [
+{
+"name": "ダッカメトロ1号線（建設中）",
+"operator": "ダッカ都市交通会社",
+"color": "#c03a2a",
+"status": "construction",
+"text": "空港から、街の東側の地下を通って中央駅のカマラプルへ向かう線と、東の新しい街プルバチャルへの支線です。バングラデシュで最初の地下鉄になります。日本の援助で造られています。線と駅の位置はおおよそです。",
+"src": [
+[
+"MRT Line 1 (Dhaka Metro Rail) - Wikipedia",
+"https://en.wikipedia.org/wiki/MRT_Line_1_(Dhaka_Metro_Rail)"
+]
+],
+"future": "開業は2030年代になる見こみです。",
+"stations": [
+[
+"ダッカ空港",
+[
+90.408,
+23.852
+]
+],
+[
+"キルケット",
+[
+90.42,
+23.829
+]
+],
+[
+"ナトゥン・バザール",
+[
+90.4235,
+23.7975
+]
+],
+[
+"バッダ",
+[
+90.4255,
+23.781
+]
+],
+[
+"ランプラ",
+[
+90.4215,
+23.763
+]
+],
+[
+"マリバーグ",
+[
+90.4135,
+23.7495
+]
+],
+[
+"カマラプル",
+[
+90.4255,
+23.733
+]
+]
+]
+}
+],
+"addStations": {},
+"assign": [
+{
+"match": "(?!এমআরটি|ঢাকা মেট্রো|MRT|.*地下鉄|ঢাকা–চট্টগ্রাম উচ্চ|Gendaria Station|Akhaura–Agartala|Jamuna Multi|ঈশ্বরদী-রূপপুর|SFCL|Rupsha-Bagerhat).*",
+"lines": [
+[
+"ダッカ〜チッタゴン線",
+[
+[
+90.4262,
+23.7324
+],
+[
+90.4265,
+23.7435
+],
+[
+90.4244,
+23.7472
+],
+[
+90.3967,
+23.7519
+],
+[
+90.3941,
+23.7548
+],
+[
+90.4029,
+23.8092
+],
+[
+90.4049,
+23.812
+],
+[
+90.419,
+23.8211
+],
+[
+90.4208,
+23.8242
+],
+[
+90.4181,
+23.8393
+],
+[
+90.4077,
+23.8529
+],
+[
+90.4063,
+23.8567
+],
+[
+90.4059,
+23.8776
+],
+[
+90.4093,
+23.9054
+],
+[
+90.4113,
+23.9086
+],
+[
+90.4745,
+23.9363
+],
+[
+90.484,
+23.9365
+],
+[
+90.4964,
+23.9335
+],
+[
+90.5238,
+23.9321
+],
+[
+90.5479,
+23.9286
+],
+[
+90.5835,
+23.9286
+],
+[
+90.614,
+23.9416
+],
+[
+90.671,
+23.9306
+],
+[
+90.7041,
+23.9308
+],
+[
+90.7067,
+23.9226
+],
+[
+90.7081,
+23.9309
+],
+[
+90.7575,
+23.9324
+],
+[
+90.7722,
+23.9356
+],
+[
+90.7768,
+23.9376
+],
+[
+90.8098,
+23.9614
+],
+[
+90.8604,
+23.9903
+],
+[
+90.955,
+24.0252
+],
+[
+90.9574,
+24.0277
+],
+[
+90.9677,
+24.0477
+],
+[
+90.9719,
+24.0501
+],
+[
+90.9895,
+24.0499
+],
+[
+90.9994,
+24.0399
+],
+[
+91.0938,
+23.9679
+],
+[
+91.1043,
+23.9654
+],
+[
+91.1128,
+23.9679
+],
+[
+91.1155,
+23.9672
+],
+[
+91.119,
+23.9593
+],
+[
+91.1209,
+23.9454
+],
+[
+91.1345,
+23.9309
+],
+[
+91.1533,
+23.9025
+],
+[
+91.1789,
+23.8868
+],
+[
+91.1919,
+23.8802
+],
+[
+91.2049,
+23.8784
+],
+[
+91.2059,
+23.8704
+],
+[
+91.2043,
+23.8484
+],
+[
+91.2016,
+23.8381
+],
+[
+91.1967,
+23.8322
+],
+[
+91.1924,
+23.8226
+],
+[
+91.1642,
+23.7776
+],
+[
+91.1604,
+23.7526
+],
+[
+91.1528,
+23.7329
+],
+[
+91.1453,
+23.7022
+],
+[
+91.1463,
+23.6975
+],
+[
+91.158,
+23.6787
+],
+[
+91.1469,
+23.6446
+],
+[
+91.1479,
+23.5908
+],
+[
+91.1697,
+23.5446
+],
+[
+91.1706,
+23.5306
+],
+[
+91.1623,
+23.4843
+],
+[
+91.1696,
+23.4498
+],
+[
+91.1713,
+23.4287
+],
+[
+91.1664,
+23.4191
+],
+[
+91.1652,
+23.4067
+],
+[
+91.1338,
+23.2889
+],
+[
+91.1257,
+23.2764
+],
+[
+91.123,
+23.2434
+],
+[
+91.1292,
+23.2365
+],
+[
+91.1328,
+23.2246
+],
+[
+91.1366,
+23.2198
+],
+[
+91.2784,
+23.1011
+],
+[
+91.4899,
+22.9527
+],
+[
+91.4948,
+22.9508
+],
+[
+91.506,
+22.95
+],
+[
+91.5097,
+22.9478
+],
+[
+91.5308,
+22.9097
+],
+[
+91.5377,
+22.8909
+],
+[
+91.5639,
+22.8726
+],
+[
+91.5721,
+22.8642
+],
+[
+91.5795,
+22.8531
+],
+[
+91.6397,
+22.7082
+],
+[
+91.6763,
+22.6309
+],
+[
+91.7683,
+22.449
+],
+[
+91.7724,
+22.4341
+],
+[
+91.7761,
+22.3913
+],
+[
+91.7782,
+22.3843
+],
+[
+91.7931,
+22.3594
+],
+[
+91.8045,
+22.3508
+],
+[
+91.8191,
+22.337
+],
+[
+91.8246,
+22.3351
+]
+]
+],
+[
+"アカウラ〜シレット線",
+[
+[
+91.2059,
+23.8704
+],
+[
+91.2066,
+23.8751
+],
+[
+91.2204,
+23.8917
+],
+[
+91.2309,
+23.9252
+],
+[
+91.2553,
+23.95
+],
+[
+91.2728,
+23.9752
+],
+[
+91.2808,
+23.9824
+],
+[
+91.2892,
+23.9971
+],
+[
+91.3039,
+24.0086
+],
+[
+91.3387,
+24.0539
+],
+[
+91.3657,
+24.1224
+],
+[
+91.3664,
+24.1337
+],
+[
+91.3558,
+24.188
+],
+[
+91.3651,
+24.2161
+],
+[
+91.3808,
+24.2485
+],
+[
+91.3858,
+24.2683
+],
+[
+91.3925,
+24.2811
+],
+[
+91.3964,
+24.2827
+],
+[
+91.4125,
+24.2837
+],
+[
+91.4611,
+24.2767
+],
+[
+91.4764,
+24.2759
+],
+[
+91.5726,
+24.2814
+],
+[
+91.5781,
+24.2835
+],
+[
+91.6064,
+24.2814
+],
+[
+91.6126,
+24.2842
+],
+[
+91.6199,
+24.284
+],
+[
+91.6245,
+24.2899
+],
+[
+91.6283,
+24.2911
+],
+[
+91.6384,
+24.285
+],
+[
+91.6455,
+24.284
+],
+[
+91.7284,
+24.3035
+],
+[
+91.7602,
+24.3178
+],
+[
+91.7646,
+24.3221
+],
+[
+91.7692,
+24.3241
+],
+[
+91.782,
+24.3257
+],
+[
+91.7875,
+24.3293
+],
+[
+91.8103,
+24.336
+],
+[
+91.8171,
+24.3399
+],
+[
+91.8211,
+24.3407
+],
+[
+91.8305,
+24.3482
+],
+[
+91.8434,
+24.3527
+],
+[
+91.8538,
+24.3596
+],
+[
+91.8928,
+24.3722
+],
+[
+91.9028,
+24.387
+],
+[
+91.9096,
+24.408
+],
+[
+91.9363,
+24.4221
+],
+[
+91.9437,
+24.4324
+],
+[
+91.9832,
+24.4576
+],
+[
+92.0395,
+24.5258
+],
+[
+92.04,
+24.5281
+],
+[
+92.0366,
+24.5378
+],
+[
+92.0204,
+24.5566
+],
+[
+92.01,
+24.5629
+],
+[
+91.9793,
+24.5755
+],
+[
+91.9772,
+24.5774
+],
+[
+91.9769,
+24.5798
+],
+[
+91.9919,
+24.6401
+],
+[
+91.9844,
+24.6496
+],
+[
+91.9792,
+24.6634
+],
+[
+91.9646,
+24.6792
+],
+[
+91.9515,
+24.6861
+],
+[
+91.9425,
+24.699
+],
+[
+91.9398,
+24.7095
+],
+[
+91.9311,
+24.7156
+],
+[
+91.914,
+24.7674
+],
+[
+91.909,
+24.7872
+],
+[
+91.9108,
+24.804
+],
+[
+91.9028,
+24.8162
+],
+[
+91.8994,
+24.8303
+],
+[
+91.8942,
+24.8401
+],
+[
+91.8969,
+24.8473
+],
+[
+91.891,
+24.8519
+],
+[
+91.8855,
+24.8592
+],
+[
+91.8794,
+24.8629
+],
+[
+91.8758,
+24.8693
+],
+[
+91.8726,
+24.8799
+],
+[
+91.8656,
+24.8822
+]
+]
+],
+[
+"シレット〜チャタク線（休止中）",
+[
+[
+91.8656,
+24.8822
+],
+[
+91.8532,
+24.8869
+],
+[
+91.8427,
+24.8873
+],
+[
+91.8321,
+24.8862
+],
+[
+91.8127,
+24.881
+],
+[
+91.7823,
+24.8756
+],
+[
+91.7572,
+24.8795
+],
+[
+91.7522,
+24.8785
+],
+[
+91.7449,
+24.8834
+],
+[
+91.7381,
+24.8916
+],
+[
+91.7169,
+24.9091
+],
+[
+91.6853,
+24.9253
+],
+[
+91.6828,
+24.9286
+],
+[
+91.6825,
+24.9364
+],
+[
+91.6766,
+24.9557
+],
+[
+91.6709,
+24.9658
+],
+[
+91.6676,
+24.9753
+],
+[
+91.6681,
+24.9834
+],
+[
+91.6572,
+24.9994
+],
+[
+91.6609,
+25.0083
+],
+[
+91.6566,
+25.0228
+],
+[
+91.6563,
+25.0328
+]
+]
+],
+[
+"クラウラ〜シャーバズプル線（復活の工事中）",
+[
+[
+92.0367,
+24.522
+],
+[
+92.0418,
+24.528
+],
+[
+92.057,
+24.5375
+],
+[
+92.077,
+24.5698
+],
+[
+92.0951,
+24.5878
+],
+[
+92.0984,
+24.5897
+],
+[
+92.1148,
+24.5935
+],
+[
+92.1202,
+24.5966
+],
+[
+92.1338,
+24.6152
+],
+[
+92.14,
+24.6166
+],
+[
+92.1492,
+24.6209
+],
+[
+92.1573,
+24.6288
+],
+[
+92.1692,
+24.6562
+],
+[
+92.1726,
+24.6849
+],
+[
+92.179,
+24.6934
+],
+[
+92.185,
+24.6981
+],
+[
+92.1936,
+24.7083
+],
+[
+92.1953,
+24.7205
+],
+[
+92.2023,
+24.731
+],
+[
+92.2032,
+24.7426
+],
+[
+92.2071,
+24.7532
+],
+[
+92.2233,
+24.7786
+],
+[
+92.2313,
+24.7999
+],
+[
+92.241,
+24.807
+],
+[
+92.2445,
+24.8079
+],
+[
+92.2525,
+24.8069
+],
+[
+92.262,
+24.8037
+],
+[
+92.2676,
+24.8053
+],
+[
+92.2762,
+24.8051
+]
+]
+],
+[
+"ダッカ〜ナラヤンガンジ線",
+[
+[
+90.4262,
+23.7324
+],
+[
+90.4274,
+23.7323
+],
+[
+90.4276,
+23.7277
+],
+[
+90.4273,
+23.7194
+],
+[
+90.4251,
+23.7138
+],
+[
+90.4253,
+23.7088
+],
+[
+90.4324,
+23.6958
+],
+[
+90.4984,
+23.6243
+],
+[
+90.5007,
+23.6164
+],
+[
+90.5046,
+23.6165
+],
+[
+90.5065,
+23.6207
+]
+]
+],
+[
+"トンギ〜マイメンシン〜バハドゥラバード・ガート線",
+[
+[
+90.4089,
+23.901
+],
+[
+90.4208,
+24.0034
+],
+[
+90.5524,
+24.441
+],
+[
+90.5512,
+24.4475
+],
+[
+90.5095,
+24.5199
+],
+[
+90.5079,
+24.5828
+],
+[
+90.5069,
+24.5867
+],
+[
+90.5047,
+24.5902
+],
+[
+90.4552,
+24.6408
+],
+[
+90.454,
+24.6458
+],
+[
+90.4547,
+24.6875
+],
+[
+90.4535,
+24.6935
+],
+[
+90.4227,
+24.7419
+],
+[
+90.4149,
+24.7505
+],
+[
+90.4059,
+24.7556
+],
+[
+90.3984,
+24.7569
+],
+[
+90.3795,
+24.7689
+],
+[
+90.3503,
+24.7828
+],
+[
+90.3295,
+24.789
+],
+[
+90.3164,
+24.7943
+],
+[
+90.2982,
+24.8099
+],
+[
+90.2541,
+24.8261
+],
+[
+90.2428,
+24.8284
+],
+[
+90.2339,
+24.8348
+],
+[
+90.2272,
+24.8417
+],
+[
+90.2066,
+24.8735
+],
+[
+90.1955,
+24.8797
+],
+[
+90.178,
+24.8792
+],
+[
+90.1552,
+24.8708
+],
+[
+90.1085,
+24.8634
+],
+[
+90.0631,
+24.8633
+],
+[
+90.0168,
+24.8704
+],
+[
+90.0095,
+24.8743
+],
+[
+89.9809,
+24.8987
+],
+[
+89.9576,
+24.9136
+],
+[
+89.9441,
+24.9187
+],
+[
+89.9162,
+24.9436
+],
+[
+89.8825,
+24.9555
+],
+[
+89.846,
+24.9851
+],
+[
+89.7708,
+25.1129
+],
+[
+89.7533,
+25.1644
+],
+[
+89.746,
+25.1716
+],
+[
+89.742,
+25.1713
+]
+]
+],
+[
+"ジャマルプル〜ジャガンナートガンジ〜ジャムナ橋東線",
+[
+[
+89.9527,
+24.9157
+],
+[
+89.9487,
+24.9156
+],
+[
+89.9457,
+24.9132
+],
+[
+89.9223,
+24.8765
+],
+[
+89.9036,
+24.8527
+],
+[
+89.8775,
+24.838
+],
+[
+89.86,
+24.8182
+],
+[
+89.8544,
+24.7838
+],
+[
+89.8471,
+24.7735
+],
+[
+89.8343,
+24.7498
+],
+[
+89.8304,
+24.7283
+],
+[
+89.8271,
+24.7237
+],
+[
+89.8265,
+24.6922
+],
+[
+89.8176,
+24.6649
+],
+[
+89.8148,
+24.6608
+],
+[
+89.814,
+24.6594
+],
+[
+89.8114,
+24.65
+],
+[
+89.8102,
+24.6439
+],
+[
+89.8086,
+24.6417
+],
+[
+89.8094,
+24.6425
+],
+[
+89.8102,
+24.6439
+],
+[
+89.814,
+24.6594
+],
+[
+89.8176,
+24.6649
+],
+[
+89.8176,
+24.6603
+],
+[
+89.8738,
+24.5364
+],
+[
+89.8711,
+24.4884
+],
+[
+89.8671,
+24.4672
+],
+[
+89.8669,
+24.4582
+],
+[
+89.871,
+24.441
+],
+[
+89.8708,
+24.4376
+],
+[
+89.8567,
+24.4038
+],
+[
+89.8528,
+24.3999
+]
+]
+],
+[
+"マイメンシン〜モホンガンジ・ジャリア線",
+[
+[
+90.4088,
+24.7538
+],
+[
+90.415,
+24.7503
+],
+[
+90.4207,
+24.7414
+],
+[
+90.4236,
+24.7402
+],
+[
+90.4311,
+24.7446
+],
+[
+90.4393,
+24.7582
+],
+[
+90.4419,
+24.7594
+],
+[
+90.4547,
+24.7602
+],
+[
+90.5629,
+24.7573
+],
+[
+90.5651,
+24.7612
+],
+[
+90.5733,
+24.8122
+],
+[
+90.5736,
+24.8286
+],
+[
+90.5741,
+24.83
+],
+[
+90.5822,
+24.843
+],
+[
+90.5826,
+24.859
+],
+[
+90.5829,
+24.8617
+],
+[
+90.5822,
+24.843
+],
+[
+90.5778,
+24.8357
+],
+[
+90.5821,
+24.8421
+],
+[
+90.5848,
+24.8434
+],
+[
+90.6496,
+24.8491
+],
+[
+90.6681,
+24.8568
+],
+[
+90.6839,
+24.8687
+],
+[
+90.6913,
+24.8779
+],
+[
+90.7182,
+24.8886
+],
+[
+90.7324,
+24.8877
+],
+[
+90.7392,
+24.8943
+],
+[
+90.7489,
+24.9004
+],
+[
+90.7665,
+24.9078
+],
+[
+90.7935,
+24.911
+],
+[
+90.8109,
+24.9063
+],
+[
+90.8248,
+24.9082
+],
+[
+90.8295,
+24.9113
+],
+[
+90.832,
+24.9116
+],
+[
+90.8702,
+24.9012
+],
+[
+90.9135,
+24.8862
+],
+[
+90.9253,
+24.8803
+],
+[
+90.9488,
+24.8655
+],
+[
+90.9682,
+24.8662
+],
+[
+90.9752,
+24.8724
+]
+]
+],
+[
+"マイメンシン〜モホンガンジ・ジャリア線",
+[
+[
+90.5829,
+24.8617
+],
+[
+90.6065,
+24.9599
+],
+[
+90.6315,
+24.9904
+],
+[
+90.6424,
+25.0084
+],
+[
+90.6495,
+25.0104
+]
+]
+],
+[
+"バイラブ〜ゴウリプル〜マイメンシン線",
+[
+[
+90.9801,
+24.0505
+],
+[
+90.9731,
+24.0513
+],
+[
+90.9677,
+24.0609
+],
+[
+90.963,
+24.0737
+],
+[
+90.9345,
+24.0958
+],
+[
+90.9218,
+24.1111
+],
+[
+90.9156,
+24.1207
+],
+[
+90.9157,
+24.1244
+],
+[
+90.9286,
+24.1458
+],
+[
+90.9279,
+24.1657
+],
+[
+90.9254,
+24.1802
+],
+[
+90.8858,
+24.2421
+],
+[
+90.869,
+24.2625
+],
+[
+90.8533,
+24.2899
+],
+[
+90.8491,
+24.2936
+],
+[
+90.8331,
+24.3202
+],
+[
+90.829,
+24.3246
+],
+[
+90.8238,
+24.3361
+],
+[
+90.8272,
+24.354
+],
+[
+90.8269,
+24.3605
+],
+[
+90.8187,
+24.3858
+],
+[
+90.7996,
+24.4092
+],
+[
+90.7916,
+24.4169
+],
+[
+90.7867,
+24.4336
+],
+[
+90.793,
+24.456
+],
+[
+90.7941,
+24.4835
+],
+[
+90.792,
+24.5038
+],
+[
+90.7706,
+24.5452
+],
+[
+90.7464,
+24.5819
+],
+[
+90.7283,
+24.6274
+],
+[
+90.7196,
+24.6362
+],
+[
+90.6934,
+24.6551
+],
+[
+90.6544,
+24.6889
+],
+[
+90.6374,
+24.6929
+],
+[
+90.5964,
+24.6916
+],
+[
+90.5931,
+24.6929
+],
+[
+90.5915,
+24.6954
+],
+[
+90.5806,
+24.7326
+],
+[
+90.5646,
+24.7524
+],
+[
+90.5658,
+24.7657
+]
+]
+],
+[
+"ジョイデブプル〜ジャムナ鉄道橋〜イシュワルディ線",
+[
+[
+90.4203,
+24.0003
+],
+[
+90.4206,
+24.0054
+],
+[
+90.419,
+24.0081
+],
+[
+90.3765,
+24.0348
+],
+[
+90.2723,
+24.0396
+],
+[
+90.2669,
+24.0423
+],
+[
+90.2542,
+24.0562
+],
+[
+90.25,
+24.0589
+],
+[
+90.2303,
+24.0625
+],
+[
+90.196,
+24.0636
+],
+[
+90.1671,
+24.0693
+],
+[
+90.1318,
+24.0984
+],
+[
+90.0919,
+24.1081
+],
+[
+90.0399,
+24.1521
+],
+[
+90.0281,
+24.1748
+],
+[
+90.0049,
+24.1937
+],
+[
+89.9821,
+24.2378
+],
+[
+89.9798,
+24.2396
+],
+[
+89.9541,
+24.2486
+],
+[
+89.9517,
+24.2507
+],
+[
+89.923,
+24.299
+],
+[
+89.9302,
+24.3404
+],
+[
+89.9297,
+24.3437
+],
+[
+89.9278,
+24.3458
+],
+[
+89.9199,
+24.3514
+],
+[
+89.9046,
+24.3525
+],
+[
+89.8802,
+24.3717
+],
+[
+89.8583,
+24.3833
+],
+[
+89.837,
+24.3848
+],
+[
+89.8298,
+24.3865
+],
+[
+89.8361,
+24.3851
+],
+[
+89.8394,
+24.3863
+],
+[
+89.8528,
+24.3999
+],
+[
+89.84,
+24.3868
+],
+[
+89.8394,
+24.3863
+],
+[
+89.8375,
+24.3854
+],
+[
+89.8361,
+24.3851
+],
+[
+89.8211,
+24.389
+],
+[
+89.8127,
+24.3956
+],
+[
+89.7807,
+24.3998
+],
+[
+89.7415,
+24.3988
+],
+[
+89.7261,
+24.3938
+],
+[
+89.7183,
+24.3929
+],
+[
+89.7042,
+24.3929
+],
+[
+89.6777,
+24.4012
+],
+[
+89.6738,
+24.4
+],
+[
+89.6718,
+24.3968
+],
+[
+89.6741,
+24.4026
+],
+[
+89.6775,
+24.4074
+],
+[
+89.6844,
+24.4169
+],
+[
+89.6913,
+24.4264
+],
+[
+89.6741,
+24.4026
+],
+[
+89.6731,
+24.4011
+],
+[
+89.6715,
+24.3961
+],
+[
+89.6632,
+24.3665
+],
+[
+89.6575,
+24.3571
+],
+[
+89.6307,
+24.3354
+],
+[
+89.5965,
+24.3002
+],
+[
+89.5797,
+24.2932
+],
+[
+89.5519,
+24.2843
+],
+[
+89.5193,
+24.2664
+],
+[
+89.4959,
+24.2599
+],
+[
+89.3983,
+24.2193
+],
+[
+89.2547,
+24.1839
+],
+[
+89.2316,
+24.1816
+],
+[
+89.2087,
+24.1757
+],
+[
+89.131,
+24.1618
+],
+[
+89.0731,
+24.1631
+],
+[
+89.0669,
+24.1604
+],
+[
+89.0619,
+24.1549
+],
+[
+89.0601,
+24.1482
+],
+[
+89.0618,
+24.1366
+],
+[
+89.0618,
+24.1402
+]
+]
+],
+[
+"チラハティ〜パルバティプル〜イシュワルディ〜ダルシャナ線",
+[
+[
+88.7876,
+26.301
+],
+[
+88.8,
+26.2194
+],
+[
+88.8,
+26.1798
+],
+[
+88.8041,
+26.1555
+],
+[
+88.8204,
+26.1177
+],
+[
+88.8178,
+26.0637
+],
+[
+88.8424,
+25.907
+],
+[
+88.8398,
+25.8734
+],
+[
+88.8641,
+25.8328
+],
+[
+88.8809,
+25.8092
+],
+[
+88.8973,
+25.7787
+],
+[
+88.9057,
+25.7346
+],
+[
+88.9118,
+25.6648
+],
+[
+88.9143,
+25.6578
+],
+[
+88.9136,
+25.6586
+],
+[
+88.913,
+25.6589
+],
+[
+88.9109,
+25.6593
+],
+[
+88.9136,
+25.6586
+],
+[
+88.9153,
+25.6557
+],
+[
+88.9237,
+25.6264
+],
+[
+88.9553,
+25.548
+],
+[
+88.9969,
+25.3874
+],
+[
+89.0093,
+25.301
+],
+[
+89.0072,
+25.2717
+],
+[
+89.029,
+25.1442
+],
+[
+89.0221,
+25.0402
+],
+[
+89.0216,
+24.9893
+],
+[
+89.0098,
+24.9396
+],
+[
+89.0107,
+24.935
+],
+[
+89.0154,
+24.9293
+],
+[
+89.016,
+24.9252
+],
+[
+89.0034,
+24.8842
+],
+[
+88.9925,
+24.8361
+],
+[
+88.9878,
+24.8228
+],
+[
+88.9846,
+24.794
+],
+[
+88.9788,
+24.7683
+],
+[
+88.9696,
+24.7431
+],
+[
+88.971,
+24.715
+],
+[
+88.9782,
+24.658
+],
+[
+88.9774,
+24.6253
+],
+[
+88.9725,
+24.5998
+],
+[
+88.9689,
+24.5888
+],
+[
+88.9622,
+24.5436
+],
+[
+88.96,
+24.5053
+],
+[
+88.9579,
+24.4974
+],
+[
+88.9585,
+24.4802
+],
+[
+88.9656,
+24.4642
+],
+[
+88.9697,
+24.4305
+],
+[
+88.9662,
+24.4097
+],
+[
+88.9642,
+24.3823
+],
+[
+88.9632,
+24.277
+],
+[
+88.9689,
+24.2639
+],
+[
+88.9682,
+24.2653
+],
+[
+88.9689,
+24.2639
+],
+[
+88.9723,
+24.2582
+],
+[
+88.9996,
+24.213
+],
+[
+89.0579,
+24.1538
+],
+[
+89.0618,
+24.1402
+],
+[
+89.0649,
+24.116
+],
+[
+89.059,
+24.0835
+],
+[
+89.0543,
+24.0763
+],
+[
+89.0475,
+24.0726
+],
+[
+88.998,
+24.0594
+],
+[
+88.9931,
+24.0561
+],
+[
+88.9908,
+24.0507
+],
+[
+88.9901,
+24.0337
+],
+[
+88.9941,
+24.0108
+],
+[
+88.995,
+23.9462
+],
+[
+89.0249,
+23.8896
+],
+[
+89.0336,
+23.8685
+],
+[
+89.0332,
+23.8656
+],
+[
+89.0323,
+23.8646
+],
+[
+89.032,
+23.8643
+],
+[
+89.0311,
+23.8638
+],
+[
+89.0369,
+23.8662
+],
+[
+89.0372,
+23.8663
+],
+[
+89.0378,
+23.8666
+],
+[
+89.0259,
+23.8613
+],
+[
+89.0137,
+23.8524
+],
+[
+89.0087,
+23.8455
+],
+[
+89.0041,
+23.8309
+],
+[
+88.9999,
+23.8245
+],
+[
+88.954,
+23.7731
+],
+[
+88.9397,
+23.7649
+],
+[
+88.8939,
+23.7162
+],
+[
+88.8615,
+23.6464
+],
+[
+88.8552,
+23.6384
+],
+[
+88.8227,
+23.6055
+],
+[
+88.8184,
+23.5992
+],
+[
+88.7899,
+23.5013
+]
+]
+],
+[
+"ダルシャナ〜ジェショール〜クルナ線",
+[
+[
+88.8007,
+23.5388
+],
+[
+88.8022,
+23.5439
+],
+[
+88.8036,
+23.5374
+],
+[
+88.8385,
+23.4932
+],
+[
+88.8943,
+23.4918
+],
+[
+88.9652,
+23.4609
+],
+[
+88.9993,
+23.4212
+],
+[
+89.0079,
+23.4163
+],
+[
+89.0593,
+23.413
+],
+[
+89.0803,
+23.4162
+],
+[
+89.101,
+23.4128
+],
+[
+89.1206,
+23.4051
+],
+[
+89.1318,
+23.3901
+],
+[
+89.1325,
+23.3782
+],
+[
+89.1372,
+23.3572
+],
+[
+89.1401,
+23.3224
+],
+[
+89.1551,
+23.2985
+],
+[
+89.1551,
+23.284
+],
+[
+89.1646,
+23.2532
+],
+[
+89.1607,
+23.2408
+],
+[
+89.1601,
+23.2225
+],
+[
+89.1877,
+23.1835
+],
+[
+89.194,
+23.1622
+],
+[
+89.2627,
+23.1259
+],
+[
+89.3396,
+23.1248
+],
+[
+89.352,
+23.1178
+],
+[
+89.3542,
+23.1124
+],
+[
+89.3509,
+23.1
+],
+[
+89.3523,
+23.0949
+],
+[
+89.4039,
+23.021
+],
+[
+89.4837,
+22.9417
+],
+[
+89.5529,
+22.8242
+],
+[
+89.556,
+22.8209
+]
+]
+],
+[
+"ジェショール〜ベナポール線",
+[
+[
+89.2116,
+23.1526
+],
+[
+89.2026,
+23.1569
+],
+[
+89.1961,
+23.1563
+],
+[
+89.1221,
+23.1176
+],
+[
+89.089,
+23.0893
+],
+[
+89.0244,
+23.0568
+],
+[
+88.9436,
+23.0541
+],
+[
+88.8913,
+23.0399
+]
+]
+],
+[
+"クルナ〜モングラ港線",
+[
+[
+89.4684,
+22.957
+],
+[
+89.4847,
+22.9392
+],
+[
+89.485,
+22.9345
+],
+[
+89.4822,
+22.9277
+],
+[
+89.4793,
+22.8928
+],
+[
+89.5247,
+22.7809
+],
+[
+89.5271,
+22.7783
+],
+[
+89.5309,
+22.7767
+],
+[
+89.5647,
+22.7739
+],
+[
+89.5945,
+22.7537
+],
+[
+89.6258,
+22.7451
+],
+[
+89.6313,
+22.7381
+],
+[
+89.6484,
+22.699
+],
+[
+89.6496,
+22.6747
+],
+[
+89.6398,
+22.6599
+],
+[
+89.6382,
+22.6552
+],
+[
+89.6412,
+22.6038
+],
+[
+89.6403,
+22.5997
+],
+[
+89.6367,
+22.5951
+],
+[
+89.5907,
+22.5554
+],
+[
+89.5886,
+22.5518
+],
+[
+89.5862,
+22.5355
+],
+[
+89.5911,
+22.5267
+],
+[
+89.5946,
+22.5146
+],
+[
+89.5974,
+22.5013
+],
+[
+89.5991,
+22.4803
+]
+]
+],
+[
+"アブドゥルプル〜ラジシャヒ〜ロハンプル線",
+[
+[
+88.9682,
+24.2653
+],
+[
+88.9623,
+24.2771
+],
+[
+88.9572,
+24.2806
+],
+[
+88.9403,
+24.2802
+],
+[
+88.8849,
+24.2892
+],
+[
+88.8738,
+24.2923
+],
+[
+88.8512,
+24.2945
+],
+[
+88.8293,
+24.306
+],
+[
+88.8107,
+24.3111
+],
+[
+88.788,
+24.3213
+],
+[
+88.7724,
+24.3309
+],
+[
+88.7614,
+24.3339
+],
+[
+88.7412,
+24.342
+],
+[
+88.7282,
+24.362
+],
+[
+88.7112,
+24.375
+],
+[
+88.6156,
+24.3756
+],
+[
+88.6019,
+24.3747
+],
+[
+88.5582,
+24.3803
+],
+[
+88.5517,
+24.3834
+],
+[
+88.4377,
+24.5587
+],
+[
+88.3977,
+24.6158
+],
+[
+88.397,
+24.6192
+],
+[
+88.398,
+24.6244
+],
+[
+88.4182,
+24.6939
+],
+[
+88.4178,
+24.6998
+],
+[
+88.3619,
+24.7895
+],
+[
+88.3217,
+24.817
+],
+[
+88.3002,
+24.853
+],
+[
+88.2867,
+24.8619
+],
+[
+88.2841,
+24.8651
+],
+[
+88.2831,
+24.8721
+],
+[
+88.2869,
+24.8906
+]
+]
+],
+[
+"アムヌラ〜チャパイナワブガンジ線",
+[
+[
+88.398,
+24.6244
+],
+[
+88.395,
+24.6174
+],
+[
+88.3793,
+24.6102
+],
+[
+88.3582,
+24.6098
+],
+[
+88.2974,
+24.5959
+],
+[
+88.2826,
+24.5983
+]
+]
+],
+[
+"アムヌラ〜ゴダガリ・ガート線（廃線）",
+[
+[
+88.3972,
+24.6205
+],
+[
+88.3548,
+24.4752
+],
+[
+88.351,
+24.4548
+],
+[
+88.3456,
+24.4491
+],
+[
+88.3426,
+24.4485
+],
+[
+88.3274,
+24.4565
+],
+[
+88.341,
+24.4489
+],
+[
+88.3589,
+24.429
+],
+[
+88.3822,
+24.4098
+]
+]
+],
+[
+"サンタハル〜ボグラ〜カウニア〜ラルモニルハット線",
+[
+[
+88.9852,
+24.7996
+],
+[
+88.9868,
+24.8117
+],
+[
+88.9896,
+24.815
+],
+[
+88.9942,
+24.8168
+],
+[
+89.0422,
+24.8081
+],
+[
+89.0788,
+24.8141
+],
+[
+89.2073,
+24.8269
+],
+[
+89.2262,
+24.8273
+],
+[
+89.3518,
+24.8429
+],
+[
+89.4463,
+24.8792
+],
+[
+89.4535,
+24.8875
+],
+[
+89.4952,
+24.9496
+],
+[
+89.5026,
+24.9961
+],
+[
+89.4913,
+25.0985
+],
+[
+89.4963,
+25.1069
+],
+[
+89.5142,
+25.1182
+],
+[
+89.5168,
+25.1231
+],
+[
+89.5183,
+25.1545
+],
+[
+89.542,
+25.2012
+],
+[
+89.543,
+25.3297
+],
+[
+89.5233,
+25.3889
+],
+[
+89.4572,
+25.5136
+],
+[
+89.4365,
+25.5491
+],
+[
+89.4097,
+25.6459
+],
+[
+89.405,
+25.6768
+],
+[
+89.4118,
+25.768
+],
+[
+89.4151,
+25.7728
+],
+[
+89.4362,
+25.7871
+],
+[
+89.4429,
+25.8202
+],
+[
+89.4456,
+25.8257
+],
+[
+89.4504,
+25.8309
+],
+[
+89.4515,
+25.8342
+],
+[
+89.4449,
+25.9151
+]
+]
+],
+[
+"ジャムナ川の渡し場への線（フルチャリ・バラシ・ガート）",
+[
+[
+89.5306,
+25.1789
+],
+[
+89.5358,
+25.1841
+],
+[
+89.5422,
+25.1866
+],
+[
+89.594,
+25.1902
+]
+]
+],
+[
+"ジャムナ川の渡し場への線（フルチャリ・バラシ・ガート）",
+[
+[
+89.546,
+25.2923
+],
+[
+89.5558,
+25.2934
+],
+[
+89.5665,
+25.2925
+],
+[
+89.5858,
+25.3018
+],
+[
+89.5996,
+25.3035
+],
+[
+89.613,
+25.3099
+],
+[
+89.617,
+25.3105
+]
+]
+],
+[
+"パルバティプル〜ロングプル〜カウニア線",
+[
+[
+88.9109,
+25.6593
+],
+[
+88.9144,
+25.6575
+],
+[
+88.9165,
+25.6596
+],
+[
+88.919,
+25.6596
+],
+[
+88.9239,
+25.6554
+],
+[
+88.9869,
+25.6564
+],
+[
+88.9998,
+25.6606
+],
+[
+89.0457,
+25.6641
+],
+[
+89.062,
+25.674
+],
+[
+89.0825,
+25.6746
+],
+[
+89.1611,
+25.698
+],
+[
+89.1869,
+25.71
+],
+[
+89.2109,
+25.7089
+],
+[
+89.2426,
+25.7222
+],
+[
+89.2905,
+25.7362
+],
+[
+89.3047,
+25.742
+],
+[
+89.3346,
+25.7555
+],
+[
+89.3688,
+25.7731
+],
+[
+89.3861,
+25.7769
+],
+[
+89.4139,
+25.7735
+],
+[
+89.4226,
+25.7778
+]
+]
+],
+[
+"ラルモニルハット〜ブリマリ線",
+[
+[
+89.4449,
+25.9151
+],
+[
+89.4418,
+25.921
+],
+[
+89.4362,
+25.9233
+],
+[
+89.3651,
+25.9189
+],
+[
+89.3606,
+25.9199
+],
+[
+89.3275,
+25.933
+],
+[
+89.2686,
+25.9528
+],
+[
+89.2543,
+25.952
+],
+[
+89.2293,
+25.9603
+],
+[
+89.2099,
+25.9635
+],
+[
+89.1911,
+25.9746
+],
+[
+89.1707,
+26.0058
+],
+[
+89.1618,
+26.0309
+],
+[
+89.1648,
+26.0428
+],
+[
+89.15,
+26.0658
+],
+[
+89.1405,
+26.0712
+],
+[
+89.1386,
+26.0738
+],
+[
+89.1373,
+26.0835
+],
+[
+89.1438,
+26.1094
+],
+[
+89.1384,
+26.1295
+],
+[
+89.1126,
+26.2004
+],
+[
+89.0923,
+26.2244
+],
+[
+89.0863,
+26.2422
+],
+[
+89.0665,
+26.2768
+],
+[
+89.063,
+26.2957
+],
+[
+89.0608,
+26.3013
+],
+[
+89.0391,
+26.3292
+],
+[
+89.012,
+26.3516
+],
+[
+88.9894,
+26.3636
+],
+[
+88.9781,
+26.3744
+],
+[
+88.9496,
+26.388
+],
+[
+88.9356,
+26.3961
+]
+]
+],
+[
+"ラルモニルハット〜モガルハット線（廃線）",
+[
+[
+89.4449,
+25.9151
+],
+[
+89.4416,
+25.9595
+],
+[
+89.4437,
+25.9819
+],
+[
+89.4452,
+25.9847
+],
+[
+89.4611,
+25.9984
+]
+]
+],
+[
+"ティスタ〜クリグラム〜ロムナ線",
+[
+[
+89.4411,
+25.8096
+],
+[
+89.4419,
+25.8123
+],
+[
+89.4443,
+25.8136
+],
+[
+89.4681,
+25.8116
+],
+[
+89.5419,
+25.7966
+],
+[
+89.5495,
+25.7993
+],
+[
+89.5712,
+25.8001
+],
+[
+89.5905,
+25.8085
+],
+[
+89.6116,
+25.809
+],
+[
+89.6287,
+25.8058
+],
+[
+89.6362,
+25.7963
+],
+[
+89.6368,
+25.7898
+],
+[
+89.6279,
+25.773
+],
+[
+89.6292,
+25.7425
+],
+[
+89.6168,
+25.7229
+],
+[
+89.6178,
+25.7129
+],
+[
+89.6165,
+25.6833
+],
+[
+89.6302,
+25.627
+],
+[
+89.6713,
+25.5805
+]
+]
+],
+[
+"パルバティプル〜ディナジプル〜パンチャガル線",
+[
+[
+88.9109,
+25.6593
+],
+[
+88.8943,
+25.6606
+],
+[
+88.8608,
+25.6599
+],
+[
+88.7951,
+25.6512
+],
+[
+88.7602,
+25.6415
+],
+[
+88.7074,
+25.6196
+],
+[
+88.6968,
+25.611
+],
+[
+88.6923,
+25.6096
+],
+[
+88.6351,
+25.6246
+],
+[
+88.6293,
+25.6248
+],
+[
+88.6131,
+25.6213
+],
+[
+88.5947,
+25.6246
+],
+[
+88.5919,
+25.6279
+],
+[
+88.5903,
+25.6616
+],
+[
+88.548,
+25.7059
+],
+[
+88.541,
+25.7112
+],
+[
+88.53,
+25.727
+],
+[
+88.5133,
+25.7627
+],
+[
+88.5064,
+25.7696
+],
+[
+88.4954,
+25.7774
+],
+[
+88.4659,
+25.7934
+],
+[
+88.4512,
+25.8092
+],
+[
+88.3996,
+25.8241
+],
+[
+88.3823,
+25.8265
+],
+[
+88.362,
+25.8451
+],
+[
+88.3551,
+25.871
+],
+[
+88.3551,
+25.884
+],
+[
+88.3585,
+25.908
+],
+[
+88.3684,
+25.9373
+],
+[
+88.3998,
+25.9902
+],
+[
+88.4086,
+26.0083
+],
+[
+88.4219,
+26.0176
+],
+[
+88.429,
+26.0318
+],
+[
+88.4248,
+26.0455
+],
+[
+88.4072,
+26.0646
+],
+[
+88.3917,
+26.0903
+],
+[
+88.3912,
+26.1495
+],
+[
+88.4126,
+26.1776
+],
+[
+88.4285,
+26.1939
+],
+[
+88.4395,
+26.2123
+],
+[
+88.4626,
+26.2423
+],
+[
+88.4807,
+26.2518
+],
+[
+88.5168,
+26.3111
+],
+[
+88.5406,
+26.33
+]
+]
+],
+[
+"ディナジプル〜ビロル線（インド国境）",
+[
+[
+88.5998,
+25.6235
+],
+[
+88.4919,
+25.6442
+],
+[
+88.462,
+25.6442
+]
+]
+],
+[
+"イシュワルディ〜パブナ〜ダラルチャル線",
+[
+[
+89.1012,
+24.1617
+],
+[
+89.1036,
+24.1588
+],
+[
+89.1183,
+24.1219
+],
+[
+89.1208,
+24.1182
+],
+[
+89.2144,
+24.0697
+],
+[
+89.2488,
+24.024
+],
+[
+89.2635,
+24.0078
+],
+[
+89.2699,
+24.0038
+],
+[
+89.287,
+24.0012
+],
+[
+89.3121,
+23.993
+],
+[
+89.3681,
+23.9777
+],
+[
+89.4238,
+23.9742
+],
+[
+89.6007,
+23.9699
+],
+[
+89.6124,
+23.9669
+],
+[
+89.6202,
+23.9606
+],
+[
+89.6248,
+23.9531
+],
+[
+89.6358,
+23.9005
+],
+[
+89.6454,
+23.8774
+],
+[
+89.6697,
+23.8377
+]
+]
+],
+[
+"ポラダハ〜クシュティア〜ゴアルンド・ガート線",
+[
+[
+89.0378,
+23.8666
+],
+[
+89.1006,
+23.8916
+],
+[
+89.1081,
+23.8971
+],
+[
+89.1162,
+23.9069
+],
+[
+89.1229,
+23.9085
+],
+[
+89.147,
+23.9018
+],
+[
+89.149,
+23.8986
+],
+[
+89.1479,
+23.8912
+],
+[
+89.1504,
+23.8884
+],
+[
+89.1851,
+23.886
+],
+[
+89.191,
+23.8845
+],
+[
+89.3885,
+23.7895
+],
+[
+89.3976,
+23.787
+],
+[
+89.4467,
+23.7847
+],
+[
+89.4523,
+23.782
+],
+[
+89.4571,
+23.7748
+],
+[
+89.4632,
+23.7712
+],
+[
+89.4885,
+23.7672
+],
+[
+89.5082,
+23.7681
+],
+[
+89.5152,
+23.77
+],
+[
+89.5334,
+23.7809
+],
+[
+89.5708,
+23.7794
+],
+[
+89.6488,
+23.762
+],
+[
+89.6677,
+23.7614
+],
+[
+89.6794,
+23.7587
+],
+[
+89.7231,
+23.7437
+],
+[
+89.7486,
+23.7209
+],
+[
+89.7545,
+23.7186
+],
+[
+89.7579,
+23.7192
+],
+[
+89.7648,
+23.7249
+],
+[
+89.7679,
+23.7416
+],
+[
+89.772,
+23.7514
+],
+[
+89.7816,
+23.7632
+]
+]
+],
+[
+"パチュリア〜ファリドプル〜バンガ線",
+[
+[
+89.7203,
+23.7448
+],
+[
+89.716,
+23.7431
+],
+[
+89.716,
+23.7401
+],
+[
+89.717,
+23.7331
+],
+[
+89.7211,
+23.7259
+],
+[
+89.7209,
+23.7188
+],
+[
+89.7198,
+23.7144
+],
+[
+89.7077,
+23.6891
+],
+[
+89.7069,
+23.683
+],
+[
+89.7087,
+23.6768
+],
+[
+89.7218,
+23.6576
+],
+[
+89.7675,
+23.6222
+],
+[
+89.7791,
+23.6187
+],
+[
+89.7918,
+23.6119
+],
+[
+89.7995,
+23.61
+],
+[
+89.8128,
+23.6095
+],
+[
+89.8253,
+23.6113
+],
+[
+89.8366,
+23.6087
+],
+[
+89.8474,
+23.6126
+],
+[
+89.8554,
+23.6064
+],
+[
+89.8578,
+23.6024
+],
+[
+89.8586,
+23.59
+],
+[
+89.8568,
+23.582
+],
+[
+89.8607,
+23.564
+],
+[
+89.8598,
+23.5309
+],
+[
+89.8692,
+23.4954
+],
+[
+89.8732,
+23.492
+],
+[
+89.8991,
+23.4796
+],
+[
+89.9198,
+23.4738
+],
+[
+89.9512,
+23.4522
+],
+[
+89.9841,
+23.4013
+]
+]
+],
+[
+"カルカリ〜バティアパラ・ゴパルガンジ線",
+[
+[
+89.4787,
+23.7686
+],
+[
+89.4955,
+23.7672
+],
+[
+89.501,
+23.7641
+],
+[
+89.5197,
+23.7299
+],
+[
+89.5216,
+23.7157
+],
+[
+89.526,
+23.7048
+],
+[
+89.5691,
+23.6824
+],
+[
+89.5724,
+23.6794
+],
+[
+89.5734,
+23.6763
+],
+[
+89.5741,
+23.65
+],
+[
+89.5758,
+23.6446
+],
+[
+89.6018,
+23.6114
+],
+[
+89.6118,
+23.5888
+],
+[
+89.6303,
+23.573
+],
+[
+89.6308,
+23.5262
+],
+[
+89.6289,
+23.516
+],
+[
+89.6319,
+23.5041
+],
+[
+89.6434,
+23.4727
+],
+[
+89.6586,
+23.4422
+],
+[
+89.676,
+23.4228
+],
+[
+89.6905,
+23.3823
+],
+[
+89.6955,
+23.3521
+],
+[
+89.7117,
+23.3304
+],
+[
+89.7558,
+23.2847
+],
+[
+89.7555,
+23.2779
+],
+[
+89.7515,
+23.2628
+],
+[
+89.7448,
+23.2537
+],
+[
+89.7152,
+23.2228
+],
+[
+89.714,
+23.2187
+],
+[
+89.7154,
+23.2159
+],
+[
+89.7375,
+23.1979
+],
+[
+89.7429,
+23.1971
+],
+[
+89.7587,
+23.1985
+],
+[
+89.7638,
+23.1973
+],
+[
+89.7827,
+23.18
+],
+[
+89.7846,
+23.1767
+],
+[
+89.7852,
+23.1722
+],
+[
+89.7789,
+23.116
+],
+[
+89.7792,
+23.0872
+],
+[
+89.7768,
+23.072
+],
+[
+89.7776,
+23.0661
+],
+[
+89.7819,
+23.0568
+],
+[
+89.7919,
+23.0457
+],
+[
+89.8114,
+23.0351
+],
+[
+89.8481,
+23.0334
+],
+[
+89.8522,
+23.0313
+],
+[
+89.8552,
+23.0266
+],
+[
+89.8552,
+23.0204
+],
+[
+89.8304,
+22.9719
+],
+[
+89.8257,
+22.9595
+],
+[
+89.8245,
+22.9532
+],
+[
+89.8277,
+22.9488
+]
+]
+],
+[
+"マドゥカリ〜マグラ線（建設中）",
+[
+[
+89.6309,
+23.5394
+],
+[
+89.6298,
+23.5358
+],
+[
+89.6254,
+23.5323
+],
+[
+89.616,
+23.5258
+],
+[
+89.6037,
+23.5204
+],
+[
+89.5524,
+23.526
+],
+[
+89.5455,
+23.5317
+],
+[
+89.5426,
+23.5327
+],
+[
+89.5131,
+23.5347
+],
+[
+89.4637,
+23.5106
+]
+]
+],
+[
+"パドマ橋線（ダッカ〜バンガ〜ジェショール）",
+[
+[
+90.4291,
+23.7014
+],
+[
+90.4333,
+23.6946
+],
+[
+90.4678,
+23.657
+],
+[
+90.468,
+23.6522
+],
+[
+90.451,
+23.6418
+],
+[
+90.4464,
+23.6406
+],
+[
+90.4414,
+23.6416
+],
+[
+90.4305,
+23.6486
+],
+[
+90.4259,
+23.6498
+],
+[
+90.3642,
+23.6432
+],
+[
+90.3595,
+23.6403
+],
+[
+90.3529,
+23.6317
+],
+[
+90.3399,
+23.6254
+],
+[
+90.3234,
+23.6068
+],
+[
+90.3126,
+23.594
+],
+[
+90.3052,
+23.5805
+],
+[
+90.3036,
+23.5744
+],
+[
+90.2981,
+23.5636
+],
+[
+90.2986,
+23.5489
+],
+[
+90.2911,
+23.5372
+],
+[
+90.2888,
+23.5299
+],
+[
+90.2789,
+23.5173
+],
+[
+90.2704,
+23.494
+],
+[
+90.2703,
+23.4831
+],
+[
+90.2655,
+23.474
+],
+[
+90.2632,
+23.4644
+],
+[
+90.2595,
+23.4167
+],
+[
+90.2551,
+23.4079
+],
+[
+90.2457,
+23.3999
+],
+[
+90.2388,
+23.3975
+],
+[
+90.2304,
+23.3966
+],
+[
+90.2066,
+23.3994
+],
+[
+90.1841,
+23.3987
+],
+[
+90.1465,
+23.4024
+],
+[
+90.1414,
+23.4006
+],
+[
+90.1373,
+23.3976
+],
+[
+90.1282,
+23.3826
+],
+[
+90.1246,
+23.3793
+],
+[
+90.1072,
+23.3772
+],
+[
+90.0942,
+23.37
+],
+[
+90.0855,
+23.3685
+],
+[
+90.0351,
+23.3703
+],
+[
+90.0027,
+23.3808
+],
+[
+89.9923,
+23.3889
+],
+[
+89.9998,
+23.3823
+],
+[
+90.0027,
+23.3808
+],
+[
+90.0086,
+23.3789
+],
+[
+90.0029,
+23.3788
+],
+[
+89.9841,
+23.3727
+],
+[
+89.8968,
+23.3594
+],
+[
+89.8896,
+23.357
+],
+[
+89.8607,
+23.3353
+],
+[
+89.7616,
+23.2707
+],
+[
+89.7051,
+23.2125
+],
+[
+89.6849,
+23.2008
+],
+[
+89.6806,
+23.2
+],
+[
+89.6608,
+23.2007
+],
+[
+89.6179,
+23.2035
+],
+[
+89.5945,
+23.1952
+],
+[
+89.5136,
+23.1878
+],
+[
+89.5065,
+23.1846
+],
+[
+89.4878,
+23.1707
+],
+[
+89.4807,
+23.168
+],
+[
+89.3676,
+23.1597
+],
+[
+89.3622,
+23.158
+],
+[
+89.3572,
+23.1545
+],
+[
+89.337,
+23.1341
+],
+[
+89.3361,
+23.1306
+],
+[
+89.337,
+23.1282
+],
+[
+89.3431,
+23.1236
+],
+[
+89.3387,
+23.1249
+],
+[
+89.2996,
+23.1252
+]
+]
+],
+[
+"ラクサム〜チャンドプル線",
+[
+[
+91.1233,
+23.2503
+],
+[
+91.1221,
+23.246
+],
+[
+91.119,
+23.2436
+],
+[
+91.0966,
+23.2387
+],
+[
+91.0908,
+23.2355
+],
+[
+91.0707,
+23.231
+],
+[
+90.8938,
+23.2506
+],
+[
+90.8814,
+23.2572
+],
+[
+90.8774,
+23.2578
+],
+[
+90.8322,
+23.2585
+],
+[
+90.813,
+23.2559
+],
+[
+90.7845,
+23.2466
+],
+[
+90.7334,
+23.2426
+],
+[
+90.656,
+23.2256
+],
+[
+90.6489,
+23.2278
+]
+]
+],
+[
+"ラクサム〜ノアカリ線",
+[
+[
+91.1233,
+23.2503
+],
+[
+91.1197,
+23.2328
+],
+[
+91.1269,
+23.2185
+],
+[
+91.1331,
+23.1971
+],
+[
+91.1285,
+23.1703
+],
+[
+91.1259,
+23.1621
+],
+[
+91.1208,
+23.1264
+],
+[
+91.1084,
+23.0916
+],
+[
+91.1063,
+23.0616
+],
+[
+91.0991,
+23.0479
+],
+[
+91.0966,
+23.0303
+],
+[
+91.0982,
+22.9981
+],
+[
+91.1212,
+22.9467
+],
+[
+91.1171,
+22.9231
+],
+[
+91.1143,
+22.9145
+],
+[
+91.1036,
+22.8525
+],
+[
+91.1009,
+22.8484
+],
+[
+91.1018,
+22.8436
+],
+[
+91.101,
+22.8316
+]
+]
+],
+[
+"チッタゴン〜ドハザリ〜コックスバザール線",
+[
+[
+91.8144,
+22.3414
+],
+[
+91.8101,
+22.3439
+],
+[
+91.8078,
+22.3485
+],
+[
+91.807,
+22.3608
+],
+[
+91.8095,
+22.3655
+],
+[
+91.8222,
+22.3671
+],
+[
+91.8321,
+22.3703
+],
+[
+91.834,
+22.3719
+],
+[
+91.8355,
+22.3771
+],
+[
+91.842,
+22.3817
+],
+[
+91.8701,
+22.3954
+],
+[
+91.8833,
+22.3987
+],
+[
+91.894,
+22.3934
+],
+[
+91.9024,
+22.3913
+],
+[
+91.936,
+22.361
+],
+[
+91.9545,
+22.3407
+],
+[
+91.9739,
+22.3147
+],
+[
+91.9808,
+22.3027
+],
+[
+91.9838,
+22.2931
+],
+[
+91.989,
+22.288
+],
+[
+92.0087,
+22.2755
+],
+[
+92.0218,
+22.2454
+],
+[
+92.0355,
+22.2252
+],
+[
+92.0392,
+22.2171
+],
+[
+92.063,
+22.178
+],
+[
+92.0751,
+22.151
+],
+[
+92.0753,
+22.1375
+],
+[
+92.0783,
+22.1225
+],
+[
+92.0759,
+22.1172
+],
+[
+92.0616,
+22.1024
+],
+[
+92.0623,
+22.0867
+],
+[
+92.061,
+22.0748
+],
+[
+92.0728,
+22.0499
+],
+[
+92.0736,
+22.0365
+],
+[
+92.0848,
+22.0194
+],
+[
+92.0857,
+22.0088
+],
+[
+92.0842,
+22.0042
+],
+[
+92.0613,
+21.9738
+],
+[
+92.0597,
+21.9699
+],
+[
+92.063,
+21.9437
+],
+[
+92.0576,
+21.9264
+],
+[
+92.0543,
+21.9021
+],
+[
+92.0583,
+21.875
+],
+[
+92.0575,
+21.8656
+],
+[
+92.0558,
+21.861
+],
+[
+92.0411,
+21.8406
+],
+[
+92.0383,
+21.8227
+],
+[
+92.0291,
+21.809
+],
+[
+92.0282,
+21.774
+],
+[
+92.0292,
+21.7705
+],
+[
+92.035,
+21.7614
+],
+[
+92.0622,
+21.7419
+],
+[
+92.0658,
+21.7297
+],
+[
+92.0777,
+21.7165
+],
+[
+92.0793,
+21.7125
+],
+[
+92.0778,
+21.6972
+],
+[
+92.0792,
+21.6855
+],
+[
+92.0674,
+21.6628
+],
+[
+92.0665,
+21.655
+],
+[
+92.0676,
+21.6309
+],
+[
+92.0634,
+21.6224
+],
+[
+92.0593,
+21.6057
+],
+[
+92.0548,
+21.5942
+],
+[
+92.0569,
+21.5808
+],
+[
+92.0538,
+21.5705
+],
+[
+92.053,
+21.5424
+],
+[
+92.061,
+21.5213
+],
+[
+92.0669,
+21.4987
+],
+[
+92.0872,
+21.4736
+],
+[
+92.0886,
+21.4495
+],
+[
+92.0979,
+21.4096
+],
+[
+92.096,
+21.4065
+],
+[
+92.0925,
+21.4052
+],
+[
+92.0738,
+21.4055
+],
+[
+92.0634,
+21.4072
+],
+[
+92.0311,
+21.4213
+],
+[
+92.0246,
+21.4281
+],
+[
+92.0021,
+21.4314
+]
+]
+],
+[
+"チッタゴン〜ナジルハット線",
+[
+[
+91.8215,
+22.3669
+],
+[
+91.8314,
+22.3702
+],
+[
+91.8324,
+22.3719
+],
+[
+91.8291,
+22.3764
+],
+[
+91.8277,
+22.3818
+],
+[
+91.8227,
+22.3906
+],
+[
+91.8183,
+22.3953
+],
+[
+91.8185,
+22.4001
+],
+[
+91.813,
+22.42
+],
+[
+91.819,
+22.4431
+],
+[
+91.816,
+22.4514
+],
+[
+91.8093,
+22.4625
+],
+[
+91.8014,
+22.4706
+],
+[
+91.7968,
+22.4712
+],
+[
+91.8064,
+22.4758
+],
+[
+91.8033,
+22.5129
+],
+[
+91.7949,
+22.5325
+],
+[
+91.7917,
+22.5369
+],
+[
+91.7902,
+22.5602
+],
+[
+91.7881,
+22.5692
+],
+[
+91.7925,
+22.6005
+],
+[
+91.7907,
+22.6123
+],
+[
+91.7874,
+22.6219
+],
+[
+91.7879,
+22.6315
+],
+[
+91.79,
+22.6334
+]
+]
+],
+[
+"フェニ〜ベロニア線（休止中）",
+[
+[
+91.4011,
+23.021
+],
+[
+91.4072,
+23.0343
+],
+[
+91.4291,
+23.0574
+],
+[
+91.4313,
+23.0855
+],
+[
+91.4303,
+23.1014
+],
+[
+91.432,
+23.1125
+],
+[
+91.4312,
+23.1578
+],
+[
+91.4328,
+23.1644
+],
+[
+91.4326,
+23.1928
+],
+[
+91.4396,
+23.2092
+],
+[
+91.4501,
+23.2224
+],
+[
+91.4502,
+23.2407
+]
+]
+],
+[
+"ハビガンジ〜シャエスタガンジ〜バッラ線（廃線）",
+[
+[
+91.4111,
+24.3701
+],
+[
+91.4203,
+24.3617
+],
+[
+91.438,
+24.3114
+],
+[
+91.44,
+24.2889
+],
+[
+91.4429,
+24.2803
+],
+[
+91.4428,
+24.2795
+],
+[
+91.4429,
+24.2791
+],
+[
+91.443,
+24.2788
+],
+[
+91.4401,
+24.2797
+],
+[
+91.4457,
+24.2789
+],
+[
+91.4527,
+24.2779
+],
+[
+91.4546,
+24.2774
+],
+[
+91.4622,
+24.2689
+],
+[
+91.4677,
+24.2529
+],
+[
+91.4684,
+24.2285
+],
+[
+91.4735,
+24.212
+],
+[
+91.4809,
+24.2004
+],
+[
+91.4996,
+24.1869
+],
+[
+91.5096,
+24.1734
+],
+[
+91.5173,
+24.1661
+],
+[
+91.5504,
+24.1282
+],
+[
+91.5677,
+24.0979
+],
+[
+91.5952,
+24.0838
+]
+]
+],
+[
+"ナルシンディ〜マダンガンジ線（廃線）",
+[
+[
+90.7067,
+23.9226
+],
+[
+90.6943,
+23.9039
+],
+[
+90.6802,
+23.8627
+],
+[
+90.684,
+23.8459
+],
+[
+90.6942,
+23.8262
+],
+[
+90.6887,
+23.8129
+],
+[
+90.6865,
+23.8107
+],
+[
+90.6727,
+23.8057
+],
+[
+90.5878,
+23.7314
+]
+]
+],
+[
+"ルプシャ〜バゲルハット線（廃線）",
+[
+[
+89.5903,
+22.8038
+],
+[
+89.5968,
+22.8033
+],
+[
+89.6288,
+22.794
+],
+[
+89.6366,
+22.7944
+],
+[
+89.6416,
+22.7988
+],
+[
+89.6505,
+22.7961
+],
+[
+89.6555,
+22.7927
+],
+[
+89.6613,
+22.7926
+],
+[
+89.6674,
+22.7899
+],
+[
+89.6834,
+22.7861
+],
+[
+89.7109,
+22.7745
+],
+[
+89.7139,
+22.7686
+],
+[
+89.7172,
+22.7562
+],
+[
+89.7173,
+22.7459
+],
+[
+89.7193,
+22.7368
+],
+[
+89.7339,
+22.7247
+],
+[
+89.749,
+22.7222
+],
+[
+89.7536,
+22.7194
+],
+[
+89.7583,
+22.7187
+],
+[
+89.7606,
+22.7122
+],
+[
+89.7631,
+22.7098
+],
+[
+89.7645,
+22.7035
+],
+[
+89.7619,
+22.7044
+],
+[
+89.7591,
+22.6951
+],
+[
+89.7594,
+22.6922
+],
+[
+89.7769,
+22.672
+],
+[
+89.7836,
+22.6613
+],
+[
+89.7934,
+22.6569
+]
+]
+],
+[
+"シラジガンジ線",
+[
+[
+89.6718,
+24.3968
+],
+[
+89.6741,
+24.4026
+],
+[
+89.6947,
+24.4312
+],
+[
+89.7037,
+24.4414
+],
+[
+89.7045,
+24.4449
+],
+[
+89.7018,
+24.4486
+],
+[
+89.7032,
+24.4519
+]
+]
+]
+]
+}
+]
+}

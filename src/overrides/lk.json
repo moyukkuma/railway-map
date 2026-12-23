@@ -1,0 +1,6381 @@
+{
+"script": "en",
+"native": "英語の表記",
+"clipShrink": 0,
+"lines": {
+"石灰岩の採石場への線（アルワカル・イルワンクラマ）": {
+"name": "石灰岩の採石場への線（アルワカル・イルワンクラマ）",
+"color": "#8a7a6a",
+"text": "プッタラムのセメント工場へ石灰岩を運ぶ線の、先の方の使われなくなった区間です。"
+},
+"コロンボ港・石油基地などへの短い線（スリランカ）": {
+"name": "コロンボ港・石油基地などへの短い線（スリランカ）",
+"color": "#8a96a0",
+"text": "コロンボの港や石油の基地、工場などへの短い線をまとめたものです。"
+},
+"本線（コロンボ〜キャンディ〜バドゥッラ）": {
+"name": "本線（コロンボ〜キャンディ〜バドゥッラ）",
+"color": "#1f4e9a",
+"text": "コロンボから、古い都キャンディの近くを通って高い山へ登り、茶畑の中をナーヌオヤ、エッラ、バドゥッラへ向かう、長さ約290kmの線です。1865年10月2日にコロンボ〜アンベプッサが開業した、スリランカで最初の鉄道です。1867年にキャンディ、1924年にバドゥッラまで通じました。いちばん高いパッティポラ駅は標高約1,890mです。「世界でいちばん美しい列車の旅」の1つといわれ、デモダラには線路が輪を描いて自分の下をくぐるループがあります。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Sri Lanka Railway Forum（いまの運行・2026年12月）",
+"https://www.slrailwayforum.com/guides/train-status"
+]
+],
+"future": "2025年11月の終わりのサイクロン「ディトワ」で大きく壊れました。ナーヌオヤ〜バドゥッラは2026年6月に再開しましたが、ランブッカナ〜キャンディ〜ナーヌオヤは、2026年12月の初めの時点でも止まっています。"
+},
+"マータレー線（ペーラデニヤ〜キャンディ〜マータレー）": {
+"name": "マータレー線（ペーラデニヤ〜キャンディ〜マータレー）",
+"color": "#2a7a4a",
+"text": "ペーラデニヤから、仏歯寺のあるキャンディを通って、香辛料の産地マータレーへ向かう線です。1880年に開業しました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Sri Lanka Railway Forum（いまの運行・2026年12月）",
+"https://www.slrailwayforum.com/guides/train-status"
+]
+],
+"future": "2025年11月の終わりのサイクロン「ディトワ」で大きく壊れました。2026年12月の初めの時点で、列車は止まっています。"
+},
+"海岸線（コロンボ〜ゴール〜ベリアッタ）": {
+"name": "海岸線（コロンボ〜ゴール〜ベリアッタ）",
+"color": "#1a8a9a",
+"text": "コロンボから、海のすぐそばを走って、世界遺産の古い港町ゴール、マータラを通り、ベリアッタへ向かう線です。1895年にマータラまで開業し、2019年に中国の会社が造ったベリアッタまで延びました。2004年12月26日のインド洋の大津波では、ペラリヤで満員の列車が波にのまれ、1,700人以上が亡くなりました。鉄道の事故・災害で世界最悪とされます。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"2004 Sri Lanka tsunami train wreck - Wikipedia",
+"https://en.wikipedia.org/wiki/2004_Sri_Lanka_tsunami_train_wreck"
+]
+],
+"future": "ハンバントタを通ってカタラガマまで延ばす計画があります。"
+},
+"北線（ポルガハウェラ〜アヌラーダプラ〜ジャフナ〜カンケーサントゥライ）": {
+"name": "北線（ポルガハウェラ〜アヌラーダプラ〜ジャフナ〜カンケーサントゥライ）",
+"color": "#8a3a2a",
+"text": "ポルガハウェラから、クルネーガラ、世界遺産の古い都アヌラーダプラを通って、北の端のジャフナ、カンケーサントゥライへ向かう線です。1905年に開業しました。1990年からの内戦で北の区間の線路がなくなり、終戦のあとインドの協力で造り直して、2014年にジャフナ、2015年に終点まで復活しました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Webindia123（北線の再開・2026年4月）",
+"https://news.webindia123.com/news/Articles/World/20260410/4437643.html"
+]
+],
+"future": "2025年11月の終わりのサイクロン「ディトワ」で大きく壊れました。インドの援助で直され、2026年4月に全線で再開しました。"
+},
+"マンナール線（メダワッチヤ〜タライマンナール）": {
+"name": "マンナール線（メダワッチヤ〜タライマンナール）",
+"color": "#7a5a2a",
+"text": "メダワッチヤから、マンナール島の先のタライマンナールへ向かう線です。1914年に開業しました。ここから船で海を渡り、インドの列車に乗りつぐ「ボート・メール」が、コロンボとマドラス（チェンナイ）を結びました。1964年のサイクロンでインド側の桟橋と線路がこわれ、のちに内戦でこの線も止まりましたが、2015年に復活しました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Mannar line - Wikipedia",
+"https://en.wikipedia.org/wiki/Mannar_line"
+]
+],
+"future": "海をこえてインドとつなぐ、約23kmの橋の構想があります。"
+},
+"プッタラム線（ラーガマ〜ネゴンボ〜プッタラム）": {
+"name": "プッタラム線（ラーガマ〜ネゴンボ〜プッタラム）",
+"color": "#6a4a8a",
+"text": "ラーガマから北へ、国際空港の近くや漁港の町ネゴンボを通って、プッタラムへ向かう線です。1926年に開業しました。その先は、セメント工場への貨物線です。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"バッティカロア線（マホ〜ガルオヤ〜バッティカロア）": {
+"name": "バッティカロア線（マホ〜ガルオヤ〜バッティカロア）",
+"color": "#a0602a",
+"text": "マホから東へ、世界遺産の古い都ポロンナルワを通って、東の海のバッティカロアへ向かう線です。1928年に開業しました。野生の象とぶつかる事故が多く、2025年2月には一度に6頭が亡くなりました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Sri Lanka Railway Forum（いまの運行・2026年12月）",
+"https://www.slrailwayforum.com/guides/train-status"
+]
+]
+},
+"トリンコマリー線（ガルオヤ〜トリンコマリー）": {
+"name": "トリンコマリー線（ガルオヤ〜トリンコマリー）",
+"color": "#3a7a7a",
+"text": "ガルオヤから、天然の良い港のあるトリンコマリーへ向かう線です。1928年ごろに開業しました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"ケラニ谷線（マラダーナ〜アヴィッサーウェッラ）": {
+"name": "ケラニ谷線（マラダーナ〜アヴィッサーウェッラ）",
+"color": "#8a7a2a",
+"text": "コロンボから南東の町を通ってアヴィッサーウェッラへ向かう通勤の線です。もとはゴムや茶を運ぶ、線路の幅76cmの線で、1991〜97年に広い幅に直されました。昔はさらに東のラトナプラやオパナーヤカまで続いていました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"ミヒンタレー支線": {
+"name": "ミヒンタレー支線",
+"color": "#9a5a8a",
+"text": "アヌラーダプラの近くから、スリランカに仏教が伝わった聖地ミヒンタレーへ向かう短い支線です。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Batticaloa Line": {
+"name": "バッティカロア線（マホ〜ガルオヤ〜バッティカロア）",
+"color": "#a0602a",
+"text": "マホから東へ、世界遺産の古い都ポロンナルワを通って、東の海のバッティカロアへ向かう線です。1928年に開業しました。野生の象とぶつかる事故が多く、2025年2月には一度に6頭が亡くなりました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Sri Lanka Railway Forum（いまの運行・2026年12月）",
+"https://www.slrailwayforum.com/guides/train-status"
+]
+]
+},
+"Coast Line": {
+"name": "海岸線（コロンボ〜ゴール〜ベリアッタ）",
+"color": "#1a8a9a",
+"text": "コロンボから、海のすぐそばを走って、世界遺産の古い港町ゴール、マータラを通り、ベリアッタへ向かう線です。1895年にマータラまで開業し、2019年に中国の会社が造ったベリアッタまで延びました。2004年12月26日のインド洋の大津波では、ペラリヤで満員の列車が波にのまれ、1,700人以上が亡くなりました。鉄道の事故・災害で世界最悪とされます。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"2004 Sri Lanka tsunami train wreck - Wikipedia",
+"https://en.wikipedia.org/wiki/2004_Sri_Lanka_tsunami_train_wreck"
+]
+],
+"future": "ハンバントタを通ってカタラガマまで延ばす計画があります。"
+},
+"Coastal Line": {
+"name": "海岸線（コロンボ〜ゴール〜ベリアッタ）",
+"color": "#1a8a9a",
+"text": "コロンボから、海のすぐそばを走って、世界遺産の古い港町ゴール、マータラを通り、ベリアッタへ向かう線です。1895年にマータラまで開業し、2019年に中国の会社が造ったベリアッタまで延びました。2004年12月26日のインド洋の大津波では、ペラリヤで満員の列車が波にのまれ、1,700人以上が亡くなりました。鉄道の事故・災害で世界最悪とされます。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"2004 Sri Lanka tsunami train wreck - Wikipedia",
+"https://en.wikipedia.org/wiki/2004_Sri_Lanka_tsunami_train_wreck"
+]
+],
+"future": "ハンバントタを通ってカタラガマまで延ばす計画があります。"
+},
+"Galle-Colombo Railroad": {
+"name": "海岸線（コロンボ〜ゴール〜ベリアッタ）",
+"color": "#1a8a9a",
+"text": "コロンボから、海のすぐそばを走って、世界遺産の古い港町ゴール、マータラを通り、ベリアッタへ向かう線です。1895年にマータラまで開業し、2019年に中国の会社が造ったベリアッタまで延びました。2004年12月26日のインド洋の大津波では、ペラリヤで満員の列車が波にのまれ、1,700人以上が亡くなりました。鉄道の事故・災害で世界最悪とされます。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"2004 Sri Lanka tsunami train wreck - Wikipedia",
+"https://en.wikipedia.org/wiki/2004_Sri_Lanka_tsunami_train_wreck"
+]
+],
+"future": "ハンバントタを通ってカタラガマまで延ばす計画があります。"
+},
+"Kelani Railway Bridge": {
+"name": "本線（コロンボ〜キャンディ〜バドゥッラ）",
+"color": "#1f4e9a",
+"text": "コロンボから、古い都キャンディの近くを通って高い山へ登り、茶畑の中をナーヌオヤ、エッラ、バドゥッラへ向かう、長さ約290kmの線です。1865年10月2日にコロンボ〜アンベプッサが開業した、スリランカで最初の鉄道です。1867年にキャンディ、1924年にバドゥッラまで通じました。いちばん高いパッティポラ駅は標高約1,890mです。「世界でいちばん美しい列車の旅」の1つといわれ、デモダラには線路が輪を描いて自分の下をくぐるループがあります。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Sri Lanka Railway Forum（いまの運行・2026年12月）",
+"https://www.slrailwayforum.com/guides/train-status"
+]
+],
+"future": "2025年11月の終わりのサイクロン「ディトワ」で大きく壊れました。ナーヌオヤ〜バドゥッラは2026年6月に再開しましたが、ランブッカナ〜キャンディ〜ナーヌオヤは、2026年12月の初めの時点でも止まっています。"
+},
+"Kelani Valley Railway": {
+"name": "ケラニ谷線（マラダーナ〜アヴィッサーウェッラ）",
+"color": "#8a7a2a",
+"text": "コロンボから南東の町を通ってアヴィッサーウェッラへ向かう通勤の線です。もとはゴムや茶を運ぶ、線路の幅76cmの線で、1991〜97年に広い幅に直されました。昔はさらに東のラトナプラやオパナーヤカまで続いていました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Longest Tunnel in Sri Lanka": {
+"name": "本線（コロンボ〜キャンディ〜バドゥッラ）",
+"color": "#1f4e9a",
+"text": "コロンボから、古い都キャンディの近くを通って高い山へ登り、茶畑の中をナーヌオヤ、エッラ、バドゥッラへ向かう、長さ約290kmの線です。1865年10月2日にコロンボ〜アンベプッサが開業した、スリランカで最初の鉄道です。1867年にキャンディ、1924年にバドゥッラまで通じました。いちばん高いパッティポラ駅は標高約1,890mです。「世界でいちばん美しい列車の旅」の1つといわれ、デモダラには線路が輪を描いて自分の下をくぐるループがあります。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Sri Lanka Railway Forum（いまの運行・2026年12月）",
+"https://www.slrailwayforum.com/guides/train-status"
+]
+],
+"future": "2025年11月の終わりのサイクロン「ディトワ」で大きく壊れました。ナーヌオヤ〜バドゥッラは2026年6月に再開しましたが、ランブッカナ〜キャンディ〜ナーヌオヤは、2026年12月の初めの時点でも止まっています。"
+},
+"Maho - Galoya": {
+"name": "バッティカロア線（マホ〜ガルオヤ〜バッティカロア）",
+"color": "#a0602a",
+"text": "マホから東へ、世界遺産の古い都ポロンナルワを通って、東の海のバッティカロアへ向かう線です。1928年に開業しました。野生の象とぶつかる事故が多く、2025年2月には一度に6頭が亡くなりました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Sri Lanka Railway Forum（いまの運行・2026年12月）",
+"https://www.slrailwayforum.com/guides/train-status"
+]
+]
+},
+"Main Line": {
+"name": "本線（コロンボ〜キャンディ〜バドゥッラ）",
+"color": "#1f4e9a",
+"text": "コロンボから、古い都キャンディの近くを通って高い山へ登り、茶畑の中をナーヌオヤ、エッラ、バドゥッラへ向かう、長さ約290kmの線です。1865年10月2日にコロンボ〜アンベプッサが開業した、スリランカで最初の鉄道です。1867年にキャンディ、1924年にバドゥッラまで通じました。いちばん高いパッティポラ駅は標高約1,890mです。「世界でいちばん美しい列車の旅」の1つといわれ、デモダラには線路が輪を描いて自分の下をくぐるループがあります。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Sri Lanka Railway Forum（いまの運行・2026年12月）",
+"https://www.slrailwayforum.com/guides/train-status"
+]
+],
+"future": "2025年11月の終わりのサイクロン「ディトワ」で大きく壊れました。ナーヌオヤ〜バドゥッラは2026年6月に再開しましたが、ランブッカナ〜キャンディ〜ナーヌオヤは、2026年12月の初めの時点でも止まっています。"
+},
+"Manampitiya Railway Bridge": {
+"name": "バッティカロア線（マホ〜ガルオヤ〜バッティカロア）",
+"color": "#a0602a",
+"text": "マホから東へ、世界遺産の古い都ポロンナルワを通って、東の海のバッティカロアへ向かう線です。1928年に開業しました。野生の象とぶつかる事故が多く、2025年2月には一度に6頭が亡くなりました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Sri Lanka Railway Forum（いまの運行・2026年12月）",
+"https://www.slrailwayforum.com/guides/train-status"
+]
+]
+},
+"Mannar Line": {
+"name": "マンナール線（メダワッチヤ〜タライマンナール）",
+"color": "#7a5a2a",
+"text": "メダワッチヤから、マンナール島の先のタライマンナールへ向かう線です。1914年に開業しました。ここから船で海を渡り、インドの列車に乗りつぐ「ボート・メール」が、コロンボとマドラス（チェンナイ）を結びました。1964年のサイクロンでインド側の桟橋と線路がこわれ、のちに内戦でこの線も止まりましたが、2015年に復活しました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Mannar line - Wikipedia",
+"https://en.wikipedia.org/wiki/Mannar_line"
+]
+],
+"future": "海をこえてインドとつなぐ、約23kmの橋の構想があります。"
+},
+"Matale Line": {
+"name": "マータレー線（ペーラデニヤ〜キャンディ〜マータレー）",
+"color": "#2a7a4a",
+"text": "ペーラデニヤから、仏歯寺のあるキャンディを通って、香辛料の産地マータレーへ向かう線です。1880年に開業しました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Sri Lanka Railway Forum（いまの運行・2026年12月）",
+"https://www.slrailwayforum.com/guides/train-status"
+]
+],
+"future": "2025年11月の終わりのサイクロン「ディトワ」で大きく壊れました。2026年12月の初めの時点で、列車は止まっています。"
+},
+"Nakuttiyagama Tunnel": {
+"name": "海岸線（コロンボ〜ゴール〜ベリアッタ）",
+"color": "#1a8a9a",
+"text": "コロンボから、海のすぐそばを走って、世界遺産の古い港町ゴール、マータラを通り、ベリアッタへ向かう線です。1895年にマータラまで開業し、2019年に中国の会社が造ったベリアッタまで延びました。2004年12月26日のインド洋の大津波では、ペラリヤで満員の列車が波にのまれ、1,700人以上が亡くなりました。鉄道の事故・災害で世界最悪とされます。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"2004 Sri Lanka tsunami train wreck - Wikipedia",
+"https://en.wikipedia.org/wiki/2004_Sri_Lanka_tsunami_train_wreck"
+]
+],
+"future": "ハンバントタを通ってカタラガマまで延ばす計画があります。"
+},
+"Northern Line": {
+"name": "北線（ポルガハウェラ〜アヌラーダプラ〜ジャフナ〜カンケーサントゥライ）",
+"color": "#8a3a2a",
+"text": "ポルガハウェラから、クルネーガラ、世界遺産の古い都アヌラーダプラを通って、北の端のジャフナ、カンケーサントゥライへ向かう線です。1905年に開業しました。1990年からの内戦で北の区間の線路がなくなり、終戦のあとインドの協力で造り直して、2014年にジャフナ、2015年に終点まで復活しました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+],
+[
+"Webindia123（北線の再開・2026年4月）",
+"https://news.webindia123.com/news/Articles/World/20260410/4437643.html"
+]
+],
+"future": "2025年11月の終わりのサイクロン「ディトワ」で大きく壊れました。インドの援助で直され、2026年4月に全線で再開しました。"
+},
+"Railway to P2 & P3": {
+"name": "コロンボ港・石油基地などへの短い線（スリランカ）",
+"color": "#8a96a0",
+"text": "コロンボの港や石油の基地、工場などへの短い線をまとめたものです。"
+},
+"Trincomalee Line": {
+"name": "トリンコマリー線（ガルオヤ〜トリンコマリー）",
+"color": "#3a7a7a",
+"text": "ガルオヤから、天然の良い港のあるトリンコマリーへ向かう線です。1928年ごろに開業しました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Airport Branch": {
+"name": "プッタラム線（ラーガマ〜ネゴンボ〜プッタラム）",
+"color": "#6a4a8a",
+"text": "ラーガマから北へ、国際空港の近くや漁港の町ネゴンボを通って、プッタラムへ向かう線です。1926年に開業しました。その先は、セメント工場への貨物線です。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Aruvakkalu branch": {
+"name": "石灰岩の採石場への線（アルワカル・イルワンクラマ）",
+"color": "#8a7a6a",
+"text": "プッタラムのセメント工場へ石灰岩を運ぶ線の、先の方の使われなくなった区間です。"
+},
+"Chinabay Spur": {
+"name": "トリンコマリー線（ガルオヤ〜トリンコマリー）",
+"color": "#3a7a7a",
+"text": "ガルオヤから、天然の良い港のあるトリンコマリーへ向かう線です。1928年ごろに開業しました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Holcim Freight Line": {
+"name": "プッタラム線（ラーガマ〜ネゴンボ〜プッタラム）",
+"color": "#6a4a8a",
+"text": "ラーガマから北へ、国際空港の近くや漁港の町ネゴンボを通って、プッタラムへ向かう線です。1926年に開業しました。その先は、セメント工場への貨物線です。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Illuwankulam branch": {
+"name": "石灰岩の採石場への線（アルワカル・イルワンクラマ）",
+"color": "#8a7a6a",
+"text": "プッタラムのセメント工場へ石灰岩を運ぶ線の、先の方の使われなくなった区間です。"
+},
+"Kelani Valley Line": {
+"name": "ケラニ谷線（マラダーナ〜アヴィッサーウェッラ）",
+"color": "#8a7a2a",
+"text": "コロンボから南東の町を通ってアヴィッサーウェッラへ向かう通勤の線です。もとはゴムや茶を運ぶ、線路の幅76cmの線で、1991〜97年に広い幅に直されました。昔はさらに東のラトナプラやオパナーヤカまで続いていました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Kochchikade Railway Bridge": {
+"name": "プッタラム線（ラーガマ〜ネゴンボ〜プッタラム）",
+"color": "#6a4a8a",
+"text": "ラーガマから北へ、国際空港の近くや漁港の町ネゴンボを通って、プッタラムへ向かう線です。1926年に開業しました。その先は、セメント工場への貨物線です。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Kolonnawa Oil Storage Line": {
+"name": "コロンボ港・石油基地などへの短い線（スリランカ）",
+"color": "#8a96a0",
+"text": "コロンボの港や石油の基地、工場などへの短い線をまとめたものです。"
+},
+"Mihintale Branch": {
+"name": "ミヒンタレー支線",
+"color": "#9a5a8a",
+"text": "アヌラーダプラの近くから、スリランカに仏教が伝わった聖地ミヒンタレーへ向かう短い支線です。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Mitsui Cement Spur": {
+"name": "トリンコマリー線（ガルオヤ〜トリンコマリー）",
+"color": "#3a7a7a",
+"text": "ガルオヤから、天然の良い港のあるトリンコマリーへ向かう線です。1928年ごろに開業しました。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Port LIne": {
+"name": "コロンボ港・石油基地などへの短い線（スリランカ）",
+"color": "#8a96a0",
+"text": "コロンボの港や石油の基地、工場などへの短い線をまとめたものです。"
+},
+"Port Line": {
+"name": "コロンボ港・石油基地などへの短い線（スリランカ）",
+"color": "#8a96a0",
+"text": "コロンボの港や石油の基地、工場などへの短い線をまとめたものです。"
+},
+"Puttalam Line": {
+"name": "プッタラム線（ラーガマ〜ネゴンボ〜プッタラム）",
+"color": "#6a4a8a",
+"text": "ラーガマから北へ、国際空港の近くや漁港の町ネゴンボを通って、プッタラムへ向かう線です。1926年に開業しました。その先は、セメント工場への貨物線です。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+},
+"Railway Bridge(Abandoned)": {
+"name": "コロンボ港・石油基地などへの短い線（スリランカ）",
+"color": "#8a96a0",
+"text": "コロンボの港や石油の基地、工場などへの短い線をまとめたものです。"
+},
+"Seeduwa Railway Bridge": {
+"name": "プッタラム線（ラーガマ〜ネゴンボ〜プッタラム）",
+"color": "#6a4a8a",
+"text": "ラーガマから北へ、国際空港の近くや漁港の町ネゴンボを通って、プッタラムへ向かう線です。1926年に開業しました。その先は、セメント工場への貨物線です。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+]
+}
+},
+"stations": {
+"Minneriya": {
+"name": "ミンネリヤ"
+},
+"Hingurakgoda": {
+"name": "ヒングラクゴダ"
+},
+"Hathamuna": {
+"name": "ハタムナ"
+},
+"Jayanthipura": {
+"name": "ジャヤンティプラ"
+},
+"Laksha Uyana": {
+"name": "ラクシャウヤナ"
+},
+"Parakum Uyana": {
+"name": "パラクムウヤナ"
+},
+"Polonnaruwa": {
+"name": "ポロンナルワ"
+},
+"Gallella": {
+"name": "ガレラ"
+},
+"Aselapura": {
+"name": "アセラプラ"
+},
+"Manampitiya": {
+"name": "マナンピティヤ"
+},
+"Punani": {
+"name": "プナニ"
+},
+"Rideethenna": {
+"name": "リディーテンナ"
+},
+"Sevanapitiya": {
+"name": "セワナピティヤ"
+},
+"Welikanda": {
+"name": "ウェリカンダ"
+},
+"Kompannavidiya": {
+"name": "スレーブ・アイランド（コンパンナヴィーディヤ）"
+},
+"Talpe": {
+"name": "タルペ"
+},
+"Habaraduwa": {
+"name": "ハバラドゥワ"
+},
+"Railway Station Habaraduwa": {
+"name": "ハバラドゥワ"
+},
+"Ahangama": {
+"name": "アハンガマ"
+},
+"Bambaranda": {
+"name": "バンバランダ"
+},
+"Beliatte": {
+"name": "ベリアッタ"
+},
+"Galle": {
+"name": "ゴール"
+},
+"Kamburugamuwa": {
+"name": "カンブルガムワ"
+},
+"Kathaluwa": {
+"name": "カタルワ"
+},
+"Katugoda": {
+"name": "カトゥゴダ"
+},
+"Kekanadura": {
+"name": "ケカナドゥラ"
+},
+"Koggala": {
+"name": "コッガラ"
+},
+"Kumbalgama": {
+"name": "クンバルガマ"
+},
+"Matara": {
+"name": "マータラ"
+},
+"Midigama": {
+"name": "ミディガマ"
+},
+"Mirissa": {
+"name": "ミリッサ"
+},
+"Polwathumodara": {
+"name": "ポルワトゥモダラ"
+},
+"Railway Station Matara": {
+"name": "マータラ"
+},
+"Unawatuna": {
+"name": "ウナワトゥナ"
+},
+"Walgama": {
+"name": "ワルガマ"
+},
+"Weherahena": {
+"name": "ウェヘラヘナ"
+},
+"Weligama": {
+"name": "ウェリガマ"
+},
+"Wewrukannala": {
+"name": "ウェウルカンナラ"
+},
+"Richmond Hill": {
+"name": "リッチモンド・ヒル"
+},
+"Piyadigama": {
+"name": "ピヤディガマ"
+},
+"Gintota": {
+"name": "ギントタ"
+},
+"Boossa": {
+"name": "ブーッサ"
+},
+"Rathgama": {
+"name": "ラトガマ"
+},
+"Dodanduwa": {
+"name": "ドダンドゥワ"
+},
+"Kumarakanda": {
+"name": "クマラカンダ"
+},
+"Thiranagama": {
+"name": "ティラナガマ"
+},
+"Hikkaduwa": {
+"name": "ヒッカドゥワ"
+},
+"Seenigama": {
+"name": "シーニガマ"
+},
+"Telwatte": {
+"name": "テルワッテ"
+},
+"Kahawe": {
+"name": "カハウェ"
+},
+"Akurala": {
+"name": "アクララ"
+},
+"Madampagama": {
+"name": "マダンパガマ"
+},
+"Ambalangoda": {
+"name": "アンバランゴダ"
+},
+"Kandegoda": {
+"name": "カンデゴダ"
+},
+"Andadola": {
+"name": "アンダドラ"
+},
+"Balapitiya": {
+"name": "バラピティヤ"
+},
+"Pathegamgoda": {
+"name": "パテガムゴダ"
+},
+"Ahungalla": {
+"name": "アフンガラ"
+},
+"Piyagama": {
+"name": "ピヤガマ"
+},
+"Kosgoda": {
+"name": "コスゴダ"
+},
+"Maha Induruwa": {
+"name": "マハインドゥルワ"
+},
+"Induruwa": {
+"name": "インドゥルワ"
+},
+"Bentota": {
+"name": "ベントタ"
+},
+"Aluthgama": {
+"name": "アルトガマ"
+},
+"Hettimulla": {
+"name": "ヘッティムラ"
+},
+"Beruwala": {
+"name": "ベルワラ"
+},
+"Maggona": {
+"name": "マッゴナ"
+},
+"Payagala South": {
+"name": "パヤガラ南"
+},
+"Payagala North": {
+"name": "パヤガラ北"
+},
+"Katukurunda": {
+"name": "カトゥクルンダ"
+},
+"Kalutara South": {
+"name": "カルタラ南"
+},
+"Kalutara North": {
+"name": "カルタラ北"
+},
+"Train Halt No. 1": {
+"name": "第1停留所"
+},
+"Wadduwa": {
+"name": "ワッドゥワ"
+},
+"Pinwatta": {
+"name": "ピンワッタ"
+},
+"Panadura": {
+"name": "パナドゥラ"
+},
+"Egoda Uyana": {
+"name": "エゴダウヤナ"
+},
+"Koralawalla": {
+"name": "コララワラ"
+},
+"Moratuwa Railway Station": {
+"name": "モラトゥワ"
+},
+"Lunawa": {
+"name": "ルナワ"
+},
+"Angulana": {
+"name": "アングラナ"
+},
+"Ratmalana": {
+"name": "ラトマラナ"
+},
+"Dehiwala": {
+"name": "デヒワラ"
+},
+"Bambalapitiya": {
+"name": "バンバラピティヤ"
+},
+"Kollupitiya": {
+"name": "コルピティヤ"
+},
+"Secretariat Halt": {
+"name": "政府庁舎前"
+},
+"Diesel Electric Locomotive Shed": {
+"name": "マラダーナ機関庫"
+},
+"Maradana": {
+"name": "マラダーナ"
+},
+"Baseline Road": {
+"name": "ベースライン・ロード"
+},
+"Cotta Road": {
+"name": "コッタ・ロード"
+},
+"Narahenpita": {
+"name": "ナラヘンピタ"
+},
+"Kirulapona": {
+"name": "キルラポナ"
+},
+"Nugegoda": {
+"name": "ヌゲゴダ"
+},
+"Pangiriwatta": {
+"name": "パンギリワッタ"
+},
+"Udahamulla": {
+"name": "ウダハムラ"
+},
+"Nawinna": {
+"name": "ナウィンナ"
+},
+"Maharagama": {
+"name": "マハラガマ"
+},
+"Pannipitiya": {
+"name": "パンニピティヤ"
+},
+"Kottawa": {
+"name": "コッタワ"
+},
+"Malapalla": {
+"name": "マラパラ"
+},
+"Makubura Railway Station": {
+"name": "マクブラ"
+},
+"Homagama Hospital": {
+"name": "ホーマーガマ病院"
+},
+"Homagama": {
+"name": "ホマガマ"
+},
+"Panagoda": {
+"name": "パナゴダ"
+},
+"Godagama": {
+"name": "ゴダガマ"
+},
+"meegoda train station": {
+"name": "ミーゴダ"
+},
+"Meegoda": {
+"name": "ミーゴダ"
+},
+"Watareka": {
+"name": "ワタレカ"
+},
+"Liyanwala": {
+"name": "リヤンワラ"
+},
+"Padukka": {
+"name": "パドゥッカ"
+},
+"Angampitya": {
+"name": "アンガンピトヤ"
+},
+"Pinnawala": {
+"name": "ピンナワラ"
+},
+"Gammana": {
+"name": "ガンマナ"
+},
+"Morakele": {
+"name": "モラケレ"
+},
+"Waga": {
+"name": "ワガ"
+},
+"Kadugoda": {
+"name": "カドゥゴダ"
+},
+"Kosgama": {
+"name": "コスガマ"
+},
+"Puwakpitiya": {
+"name": "プワクピティヤ"
+},
+"Avissawella": {
+"name": "アヴィッサーウェッラ"
+},
+"Yapahuwa": {
+"name": "ヤパフワ"
+},
+"Konwewa": {
+"name": "コンウェワ"
+},
+"Moragollagama": {
+"name": "モラゴラガマ"
+},
+"Negama": {
+"name": "ネガマ"
+},
+"Kalawewa": {
+"name": "カラウェワ"
+},
+"Kekirawa": {
+"name": "ケキラワ"
+},
+"Horiwiala": {
+"name": "ホリウィアラ"
+},
+"Palugaswewa": {
+"name": "パルガスウェワ"
+},
+"Habarana": {
+"name": "ハバラナ"
+},
+"Hatares Kotuwa": {
+"name": "ハタレス・コトゥワ"
+},
+"Galoya Junction Railway Station": {
+"name": "ガルオヤ・ジャンクション"
+},
+"Balana": {
+"name": "バラナ"
+},
+"Gangoda": {
+"name": "ガンゴダ"
+},
+"Ihalakotte": {
+"name": "イハラコッテ"
+},
+"Kadigamuwa": {
+"name": "カディガムワ"
+},
+"Kadugannawa": {
+"name": "カドゥガンナワ"
+},
+"Panaliya": {
+"name": "パナリヤ"
+},
+"Peradeniya Jct.": {
+"name": "ペーラデニヤ・ジャンクション"
+},
+"Pilimatalawa": {
+"name": "ピリマタラワ"
+},
+"Polgahawela Junction": {
+"name": "ポルガハウェラ・ジャンクション"
+},
+"Rambukkana": {
+"name": "ランブッカナ"
+},
+"Tismalpola": {
+"name": "ティスマルポラ"
+},
+"Walakumbura": {
+"name": "ワラクンブラ"
+},
+"Yatagama": {
+"name": "ヤタガマ"
+},
+"Peradeniya Old Station": {
+"name": "ペーラデニヤ旧駅"
+},
+"Koshinna": {
+"name": "コシンナ"
+},
+"Gelioya Train Station": {
+"name": "ゲリオヤ"
+},
+"Polgahanga": {
+"name": "ポルガハンガ"
+},
+"Weligalla": {
+"name": "ウェリガラ"
+},
+"Bothalapitiya": {
+"name": "ボタラピティヤ"
+},
+"Kahatapitiya": {
+"name": "カハタピティヤ"
+},
+"Gampola": {
+"name": "ガンポラ"
+},
+"Alawwa": {
+"name": "アラウワ"
+},
+"Ambepussa": {
+"name": "アンベプッサ"
+},
+"Botale": {
+"name": "ボタレ"
+},
+"Bujjomuwa": {
+"name": "ブッジョムワ"
+},
+"Wilwatta": {
+"name": "ウィルワッタ"
+},
+"Yaththalgoda": {
+"name": "ヤッタルゴダ"
+},
+"Mirigama": {
+"name": "ミリガマ"
+},
+"Wijayarajadahana": {
+"name": "ウィジャヤラジャダハナ"
+},
+"Wallahagoda": {
+"name": "ワラハゴダ"
+},
+"Tembligala": {
+"name": "テンブリガラ"
+},
+"Warakapitiya": {
+"name": "ワラカピティヤ"
+},
+"Ulapane": {
+"name": "ウラパネ"
+},
+"Pallegama": {
+"name": "パレガマ"
+},
+"Warakawa": {
+"name": "ワラカワ"
+},
+"Nawalapitiya": {
+"name": "ナワラピティヤ"
+},
+"Ganegoda": {
+"name": "ガネゴダ"
+},
+"Pallewala": {
+"name": "パレワラ"
+},
+"Hightenford": {
+"name": "ハイテンフォード"
+},
+"Inguru Oya": {
+"name": "イングルオヤ"
+},
+"Penrose": {
+"name": "ペンローズ"
+},
+"Galboda": {
+"name": "ガルボダ"
+},
+"Batuwatta": {
+"name": "バトゥワッタ"
+},
+"Bemmulla": {
+"name": "ベンムラ"
+},
+"Bulugahagoda": {
+"name": "ブルガハゴダ"
+},
+"Daraluwa": {
+"name": "ダラルワ"
+},
+"Gampaha": {
+"name": "ガンパハ"
+},
+"Ganemulla": {
+"name": "ガネムラ"
+},
+"Heendeniya-Pattigoda": {
+"name": "ヒーンデニヤ・パッティゴダ"
+},
+"Keenawala": {
+"name": "キーナワラ"
+},
+"Magalegoda": {
+"name": "マガレゴダ"
+},
+"Megalegoda": {
+"name": "メガレゴダ"
+},
+"Ragama": {
+"name": "ラガマ"
+},
+"Veyangoda": {
+"name": "ウェヤンゴダ"
+},
+"Wadurawa Railway Station": {
+"name": "ワドゥラワ"
+},
+"Walpola": {
+"name": "ワルポラ"
+},
+"Yagoda": {
+"name": "ヤゴダ"
+},
+"Colombo Fort": {
+"name": "コロンボ・フォート"
+},
+"Dematagoda": {
+"name": "デマタゴダ"
+},
+"Enderamulla": {
+"name": "エンデラムラ"
+},
+"Horape": {
+"name": "ホラペ"
+},
+"Hunupitiya": {
+"name": "フヌピティヤ"
+},
+"Kelaniya": {
+"name": "ケラニヤ"
+},
+"Wanawasala": {
+"name": "ワナワサラ"
+},
+"Watawala": {
+"name": "ワタワラ"
+},
+"Ihala Watawala": {
+"name": "イハラワタワラ"
+},
+"Rozelle": {
+"name": "ロゼール"
+},
+"Hatton": {
+"name": "ハットン"
+},
+"Kotagala": {
+"name": "コタガラ"
+},
+"Talawakele": {
+"name": "タラワケレ"
+},
+"Watagoda": {
+"name": "ワタゴダ"
+},
+"Great Western": {
+"name": "グレート・ウェスタン"
+},
+"Radella": {
+"name": "ラデラ"
+},
+"Nanu Oya": {
+"name": "ナーヌオヤ"
+},
+"Perakumpura Sub Railway": {
+"name": "ペラクンプラ"
+},
+"Ambewela": {
+"name": "アンベウェラ"
+},
+"Pattipola": {
+"name": "パッティポラ"
+},
+"Ohiya": {
+"name": "オヒヤ"
+},
+"Idalgashinna": {
+"name": "イダルガシンナ"
+},
+"Glenanore Railway Station": {
+"name": "グレナノア"
+},
+"Haputale": {
+"name": "ハプタレー"
+},
+"Diyatalawa": {
+"name": "ディヤタラワ"
+},
+"Bandarawela": {
+"name": "バンダーラウェラ"
+},
+"Kinigama": {
+"name": "キニガマ"
+},
+"Heel-Oya": {
+"name": "ヒールオヤ"
+},
+"Kithalella": {
+"name": "キタレラ"
+},
+"Ella Railway Station": {
+"name": "エッラ"
+},
+"Demodera": {
+"name": "デモデラ"
+},
+"Uduwara": {
+"name": "ウドゥワラ"
+},
+"Hali-Ela": {
+"name": "ハリエラ"
+},
+"Badulla": {
+"name": "バドゥッラ"
+},
+"Neriyakulam": {
+"name": "ネリヤクラム"
+},
+"Chettikulam Station": {
+"name": "チェッティクラム"
+},
+"Madhu Road": {
+"name": "マドゥ・ロード"
+},
+"Thiruketheeswaram": {
+"name": "ティルケティースワラム"
+},
+"Railway Station, Mannar": {
+"name": "マンナール"
+},
+"Thoddaweli": {
+"name": "トッダウェリ"
+},
+"Pesalai": {
+"name": "ペサライ"
+},
+"Talaimannar": {
+"name": "タライマンナール"
+},
+"Sarasavi Uyana": {
+"name": "サラサウィウヤナ"
+},
+"Rajawatta": {
+"name": "ラジャワッタ"
+},
+"Randles Hill": {
+"name": "ランドルズ・ヒル"
+},
+"Kandy": {
+"name": "キャンディ"
+},
+"Asgiriya": {
+"name": "アスギリヤ"
+},
+"Mahaiyawa": {
+"name": "マハイヤワ"
+},
+"Mawilmada": {
+"name": "マウィルマダ"
+},
+"Katugastota": {
+"name": "カトゥガストタ"
+},
+"Palle Talawinna": {
+"name": "パッレタラウィンナ"
+},
+"Uda Talawinna": {
+"name": "ウダタラウィンナ"
+},
+"Meegammana": {
+"name": "ミーガンマナ"
+},
+"Wattegama": {
+"name": "ワッテガマ"
+},
+"Pattam Paha": {
+"name": "パッタムパハ"
+},
+"Patanpaha": {
+"name": "パタンパハ"
+},
+"Ukuwela": {
+"name": "ウクウェラ"
+},
+"Elwala": {
+"name": "エルワラ"
+},
+"Matale": {
+"name": "マータレー"
+},
+"Girambe": {
+"name": "ギランベ"
+},
+"Thalawattegedara": {
+"name": "タラワッテゲダラ"
+},
+"Pothuhera": {
+"name": "ポトゥヘラ"
+},
+"Nailiya": {
+"name": "ナイリヤ"
+},
+"Kurunegala": {
+"name": "クルネーガラ"
+},
+"Muttetugala": {
+"name": "ムッテトゥガラ"
+},
+"Wellawa": {
+"name": "ウェラワ"
+},
+"Ganewatte": {
+"name": "ガネワッテ"
+},
+"Hiriyala": {
+"name": "ヒリヤラ"
+},
+"Nagollagama": {
+"name": "ナゴラガマ"
+},
+"Timbiriyagedara": {
+"name": "ティンビリヤゲダラ"
+},
+"Maho Junction": {
+"name": "マホ・ジャンクション"
+},
+"Randenigama": {
+"name": "ランデニガマ"
+},
+"Ambanpola": {
+"name": "アンバンポラ"
+},
+"Galgamuwa": {
+"name": "ガルガムワ"
+},
+"Senarathgama Railway Station": {
+"name": "セナラトガマ"
+},
+"Senarathgama": {
+"name": "セナラトガマ"
+},
+"Thambuttegama": {
+"name": "タンブッテガマ"
+},
+"Talawa": {
+"name": "タラワ"
+},
+"Srawasthipura": {
+"name": "スラワスティプラ"
+},
+"Anuradhapura New Town": {
+"name": "アヌラーダプラ新市街"
+},
+"Anuradhapura School": {
+"name": "アヌラーダプラ学校前"
+},
+"Anuradhapura Railway Station": {
+"name": "アヌラーダプラ"
+},
+"Mihintale Junction": {
+"name": "ミヒンタレ・ジャンクション"
+},
+"Saliyapura": {
+"name": "サリヤプラ"
+},
+"Parasangaswewa Railway Station": {
+"name": "パラサンガスウェワ"
+},
+"Siyabalagawewa": {
+"name": "シヤバラガウェワ"
+},
+"Madegama": {
+"name": "マデガマ"
+},
+"Viralmurippuwa": {
+"name": "ウィラルムリップワ"
+},
+"Medawachchiya": {
+"name": "メダワチチヤ"
+},
+"Punewa": {
+"name": "プネワ"
+},
+"Iratperiya Kulam": {
+"name": "イラトペリヤクラム"
+},
+"Vavuniya": {
+"name": "ヴァヴニヤ"
+},
+"Thandikulam": {
+"name": "タンディクラム"
+},
+"Omanthai": {
+"name": "オマンタイ"
+},
+"Puliyankulam": {
+"name": "プリヤンクラム"
+},
+"Mankulam": {
+"name": "マンクラム"
+},
+"Murikandy": {
+"name": "ムリカンディ"
+},
+"Ariviyal Nagar": {
+"name": "アリウィヤルナガル"
+},
+"Killinochchi": {
+"name": "キリノッチ"
+},
+"Paranthan": {
+"name": "パランタン"
+},
+"Elephant Pass": {
+"name": "エレファント・パス"
+},
+"Pallai": {
+"name": "パライ"
+},
+"Eluthumadduval": {
+"name": "エルトゥマッドゥワル"
+},
+"Mirusuvil": {
+"name": "ミルスウィル"
+},
+"Kodaikamam": {
+"name": "コダイカマム"
+},
+"Meesalai": {
+"name": "ミーサライ"
+},
+"Sangathanai Railway Station": {
+"name": "サンガタナイ"
+},
+"Chavakachcheri": {
+"name": "チャワカチチェリ"
+},
+"Thachanthoppu": {
+"name": "タチャントップ"
+},
+"Navatkuli": {
+"name": "ナワトクリ"
+},
+"Punkankulam": {
+"name": "プンカンクラム"
+},
+"Kachcheri": {
+"name": "カチチェリ"
+},
+"Jaffna": {
+"name": "ジャフナ"
+},
+"Kokkuvil": {
+"name": "コックウィル"
+},
+"Kondavil": {
+"name": "コンダウィル"
+},
+"Inuvil": {
+"name": "イヌウィル"
+},
+"Chunnakam": {
+"name": "チュンナカム"
+},
+"Mallakam": {
+"name": "マラカム"
+},
+"Tellippalai": {
+"name": "テリッパライ"
+},
+"Maviddapuram": {
+"name": "マウィッダプラム"
+},
+"Kankesanturai": {
+"name": "カンケーサントゥライ"
+},
+"Trincomalee": {
+"name": "トリンコマリー"
+},
+"China Bay": {
+"name": "チャイナ・ベイ"
+},
+"Thampalakamam": {
+"name": "タンパラカマム"
+},
+"Mullipotana": {
+"name": "ムリポタナ"
+},
+"Ganthalawa": {
+"name": "ガンタラワ"
+},
+"Kantale": {
+"name": "カンタレ"
+},
+"Agbopura": {
+"name": "アグボプラ"
+},
+"Katunayake South - EPZ": {
+"name": "カトゥナーヤカ南（輸出加工区）"
+},
+"IPZ - Katunayake South": {
+"name": "カトゥナーヤカ南（投資促進区）"
+},
+"Noor Nagar": {
+"name": "ヌールナガル"
+},
+"Karadipuwal": {
+"name": "カラディプワル"
+},
+"Periyanagavillu": {
+"name": "ペリヤナガウィル"
+},
+"Samagipura": {
+"name": "サマギプラ"
+},
+"Asokapura": {
+"name": "アソカプラ"
+},
+"Mihintale": {
+"name": "ミヒンタレ"
+},
+"Alawathupitiya": {
+"name": "アラワトゥピティヤ"
+},
+"Alawathupitiya Railway Station": {
+"name": "アラワトゥピティヤ"
+},
+"Ja ela": {
+"name": "ジャーエラ"
+},
+"Ja-Ela": {
+"name": "ジャーエラ"
+},
+"Kandana": {
+"name": "カンダナ"
+},
+"Kapuwatta": {
+"name": "カプワッタ"
+},
+"Kattuwa": {
+"name": "カットゥワ"
+},
+"Katunayake": {
+"name": "カトゥナーヤカ"
+},
+"Kochchikade": {
+"name": "コチチカデ"
+},
+"Kudahakapola": {
+"name": "クダハカポラ"
+},
+"Kurana": {
+"name": "クラナ"
+},
+"Liyanagemulla": {
+"name": "リヤナゲムラ"
+},
+"Negombo": {
+"name": "ネゴンボ"
+},
+"Peralanda": {
+"name": "ペラランダ"
+},
+"Seeduwa": {
+"name": "シードゥワ"
+},
+"Tudella": {
+"name": "トゥデラ"
+},
+"Waikkala": {
+"name": "ワイッカラ"
+},
+"Bolawatta": {
+"name": "ボラワッタ"
+},
+"Boralessa": {
+"name": "ボラレッサ"
+},
+"Lunuwila": {
+"name": "ルヌウィラ"
+},
+"Tummodera": {
+"name": "トゥンモデラ"
+},
+"Walahapitiya": {
+"name": "ワラハピティヤ"
+},
+"Kudawewa": {
+"name": "クダウェワ"
+},
+"Nelumpokuna": {
+"name": "ネルンポクナ"
+},
+"Madampe": {
+"name": "マダンペ"
+},
+"Kakkapalliya": {
+"name": "カッカパリヤ"
+},
+"Sawarana": {
+"name": "サワラナ"
+},
+"Chilaw": {
+"name": "チラウ"
+},
+"Manuwangama": {
+"name": "マヌワンガマ"
+},
+"Bangadeniya": {
+"name": "バンガデニヤ"
+},
+"Battulu Oya": {
+"name": "バットゥルオヤ"
+},
+"Kiriyankalli": {
+"name": "キリヤンカリ"
+},
+"Mundalama": {
+"name": "ムンダラマ"
+},
+"Madurankuli": {
+"name": "マドゥランクリ"
+},
+"Erukkalampiddy-Nagavillu Railway station": {
+"name": "エルッカランピッディ・ナーガヴィッル"
+},
+"Palavi": {
+"name": "パラウィ"
+},
+"Puttalam": {
+"name": "プッタラム"
+},
+"Batticaloa": {
+"name": "バッティカロア"
+},
+"Eravur": {
+"name": "エラウル"
+},
+"Kalkudah": {
+"name": "カルクダ"
+},
+"Railway station -Vantharumoolai": {
+"name": "ヴァンダルムーライ"
+},
+"Valaichchenai": {
+"name": "ワライチチェナイ"
+}
+},
+"drop": [],
+"addRaw": [
+{
+"name": "ケラニ谷線の廃線（アヴィッサーウェッラ〜ラトナプラ〜オパナーヤカ）",
+"operator": "セイロン政府鉄道",
+"color": "#7a6a1a",
+"status": "abolished",
+"text": "アヴィッサーウェッラから、宝石の町ラトナプラを通って東のオパナーヤカへ向かった、線路の幅76cmの線です。1910年代までに開業し、1970年代に廃止されました。線と駅の位置はおおよそです。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+],
+"future": "オパナーヤカまで復活させる構想があります。",
+"stations": [
+[
+"アヴィッサーウェッラ",
+[
+80.208,
+6.953
+]
+],
+[
+"エヘリヤゴダ",
+[
+80.262,
+6.848
+]
+],
+[
+"クルウィタ",
+[
+80.366,
+6.777
+]
+],
+[
+"ラトナプラ",
+[
+80.4,
+6.683
+]
+],
+[
+"ペルマドゥッラ",
+[
+80.542,
+6.625
+]
+],
+[
+"オパナーヤカ",
+[
+80.625,
+6.608
+]
+]
+]
+},
+{
+"name": "ヤティヤントタ支線",
+"operator": "セイロン政府鉄道",
+"color": "#8a6a3a",
+"status": "abolished",
+"text": "アヴィッサーウェッラの近くから、ケラニ川の谷を茶やゴムの産地ヤティヤントタへ向かった、線路の幅76cmの線です。1903年ごろに開業し、第二次世界大戦のころにレールが外されました。線と駅の位置はおおよそです。",
+"src": [
+[
+"Kelani Valley line - Wikipedia",
+"https://en.wikipedia.org/wiki/Kelani_Valley_line"
+]
+],
+"stations": [
+[
+"アヴィッサーウェッラ",
+[
+80.208,
+6.953
+]
+],
+[
+"カラワネッラ",
+[
+80.27,
+7.0
+]
+],
+[
+"ヤティヤントタ",
+[
+80.297,
+7.026
+]
+]
+]
+},
+{
+"name": "ウダプッセッラーワ鉄道（ナーヌオヤ〜ヌワラエリヤ〜ラガラ）",
+"operator": "セイロン政府鉄道",
+"color": "#5a7a3a",
+"status": "abolished",
+"text": "本線のナーヌオヤから、避暑地ヌワラエリヤの街を通り、茶畑の山をこえてラガラへ登った、線路の幅76cmの山の鉄道です。1903〜04年に開業し、バスやトラックに負けて1940年代に廃止されました。線と駅の位置はおおよそです。",
+"src": [
+[
+"Udapussellawa railway - Wikipedia",
+"https://en.wikipedia.org/wiki/Udapussellawa_railway"
+]
+],
+"stations": [
+[
+"ナーヌオヤ",
+[
+80.744,
+6.942
+]
+],
+[
+"ヌワラエリヤ",
+[
+80.767,
+6.968
+]
+],
+[
+"カンダポラ",
+[
+80.812,
+6.984
+]
+],
+[
+"ハイフォレスト",
+[
+80.83,
+7.0
+]
+],
+[
+"ラガラ",
+[
+80.79,
+7.02
+]
+]
+]
+},
+{
+"name": "コロンボの路面電車",
+"operator": "コロンボ電気軌道・コロンボ市",
+"color": "#a03a3a",
+"status": "abolished",
+"text": "1899年に走り始めた、イギリスの会社の路面電車です。フォートからグランドパス、ボレッラへの線がありました。のちに市のものになり、1960年に廃止されました。線と駅の位置はおおよそです。",
+"stations": [
+[
+"グランドパス",
+[
+79.874,
+6.951
+]
+],
+[
+"ペター",
+[
+79.852,
+6.937
+]
+],
+[
+"フォート",
+[
+79.844,
+6.934
+]
+],
+[
+"マラダーナ",
+[
+79.866,
+6.929
+]
+],
+[
+"ボレッラ",
+[
+79.879,
+6.914
+]
+]
+]
+},
+{
+"name": "ベリアッタ〜カタラガマ線（計画）",
+"operator": "スリランカ国鉄",
+"color": "#1a8a9a",
+"status": "planned",
+"text": "海岸線を、ハンバントタの港の近くを通って、ヒンドゥー教と仏教の聖地カタラガマまで延ばす計画です。ベリアッタまでが2019年に開業しましたが、その先は始まっていません。線と駅の位置はおおよそです。",
+"src": [
+[
+"Sri Lanka Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Sri_Lanka_Railways"
+]
+],
+"stations": [
+[
+"ベリアッタ",
+[
+80.738,
+6.045
+]
+],
+[
+"アンバラントタ",
+[
+81.02,
+6.12
+]
+],
+[
+"ハンバントタ",
+[
+81.11,
+6.14
+]
+],
+[
+"ウェーラウィラ",
+[
+81.23,
+6.27
+]
+],
+[
+"カタラガマ",
+[
+81.33,
+6.415
+]
+]
+]
+},
+{
+"name": "コロンボLRT（取りやめ）",
+"operator": "",
+"color": "#7a7a9a",
+"status": "unbuilt",
+"text": "日本の援助で、コロンボの中心フォートと東のマーラベを高架の電車で結ぶ計画でした。2020年に、お金がかかりすぎるとしてスリランカ政府が取りやめました。線と駅の位置はおおよそです。",
+"stations": [
+[
+"フォート",
+[
+79.85,
+6.934
+]
+],
+[
+"ボレッラ",
+[
+79.879,
+6.914
+]
+],
+[
+"ラージャギリヤ",
+[
+79.895,
+6.909
+]
+],
+[
+"バッタラムッラ",
+[
+79.918,
+6.902
+]
+],
+[
+"マーラベ",
+[
+79.956,
+6.905
+]
+]
+]
+}
+],
+"addStations": {},
+"assign": [
+{
+"match": "名前の登録がない(鉄道|廃線)（スリランカ）",
+"lines": [
+[
+"本線（コロンボ〜キャンディ〜バドゥッラ）",
+[
+[
+79.8495,
+6.9335
+],
+[
+79.855,
+6.9325
+],
+[
+79.8573,
+6.9297
+],
+[
+79.8619,
+6.9279
+],
+[
+79.8727,
+6.9323
+],
+[
+79.8829,
+6.9411
+],
+[
+79.8897,
+6.9523
+],
+[
+79.8899,
+6.9572
+],
+[
+79.8972,
+6.9645
+],
+[
+79.9,
+6.9797
+],
+[
+79.8995,
+6.9855
+],
+[
+79.9069,
+6.9956
+],
+[
+79.9073,
+7.0035
+],
+[
+79.9146,
+7.009
+],
+[
+79.921,
+7.0227
+],
+[
+79.9217,
+7.0365
+],
+[
+79.9287,
+7.0393
+],
+[
+79.9316,
+7.0481
+],
+[
+79.9467,
+7.0672
+],
+[
+79.9488,
+7.0681
+],
+[
+79.9537,
+7.067
+],
+[
+79.9586,
+7.0688
+],
+[
+79.9664,
+7.0675
+],
+[
+79.9689,
+7.0685
+],
+[
+79.9747,
+7.0755
+],
+[
+79.9843,
+7.0805
+],
+[
+79.997,
+7.0979
+],
+[
+80.0095,
+7.1059
+],
+[
+80.0267,
+7.1308
+],
+[
+80.0398,
+7.1351
+],
+[
+80.0557,
+7.1487
+],
+[
+80.064,
+7.1616
+],
+[
+80.071,
+7.183
+],
+[
+80.0826,
+7.1896
+],
+[
+80.0959,
+7.2057
+],
+[
+80.1051,
+7.2129
+],
+[
+80.1249,
+7.2397
+],
+[
+80.1304,
+7.2512
+],
+[
+80.1344,
+7.2557
+],
+[
+80.1377,
+7.2567
+],
+[
+80.1452,
+7.2551
+],
+[
+80.151,
+7.2575
+],
+[
+80.1556,
+7.2562
+],
+[
+80.1634,
+7.2599
+],
+[
+80.1715,
+7.2543
+],
+[
+80.1751,
+7.2541
+],
+[
+80.1885,
+7.2618
+],
+[
+80.1972,
+7.2738
+],
+[
+80.1994,
+7.2745
+],
+[
+80.2033,
+7.2726
+],
+[
+80.2079,
+7.2724
+],
+[
+80.2115,
+7.2738
+],
+[
+80.2269,
+7.2837
+],
+[
+80.254,
+7.305
+],
+[
+80.2675,
+7.3133
+],
+[
+80.2779,
+7.3181
+],
+[
+80.2849,
+7.3258
+],
+[
+80.3129,
+7.3339
+],
+[
+80.3184,
+7.333
+],
+[
+80.3251,
+7.3288
+],
+[
+80.3343,
+7.3252
+],
+[
+80.3388,
+7.3219
+],
+[
+80.3464,
+7.3217
+],
+[
+80.3535,
+7.3175
+],
+[
+80.3697,
+7.318
+],
+[
+80.3806,
+7.3205
+],
+[
+80.3879,
+7.3203
+],
+[
+80.3978,
+7.3234
+],
+[
+80.4129,
+7.3306
+],
+[
+80.416,
+7.3299
+],
+[
+80.4196,
+7.3315
+],
+[
+80.4257,
+7.3269
+],
+[
+80.4291,
+7.3211
+],
+[
+80.436,
+7.316
+],
+[
+80.4411,
+7.3161
+],
+[
+80.4487,
+7.3109
+],
+[
+80.4494,
+7.3095
+],
+[
+80.4484,
+7.306
+],
+[
+80.4522,
+7.302
+],
+[
+80.4542,
+7.2963
+],
+[
+80.4573,
+7.2949
+],
+[
+80.4584,
+7.2927
+],
+[
+80.474,
+7.2878
+],
+[
+80.4804,
+7.2781
+],
+[
+80.4738,
+7.2726
+],
+[
+80.4754,
+7.2691
+],
+[
+80.4927,
+7.266
+],
+[
+80.4954,
+7.2619
+],
+[
+80.4953,
+7.258
+],
+[
+80.4983,
+7.2576
+],
+[
+80.505,
+7.2537
+],
+[
+80.5098,
+7.2541
+],
+[
+80.5238,
+7.2588
+],
+[
+80.535,
+7.2646
+],
+[
+80.5406,
+7.2616
+],
+[
+80.5492,
+7.2646
+],
+[
+80.5593,
+7.2708
+],
+[
+80.5644,
+7.2667
+],
+[
+80.5717,
+7.2677
+],
+[
+80.5782,
+7.2556
+],
+[
+80.5874,
+7.2554
+],
+[
+80.5894,
+7.257
+],
+[
+80.591,
+7.2577
+],
+[
+80.5899,
+7.256
+],
+[
+80.5936,
+7.244
+],
+[
+80.5979,
+7.22
+],
+[
+80.5987,
+7.198
+],
+[
+80.5966,
+7.1934
+],
+[
+80.5932,
+7.1899
+],
+[
+80.5932,
+7.1871
+],
+[
+80.5902,
+7.181
+],
+[
+80.5829,
+7.1783
+],
+[
+80.5691,
+7.1627
+],
+[
+80.5625,
+7.1617
+],
+[
+80.5593,
+7.1581
+],
+[
+80.5596,
+7.1495
+],
+[
+80.5623,
+7.142
+],
+[
+80.558,
+7.1304
+],
+[
+80.5584,
+7.1231
+],
+[
+80.5604,
+7.1186
+],
+[
+80.5645,
+7.115
+],
+[
+80.5648,
+7.1117
+],
+[
+80.5634,
+7.1094
+],
+[
+80.5579,
+7.1075
+],
+[
+80.5547,
+7.1021
+],
+[
+80.5572,
+7.0977
+],
+[
+80.5545,
+7.0856
+],
+[
+80.5491,
+7.0806
+],
+[
+80.5453,
+7.0808
+],
+[
+80.543,
+7.0793
+],
+[
+80.5369,
+7.0598
+],
+[
+80.5331,
+7.0539
+],
+[
+80.5282,
+7.0493
+],
+[
+80.5297,
+7.0455
+],
+[
+80.5292,
+7.0396
+],
+[
+80.5307,
+7.0333
+],
+[
+80.5375,
+7.0297
+],
+[
+80.5402,
+7.0248
+],
+[
+80.5426,
+7.0239
+],
+[
+80.5465,
+7.0198
+],
+[
+80.544,
+7.0156
+],
+[
+80.5389,
+7.0112
+],
+[
+80.5394,
+7.007
+],
+[
+80.5369,
+7.0016
+],
+[
+80.5408,
+6.9926
+],
+[
+80.5398,
+6.9852
+],
+[
+80.537,
+6.9842
+],
+[
+80.5347,
+6.9861
+],
+[
+80.5323,
+6.9845
+],
+[
+80.5309,
+6.9849
+],
+[
+80.5225,
+6.9693
+],
+[
+80.5249,
+6.9663
+],
+[
+80.5257,
+6.9626
+],
+[
+80.5351,
+6.9555
+],
+[
+80.5351,
+6.9506
+],
+[
+80.5438,
+6.9479
+],
+[
+80.5554,
+6.9338
+],
+[
+80.5567,
+6.9342
+],
+[
+80.5563,
+6.9364
+],
+[
+80.5576,
+6.9368
+],
+[
+80.5606,
+6.9312
+],
+[
+80.5663,
+6.9249
+],
+[
+80.5693,
+6.9253
+],
+[
+80.5689,
+6.9231
+],
+[
+80.5702,
+6.9208
+],
+[
+80.5803,
+6.91
+],
+[
+80.5843,
+6.9071
+],
+[
+80.5883,
+6.9064
+],
+[
+80.5886,
+6.9036
+],
+[
+80.5991,
+6.8921
+],
+[
+80.6017,
+6.8925
+],
+[
+80.6038,
+6.8972
+],
+[
+80.6073,
+6.9008
+],
+[
+80.6041,
+6.9064
+],
+[
+80.6017,
+6.9145
+],
+[
+80.6026,
+6.9182
+],
+[
+80.6097,
+6.9294
+],
+[
+80.6123,
+6.9307
+],
+[
+80.6172,
+6.9296
+],
+[
+80.6189,
+6.9313
+],
+[
+80.6217,
+6.9313
+],
+[
+80.625,
+6.9362
+],
+[
+80.6299,
+6.9385
+],
+[
+80.6346,
+6.9378
+],
+[
+80.6395,
+6.9445
+],
+[
+80.6443,
+6.9451
+],
+[
+80.6459,
+6.9468
+],
+[
+80.6527,
+6.9464
+],
+[
+80.6558,
+6.9428
+],
+[
+80.659,
+6.9424
+],
+[
+80.6603,
+6.9405
+],
+[
+80.6636,
+6.9397
+],
+[
+80.6616,
+6.9464
+],
+[
+80.657,
+6.9494
+],
+[
+80.6554,
+6.9531
+],
+[
+80.6597,
+6.9559
+],
+[
+80.6554,
+6.9585
+],
+[
+80.6566,
+6.9625
+],
+[
+80.6583,
+6.9628
+],
+[
+80.6601,
+6.9587
+],
+[
+80.6615,
+6.9597
+],
+[
+80.6591,
+6.9627
+],
+[
+80.66,
+6.9661
+],
+[
+80.6542,
+6.9662
+],
+[
+80.6528,
+6.9673
+],
+[
+80.6535,
+6.9701
+],
+[
+80.6556,
+6.9721
+],
+[
+80.6584,
+6.9726
+],
+[
+80.6594,
+6.9707
+],
+[
+80.6623,
+6.9695
+],
+[
+80.6633,
+6.9668
+],
+[
+80.6704,
+6.9636
+],
+[
+80.6753,
+6.9653
+],
+[
+80.6769,
+6.9635
+],
+[
+80.6795,
+6.963
+],
+[
+80.682,
+6.9588
+],
+[
+80.6877,
+6.9578
+],
+[
+80.6973,
+6.9526
+],
+[
+80.7009,
+6.9518
+],
+[
+80.7038,
+6.9531
+],
+[
+80.7052,
+6.9491
+],
+[
+80.7113,
+6.9466
+],
+[
+80.7138,
+6.9437
+],
+[
+80.7177,
+6.9451
+],
+[
+80.7253,
+6.9445
+],
+[
+80.7334,
+6.9405
+],
+[
+80.7352,
+6.941
+],
+[
+80.7383,
+6.9458
+],
+[
+80.7432,
+6.9444
+],
+[
+80.7433,
+6.9404
+],
+[
+80.7397,
+6.9376
+],
+[
+80.7447,
+6.9344
+],
+[
+80.7411,
+6.9268
+],
+[
+80.7482,
+6.9217
+],
+[
+80.7492,
+6.9198
+],
+[
+80.7543,
+6.9194
+],
+[
+80.7545,
+6.9128
+],
+[
+80.7628,
+6.9087
+],
+[
+80.767,
+6.9024
+],
+[
+80.7658,
+6.8977
+],
+[
+80.7714,
+6.896
+],
+[
+80.7735,
+6.8904
+],
+[
+80.7805,
+6.8884
+],
+[
+80.7838,
+6.8892
+],
+[
+80.785,
+6.8856
+],
+[
+80.7868,
+6.8842
+],
+[
+80.7892,
+6.8863
+],
+[
+80.7922,
+6.8865
+],
+[
+80.7992,
+6.8804
+],
+[
+80.8059,
+6.8806
+],
+[
+80.8079,
+6.8789
+],
+[
+80.8136,
+6.8781
+],
+[
+80.8183,
+6.8735
+],
+[
+80.824,
+6.873
+],
+[
+80.832,
+6.8537
+],
+[
+80.8311,
+6.8502
+],
+[
+80.8336,
+6.8484
+],
+[
+80.8354,
+6.8436
+],
+[
+80.8391,
+6.8421
+],
+[
+80.8397,
+6.8388
+],
+[
+80.8381,
+6.8357
+],
+[
+80.8412,
+6.8335
+],
+[
+80.8388,
+6.8264
+],
+[
+80.8359,
+6.8279
+],
+[
+80.8339,
+6.8258
+],
+[
+80.8334,
+6.8222
+],
+[
+80.8346,
+6.8205
+],
+[
+80.8413,
+6.8195
+],
+[
+80.8427,
+6.8179
+],
+[
+80.8464,
+6.817
+],
+[
+80.8504,
+6.8131
+],
+[
+80.851,
+6.8108
+],
+[
+80.8545,
+6.8083
+],
+[
+80.8577,
+6.8092
+],
+[
+80.8639,
+6.8033
+],
+[
+80.8669,
+6.8034
+],
+[
+80.8703,
+6.8003
+],
+[
+80.8774,
+6.8002
+],
+[
+80.8821,
+6.7962
+],
+[
+80.8816,
+6.7946
+],
+[
+80.8792,
+6.7935
+],
+[
+80.8792,
+6.7922
+],
+[
+80.8852,
+6.7914
+],
+[
+80.8868,
+6.7873
+],
+[
+80.8965,
+6.7795
+],
+[
+80.9013,
+6.7787
+],
+[
+80.9035,
+6.7801
+],
+[
+80.9127,
+6.7778
+],
+[
+80.9186,
+6.778
+],
+[
+80.9203,
+6.7762
+],
+[
+80.9337,
+6.773
+],
+[
+80.9351,
+6.7712
+],
+[
+80.9427,
+6.7699
+],
+[
+80.9456,
+6.7676
+],
+[
+80.9528,
+6.7665
+],
+[
+80.9601,
+6.7691
+],
+[
+80.9626,
+6.7744
+],
+[
+80.9613,
+6.7842
+],
+[
+80.9635,
+6.7858
+],
+[
+80.9628,
+6.7889
+],
+[
+80.965,
+6.7925
+],
+[
+80.9638,
+6.7938
+],
+[
+80.9612,
+6.7937
+],
+[
+80.9609,
+6.7958
+],
+[
+80.9575,
+6.7974
+],
+[
+80.9568,
+6.7991
+],
+[
+80.9604,
+6.8037
+],
+[
+80.9638,
+6.8064
+],
+[
+80.968,
+6.8074
+],
+[
+80.9699,
+6.807
+],
+[
+80.9709,
+6.8046
+],
+[
+80.9753,
+6.8048
+],
+[
+80.982,
+6.8168
+],
+[
+80.9878,
+6.8182
+],
+[
+80.9877,
+6.8216
+],
+[
+80.9852,
+6.8249
+],
+[
+80.9876,
+6.829
+],
+[
+80.9978,
+6.8269
+],
+[
+80.9995,
+6.8286
+],
+[
+81.0019,
+6.8282
+],
+[
+81.0035,
+6.8298
+],
+[
+81.0068,
+6.8299
+],
+[
+81.0113,
+6.8328
+],
+[
+81.0158,
+6.8316
+],
+[
+81.0186,
+6.8353
+],
+[
+81.0232,
+6.8336
+],
+[
+81.0236,
+6.8351
+],
+[
+81.0212,
+6.8365
+],
+[
+81.0211,
+6.838
+],
+[
+81.025,
+6.8414
+],
+[
+81.0264,
+6.8456
+],
+[
+81.0341,
+6.844
+],
+[
+81.0395,
+6.8469
+],
+[
+81.0433,
+6.8513
+],
+[
+81.0447,
+6.855
+],
+[
+81.0428,
+6.8602
+],
+[
+81.0436,
+6.8622
+],
+[
+81.0428,
+6.863
+],
+[
+81.0396,
+6.8621
+],
+[
+81.0389,
+6.8636
+],
+[
+81.0411,
+6.868
+],
+[
+81.0458,
+6.8713
+],
+[
+81.0482,
+6.8819
+],
+[
+81.0525,
+6.8831
+],
+[
+81.0551,
+6.8795
+],
+[
+81.0597,
+6.8785
+],
+[
+81.061,
+6.8767
+],
+[
+81.0642,
+6.8801
+],
+[
+81.0654,
+6.8845
+],
+[
+81.061,
+6.8871
+],
+[
+81.0625,
+6.8887
+],
+[
+81.0625,
+6.8924
+],
+[
+81.0645,
+6.8961
+],
+[
+81.0629,
+6.903
+],
+[
+81.0613,
+6.9035
+],
+[
+81.0646,
+6.9052
+],
+[
+81.0633,
+6.9126
+],
+[
+81.061,
+6.9143
+],
+[
+81.0617,
+6.9184
+],
+[
+81.0521,
+6.9249
+],
+[
+81.0478,
+6.93
+],
+[
+81.0429,
+6.9307
+],
+[
+81.0411,
+6.9355
+],
+[
+81.0422,
+6.9411
+],
+[
+81.0365,
+6.9451
+],
+[
+81.0334,
+6.9534
+],
+[
+81.0346,
+6.955
+],
+[
+81.0375,
+6.9556
+],
+[
+81.0379,
+6.9604
+],
+[
+81.0417,
+6.9605
+],
+[
+81.0434,
+6.966
+],
+[
+81.0429,
+6.9698
+],
+[
+81.0464,
+6.9764
+],
+[
+81.046,
+6.9799
+],
+[
+81.0483,
+6.9799
+],
+[
+81.0533,
+6.9846
+],
+[
+81.0602,
+6.9796
+]
+]
+],
+[
+"マータレー線（ペーラデニヤ〜キャンディ〜マータレー）",
+[
+[
+80.591,
+7.2577
+],
+[
+80.5977,
+7.2606
+],
+[
+80.6062,
+7.2709
+],
+[
+80.6151,
+7.2759
+],
+[
+80.6332,
+7.2912
+],
+[
+80.6361,
+7.2995
+],
+[
+80.634,
+7.3061
+],
+[
+80.637,
+7.3094
+],
+[
+80.6303,
+7.3173
+],
+[
+80.6338,
+7.3208
+],
+[
+80.6327,
+7.33
+],
+[
+80.6386,
+7.3334
+],
+[
+80.6411,
+7.3379
+],
+[
+80.6527,
+7.3399
+],
+[
+80.6568,
+7.3375
+],
+[
+80.674,
+7.3425
+],
+[
+80.6781,
+7.3449
+],
+[
+80.6828,
+7.3515
+],
+[
+80.6731,
+7.3615
+],
+[
+80.6703,
+7.3628
+],
+[
+80.6698,
+7.3669
+],
+[
+80.664,
+7.3724
+],
+[
+80.6647,
+7.3753
+],
+[
+80.6621,
+7.3778
+],
+[
+80.6615,
+7.3845
+],
+[
+80.6574,
+7.3935
+],
+[
+80.6518,
+7.3969
+],
+[
+80.643,
+7.4107
+],
+[
+80.6323,
+7.4228
+],
+[
+80.631,
+7.4326
+],
+[
+80.6324,
+7.4408
+],
+[
+80.6308,
+7.4455
+],
+[
+80.631,
+7.4539
+],
+[
+80.625,
+7.4683
+]
+]
+],
+[
+"海岸線（コロンボ〜ゴール〜ベリアッタ）",
+[
+[
+79.8495,
+6.9335
+],
+[
+79.8461,
+6.9322
+],
+[
+79.8498,
+6.9222
+],
+[
+79.8465,
+6.9172
+],
+[
+79.8597,
+6.8639
+],
+[
+79.8628,
+6.8472
+],
+[
+79.8635,
+6.837
+],
+[
+79.8624,
+6.8328
+],
+[
+79.8641,
+6.8234
+],
+[
+79.8725,
+6.7996
+],
+[
+79.8777,
+6.7789
+],
+[
+79.8824,
+6.7735
+],
+[
+79.8833,
+6.7661
+],
+[
+79.887,
+6.7551
+],
+[
+79.8995,
+6.7222
+],
+[
+79.9043,
+6.7141
+],
+[
+79.9051,
+6.7059
+],
+[
+79.9146,
+6.6879
+],
+[
+79.9237,
+6.6744
+],
+[
+79.9344,
+6.6502
+],
+[
+79.9441,
+6.6214
+],
+[
+79.9589,
+6.5928
+],
+[
+79.9591,
+6.5829
+],
+[
+79.9635,
+6.5752
+],
+[
+79.9653,
+6.5665
+],
+[
+79.9656,
+6.5536
+],
+[
+79.9778,
+6.5248
+],
+[
+79.9824,
+6.51
+],
+[
+79.9806,
+6.5012
+],
+[
+79.9844,
+6.482
+],
+[
+79.9837,
+6.476
+],
+[
+80.0001,
+6.4348
+],
+[
+80.0004,
+6.4309
+],
+[
+79.9966,
+6.4226
+],
+[
+79.9977,
+6.4152
+],
+[
+80.006,
+6.3988
+],
+[
+80.0106,
+6.3797
+],
+[
+80.0102,
+6.3754
+],
+[
+80.0129,
+6.3667
+],
+[
+80.0176,
+6.3566
+],
+[
+80.0324,
+6.3336
+],
+[
+80.0453,
+6.2825
+],
+[
+80.0423,
+6.2731
+],
+[
+80.0512,
+6.2593
+],
+[
+80.0558,
+6.2411
+],
+[
+80.0543,
+6.23
+],
+[
+80.0643,
+6.2046
+],
+[
+80.0648,
+6.1923
+],
+[
+80.0893,
+6.1687
+],
+[
+80.0997,
+6.1498
+],
+[
+80.1005,
+6.136
+],
+[
+80.1022,
+6.1315
+],
+[
+80.1148,
+6.1221
+],
+[
+80.1254,
+6.1113
+],
+[
+80.128,
+6.1026
+],
+[
+80.1305,
+6.0993
+],
+[
+80.1348,
+6.0975
+],
+[
+80.1442,
+6.09
+],
+[
+80.1514,
+6.0789
+],
+[
+80.1648,
+6.0717
+],
+[
+80.1873,
+6.0543
+],
+[
+80.1937,
+6.0535
+],
+[
+80.1981,
+6.0546
+],
+[
+80.2062,
+6.0531
+],
+[
+80.2137,
+6.0402
+],
+[
+80.2145,
+6.0375
+],
+[
+80.2144,
+6.0335
+],
+[
+80.2141,
+6.0358
+],
+[
+80.2145,
+6.0375
+],
+[
+80.2145,
+6.0397
+],
+[
+80.2181,
+6.0421
+],
+[
+80.2357,
+6.0382
+],
+[
+80.2538,
+6.0162
+],
+[
+80.2603,
+6.0025
+],
+[
+80.264,
+6.0004
+],
+[
+80.2786,
+5.9988
+],
+[
+80.297,
+5.9947
+],
+[
+80.3101,
+5.9939
+],
+[
+80.3214,
+5.9908
+],
+[
+80.3459,
+5.9793
+],
+[
+80.351,
+5.9788
+],
+[
+80.3665,
+5.9722
+],
+[
+80.3736,
+5.973
+],
+[
+80.3799,
+5.9662
+],
+[
+80.3899,
+5.9661
+],
+[
+80.3961,
+5.9628
+],
+[
+80.4003,
+5.9651
+],
+[
+80.405,
+5.9656
+],
+[
+80.4083,
+5.9638
+],
+[
+80.4153,
+5.9627
+],
+[
+80.4245,
+5.9752
+],
+[
+80.4358,
+5.9753
+],
+[
+80.4492,
+5.9701
+],
+[
+80.4651,
+5.9589
+],
+[
+80.4779,
+5.9557
+],
+[
+80.4839,
+5.9504
+],
+[
+80.4853,
+5.9468
+],
+[
+80.4908,
+5.9439
+],
+[
+80.4973,
+5.9434
+],
+[
+80.511,
+5.9458
+],
+[
+80.5167,
+5.9454
+],
+[
+80.5398,
+5.9516
+],
+[
+80.6825,
+5.9742
+],
+[
+80.6902,
+5.9777
+],
+[
+80.7117,
+5.9831
+],
+[
+80.717,
+5.9872
+],
+[
+80.7224,
+5.9991
+],
+[
+80.7311,
+6.0125
+],
+[
+80.7361,
+6.0395
+],
+[
+80.7391,
+6.0449
+]
+]
+],
+[
+"北線（ポルガハウェラ〜アヌラーダプラ〜ジャフナ〜カンケーサントゥライ）",
+[
+[
+80.3017,
+7.3312
+],
+[
+80.3042,
+7.3324
+],
+[
+80.3065,
+7.3367
+],
+[
+80.3032,
+7.3403
+],
+[
+80.3019,
+7.3451
+],
+[
+80.3041,
+7.3521
+],
+[
+80.303,
+7.3631
+],
+[
+80.301,
+7.3672
+],
+[
+80.3017,
+7.3727
+],
+[
+80.2978,
+7.3829
+],
+[
+80.3006,
+7.3875
+],
+[
+80.3046,
+7.388
+],
+[
+80.3106,
+7.3912
+],
+[
+80.3116,
+7.4007
+],
+[
+80.3156,
+7.4038
+],
+[
+80.3202,
+7.4053
+],
+[
+80.3221,
+7.4077
+],
+[
+80.3237,
+7.4147
+],
+[
+80.3384,
+7.4377
+],
+[
+80.3683,
+7.4554
+],
+[
+80.3687,
+7.4687
+],
+[
+80.3703,
+7.4752
+],
+[
+80.3776,
+7.4775
+],
+[
+80.3795,
+7.4795
+],
+[
+80.3786,
+7.4999
+],
+[
+80.3801,
+7.5058
+],
+[
+80.3717,
+7.5389
+],
+[
+80.3713,
+7.5471
+],
+[
+80.3662,
+7.5602
+],
+[
+80.3616,
+7.5654
+],
+[
+80.3545,
+7.5796
+],
+[
+80.3539,
+7.5829
+],
+[
+80.3502,
+7.5881
+],
+[
+80.3503,
+7.5983
+],
+[
+80.3485,
+7.6025
+],
+[
+80.3484,
+7.6079
+],
+[
+80.3461,
+7.6128
+],
+[
+80.3485,
+7.6185
+],
+[
+80.3487,
+7.6285
+],
+[
+80.3432,
+7.6446
+],
+[
+80.3483,
+7.6528
+],
+[
+80.3491,
+7.6571
+],
+[
+80.345,
+7.6639
+],
+[
+80.3461,
+7.6698
+],
+[
+80.3439,
+7.6747
+],
+[
+80.3438,
+7.6853
+],
+[
+80.3401,
+7.6968
+],
+[
+80.3395,
+7.7038
+],
+[
+80.3297,
+7.7272
+],
+[
+80.3232,
+7.733
+],
+[
+80.3213,
+7.7385
+],
+[
+80.3206,
+7.7502
+],
+[
+80.3181,
+7.7524
+],
+[
+80.3081,
+7.7565
+],
+[
+80.3008,
+7.7666
+],
+[
+80.2984,
+7.7806
+],
+[
+80.2959,
+7.7824
+],
+[
+80.2907,
+7.7833
+],
+[
+80.2882,
+7.7858
+],
+[
+80.2838,
+7.8
+],
+[
+80.2776,
+7.8102
+],
+[
+80.2759,
+7.8169
+],
+[
+80.2764,
+7.82
+],
+[
+80.2766,
+7.8197
+],
+[
+80.277,
+7.8193
+],
+[
+80.2783,
+7.8185
+],
+[
+80.2807,
+7.8186
+],
+[
+80.277,
+7.8193
+],
+[
+80.2748,
+7.8237
+],
+[
+80.2634,
+7.8335
+],
+[
+80.2626,
+7.8399
+],
+[
+80.2566,
+7.8551
+],
+[
+80.2566,
+7.8729
+],
+[
+80.2509,
+7.8806
+],
+[
+80.2455,
+7.9151
+],
+[
+80.2494,
+7.9308
+],
+[
+80.2468,
+7.942
+],
+[
+80.2582,
+7.9637
+],
+[
+80.2656,
+7.9727
+],
+[
+80.2688,
+7.9793
+],
+[
+80.2716,
+7.9965
+],
+[
+80.2708,
+8.0131
+],
+[
+80.2767,
+8.0329
+],
+[
+80.282,
+8.0424
+],
+[
+80.2854,
+8.052
+],
+[
+80.2857,
+8.07
+],
+[
+80.2796,
+8.0789
+],
+[
+80.2771,
+8.0893
+],
+[
+80.2819,
+8.102
+],
+[
+80.2819,
+8.1113
+],
+[
+80.2856,
+8.1159
+],
+[
+80.2849,
+8.1224
+],
+[
+80.2957,
+8.1344
+],
+[
+80.3021,
+8.138
+],
+[
+80.3028,
+8.1406
+],
+[
+80.3015,
+8.1451
+],
+[
+80.3057,
+8.1626
+],
+[
+80.3083,
+8.1652
+],
+[
+80.3121,
+8.1664
+],
+[
+80.3151,
+8.17
+],
+[
+80.3199,
+8.1716
+],
+[
+80.3264,
+8.1763
+],
+[
+80.3297,
+8.1806
+],
+[
+80.3354,
+8.1829
+],
+[
+80.3377,
+8.1956
+],
+[
+80.3365,
+8.206
+],
+[
+80.3399,
+8.2137
+],
+[
+80.3443,
+8.2179
+],
+[
+80.3443,
+8.2241
+],
+[
+80.3494,
+8.2339
+],
+[
+80.3599,
+8.2446
+],
+[
+80.3684,
+8.2583
+],
+[
+80.3684,
+8.2771
+],
+[
+80.372,
+8.282
+],
+[
+80.3745,
+8.2938
+],
+[
+80.3784,
+8.3037
+],
+[
+80.3826,
+8.3086
+],
+[
+80.3934,
+8.3155
+],
+[
+80.4019,
+8.3235
+],
+[
+80.409,
+8.3334
+],
+[
+80.4117,
+8.3484
+],
+[
+80.4164,
+8.3529
+],
+[
+80.419,
+8.3613
+],
+[
+80.4167,
+8.3689
+],
+[
+80.4228,
+8.3777
+],
+[
+80.4222,
+8.3959
+],
+[
+80.4241,
+8.3979
+],
+[
+80.4298,
+8.3986
+],
+[
+80.4316,
+8.401
+],
+[
+80.4317,
+8.4117
+],
+[
+80.4332,
+8.4167
+],
+[
+80.4301,
+8.4238
+],
+[
+80.4324,
+8.4296
+],
+[
+80.4317,
+8.4361
+],
+[
+80.4327,
+8.4408
+],
+[
+80.4302,
+8.4506
+],
+[
+80.4338,
+8.4582
+],
+[
+80.4332,
+8.4634
+],
+[
+80.4358,
+8.472
+],
+[
+80.4348,
+8.4769
+],
+[
+80.4365,
+8.4818
+],
+[
+80.4361,
+8.4871
+],
+[
+80.4431,
+8.4956
+],
+[
+80.4428,
+8.5132
+],
+[
+80.4443,
+8.5211
+],
+[
+80.4465,
+8.5253
+],
+[
+80.4471,
+8.5339
+],
+[
+80.453,
+8.539
+],
+[
+80.4574,
+8.5453
+],
+[
+80.4582,
+8.5564
+],
+[
+80.4566,
+8.5627
+],
+[
+80.4588,
+8.5676
+],
+[
+80.4591,
+8.5792
+],
+[
+80.4576,
+8.5853
+],
+[
+80.4576,
+8.5922
+],
+[
+80.4621,
+8.6021
+],
+[
+80.4631,
+8.6136
+],
+[
+80.4713,
+8.6254
+],
+[
+80.472,
+8.6338
+],
+[
+80.4701,
+8.6542
+],
+[
+80.4758,
+8.6653
+],
+[
+80.4782,
+8.6774
+],
+[
+80.4776,
+8.68
+],
+[
+80.4735,
+8.6856
+],
+[
+80.4732,
+8.6889
+],
+[
+80.478,
+8.7052
+],
+[
+80.483,
+8.7122
+],
+[
+80.4866,
+8.7219
+],
+[
+80.4875,
+8.7315
+],
+[
+80.4947,
+8.7578
+],
+[
+80.494,
+8.7609
+],
+[
+80.4859,
+8.7726
+],
+[
+80.4845,
+8.7819
+],
+[
+80.4908,
+8.8073
+],
+[
+80.4927,
+8.8239
+],
+[
+80.5033,
+8.8766
+],
+[
+80.5004,
+8.8845
+],
+[
+80.5015,
+8.8937
+],
+[
+80.5069,
+8.9047
+],
+[
+80.5071,
+8.9113
+],
+[
+80.5146,
+8.9407
+],
+[
+80.5201,
+8.9495
+],
+[
+80.525,
+8.969
+],
+[
+80.5037,
+9.0142
+],
+[
+80.5023,
+9.0235
+],
+[
+80.4982,
+9.034
+],
+[
+80.493,
+9.0419
+],
+[
+80.4927,
+9.0464
+],
+[
+80.4856,
+9.0521
+],
+[
+80.4813,
+9.0592
+],
+[
+80.4665,
+9.0915
+],
+[
+80.4596,
+9.0998
+],
+[
+80.4135,
+9.1946
+],
+[
+80.4134,
+9.1972
+],
+[
+80.4175,
+9.2067
+],
+[
+80.4111,
+9.2212
+],
+[
+80.4122,
+9.2304
+],
+[
+80.3974,
+9.2508
+],
+[
+80.3992,
+9.2646
+],
+[
+80.4063,
+9.2784
+],
+[
+80.4059,
+9.2856
+],
+[
+80.4091,
+9.2947
+],
+[
+80.4069,
+9.3051
+],
+[
+80.4082,
+9.3253
+],
+[
+80.4082,
+9.3604
+],
+[
+80.4052,
+9.3707
+],
+[
+80.4074,
+9.4046
+],
+[
+80.4053,
+9.5258
+],
+[
+80.3663,
+9.5632
+],
+[
+80.3412,
+9.5975
+],
+[
+80.3252,
+9.613
+],
+[
+80.3025,
+9.6304
+],
+[
+80.2799,
+9.653
+],
+[
+80.2491,
+9.6717
+],
+[
+80.2288,
+9.6806
+],
+[
+80.2222,
+9.6816
+],
+[
+80.1964,
+9.6776
+],
+[
+80.1637,
+9.6582
+],
+[
+80.138,
+9.6514
+],
+[
+80.125,
+9.6519
+],
+[
+80.1143,
+9.6571
+],
+[
+80.1063,
+9.6573
+],
+[
+80.0925,
+9.6609
+],
+[
+80.0799,
+9.6619
+],
+[
+80.0776,
+9.6611
+],
+[
+80.0736,
+9.6565
+],
+[
+80.0542,
+9.6544
+],
+[
+80.0178,
+9.667
+],
+[
+80.0165,
+9.6702
+],
+[
+80.0285,
+9.7168
+],
+[
+80.0299,
+9.7299
+],
+[
+80.0331,
+9.7426
+],
+[
+80.0341,
+9.755
+],
+[
+80.0323,
+9.7647
+],
+[
+80.0365,
+9.7928
+],
+[
+80.0435,
+9.8123
+],
+[
+80.0454,
+9.8142
+]
+]
+],
+[
+"マンナール線（メダワッチヤ〜タライマンナール）",
+[
+[
+80.4579,
+8.5579
+],
+[
+80.412,
+8.5813
+],
+[
+80.3886,
+8.5968
+],
+[
+80.3848,
+8.6024
+],
+[
+80.3773,
+8.6075
+],
+[
+80.3396,
+8.6235
+],
+[
+80.3115,
+8.6653
+],
+[
+80.279,
+8.6871
+],
+[
+80.2273,
+8.7264
+],
+[
+80.214,
+8.7391
+],
+[
+80.1875,
+8.7487
+],
+[
+80.1787,
+8.7537
+],
+[
+80.1456,
+8.7771
+],
+[
+80.1261,
+8.7941
+],
+[
+80.0825,
+8.8099
+],
+[
+80.0578,
+8.8318
+],
+[
+80.0299,
+8.8418
+],
+[
+80.0251,
+8.8449
+],
+[
+80.0146,
+8.8561
+],
+[
+79.9536,
+8.909
+],
+[
+79.9451,
+8.9185
+],
+[
+79.934,
+8.9247
+],
+[
+79.91,
+8.9451
+],
+[
+79.9024,
+8.9496
+],
+[
+79.8937,
+8.964
+],
+[
+79.8933,
+8.9769
+],
+[
+79.8768,
+9.0136
+],
+[
+79.8209,
+9.0843
+],
+[
+79.797,
+9.0873
+],
+[
+79.7315,
+9.0903
+],
+[
+79.7286,
+9.0932
+],
+[
+79.7296,
+9.1008
+]
+]
+],
+[
+"プッタラム線（ラーガマ〜ネゴンボ〜プッタラム）",
+[
+[
+79.9212,
+7.0307
+],
+[
+79.9202,
+7.0326
+],
+[
+79.9159,
+7.0336
+],
+[
+79.9137,
+7.0373
+],
+[
+79.9052,
+7.044
+],
+[
+79.9005,
+7.0511
+],
+[
+79.8999,
+7.0555
+],
+[
+79.897,
+7.0597
+],
+[
+79.892,
+7.0781
+],
+[
+79.8936,
+7.0859
+],
+[
+79.8912,
+7.0915
+],
+[
+79.8906,
+7.1013
+],
+[
+79.8875,
+7.1149
+],
+[
+79.8787,
+7.1425
+],
+[
+79.8779,
+7.1498
+],
+[
+79.8643,
+7.1863
+],
+[
+79.8589,
+7.1967
+],
+[
+79.8448,
+7.2018
+],
+[
+79.8411,
+7.2063
+],
+[
+79.8484,
+7.2295
+],
+[
+79.8475,
+7.2433
+],
+[
+79.8589,
+7.2678
+],
+[
+79.8603,
+7.2732
+],
+[
+79.8603,
+7.2937
+],
+[
+79.8639,
+7.3096
+],
+[
+79.8627,
+7.325
+],
+[
+79.8643,
+7.3358
+],
+[
+79.8623,
+7.3521
+],
+[
+79.8567,
+7.3686
+],
+[
+79.8561,
+7.3737
+],
+[
+79.8592,
+7.3911
+],
+[
+79.8634,
+7.3987
+],
+[
+79.8663,
+7.4136
+],
+[
+79.8583,
+7.4284
+],
+[
+79.8597,
+7.4374
+],
+[
+79.8555,
+7.4499
+],
+[
+79.8551,
+7.4577
+],
+[
+79.8454,
+7.4748
+],
+[
+79.8399,
+7.5042
+],
+[
+79.8292,
+7.5206
+],
+[
+79.8096,
+7.5574
+],
+[
+79.8003,
+7.5644
+],
+[
+79.7923,
+7.5728
+],
+[
+79.791,
+7.5761
+],
+[
+79.7942,
+7.586
+],
+[
+79.8016,
+7.5883
+],
+[
+79.8122,
+7.5977
+],
+[
+79.8247,
+7.5988
+],
+[
+79.8285,
+7.6029
+],
+[
+79.8293,
+7.6819
+],
+[
+79.8281,
+7.7085
+],
+[
+79.8321,
+7.7243
+],
+[
+79.8279,
+7.7472
+],
+[
+79.8289,
+7.7752
+],
+[
+79.8252,
+7.7999
+],
+[
+79.8204,
+7.8617
+],
+[
+79.8158,
+7.8746
+],
+[
+79.8152,
+7.8801
+],
+[
+79.8261,
+7.9229
+],
+[
+79.8256,
+7.9298
+],
+[
+79.8332,
+7.9849
+],
+[
+79.8374,
+7.9985
+],
+[
+79.8362,
+8.0176
+],
+[
+79.8402,
+8.0297
+],
+[
+79.8395,
+8.043
+],
+[
+79.8414,
+8.0687
+],
+[
+79.8453,
+8.0787
+],
+[
+79.8578,
+8.0941
+],
+[
+79.8611,
+8.1043
+],
+[
+79.8668,
+8.1646
+],
+[
+79.8667,
+8.231
+],
+[
+79.8643,
+8.2404
+]
+]
+],
+[
+"バッティカロア線（マホ〜ガルオヤ〜バッティカロア）",
+[
+[
+80.2807,
+7.8186
+],
+[
+80.2952,
+7.8269
+],
+[
+80.3064,
+7.8279
+],
+[
+80.3113,
+7.8304
+],
+[
+80.3178,
+7.8285
+],
+[
+80.3233,
+7.8308
+],
+[
+80.3315,
+7.8316
+],
+[
+80.3355,
+7.8452
+],
+[
+80.3385,
+7.8467
+],
+[
+80.3467,
+7.8469
+],
+[
+80.3516,
+7.854
+],
+[
+80.3707,
+7.8572
+],
+[
+80.3787,
+7.869
+],
+[
+80.3892,
+7.8737
+],
+[
+80.4015,
+7.8844
+],
+[
+80.403,
+7.8913
+],
+[
+80.4063,
+7.8979
+],
+[
+80.4223,
+7.9059
+],
+[
+80.4374,
+7.9095
+],
+[
+80.4522,
+7.9489
+],
+[
+80.4607,
+7.9566
+],
+[
+80.4643,
+7.9633
+],
+[
+80.4709,
+7.9658
+],
+[
+80.4767,
+7.9702
+],
+[
+80.4785,
+7.9749
+],
+[
+80.4824,
+7.9795
+],
+[
+80.508,
+7.9891
+],
+[
+80.5086,
+7.9977
+],
+[
+80.5124,
+8.0063
+],
+[
+80.5224,
+8.0099
+],
+[
+80.531,
+8.0233
+],
+[
+80.5303,
+8.0282
+],
+[
+80.5314,
+8.033
+],
+[
+80.5263,
+8.041
+],
+[
+80.5267,
+8.0442
+],
+[
+80.5442,
+8.0517
+],
+[
+80.5512,
+8.0588
+],
+[
+80.571,
+8.0604
+],
+[
+80.5792,
+8.0584
+],
+[
+80.6157,
+8.0611
+],
+[
+80.6282,
+8.0633
+],
+[
+80.6429,
+8.0686
+],
+[
+80.6722,
+8.0692
+],
+[
+80.6905,
+8.0646
+],
+[
+80.705,
+8.0578
+],
+[
+80.7188,
+8.0595
+],
+[
+80.7278,
+8.0519
+],
+[
+80.7344,
+8.0487
+],
+[
+80.7375,
+8.0491
+],
+[
+80.7472,
+8.0543
+],
+[
+80.7638,
+8.0594
+],
+[
+80.7765,
+8.0552
+],
+[
+80.7795,
+8.0571
+],
+[
+80.7849,
+8.0646
+],
+[
+80.7878,
+8.08
+],
+[
+80.7956,
+8.0916
+],
+[
+80.8113,
+8.1049
+],
+[
+80.8261,
+8.1293
+],
+[
+80.8371,
+8.1441
+],
+[
+80.8401,
+8.1455
+],
+[
+80.8466,
+8.1457
+],
+[
+80.8602,
+8.1386
+],
+[
+80.8678,
+8.1376
+],
+[
+80.8703,
+8.1394
+],
+[
+80.8682,
+8.1374
+],
+[
+80.877,
+8.1309
+],
+[
+80.8784,
+8.125
+],
+[
+80.8757,
+8.1162
+],
+[
+80.8768,
+8.1053
+],
+[
+80.8858,
+8.0729
+],
+[
+80.8882,
+8.0689
+],
+[
+80.8992,
+8.0642
+],
+[
+80.9119,
+8.0635
+],
+[
+80.9169,
+8.0645
+],
+[
+80.9308,
+8.0632
+],
+[
+80.9353,
+8.0577
+],
+[
+80.9455,
+8.0505
+],
+[
+80.9575,
+8.0277
+],
+[
+80.9786,
+8.0125
+],
+[
+80.9929,
+7.9906
+],
+[
+81.017,
+7.9776
+],
+[
+81.0195,
+7.9519
+],
+[
+81.0351,
+7.9278
+],
+[
+81.0589,
+7.9056
+],
+[
+81.071,
+7.9064
+],
+[
+81.0874,
+7.9135
+],
+[
+81.0939,
+7.9135
+],
+[
+81.1017,
+7.9104
+],
+[
+81.1086,
+7.91
+],
+[
+81.1295,
+7.9055
+],
+[
+81.1467,
+7.9079
+],
+[
+81.1566,
+7.9137
+],
+[
+81.1899,
+7.9233
+],
+[
+81.2174,
+7.9372
+],
+[
+81.2341,
+7.9406
+],
+[
+81.2883,
+7.963
+],
+[
+81.3299,
+7.9632
+],
+[
+81.3785,
+7.9661
+],
+[
+81.4423,
+7.9488
+],
+[
+81.4721,
+7.9435
+],
+[
+81.4913,
+7.944
+],
+[
+81.5205,
+7.9165
+],
+[
+81.549,
+7.9016
+],
+[
+81.5574,
+7.8927
+],
+[
+81.5605,
+7.8641
+],
+[
+81.5537,
+7.8392
+],
+[
+81.5599,
+7.8201
+],
+[
+81.5867,
+7.7997
+],
+[
+81.5936,
+7.793
+],
+[
+81.6275,
+7.7701
+],
+[
+81.6576,
+7.7553
+],
+[
+81.6821,
+7.7459
+],
+[
+81.6959,
+7.7274
+],
+[
+81.6995,
+7.7242
+]
+]
+],
+[
+"トリンコマリー線（ガルオヤ〜トリンコマリー）",
+[
+[
+80.8703,
+8.1394
+],
+[
+80.8758,
+8.1469
+],
+[
+80.8803,
+8.1599
+],
+[
+80.8857,
+8.1621
+],
+[
+80.8926,
+8.1722
+],
+[
+80.9018,
+8.1994
+],
+[
+80.9159,
+8.213
+],
+[
+80.9227,
+8.2226
+],
+[
+80.9264,
+8.2354
+],
+[
+80.9406,
+8.2677
+],
+[
+80.9548,
+8.3067
+],
+[
+80.9579,
+8.3104
+],
+[
+80.967,
+8.3154
+],
+[
+80.9735,
+8.3225
+],
+[
+80.9784,
+8.3252
+],
+[
+81.0099,
+8.3604
+],
+[
+81.0235,
+8.3831
+],
+[
+81.0375,
+8.4177
+],
+[
+81.0757,
+8.4612
+],
+[
+81.1175,
+8.5396
+],
+[
+81.125,
+8.5409
+],
+[
+81.1492,
+8.5513
+],
+[
+81.1558,
+8.5497
+],
+[
+81.1721,
+8.5391
+],
+[
+81.1775,
+8.54
+],
+[
+81.1911,
+8.5486
+],
+[
+81.1921,
+8.5525
+],
+[
+81.1897,
+8.5582
+],
+[
+81.189,
+8.5642
+],
+[
+81.192,
+8.5696
+],
+[
+81.1928,
+8.5756
+],
+[
+81.1995,
+8.5828
+],
+[
+81.2036,
+8.584
+],
+[
+81.2094,
+8.5822
+],
+[
+81.2134,
+8.5858
+],
+[
+81.2179,
+8.5874
+],
+[
+81.2285,
+8.5836
+]
+]
+],
+[
+"ケラニ谷線（マラダーナ〜アヴィッサーウェッラ）",
+[
+[
+79.8678,
+6.93
+],
+[
+79.8748,
+6.9321
+],
+[
+79.8822,
+6.9218
+],
+[
+79.8815,
+6.9188
+],
+[
+79.8846,
+6.9132
+],
+[
+79.8779,
+6.8971
+],
+[
+79.8792,
+6.887
+],
+[
+79.8829,
+6.8842
+],
+[
+79.8831,
+6.8771
+],
+[
+79.8858,
+6.8739
+],
+[
+79.8898,
+6.8721
+],
+[
+79.893,
+6.8723
+],
+[
+79.8992,
+6.8689
+],
+[
+79.9046,
+6.8631
+],
+[
+79.9123,
+6.862
+],
+[
+79.9155,
+6.8567
+],
+[
+79.916,
+6.8529
+],
+[
+79.9217,
+6.8523
+],
+[
+79.9303,
+6.8455
+],
+[
+79.9339,
+6.8451
+],
+[
+79.9458,
+6.8479
+],
+[
+79.9528,
+6.8478
+],
+[
+79.9548,
+6.8459
+],
+[
+79.9612,
+6.8455
+],
+[
+79.9644,
+6.8428
+],
+[
+79.9719,
+6.8438
+],
+[
+79.9738,
+6.8455
+],
+[
+79.9777,
+6.84
+],
+[
+79.9797,
+6.8435
+],
+[
+79.9887,
+6.8438
+],
+[
+79.9915,
+6.8459
+],
+[
+79.9936,
+6.8455
+],
+[
+79.9986,
+6.8475
+],
+[
+80.0038,
+6.8457
+],
+[
+80.0066,
+6.8465
+],
+[
+80.0145,
+6.8453
+],
+[
+80.0181,
+6.8474
+],
+[
+80.0259,
+6.8465
+],
+[
+80.0282,
+6.8484
+],
+[
+80.0305,
+6.8472
+],
+[
+80.0388,
+6.8469
+],
+[
+80.0443,
+6.8433
+],
+[
+80.0637,
+6.8429
+],
+[
+80.0725,
+6.8444
+],
+[
+80.0785,
+6.8409
+],
+[
+80.0816,
+6.837
+],
+[
+80.0892,
+6.8403
+],
+[
+80.0918,
+6.8431
+],
+[
+80.1036,
+6.8422
+],
+[
+80.1087,
+6.8491
+],
+[
+80.1103,
+6.8557
+],
+[
+80.1177,
+6.8698
+],
+[
+80.1182,
+6.8737
+],
+[
+80.1219,
+6.8747
+],
+[
+80.1251,
+6.8797
+],
+[
+80.124,
+6.8826
+],
+[
+80.1235,
+6.8896
+],
+[
+80.1245,
+6.892
+],
+[
+80.1233,
+6.8967
+],
+[
+80.1286,
+6.9041
+],
+[
+80.1329,
+6.9067
+],
+[
+80.1358,
+6.9203
+],
+[
+80.1345,
+6.9264
+],
+[
+80.1349,
+6.9325
+],
+[
+80.1383,
+6.9425
+],
+[
+80.1409,
+6.9431
+],
+[
+80.1442,
+6.9407
+],
+[
+80.147,
+6.942
+],
+[
+80.1564,
+6.9396
+],
+[
+80.1611,
+6.9401
+],
+[
+80.1731,
+6.9361
+],
+[
+80.1833,
+6.9357
+],
+[
+80.1889,
+6.9336
+],
+[
+80.19,
+6.935
+],
+[
+80.1922,
+6.9347
+],
+[
+80.1932,
+6.939
+],
+[
+80.1963,
+6.9409
+],
+[
+80.1998,
+6.9483
+],
+[
+80.2058,
+6.9544
+]
+]
+],
+[
+"ミヒンタレー支線",
+[
+[
+80.4318,
+8.3579
+],
+[
+80.4424,
+8.3578
+],
+[
+80.4467,
+8.3597
+],
+[
+80.453,
+8.3664
+],
+[
+80.4604,
+8.3819
+],
+[
+80.4633,
+8.3844
+],
+[
+80.4668,
+8.3851
+],
+[
+80.4838,
+8.378
+],
+[
+80.488,
+8.3815
+],
+[
+80.4912,
+8.3823
+],
+[
+80.4946,
+8.3768
+],
+[
+80.4975,
+8.3758
+],
+[
+80.5009,
+8.3717
+],
+[
+80.5018,
+8.3662
+]
+]
+]
+]
+}
+]
+}

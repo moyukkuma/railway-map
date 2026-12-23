@@ -312,5 +312,19 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "bd": {
+  "name": "バングラデシュ",
+  "url": "https://download.geofabrik.de/asia/bangladesh-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "lk": {
+  "name": "スリランカ",
+  "url": "https://download.geofabrik.de/asia/sri-lanka-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
  }
 }
