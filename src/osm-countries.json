@@ -59,5 +59,37 @@
   "url": "https://download.geofabrik.de/asia/china/inner-mongolia/inner-mongolia-latest.osm.pbf",
   "spurs": true,
   "routes": true
+ },
+ "bj": {
+  "name": "北京市",
+  "url": "https://download.geofabrik.de/asia/china/beijing/beijing-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "tj": {
+  "name": "天津市",
+  "url": "https://download.geofabrik.de/asia/china/tianjin/tianjin-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "he": {
+  "name": "河北省",
+  "url": "https://download.geofabrik.de/asia/china/hebei/hebei-latest.osm.pbf",
+  "spurs": true,
+  "routes": true
+ },
+ "js": {
+  "name": "江蘇省",
+  "url": "https://download.geofabrik.de/asia/china/jiangsu/jiangsu-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "hold": true
+ },
+ "sh": {
+  "name": "上海市",
+  "url": "https://download.geofabrik.de/asia/china/shanghai/shanghai-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "hold": true
  }
 }
