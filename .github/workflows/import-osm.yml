@@ -4,7 +4,7 @@ name: OSM取り込み
 on:
   push:
     branches: [main]
-    paths: [src/osm-countries.json]
+    paths: [src/osm-countries.json, src/osm-freight.json]
   workflow_dispatch:
     inputs:
       refresh:
@@ -23,6 +23,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install osmium==4.4.0 shapely==2.2.0 tippecanoe==2.72.0
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
       - name: 取り込み
         env:
           REFRESH: ${{ inputs.refresh }}

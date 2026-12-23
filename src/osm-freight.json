@@ -1,0 +1,12 @@
+{
+ "jp": {"against": ["hokkaido","tohoku","kanto","chubu","kinki","chugoku","shikoku","kyushu"], "urls": [
+  "https://download.geofabrik.de/asia/japan/hokkaido/hokkaido-latest.osm.pbf",
+  "https://download.geofabrik.de/asia/japan/tohoku/tohoku-latest.osm.pbf",
+  "https://download.geofabrik.de/asia/japan/kanto/kanto-latest.osm.pbf",
+  "https://download.geofabrik.de/asia/japan/chubu/chubu-latest.osm.pbf",
+  "https://download.geofabrik.de/asia/japan/kansai/kansai-latest.osm.pbf",
+  "https://download.geofabrik.de/asia/japan/chugoku/chugoku-latest.osm.pbf",
+  "https://download.geofabrik.de/asia/japan/shikoku/shikoku-latest.osm.pbf",
+  "https://download.geofabrik.de/asia/japan/kyushu/kyushu-latest.osm.pbf"]},
+ "taiwan": {"against": ["taiwan"], "urls": ["https://download.geofabrik.de/asia/taiwan/taiwan-latest.osm.pbf"]}
+}
