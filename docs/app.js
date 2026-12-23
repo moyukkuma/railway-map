@@ -6,15 +6,15 @@ const LAND='#f7f8f5',INK='#14211f',FONT=['Noto Sans Bold'];
 /* ---- 線の描き方。[色, 太さ, 破線(px), 丸い端]。色 null は路線の色 ---- */
 const STYLE={
  unbuilt:[[LAND,6],[0,3,[9,4,2,4]]],abolished:[[LAND,6.5],[0,4,[8,5]]],planned:[[LAND,6],[0,3.4,[.1,6],1]],suspended:[[LAND,6.5],[0,4,[2,5]]],
- freight:[[LAND,5],[0,3]],former:[[LAND,6.5],[0,4.2,[14,4]]],active:[[LAND,6.6],[0,4.6]],hsr:[[0,7],[LAND,2,[7,5]]],
+ freight:[[LAND,7.5],[0,1.8],[0,6.4,[1.7,5.6]]],former:[[LAND,6.5],[0,4.2,[14,4]]],active:[[LAND,6.6],[0,4.6]],hsr:[[0,7],[LAND,2,[7,5]]],
  construction:[[0,6.5,[10,6]],[LAND,2.4,[10,6]]],road:[[LAND,5],[0,3.2,[.1,6],1]],reused:[[0,7],[LAND,2.6]],dedicated:[[0,7],[LAND,2.6]]};
 const ORDER=Object.keys(STYLE);
-const STATUS={active:'現役',hsr:'新幹線・高速鉄道',partial:'一部廃止',suspended:'運休中',abolished:'廃止',freight:'貨物線',dedicated:'BRT専用道（廃線跡を転用）',road:'BRTの一般道区間',reused:'廃線跡をBRT専用道に転用',former:'旧日本領の路線（いまはロシアの鉄道）',construction:'建設中',planned:'計画中',unbuilt:'未成線（計画・建設が止まった線）',brt:'BRT'};
-const KINDS=[['a','現役'],['x','廃線'],['p','計画・建設中・未成線'],['b','BRT']];
+const STATUS={active:'現役',hsr:'新幹線・高速鉄道',partial:'一部廃止',suspended:'運休中',abolished:'廃止',freight:'貨物線・専用線',dedicated:'BRT専用道（廃線跡を転用）',road:'BRTの一般道区間',reused:'廃線跡をBRT専用道に転用',former:'旧日本領の路線（いまはロシアの鉄道）',construction:'建設中',planned:'計画中',unbuilt:'未成線（計画・建設が止まった線）',brt:'BRT'};
+const KINDS=[['a','現役'],['f','貨物線'],['x','廃線'],['p','計画・建設中・未成線'],['b','BRT']];
 const BASES=[['osm','地図'],['photo','衛星・航空写真'],['y1974','1974〜78年の写真'],['y1961','1961〜69年の写真'],['y1945','1945〜50年の写真'],['plain','白地図']];
 const GSI='<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>',EOX='<a href="https://cloudless.eox.at">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)';
 const store={get(k){try{return localStorage.getItem('railmap.'+k)}catch(_){return null}},set(k,v){try{localStorage.setItem('railmap.'+k,v)}catch(_){}}};
-let I,map,base=store.get('base')||'osm',on=new Set(store.get('on')??'axpb'),curLine='',lines=[],byId=new Map(),panel='',ofm;
+let I,map,base=store.get('base')||'osm',on=new Set(store.get('on2')??'afxpb'),curLine='',lines=[],byId=new Map(),panel='',ofm;
 if(!BASES.some(b=>b[0]===base))base='osm';
 const V=()=>'?v='+encodeURIComponent(I.built),cache=new Map();
 function getJSON(u){if(!cache.has(u)){const p=fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.json()});p.catch(()=>cache.delete(u));cache.set(u,p)}return cache.get(u)}
@@ -45,7 +45,7 @@ const pm=f=>'pmtiles://'+new URL(f+V(),location.href).href;
 const width=w=>['interpolate',['linear'],['zoom'],3,w*.24,6,w*.42,9,w*.75,12,w,16,w*1.5];
 const kindF=()=>['in',['get','g'],['literal',[...on,'-']]];
 const stF=()=>['any',...[...on].map(k=>['in',k,['get','g']]),false];
-const NAME=['concat',['get','n'],['match',['get','s'],'abolished','（廃止）','former','（旧）','construction','（建設中）','planned','（計画）','unbuilt','（未成）','']];
+const NAME=['concat',['get','n'],['match',['get','s'],'abolished','（廃止）','freight',['case',['in','貨物',['get','n']],'','（貨物）'],'former','（旧）','construction','（建設中）','planned','（計画）','unbuilt','（未成）','']];
 function railLayers(){
  const L=[],T=I.tilesets.map(t=>t.id),src=t=>({source:'r-'+t,'source-layer':'lines'}),ss=t=>({source:'r-'+t,'source-layer':'stations'});
  for(const t of T)L.push({id:'hi-'+t,type:'line',...src(t),filter:['==',['get','id'],curLine],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#ffd400','line-width':width(17),'line-opacity':.85}});
@@ -94,7 +94,7 @@ function pLayers(){open(`<h2>地図と線の種類</h2><h3>背景</h3><div class
  <h3>線の見分け方</h3><ul class="key">${I.legend.map(([s,t])=>`<li>${samp(s)}${esc(t)}</li>`).join('')}</ul><p class="small">線の形が種類、色が路線です。韓国と北朝鮮の駅のカタカナの読みは、ハングルから自動で変換した目安です。広い範囲を見ているあいだは幹線だけを描き、拡大すると私鉄・廃線・駅が出ます。経路が推定の線は少し薄く描いています。</p>
  <h3>このマップのデータ</h3><p class="small">${I.count.toLocaleString()}路線。データの更新：${esc(I.built)}</p><ul class="small">${I.tilesets.map(t=>`<li>${esc(t.name)}：${t.attribution}${t.nc?'。商用利用はできません':''}</li>`).join('')}${Object.values(I.extraCredits||{}).map(c=>`<li>${c}</li>`).join('')}<li>背景：<a href="https://openfreemap.org">OpenFreeMap</a>、${GSI}、${EOX}、<a href="https://www.naturalearthdata.com/">Natural Earth</a></li><li>廃線・計画線の一部は、駅や地名をつないだ概略の経路です</li></ul>`,'layers')}
 function pViews(){open(`<h2>地域</h2>${I.viewGroups.map(([g,v])=>`<h3>${esc(g)}</h3><div class="chips">${v.map(k=>`<button type="button" data-view="${esc(k)}">${esc(I.views.find(x=>x[0]===k)[1])}</button>`).join('')}</div>`).join('')}`,'views')}
-const SORT=[['現役の路線',l=>!['abolished','planned','construction','unbuilt'].includes(l.status)],['廃線',l=>l.status==='abolished'],['計画・建設中・未成線',()=>true]];
+const SORT=[['現役の路線',l=>!['abolished','planned','construction','unbuilt','freight'].includes(l.status)],['貨物線・専用線',l=>l.status==='freight'],['廃線',l=>l.status==='abolished'],['計画・建設中・未成線',()=>true]];
 function pList(){
  const gs=[['新幹線・高速鉄道',lines.filter(l=>l.hsr)]];
  for(const r of I.regions){let ls=lines.filter(l=>l.region===r.id);for(const [t,f] of SORT){const m=ls.filter(f);ls=ls.filter(l=>!f(l));if(m.length)gs.push([`${r.name}　${t}`,m])}}
@@ -163,7 +163,7 @@ function click(e){
 $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
  if(D.line)select(D.line);
  else if(D.base){base=D.base;store.set('base',base);restyle();pLayers()}
- else if(D.on){on.has(D.on)?on.delete(D.on):on.add(D.on);store.set('on',[...on].join(''));restyle();b.setAttribute('aria-pressed',on.has(D.on))}
+ else if(D.on){on.has(D.on)?on.delete(D.on):on.add(D.on);store.set('on2',[...on].join(''));restyle();b.setAttribute('aria-pressed',on.has(D.on))}
  else if(D.view){size(false);fit(I.views.find(v=>v[0]===D.view)[2])}
  else if(D.st){const s=JSON.parse(D.st);station(s[0],[s[1],s[2]],s[5].split(',')).then(()=>map.easeTo({center:[s[1],s[2]],zoom:Math.max(map.getZoom(),13),padding:pad()}))}
  else if(D.ll){const ll=D.ll.split(',').map(Number);setSel(ll);size(false);map.easeTo({center:ll,zoom:Math.max(map.getZoom(),13),padding:pad()})}});

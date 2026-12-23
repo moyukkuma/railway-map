@@ -60,6 +60,8 @@ def apply(root,region,ls):
             h=L.get('han') or '';q=k[:-1] if k.endswith('선') else k
             n=L['name'] if un else jn(h) if h and not HG.search(h) else han[q]+'線' if q in han else jn(L['name'])
             if HG.search(n): miss.add('線:'+k);n=re.sub('ソン$','線',kana(n))
+        if v.get('status') or un and O.get('unnamed') and L['status']=='active' and '地下鉄' not in L['name'] and 'レール' not in L['name'] and '路面電車' not in L['name']:   # 旅客列車のない線を貨物線にする
+            z=v.get('status') or O['unnamed'];L=dict(L,status=z if L['status']=='active' else L['status'],paths=[dict(p,status=z) if p['status']=='active' else p for p in L['paths']]);L.pop('trunk',None)
         if un and CL: L=dict(L,paths=[p for p in L['paths'] if CL.contains(LineString(p['coords']).interpolate(.5,normalized=True))])
         dead=L['status']=='abolished'
         e=G.setdefault((n,dead),dict(L,name=n,paths=[],branches=[],_s={},_n=[],_o=[]))

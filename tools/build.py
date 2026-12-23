@@ -11,7 +11,7 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SRC=ROOT+'/src/
 cfg=json.load(open(SRC+'config.json'));SHARD=40
 J=lambda o,p:(os.makedirs(os.path.dirname(p),exist_ok=True),json.dump(o,open(p,'w'),ensure_ascii=False,separators=(',',':')))
 rd=lambda p:[round(p[0],5),round(p[1],5)]
-GROUP=dict(active='a',hsr='a',freight='a',suspended='a',former='a',dedicated='b',road='b',reused='b',abolished='x',construction='p',planned='p',unbuilt='p')
+GROUP=dict(active='a',hsr='a',freight='f',suspended='a',former='a',dedicated='b',road='b',reused='b',abolished='x',construction='p',planned='p',unbuilt='p')
 def merged(paths):
     """同じ種類の細切れの線をつなぐ（破線の乱れと路線名の途切れを防ぐ）"""
     g=collections.OrderedDict()
@@ -67,7 +67,7 @@ for f in files:
     allst+=[dict(m,region=region,ts=ts) for m in stations(ls)]
     cats.append(dict(key=region+'.'+ts,region=region,ts=ts,count=len(ls)))
 # 地域やデータの種類をまたいで同じ駅があるときは、現役の駅を代表にして1つだけ描く
-PR=dict(active=0,freight=1,suspended=2,brt=3,abolished=4);SG=dict(brt='b',abolished='x',construction='p',planned='p',unbuilt='p')
+PR=dict(active=0,freight=1,suspended=2,brt=3,abolished=4);SG=dict(brt='b',freight='f',abolished='x',construction='p',planned='p',unbuilt='p')
 by=collections.defaultdict(list);keep=[]
 for m in sorted(allst,key=lambda m:(PR.get(m['st'],5),m['rank'])):
     c=math.cos(math.radians(m['y']));o=next((o for o in by[m['name']] if math.hypot((o['x']-m['x'])*c,o['y']-m['y'])<.0045),None)
