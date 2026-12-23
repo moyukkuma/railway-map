@@ -46,7 +46,6 @@
   "url": "https://download.geofabrik.de/asia/china/jilin/jilin-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "hold": true,
   "area": "Q45208"
  },
  "hl": {

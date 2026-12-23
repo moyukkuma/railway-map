@@ -43,7 +43,7 @@ def apply(root,region,ls):
         if HG.search(n): n=kana(re.sub(r'\(.*?\)|역$','',n).strip()) or n
         r=dict(name=n,ll=s['ll'],status='abolished' if '폐지' in k else s['status'],rank=v.get('rank',s['rank']),_k=k)
         y=kana(re.sub(r'\(.*?\)|역$','',k).strip())
-        if y and HG.search(k) and y!=n: r['kana']=y
+        if y and HG.search(k) and y!=n and O.get('script')!='zh': r['kana']=y
         r['note']='、'.join(x for x in[f"旧名は{old}" if old and old!=n else '',f"{O['native']}：{k.replace('(폐지)','')}" if k!=n and k!=n+'駅' else ''] if x)
         return r
     city=lambda L:any(w in LO.get(L.get('native') or L['name'],{}).get('name','') for w in('地下鉄','路面電車'));CITY={}
