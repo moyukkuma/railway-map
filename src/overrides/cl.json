@@ -1,0 +1,4359 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Ferrocarril Antofagasta-Salta": {
+"name": "アントファガスタ〜ソコンパ線（アルゼンチン・サルタ方面）",
+"color": "#c84a3a",
+"text": "標高約3,880mのソコンパ峠をこえて、アルゼンチンのサルタへつながる線です。1948年に開業しました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril Arica - La Paz": {
+"name": "アリカ〜ラ・パス鉄道（チリの区間）",
+"color": "#3a7a5a",
+"text": "1913年に開業した、ボリビアのラ・パスへ行く線路の幅1000mmの線です。標高約4,250mの所を通ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril Salitrero de Tarapacá": {
+"name": "硝石鉄道（イキケ・ピサグア）",
+"color": "#a08a5a",
+"text": "19世紀の終わりから、肥料や火薬になる「硝石」を、砂漠の工場から港へ運んだ鉄道です。世界遺産のハンバーストーンなどの硝石工場の近くを通っていました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril Tacna - Arica": {
+"name": "アリカ〜タクナ鉄道",
+"color": "#2a8a8a",
+"text": "1856年に開業した、ペルーのタクナとチリのアリカを結ぶ鉄道です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril de Antofagasta a Bolivia": {
+"name": "アントファガスタ〜ボリビア鉄道（FCAB）",
+"color": "#d0502a",
+"text": "港町アントファガスタから、アンデスの高い所のオジャグエを通ってボリビアへ行く線です。1873年に硝石を運ぶために始まり、いまは銅などを運びます。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril de Iquique a Pintados": {
+"name": "イキケ〜ピンタドス線",
+"color": "#a0603a",
+"text": "港町イキケから、砂漠の台地へ登る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril de Valparaíso a Santiago": {
+"name": "サンティアゴ〜バルパライソ鉄道",
+"color": "#2a7a4a",
+"text": "首都と港町バルパライソを結ぶ、1863年に全部が開業した線です。いまは、バルパライソ〜リマチェを通勤の電車が走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+],
+"future": "サンティアゴとバルパライソを、新しい列車でつなぐ案があります。"
+},
+"Longitudinal Norte": {
+"name": "北の縦断鉄道（使われている区間）",
+"color": "#c0702a",
+"text": "砂漠を南北に走る、線路の幅1000mmの線です。鉄の石などを運ぶ貨物列車が、一部の区間を走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Longitudinal Sur": {
+"name": "サンティアゴ〜テムコ〜プエルト・モント線（南の縦断鉄道）",
+"color": "#1a5aa0",
+"text": "国を南へたてに走る、いちばん大事な線です。1913年にプエルト・モントまで開業しました。お客さんの長い距離の列車は、チジャンの方まで速い電車が走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Línea Central Norte": {
+"name": "ラ・カレラ〜イキケ線（北の縦断鉄道・中央の区間）",
+"color": "#b0602a",
+"text": "首都の北のラ・カレラから、乾いた砂漠の北へのびた、線路の幅1000mmのとても長い線です。1970年代にお客さんの列車がなくなり、多くの区間が使われていません。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Línea Central Sur": {
+"name": "南の縦断鉄道の昔の線路など",
+"color": "#6a7a9a",
+"text": "付けかえで残った線路などです。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Concepción - Curanilahue": {
+"name": "コンセプシオン〜コロネル〜クラニラウエ線",
+"color": "#5a5a8a",
+"text": "石炭の町を通る線です。1889年に、長さ約1.9kmのビオビオ川の橋といっしょに開業しました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+],
+"future": "ビオビオ川に、新しい鉄道の橋を造っています。"
+},
+"Ramal San Rosendo - Talcahuano": {
+"name": "サン・ロセンド〜タルカワノ線（ビオビオ川の線）",
+"color": "#3a6aa0",
+"text": "ビオビオ川に沿って、コンセプシオンへ行く線です。通勤の電車が走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Santiago - Cartagena": {
+"name": "サンティアゴ〜メリピジャ〜カルタヘナ線",
+"color": "#8a5a2a",
+"text": "海の町カルタヘナへ行った線です。いまは貨物列車が走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+],
+"future": "サンティアゴ〜メリピジャに、新しい近郊の電車を走らせる工事が進んでいます。"
+},
+"San Rosendo – Talcahuano": {
+"name": "サン・ロセンド〜タルカワノ線（ビオビオ川の線）",
+"color": "#3a6aa0",
+"text": "ビオビオ川に沿って、コンセプシオンへ行く線です。通勤の電車が走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"402": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"472": {
+"name": "番号だけの昔の線路（チリ）",
+"color": "#8a8078",
+"text": "名前のかわりに番号が登録されている、使われていない線路です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ruta 181 CH": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ascensor Artillería": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Barón": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Bellavista": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Carlos van Buren": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Cerro 18": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Cerro La Cruz": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Concepción": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Condominium": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Condominium Reñaca": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Espíritu Santo": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Florida": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Larraín": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Las Cañas": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Las Delicias": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Lecheros": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Los Lilenes": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Mariposa": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Merced": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Monjas": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Panteón": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Perdices": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Ramaditas": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Reina Victoria": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor San Agustín": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Santo Domingo": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Villanelo": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor Villaseca": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ascensor el Peral": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Coigüe – Mulchén": {
+"name": "アラウカニア地方の支線",
+"color": "#6a8a6a",
+"text": "森と麦畑の村をつないだ支線です。多くが20世紀の終わりごろまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Cola de Maniobras Línea 7": {
+"name": "計画・工事中の短い線（チリ）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Concepción – Curanilahue": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Corte Alto – Los Muermos": {
+"name": "南の地方の昔の支線",
+"color": "#8a9a7a",
+"text": "南の地方の村へのびていた線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Acceso Transap": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Cantera Maule": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Contopsa": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Francisco A. del Pozo": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Molino": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Oficina Santa Clara": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Banco del Estado": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Chiprodal 1": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Cooperativa Agrícola de Purranque": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Cooperativa Agrícola y Lechera de Frutillar": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Copec": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular ECA 1": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular ECA 2": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Frigorífico Osorno 1": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Huachipato": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Inchalam": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Molycop": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Oxiquim": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Puerto Coronel": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Puerto San Vicente": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Sitrans": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Particular Sodimac 15": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Polpaico": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Troncal Industrias Derivadas": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Desvío Troncal Petroquímica": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Donoso Hermanos": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Elevador Edificio Cerro Caracol": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Embotelladora Panimávida": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Empalme Oriente": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ex Linea Ferrea": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ex Puente Pudeto": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ex Ramal Coihue-Mulchén": {
+"name": "アラウカニア地方の支線",
+"color": "#6a8a6a",
+"text": "森と麦畑の村をつないだ支線です。多くが20世紀の終わりごろまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Exramal Quino - Galvarino": {
+"name": "アラウカニア地方の支線",
+"color": "#6a8a6a",
+"text": "森と麦畑の村をつないだ支線です。多くが20世紀の終わりごろまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Extensión Línea 6": {
+"name": "サンティアゴ地下鉄 L6線の延長（工事中・計画）",
+"color": "#8a4a9a",
+"text": "L6線を西の方へ延ばす工事と計画です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Extensión Línea 7 (Trazado Propuesto)": {
+"name": "サンティアゴ地下鉄 L7線の延長の案",
+"color": "#a0a0a0",
+"text": "L7線を、もっと先へ延ばす案です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Extensión Proyectada de Línea 6 del Metro": {
+"name": "サンティアゴ地下鉄 L6線の延長（工事中・計画）",
+"color": "#8a4a9a",
+"text": "L6線を西の方へ延ばす工事と計画です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Faja vía La Paloma-Terminal Puerto Montt": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ferrocarril General Cruz - Pemuco - Cartago": {
+"name": "南の地方の昔の支線",
+"color": "#8a9a7a",
+"text": "南の地方の村へのびていた線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril Iquique-Pintados": {
+"name": "イキケ〜ピンタドス線",
+"color": "#a0603a",
+"text": "港町イキケから、砂漠の台地へ登る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril Salitrero": {
+"name": "硝石鉄道（イキケ・ピサグア）",
+"color": "#a08a5a",
+"text": "19世紀の終わりから、肥料や火薬になる「硝石」を、砂漠の工場から港へ運んだ鉄道です。世界遺産のハンバーストーンなどの硝石工場の近くを通っていました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril Teniente 8": {
+"name": "エル・テニエンテ鉱山の鉄道",
+"color": "#6a5a5a",
+"text": "世界でいちばん大きい、地下の銅の鉱山の中を走る、石を運ぶ列車の線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril Tocopilla - Toco": {
+"name": "トコピジャ〜エル・トコ鉄道",
+"color": "#8a6a3a",
+"text": "1890年に開業した、海からすぐ急な坂を登る、硝石の電気の鉄道です。2015年の大雨でこわれて、列車がなくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril Transandino": {
+"name": "アンデス横断鉄道（ロス・アンデス〜アルゼンチン）",
+"color": "#7a3a5a",
+"text": "アンデス山脈をこえて、アルゼンチンのメンドーサへ行った、線路の幅1000mmの鉄道です。1910年に開業し、1984年に列車が止まりました。リオ・ブランコまでは、銅を運ぶ列車がいまも走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril Trasandino": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ferrocarril Trasandino Chileno": {
+"name": "アンデス横断鉄道（ロス・アンデス〜アルゼンチン）",
+"color": "#7a3a5a",
+"text": "アンデス山脈をこえて、アルゼンチンのメンドーサへ行った、線路の幅1000mmの鉄道です。1910年に開業し、1984年に列車が止まりました。リオ・ブランコまでは、銅を運ぶ列車がいまも走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril Trasandino Los Andes - Mendoza": {
+"name": "アンデス横断鉄道（ロス・アンデス〜アルゼンチン）",
+"color": "#7a3a5a",
+"text": "アンデス山脈をこえて、アルゼンチンのメンドーサへ行った、線路の幅1000mmの鉄道です。1910年に開業し、1984年に列車が止まりました。リオ・ブランコまでは、銅を運ぶ列車がいまも走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Túnel Ferroviario Tinoco": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ferrocarril de Agua Santa": {
+"name": "硝石を運んだそのほかの鉄道（チリの北）",
+"color": "#b09a6a",
+"text": "砂漠の硝石を港へ運んだ、いくつもの会社の鉄道です。20世紀のなかばまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril de Cerro Gordo": {
+"name": "硝石を運んだそのほかの鉄道（チリの北）",
+"color": "#b09a6a",
+"text": "砂漠の硝石を港へ運んだ、いくつもの会社の鉄道です。20世紀のなかばまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril de Junín": {
+"name": "硝石を運んだそのほかの鉄道（チリの北）",
+"color": "#b09a6a",
+"text": "砂漠の硝石を港へ運んだ、いくつもの会社の鉄道です。20世紀のなかばまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril de Patillos": {
+"name": "硝石を運んだそのほかの鉄道（チリの北）",
+"color": "#b09a6a",
+"text": "砂漠の硝石を港へ運んだ、いくつもの会社の鉄道です。20世紀のなかばまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril de Potrerillos": {
+"name": "ポトレリジョス鉱山鉄道",
+"color": "#9a5a3a",
+"text": "銅の鉱山の町ポトレリジョスの鉄道です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarril de Taltal": {
+"name": "硝石を運んだそのほかの鉄道（チリの北）",
+"color": "#b09a6a",
+"text": "砂漠の硝石を港へ運んだ、いくつもの会社の鉄道です。20世紀のなかばまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ferrocarriles del Estado": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Funicular Bicentenario de la Infancia": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Funicular Cerro Condell": {
+"name": "バルパライソなどの坂のケーブルカー（アセンソール）",
+"color": "#c05a2a",
+"text": "坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Funicular de Santiago": {
+"name": "サン・クリストバルの丘のケーブルカー（サンティアゴ）",
+"color": "#b04a3a",
+"text": "首都の真ん中にある丘へ登る、1925年に開業したケーブルカーです。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"IANSA": {
+"name": "工場や港への線（チリ）",
+"color": "#7a7a7a",
+"text": "工場や港へ入る線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Linares–Colbún": {
+"name": "マウレ地方の昔の支線",
+"color": "#8a8a5a",
+"text": "アンデスのふもとの畑の村へのびていた線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Línea 1": {
+"name": "短い線・近道の線（チリ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea 10 Metro de Santiago": {
+"name": "サンティアゴ地下鉄 L10線（構想）",
+"color": "#a08ac0",
+"text": "もっと先の計画として考えられている線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Línea 4": {
+"name": "短い線・近道の線（チリ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea 4A": {
+"name": "短い線・近道の線（チリ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea 7": {
+"name": "サンティアゴ地下鉄 L7線（工事中）",
+"color": "#8a8a8a",
+"text": "レンカとビタクラを結ぶ、長さ約26km、19駅の新しい線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+],
+"future": "2028年の終わりに開業する予定です。2026年6月の時点で、工事は42%ほど進んでいます。"
+},
+"Línea 8 del Metro de Santiago": {
+"name": "サンティアゴ地下鉄 L8線（計画）",
+"color": "#c0a03a",
+"text": "プロビデンシアの方から、南東のプエンテ・アルトへ行く計画の線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Línea 9 Metro de Santiago": {
+"name": "サンティアゴ地下鉄 L9線（工事中）",
+"color": "#d07a9a",
+"text": "街の中心から、南のラ・ピンタナ、プエンテ・アルトの方へ行く線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+],
+"future": "2030年から、少しずつ開業する予定です。"
+},
+"Línea A del Metro de Santiago": {
+"name": "サンティアゴ地下鉄 A線（空港線・計画）",
+"color": "#4a9ac0",
+"text": "空港へ行く計画の線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Patio de Maniobras L6": {
+"name": "計画・工事中の短い線（チリ）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Puente Bío-Bío": {
+"name": "コンセプシオン〜コロネル〜クラニラウエ線",
+"color": "#5a5a8a",
+"text": "石炭の町を通る線です。1889年に、長さ約1.9kmのビオビオ川の橋といっしょに開業しました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+],
+"future": "ビオビオ川に、新しい鉄道の橋を造っています。"
+},
+"Puente Canal de Relave (en desuso)": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Puente Curiche": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Puente Ex-Ferrorcarril La Esperanza": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Puente Ferroviario Talagante": {
+"name": "計画・工事中の短い線（チリ）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Puente Maule antiguo": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Puente Perquilauquén o Quella": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Puente Teresa": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Putagán-Yerbas Buenas-Abranquil": {
+"name": "マウレ地方の昔の支線",
+"color": "#8a8a5a",
+"text": "アンデスのふもとの畑の村へのびていた線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Alameda-Cartagena": {
+"name": "サンティアゴ〜メリピジャ〜カルタヘナ線",
+"color": "#8a5a2a",
+"text": "海の町カルタヘナへ行った線です。いまは貨物列車が走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+],
+"future": "サンティアゴ〜メリピジャに、新しい近郊の電車を走らせる工事が進んでいます。"
+},
+"Ramal Antilhue - Valdivia": {
+"name": "アンティルエ〜バルディビア線",
+"color": "#3a8a7a",
+"text": "川と雨の街バルディビアへ行く線です。夏などに、蒸気機関車の列車「エル・バルディビアーノ」が走ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Coigüe – Nacimiento": {
+"name": "アラウカニア地方の支線",
+"color": "#6a8a6a",
+"text": "森と麦畑の村をつないだ支線です。多くが20世紀の終わりごろまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Coihue-Nacimiento": {
+"name": "アラウカニア地方の支線",
+"color": "#6a8a6a",
+"text": "森と麦畑の村をつないだ支線です。多くが20世紀の終わりごろまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Copiapó-Caldera": {
+"name": "カルデラ〜コピアポ線（チリ最初の鉄道）",
+"color": "#c08a1a",
+"text": "1851年12月に、銀の鉱山の街コピアポと港のカルデラの間で開業した、チリで最初の鉄道です。南アメリカでもとくに早い鉄道でした。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Curicó - Licantén": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal Curicó-Licantén": {
+"name": "クリコ〜リカンテン線（廃止）",
+"color": "#8a7a6a",
+"text": "海の方へのびていた支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Paine-Talagante": {
+"name": "パイネ〜タラガンテ線",
+"color": "#7a8a9a",
+"text": "サンティアゴの街を通らずに、港へ行くための貨物の近道です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Quino - Galvarino": {
+"name": "アラウカニア地方の支線",
+"color": "#6a8a6a",
+"text": "森と麦畑の村をつないだ支線です。多くが20世紀の終わりごろまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Rucapequén - Concepción": {
+"name": "ルカペケン〜コンセプシオン線",
+"color": "#6a7a5a",
+"text": "チジャンの近くから、海の方へ行く線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Variante A Capitán Pastene": {
+"name": "アラウカニア地方の支線",
+"color": "#6a8a6a",
+"text": "森と麦畑の村をつないだ支線です。多くが20世紀の終わりごろまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal San Fernando - Pichilemnu": {
+"name": "サン・フェルナンド〜ピチレム線（廃止）",
+"color": "#7a7a4a",
+"text": "波乗りで有名な海の町ピチレムへ行った線です。長さ約2kmのエル・アルボル・トンネルがありました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal San Fernando - Pichilemu": {
+"name": "サン・フェルナンド〜ピチレム線（廃止）",
+"color": "#7a7a4a",
+"text": "波乗りで有名な海の町ピチレムへ行った線です。長さ約2kmのエル・アルボル・トンネルがありました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal Talca - Constitución": {
+"name": "タルカ〜コンスティトゥシオン線（最後の支線）",
+"color": "#4a8a5a",
+"text": "マウレ川に沿って海の町へ行く、線路の幅1000mmの線です。小さな気動車が走る、チリで最後に残ったいなかの支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Abra": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Alianza": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Anita": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Aurrerá": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Bellavista": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Buena Ventura": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Cataluña": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Cóndor": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Esmeralda": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Felisa": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Franka": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Gloria": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Iris": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina La Granja": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina La Perla": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Lagunas Central": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Lagunas Norte": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Lagunas Sur": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Mapocho": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Nena Vilana": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Pan de Azúcar": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Peña Chica": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Pirineos": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Ramírez": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina San Agustín": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina San Donato": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina San Enrique": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina San José": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina San Lorenzo": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina San Pablo": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina San Remigio": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Santa Elena": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Santa Lucía": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Sara": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Sebastopol": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Slavonia": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Victoria": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Ramal a oficina Virginia": {
+"name": "硝石工場への支線",
+"color": "#b8a87a",
+"text": "砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Rucapequén – Concepción": {
+"name": "ルカペケン〜コンセプシオン線",
+"color": "#6a7a5a",
+"text": "チジャンの近くから、海の方へ行く線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Santa Fe – Santa Bárbara": {
+"name": "サンタ・フェ〜サンタ・バルバラ線（廃止）",
+"color": "#8a7a5a",
+"text": "ロス・アンヘレスを通って、山のふもとへ行った線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Subramal Los Sauces - Lebu": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Subramal Río Blanco - Saladillo": {
+"name": "リオ・ブランコ〜サラディジョ線",
+"color": "#7a5a6a",
+"text": "銅の鉱山「アンディーナ」へ行く線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Talca–Mariposas": {
+"name": "マウレ地方の昔の支線",
+"color": "#8a8a5a",
+"text": "アンデスのふもとの畑の村へのびていた線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Traiguén a Púa": {
+"name": "アラウカニア地方の支線",
+"color": "#6a8a6a",
+"text": "森と麦畑の村をつないだ支線です。多くが20世紀の終わりごろまでになくなりました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Tranvía Coquimbo-La Serena": {
+"name": "コキンボ〜ラ・セレナの路面電車（計画）",
+"color": "#8a9ab8",
+"text": "となり合う2つの海の街を結ぶ、新しい路面電車の計画です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Tranvía Turístico de Iquique": {
+"name": "短い線・近道の線（チリ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tren Melipilla-Estación Central": {
+"name": "サンティアゴ〜メリピジャの新しい電車（計画・工事中）",
+"color": "#6a9ac0",
+"text": "西の郊外のメリピジャへ、約60kmの新しい電車の線を造ります。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Túnel Chepe": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Túnel Contulmo": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Túnel El Espino": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Túnel El Árbol": {
+"name": "サン・フェルナンド〜ピチレム線（廃止）",
+"color": "#7a7a4a",
+"text": "波乗りで有名な海の町ピチレムへ行った線です。長さ約2kmのエル・アルボル・トンネルがありました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"Túnel FFCC El Quillay": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Túnel Licahue": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Túnel Manzanar": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Túnel Nahuelbuta": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Túnel Sanzana": {
+"name": "そのほかの廃線（チリ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Túnel del Tren Santiago-Batuco (proyectado)": {
+"name": "短い線・近道の線（チリ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"ex Ramal San Fernando - Pichilemu": {
+"name": "サン・フェルナンド〜ピチレム線（廃止）",
+"color": "#7a7a4a",
+"text": "波乗りで有名な海の町ピチレムへ行った線です。長さ約2kmのエル・アルボル・トンネルがありました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"ex Ramal San Fernando-Pichilemu": {
+"name": "サン・フェルナンド〜ピチレム線（廃止）",
+"color": "#7a7a4a",
+"text": "波乗りで有名な海の町ピチレムへ行った線です。長さ約2kmのエル・アルボル・トンネルがありました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"サンティアゴ|subway|L1": {
+"name": "サンティアゴ地下鉄 L1線",
+"color": "#e0202a",
+"text": "1975年9月に開業した最初の線で、街を東西に走る、いちばん人の多い線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"サンティアゴ|subway|L2": {
+"name": "サンティアゴ地下鉄 L2線",
+"color": "#f0a010",
+"text": "1978年に開業した、街を南北に走る線です。2023年に、南のサン・ベルナルドまで延びました。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"サンティアゴ|subway|L3": {
+"name": "サンティアゴ地下鉄 L3線",
+"color": "#9a5a2a",
+"text": "2019年1月に開業した、運転士のいない線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"サンティアゴ|subway|L4": {
+"name": "サンティアゴ地下鉄 L4線",
+"color": "#1a3a8a",
+"text": "2005年に開業した、南東のプエンテ・アルトへ行く線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"サンティアゴ|subway|L4A": {
+"name": "サンティアゴ地下鉄 L4A線",
+"color": "#4a7ac0",
+"text": "2006年に開業した、L2線とL4線をつなぐ線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"サンティアゴ|subway|L5": {
+"name": "サンティアゴ地下鉄 L5線",
+"color": "#2a9a4a",
+"text": "1997年に開業した、アルマス広場を通って西のマイプへ行く線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+},
+"サンティアゴ|subway|L6": {
+"name": "サンティアゴ地下鉄 L6線",
+"color": "#8a2a8a",
+"text": "2017年11月に開業した、チリで最初の、運転士のいない線です。",
+"src": [
+[
+"Rail transport in Chile - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chile"
+]
+]
+}
+},
+"stations": {
+"La Negra": {
+"name": "ラ・ネグラ"
+},
+"Portezuelo": {
+"name": "ポルテスエロ"
+},
+"O'Higgins": {
+"name": "オイグヒンス"
+},
+"Lata": {
+"name": "ラタ"
+},
+"Llanos": {
+"name": "リャノス"
+},
+"Palestina": {
+"name": "パレスティナ"
+},
+"Cerro Negro": {
+"name": "セロ・ネグロ"
+},
+"Augusta Victoria": {
+"name": "アウグスタ・ビクトリア"
+},
+"Adolfo Zaldívar": {
+"name": "アドルフォ・サルディバル"
+},
+"Imilac": {
+"name": "イミラク"
+},
+"Monturaqui": {
+"name": "モントゥラキ"
+},
+"Socompa": {
+"name": "ソコンパ"
+},
+"Arica (FCALP)": {
+"name": "アリカ"
+},
+"Arica (FTA)": {
+"name": "アリカ"
+},
+"Chinchorro": {
+"name": "チンチョロ"
+},
+"Rosario": {
+"name": "ロサリオ"
+},
+"Poconchile": {
+"name": "ポコンチレ"
+},
+"San Martín": {
+"name": "サン・マルティン"
+},
+"Central": {
+"name": "中央"
+},
+"Quebrada Honda": {
+"name": "ケブラダ・オンダ"
+},
+"Pampa Ossa": {
+"name": "パンパ・オサ"
+},
+"Angostura": {
+"name": "アンゴストゥラ"
+},
+"Puquios": {
+"name": "プキオス"
+},
+"Coronel Alcérreca": {
+"name": "コロネル・アルセレカ"
+},
+"Humapalca": {
+"name": "ウマパルカ"
+},
+"Villa Industrial": {
+"name": "ビリャ・インドゥストリアル"
+},
+"Chislluma": {
+"name": "チスリュマ"
+},
+"General Lagos": {
+"name": "ヘネラル・ラゴス"
+},
+"Visviri": {
+"name": "ビスビリ"
+},
+"Gallinazos": {
+"name": "ガリナソス"
+},
+"San Antonio": {
+"name": "サン・アントニオ"
+},
+"La Noria": {
+"name": "ラ・ノリア"
+},
+"Huemul": {
+"name": "ウエムル"
+},
+"Las Carpas": {
+"name": "ラス・カルパス"
+},
+"Santa Rosa": {
+"name": "サンタ・ロサ"
+},
+"Molle": {
+"name": "モリエ"
+},
+"Punta Negra": {
+"name": "プンタ・ネグラ"
+},
+"Cerro Moreno": {
+"name": "セロ・モレノ"
+},
+"Cumbre": {
+"name": "クンブレ"
+},
+"Pampa": {
+"name": "パンパ"
+},
+"Uribe": {
+"name": "ウリベ"
+},
+"Prat": {
+"name": "プラト"
+},
+"Latorre": {
+"name": "ラトレ"
+},
+"Cuevitas": {
+"name": "クエビタス"
+},
+"Baquedano (FCAB)": {
+"name": "バケダノ"
+},
+"Baquedano (Ferronor)": {
+"name": "バケダノ"
+},
+"Cerillos": {
+"name": "セリリョス"
+},
+"Carmen Alto": {
+"name": "カルメン・アルト"
+},
+"Salinas": {
+"name": "サリナス"
+},
+"Peineta": {
+"name": "ペイネタ"
+},
+"Pinto": {
+"name": "ピント"
+},
+"Pampa Unión": {
+"name": "パンパ・ウニオン"
+},
+"Placilla": {
+"name": "プラシリャ"
+},
+"Solitario": {
+"name": "ソリタリオ"
+},
+"Chela": {
+"name": "チェラ"
+},
+"Rebosadero": {
+"name": "レボサデロ"
+},
+"Sierra Gorda": {
+"name": "シエラ・ゴルダ"
+},
+"Los Arrieros": {
+"name": "ロス・アリエロス"
+},
+"Cochrane": {
+"name": "コチラネ"
+},
+"Cerritos Bayos": {
+"name": "セリトス・バヨス"
+},
+"Calama": {
+"name": "カラマ"
+},
+"San Salvador": {
+"name": "サン・サルバドル"
+},
+"Cere": {
+"name": "セレ"
+},
+"Conchi": {
+"name": "コンチ"
+},
+"San Pedro": {
+"name": "サン・ペドロ"
+},
+"Polapi": {
+"name": "ポラピ"
+},
+"Ascotán": {
+"name": "アスコタン"
+},
+"Cebollar": {
+"name": "セボリャル"
+},
+"Ollagüe": {
+"name": "オリャグエ"
+},
+"El Colorado": {
+"name": "エル・コロラド"
+},
+"Barón": {
+"name": "バロン"
+},
+"Bellavista": {
+"name": "ベリャビスタ"
+},
+"Chorrillos": {
+"name": "チョリリョス"
+},
+"El Belloto": {
+"name": "エル・ベリョト"
+},
+"El Salto": {
+"name": "エル・サルト"
+},
+"El Sol": {
+"name": "エル・ソル"
+},
+"Estación El Olivar": {
+"name": "エル・オリバル駅"
+},
+"Francia": {
+"name": "フランシア"
+},
+"Hospital": {
+"name": "病院"
+},
+"La Concepción": {
+"name": "ラ・コンセプシオン"
+},
+"Las Américas": {
+"name": "ラス・アメリカス"
+},
+"Miramar": {
+"name": "ミラマル"
+},
+"Peñablanca": {
+"name": "ペニャブランカ"
+},
+"Portales": {
+"name": "ポルタレス"
+},
+"Puerto": {
+"name": "プエルト"
+},
+"Quilpué": {
+"name": "キルプエ"
+},
+"Recreo": {
+"name": "レクレオ"
+},
+"Sargento Aldea": {
+"name": "サルヘント・アルデア"
+},
+"Valencia": {
+"name": "バレンシア"
+},
+"Villa Alemana": {
+"name": "ビリャ・アレマナ"
+},
+"Viña del Mar": {
+"name": "ビニャ・デル・マル"
+},
+"Limache": {
+"name": "リマチェ"
+},
+"La Calera": {
+"name": "ラ・カレラ"
+},
+"Pachacama": {
+"name": "パチャカマ"
+},
+"Ocoa": {
+"name": "オコア"
+},
+"Las Vegas": {
+"name": "ラス・ベガス"
+},
+"Llay Llay": {
+"name": "リャイ・リャイ"
+},
+"Enrique Meiggs": {
+"name": "エンリケ・メイグス"
+},
+"La Cumbre": {
+"name": "ラ・クンブレ"
+},
+"Montenegro": {
+"name": "モンテネグロ"
+},
+"Rungue": {
+"name": "ルンゲ"
+},
+"Tiltil": {
+"name": "ティルティル"
+},
+"Polpaico": {
+"name": "ポルパイコ"
+},
+"Batuco": {
+"name": "バトゥコ"
+},
+"Colina": {
+"name": "コリナ"
+},
+"Quilicura": {
+"name": "キリクラ"
+},
+"Alameda": {
+"name": "アラメダ"
+},
+"Caupolicán": {
+"name": "カウポリカン"
+},
+"Chacritas": {
+"name": "チャクリタス"
+},
+"Coquimbo": {
+"name": "コキンボ"
+},
+"J.J. Godoy": {
+"name": "ッフ・ゴドイ"
+},
+"La Serena": {
+"name": "ラ・セレナ"
+},
+"Nogales": {
+"name": "ノガレス"
+},
+"Peñuelas": {
+"name": "ペニュエラス"
+},
+"Vallenar": {
+"name": "バリエナル"
+},
+"La Rioja": {
+"name": "ラ・リオハ"
+},
+"Los Dones": {
+"name": "ロス・ドネス"
+},
+"Lynch": {
+"name": "リンチ"
+},
+"Pedro de Valdivia": {
+"name": "ペドロ・デ・バルディビア"
+},
+"Miraje": {
+"name": "ミラヘ"
+},
+"Chacance": {
+"name": "チャカンセ"
+},
+"Toco": {
+"name": "トコ"
+},
+"Teresa": {
+"name": "テレサ"
+},
+"Santa Fe": {
+"name": "サンタ・フェ"
+},
+"Quillagua": {
+"name": "キリャグア"
+},
+"Hilaricos": {
+"name": "イラリコス"
+},
+"Soledad": {
+"name": "ソレダド"
+},
+"Ramaditas": {
+"name": "ラマディタス"
+},
+"Cerro Gordo": {
+"name": "セロ・ゴルド"
+},
+"Empalme Km. 699": {
+"name": "エンパルメ・km・699"
+},
+"Buin": {
+"name": "ブイン"
+},
+"Buin Zoo": {
+"name": "ブイン・ソ"
+},
+"Camarico": {
+"name": "カマリコ"
+},
+"Chimbarongo": {
+"name": "チンバロンゴ"
+},
+"Cinco Pinos": {
+"name": "シンコ・ピノス"
+},
+"Copihue": {
+"name": "コピウエ"
+},
+"Curicó": {
+"name": "クリコ"
+},
+"Graneros": {
+"name": "グラネロス"
+},
+"Itahue": {
+"name": "イタウエ"
+},
+"Linares": {
+"name": "リナレス"
+},
+"Linderos": {
+"name": "リンデロス"
+},
+"Lo Blanco": {
+"name": "ロ・ブランコ"
+},
+"Lo Espejo": {
+"name": "ロ・エスペホ"
+},
+"Lo Valledor": {
+"name": "ロ・バリエドル"
+},
+"Longaví": {
+"name": "ロンガビ"
+},
+"Lontué": {
+"name": "ロントゥエ"
+},
+"Los Lirios": {
+"name": "ロス・リリオス"
+},
+"Maestranza": {
+"name": "マエストランサ"
+},
+"Maule": {
+"name": "マウレ"
+},
+"Miraflores": {
+"name": "ミラフロレス"
+},
+"Molina": {
+"name": "モリナ"
+},
+"Nos": {
+"name": "ノス"
+},
+"Paine": {
+"name": "パイネ"
+},
+"Panguilemo": {
+"name": "パンギレモ"
+},
+"Pedro Aguirre Cerda": {
+"name": "ペドロ・アギレ・セルダ"
+},
+"Pelequén": {
+"name": "ペレケン"
+},
+"Polonia": {
+"name": "ポロニア"
+},
+"Putagán": {
+"name": "プタガン"
+},
+"Quinta": {
+"name": "キンタ"
+},
+"Rancagua": {
+"name": "ランカグア"
+},
+"Rengo": {
+"name": "レンゴ"
+},
+"Requínoa": {
+"name": "レキノア"
+},
+"Retiro": {
+"name": "レティロ"
+},
+"San Bernardo": {
+"name": "サン・ベルナルド"
+},
+"San Fernando": {
+"name": "サン・フェルナンド"
+},
+"San Francisco": {
+"name": "サン・フランシスコ"
+},
+"San Javier": {
+"name": "サン・ハビエル"
+},
+"San Rafael": {
+"name": "サン・ラファエル"
+},
+"Sarmiento": {
+"name": "サルミエント"
+},
+"Talca": {
+"name": "タルカ"
+},
+"Teno": {
+"name": "テノ"
+},
+"Tinguiririca": {
+"name": "ティンギリリカ"
+},
+"Villa Alegre": {
+"name": "ビリャ・アレグレ"
+},
+"Perquilauquén": {
+"name": "ペルキラウケン"
+},
+"Ñiquén": {
+"name": "ニケン"
+},
+"Buli": {
+"name": "ブリ"
+},
+"San Carlos": {
+"name": "サン・カルロス"
+},
+"Ninquihue": {
+"name": "ニンキウエ"
+},
+"Cocharcas": {
+"name": "コチャルカス"
+},
+"Chillán": {
+"name": "チリャン"
+},
+"Almarza": {
+"name": "アルマルサ"
+},
+"Nebuco": {
+"name": "ネブコ"
+},
+"Rucapequén": {
+"name": "ルカペケン"
+},
+"Bulnes": {
+"name": "ブルネス"
+},
+"Santa Clara": {
+"name": "サンタ・クララ"
+},
+"General Cruz": {
+"name": "ヘネラル・クルス"
+},
+"Cabrero": {
+"name": "カブレロ"
+},
+"Monte Águila": {
+"name": "モンテ・アギラ"
+},
+"Yumbel": {
+"name": "ユンベル"
+},
+"Río Claro": {
+"name": "リオ・クラロ"
+},
+"Turquía": {
+"name": "トゥルキア"
+},
+"Laja": {
+"name": "ラハ"
+},
+"Diuquín": {
+"name": "ディウキン"
+},
+"Millantú": {
+"name": "ミリャントゥ"
+},
+"Coigüe": {
+"name": "コイグエ"
+},
+"Rihue": {
+"name": "リウエ"
+},
+"Renaico": {
+"name": "レナイコ"
+},
+"Las Viñas": {
+"name": "ラス・ビニャス"
+},
+"Mininco": {
+"name": "ミニンコ"
+},
+"Lolenco": {
+"name": "ロレンコ"
+},
+"Collipulli": {
+"name": "コリプリ"
+},
+"Pidima": {
+"name": "ピディマ"
+},
+"Ercilla": {
+"name": "エルシリャ"
+},
+"Pailahueque": {
+"name": "パイラウエケ"
+},
+"Inspector Fernández": {
+"name": "インスペクトル・フェルナンデス"
+},
+"Victoria": {
+"name": "ビクトリア"
+},
+"Púa": {
+"name": "プア"
+},
+"Perquenco": {
+"name": "ペルケンコ"
+},
+"Quillem": {
+"name": "キリエム"
+},
+"Lautaro": {
+"name": "ラウタロ"
+},
+"Lautaro Centro": {
+"name": "ラウタロ・セントロ"
+},
+"Pillanlelbún": {
+"name": "ピリャンレルブン"
+},
+"Instituto Claret": {
+"name": "インスティトゥト・クラレト"
+},
+"Cajón": {
+"name": "カホン"
+},
+"Temuco": {
+"name": "テムコ"
+},
+"Padre Las Casas": {
+"name": "パドレ・ラス・カサス"
+},
+"Padre Las Casas-Paradero": {
+"name": "パドレ・ラス・カサス・パラデロ"
+},
+"Metrenco": {
+"name": "メトレンコ"
+},
+"Quepe": {
+"name": "ケペ"
+},
+"Freire": {
+"name": "フレイレ"
+},
+"Pitrufquén": {
+"name": "ピトルフケン"
+},
+"Gorbea": {
+"name": "ゴルベア"
+},
+"Quitratúe": {
+"name": "キトラトゥエ"
+},
+"Lastarria": {
+"name": "ラスタリア"
+},
+"Afquintúe": {
+"name": "アフキントゥエ"
+},
+"Loncoche": {
+"name": "ロンコチェ"
+},
+"La Paz": {
+"name": "ラ・パス"
+},
+"Lanco": {
+"name": "ランコ"
+},
+"Ciruelos": {
+"name": "シルエロス"
+},
+"Mariquina": {
+"name": "マリキナ"
+},
+"Máfil": {
+"name": "マフィル"
+},
+"Mulpún": {
+"name": "ムルプン"
+},
+"Antilhue": {
+"name": "アンティルエ"
+},
+"Purey": {
+"name": "プレイ"
+},
+"Los Lagos": {
+"name": "ロス・ラゴス"
+},
+"Lipingüe": {
+"name": "リピングエ"
+},
+"Reumén": {
+"name": "レウメン"
+},
+"Paillaco": {
+"name": "パイリャコ"
+},
+"Pichi Ropulli": {
+"name": "ピチ・ロプリ"
+},
+"Los Conales": {
+"name": "ロス・コナレス"
+},
+"Rapaco": {
+"name": "ラパコ"
+},
+"La Unión": {
+"name": "ラ・ウニオン"
+},
+"Trumao": {
+"name": "トルマオ"
+},
+"Caracol": {
+"name": "カラコル"
+},
+"Chacayal": {
+"name": "チャカヤル"
+},
+"Osorno": {
+"name": "オソルノ"
+},
+"Sagllúe": {
+"name": "サグリュエ"
+},
+"Río Negro": {
+"name": "リオ・ネグロ"
+},
+"Purranque": {
+"name": "プランケ"
+},
+"Corte Alto": {
+"name": "コルテ・アルト"
+},
+"Casma": {
+"name": "カスマ"
+},
+"Frutillar": {
+"name": "フルティリャル"
+},
+"Los Pellines": {
+"name": "ロス・ペリネス"
+},
+"Llanquihue": {
+"name": "リャンキウエ"
+},
+"Puerto Varas": {
+"name": "プエルト・バラス"
+},
+"Alerce": {
+"name": "アレルセ"
+},
+"La Paloma": {
+"name": "ラ・パロマ"
+},
+"El Melón": {
+"name": "エル・メロン"
+},
+"Parral": {
+"name": "パラル"
+},
+"Alborada": {
+"name": "アルボラダ"
+},
+"Cardenal Raúl Silva Henríquez": {
+"name": "カルデナル・ラウル・シルバ・エンリケス"
+},
+"Concepción": {
+"name": "コンセプシオン"
+},
+"Costa Mar": {
+"name": "コスタ・マル"
+},
+"Cristo Redentor": {
+"name": "クリスト・レデントル"
+},
+"Diagonal Biobío": {
+"name": "ディアゴナル・ビオビオ"
+},
+"El Parque": {
+"name": "エル公園"
+},
+"Hito Galvarino": {
+"name": "イト・ガルバリノ"
+},
+"Huinca": {
+"name": "ウインカ"
+},
+"Juan Pablo II": {
+"name": "フアン・パブロ・II"
+},
+"Laguna Quiñenco": {
+"name": "ラグナ・キニェンコ"
+},
+"Lomas Coloradas": {
+"name": "ロマス・コロラダス"
+},
+"Los Canelos": {
+"name": "ロス・カネロス"
+},
+"Coronel": {
+"name": "コロネル"
+},
+"Lota": {
+"name": "ロタ"
+},
+"Laraquete": {
+"name": "ララケテ"
+},
+"San Rosendo": {
+"name": "サン・ロセンド"
+},
+"Buenuraqui": {
+"name": "ブエヌラキ"
+},
+"Gomero": {
+"name": "ゴメロ"
+},
+"Talcamávida": {
+"name": "タルカマビダ"
+},
+"Los Acacios": {
+"name": "ロス・アカシオス"
+},
+"Valle Chanco": {
+"name": "バリエ・チャンコ"
+},
+"Unihue": {
+"name": "ウニウエ"
+},
+"San Miguel": {
+"name": "サン・ミゲル"
+},
+"Quilacoya": {
+"name": "キラコヤ"
+},
+"Hualqui": {
+"name": "ウアルキ"
+},
+"Omer Huet": {
+"name": "オメル・ウエト"
+},
+"Chiguayante": {
+"name": "チグアヤンテ"
+},
+"El Arenal": {
+"name": "エル・アレナル"
+},
+"Hospital Las Higueras": {
+"name": "ラス・イゲラス病院"
+},
+"La Leonera": {
+"name": "ラ・レオネラ"
+},
+"Lorenzo Arenas": {
+"name": "ロレンソ・アレナス"
+},
+"Los Cóndores": {
+"name": "ロス・コンドレス"
+},
+"Manquimávida": {
+"name": "マンキマビダ"
+},
+"Mercado": {
+"name": "メルカド"
+},
+"Pedro Medina": {
+"name": "ペドロ・メディナ"
+},
+"Universidad Técnica Federico Santa María": {
+"name": "テクニカ・フェデリコ・サンタ・マリア大学"
+},
+"Maipú": {
+"name": "マイプ"
+},
+"Padre Hurtado": {
+"name": "パドレ・ウルタド"
+},
+"Malloco": {
+"name": "マリョコ"
+},
+"Santa Ana": {
+"name": "サンタ・アナ"
+},
+"Talagante": {
+"name": "タラガンテ"
+},
+"El Monte": {
+"name": "エル・モンテ"
+},
+"Chiñigüe": {
+"name": "チニグエ"
+},
+"El Marco": {
+"name": "エル・マルコ"
+},
+"Melipilla": {
+"name": "メリピリャ"
+},
+"Esmeralda": {
+"name": "エスメラルダ"
+},
+"Puangue": {
+"name": "プアンゲ"
+},
+"Leyda": {
+"name": "レイダ"
+},
+"Malvilla": {
+"name": "マルビリャ"
+},
+"Llolleo": {
+"name": "リョリエオ"
+},
+"Barrancas": {
+"name": "バランカス"
+},
+"Ascensor Artillería": {
+"name": "アッセンソル・アルティリエリア"
+},
+"Ascensor Barón": {
+"name": "アッセンソル・バロン"
+},
+"Ascensor Carlos van Buren": {
+"name": "アッセンソル・カルロス・バン・ブレン"
+},
+"Senda 20 Sur": {
+"name": "センダ・20・南"
+},
+"Senda 9 Sur": {
+"name": "センダ・9・南"
+},
+"Los Quincheros": {
+"name": "ロス・キンチェロス"
+},
+"Ascensor Cerro la Cruz": {
+"name": "アッセンソル・セロ・ラ・クルス"
+},
+"Ascensor Concepción": {
+"name": "アッセンソル・コンセプシオン"
+},
+"Ascensor Espíritu Santo": {
+"name": "アッセンソル・エスピリトゥ・サント"
+},
+"Ascensor Florida": {
+"name": "アッセンソル・フロリダ"
+},
+"Ascensor Larraín": {
+"name": "アッセンソル・ラライン"
+},
+"Ascensor Cerro Los Lecheros": {
+"name": "アッセンソル・セロ・ロス・レチェロス"
+},
+"Ascensor Los Lilenes": {
+"name": "アッセンソル・ロス・リレネス"
+},
+"Ascensor Mariposas": {
+"name": "アッセンソル・マリポサス"
+},
+"Ascensor Monjas": {
+"name": "アッセンソル・モンハス"
+},
+"Ascensor Reina Victoria": {
+"name": "アッセンソル・レイナ・ビクトリア"
+},
+"Ascensor San Agustín": {
+"name": "アッセンソル・サン・アグスティン"
+},
+"Ascensor Santo Domingo": {
+"name": "アッセンソル・サント・ドミンゴ"
+},
+"Ascensor Villanelo": {
+"name": "アッセンソル・ビリャネロ"
+},
+"Ascensor Villaseca": {
+"name": "アッセンソル・ビリャセカ"
+},
+"Ascensor El Peral": {
+"name": "アッセンソル・エル・ペラル"
+},
+"Lo Errázuriz": {
+"name": "ロ・エラスリス"
+},
+"Américo Vespucio": {
+"name": "アメリコ・ベスプシオ"
+},
+"Plaza de Maipú": {
+"name": "マイプ広場"
+},
+"Tres Poniente": {
+"name": "トレス・ポニエンテ"
+},
+"El León": {
+"name": "エル・レオン"
+},
+"Pampa Perdiz": {
+"name": "パンパ・ペルディス"
+},
+"Peñasol": {
+"name": "ペニャソル"
+},
+"Pissis": {
+"name": "ピシス"
+},
+"Tamarugal": {
+"name": "タマルガル"
+},
+"Troya": {
+"name": "トロヤ"
+},
+"Huara (FCIP)": {
+"name": "ウアラ"
+},
+"Alto Hospicio": {
+"name": "アルト・オスピシオ"
+},
+"Alianza": {
+"name": "アリアンサ"
+},
+"Buenaventura": {
+"name": "ブエナベントゥラ"
+},
+"Lagunas": {
+"name": "ラグナス"
+},
+"Pan de Azúcar": {
+"name": "パン・デ・アスカル"
+},
+"Montevideo": {
+"name": "モンテビデオ"
+},
+"San Donato": {
+"name": "サン・ドナト"
+},
+"Huara (FCS)": {
+"name": "ウアラ"
+},
+"Primitiva": {
+"name": "プリミティバ"
+},
+"Negreiros (FCS)": {
+"name": "ネグレイロス"
+},
+"Negreiros (FCAS)": {
+"name": "ネグレイロス"
+},
+"Aguada": {
+"name": "アグアダ"
+},
+"Santa Catalina": {
+"name": "サンタ・カタリナ"
+},
+"Dolores": {
+"name": "ドロレス"
+},
+"Zapiga": {
+"name": "サピガ"
+},
+"Jazpampa": {
+"name": "ハスパンパ"
+},
+"Nivel": {
+"name": "ニベル"
+},
+"Arenal": {
+"name": "アレナル"
+},
+"Hospicio": {
+"name": "オスピシオ"
+},
+"San Roberto": {
+"name": "サン・ロベルト"
+},
+"Colón": {
+"name": "コロン"
+},
+"Toco-Anglo": {
+"name": "トコ・アングロ"
+},
+"Puntilla": {
+"name": "プンティリャ"
+},
+"Ojeda": {
+"name": "オヘダ"
+},
+"Barriles": {
+"name": "バリレス"
+},
+"Carmelita": {
+"name": "カルメリタ"
+},
+"Tocopilla": {
+"name": "トコピリャ"
+},
+"Reverso": {
+"name": "レベルソ"
+},
+"El Juncal": {
+"name": "エル・フンカル"
+},
+"Portillo": {
+"name": "ポルティリョ"
+},
+"Río Blanco": {
+"name": "リオ・ブランコ"
+},
+"Vilcuya": {
+"name": "ビルクヤ"
+},
+"Carmen": {
+"name": "カルメン"
+},
+"Agua Santa": {
+"name": "アグア・サンタ"
+},
+"Los Pozos": {
+"name": "ロス・ポソス"
+},
+"El Alto": {
+"name": "エル・アルト"
+},
+"Potrerillos": {
+"name": "ポトレリリョス"
+},
+"Refresco": {
+"name": "レフレスコ"
+},
+"Pío Nono": {
+"name": "ピオ・ノノ"
+},
+"Puente Cal y Canto": {
+"name": "プエンテ・カル・カント"
+},
+"Salvador": {
+"name": "サルバドル"
+},
+"Chile España": {
+"name": "チリ・エスパニャ"
+},
+"Santa Lucía": {
+"name": "サンタ・ルシア"
+},
+"Matta": {
+"name": "マタ"
+},
+"Ñuble Poniente": {
+"name": "ニュブレ・ポニエンテ"
+},
+"Bío Bío": {
+"name": "ビオ・ビオ"
+},
+"Bío-Bío": {
+"name": "ビオ・ビオ"
+},
+"La Legua": {
+"name": "ラ・レグア"
+},
+"Salvador Allende": {
+"name": "サルバドル・アリエンデ"
+},
+"Berlioz": {
+"name": "ベルリオス"
+},
+"La Castrina": {
+"name": "ラ・カストリナ"
+},
+"Fernández Albano": {
+"name": "フェルナンデス・アルバノ"
+},
+"Hospital Padre Hurtado": {
+"name": "パドレ・ウルタド病院"
+},
+"Antumapu": {
+"name": "アントゥマプ"
+},
+"La Platina": {
+"name": "ラ・プラティナ"
+},
+"Plaza de La Pintana": {
+"name": "ラ・ピンタナ広場"
+},
+"El Castillo": {
+"name": "エル・カスティリョ"
+},
+"Bajos de Mena": {
+"name": "バホス・デ・メナ"
+},
+"Ejército Libertador": {
+"name": "エヘルシト・リベルタドル"
+},
+"Eyzaguirre": {
+"name": "エイサギレ"
+},
+"Plaza de Puente Alto": {
+"name": "プエンテ・アルト広場"
+},
+"Cerrillos": {
+"name": "セリリョス"
+},
+"Huaquén": {
+"name": "ウアケン"
+},
+"Ingeniero Barriga": {
+"name": "インヘニエロ・バリガ"
+},
+"Ingeniero Santa María": {
+"name": "インヘニエロ・サンタ・マリア"
+},
+"Las Cardas": {
+"name": "ラス・カルダス"
+},
+"Los Vilos": {
+"name": "ロス・ビロス"
+},
+"Pichidangui": {
+"name": "ピチダンギ"
+},
+"Andacollo": {
+"name": "アンダコリョ"
+},
+"Las Perdices": {
+"name": "ラス・ペルディセス"
+},
+"Las Vacas": {
+"name": "ラス・バカス"
+},
+"Tambillos": {
+"name": "タンビリョス"
+},
+"Aucó": {
+"name": "アウコ"
+},
+"Catapilco": {
+"name": "カタピルコ"
+},
+"Cavilolén": {
+"name": "カビロレン"
+},
+"Choapa": {
+"name": "チョアパ"
+},
+"Coligües": {
+"name": "コリグエス"
+},
+"Cumbre del Olivo": {
+"name": "クンブレ・デル・オリボ"
+},
+"Higueritas": {
+"name": "イゲリタス"
+},
+"Illapel": {
+"name": "イリャペル"
+},
+"Las Cañas": {
+"name": "ラス・カニャス"
+},
+"Longotoma": {
+"name": "ロンゴトマ"
+},
+"Palos Quemados": {
+"name": "パロス・ケマドス"
+},
+"Pejerreyes": {
+"name": "ペヘレイェス"
+},
+"Quínquimo": {
+"name": "キンキモ"
+},
+"Tuquí": {
+"name": "トゥキ"
+},
+"Alcaparrosa": {
+"name": "アルカパロサ"
+},
+"Cogotí": {
+"name": "コゴティ"
+},
+"Combarbalá": {
+"name": "コンバルバラ"
+},
+"Director Lagarrigue": {
+"name": "ディレクトル・ラガリゲ"
+},
+"Farellón Sánchez": {
+"name": "ファレリョン・サンチェス"
+},
+"Huatulame": {
+"name": "ウアトゥラメ"
+},
+"La Mostaza": {
+"name": "ラ・モスタサ"
+},
+"Llahuín": {
+"name": "リャウイン"
+},
+"Matancilla": {
+"name": "マタンシリャ"
+},
+"Pama": {
+"name": "パマ"
+},
+"Recoleta": {
+"name": "レコレタ"
+},
+"San Lorenzo": {
+"name": "サン・ロレンソ"
+},
+"Sotaquí": {
+"name": "ソタキ"
+},
+"El Palqui": {
+"name": "エル・パルキ"
+},
+"Lambert": {
+"name": "ランベルト"
+},
+"Corralitos": {
+"name": "コラリトス"
+},
+"Agua Grande": {
+"name": "アグア・グランデ"
+},
+"Almirante Latorre": {
+"name": "アルミランテ・ラトレ"
+},
+"Hualcuna": {
+"name": "ウアルクナ"
+},
+"Pirita": {
+"name": "ピリタ"
+},
+"Tres Cruces": {
+"name": "トレス・クルセス"
+},
+"Punta Colorada": {
+"name": "プンタ・コロラダ"
+},
+"Incahuasi": {
+"name": "インカウアシ"
+},
+"Chañar": {
+"name": "チャニャル"
+},
+"Cachiyuyo": {
+"name": "カチユヨ"
+},
+"Domeyko": {
+"name": "ドメイコ"
+},
+"Vizcachitas": {
+"name": "ビスカチタス"
+},
+"Agua Amarga": {
+"name": "アグア・アマルガ"
+},
+"Romero": {
+"name": "ロメロ"
+},
+"Aguas Blancas": {
+"name": "アグアス・ブランカス"
+},
+"Aguas Buenas": {
+"name": "アグアス・ブエナス"
+},
+"Algarrobal": {
+"name": "アルガロバル"
+},
+"Altamira": {
+"name": "アルタミラ"
+},
+"Balmaceda": {
+"name": "バルマセダ"
+},
+"Barros Luco": {
+"name": "バロス・ルコ"
+},
+"Carrera Pinto": {
+"name": "カレラ・ピント"
+},
+"Castilla": {
+"name": "カスティリャ"
+},
+"Catalina": {
+"name": "カタリナ"
+},
+"Chañarcito": {
+"name": "チャニャルシト"
+},
+"Chimberos": {
+"name": "チンベロス"
+},
+"Chulo": {
+"name": "チュロ"
+},
+"Copiapó": {
+"name": "コピアポ"
+},
+"Desierto": {
+"name": "デシエルト"
+},
+"Diego de Almagro": {
+"name": "ディエゴ・デ・アルマグロ"
+},
+"El Desierto": {
+"name": "エル・デシエルト"
+},
+"Empalme 2": {
+"name": "エンパルメ・2"
+},
+"Inca": {
+"name": "インカ"
+},
+"Inca de Oro": {
+"name": "インカ・デ・オロ"
+},
+"José Joaquín Pérez": {
+"name": "ホセ・ホアキン・ペレス"
+},
+"Juan Godoy": {
+"name": "フアン・ゴドイ"
+},
+"Km. 1040": {
+"name": "1040km地点"
+},
+"Km. 364": {
+"name": "364km地点"
+},
+"Lacalle": {
+"name": "ラカリエ"
+},
+"Llampos": {
+"name": "リャンポス"
+},
+"Los Vientos": {
+"name": "ロス・ビエントス"
+},
+"Mina Restauradora": {
+"name": "ミナ・レスタウラドラ"
+},
+"Oriente": {
+"name": "オリエンテ"
+},
+"Paipote": {
+"name": "パイポテ"
+},
+"Pedro Montt": {
+"name": "ペドロ・モント"
+},
+"Punta de Díaz": {
+"name": "プンタ・デ・ディアス"
+},
+"San Juan": {
+"name": "サン・フアン"
+},
+"Serrano": {
+"name": "セラノ"
+},
+"Severín": {
+"name": "セベリン"
+},
+"Toledo": {
+"name": "トレド"
+},
+"Travesía": {
+"name": "トラベシア"
+},
+"Cartagena": {
+"name": "カルタヘナ"
+},
+"Pishuinco": {
+"name": "ピスインコ"
+},
+"Huellelhue": {
+"name": "ウエリエルエ"
+},
+"Valdivia": {
+"name": "バルディビア"
+},
+"Nacimiento": {
+"name": "ナシミエント"
+},
+"Viluco": {
+"name": "ビルコ"
+},
+"Desvío Lonquén": {
+"name": "デスビオ・ロンケン"
+},
+"Lonquén": {
+"name": "ロンケン"
+},
+"Colliguay": {
+"name": "コリグアイ"
+},
+"Confluencia": {
+"name": "コンフルエンシア"
+},
+"Nueva Aldea": {
+"name": "ヌエバ・アルデア"
+},
+"Penco": {
+"name": "ペンコ"
+},
+"Andalién": {
+"name": "アンダリエン"
+},
+"Centinela": {
+"name": "センティネラ"
+},
+"Colín": {
+"name": "コリン"
+},
+"Rauquén": {
+"name": "ラウケン"
+},
+"Pocoa": {
+"name": "ポコア"
+},
+"Corinto": {
+"name": "コリント"
+},
+"El Morro": {
+"name": "エル・モロ"
+},
+"Curtiduría": {
+"name": "クルティドゥリア"
+},
+"Curtiduría Escuela": {
+"name": "クルティドゥリア・エスクエラ"
+},
+"Los Llocos": {
+"name": "ロス・リョコス"
+},
+"El Tricahue": {
+"name": "エル・トリカウエ"
+},
+"El Peumo": {
+"name": "エル・ペウモ"
+},
+"González Bastías": {
+"name": "ゴンサレス・バスティアス"
+},
+"Toconey": {
+"name": "トコネイ"
+},
+"Pichamán Oriente": {
+"name": "ピチャマン・オリエンテ"
+},
+"Pichamán": {
+"name": "ピチャマン"
+},
+"Los Romeros": {
+"name": "ロス・ロメロス"
+},
+"Los Maquis": {
+"name": "ロス・マキス"
+},
+"Forel": {
+"name": "フォレル"
+},
+"Huinganes": {
+"name": "ウインガネス"
+},
+"Los Digüeñes": {
+"name": "ロス・ディグエニェス"
+},
+"Maquehua": {
+"name": "マケウア"
+},
+"Maquehua Escuela": {
+"name": "マケウア・エスクエラ"
+},
+"Rancho Astillero": {
+"name": "ランチョ・アスティリエロ"
+},
+"Banco de Arena": {
+"name": "バンコ・デ・アレナ"
+},
+"Constitución": {
+"name": "コンスティトゥシオン"
+},
+"Mosquitos": {
+"name": "モスキトス"
+},
+"Lirquén": {
+"name": "リルケン"
+},
+"Mariposas": {
+"name": "マリポサス"
+},
+"Plaza 21 de Mayo": {
+"name": "21・デ・マヨ広場"
+},
+"Plaza Prat": {
+"name": "プラト広場"
+},
+"Estación Central": {
+"name": "中央駅"
+},
+"Estación Central 2": {
+"name": "中央・2駅"
+},
+"Quinta Normal": {
+"name": "キンタ・ノルマル"
+},
+"Los Dominicos": {
+"name": "ロス・ドミニコス"
+},
+"Hernando de Magallanes": {
+"name": "エルナンド・デ・マガリャネス"
+},
+"Manquehue": {
+"name": "マンケウエ"
+},
+"Escuela Militar": {
+"name": "エスクエラ・ミリタル"
+},
+"Alcántara": {
+"name": "アルカンタラ"
+},
+"El Golf": {
+"name": "エル・ゴルフ"
+},
+"Tobalaba": {
+"name": "トバラバ"
+},
+"Los Leones": {
+"name": "ロス・レオネス"
+},
+"Manuel Montt": {
+"name": "マヌエル・モント"
+},
+"Baquedano": {
+"name": "バケダノ"
+},
+"Universidad Católica": {
+"name": "カトリカ大学"
+},
+"Universidad de Chile": {
+"name": "デ・チリ大学"
+},
+"La Moneda": {
+"name": "ラ・モネダ"
+},
+"Los Héroes": {
+"name": "ロス・エロエス"
+},
+"República": {
+"name": "レプブリカ"
+},
+"Unión Latinoamericana": {
+"name": "ウニオン・ラティノアメリカナ"
+},
+"Universidad de Santiago": {
+"name": "デ・サンティアゴ大学"
+},
+"San Alberto Hurtado": {
+"name": "サン・アルベルト・ウルタド"
+},
+"Ecuador": {
+"name": "エクアドル"
+},
+"Las Rejas": {
+"name": "ラス・レハス"
+},
+"Pajaritos": {
+"name": "パハリトス"
+},
+"Neptuno": {
+"name": "ネプトゥノ"
+},
+"San Pablo": {
+"name": "サン・パブロ"
+},
+"Vespucio Norte": {
+"name": "ベスプシオ・北"
+},
+"Zapadores": {
+"name": "サパドレス"
+},
+"Dorsal": {
+"name": "ドルサル"
+},
+"Einstein": {
+"name": "エインステイン"
+},
+"Cementerios": {
+"name": "セメンテリオス"
+},
+"Cerro Blanco": {
+"name": "セロ・ブランコ"
+},
+"Patronato": {
+"name": "パトロナト"
+},
+"Toesca": {
+"name": "トエスカ"
+},
+"Parque O'Higgins": {
+"name": "オイグヒンス公園"
+},
+"Rondizzoni": {
+"name": "ロンディソニ"
+},
+"Franklin": {
+"name": "フランクリン"
+},
+"El Llano": {
+"name": "エル・リャノ"
+},
+"Lo Vial": {
+"name": "ロ・ビアル"
+},
+"Departamental": {
+"name": "デパルタメンタル"
+},
+"Ciudad del Niño": {
+"name": "シウダド・デル・ニニョ"
+},
+"Lo Ovalle": {
+"name": "ロ・オバリエ"
+},
+"El Parrón": {
+"name": "エル・パロン"
+},
+"La Cisterna": {
+"name": "ラ・システルナ"
+},
+"El Bosque": {
+"name": "エル・ボスケ"
+},
+"Observatorio": {
+"name": "オブセルバトリオ"
+},
+"Copa Lo Martínez": {
+"name": "コパ・ロ・マルティネス"
+},
+"Hospital El Pino": {
+"name": "エル・ピノ病院"
+},
+"Plaza Quilicura": {
+"name": "キリクラ広場"
+},
+"Lo Cruzat": {
+"name": "ロ・クルサト"
+},
+"Ferrocarril": {
+"name": "フェロカリル"
+},
+"Los Libertadores": {
+"name": "ロス・リベルタドレス"
+},
+"Cardenal Caro": {
+"name": "カルデナル・カロ"
+},
+"Vivaceta": {
+"name": "ビバセタ"
+},
+"Conchalí": {
+"name": "コンチャリ"
+},
+"Plaza Chacabuco": {
+"name": "チャカブコ広場"
+},
+"Hospitales": {
+"name": "オスピタレス"
+},
+"Plaza de Armas": {
+"name": "アルマス広場"
+},
+"Parque Almagro": {
+"name": "アルマグロ公園"
+},
+"Irarrázaval": {
+"name": "イララサバル"
+},
+"Monseñor Eyzaguirre": {
+"name": "モンセニョル・エイサギレ"
+},
+"Ñuñoa": {
+"name": "ニュニョア"
+},
+"Villa Frei": {
+"name": "ビリャ・フレイ"
+},
+"Plaza Egaña": {
+"name": "エガニャ広場"
+},
+"Fernando Castillo Velasco": {
+"name": "フェルナンド・カスティリョ・ベラスコ"
+},
+"Cristóbal Colón": {
+"name": "クリストバル・コロン"
+},
+"Francisco Bilbao": {
+"name": "フランシスコ・ビルバオ"
+},
+"Príncipe de Gales": {
+"name": "プリンシペ・デ・ガレス"
+},
+"Simón Bolívar": {
+"name": "シモン・ボリバル"
+},
+"Los Orientales": {
+"name": "ロス・オリエンタレス"
+},
+"Grecia": {
+"name": "グレシア"
+},
+"Los Presidentes": {
+"name": "ロス・プレシデンテス"
+},
+"Quilín": {
+"name": "キリン"
+},
+"Las Torres": {
+"name": "ラス・トレス"
+},
+"Macul": {
+"name": "マクル"
+},
+"Vicuña Mackenna": {
+"name": "ビクニャ・マケナ"
+},
+"Vicente Valdés": {
+"name": "ビセンテ・バルデス"
+},
+"Rojas Magallanes": {
+"name": "ロハス・マガリャネス"
+},
+"Trinidad": {
+"name": "トリニダド"
+},
+"San José de la Estrella": {
+"name": "サン・ホセ・デ・ラ・エストレリャ"
+},
+"Los Quillayes": {
+"name": "ロス・キリャイェス"
+},
+"Elisa Correa": {
+"name": "エリサ・コレア"
+},
+"Hospital Sótero del Río": {
+"name": "ソテロ・デル・リオ病院"
+},
+"Protectora de la Infancia": {
+"name": "プロテクトラ・デ・ラ・インファンシア"
+},
+"Las Mercedes": {
+"name": "ラス・メルセデス"
+},
+"Santa Julia": {
+"name": "サンタ・フリア"
+},
+"La Granja": {
+"name": "ラ・グランハ"
+},
+"San Ramón": {
+"name": "サン・ラモン"
+},
+"Santiago Bueras": {
+"name": "サンティアゴ・ブエラス"
+},
+"Del Sol": {
+"name": "デル・ソル"
+},
+"Monte Tabor": {
+"name": "モンテ・タボル"
+},
+"Las Parcelas": {
+"name": "ラス・パルセラス"
+},
+"Laguna Sur": {
+"name": "ラグナ・南"
+},
+"Pudahuel": {
+"name": "プダウエル"
+},
+"Lo Prado": {
+"name": "ロ・プラド"
+},
+"Blanqueado": {
+"name": "ブランケアド"
+},
+"Gruta de Lourdes": {
+"name": "グルタ・デ・ロウルデス"
+},
+"Cumming": {
+"name": "クミング"
+},
+"Bellas Artes": {
+"name": "ベリャス・アルテス"
+},
+"Parque Bustamante": {
+"name": "ブスタマンテ公園"
+},
+"Santa Isabel": {
+"name": "サンタ・イサベル"
+},
+"Ñuble": {
+"name": "ニュブレ"
+},
+"Rodrigo de Araya": {
+"name": "ロドリゴ・デ・アラヤ"
+},
+"Carlos Valdovinos": {
+"name": "カルロス・バルドビノス"
+},
+"Camino Agrícola": {
+"name": "カミノ・アグリコラ"
+},
+"San Joaquín": {
+"name": "サン・ホアキン"
+},
+"Pedrero": {
+"name": "ペドレロ"
+},
+"Mirador": {
+"name": "ミラドル"
+},
+"Bellavista de La Florida": {
+"name": "ベリャビスタ・デ・ラ・フロリダ"
+},
+"Presidente Pedro Aguirre Cerda": {
+"name": "プレシデンテ・ペドロ・アギレ・セルダ"
+},
+"Estadio Nacional": {
+"name": "エスタディオ・ナシオナル"
+},
+"Inés de Suárez": {
+"name": "イネス・デ・スアレス"
+},
+"Antigua Estación FCM El Melocotón": {
+"name": "フクム・エル・メロコトン（旧駅）"
+},
+"Cabildo": {
+"name": "カビルド"
+},
+"Caracoles": {
+"name": "カラコレス"
+},
+"Estación El Melocotón": {
+"name": "エル・メロコトン駅"
+},
+"Hierro Viejo": {
+"name": "イエロ・ビエホ"
+},
+"Pedegua": {
+"name": "ペデグア"
+},
+"Petorca": {
+"name": "ペトルカ"
+},
+"Palquico": {
+"name": "パルキコ"
+},
+"Chahuilco": {
+"name": "チャウイルコ"
+},
+"Cocule": {
+"name": "コクレ"
+},
+"Coelemu": {
+"name": "コエレム"
+},
+"Crucero": {
+"name": "クルセロ"
+},
+"El Boldo": {
+"name": "エル・ボルド"
+},
+"Hualve": {
+"name": "ウアルベ"
+},
+"La Ligua": {
+"name": "ラ・リグア"
+},
+"Los Sauces": {
+"name": "ロス・サウセス"
+},
+"Quella": {
+"name": "ケリャ"
+},
+"Rayado": {
+"name": "ラヤド"
+},
+"Río Bueno": {
+"name": "リオ・ブエノ"
+},
+"Titimbilo": {
+"name": "ティティンビロ"
+},
+"Tomenelo": {
+"name": "トメネロ"
+},
+"Unicavén": {
+"name": "ウニカベン"
+},
+"Los Llanos": {
+"name": "ロス・リャノス"
+},
+"Papudo": {
+"name": "パプド"
+},
+"Las Palmas": {
+"name": "ラス・パルマス"
+},
+"Tilama": {
+"name": "ティラマ"
+},
+"Mayacún": {
+"name": "マヤクン"
+},
+"Tahuinco": {
+"name": "タウインコ"
+},
+"Salamanca": {
+"name": "サラマンカ"
+},
+"Altamirano": {
+"name": "アルタミラノ"
+},
+"Almendral": {
+"name": "アルメンドラル"
+},
+"Altovalsol": {
+"name": "アルトバルソル"
+},
+"Biblioteca Víctor Domingo Silva": {
+"name": "ビブリオテカ・ビクトル・ドミンゴ・シルバ"
+},
+"Buitre": {
+"name": "ブイトレ"
+},
+"Caldera": {
+"name": "カルデラ"
+},
+"Canchas": {
+"name": "カンチャス"
+},
+"Canto del Agua": {
+"name": "カント・デル・アグア"
+},
+"Cascote": {
+"name": "カスコテ"
+},
+"Chañaral": {
+"name": "チャニャラル"
+},
+"Colupito": {
+"name": "コルピト"
+},
+"Diaguitas": {
+"name": "ディアギタス"
+},
+"Durazno": {
+"name": "ドゥラスノ"
+},
+"El Godo": {
+"name": "エル・ゴド"
+},
+"El Molle": {
+"name": "エル・モリエ"
+},
+"El Tambo": {
+"name": "エル・タンボ"
+},
+"EstaciónEstación de Monte Amargo de trenes de copiapó": {
+"name": "エスタシオネスタシオン・デ・モンテ・アマルゴ・デ・トレネス・デ・コピアポ"
+},
+"Islón": {
+"name": "イスロン"
+},
+"Km. 35": {
+"name": "35km地点"
+},
+"La Torre": {
+"name": "ラ・トレ"
+},
+"Lagarto": {
+"name": "ラガルト"
+},
+"Las Breas": {
+"name": "ラス・ブレアス"
+},
+"Las Rojas": {
+"name": "ラス・ロハス"
+},
+"Limarí": {
+"name": "リマリ"
+},
+"Limáhuida": {
+"name": "リマウイダ"
+},
+"Maria Elena": {
+"name": "マリア・エレナ"
+},
+"Marquesa": {
+"name": "マルケサ"
+},
+"Pelícana": {
+"name": "ペリカナ"
+},
+"Pintados": {
+"name": "ピンタドス"
+},
+"Rivadavia": {
+"name": "リバダビア"
+},
+"San Juan de la Soledad": {
+"name": "サン・フアン・デ・ラ・ソレダド"
+},
+"Sauce": {
+"name": "サウセ"
+},
+"Soronal": {
+"name": "ソロナル"
+},
+"Tamaya": {
+"name": "タマヤ"
+},
+"Tigre": {
+"name": "ティグレ"
+},
+"Trapiche": {
+"name": "トラピチェ"
+},
+"Tupiza": {
+"name": "トゥピサ"
+},
+"Ujina": {
+"name": "ウヒナ"
+},
+"Varillas": {
+"name": "バリリャス"
+},
+"Vergara": {
+"name": "ベルガラ"
+},
+"Vergara Jct.": {
+"name": "ベルガラ・フクト"
+},
+"Yuma": {
+"name": "ユマ"
+},
+"Yungay": {
+"name": "ユンガイ"
+},
+"Óvalo": {
+"name": "オバロ"
+},
+"Antofagasta": {
+"name": "アントファガスタ"
+},
+"Freirina": {
+"name": "フレイリナ"
+},
+"Km. 765": {
+"name": "765km地点"
+},
+"Maitencillo": {
+"name": "マイテンシリョ"
+},
+"Llanos de Soto": {
+"name": "リャノス・デ・ソト"
+},
+"Pucol": {
+"name": "プコル"
+},
+"Chagres": {
+"name": "チャグレス"
+},
+"Concón": {
+"name": "コンコン"
+},
+"Curimón": {
+"name": "クリモン"
+},
+"Lo Campo": {
+"name": "ロ・カンポ"
+},
+"Los Andes": {
+"name": "ロス・アンデス"
+},
+"Palomar": {
+"name": "パロマル"
+},
+"Panquehue": {
+"name": "パンケウエ"
+},
+"Ritoque": {
+"name": "リトケ"
+},
+"San Felipe": {
+"name": "サン・フェリペ"
+},
+"San Roque": {
+"name": "サン・ロケ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（チリ）",
+"radius": 99,
+"other": "名前の登録がない廃線（チリ・そのほか）",
+"cities": [
+[
+"名前の登録がない廃線（チリ・アリカ・タラパカ）",
+-70,
+-20
+],
+[
+"名前の登録がない廃線（チリ・アントファガスタ）",
+-69.8,
+-23.2
+],
+[
+"名前の登録がない廃線（チリ・アタカマ）",
+-70.3,
+-27
+],
+[
+"名前の登録がない廃線（チリ・コキンボ）",
+-71,
+-30.3
+],
+[
+"名前の登録がない廃線（チリ・バルパライソ・アコンカグア）",
+-71.2,
+-32.7
+],
+[
+"名前の登録がない廃線（チリ・サンティアゴのまわり）",
+-70.8,
+-33.6
+],
+[
+"名前の登録がない廃線（チリ・オイギンス・マウレ）",
+-71.4,
+-35
+],
+[
+"名前の登録がない廃線（チリ・ビオビオ・ニュブレ）",
+-72.5,
+-37
+],
+[
+"名前の登録がない廃線（チリ・アラウカニア）",
+-72.5,
+-38.5
+],
+[
+"名前の登録がない廃線（チリ・ロス・リオス・ロス・ラゴス）",
+-72.9,
+-41
+],
+[
+"名前の登録がない廃線（チリ・アイセン・マゼラン）",
+-71.5,
+-52
+]
+]
+}
+]
+}

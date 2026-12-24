@@ -977,3 +977,132 @@ ar~Ramal\ M~マリノス・デル・クルセロ・ヘネラル・ベルグラ�
 ar~Ramal\ Seghezzo~ロス・テラレス〜エル・49の昔の線（Seghezzo）~#274886~アルゼンチンの鉄道の「Seghezzo」支線です。いまは列車の走らない線です。
 ar~FC Belgrano: Ramal F1.*~ロサリオ〜サンタフェ線（F1支線）~#a8703a~パラナ川に沿って、2つの大きな街を結ぶ、線路の幅1000mmの線です。
 ar~Servicio a Daireaux.*~ダイレオー線（列車は止まっています）~#7a8a9a~ブエノスアイレス州の西の町へ行っていた線です。
+# チリ
+cl~Longitudinal Sur~サンティアゴ〜テムコ〜プエルト・モント線（南の縦断鉄道）~#1a5aa0~国を南へたてに走る、いちばん大事な線です。1913年にプエルト・モントまで開業しました。お客さんの長い距離の列車は、チジャンの方まで速い電車が走ります。
+cl~Línea Central Norte~ラ・カレラ〜イキケ線（北の縦断鉄道・中央の区間）~#b0602a~首都の北のラ・カレラから、乾いた砂漠の北へのびた、線路の幅1000mmのとても長い線です。1970年代にお客さんの列車がなくなり、多くの区間が使われていません。
+cl~Longitudinal Norte~北の縦断鉄道（使われている区間）~#c0702a~砂漠を南北に走る、線路の幅1000mmの線です。鉄の石などを運ぶ貨物列車が、一部の区間を走ります。
+cl~Ferrocarril de Antofagasta a Bolivia~アントファガスタ〜ボリビア鉄道（FCAB）~#d0502a~港町アントファガスタから、アンデスの高い所のオジャグエを通ってボリビアへ行く線です。1873年に硝石を運ぶために始まり、いまは銅などを運びます。
+cl~Ferrocarril Antofagasta-Salta~アントファガスタ〜ソコンパ線（アルゼンチン・サルタ方面）~#c84a3a~標高約3,880mのソコンパ峠をこえて、アルゼンチンのサルタへつながる線です。1948年に開業しました。
+cl~Ferrocarril Salitrero(?: de Tarapacá)?~硝石鉄道（イキケ・ピサグア）~#a08a5a~19世紀の終わりから、肥料や火薬になる「硝石」を、砂漠の工場から港へ運んだ鉄道です。世界遺産のハンバーストーンなどの硝石工場の近くを通っていました。
+cl~Ferrocarril (de Agua Santa|de Junín|de Patillos|de Cerro Gordo|de Taltal)~硝石を運んだそのほかの鉄道（チリの北）~#b09a6a~砂漠の硝石を港へ運んだ、いくつもの会社の鉄道です。20世紀のなかばまでになくなりました。
+cl~Ramal a oficina.*|Desvío Oficina.*~硝石工場への支線~#b8a87a~砂漠の中の硝石工場「オフィシーナ」へのびていた短い支線です。
+cl~Ferrocarril Tocopilla.*~トコピジャ〜エル・トコ鉄道~#8a6a3a~1890年に開業した、海からすぐ急な坂を登る、硝石の電気の鉄道です。2015年の大雨でこわれて、列車がなくなりました。
+cl~Ferrocarril de Potrerillos~ポトレリジョス鉱山鉄道~#9a5a3a~銅の鉱山の町ポトレリジョスの鉄道です。
+cl~(Ferrocarril de )?Iquique a Pintados|Ferrocarril de Iquique a Pintados|Ferrocarril Iquique-Pintados~イキケ〜ピンタドス線~#a0603a~港町イキケから、砂漠の台地へ登る線です。
+cl~Ferrocarril Arica - La Paz~アリカ〜ラ・パス鉄道（チリの区間）~#3a7a5a~1913年に開業した、ボリビアのラ・パスへ行く線路の幅1000mmの線です。標高約4,250mの所を通ります。
+cl~Ferrocarril Tacna - Arica~アリカ〜タクナ鉄道~#2a8a8a~1856年に開業した、ペルーのタクナとチリのアリカを結ぶ鉄道です。
+cl~Ferrocarril de Valparaíso a Santiago~サンティアゴ〜バルパライソ鉄道~#2a7a4a~首都と港町バルパライソを結ぶ、1863年に全部が開業した線です。いまは、バルパライソ〜リマチェを通勤の電車が走ります。~サンティアゴとバルパライソを、新しい列車でつなぐ案があります。
+cl~Ferrocarril Tras?andino (Los Andes.*|Chileno)|Ferrocarril Trans?andino~アンデス横断鉄道（ロス・アンデス〜アルゼンチン）~#7a3a5a~アンデス山脈をこえて、アルゼンチンのメンドーサへ行った、線路の幅1000mmの鉄道です。1910年に開業し、1984年に列車が止まりました。リオ・ブランコまでは、銅を運ぶ列車がいまも走ります。
+cl~Ramal San Rosendo.*|San Rosendo – Talcahuano~サン・ロセンド〜タルカワノ線（ビオビオ川の線）~#3a6aa0~ビオビオ川に沿って、コンセプシオンへ行く線です。通勤の電車が走ります。
+cl~Ramal Santiago - Cartagena|Ramal Alameda-Cartagena~サンティアゴ〜メリピジャ〜カルタヘナ線~#8a5a2a~海の町カルタヘナへ行った線です。いまは貨物列車が走ります。~サンティアゴ〜メリピジャに、新しい近郊の電車を走らせる工事が進んでいます。
+cl~Tren Melipilla.*~サンティアゴ〜メリピジャの新しい電車（計画・工事中）~#6a9ac0~西の郊外のメリピジャへ、約60kmの新しい電車の線を造ります。
+cl~Ramal Talca.*~タルカ〜コンスティトゥシオン線（最後の支線）~#4a8a5a~マウレ川に沿って海の町へ行く、線路の幅1000mmの線です。小さな気動車が走る、チリで最後に残ったいなかの支線です。
+cl~(ex )?Ramal San Fernando ?- ?Pichile(mu|mnu)|Túnel El Árbol~サン・フェルナンド〜ピチレム線（廃止）~#7a7a4a~波乗りで有名な海の町ピチレムへ行った線です。長さ約2kmのエル・アルボル・トンネルがありました。
+cl~Ramal Concepción - Curanilahue|Puente Bío-Bío~コンセプシオン〜コロネル〜クラニラウエ線~#5a5a8a~石炭の町を通る線です。1889年に、長さ約1.9kmのビオビオ川の橋といっしょに開業しました。~ビオビオ川に、新しい鉄道の橋を造っています。
+cl~(Ramal )?Rucapequén.*~ルカペケン〜コンセプシオン線~#6a7a5a~チジャンの近くから、海の方へ行く線です。
+cl~Santa Fe – Santa Bárbara~サンタ・フェ〜サンタ・バルバラ線（廃止）~#8a7a5a~ロス・アンヘレスを通って、山のふもとへ行った線です。
+cl~Linares–Colbún|Talca–Mariposas|Putagán.*~マウレ地方の昔の支線~#8a8a5a~アンデスのふもとの畑の村へのびていた線です。
+cl~(Ramal |Exramal )?(Quino - Galvarino|Coihue.*|Coigüe.*)|Ex Ramal Coihue-Mulchén|Traiguén a Púa|Variante A Capitán Pastene~アラウカニア地方の支線~#6a8a6a~森と麦畑の村をつないだ支線です。多くが20世紀の終わりごろまでになくなりました。
+cl~Ferrocarril General Cruz.*|Corte Alto.*~南の地方の昔の支線~#8a9a7a~南の地方の村へのびていた線です。
+cl~Ramal Antilhue - Valdivia~アンティルエ〜バルディビア線~#3a8a7a~川と雨の街バルディビアへ行く線です。夏などに、蒸気機関車の列車「エル・バルディビアーノ」が走ります。
+cl~Ramal Copiapó-Caldera~カルデラ〜コピアポ線（チリ最初の鉄道）~#c08a1a~1851年12月に、銀の鉱山の街コピアポと港のカルデラの間で開業した、チリで最初の鉄道です。南アメリカでもとくに早い鉄道でした。
+cl~Ramal Paine-Talagante~パイネ〜タラガンテ線~#7a8a9a~サンティアゴの街を通らずに、港へ行くための貨物の近道です。
+cl~Ramal Curicó-Licantén~クリコ〜リカンテン線（廃止）~#8a7a6a~海の方へのびていた支線です。
+cl~Subramal Río Blanco - Saladillo~リオ・ブランコ〜サラディジョ線~#7a5a6a~銅の鉱山「アンディーナ」へ行く線です。
+cl~Ferrocarril Teniente 8~エル・テニエンテ鉱山の鉄道~#6a5a5a~世界でいちばん大きい、地下の銅の鉱山の中を走る、石を運ぶ列車の線です。
+cl~Desvío.*|IANSA~工場や港への線（チリ）~#7a7a7a~工場や港へ入る線です。
+cl~Línea Central Sur~南の縦断鉄道の昔の線路など~#6a7a9a~付けかえで残った線路などです。
+cl~472~番号だけの昔の線路（チリ）~#8a8078~名前のかわりに番号が登録されている、使われていない線路です。
+cl~Línea 7~サンティアゴ地下鉄 L7線（工事中）~#8a8a8a~レンカとビタクラを結ぶ、長さ約26km、19駅の新しい線です。~2028年の終わりに開業する予定です。2026年6月の時点で、工事は42%ほど進んでいます。
+cl~Extensión Línea 7.*~サンティアゴ地下鉄 L7線の延長の案~#a0a0a0~L7線を、もっと先へ延ばす案です。
+cl~Línea 8 del Metro.*~サンティアゴ地下鉄 L8線（計画）~#c0a03a~プロビデンシアの方から、南東のプエンテ・アルトへ行く計画の線です。
+cl~Línea 9 Metro.*~サンティアゴ地下鉄 L9線（工事中）~#d07a9a~街の中心から、南のラ・ピンタナ、プエンテ・アルトの方へ行く線です。~2030年から、少しずつ開業する予定です。
+cl~Línea A del Metro.*~サンティアゴ地下鉄 A線（空港線・計画）~#4a9ac0~空港へ行く計画の線です。
+cl~Línea 10 Metro.*~サンティアゴ地下鉄 L10線（構想）~#a08ac0~もっと先の計画として考えられている線です。
+cl~Extensión( Proyectada de)? Línea 6.*~サンティアゴ地下鉄 L6線の延長（工事中・計画）~#8a4a9a~L6線を西の方へ延ばす工事と計画です。
+cl~Tranvía Coquimbo.*~コキンボ〜ラ・セレナの路面電車（計画）~#8a9ab8~となり合う2つの海の街を結ぶ、新しい路面電車の計画です。
+cl~サンティアゴ\|subway\|L1~サンティアゴ地下鉄 L1線~#e0202a~1975年9月に開業した最初の線で、街を東西に走る、いちばん人の多い線です。
+cl~サンティアゴ\|subway\|L2~サンティアゴ地下鉄 L2線~#f0a010~1978年に開業した、街を南北に走る線です。2023年に、南のサン・ベルナルドまで延びました。
+cl~サンティアゴ\|subway\|L3~サンティアゴ地下鉄 L3線~#9a5a2a~2019年1月に開業した、運転士のいない線です。
+cl~サンティアゴ\|subway\|L4~サンティアゴ地下鉄 L4線~#1a3a8a~2005年に開業した、南東のプエンテ・アルトへ行く線です。
+cl~サンティアゴ\|subway\|L4A~サンティアゴ地下鉄 L4A線~#4a7ac0~2006年に開業した、L2線とL4線をつなぐ線です。
+cl~サンティアゴ\|subway\|L5~サンティアゴ地下鉄 L5線~#2a9a4a~1997年に開業した、アルマス広場を通って西のマイプへ行く線です。
+cl~サンティアゴ\|subway\|L6~サンティアゴ地下鉄 L6線~#8a2a8a~2017年11月に開業した、チリで最初の、運転士のいない線です。
+cl~(Ascensor|Elevador|Funicular Cerro|Funicular Bicen).*~バルパライソなどの坂のケーブルカー（アセンソール）~#c05a2a~坂の港町バルパライソの丘を、箱型の車で上り下りするケーブルカーです。1883年のコンセプシオンの丘のものから始まり、世界遺産の街の名物です。止まっているものもあります。
+cl~Funicular de Santiago~サン・クリストバルの丘のケーブルカー（サンティアゴ）~#b04a3a~首都の真ん中にある丘へ登る、1925年に開業したケーブルカーです。
+# ブラジル
+br~Ferrovia Norte-Sul~南北鉄道（アサイランディア〜アナポリス〜エストレラ・ド・オエステ）~#1a5aa0~ブラジルを南北につらぬく、線路の幅1600mmの新しい貨物鉄道です。1987年に造りはじめ、2023年に、サンパウロ州までの2,000km以上が全部つながりました。
+br~(Estrada de Ferro Carajás)~カラジャス鉄道（パラウアペバス〜サン・ルイス）~#a0402a~世界でもとくに大きなカラジャス鉱山の鉄の石を、大西洋の港へ運ぶ、長さ約892kmの鉄道です。1985年に開業しました。300両以上をつないだ、世界でもとくに長い列車が走ります。お客さんの列車もあります。
+br~Ramal Ferroviário do Sudeste do Pará~カラジャス鉄道の支線（S11D鉱山）~#b05a3a~新しい大きな鉄鉱山「S11D」へ行く支線です。2016年ごろに開業しました。
+br~Estrada de Ferro Vit[oó]ria (a )?Minas|EFVM.*~ヴィトリア〜ミナス鉄道~#8a3a2a~鉄の石を港のヴィトリアへ運ぶ、1904年に開業した線路の幅1000mmの鉄道です。ベロ・オリゾンテとヴィトリアの間を、毎日お客さんの列車が走る、ブラジルではめずらしい線です。
+br~Ferrovia Centro-Atl[âa]n[t]?ica|Ferrovia Centro-Atlânica|Linha Férrea FCA~中央大西洋鉄道（FCA・ミナスジェライス〜バイーア〜ゴイアス）~#3a7a5a~国の真ん中の広い地方をつなぐ、線路の幅1000mmの貨物鉄道の網です。
+br~Ferrovia FCA Linha Sul|Linha Sul~バイーア〜ミナスジェライス南線（FCA・モンテス・クラロス〜サルヴァドール）~#4a8a6a~乾いた内陸を通って、バイーア州とミナスジェライス州をつなぐ線です。
+br~Trem Azul Fome.*|Rede Mineira.*|Estrada de Ferro Goyaz|Ramal de An[aá]polis|Ramal de Goiânia~ゴイアス線・ミナスジェライス西線（FCA）~#5a8a4a~20世紀のはじめから、ゴイアスの高原へのびた線です。アナポリスへは1935年に開業しました。
+br~Estrada de Ferro Noroeste do Brasil|Trem do Pantanal|Ramal de Lad[aá]rio|Ramal de Porto Esperança~ブラジル北西鉄道（バウル〜カンポ・グランデ〜コルンバ）~#8a6a2a~サンパウロ州のバウルから、大湿原パンタナールを通ってボリビアの国境へ行く、線路の幅1000mmの線です。1905年から造られ、コーヒー農園へ向かう日本からの移民も、この線で奥地へ入りました。
+br~Tronco Principal Sul~南の本線（サンパウロ州〜ポンタ・グロッサ〜ラージェス〜ポルト・アレグレ）~#3a5a9a~南の3つの州をつらぬいて、ポルト・アレグレへ行く線です。1960年代に軍の人たちが造った区間が多くあります。
+br~Ferronorte|Ferrovia Estadual.*|Ferrovia Rumo Logistica~北の鉄道（フェロノルテ・サンタ・フェ・ド・スル〜ロンドノポリス）~#6a8a2a~マットグロッソの大豆を、サントスの港へ運ぶ鉄道です。1998年に最初の区間が開業し、ロンドノポリスまで2013年に着きました。~ルーカス・ド・リオ・ヴェルデの方へ延ばす工事が進んでいます。
+br~(Ferrovia (Nova )?)?Transnordestina~トランスノルデスチーナ鉄道（ピアウイ〜セアラー・ペルナンブコ）~#d0802a~北東の乾いた内陸と、ペセンの港などをつなぐ新しい貨物鉄道です。2006年に造りはじめました。~エリゼウ・マルティンスの方からペセンの港までの第1段階（約1,206km）の工事が進んでいます。
+br~Antiga Ferrovia Transnordestina|Ferrovia Transnordestina Ramal Crato|EF Paulo Afonso|Ferrovia Linha Norte de Pernambuco|Linha Central|Ramal de Campina Grande|Estrada de Ferro Mossoró-Souza|Ramal Lajes.*|E\. F\. Central do Piauí.*~北東部の昔の線（ブラジル）~#a08a4a~1858年にレシフェで始まった、北東の地方の線路の幅1000mmの網です。多くの区間で列車が走らなくなりました。
+br~Ferrovia de Integração Oeste-Leste|Ferrovia Oeste Leste|Ferrovia de Integração-Oeste.*|EF-364.*~西東統合鉄道（FIOL・イリェウス〜カエチテ〜バレイラス）~#c04a5a~バイーア州の港と、内陸の鉄や大豆の産地を結ぶ、造っている途中の貨物鉄道です。OpenStreetMapでは、線路ができた区間が「現役」になっています。~2区目（カエチテ〜バレイラス）は、2026年の時点で7割ほどできています。西へ延ばして、FICOとつなぐ計画です。
+br~Ferrovia de Integração Centro Oeste~中西部統合鉄道（FICO・マラ・ローザ〜アグア・ボア）~#a04a7a~南北鉄道から西へ、マットグロッソの大豆の産地へのびる、造っている途中の貨物鉄道です。
+br~Estrada de Ferro Porto Alegre - Uruguaiana|Linha Porto Alegre-Uruguaiana~ポルト・アレグレ〜ウルグアイアナ線~#4a7a8a~南のはしの草原を横切って、アルゼンチンの国境へ行く線です。1907年ごろに全部がつながりました。
+br~Ferrovia do Aço.*~鉄鋼鉄道（ベロ・オリゾンテ〜ジェセアバ〜ヴォルタ・レドンダ）~#5a5a6a~ミナスジェライスの鉄の石を製鉄所と港へ運ぶ、70以上のトンネルのある線です。1975年に「1000日で造る」と言って始めましたが、開業は1989年でした。使われなかった区間もあります。
+br~Ramal de São Paulo|Variante do Parateí|Variante de Poá|Reta de Honório~リオデジャネイロ〜サンパウロ線~#2a6a9a~国の2つの大きな街を結ぶ、1877年につながった線です。夜行列車「プラタ号」が1998年まで走りました。いまは貨物列車と、両端の通勤電車が走ります。~2つの街を結ぶ高速鉄道の案があります。
+br~Estrada de Ferro Madeira-Mamoré~マデイラ・マモレ鉄道（悪魔の鉄道・ポルト・ヴェーリョ〜グアジャラ・ミリン）~#6a3a3a~アマゾンの奥で、ゴムを運ぶために造られた、1912年に開業した鉄道です。病気などで、とてもたくさんの働く人が亡くなり「悪魔の鉄道」と呼ばれました。1972年になくなりました。
+br~Estrada de Ferro (Sorocabana.*)|Linha Tronco - Estrada de Ferro Sorocabana|Linha Iperó.*|Linha Sul da Fepasa|Sorocabana.*|E\. F\. Sorocabana( - .*)?|Antig[oa] leito da E(strada|\.) (de Ferro|F\.) Sorocabana.*|Antigo leito do Ramal de Piracicaba.*|Ramal de Piracicaba \(E\. F\. Sorocabana\)|Antigo ramal de (Porto Martins|Araquá).*|Túnel antiga estrada de ferro Sorocabana~ソロカバナ鉄道（サンパウロ〜ソロカバ〜プレジデンテ・エピタシオほか）~#9a5a2a~1875年に開業した、サンパウロから西へ向かう線路の幅1000mmの鉄道です。コーヒーと綿を運びました。
+br~(Tronco Oeste Paulista.*|Linha Tronco \((Paulista|Companhia Paulista.*|Estrada de Ferro Araraquara)\)|Ferrovia Paulista|Malha Paulista|ALL.*|Companhia Paulista.*|Antiga Cia Paulista.*|Ramal Itirapina-Panorama|Ramal Descalvado|Ramal de (Barra Bonita|Piracicaba \(Ferrovia Paulista\)|Pontal|Nova Granada)|Fepasa.*|Leito da Fepasa)~パウリスタ鉄道（ジュンディアイ〜カンピーナス〜パノラマほか）~#2a4a9a~1872年に開業した、コーヒーで栄えたサンパウロ州の鉄道です。1922年に、ブラジルでとくに早く、長い距離を電気にしました。
+br~(Linha Tronco (da |antiga \()Mogiana\)?|Estrada de Ferro Mogiana.*|Companhia Mogyana.*|Antig[oa] ([Ll]eito|trecho) da (Cia\.|Companhia) Mog[iy]ana.*|E\. F\. Mogiana.*|Ramal de (Mococa|Guaxupé|Sertãozinho|Passos|Socorro|Serra Negra|Amparo|Sapucaí|Juréia)|Antigo Ramal de Amparo|Antigo Leito do Ramal de Passos|Variante (Entroncamento.*|Boa Vista.*))~モジアナ鉄道（カンピーナス〜リベイラン・プレト〜ウベラバほか）~#a0703a~1875年に開業した、コーヒー農園の地方へのびた線路の幅1000mmの鉄道です。多くの支線が1960年代からなくなりました。
+br~Viação Férrea Campinas-Jaguariúna~カンピーナス〜ジャグアリウナ保存鉄道（マリア・フマサ）~#c05a2a~昔のモジアナ鉄道の線路を、蒸気機関車が走る保存鉄道です。1984年から走っています。
+br~Linha Mairinque-Santos|Ferrovia Mairinque-Santos|Ferrovia Santos - ?Juquia.*|Ferrovia Santos ?- ? ?Cajati|Linha Santos-Juquiá~マイリンケ〜サントス線とジュキア線~#4a6a8a~海岸の山を、いくつものトンネルで下りて、サントスの港へ行く線です。1937年に全部が開業しました。
+br~Ferrovia Santos-Jundiaí.*|Funicular da Serra do Mar|Antigo leito da Ferrovia Santos-Jundiaí.*|Segregação Leste|MRS Logística|Desvio da Pedreira.*~サントス〜ジュンディアイ鉄道（海の山脈をこえる線）~#7a3a3a~1867年にイギリスの会社が開業した、サンパウロとサントス港を結ぶ線です。800mほどの高さの海岸の山を、綱で引いて上り下りしました。1974年からは歯車の機関車が走ります。山の上の町パラナピアカーバに、昔の設備が残っています。
+br~Estrada de Ferro Mauá~マウアー鉄道（ブラジル最初の鉄道）~#d0702a~1854年4月30日に開業した、ブラジルで最初の鉄道です。グアナバラ湾の岸から、ペトロポリスの山のふもとまで、約14.5kmを走りました。
+br~Linha do Centro.*|Estrada de Ferro Central do Brasil|EFCB.*|RFFSA Central do Brasil|Corredor de Exportação~中央鉄道の線（リオデジャネイロ〜ミナスジェライス）~#2a5a7a~1858年に開業した「ドン・ペドロ2世鉄道」がもとの、国の柱になった鉄道です。
+br~(Linha Auxiliar.*|Estrada de Ferro (Central do Brasil - Linha Auxiliar|Melhoramentos.*)|Trem Miguel Pereira|Ramal de Juréia)~補助線（リオデジャネイロ〜ミゲル・ペレイラ〜トレス・リオス）~#5a7a4a~中央鉄道を助けるために造られた山の線です。曲がった鉄の橋「パウロ・デ・フロンチン橋」が知られています。
+br~Estrada de Ferro Leopoldina.*~レオポルディナ鉄道（リオデジャネイロ・ミナス・エスピリトサント）~#8a5a8a~1874年から、コーヒーの地方へのびた、線路の幅1000mmの長い鉄道の網です。昔はイギリスの会社でした。
+br~Estrada de Ferro (Central do Paraná|São Paulo-Paraná)|Trecho Apucarana-Maringá|Linha Ourinhos-?(Apucarana| ?Cianorte)|Linha Ourinhos Cianorte|Ramal do Paranapanema~パラナ北部の線（オウリーニョス〜ロンドリーナ〜マリンガ〜ポンタ・グロッサ）~#4a8a3a~コーヒーの開拓で、1930年代に新しい街ロンドリーナへのびた線です。日本からの移民が多く住んだ地方です。
+br~Ferroeste|Ramal de Guarapuava~フェロエステ（グアラプアヴァ〜カスカヴェル）~#6a7a3a~パラナ州の西の農業の地方と港をつなぐ、1996年に開業した貨物鉄道です。
+br~Nova Ferroeste.*|Projeto Abandonado da Nova Linha.*~新フェロエステなどの計画（パラナ州）~#8a8ab0~パラナ州を横切って、パラナグアの港へ行く新しい鉄道の計画です。
+br~E\. F\. Paraná.*|Ramal de Antonina|Ferrovia Curitiba - Ponta Grossa|Ramal de Curitiba|Variante Pinhais.*|Ramal de Rio Branco do Sul|Ramal de Porto Amazonas.*~パラナ鉄道（クリティバ〜モレテス〜パラナグア）~#2a8a5a~1885年に開業した、海の山脈の深い谷を、たくさんのトンネルと橋でこえる線です。観光の列車も走る、国でもとくに景色のよい鉄道です。
+br~Estrada de Ferro São Paulo-Rio Grande|Linha (Porto União.*|Marcelino Ramos.*|Itararé-Uruguai|Uvaranas.*|Mafra.*|Passo Fundo.*)|Ramal de Itararé|Trem das Águas da Serra~サンパウロ〜リオグランデ鉄道（イタラレー〜ウニアン・ダ・ヴィトリア〜パッソ・フンド）~#8a4a3a~1910年に開業した、南の地方をつなぐ線です。造るときに、土地を取られた人たちとの争い「コンテスタード戦争」のきっかけになりました。いまは多くの区間が使われていません。
+br~Ramal de São Francisco~サン・フランシスコ線（マフラ〜ジョインヴィレ〜サン・フランシスコ・ド・スル）~#3a7a9a~海の山脈を下りて、サンタカタリーナ州の港へ行く線です。
+br~Ferrovia do Trigo~小麦の鉄道（ロカ・サーレス〜パッソ・フンド）~#c0a02a~高さ143mの、南北アメリカでとくに高い鉄道の橋「13番橋」のある線です。1978年に開業しました。
+br~Ferrovia do Vinho~ワイン鉄道（ベント・ゴンサルヴェス〜カルロス・バルボーザほか）~#8a2a4a~イタリアから来た人たちのぶどう畑の村を、蒸気機関車の「マリア・フマサ」が走る観光の線です。
+br~Ferrovia do Minuano|Santa Rosa - Santo.*|Linha Santo Ângelo.*|Ramal de Santo Ângelo|Linha Livramento.*|Ramal de Estrela|Antiga Ferrovia Pelotas.*~リオグランデ・ド・スル州の支線~#6a8a7a~南のはしの草原の町をつないだ線です。
+br~Ferrovia Tereza Cristina~テレーザ・クリスチーナ鉄道~#5a5a5a~1884年に開業した、サンタカタリーナ州の石炭を火力発電所へ運ぶ鉄道です。
+br~Estrada de Ferro do Amapá.*~アマパー鉄道（セーラ・ド・ナヴィオ〜サンタナ）~#8a7a3a~1957年に開業した、アマゾンの北でマンガンの石を運んだ鉄道です。いまは止まっています。
+br~Estrada de Ferro (Jari|Trombetas|Juruti)~アマゾンの鉱山と森の鉄道（ジャリ・トロンベタス・ジュルチ）~#4a7a5a~アマゾンの森の中で、木やボーキサイトを港へ運ぶ鉄道です。
+br~Estrada de Ferro (Bragantina)~ブラガンサ鉄道（パラー州）など~#7a8a4a~1908年にベレンからブラガンサまで全部が開業した鉄道などです。1960年代になくなりました。
+br~Estrada de Ferro (Bahia (a )?Minas)~バイーア〜ミナス鉄道~#9a6a5a~海の町カラヴェラスと内陸のアラスアイを結んだ、1882年に開業した鉄道です。1966年になくなりました。
+br~Estrada de Ferro Maricá~マリカー鉄道~#7a9a9a~リオデジャネイロの東の海辺の町を結んだ鉄道です。1960年代になくなりました。
+br~Estrada de Ferro Cantagalo|VFCO|Antiga Estrada de Ferro Oeste de Minas.*|E(strada de Ferro|F) Oeste de Minas|Estrada de Ferro Oeste de Minas~西ミナス鉄道とカンタガロ鉄道~#a07a3a~西ミナス鉄道は、線路の幅762mmの小さな鉄道で、サン・ジョアン・デル・レイとチラデンテスの間を、いまも蒸気機関車が走ります。
+br~Estrada de Ferro Minas e Rio|Minas & Rio Railway|Trem d(as Águas|a Serra da Mantiqueira)|Linha (da Barra.*|Cruzeiro.*)|Ramal de Campanha|Ramal de Três Pontas|Ferrovia Varginha.*~ミナスとリオの鉄道（クルゼイロ〜パッサ・クアトロ〜トレス・コラソンエス）~#6a5a8a~1884年に開業した、マンチケイラ山脈をこえる線です。一部を「山の列車」「水の町の列車」という観光の蒸気機関車が走ります。
+br~Estrada de Ferro Campos do Jordão~カンポス・ド・ジョルダン電気鉄道~#3a8aa0~標高の高い避暑地へ登る、1914年に開業した線路の幅1000mmの電車です。
+br~Estrada de Ferro Perus-Pirapora~ペルース・ピラポラ鉄道~#8a5a3a~線路の幅600mmの、石灰石を運んだ鉄道です。一部が保存されています。
+br~Tramway da Cantareira|Ramal de Santa Etelvina|Bondes de Santos|Estrada de Ferro (Elétrica )?Votorantim.*|EFEV.*~昔の軌道と町の電車（サンパウロ州）~#7a6a9a~水道を造るための列車から始まったカンタレイラ軌道や、サントスの保存路面電車などです。
+br~Expresso Turístico.*~観光急行（サンパウロ〜ジュンディアイ・パラナピアカーバなど）~#b05a6a~昔の客車で走る、週末の観光の列車です。
+br~(E\. F\. Us|Estrada de Ferro (da )?Usina|Usina Central|Estrada de Ferro (Tiuma|Fazenda)).*~さとうきび工場の鉄道（ブラジル）~#8a9a4a~さとうきびを工場へ運んだ、小さな線路の鉄道です。
+br~(Rua|Avenida|Estrada Vicinal).*~道になった昔の線路（ブラジル）~#8a8078~線路の跡が、いまは道になっている所です。
+br~(Linha 7 - Rubi|Linha 8 - Diamante|Linha 9.*|Linha 10 - Turquesa|Linha 11 - Coral|Linha 12 - Safira|Linha 13 - Jade.*|Ramal de (Jurubatuba|Suzano)|Ramal Suzano)~サンパウロの近郊電車（7〜13号線）~#c0305a~CPTMなどの会社が走らせる、郊外の電車の線です。古い鉄道の線路を使い、1日に200万人ほどが乗ります。
+br~(SuperVia.*|Supervia.*|CENTRAL - .*|Linha Saracuruna.*|Via [A-H]|Ramal (Werneck|de São Goncalo)|Estrada de Ferro Central do Brasil)~リオデジャネイロの近郊電車~#3a5ac0~セントラル・ド・ブラジル駅から郊外へ行く電車の線です。
+br~(Linha 6 - Laranja)~サンパウロ地下鉄 6号線（オレンジ線・建設中の区間など）~#e07a1a~ブラジランディアとサン・ジョアキンを結ぶ、15.3km、15駅の線です。最初の6駅（ジョアン・パウロ1世〜ペルディゼス）が、2026年7月2日に開業しました。
+br~(Linha 2 - Verde.*)~サンパウロ地下鉄 2号線の延長（ヴィラ・プルデンテ〜ペーニャ〜ドゥトラ・工事中）~#2a8a5a~東へ約8.3km、8駅を延ばし、その先はグアルーリョスまで行く工事です。~ペーニャまでは2028年、その先は2032年ごろの開業をめざしています。
+br~(Linha 17 - Ouro)~サンパウロ 17号線（モノレール）の工事中の区間など~#c0a020~コンゴーニャス空港とつながるモノレールです。
+br~(Linha 15 - Prata.*)~サンパウロ 15号線（モノレール）の延長~#9a9a9a~東の団地へ行くモノレールを延ばす工事です。
+br~(Linha 20 - Rosa|Linha 4 - Amarela|Linha 5.*|Linha 19.*|Linha 16.*)~サンパウロ地下鉄の新しい線と延長（計画・工事中）~#d08ab0~サンパウロの地下鉄を増やす計画や工事です。
+br~(Futuro TIC.*|Túnel Ferroviário Projetado)~サンパウロ〜カンピーナスの新しい列車（TIC・工事中）~#4a8ac0~時速140kmで、101kmを約64分で結ぶ急行列車の計画です。~ジュンディアイ〜カンピーナスの各駅の列車は2029年、急行は2031年の開業をめざしています。
+br~(VLT .*|Metrô Linha.*|Linha Leste.*|Ramal Castelão.*|Linha 3 - (Laranja|Vermelha|Calçada.*)|Linha [1234]|Linha 4 - Em Projeto|Linha Oeste|Contorno Ferroviário.*)~地方の街の電車と新しい計画（ブラジル）~#6a8ac0~サルヴァドール、フォルタレザ、テレジーナなどの街の、路面電車や地下鉄を造る工事と計画、街をよける線などです。
+br~Ramal .*(Bünge|Fábrica|fábrica|Replan|CENIBRA|Industrial|Pisa|Pedreira|Carga).*|Ramal da Fábrica|Benfica.*|Antigo ramal ferroviário da Alcoa.*~工場への線（ブラジル）~#7a7a7a~工場へ入る短い線です。
+br~サンパウロ\|subway\|1~サンパウロ地下鉄 1号線（青線）~#0a50a0~1974年9月に開業した、ブラジルで最初の地下鉄の線です。
+br~サンパウロ\|subway\|2~サンパウロ地下鉄 2号線（緑線）~#0a7a5a~1991年に開業した、パウリスタ大通りの下を走る線です。~東へ延ばす工事が進んでいます。
+br~サンパウロ\|subway\|3~サンパウロ地下鉄 3号線（赤線）~#e02a2a~1979年に開業した、東西に走る、いちばん人の多い線です。
+br~サンパウロ\|subway\|4~サンパウロ地下鉄 4号線（黄線）~#e0c000~2010年に開業した、南アメリカで最初の、運転士のいない地下鉄です。
+br~サンパウロ\|subway\|5~サンパウロ地下鉄 5号線（藤色線）~#8a4a9a~2002年に開業した、南の街を走る線です。
+br~サンパウロ\|subway\|6~サンパウロ地下鉄 6号線（オレンジ線）~#e07a1a~2026年7月2日に、最初の6駅（ジョアン・パウロ1世〜ペルディゼス）が開業しました。大学の多い所を通るので「大学線」と呼ばれます。~全部できると、15.3km、15駅になります。
+br~サンパウロ\|monorail\|15~サンパウロ 15号線（モノレール・銀線）~#9a9a9a~2014年に開業した、東の団地へ行くモノレールです。
+br~サンパウロ\|monorail\|17~サンパウロ 17号線（モノレール・金線）~#c0a020~2026年3月31日に開業した、コンゴーニャス空港へ行くモノレールです。はじめは2014年のワールドカップに間に合わせる計画でした。
+br~サンパウロ\|light_rail\|Aeromóvel GRU~グアルーリョス空港のエアロモーベル~#4a9ac0~空気の力で押されて走る、空港の駅とターミナルをつなぐ乗り物です。
+br~リオデジャネイロ\|subway\|1~リオデジャネイロ地下鉄 1号線~#e07a2a~1979年3月に開業した、コパカバーナやイパネマの海岸の近くを通る線です。
+br~リオデジャネイロ\|subway\|2~リオデジャネイロ地下鉄 2号線~#3a8a3a~1981年に開業した、北の郊外へ行く線です。マラカナン・スタジアムの前を通ります。
+br~リオデジャネイロ\|subway\|4~リオデジャネイロ地下鉄 4号線~#e0c000~2016年のオリンピックに合わせて開業した、西のバーラ・ダ・チジューカへ行く線です。
+br~リオデジャネイロ\|light_rail\|ESFECO~コルコバード登山鉄道~#c0302a~キリスト像のある山の上へ登る、1884年に開業した歯車の鉄道です。1910年に、ブラジルでとくに早く電気になりました。
+br~リオデジャネイロ\|tram\|(Dois Irmãos|Paula Mattos)~サンタ・テレーザの路面電車~#d0a020~昔の水道橋「ラパのアーチ」の上を渡って丘へ登る、黄色い小さな路面電車です。1896年から電気の電車が橋を渡っています。

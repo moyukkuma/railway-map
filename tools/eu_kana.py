@@ -399,6 +399,8 @@ def _pre(q,ws):
 def spanish(q,ll=(0,40)):
     m=re.match(r"(?i)(?:antigu[ao]|antic|antiga|vieja) (?:estaci[oó]n?|apeadero|baixador|parada)(?: de(?:l)? (?:tren|ferrocarril))?(?: de(?:l)?| d')?\s*(.*)$",q)
     if m: return (spanish(m[1],ll) or '')+'（旧駅）'
+    m=re.fullmatch(r'(?i)(?:km\.?|kil[oó]metro) ?(\d+(?:[.,]\d+)?)',q.strip())
+    if m: return m[1]+'km地点'
     x,y=ll;q=q.replace('’',"'");p=[z.strip() for z in re.split(r'\s*/\s*|\s+[|]\s+',q) if z.strip()]
     if len(p)>1 and p[0]!='C': return '・'.join(dict.fromkeys(z for z in (spanish(w,ll) for w in p[:2]) if z)) or None
     q=re.sub(r'\(.*?\)','',q);q=re.sub(r"\b[LlDd]'(?=[A-ZÀ-Ža-zà-ž])",lambda m:'d_' if m[0][0] in 'Dd' else 'l_',q)

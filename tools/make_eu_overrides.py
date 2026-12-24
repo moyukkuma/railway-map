@@ -402,7 +402,7 @@ def main(rs):
                             if no and r in('hu','ro','bg') and l['status'] in('active','freight') and re.fullmatch(r'\d+\w?(\.\d)?',no): t+=f'{Z[r]}の鉄道の{no}番の線です。'
                             if w and dead: t+='イタリアの北の地方では、19世紀の終わりから、道の上を走る蒸気や電気の軌道がたくさんありました。'
                             L[k]=dict(name=n,color=col(n),text=t,src=SRC[r]);auto.append((k,n));continue
-                    m=re.fullmatch(r"(?:Antig[ao] )?(Linha|Ramal) d[aeo]s? ([A-ZÀ-Ž][\w'’ -]+)",k) if r=='pt' else None
+                    m=re.fullmatch(r"(?:Antig[ao] )?(Linha|Ramal) d[aeo]s? ([A-ZÀ-Ž][\w'’ -]+)",k) if r in('pt','br') else None
                     if m:
                         n=kn(m[2])+('線' if m[1]=='Linha' else '支線');L[k]=dict(name=n,color=col(n),text=f'「{k}」と呼ばれる'+('、いまはなくなった線です。' if dead else '線です。'),src=SRC[r]);auto.append((k,n));continue
                     L[k]=dict(name=f'そのほかの廃線（{Z[r]}）',color='#8a8078',text='短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。') if dead else dict(name=f'計画・工事中の短い線（{Z[r]}）',color='#8a8aa8',text='線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。') if l['status'] in('planned','construction') else dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。')
