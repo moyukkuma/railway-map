@@ -2,7 +2,7 @@
 """src/ のデータから、公開用の docs/tiles/*.pmtiles と docs/data/*.json を作る。
 使い方: python3 tools/build.py
 必要なもの: pip install tippecanoe shapely"""
-import json,os,glob,subprocess,tempfile,collections,math,datetime,shutil,sys
+import hashlib,json,os,glob,subprocess,tempfile,collections,math,datetime,shutil,sys
 from shapely.geometry import LineString,MultiLineString
 from shapely.ops import linemerge
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
@@ -15,6 +15,7 @@ def LP(L):   # 建設中・計画の区間の長さ(km)。長い線は、引い�
     if '_lp' not in LPC.setdefault(L['id'],{}): LPC[L['id']]['_lp']=sum((((a[0]-b[0])*.85)**2+(a[1]-b[1])**2)**.5*111 for p in L['paths'] if p['status'] in('construction','planned') for a,b in zip(p['coords'],p['coords'][1:]))
     return LPC[L['id']]['_lp']
 LPC={}
+HS=lambda *ps:(lambda h:([h.update(open(p,'rb').read()) for p in ps],h.hexdigest()[:10])[1])(hashlib.md5())   # 中身が変わったときだけ変わる番号（ブラウザに保存したものを使い回すため）
 GROUP=dict(active='a',hsr='a',freight='f',suspended='a',former='a',dedicated='b',road='b',reused='b',abolished='x',construction='p',planned='p',unbuilt='p')
 def merged(paths):
     """同じ種類の細切れの線をつなぐ（破線の乱れと路線名の途切れを防ぐ）"""
@@ -44,7 +45,7 @@ _m=SRC+'freight/moved.json';MOVED=set(json.load(open(_m))) if os.path.exists(_m)
 # OSMのタイルは大きいので、地域のまとまりごとに分ける（1ファイル100MBまで。変わらないファイルは履歴も増えない）
 PART={**{r:'osm_in' for r in 'inn inc ine ini ins inw'.split()},**{r:'osm_ru' for r in 'rfe rsi rur rvo rnw rkg rce rso rnc'.split()},**{r:'osm_eu' for r in 'eng sct wls nir irl lu fr ch ua tr'.split()},**{r:'osm_ce' for r in 'be nl dn dw dm ds do pl by'.split()},**{r:'osm_am' for r in 'ny sf'.split()},**{r:'osm_us' for r in 'une ugl upl use usc umt upc uak'.split()},**{r:'osm_ca' for r in 'cae caw'.split()},**{r:'osm_oc' for r in 'nz syd aue aun auw'.split()}}
 tk=lambda ts,region:PART.get(region,ts) if ts=='osm' else ts
-feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set();allst=[];tot=collections.Counter()
+CAT=[];feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set();allst=[];tot=collections.Counter()
 for d in('data','tiles'): shutil.rmtree(OUT+d,ignore_errors=True);os.makedirs(OUT+d)
 TS={t['id'] for t in cfg['tilesets']};RG=[r['id'] for r in cfg['regions']]
 files=sorted([f for f in glob.glob(SRC+'regions/*.json') if os.path.basename(f).split('.')[0] not in HOLD],key=lambda f:RG.index(os.path.basename(f).split('.')[0]) if os.path.basename(f).split('.')[0] in RG else sys.exit(f'config.json の regions に無い地域です: {f}'))
@@ -72,12 +73,12 @@ for f in files:
         for b in D.get('branches',[]):
             for s in b['stations']: s['ll']=rd(s['ll'])
         sh[n][L['id']]=D
-        cat.append([L['id'],L['name'],L['status'],L['color'],D['bbox'],n]+([L.get('parent') or 0,1 if L.get('hsr') else 0] if L.get('parent') or L.get('hsr') else []))
+        cat.append([L['id'],L['name'],L['status'],L['color'],n]+([L.get('parent') or 0,1 if L.get('hsr') else 0] if L.get('parent') or L.get('hsr') else []))
         tot[ts]+=1
     for n,d in sh.items(): J(d,OUT+f'data/detail/{region}.{ts}.{n}.json')
-    J(cat,OUT+f'data/cat/{region}.{ts}.json')
+    CAT.append(cat)
     allst+=[dict(m,region=region,ts=ts) for m in stations(ls)]
-    cats.append(dict(key=region+'.'+ts,region=region,ts=ts,count=len(ls)))
+    cats.append(dict(key=region+'.'+ts,region=region,ts=ts,count=len(ls),v=HS(*[OUT+f'data/detail/{region}.{ts}.{n}.json' for n in sorted(sh)])))
 # 地域やデータの種類をまたいで同じ駅があるときは、現役の駅を代表にして1つだけ描く
 PR=dict(active=0,freight=1,suspended=2,brt=3,abolished=4);SG=dict(brt='b',freight='f',abolished='x',construction='p',planned='p',unbuilt='p')
 by=collections.defaultdict(list);keep=[]
@@ -86,28 +87,40 @@ for m in sorted(allst,key=lambda m:(PR.get(m['st'],5),m['rank'])):
     g=SG.get(m['st'],'a')
     if o: o['ids']+=[i for i in m['ids'] if i not in o['ids']];o['g'].add(g);o['rank']=min(o['rank'],m['rank']);continue
     m['g']={g};by[m['name']].append(m);keep.append(m)
-sj=collections.defaultdict(list)
+sj=collections.defaultdict(list);IX={r[0]:i for i,r in enumerate(x for c in CAT for x in c)}   # 駅の一覧では路線を通し番号で指す
 for m in keep:
     z=5 if m['rank']<2 else 8 if m['rank']==2 else 12;xy=rd([m['x'],m['y']])
     feats[tk(m['ts'],m['region'])]['stations'].append(dict(type='Feature',properties=dict(l=m['label'],r=m['rank'],s=m['st'],c=m['c'],g=''.join(sorted(m['g'])),i=','.join(m['ids'])),tippecanoe=dict(minzoom=z),geometry=dict(type='Point',coordinates=xy)))
-    sj[m['region']+'.'+m['ts']].append([m['label'],*xy,m['kana'] or '',1 if m['st']=='abolished' else 0,','.join(m['ids'])])
-for c in cats: J(sj[c['key']],OUT+f"data/stations/{c['key']}.json");c['stations']=len(sj[c['key']])
+    sj[m['region']+'.'+m['ts']].append([m['label'],*xy,m['kana'] or '',1 if m['st']=='abolished' else 0,[IX[i] for i in m['ids']]])
+J(CAT,OUT+'data/cat.json');SF=collections.defaultdict(dict)
+for n,c in enumerate(cats): c['stations']=len(sj[c['key']]);SF[tk(c['ts'],c['region']) if c['ts']=='osm' else 'jp'][n]=sj[c['key']]
+for k,d in SF.items(): J(d,OUT+f'data/stations/{k}.json')
+stfiles=[[k,HS(OUT+f'data/stations/{k}.json')] for k in sorted(SF,key=lambda k:k!='jp')]
+def cells(fs):   # 線と駅のある場所（ズーム5のタイル番号 x*32+y）。画面に入ったまとまりだけを読むため
+    o=set();f=lambda x,y:(min(31,max(0,int((x+180)/360*32))),min(31,max(0,int((1-math.asinh(math.tan(math.radians(max(-85,min(85,y)))))/math.pi)*16))))
+    for l in fs.values():
+        for F in l:
+            g=F['geometry']['coordinates'];g=[g] if F['geometry']['type']=='Point' else g
+            for a,b in zip(g,g[1:] or g):
+                n=1+int(max(abs(a[0]-b[0]),abs(a[1]-b[1]))/2)
+                for i in range(n+1): o.add(f(a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n))
+    return sorted(x*32+y for x,y in o)
 def tile(name,layers,args):
-    with tempfile.TemporaryDirectory() as t:
-        a=['tippecanoe','-q','-f','-o',OUT+f'tiles/{name}.pmtiles','-n',name,*args]
-        for l,fs in layers.items():
-            with open(f'{t}/{l}.ndjson','w') as h: h.writelines(json.dumps(x,ensure_ascii=False)+'\n' for x in fs)
-            a+=['-L',f'{l}:{t}/{l}.ndjson']
-        subprocess.run(a,check=True)
+    t='/tmp/railmap-build';shutil.rmtree(t,ignore_errors=True);os.makedirs(t)   # 場所を固定する（ファイルに書かれるので、変わらない地域の中身を同じに保つ）
+    a=['tippecanoe','-q','-f','-o','out.pmtiles','-n',name,*args]
+    for l,fs in layers.items():
+        with open(f'{t}/{l}.ndjson','w') as h: h.writelines(json.dumps(x,ensure_ascii=False)+'\n' for x in fs)
+        a+=['-L',f'{l}:{l}.ndjson']
+    subprocess.run(a,check=True,cwd=t);shutil.move(t+'/out.pmtiles',OUT+f'tiles/{name}.pmtiles')
 used=[]
 for t in cfg['tilesets']:
   for i in [t['id']]+(sorted(set(PART.values())) if t['id']=='osm' else []):
     if i not in feats: continue
-    tile(i,feats[i],['-Z2','-z12','-r1','-pf','-pk','-pS']);used.append(dict(t,id=i,file=f"tiles/{i}.pmtiles"))
+    tile(i,feats[i],['-Z2','-z12','-r1','-pf','-pk','-pS']);used.append(dict(t,id=i,file=f"tiles/{i}.pmtiles",v=HS(OUT+f'tiles/{i}.pmtiles'),cells=cells(feats[i])))
 land=SRC+'land.geojson'
 if os.path.exists(land):
-    subprocess.run(['tippecanoe','-q','-f','-o',OUT+'tiles/land.pmtiles','-l','land','-Z0','-z8','-pf','-pk',land],check=True)
-J(dict(cfg,tilesets=used,catalogs=cats,built=datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),count=sum(tot.values())),OUT+'data/index.json')
+    subprocess.run(['tippecanoe','-q','-f','-o',OUT+'tiles/land.pmtiles','-l','land','-Z0','-z8','-pf','-pk','land.geojson'],check=True,cwd=SRC)
+J(dict(cfg,tilesets=used,catalogs=cats,catv=HS(OUT+'data/cat.json'),stfiles=stfiles,landv=HS(OUT+'tiles/land.pmtiles') if os.path.exists(land) else '',built=datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),count=sum(tot.values())),OUT+'data/index.json')
 print('路線',sum(tot.values()),dict(tot),'駅',sum(c['stations'] for c in cats))
 for f in sorted(glob.glob(OUT+'tiles/*')):
     mb=os.path.getsize(f)/1e6;print(f'{os.path.basename(f)} {mb:.2f}MB'+('  ← GitHubに置ける1ファイル100MBを超えています' if mb>100 else ''))

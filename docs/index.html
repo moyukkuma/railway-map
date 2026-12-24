@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>鉄道路線図マップ</title>
-<meta name="description" content="日本・樺太・台湾・韓国・北朝鮮の鉄道を、現役線・廃線・計画線・未成線まで描き分けた路線図マップ。地図・衛星写真・昔の航空写真に重ねて見られます。">
+<meta name="description" content="日本と世界の国々の鉄道を、現役線・廃線・計画線・未成線まで描き分けた路線図マップ。地図・衛星写真・昔の航空写真に重ねて見られます。">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin><link rel="modulepreload" href="vendor/maplibre-gl.mjs">
+<script>window.railIndex=fetch('data/index.json',{cache:'no-cache'});try{if((localStorage.getItem('railmap.base')||'osm')==='osm'){window.railBase=fetch('https://tiles.openfreemap.org/styles/positron').then(function(r){if(!r.ok)throw 0;return r.json()});window.railBase.catch(function(){})}}catch(e){}</script>
 <link rel="stylesheet" href="vendor/maplibre-gl.css"><link rel="stylesheet" href="style.css">
 </head><body>
 <div id="map" aria-label="鉄道路線図"></div>
@@ -12,5 +14,5 @@
 <p id="toast" role="status" hidden></p>
 <section id="sheet" aria-live="polite" hidden><button id="grab" type="button" aria-label="パネルの高さを変える"></button><button id="close" type="button" aria-label="閉じる">×</button><div id="body"></div></section>
 <noscript>この地図を見るにはJavaScriptが必要です。</noscript>
-<script src="vendor/pmtiles.js"></script><script type="module" src="app.js?5"></script>
+<script src="vendor/pmtiles.js"></script><script type="module" src="app.js?6"></script>
 </body></html>
