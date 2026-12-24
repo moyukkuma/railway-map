@@ -10,7 +10,7 @@ from unidecode import unidecode
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'
 KKS=pykakasi.kakasi()
 JP='hokkaido tohoku kanto chubu kinki chugoku shikoku kyushu karafuto taiwan'.split()
-base=lambda n:re.sub(r'[（(\[].*?[）)\]]|〔.*?〕|駅$|停留[場所]$','',n.split(' ')[-1]).replace('ヶ','ケ').strip()
+base=lambda n:re.sub(r'[（(\[].*?[）)\]]|〔.*?〕|駅$|停留[場所]$','',n.split(' ')[-1]).replace('ヶ','ケ').replace('臺','台').strip()
 O=collections.defaultdict(list)
 class H(osmium.SimpleHandler):
     def node(s,n):
@@ -35,6 +35,8 @@ for r in JP:
                     n=s.get('label') or s['name'];x,y=s['ll'];d=lambda o:math.hypot((o[0]-x)*.8,o[1]-y)
                     if any(d(o)<.01 for o in D[n]): continue
                     c=sorted(O.get(base(n),[]) or O.get(base(s['name']),[]),key=d);near=[o for o in c if d(o)<.03]
+                    if r=='taiwan' and not near:   # 字体がちがう駅（左営と左營）は、同じ場所で1字でも同じならその駅とみなす
+                        near=sorted((o for q,v in O.items() if set(q)&set(base(n)) for o in v if o[2] and d(o)<.004),key=d)
                     en=next((o[2] for o in near if o[2]),'');hi=next((o[3] for o in near if o[3]),'') or s.get('kana') or '';hi=hi if re.fullmatch('[ぁ-ゖー・ \u3000ァ-ヶ]+',hi) else '';g=0
                     k,kh=kks(base(n) or n);X=[]   # X は検索にだけ使う（同じ字の別の駅の読み、機械で付けた読み）
                     if hi: X=[kks(hi)[0]]

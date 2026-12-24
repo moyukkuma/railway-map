@@ -796,7 +796,6 @@
   "url": "https://download.geofabrik.de/europe/bulgaria-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "areaStations": true,
-  "hold": true
+  "areaStations": true
  }
 }
