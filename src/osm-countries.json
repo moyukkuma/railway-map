@@ -818,5 +818,84 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "uy": {
+  "name": "ウルグアイ",
+  "url": "https://download.geofabrik.de/south-america/uruguay-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "py": {
+  "name": "パラグアイ",
+  "url": "https://download.geofabrik.de/south-america/paraguay-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "bo": {
+  "name": "ボリビア",
+  "url": "https://download.geofabrik.de/south-america/bolivia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "pe": {
+  "name": "ペルー",
+  "url": "https://download.geofabrik.de/south-america/peru-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "ec": {
+  "name": "エクアドル",
+  "url": "https://download.geofabrik.de/south-america/ecuador-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "co": {
+  "name": "コロンビア",
+  "url": "https://download.geofabrik.de/south-america/colombia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "ve": {
+  "name": "ベネズエラ",
+  "url": "https://download.geofabrik.de/south-america/venezuela-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "gy": {
+  "name": "ガイアナ",
+  "url": "https://download.geofabrik.de/south-america/guyana-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "sr": {
+  "name": "スリナム",
+  "url": "https://download.geofabrik.de/south-america/suriname-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "gf": {
+  "name": "フランス領ギアナ",
+  "url": "https://download.geofabrik.de/europe/france/guyane-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
  }
 }

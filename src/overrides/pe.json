@@ -1,0 +1,1003 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ピウラ〜パイタ・スリャナの昔の線": {
+"name": "ピウラ〜パイタ・スリャナの昔の線",
+"color": "#a08a5a",
+"text": "北のはしの港パイタと、綿の街ピウラを結んだ鉄道などです。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"チクラヨ〜エテン・ピメンテルの昔の線": {
+"name": "チクラヨ〜エテン・ピメンテルの昔の線",
+"color": "#a07a4a",
+"text": "さとうきびと米の平野の街チクラヨから、港へ行った鉄道などです。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"トルヒーヨ〜アスコペ・サラベリの昔の線": {
+"name": "トルヒーヨ〜アスコペ・サラベリの昔の線",
+"color": "#9a6a4a",
+"text": "北の街トルヒーヨのまわりの、さとうきび農園の鉄道などです。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"チンボテ〜ワジャンカ線": {
+"name": "チンボテ〜ワジャンカ線",
+"color": "#8a7a9a",
+"text": "サンタ川の、深い「カニョン・デル・パト」の谷をのぼった鉄道です。1970年の大きな地震でこわれました。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"リマのまわりの昔の線（リマ〜ワチョ・ルリンほか）": {
+"name": "リマのまわりの昔の線（リマ〜ワチョ・ルリンほか）",
+"color": "#7a7a8a",
+"text": "首都のまわりから、海岸の町へのびていた線です。最初のリマ〜カヤオの鉄道は1851年に開業し、南アメリカのスペイン語の国で最初の鉄道でした。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"セロ・デ・パスコの鉱山の昔の線": {
+"name": "セロ・デ・パスコの鉱山の昔の線",
+"color": "#8a5a3a",
+"text": "標高4,300mをこえる鉱山の街セロ・デ・パスコのまわりの線です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"ワンカヨ・ワンカベリカのまわりの昔の線路": {
+"name": "ワンカヨ・ワンカベリカのまわりの昔の線路",
+"color": "#6a7a6a",
+"text": "アンデスの中央の高い谷で、いまの線からはなれた所に残る、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"ペルー中央鉄道の昔の線路": {
+"name": "ペルー中央鉄道の昔の線路",
+"color": "#a07a7a",
+"text": "ペルー中央鉄道の、付けかえで残った線路や、鉱山への線です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"イカ〜ピスコ・海岸の昔の線": {
+"name": "イカ〜ピスコ・海岸の昔の線",
+"color": "#b08a5a",
+"text": "ぶどうと綿の町イカから、港のピスコへ行った鉄道などです。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"クスコ〜キジャバンバの昔の区間": {
+"name": "クスコ〜キジャバンバの昔の区間",
+"color": "#5a8a4a",
+"text": "マチュピチュの先、熱帯の谷のキジャバンバまで行っていた区間です。1998年の土砂くずれで、なくなりました。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"南の海岸の昔の線（アレキパ・モケグア・タクナ）": {
+"name": "南の海岸の昔の線（アレキパ・モケグア・タクナ）",
+"color": "#8a8a4a",
+"text": "南の砂漠の谷や港へのびていた線です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"ワンカヨ〜ワンカベリカ線（トレン・マチョ）": {
+"name": "ワンカヨ〜ワンカベリカ線（トレン・マチョ）",
+"color": "#2a7a6a",
+"text": "1926年に開業した、アンデスの深い谷を走る約128kmの線です。「好きなときに出て、着けるときに着く」と言われ、「トレン・マチョ（男の列車）」の名で親しまれてきました。",
+"future": "線路と車両を新しくする工事が進められています。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Ferrocarril Central del Perú": {
+"name": "ペルー中央鉄道（リマ〜ラ・オロヤ〜ワンカヨ）",
+"color": "#c0392b",
+"text": "アンデス山脈を一気に登る鉄道で、ガレラのトンネルは標高約4,781mです。2006年に中国の青蔵鉄道ができるまで、世界でいちばん高い所を走る鉄道でした。1870年に造りはじめ、1908年にワンカヨへ着きました。行ったり来たりのジグザグと、たくさんの橋があります。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Ferrocarril Santa Clara - Cajamarquilla": {
+"name": "サンタ・クララ〜カハマルキジャ線",
+"color": "#7a7a7a",
+"text": "リマの近くの、亜鉛の工場へ行く線です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Ferrocarril Tacna - Arica": {
+"name": "タクナ〜アリカ鉄道（ペルーの区間）",
+"color": "#2a8a8a",
+"text": "1856年に開業した、いまは国境をこえてチリのアリカへ行く鉄道です。タクナ駅には鉄道の博物館があります。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Ferrocarril del Sur del Perú": {
+"name": "ペルー南部鉄道（マタラニ〜アレキパ〜フリアカ〜プーノ・クスコ）",
+"color": "#1a5aa0",
+"text": "太平洋の港から、チチカカ湖のプーノと、インカの都クスコへ行く線です。1874年にプーノ、1908年にクスコへ着きました。いちばん高い所は標高約4,470mです。豪華な観光列車も走ります。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Antigua Vía de Ferrocarril La Joya - Mollendo": {
+"name": "そのほかの廃線（ペルー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antigua línea ferroviaria La Joya - Mollendo": {
+"name": "ラ・ホヤ〜モジェンド線（廃止）",
+"color": "#8a7a5a",
+"text": "1870〜71年に開業した、ペルー南部鉄道のはじめの区間です。港がマタラニに移って、使われなくなりました。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Avenida Pedro de Osma": {
+"name": "短い線・近道の線（ペルー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Carreteras": {
+"name": "短い線・近道の線（ペルー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ferrocarril Marcona - Andahuaylas": {
+"name": "マルコナ〜アンダワイラス鉄道（計画）",
+"color": "#8a8ab0",
+"text": "アンデスの銅と鉄の鉱山から、海の港へ行く、約570kmの新しい鉄道の計画です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Ferrocarril Santa Ana": {
+"name": "クスコ〜マチュピチュ線（サンタ・アナ鉄道）",
+"color": "#2a8a4a",
+"text": "世界遺産のマチュピチュのふもとまで行く、線路の幅914mmの線です。1928年ごろに、いまのマチュピチュの近くまで開業しました。クスコの街を出るとき、ジグザグに坂を登ります。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Ferrocarril Southern Perú": {
+"name": "トケパラ・クアホネ鉱山〜イロ線",
+"color": "#7a5a3a",
+"text": "大きな銅の鉱山から、港のイロの製錬所へ石を運ぶ貨物の線です。1960年ごろに開業しました。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Ferrocarril Toquepala-Cuajone": {
+"name": "トケパラ・クアホネ鉱山〜イロ線",
+"color": "#7a5a3a",
+"text": "大きな銅の鉱山から、港のイロの製錬所へ石を運ぶ貨物の線です。1960年ごろに開業しました。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Ferrocarril Toquepala-Ilo": {
+"name": "トケパラ・クアホネ鉱山〜イロ線",
+"color": "#7a5a3a",
+"text": "大きな銅の鉱山から、港のイロの製錬所へ石を運ぶ貨物の線です。1960年ごろに開業しました。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Ilo-Moquegua": {
+"name": "イロ〜モケグア線（廃止）",
+"color": "#9a8a5a",
+"text": "砂漠の谷の町モケグアへ行った線です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Línea 1 del Metro de Lima": {
+"name": "短い線・近道の線（ペルー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea 2 del Metro de Lima": {
+"name": "リマ地下鉄 2号線・4号線支線（工事中）",
+"color": "#d0a020",
+"text": "東のアテと、西の港町カヤオを結ぶ、長さ約27kmの、ペルーで最初の地下を走る地下鉄です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+],
+"future": "トンネルは2026年7月までに掘りおわりました。2026年8月の時点で、次に開く区間の土木の工事は96%、その先は91%ほど進んでいます。空港の方へ行く支線も造っています。"
+},
+"Metro de Lima Línea 2": {
+"name": "リマ地下鉄 2号線・4号線支線（工事中）",
+"color": "#d0a020",
+"text": "東のアテと、西の港町カヤオを結ぶ、長さ約27kmの、ペルーで最初の地下を走る地下鉄です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+],
+"future": "トンネルは2026年7月までに掘りおわりました。2026年8月の時点で、次に開く区間の土木の工事は96%、その先は91%ほど進んでいます。空港の方へ行く支線も造っています。"
+},
+"Metro de Lima Línea 3": {
+"name": "リマ地下鉄 3号線・4号線（計画）",
+"color": "#a08ac0",
+"text": "街を南北と東西に走る、計画の線です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Metro de Lima Línea 4": {
+"name": "リマ地下鉄 3号線・4号線（計画）",
+"color": "#a08ac0",
+"text": "街を南北と東西に走る、計画の線です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Shelby-Huaron railway (Huayllay railway)": {
+"name": "シェルビー〜ワロン鉱山鉄道（廃止）",
+"color": "#8a6a4a",
+"text": "高い山の上の鉱山の鉄道です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"Tren Puno-Desaguadero": {
+"name": "プーノ〜デサグアデロ線（計画）",
+"color": "#8a9ab8",
+"text": "チチカカ湖の岸を通って、ボリビアの国境へ行く計画です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"old La Joya - Mollendo route": {
+"name": "ラ・ホヤ〜モジェンド線（廃止）",
+"color": "#8a7a5a",
+"text": "1870〜71年に開業した、ペルー南部鉄道のはじめの区間です。港がマタラニに移って、使われなくなりました。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"リマ|subway|L1": {
+"name": "リマ首都圏電車 1号線",
+"color": "#2a9a5a",
+"text": "2011年に開業した高架の電車です。1986年に造りはじめてから、長い間止まっていました。いまは26の駅があります。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+},
+"リマ|subway|L2": {
+"name": "リマ地下鉄 2号線",
+"color": "#e0b020",
+"text": "2023年12月に、東の5つの駅の区間が先に開業した、運転士のいない地下鉄です。",
+"src": [
+[
+"Rail transport in Peru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Peru"
+]
+]
+}
+},
+"stations": {
+"Los Desamparados": {
+"name": "ロス・デサンパラドス"
+},
+"Santa Clara": {
+"name": "サンタ・クララ"
+},
+"Morón Chaclacayo": {
+"name": "モロン・チャクラカヨ"
+},
+"Chosica": {
+"name": "チョシカ"
+},
+"Cocachacra": {
+"name": "コカチャクラ"
+},
+"Surco": {
+"name": "スルコ"
+},
+"Matucana": {
+"name": "マトゥカナ"
+},
+"Tambo de Viso": {
+"name": "タンボ・デ・ビソ"
+},
+"Tamboraque": {
+"name": "タンボラケ"
+},
+"Río Blanco": {
+"name": "リオ・ブランコ"
+},
+"Chinchan": {
+"name": "チンチャン"
+},
+"Galera": {
+"name": "ガレラ"
+},
+"Yauli": {
+"name": "ヤウリ"
+},
+"Mahr Tunel": {
+"name": "マル・トゥネル"
+},
+"Llocllapampa": {
+"name": "リョクリャパンパ"
+},
+"Pachacayo": {
+"name": "パチャカヨ"
+},
+"Carhuamayo": {
+"name": "カルアマヨ"
+},
+"Cerro de Pasco": {
+"name": "セロ・デ・パスコ"
+},
+"Concepción": {
+"name": "コンセプシオン"
+},
+"Huancayo": {
+"name": "ウアンカヨ"
+},
+"Junin": {
+"name": "フニン"
+},
+"La Oroya": {
+"name": "ラ・オロヤ"
+},
+"Shelby": {
+"name": "セルビ"
+},
+"Tambo": {
+"name": "タンボ"
+},
+"Tacna": {
+"name": "タクナ"
+},
+"Juliaca": {
+"name": "フリアカ"
+},
+"Paucarcolla": {
+"name": "パウカルコリャ"
+},
+"Laro": {
+"name": "ラロ"
+},
+"Pucará": {
+"name": "プカラ"
+},
+"Ayaviri": {
+"name": "アヤビリ"
+},
+"Santa Rosa": {
+"name": "サンタ・ロサ"
+},
+"Chuquibambilla": {
+"name": "チュキバンビリャ"
+},
+"Kunurama Alto": {
+"name": "クヌラマ・アルト"
+},
+"La Raya": {
+"name": "ラ・ラヤ"
+},
+"Puno": {
+"name": "プノ"
+},
+"Deustua": {
+"name": "デウストゥア"
+},
+"Santa Lucía": {
+"name": "サンタ・ルシア"
+},
+"Aguas Calientes": {
+"name": "アグアス・カリエンテス"
+},
+"Cruzero Alto": {
+"name": "クルセロ・アルト"
+},
+"Maranganí": {
+"name": "マランガニ"
+},
+"Sicuani": {
+"name": "シクアニ"
+},
+"Tinta": {
+"name": "ティンタ"
+},
+"Chuquicahuana": {
+"name": "チュキカウアナ"
+},
+"Huambutio": {
+"name": "ウアンブティオ"
+},
+"Urcos": {
+"name": "ウルコス"
+},
+"Imata": {
+"name": "イマタ"
+},
+"Pillones": {
+"name": "ピリョネス"
+},
+"Pucacancha": {
+"name": "プカカンチャ"
+},
+"Sumbay": {
+"name": "スンバイ"
+},
+"Estación km 99": {
+"name": "km・99駅"
+},
+"Canaguas": {
+"name": "カナグアス"
+},
+"Pampas de Arrieros": {
+"name": "パンパス・デ・アリエロス"
+},
+"Ayrampal": {
+"name": "アイランパル"
+},
+"Quiscos": {
+"name": "キスコス"
+},
+"Morro Verde": {
+"name": "モロ・ベルデ"
+},
+"Yura": {
+"name": "ユラ"
+},
+"Tres Cruces": {
+"name": "トレス・クルセス"
+},
+"Uchumayo": {
+"name": "ウチュマヨ"
+},
+"Quishuarani": {
+"name": "キスアラニ"
+},
+"La Joya": {
+"name": "ラ・ホヤ"
+},
+"Guerreros": {
+"name": "ゲレロス"
+},
+"Blanca": {
+"name": "ブランカ"
+},
+"Mollendo": {
+"name": "モリエンド"
+},
+"Tintayani": {
+"name": "ティンタヤニ"
+},
+"Mataraní": {
+"name": "マタラニ"
+},
+"Museo de la Electricidad": {
+"name": "ムセオ・デ・ラ・エレクトリシダド"
+},
+"Museo Pedro de Osma": {
+"name": "ムセオ・ペドロ・デ・オスマ"
+},
+"Huarocondo": {
+"name": "ウアロコンド"
+},
+"Izcuchaca": {
+"name": "イスクチャカ"
+},
+"Pachar": {
+"name": "パチャル"
+},
+"Pomatales": {
+"name": "ポマタレス"
+},
+"Poroy": {
+"name": "ポロイ"
+},
+"San Pedro": {
+"name": "サン・ペドロ"
+},
+"Urubamba": {
+"name": "ウルバンバ"
+},
+"Ollantaytambo": {
+"name": "オリャンタイタンボ"
+},
+"Tanccac": {
+"name": "タンカク"
+},
+"Chilca": {
+"name": "チルカ"
+},
+"Piscacucho": {
+"name": "ピスカクチョ"
+},
+"Qorihuayrachina": {
+"name": "コリウアイラチナ"
+},
+"Torontoy": {
+"name": "トロントイ"
+},
+"Pampacahua": {
+"name": "パンパカウア"
+},
+"Km. 104.000": {
+"name": "104.000km地点"
+},
+"Represa": {
+"name": "レプレサ"
+},
+"Hidroeléctrica": {
+"name": "イドロエレクトリカ"
+},
+"San Miguel": {
+"name": "サン・ミゲル"
+},
+"Puente Ruinas": {
+"name": "プエンテ・ルイナス"
+},
+"Inkaraqay": {
+"name": "インカラカイ"
+},
+"Machu Picchu Pueblo": {
+"name": "マチュ・ピクチュ・プエブロ"
+},
+"Machu Picchu Pueblo (Avenida Imperio de los Incas)": {
+"name": "マチュ・ピクチュ・プエブロ"
+},
+"Mandor": {
+"name": "マンドル"
+},
+"Hospicio": {
+"name": "オスピシオ"
+},
+"Evitamiento": {
+"name": "エビタミエント"
+},
+"Mercado Santa Anita": {
+"name": "メルカド・サンタ・アニタ"
+},
+"Huagri": {
+"name": "ウアグリ"
+},
+"Estación Villa El Salvador": {
+"name": "ビリャ・エル・サルバドル駅"
+},
+"Estación Parque Industrial": {
+"name": "インドゥストリアル・駅公園"
+},
+"Estación Pumacahua": {
+"name": "プマカウア駅"
+},
+"Estación Villa María": {
+"name": "ビリャ・マリア駅"
+},
+"Estación María Auxiliadora": {
+"name": "マリア・アウクシリアドラ駅"
+},
+"Estación San Juan": {
+"name": "サン・フアン駅"
+},
+"Estación Atocongo": {
+"name": "アトコンゴ駅"
+},
+"Estación Jorge Chávez": {
+"name": "ホルヘ・チャベス駅"
+},
+"Estación Ayacucho": {
+"name": "アヤクチョ駅"
+},
+"Estación Cabitos": {
+"name": "カビトス駅"
+},
+"Estación Angamos": {
+"name": "アンガモス駅"
+},
+"Estación San Borja Sur": {
+"name": "サン・ボルハ・南駅"
+},
+"Estación La Cultura": {
+"name": "ラ・クルトゥラ駅"
+},
+"Arriola": {
+"name": "アリオラ"
+},
+"Estacion Gamarra": {
+"name": "エスタシオン・ガマラ"
+},
+"Estación Miguel Grau": {
+"name": "ミゲル・グラウ駅"
+},
+"Estación El Ángel": {
+"name": "エル・アンヘル駅"
+},
+"Estación Presbítero Maestro": {
+"name": "プレスビテロ・マエストロ駅"
+},
+"Estación Caja de Agua": {
+"name": "カハ・デ・アグア駅"
+},
+"Estación Pirámide del Sol": {
+"name": "ピラミデ・デル・ソル駅"
+},
+"Estación Los Jardines": {
+"name": "ロス・ハルディネス駅"
+},
+"Estación Los Postes": {
+"name": "ロス・ポステス駅"
+},
+"Estación San Carlos": {
+"name": "サン・カルロス駅"
+},
+"Estación San Martín": {
+"name": "サン・マルティン駅"
+},
+"Estación Santa Rosa": {
+"name": "サンタ・ロサ駅"
+},
+"Estación Bayóvar": {
+"name": "バヨバル駅"
+},
+"Óvalo Santa Anita": {
+"name": "オバロ・サンタ・アニタ"
+},
+"Colectora Industrial": {
+"name": "コレクトラ・インドゥストリアル"
+},
+"Hermilio Valdizán": {
+"name": "エルミリオ・バルディサン"
+},
+"Chaucha": {
+"name": "チャウチャ"
+},
+"Huancavelica": {
+"name": "ウアンカベリカ"
+},
+"Arequipa": {
+"name": "アレキパ"
+},
+"Wanchaq": {
+"name": "ワンチャク"
+},
+"Acoria": {
+"name": "アコリア"
+},
+"Mariscal Cáceres": {
+"name": "マリスカル・カセレス"
+},
+"Manuel Tellería": {
+"name": "マヌエル・テリエリア"
+},
+"Estación de Huarisca": {
+"name": "ウアリスカ駅"
+},
+"Estación de Ingahuasi": {
+"name": "インガウアシ駅"
+},
+"Retama": {
+"name": "レタマ"
+},
+"Chanca": {
+"name": "チャンカ"
+},
+"San Bartolome": {
+"name": "サン・バルトロメ"
+},
+"Viques": {
+"name": "ビケス"
+},
+"Cemento Andino": {
+"name": "セメント・アンディノ"
+},
+"Jauja": {
+"name": "ハウハ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ペルー）",
+"radius": 0.6,
+"other": "名前の登録がない廃線（ペルー）",
+"cities": [
+[
+"ピウラ〜パイタ・スリャナの昔の線",
+-81.1,
+-5.1
+],
+[
+"ピウラ〜パイタ・スリャナの昔の線",
+-80.65,
+-5.2
+],
+[
+"ピウラ〜パイタ・スリャナの昔の線",
+-80.7,
+-4.9
+],
+[
+"チクラヨ〜エテン・ピメンテルの昔の線",
+-79.85,
+-6.8
+],
+[
+"チクラヨ〜エテン・ピメンテルの昔の線",
+-79.9,
+-6.6
+],
+[
+"チクラヨ〜エテン・ピメンテルの昔の線",
+-79.6,
+-6.7
+],
+[
+"トルヒーヨ〜アスコペ・サラベリの昔の線",
+-79,
+-8.1
+],
+[
+"トルヒーヨ〜アスコペ・サラベリの昔の線",
+-79.1,
+-7.75
+],
+[
+"トルヒーヨ〜アスコペ・サラベリの昔の線",
+-79.4,
+-7.4
+],
+[
+"チンボテ〜ワジャンカ線",
+-78.55,
+-9.0
+],
+[
+"チンボテ〜ワジャンカ線",
+-78.1,
+-8.7
+],
+[
+"チンボテ〜ワジャンカ線",
+-77.9,
+-8.8
+],
+[
+"リマのまわりの昔の線（リマ〜ワチョ・ルリンほか）",
+-77.05,
+-12.05
+],
+[
+"リマのまわりの昔の線（リマ〜ワチョ・ルリンほか）",
+-77.2,
+-11.6
+],
+[
+"リマのまわりの昔の線（リマ〜ワチョ・ルリンほか）",
+-77.6,
+-11.1
+],
+[
+"リマのまわりの昔の線（リマ〜ワチョ・ルリンほか）",
+-76.9,
+-12.3
+],
+[
+"セロ・デ・パスコの鉱山の昔の線",
+-76.25,
+-10.7
+],
+[
+"セロ・デ・パスコの鉱山の昔の線",
+-76.4,
+-10.9
+],
+[
+"ワンカヨ・ワンカベリカのまわりの昔の線路",
+-75.5,
+-12
+],
+[
+"ワンカヨ・ワンカベリカのまわりの昔の線路",
+-75,
+-13
+],
+[
+"ワンカヨ・ワンカベリカのまわりの昔の線路",
+-75.2,
+-12.6
+],
+[
+"ペルー中央鉄道の昔の線路",
+-76.05,
+-11.55
+],
+[
+"ペルー中央鉄道の昔の線路",
+-76.3,
+-11.7
+],
+[
+"イカ〜ピスコ・海岸の昔の線",
+-75.8,
+-14.05
+],
+[
+"イカ〜ピスコ・海岸の昔の線",
+-76.2,
+-13.7
+],
+[
+"イカ〜ピスコ・海岸の昔の線",
+-76.1,
+-13.4
+],
+[
+"クスコ〜キジャバンバの昔の区間",
+-72.7,
+-13.0
+],
+[
+"クスコ〜キジャバンバの昔の区間",
+-72.6,
+-13.15
+],
+[
+"南の海岸の昔の線（アレキパ・モケグア・タクナ）",
+-72,
+-17
+],
+[
+"南の海岸の昔の線（アレキパ・モケグア・タクナ）",
+-70.95,
+-17.2
+],
+[
+"南の海岸の昔の線（アレキパ・モケグア・タクナ）",
+-71.35,
+-17.6
+],
+[
+"南の海岸の昔の線（アレキパ・モケグア・タクナ）",
+-72.7,
+-16.6
+],
+[
+"南の海岸の昔の線（アレキパ・モケグア・タクナ）",
+-70.25,
+-18
+]
+]
+},
+{
+"match": "名前の登録がない鉄道（ペルー）",
+"radius": 0.55,
+"other": "名前の登録がない鉄道（ペルー）",
+"cities": [
+[
+"ワンカヨ〜ワンカベリカ線（トレン・マチョ）",
+-75.2,
+-12.1
+],
+[
+"ワンカヨ〜ワンカベリカ線（トレン・マチョ）",
+-75,
+-12.4
+],
+[
+"ワンカヨ〜ワンカベリカ線（トレン・マチョ）",
+-74.9,
+-12.6
+],
+[
+"ワンカヨ〜ワンカベリカ線（トレン・マチョ）",
+-75,
+-12.75
+]
+]
+}
+]
+}

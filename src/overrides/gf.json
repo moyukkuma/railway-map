@@ -1,0 +1,62 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Chemin de roulement": {
+"name": "短い線・近道の線（フランス領ギアナ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"voie ferrée de Saint-Élie": {
+"name": "グレゴワール〜サン・テリー鉄道",
+"color": "#a08a3a",
+"text": "金の鉱山の村サン・テリーへ、森の中を行く、とても狭い線路の鉄道です。19世紀の終わりに造られ、小さな台車が使われてきました。",
+"src": [
+[
+"Rail transport in French_Guiana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_French_Guiana"
+]
+]
+},
+"名前の登録がない廃線（フランス領ギアナ）": {
+"name": "そのほかの昔の線路（フランス領ギアナ）",
+"color": "#8a7a6a",
+"text": "刑務所の時代や、鉱山の小さな線路の跡などです。",
+"src": [
+[
+"Rail transport in French_Guiana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_French_Guiana"
+]
+]
+},
+"名前の登録がない引込線・専用線（フランス領ギアナ）": {
+"name": "ギアナ宇宙センターの線路（クールー）",
+"color": "#3a5a9a",
+"text": "ヨーロッパのロケットを打ち上げる宇宙センターで、組み立てる建物から発射台まで、ロケットを運ぶための線路などです。",
+"src": [
+[
+"Rail transport in French_Guiana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_French_Guiana"
+]
+]
+},
+"名前の登録がない鉄道（フランス領ギアナ）": {
+"name": "そのほかの昔の線路（フランス領ギアナ）",
+"color": "#8a7a6a",
+"text": "刑務所の時代や、鉱山の小さな線路の跡などです。",
+"src": [
+[
+"Rail transport in French_Guiana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_French_Guiana"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

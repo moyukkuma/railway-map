@@ -1,0 +1,958 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"モンテビデオ〜サン・ホセ〜コロニア・メルセデス線（西の線）": {
+"name": "モンテビデオ〜サン・ホセ〜コロニア・メルセデス線（西の線）",
+"color": "#a0502a",
+"text": "首都から西の、ぶどう畑の町と、世界遺産の古い町コロニア、川の町メルセデスへ行った線です。いまは列車が走りません。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"モンテビデオ〜マルドナド〜ロチャ線（東の線）": {
+"name": "モンテビデオ〜マルドナド〜ロチャ線（東の線）",
+"color": "#2a8a9a",
+"text": "海水浴の街プンタ・デル・エステや、東の海辺の町ロチャへ行った線です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"フロリダ〜ドゥラスノ〜トリニダードの支線": {
+"name": "フロリダ〜ドゥラスノ〜トリニダードの支線",
+"color": "#7a7a4a",
+"text": "国の真ん中の牧場の町へのびていた線です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"ニコ・ペレス〜メロ線": {
+"name": "ニコ・ペレス〜メロ線",
+"color": "#6a5a9a",
+"text": "北東の町メロへ行った線です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"アルゴルタ〜フライ・ベントス線": {
+"name": "アルゴルタ〜フライ・ベントス線",
+"color": "#9a6a3a",
+"text": "肉のかんづめの工場が世界遺産になっている、川の町フライ・ベントスへ行った線です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"北の昔の線（サルト・アルティガス・リベラのまわり）": {
+"name": "北の昔の線（サルト・アルティガス・リベラのまわり）",
+"color": "#8a7a5a",
+"text": "ブラジルとの国境に近い北の町のまわりの線です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"Linea Minas": {
+"name": "モンテビデオ〜ミナス線",
+"color": "#7a5a9a",
+"text": "石やセメントの町ミナスへ行く線です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"Línea Rivera": {
+"name": "モンテビデオ〜パソ・デ・ロス・トロス〜リベラ線（中央鉄道）",
+"color": "#1a5aa0",
+"text": "国を南北につらぬく、いちばん大事な線です。モンテビデオ〜ラス・ピエドラスは1869年1月に開業した、国で最初の鉄道です。モンテビデオ〜パソ・デ・ロス・トロスは新しく造り直され、2024年4月から、紙の材料のパルプを港へ運ぶ長い貨物列車が走っています。北のタクアレンボー〜リベラには、お客さんの列車もあります。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+],
+"future": "北のリベラまでの区間も造り直す考えです。モンテビデオ〜プログレソに、通勤の列車を走らせる案もあります。"
+},
+"Línea Río Branco": {
+"name": "モンテビデオ〜トレインタ・イ・トレス〜リオ・ブランコ線",
+"color": "#3a8a5a",
+"text": "東の米の平野を通って、ブラジルとの国境の町リオ・ブランコへ行く線です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"Línea a Artigas": {
+"name": "ピエドラ・ソラ〜パイサンドゥ〜サルト〜アルティガス線（西の川の線）",
+"color": "#a0602a",
+"text": "ウルグアイ川に沿って、北のはしのアルティガスへ行く線です。サルトから、ダムの上を通ってアルゼンチンへつながります。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"Ramal El Puma": {
+"name": "そのほかの廃線（ウルグアイ）",
+"color": "#8a8078",
+"text": "短い廃線です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"Tren a la Barra": {
+"name": "ラ・バーラへの列車（サンティアゴ・バスケス・廃止）",
+"color": "#8a8a6a",
+"text": "モンテビデオの西の川の岸へ行った昔の線です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"Tren de Piria": {
+"name": "ピリアの列車（パン・デ・アスカル〜ピリアポリス・廃止）",
+"color": "#c07a3a",
+"text": "海水浴の町ピリアポリスを造ったフランシスコ・ピリアの、狭い線路の鉄道です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+},
+"Tren de los Patos / Tren a Maroñas": {
+"name": "トレン・デ・ロス・パトス（モンテビデオ〜マローニャス・廃止）",
+"color": "#9a8a5a",
+"text": "モンテビデオの街のはしを通って、海の方へ行った昔の鉄道です。",
+"src": [
+[
+"Rail transport in Uruguay - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uruguay"
+]
+]
+}
+},
+"stations": {
+"Verdún": {
+"name": "ベルドゥン"
+},
+"Ortiz": {
+"name": "オルティス"
+},
+"Andreoni": {
+"name": "アンドレオニ"
+},
+"Estación Migues": {
+"name": "ミゲス駅"
+},
+"Estación Tapia": {
+"name": "タピア駅"
+},
+"Parada Km 60": {
+"name": "パラダ・km・60"
+},
+"Estación Pedrera": {
+"name": "ペドレラ駅"
+},
+"Sudriers": {
+"name": "スドリエルス"
+},
+"Pando": {
+"name": "パンド"
+},
+"Suárez": {
+"name": "スアレス"
+},
+"Toledo": {
+"name": "トレド"
+},
+"Peñarol": {
+"name": "ペニャロル"
+},
+"km 552": {
+"name": "552km地点"
+},
+"km 548": {
+"name": "548km地点"
+},
+"km 539": {
+"name": "539km地点"
+},
+"Paso Ataques": {
+"name": "パソ・アタケス"
+},
+"km 531": {
+"name": "531km地点"
+},
+"km 526": {
+"name": "526km地点"
+},
+"Paso Tranqueras": {
+"name": "パソ・トランケラス"
+},
+"Brigadas Civiles de Rivera": {
+"name": "ブリガダス・シビレス・デ・リベラ"
+},
+"km 508": {
+"name": "508km地点"
+},
+"km 504": {
+"name": "504km地点"
+},
+"km 500": {
+"name": "500km地点"
+},
+"km 496": {
+"name": "496km地点"
+},
+"Laureles": {
+"name": "ラウレレス"
+},
+"km 487": {
+"name": "487km地点"
+},
+"km 484": {
+"name": "484km地点"
+},
+"Paso del Cerro": {
+"name": "パソ・デル・セロ"
+},
+"km 475": {
+"name": "475km地点"
+},
+"km 469": {
+"name": "469km地点"
+},
+"Bañado de Rocha": {
+"name": "バニャド・デ・ロチャ"
+},
+"km 457": {
+"name": "457km地点"
+},
+"Tacuarembó": {
+"name": "タクアレンボ"
+},
+"Valle Edén": {
+"name": "バリエ・エデン"
+},
+"Tambores": {
+"name": "タンボレス"
+},
+"Piedra Sola": {
+"name": "ピエドラ・ソラ"
+},
+"25 de Agosto": {
+"name": "25・デ・アゴスト"
+},
+"25 de Mayo": {
+"name": "25・デ・マヨ"
+},
+"Achar": {
+"name": "アチャル"
+},
+"Chamberlain": {
+"name": "チャンベルライン"
+},
+"Estación El Lago": {
+"name": "エル・ラゴ駅"
+},
+"Estación Goñi": {
+"name": "ゴニ駅"
+},
+"Florida": {
+"name": "フロリダ"
+},
+"La Cruz": {
+"name": "ラ・クルス"
+},
+"Molles": {
+"name": "モリエス"
+},
+"Parada Calle Rivera": {
+"name": "パラダ・通り・リベラ"
+},
+"Paso de los Toros": {
+"name": "パソ・デ・ロス・トロス"
+},
+"Pintado": {
+"name": "ピンタド"
+},
+"Sarandí Grande": {
+"name": "サランディ・グランデ"
+},
+"Yi": {
+"name": "イ"
+},
+"Treinta y Tres": {
+"name": "トレインタ・トレス"
+},
+"José Pedro Varela": {
+"name": "ホセ・ペドロ・バレラ"
+},
+"Parada Km 299": {
+"name": "パラダ・km・299"
+},
+"Parada Km 294": {
+"name": "パラダ・km・294"
+},
+"Parada Km 289": {
+"name": "パラダ・km・289"
+},
+"Parada Km 284": {
+"name": "パラダ・km・284"
+},
+"Zapicán": {
+"name": "サピカン"
+},
+"Nico Pérez": {
+"name": "ニコ・ペレス"
+},
+"Illescas": {
+"name": "イリエスカス"
+},
+"Parada Arteaga": {
+"name": "パラダ・アルテアガ"
+},
+"Cerro Colorado": {
+"name": "セロ・コロラド"
+},
+"Parada Km 128": {
+"name": "パラダ・km・128"
+},
+"Parada Costas del Santa Lucía": {
+"name": "パラダ・コスタス・デル・サンタ・ルシア"
+},
+"Parada Kilometro 99": {
+"name": "パラダ・キロメトロ・99"
+},
+"Parada Kilometro 94": {
+"name": "パラダ・キロメトロ・94"
+},
+"San Ramón": {
+"name": "サン・ラモン"
+},
+"Sauce": {
+"name": "サウセ"
+},
+"Parada Menéndez": {
+"name": "パラダ・メネンデス"
+},
+"Tres Árboles": {
+"name": "トレス・アルボレス"
+},
+"Merinos": {
+"name": "メリノス"
+},
+"Algorta": {
+"name": "アルゴルタ"
+},
+"Paysandú": {
+"name": "パイサンドゥ"
+},
+"Queguay": {
+"name": "ケグアイ"
+},
+"Quebracho": {
+"name": "ケブラチョ"
+},
+"Parada Rivas": {
+"name": "パラダ・リバス"
+},
+"Chapicuy": {
+"name": "チャピクイ"
+},
+"Salto": {
+"name": "サルト"
+},
+"Pan de Azúcar": {
+"name": "パン・デ・アスカル"
+},
+"Abra de Perdomo": {
+"name": "アブラ・デ・ペルドモ"
+},
+"Alejandro Gallinal": {
+"name": "アレハンドロ・ガリナル"
+},
+"Atlántida": {
+"name": "アトランティダ"
+},
+"Balneario Solís": {
+"name": "バルネアリオ・ソリス"
+},
+"Barker": {
+"name": "バルケル"
+},
+"Capurro": {
+"name": "カプロ"
+},
+"Cardona": {
+"name": "カルドナ"
+},
+"Casupá": {
+"name": "カスパ"
+},
+"Chamizo": {
+"name": "チャミソ"
+},
+"Colonia": {
+"name": "コロニア"
+},
+"Colonia Sánchez": {
+"name": "コロニア・サンチェス"
+},
+"Costa Azul": {
+"name": "コスタ・アスル"
+},
+"Cufré": {
+"name": "クフレ"
+},
+"Estanzuela": {
+"name": "エスタンスエラ"
+},
+"Garzón": {
+"name": "ガルソン"
+},
+"González": {
+"name": "ゴンサレス"
+},
+"Hernandarias": {
+"name": "エルナンダリアス"
+},
+"Independencia": {
+"name": "インデペンデンシア"
+},
+"Ismael Cortinas": {
+"name": "イスマエル・コルティナス"
+},
+"Ituzaingo": {
+"name": "イトゥサインゴ"
+},
+"José Ignacio": {
+"name": "ホセ・イグナシオ"
+},
+"Juan Jackson": {
+"name": "フアン・ハクソン"
+},
+"Juan Soler": {
+"name": "フアン・ソレル"
+},
+"La Floresta": {
+"name": "ラ・フロレスタ"
+},
+"La Paloma": {
+"name": "ラ・パロマ"
+},
+"La Sierra": {
+"name": "ラ・シエラ"
+},
+"Las Flores": {
+"name": "ラス・フロレス"
+},
+"Luis G. Lasala": {
+"name": "ルイス・G・ラサラ"
+},
+"Mal Abrigo": {
+"name": "マル・アブリゴ"
+},
+"Minas": {
+"name": "ミナス"
+},
+"Montes": {
+"name": "モンテス"
+},
+"Nueva Helvecia": {
+"name": "ヌエバ・エルベシア"
+},
+"Olmos": {
+"name": "オルモス"
+},
+"Palermo": {
+"name": "パレルモ"
+},
+"Parada Guaycurú": {
+"name": "パラダ・グアイクル"
+},
+"Parada Km 198": {
+"name": "パラダ・km・198"
+},
+"Parada San Luis": {
+"name": "パラダ・サン・ルイス"
+},
+"Parada km 227 (Lomas)": {
+"name": "パラダ・km・227"
+},
+"Parque del Plata": {
+"name": "プラタ公園"
+},
+"Piedras de Afilar": {
+"name": "ピエドラス・デ・アフィラル"
+},
+"Reboledo": {
+"name": "レボレド"
+},
+"Repecho": {
+"name": "レペチョ"
+},
+"Rocha": {
+"name": "ロチャ"
+},
+"Rodríguez": {
+"name": "ロドリゲス"
+},
+"Rosario": {
+"name": "ロサリオ"
+},
+"San Bautista": {
+"name": "サン・バウティスタ"
+},
+"San Carlos": {
+"name": "サン・カルロス"
+},
+"San José": {
+"name": "サン・ホセ"
+},
+"Santa Catalina": {
+"name": "サンタ・カタリナ"
+},
+"Santa Rosa": {
+"name": "サンタ・ロサ"
+},
+"Sauce de Rocha": {
+"name": "サウセ・デ・ロチャ"
+},
+"Solís": {
+"name": "ソリス"
+},
+"Sosa Dias": {
+"name": "ソサ・ディアス"
+},
+"Talita": {
+"name": "タリタ"
+},
+"Tarariras": {
+"name": "タラリラス"
+},
+"Urioste": {
+"name": "ウリオステ"
+},
+"km 110": {
+"name": "110km地点"
+},
+"km 144": {
+"name": "144km地点"
+},
+"km 162": {
+"name": "162km地点"
+},
+"km 176 La Balastera": {
+"name": "km・176・ラ・バラステラ"
+},
+"José Enrique Rodó": {
+"name": "ホセ・エンリケ・ロド"
+},
+"Montecoral": {
+"name": "モンテコラル"
+},
+"Retamosa": {
+"name": "レタモサ"
+},
+"Egaña": {
+"name": "エガニャ"
+},
+"Estación Capilla del Sauce": {
+"name": "カピリャ・デル・サウセ駅"
+},
+"Grito de Asencio": {
+"name": "グリト・デ・アセンシオ"
+},
+"Juan José Castro": {
+"name": "フアン・ホセ・カストロ"
+},
+"Palmitas": {
+"name": "パルミタス"
+},
+"Risso": {
+"name": "リソ"
+},
+"Trinidad": {
+"name": "トリニダド"
+},
+"Durazno": {
+"name": "ドゥラスノ"
+},
+"Estación Fray Bentos": {
+"name": "フライ・ベントス駅"
+},
+"Mercedes": {
+"name": "メルセデス"
+},
+"Ombucitos": {
+"name": "オンブシトス"
+},
+"Sarandí del Yí": {
+"name": "サランディ・デル・イ"
+},
+"Tabaré": {
+"name": "タバレ"
+},
+"Valentines": {
+"name": "バレンティネス"
+},
+"Elías Regules": {
+"name": "エリアス・レグレス"
+},
+"Puntas de Herrera": {
+"name": "プンタス・デ・エレラ"
+},
+"Bellaco": {
+"name": "ベリャコ"
+},
+"Chileno": {
+"name": "チレノ"
+},
+"Menafra": {
+"name": "メナフラ"
+},
+"Porvenir": {
+"name": "ポルベニル"
+},
+"Young": {
+"name": "ヨウング"
+},
+"Cerro Chato": {
+"name": "セロ・チャト"
+},
+"Piedras Coloradas": {
+"name": "ピエドラス・コロラダス"
+},
+"Blanquillo": {
+"name": "ブランキリョ"
+},
+"Francia": {
+"name": "フランシア"
+},
+"Guichón": {
+"name": "ギチョン"
+},
+"Piñera": {
+"name": "ピニェラ"
+},
+"Itapebí": {
+"name": "イタペビ"
+},
+"Salto Grande": {
+"name": "サルト・グランデ"
+},
+"San Antonio": {
+"name": "サン・アントニオ"
+},
+"Islas de la Paloma": {
+"name": "イスラス・デ・ラ・パロマ"
+},
+"Palomas": {
+"name": "パロマス"
+},
+"Santa Ana": {
+"name": "サンタ・アナ"
+},
+"Termas del Arapey": {
+"name": "テルマス・デル・アラペイ"
+},
+"Baltasar Brum": {
+"name": "バルタサル・ブルム"
+},
+"Bella Unión": {
+"name": "ベリャ・ウニオン"
+},
+"Cuareim": {
+"name": "クアレイム"
+},
+"Cuaró": {
+"name": "クアロ"
+},
+"Cuchilla de Ramírez": {
+"name": "クチリャ・デ・ラミレス"
+},
+"Diego Lamas": {
+"name": "ディエゴ・ラマス"
+},
+"Parada Artola": {
+"name": "パラダ・アルトラ"
+},
+"Parada María": {
+"name": "パラダ・マリア"
+},
+"Tomás Gomensoro": {
+"name": "トマス・ゴメンソロ"
+},
+"km 329": {
+"name": "329km地点"
+},
+"Casilla Abandonada": {
+"name": "カシリャ・アバンドナダ"
+},
+"Santa Clara De Olimar": {
+"name": "サンタ・クララ・デ・オリマル"
+},
+"Tupambaé": {
+"name": "トゥパンバエ"
+},
+"Julio María Sanz": {
+"name": "フリオ・マリア・サンス"
+},
+"Paso de Piriz": {
+"name": "パソ・デ・ピリス"
+},
+"Cerro de las Cuentas": {
+"name": "セロ・デ・ラス・クエンタス"
+},
+"Javier de Viana": {
+"name": "ハビエル・デ・ビアナ"
+},
+"Parada km 793": {
+"name": "パラダ・km・793"
+},
+"Fraile Muerto": {
+"name": "フライレ・ムエルト"
+},
+"Bañado de Medina": {
+"name": "バニャド・デ・メディナ"
+},
+"Melo": {
+"name": "メロ"
+},
+"Getulio Vargas": {
+"name": "ヘトゥリオ・バルガス"
+},
+"Plácido Rosas": {
+"name": "プラシド・ロサス"
+},
+"Rincón": {
+"name": "リンコン"
+},
+"Vergara": {
+"name": "ベルガラ"
+},
+"Carnelli": {
+"name": "カルネリ"
+},
+"Montevideo Nueva Terminal": {
+"name": "モンテビデオ・ヌエバ・ターミナル"
+},
+"18 de Mayo": {
+"name": "18・デ・マヨ"
+},
+"Canelones": {
+"name": "カネロネス"
+},
+"Colón": {
+"name": "コロン"
+},
+"Juanicó": {
+"name": "フアニコ"
+},
+"La Paz": {
+"name": "ラ・パス"
+},
+"Margat": {
+"name": "マルガト"
+},
+"Paso Molino": {
+"name": "パソ・モリノ"
+},
+"Progreso": {
+"name": "プログレソ"
+},
+"Rodó": {
+"name": "ロド"
+},
+"Santa Lucía": {
+"name": "サンタ・ルシア"
+},
+"Sayago": {
+"name": "サヤゴ"
+},
+"Terminal Colón": {
+"name": "ターミナル・コロン"
+},
+"Yatay": {
+"name": "ヤタイ"
+},
+"Estación Totoral": {
+"name": "トトラル駅"
+},
+"Rivera": {
+"name": "リベラ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ウルグアイ）",
+"radius": 0.75,
+"other": "名前の登録がない廃線（ウルグアイ）",
+"cities": [
+[
+"モンテビデオ〜サン・ホセ〜コロニア・メルセデス線（西の線）",
+-56.7,
+-34.35
+],
+[
+"モンテビデオ〜サン・ホセ〜コロニア・メルセデス線（西の線）",
+-57.2,
+-34.3
+],
+[
+"モンテビデオ〜サン・ホセ〜コロニア・メルセデス線（西の線）",
+-57.8,
+-34.4
+],
+[
+"モンテビデオ〜サン・ホセ〜コロニア・メルセデス線（西の線）",
+-57.4,
+-33.9
+],
+[
+"モンテビデオ〜サン・ホセ〜コロニア・メルセデス線（西の線）",
+-58,
+-33.25
+],
+[
+"モンテビデオ〜サン・ホセ〜コロニア・メルセデス線（西の線）",
+-57.6,
+-33.6
+],
+[
+"モンテビデオ〜マルドナド〜ロチャ線（東の線）",
+-55.2,
+-34.8
+],
+[
+"モンテビデオ〜マルドナド〜ロチャ線（東の線）",
+-54.95,
+-34.92
+],
+[
+"モンテビデオ〜マルドナド〜ロチャ線（東の線）",
+-54.6,
+-34.6
+],
+[
+"モンテビデオ〜マルドナド〜ロチャ線（東の線）",
+-54.3,
+-34.5
+],
+[
+"モンテビデオ〜マルドナド〜ロチャ線（東の線）",
+-54.2,
+-34.65
+],
+[
+"フロリダ〜ドゥラスノ〜トリニダードの支線",
+-56.9,
+-33.5
+],
+[
+"フロリダ〜ドゥラスノ〜トリニダードの支線",
+-56.5,
+-33.4
+],
+[
+"フロリダ〜ドゥラスノ〜トリニダードの支線",
+-56.2,
+-33.9
+],
+[
+"ニコ・ペレス〜メロ線",
+-55.1,
+-33.4
+],
+[
+"ニコ・ペレス〜メロ線",
+-54.6,
+-32.9
+],
+[
+"ニコ・ペレス〜メロ線",
+-54.2,
+-32.4
+],
+[
+"ニコ・ペレス〜メロ線",
+-55,
+-32.8
+],
+[
+"アルゴルタ〜フライ・ベントス線",
+-58.25,
+-33.1
+],
+[
+"アルゴルタ〜フライ・ベントス線",
+-57.4,
+-32.45
+],
+[
+"アルゴルタ〜フライ・ベントス線",
+-57.8,
+-32.8
+],
+[
+"北の昔の線（サルト・アルティガス・リベラのまわり）",
+-57.9,
+-31.4
+],
+[
+"北の昔の線（サルト・アルティガス・リベラのまわり）",
+-56.5,
+-30.4
+],
+[
+"北の昔の線（サルト・アルティガス・リベラのまわり）",
+-57.6,
+-30.3
+],
+[
+"北の昔の線（サルト・アルティガス・リベラのまわり）",
+-55.55,
+-30.95
+],
+[
+"北の昔の線（サルト・アルティガス・リベラのまわり）",
+-56,
+-31.7
+]
+]
+}
+]
+}

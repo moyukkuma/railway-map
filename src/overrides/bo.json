@@ -1,0 +1,1421 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ラ・パス〜ユンガス線など、ラ・パスのまわりの昔の線": {
+"name": "ラ・パス〜ユンガス線など、ラ・パスのまわりの昔の線",
+"color": "#7a8a5a",
+"text": "標高約3,600mの街ラ・パスから、熱帯の谷ユンガスへ向けて造られた線などです。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"オルロ・ポトシの鉱山の昔の線": {
+"name": "オルロ・ポトシの鉱山の昔の線",
+"color": "#8a5a3a",
+"text": "すずや銀の鉱山へのびていた線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"マデイラ・マモレ鉄道のボリビア側の線": {
+"name": "マデイラ・マモレ鉄道のボリビア側の線",
+"color": "#6a3a3a",
+"text": "アマゾンの川の町グアヤラメリン、リベラルタの方の、ゴムを運ぶための線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Ramal Itacamba Cemento": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Estrada de Ferro Noroeste do Brasil": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"FFCC Atocha - Tupiza": {
+"name": "ウユニ〜トゥピサ〜ビジャソン線（アルゼンチン方面）",
+"color": "#a04a3a",
+"text": "赤い岩の谷を通って、アルゼンチンの国境へ行く線です。1925年に、アルゼンチンの鉄道とつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Oruro-Uyuni": {
+"name": "オルロ〜ウユニ〜アバロア線（アントファガスタ・ボリビア鉄道）",
+"color": "#d0502a",
+"text": "塩の湖で有名なウユニを通って、チリのアントファガスタへ行く線です。1889年にウユニ、1892年にオルロまで開業しました。ウユニの町はずれには、古い機関車が並ぶ「列車の墓場」があります。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Potosí - Río Mulatos": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"FFCC Potosí - Sucre": {
+"name": "リオ・ムラートス〜ポトシ〜スクレ線",
+"color": "#7a4a8a",
+"text": "世界遺産の銀の街ポトシを通る線です。途中のコンドル駅は標高約4,786mで、長い間、世界でもとくに高い所にある駅でした。ポトシ〜スクレでは、線路を走る小さなバスが使われてきました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Tupiza - Villazón": {
+"name": "ウユニ〜トゥピサ〜ビジャソン線（アルゼンチン方面）",
+"color": "#a04a3a",
+"text": "赤い岩の谷を通って、アルゼンチンの国境へ行く線です。1925年に、アルゼンチンの鉄道とつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Uyuni - Villazón": {
+"name": "ウユニ〜トゥピサ〜ビジャソン線（アルゼンチン方面）",
+"color": "#a04a3a",
+"text": "赤い岩の谷を通って、アルゼンチンの国境へ行く線です。1925年に、アルゼンチンの鉄道とつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Uyuni-Villazón": {
+"name": "ウユニ〜トゥピサ〜ビジャソン線（アルゼンチン方面）",
+"color": "#a04a3a",
+"text": "赤い岩の谷を通って、アルゼンチンの国境へ行く線です。1925年に、アルゼンチンの鉄道とつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Viacha - Puerto Guaqui": {
+"name": "ラ・パス〜エル・アルト〜グアキ線（チチカカ湖）",
+"color": "#2a8a9a",
+"text": "チチカカ湖の港グアキへ行く、1905年に開業した線です。昔は、湖の船でペルーのプーノへつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Viacha - Tiahuanacu": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ferrocarril Arica - La Paz": {
+"name": "ラ・パス〜アリカ鉄道（ボリビアの区間）",
+"color": "#3a7a5a",
+"text": "1913年に開業した、太平洋の港アリカへ行く、線路の幅1000mmの線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Cochabamba-Aiquile": {
+"name": "コチャバンバ〜アイキレ線",
+"color": "#b08a2a",
+"text": "谷の村をつなぐ線です。気動車のような小さな「フェロブス」が走ってきました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril El Alto-Viacha": {
+"name": "ラ・パス〜エル・アルト〜グアキ線（チチカカ湖）",
+"color": "#2a8a9a",
+"text": "チチカカ湖の港グアキへ行く、1905年に開業した線です。昔は、湖の船でペルーのプーノへつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Montero-Bulo Bulo": {
+"name": "サンタ・クルス〜モンテロ〜ブロ・ブロ線",
+"color": "#4a7aa0",
+"text": "肥料の工場のあるブロ・ブロへ行く線です。モンテロの先は、2010年代に新しく造られました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Oruro-Viacha": {
+"name": "オルロ〜ビアチャ線",
+"color": "#c0702a",
+"text": "アルティプラノの高原を通って、ラ・パスの方へ行く線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Río Mulatos-Potosí-Sucre": {
+"name": "リオ・ムラートス〜ポトシ〜スクレ線",
+"color": "#7a4a8a",
+"text": "世界遺産の銀の街ポトシを通る線です。途中のコンドル駅は標高約4,786mで、長い間、世界でもとくに高い所にある駅でした。ポトシ〜スクレでは、線路を走る小さなバスが使われてきました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Santa Cruz de la Sierra-Montero": {
+"name": "サンタ・クルス〜モンテロ〜ブロ・ブロ線",
+"color": "#4a7aa0",
+"text": "肥料の工場のあるブロ・ブロへ行く線です。モンテロの先は、2010年代に新しく造られました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Santa Cruz de la Sierra-Puerto Quijarro": {
+"name": "サンタ・クルス〜プエルト・キハロ線（東の線）",
+"color": "#2a7a3a",
+"text": "ジャングルと湿原を通って、ブラジルの国境へ行く線です。1955年に開業しました。昔の列車は「死の列車（トレン・デ・ラ・ムエルテ）」と呼ばれました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Santa Cruz de la Sierra-Yacuiba": {
+"name": "サンタ・クルス〜ヤクイバ線（南の線）",
+"color": "#5a8a3a",
+"text": "チャコの平野を南へ走って、アルゼンチンの国境へ行く線です。1950年代に開業しました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Uyuni-Villazón": {
+"name": "ウユニ〜トゥピサ〜ビジャソン線（アルゼンチン方面）",
+"color": "#a04a3a",
+"text": "赤い岩の谷を通って、アルゼンチンの国境へ行く線です。1925年に、アルゼンチンの鉄道とつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Viacha-Charaña": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ferrocarril Viacha-Guaqui": {
+"name": "ラ・パス〜エル・アルト〜グアキ線（チチカカ湖）",
+"color": "#2a8a9a",
+"text": "チチカカ湖の港グアキへ行く、1905年に開業した線です。昔は、湖の船でペルーのプーノへつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Viacha-Puerto Guaqui": {
+"name": "ラ・パス〜エル・アルト〜グアキ線（チチカカ湖）",
+"color": "#2a8a9a",
+"text": "チチカカ湖の港グアキへ行く、1905年に開業した線です。昔は、湖の船でペルーのプーノへつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril de Antofagasta a Bolivia": {
+"name": "オルロ〜ウユニ〜アバロア線（アントファガスタ・ボリビア鉄道）",
+"color": "#d0502a",
+"text": "塩の湖で有名なウユニを通って、チリのアントファガスタへ行く線です。1889年にウユニ、1892年にオルロまで開業しました。ウユニの町はずれには、古い機関車が並ぶ「列車の墓場」があります。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Uyuni-Avaroa": {
+"name": "オルロ〜ウユニ〜アバロア線（アントファガスタ・ボリビア鉄道）",
+"color": "#d0502a",
+"text": "塩の湖で有名なウユニを通って、チリのアントファガスタへ行く線です。1889年にウユニ、1892年にオルロまで開業しました。ウユニの町はずれには、古い機関車が並ぶ「列車の墓場」があります。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Abapó - Charagua": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Antigua Funicular": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Cochabamba - Aiquile": {
+"name": "コチャバンバ〜アイキレ線",
+"color": "#b08a2a",
+"text": "谷の村をつなぐ線です。気動車のような小さな「フェロブス」が走ってきました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FCC Cochabamba - Aiquile": {
+"name": "コチャバンバ〜アイキレ線",
+"color": "#b08a2a",
+"text": "谷の村をつなぐ線です。気動車のような小さな「フェロブス」が走ってきました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Cachuela Esperanza": {
+"name": "マデイラ・マモレ鉄道のボリビア側の線",
+"color": "#6a3a3a",
+"text": "アマゾンの川の町グアヤラメリン、リベラルタの方の、ゴムを運ぶための線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Cachuela Esperanza - Villa Bella": {
+"name": "そのほかの廃線（ボリビア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"FFCC Cacuela Esperanza": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"FFCC Catavi - Llallagua": {
+"name": "マチャカマルカ〜ウンシア鉄道（廃止）",
+"color": "#7a5a3a",
+"text": "「すずの王」シモン・パティーニョが、自分の鉱山から石を運ぶために造った、1921年に開業した鉄道です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Cochabamba - Aiquile": {
+"name": "コチャバンバ〜アイキレ線",
+"color": "#b08a2a",
+"text": "谷の村をつなぐ線です。気動車のような小さな「フェロブス」が走ってきました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Cochabamba - Oruro": {
+"name": "オルロ〜コチャバンバ線（廃止）",
+"color": "#9a7a4a",
+"text": "1917年に開業した、高原から谷へ下りる山の線です。大雨の被害などで、列車が走らなくなりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Cochabamba-Aiquile": {
+"name": "コチャバンバ〜アイキレ線",
+"color": "#b08a2a",
+"text": "谷の村をつなぐ線です。気動車のような小さな「フェロブス」が走ってきました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Cochabamba-Oruro": {
+"name": "オルロ〜コチャバンバ線（廃止）",
+"color": "#9a7a4a",
+"text": "1917年に開業した、高原から谷へ下りる山の線です。大雨の被害などで、列車が走らなくなりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC El Alto-Viacha": {
+"name": "ラ・パス〜エル・アルト〜グアキ線（チチカカ湖）",
+"color": "#2a8a9a",
+"text": "チチカカ湖の港グアキへ行く、1905年に開業した線です。昔は、湖の船でペルーのプーノへつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC El Alto.Viacha": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"FFCC Huanchaca - Pulacayo": {
+"name": "ウユニ〜プラカヨ〜ワンチャカ線（廃止）",
+"color": "#8a7a6a",
+"text": "大きな銀の鉱山プラカヨへ行った線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC La Paz - El Alto": {
+"name": "ラ・パス〜エル・アルト〜グアキ線（チチカカ湖）",
+"color": "#2a8a9a",
+"text": "チチカカ湖の港グアキへ行く、1905年に開業した線です。昔は、湖の船でペルーのプーノへつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC La Paz-Beni": {
+"name": "ラ・パス〜ユンガス線など、ラ・パスのまわりの昔の線",
+"color": "#7a8a5a",
+"text": "標高約3,600mの街ラ・パスから、熱帯の谷ユンガスへ向けて造られた線などです。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Machacamarca - Uncía": {
+"name": "マチャカマルカ〜ウンシア鉄道（廃止）",
+"color": "#7a5a3a",
+"text": "「すずの王」シモン・パティーニョが、自分の鉱山から石を運ぶために造った、1921年に開業した鉄道です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Montero - Bulo Bulo": {
+"name": "サンタ・クルス〜モンテロ〜ブロ・ブロ線",
+"color": "#4a7aa0",
+"text": "肥料の工場のあるブロ・ブロへ行く線です。モンテロの先は、2010年代に新しく造られました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Montero-Bulo Bulo": {
+"name": "サンタ・クルス〜モンテロ〜ブロ・ブロ線",
+"color": "#4a7aa0",
+"text": "肥料の工場のあるブロ・ブロへ行く線です。モンテロの先は、2010年代に新しく造られました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Pulacayo - Uyuni": {
+"name": "そのほかの廃線（ボリビア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"FFCC Ramal Aduana": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Boyuibe-Cuevo": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Coro Coro": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal EMV - Oruro": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Empresa Metalúrgica Vinto": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Huari": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Industrial": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Industrial Gravetal Bolivia": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Ingenio Machacamarca": {
+"name": "マチャカマルカ〜ウンシア鉄道（廃止）",
+"color": "#7a5a3a",
+"text": "「すずの王」シモン・パティーニョが、自分の鉱山から石を運ぶために造った、1921年に開業した鉄道です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Ingenio Porco": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Mina Huanuni": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Mina Siglo XX": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Puerto Central Aguirre": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Puerto Jennefer": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Santa Rosa del Sara - Río Yapacaní": {
+"name": "サンタ・ロサ・デル・サラ〜ヤパカニ線（造りかけ・廃止）",
+"color": "#8a9a6a",
+"text": "コチャバンバの方へつなぐために造られた線の跡です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Uncía": {
+"name": "マチャカマルカ〜ウンシア鉄道（廃止）",
+"color": "#7a5a3a",
+"text": "「すずの王」シモン・パティーニョが、自分の鉱山から石を運ぶために造った、1921年に開業した鉄道です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal YPFB": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Ramal Yacimientos": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC San Cristóbal - Río Grande": {
+"name": "サン・クリストバル鉱山線",
+"color": "#6a6a6a",
+"text": "亜鉛と銀の大きな鉱山から、チリの港へ石を運ぶ貨物の線です。2000年代に開業しました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC San Cristóbal-Río Grande": {
+"name": "サン・クリストバル鉱山線",
+"color": "#6a6a6a",
+"text": "亜鉛と銀の大きな鉱山から、チリの港へ石を運ぶ貨物の線です。2000年代に開業しました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Toldos - Río Grande": {
+"name": "サン・クリストバル鉱山線",
+"color": "#6a6a6a",
+"text": "亜鉛と銀の大きな鉱山から、チリの港へ石を運ぶ貨物の線です。2000年代に開業しました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"FFCC Uyuni - Pulacayo": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"FFCC Uyuni-Pulacayo": {
+"name": "ウユニ〜プラカヨ〜ワンチャカ線（廃止）",
+"color": "#8a7a6a",
+"text": "大きな銀の鉱山プラカヨへ行った線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Boyuibe-Cuevo": {
+"name": "スクレ〜タラブコ〜ボユイベ線（途中まで・廃止）",
+"color": "#8a6a5a",
+"text": "西の高原の線路と東の平野の線路をつなぐために造られ、全部はつながらなかった線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Cochabamba-Oruro": {
+"name": "オルロ〜コチャバンバ線（廃止）",
+"color": "#9a7a4a",
+"text": "1917年に開業した、高原から谷へ下りる山の線です。大雨の被害などで、列車が走らなくなりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril La Paz-El Alto": {
+"name": "ラ・パス〜エル・アルト〜グアキ線（チチカカ湖）",
+"color": "#2a8a9a",
+"text": "チチカカ湖の港グアキへ行く、1905年に開業した線です。昔は、湖の船でペルーのプーノへつながりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril La Paz-Yungas": {
+"name": "ラ・パス〜ユンガス線など、ラ・パスのまわりの昔の線",
+"color": "#7a8a5a",
+"text": "標高約3,600mの街ラ・パスから、熱帯の谷ユンガスへ向けて造られた線などです。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Oruro-Cochabamba": {
+"name": "オルロ〜コチャバンバ線（廃止）",
+"color": "#9a7a4a",
+"text": "1917年に開業した、高原から谷へ下りる山の線です。大雨の被害などで、列車が走らなくなりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Ramal ALBO": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Ramal Aduana": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Ramal Puerto Gravetal Bolivia": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Ramal YPFB": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Ramal Zona Franca": {
+"name": "鉱山・工場・港への支線（ボリビア）",
+"color": "#7a7a7a",
+"text": "鉱山や工場、パラグアイ川の港へ入る短い線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Santa Rosa del Sara-Punta Rieles": {
+"name": "サンタ・ロサ・デル・サラ〜ヤパカニ線（造りかけ・廃止）",
+"color": "#8a9a6a",
+"text": "コチャバンバの方へつなぐために造られた線の跡です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Sucre-Tarabuco": {
+"name": "スクレ〜タラブコ〜ボユイベ線（途中まで・廃止）",
+"color": "#8a6a5a",
+"text": "西の高原の線路と東の平野の線路をつなぐために造られ、全部はつながらなかった線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Tarabuco-Boyuibe": {
+"name": "スクレ〜タラブコ〜ボユイベ線（途中まで・廃止）",
+"color": "#8a6a5a",
+"text": "西の高原の線路と東の平野の線路をつなぐために造られ、全部はつながらなかった線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"Ferrocarril Villazón-La Quiaca": {
+"name": "そのほかの廃線（ボリビア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ferroviaria Ramal Gravetal Bolivia": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Funicular": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Funicular de Obrajes": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal Agrocentro": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal Cemento Viacha": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal Industrial ALCASA": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal Industrial DISCAR": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal Refinería Gualberto Ender Bell": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal YPFB": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tranvía Amarilla": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tranvía Amarilla / Tranvía Verde": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tranvía Amarilla / Verde": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tranvía Roja": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tranvía Verde": {
+"name": "短い線・近道の線（ボリビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"コチャバンバ|light_rail|A": {
+"name": "コチャバンバ「ミ・トレン」",
+"color": "#2aa06a",
+"text": "2022年9月に走りはじめた、街と郊外を結ぶ電車です。赤・緑・黄の3つの線があります。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"コチャバンバ|light_rail|R": {
+"name": "コチャバンバ「ミ・トレン」",
+"color": "#2aa06a",
+"text": "2022年9月に走りはじめた、街と郊外を結ぶ電車です。赤・緑・黄の3つの線があります。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"コチャバンバ|light_rail|V": {
+"name": "コチャバンバ「ミ・トレン」",
+"color": "#2aa06a",
+"text": "2022年9月に走りはじめた、街と郊外を結ぶ電車です。赤・緑・黄の3つの線があります。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+}
+},
+"stations": {
+"Tupiza": {
+"name": "トゥピサ"
+},
+"Circunvalación": {
+"name": "シルクンバラシオン"
+},
+"Estación Challapata": {
+"name": "チャリャパタ駅"
+},
+"Estación Huari": {
+"name": "ウアリ駅"
+},
+"Estación Villazón": {
+"name": "ビリャソン駅"
+},
+"Yuruma": {
+"name": "ユルマ"
+},
+"Cerdas": {
+"name": "セルダス"
+},
+"Estación Atocha": {
+"name": "アトーチャ駅"
+},
+"Estación Cerdas": {
+"name": "セルダス駅"
+},
+"Estación F.C. Escoriani": {
+"name": "フク・エスコリアニ駅"
+},
+"Puerto Guaqui": {
+"name": "プエルト・グアキ"
+},
+"Tiahuanacu": {
+"name": "ティアウアナク"
+},
+"Estación Coniri": {
+"name": "コニリ駅"
+},
+"Estación Campero": {
+"name": "カンペロ駅"
+},
+"Estación Avaroa": {
+"name": "アバロア駅"
+},
+"Estación Charaña": {
+"name": "チャラニャ駅"
+},
+"Estación Sacabamba": {
+"name": "サカバンバ駅"
+},
+"Estación Vila Vila": {
+"name": "ビラ・ビラ駅"
+},
+"Estación Aiquile": {
+"name": "アイキレ駅"
+},
+"Estación Mizque": {
+"name": "ミスケ駅"
+},
+"Viacha": {
+"name": "ビアチャ"
+},
+"Estación Viscachani": {
+"name": "ビスカチャニ駅"
+},
+"Patacamaya": {
+"name": "パタカマヤ"
+},
+"Estación Chijmuni": {
+"name": "チフムニ駅"
+},
+"Estación San Pedro": {
+"name": "サン・ペドロ駅"
+},
+"Estación Casco del Minero": {
+"name": "カスコ・デル・ミネロ駅"
+},
+"Estación YPFB": {
+"name": "イプフブ駅"
+},
+"Estación Avenida al Valle;Rouz Materiales": {
+"name": "アル・バリエロウス・マテリアレス・駅大通り"
+},
+"Estación Calle Beni": {
+"name": "ベニ・駅通り"
+},
+"Estación Jacha Flores": {
+"name": "ハチャ・フロレス駅"
+},
+"Oruro": {
+"name": "オルロ"
+},
+"Estación Carlos Machicao": {
+"name": "カルロス・マチカオ駅"
+},
+"Estación Yura": {
+"name": "ユラ駅"
+},
+"Cóndor": {
+"name": "コンドル"
+},
+"Agua de Castilla": {
+"name": "アグア・デ・カスティリャ"
+},
+"Potosí": {
+"name": "ポトシ"
+},
+"El Tejar": {
+"name": "エル・テハル"
+},
+"Yotala": {
+"name": "ヨタラ"
+},
+"Betanzos": {
+"name": "ベタンソス"
+},
+"Estación Santa Cruz de la Sierra": {
+"name": "サンタ・クルス・デ・ラ・シエラ駅"
+},
+"Estación San José de Chiquitos": {
+"name": "サン・ホセ・デ・チキトス駅"
+},
+"Ipiás": {
+"name": "イピアス"
+},
+"Estación Chochís": {
+"name": "チョチス駅"
+},
+"Estación Limoncito": {
+"name": "リモンシト駅"
+},
+"Estación Roboré": {
+"name": "ロボレ駅"
+},
+"Estación Candelaria": {
+"name": "カンデラリア駅"
+},
+"Estación El Carmen Rivero Torres": {
+"name": "エル・カルメン・リベロ・トレス駅"
+},
+"Estación Motacuito": {
+"name": "モタクイト駅"
+},
+"Estación Puerto Suárez": {
+"name": "プエルト・スアレス駅"
+},
+"Estación Puerto Quijarro": {
+"name": "プエルト・キハロ駅"
+},
+"Estación Abapó": {
+"name": "アバポ駅"
+},
+"Estación Charagua": {
+"name": "チャラグア駅"
+},
+"Boyuibe": {
+"name": "ボユイベ"
+},
+"Pueblo Benemerito": {
+"name": "プエブロ・ベネメリト"
+},
+"Ñancorainza": {
+"name": "ニャンコラインサ"
+},
+"Estación Macharetí": {
+"name": "マチャレティ駅"
+},
+"Tiguipa": {
+"name": "ティギパ"
+},
+"Taiguati": {
+"name": "タイグアティ"
+},
+"Estación Villa Montes": {
+"name": "ビリャ・モンテス駅"
+},
+"Palmar": {
+"name": "パルマル"
+},
+"Sunchal": {
+"name": "スンチャル"
+},
+"Estación Yacuiba": {
+"name": "ヤクイバ駅"
+},
+"Estación Machacamarca": {
+"name": "マチャカマルカ駅"
+},
+"Sevaruyo": {
+"name": "セバルヨ"
+},
+"Río Mulato": {
+"name": "リオ・ムラト"
+},
+"Estación Colchani": {
+"name": "コルチャニ駅"
+},
+"Uyuni": {
+"name": "ウユニ"
+},
+"Avaroa": {
+"name": "アバロア"
+},
+"Chiguana": {
+"name": "チグアナ"
+},
+"Julaca": {
+"name": "フラカ"
+},
+"Río Grande": {
+"name": "リオ・グランデ"
+},
+"Tin Tin": {
+"name": "ティン・ティン"
+},
+"Estación El Alto": {
+"name": "エル・アルト駅"
+},
+"Estación Central Coro Coro": {
+"name": "中央・コロ・コロ駅"
+},
+"Estación Cuevo": {
+"name": "クエボ駅"
+},
+"Parada Angostura": {
+"name": "パラダ・アンゴストゥラ"
+},
+"Estación Tarata": {
+"name": "タラタ駅"
+},
+"Estación Cliza": {
+"name": "クリサ駅"
+},
+"Estación Paria": {
+"name": "パリア駅"
+},
+"Estación Central San Antonio": {
+"name": "中央・サン・アントニオ駅"
+},
+"Parada Maica Chica": {
+"name": "パラダ・マイカ・チカ"
+},
+"Parada Terrapuerto": {
+"name": "パラダ・テラプエルト"
+},
+"Estación Cochabamba": {
+"name": "コチャバンバ駅"
+},
+"Estación Agronomía": {
+"name": "アグロノミア駅"
+},
+"Parada Kiñiloma": {
+"name": "パラダ・キニロマ"
+},
+"Estación Municipal Suticollo": {
+"name": "ムニシパル・スティコリョ駅"
+},
+"Suticollo": {
+"name": "スティコリョ"
+},
+"Cochabamba": {
+"name": "コチャバンバ"
+},
+"San Antonio": {
+"name": "サン・アントニオ"
+},
+"Cementerio": {
+"name": "セメンテリオ"
+},
+"Aeropuerto": {
+"name": "空港"
+},
+"Jorge Wilstermann": {
+"name": "ホルヘ・ウイルステルマン"
+},
+"Maica Chica": {
+"name": "マイカ・チカ"
+},
+"El Arco": {
+"name": "エル・アルコ"
+},
+"Santa Bárbara": {
+"name": "サンタ・バルバラ"
+},
+"Alejo Calatayud": {
+"name": "アレホ・カラタユド"
+},
+"OTB Universitario": {
+"name": "オトブ・ウニベルシタリオ"
+},
+"Politécnico": {
+"name": "ポリテクニコ"
+},
+"El Molino": {
+"name": "エル・モリノ"
+},
+"Agronomía": {
+"name": "アグロノミア"
+},
+"Santa Veracruz": {
+"name": "サンタ・ベラクルス"
+},
+"Kiñiloma": {
+"name": "キニロマ"
+},
+"Pueblo Nuevo": {
+"name": "プエブロ・ヌエボ"
+},
+"Sorata": {
+"name": "ソラタ"
+},
+"Río Viloma": {
+"name": "リオ・ビロマ"
+},
+"Payacollo": {
+"name": "パヤコリョ"
+},
+"Vinto Chico": {
+"name": "ビント・チコ"
+},
+"Río Khora": {
+"name": "リオ・コラ"
+},
+"Vinto": {
+"name": "ビント"
+},
+"Miguel Mercado": {
+"name": "ミゲル・メルカド"
+},
+"Cementerio Quillacollo": {
+"name": "セメンテリオ・キリャコリョ"
+},
+"Quillacollo": {
+"name": "キリャコリョ"
+},
+"Ferroviaria": {
+"name": "フェロビアリア"
+},
+"Cotapachi": {
+"name": "コタパチ"
+},
+"Piñami": {
+"name": "ピニャミ"
+},
+"Colcapirhua": {
+"name": "コルカピルア"
+},
+"Barrio Ferroviario": {
+"name": "バリオ・フェロビアリオ"
+},
+"Santa Rosa": {
+"name": "サンタ・ロサ"
+},
+"Señora de la Merced": {
+"name": "セニョラ・デ・ラ・メルセド"
+},
+"Villa Busch": {
+"name": "ビリャ・ブスチ"
+},
+"Beijing": {
+"name": "ベイヒング"
+},
+"Parque Mariscal Santa Cruz": {
+"name": "マリスカル・サンタ・クルス公園"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ボリビア）",
+"radius": 0.6,
+"other": "名前の登録がない廃線（ボリビア）",
+"cities": [
+[
+"ラ・パス〜ユンガス線など、ラ・パスのまわりの昔の線",
+-68.1,
+-16.45
+],
+[
+"ラ・パス〜ユンガス線など、ラ・パスのまわりの昔の線",
+-68.2,
+-16.6
+],
+[
+"オルロ・ポトシの鉱山の昔の線",
+-66.8,
+-18.4
+],
+[
+"オルロ・ポトシの鉱山の昔の線",
+-66.7,
+-19.4
+],
+[
+"オルロ・ポトシの鉱山の昔の線",
+-66.5,
+-20.5
+],
+[
+"オルロ・ポトシの鉱山の昔の線",
+-67.1,
+-17.9
+],
+[
+"オルロ・ポトシの鉱山の昔の線",
+-66,
+-21
+],
+[
+"マデイラ・マモレ鉄道のボリビア側の線",
+-65.4,
+-10.8
+],
+[
+"マデイラ・マモレ鉄道のボリビア側の線",
+-66,
+-11
+]
+]
+}
+]
+}

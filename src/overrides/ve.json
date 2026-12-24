@@ -1,0 +1,754 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"アンデスのふもとの昔の線（トルヒーヨ・タチラ）": {
+"name": "アンデスのふもとの昔の線（トルヒーヨ・タチラ）",
+"color": "#8a6a3a",
+"text": "コーヒーを運んだ、ラ・セイバ鉄道やタチラ大鉄道などの跡です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"カラカスのまわりの昔の線": {
+"name": "カラカスのまわりの昔の線",
+"color": "#8a5a6a",
+"text": "首都と、海やまわりの町を結んだ、19世紀の終わりからの鉄道の跡です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"ボリバル鉄道の昔の線（トゥカカス〜アロア）": {
+"name": "ボリバル鉄道の昔の線（トゥカカス〜アロア）",
+"color": "#a0703a",
+"text": "アロアの銅の鉱山と海を結んだ、1877年に開業した、国でとくに早い鉄道の跡です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Línea 1, Ferrocarril Ezequiel Zamora": {
+"name": "エセキエル・サモーラ鉄道（カラカス〜クーア）",
+"color": "#2a6ab0",
+"text": "2006年10月に開業した、カラカスと南のトゥイの谷を結ぶ、長さ約41kmの電車です。国で、いちばん多くの人が使う鉄道です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Línea Puerto Cabello – Sabana de Mendoza": {
+"name": "プエルト・カベーリョ〜バルキシメト線（中西部鉄道）",
+"color": "#a0502a",
+"text": "1959年に開業した、港のプエルト・カベーリョと、内陸の街バルキシメトを結ぶ線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Antiguo Ferrocarril a El Pao": {
+"name": "エル・パオ鉱山の昔の鉄道",
+"color": "#7a5a4a",
+"text": "鉄の石を、オリノコ川の港へ運んだ鉄道です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Antiguo ferrocarril a El Pao": {
+"name": "そのほかの廃線（ベネズエラ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antiguo ferrocarril a La Guaira": {
+"name": "カラカス〜ラ・グアイラ鉄道（廃止）",
+"color": "#9a6a3a",
+"text": "1883年に開業した、首都と海の港を結んだ、急な山の鉄道です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Cabletrén": {
+"name": "カラカス カブレトレン（ペタレ）",
+"color": "#2a9aa0",
+"text": "ペタレの住宅地で、綱に引かれて走る高架の乗り物です。2013年に開業しました。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Comsigua": {
+"name": "オリノコ川の鉄の鉱山の鉄道（シウダー・グアヤナ）",
+"color": "#6a5a5a",
+"text": "セロ・ボリーバルなどの鉱山から、製鉄所と港へ鉄の石を運ぶ線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Ferrocarril La Encrucijada - Dos Caminos": {
+"name": "ティナコ〜アナコ鉄道（造りかけ）",
+"color": "#9a8a3a",
+"text": "平野を東西に横切る、約470kmの高速の鉄道です。中国の会社と2009年に造りはじめましたが、お金が足りなくなって止まり、線路も多くがこわされています。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Ferrocarril Tinaco - Anaco": {
+"name": "ティナコ〜アナコ鉄道（造りかけ）",
+"color": "#9a8a3a",
+"text": "平野を東西に横切る、約470kmの高速の鉄道です。中国の会社と2009年に造りはじめましたが、お金が足りなくなって止まり、線路も多くがこわされています。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Ferrominera - Palua": {
+"name": "オリノコ川の鉄の鉱山の鉄道（シウダー・グアヤナ）",
+"color": "#6a5a5a",
+"text": "セロ・ボリーバルなどの鉱山から、製鉄所と港へ鉄の石を運ぶ線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Gran Ferrocarril de Venezuela": {
+"name": "ベネズエラ大鉄道（カラカス〜バレンシア・廃止）",
+"color": "#8a3a3a",
+"text": "ドイツの会社が1894年に開業した、86のトンネルのある山の鉄道でした。1966年になくなりました。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Linea 2 del Metro de Los Teques": {
+"name": "ロス・テケス地下鉄（工事中の区間）",
+"color": "#8a9ac0",
+"text": "カラカスの南西のロス・テケスの、地下鉄を延ばす工事です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Linea Turística Tren El Encanto": {
+"name": "エル・エンカントの列車",
+"color": "#5a8a4a",
+"text": "ロス・テケスの近くの森の公園へ行った、昔のベネズエラ大鉄道の一部を使った観光の列車です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Línea 1 del Metro de Los Teques": {
+"name": "短い線・近道の線（ベネズエラ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea 1 del Metro de Valencia": {
+"name": "短い線・近道の線（ベネズエラ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea 2 del Metro de Caracas": {
+"name": "短い線・近道の線（ベネズエラ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea 2 del Metro de Valencia": {
+"name": "カラカス・バレンシアの地下鉄の延長（造りかけ）",
+"color": "#a08ab0",
+"text": "地下鉄を延ばす工事です。長い間止まっています。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Línea 4 del Metro de Caracas": {
+"name": "カラカス・バレンシアの地下鉄の延長（造りかけ）",
+"color": "#a08ab0",
+"text": "地下鉄を延ばす工事です。長い間止まっています。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Línea Morón – Sabaneta": {
+"name": "モロン〜リエシト線",
+"color": "#8a8a6a",
+"text": "りん鉱石の鉱山の方へ行った線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Línea Puerto Cabello – Barquisimeto": {
+"name": "プエルト・カベーリョ〜バルキシメト線（中西部鉄道）",
+"color": "#a0502a",
+"text": "1959年に開業した、港のプエルト・カベーリョと、内陸の街バルキシメトを結ぶ線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Línea Puerto Cabello – La Encrucijada": {
+"name": "プエルト・カベーリョ〜ラ・エンクルシハダ線（造りかけ）",
+"color": "#7a8ab0",
+"text": "カラカスの方と、港のプエルト・カベーリョを結ぶ、長いトンネルと高い橋の線です。長い間、工事が続いて止まっています。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Metro Guarenas - Guatire": {
+"name": "グアレナス〜グアティレの電車（造りかけ）",
+"color": "#8a8ab8",
+"text": "カラカスの東の町へ行く電車の工事です。長い間止まっています。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Pijiguaos Railway": {
+"name": "ロス・ピヒグアオス鉄道",
+"color": "#8a5a3a",
+"text": "ボーキサイトを、オリノコ川の港へ運ぶ線です。1980年代の終わりに開業しました。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Sistema Ferroviario del Centro Occidental (Yaritagua - Acarigua - Turén)": {
+"name": "ヤリタグア〜アカリグア〜トゥレン線",
+"color": "#8a7a4a",
+"text": "米ととうもろこしの平野へ行く線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Sistema Ferroviario del Centro Occidente": {
+"name": "ヤリタグア〜アカリグア〜トゥレン線",
+"color": "#8a7a4a",
+"text": "米ととうもろこしの平野へ行く線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Tinaco-Anaco Railway": {
+"name": "ティナコ〜アナコ鉄道（造りかけ）",
+"color": "#9a8a3a",
+"text": "平野を東西に横切る、約470kmの高速の鉄道です。中国の会社と2009年に造りはじめましたが、お金が足りなくなって止まり、線路も多くがこわされています。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"Túnel n.° 3": {
+"name": "そのほかの廃線（ベネズエラ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Túnel n.° 7": {
+"name": "そのほかの廃線（ベネズエラ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"カラカス|light_rail|CAT": {
+"name": "カラカス カブレトレン（ペタレ）",
+"color": "#2a9aa0",
+"text": "ペタレの住宅地で、綱に引かれて走る高架の乗り物です。2013年に開業しました。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"カラカス|subway|L1": {
+"name": "カラカス地下鉄 1号線",
+"color": "#e07a1a",
+"text": "1983年1月2日に開業した最初の線で、街を東西に走ります。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"カラカス|subway|L2": {
+"name": "カラカス地下鉄 2号線",
+"color": "#2a8a3a",
+"text": "1987年に開業した、南西の住宅地へ行く線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"カラカス|subway|L3": {
+"name": "カラカス地下鉄 3号線",
+"color": "#3a6ac0",
+"text": "1994年に開業した、南へ行く線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"カラカス|subway|L4": {
+"name": "カラカス地下鉄 4号線",
+"color": "#d0a020",
+"text": "2006年に開業した線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"カラカス|subway|T1": {
+"name": "ロス・テケス地下鉄 1号線",
+"color": "#c02a5a",
+"text": "2006年に開業した、カラカス地下鉄の先から、山の町ロス・テケスへ行く線です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"バレンシア|light_rail|1": {
+"name": "バレンシア ライトレール 1号線",
+"color": "#cc0000",
+"text": "モヌメンタル〜フランシスコ・デ・ミランダを走ります。1994年に、スペインで最初に復活した路面電車です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+},
+"マラカイボ|light_rail|1": {
+"name": "マラカイボ ライトレール 1号線",
+"color": "#2d9e93",
+"text": "アルトス・デ・ラ・バネガ〜リベルタドルを走ります。2006年に走りはじめた、石油の街の電車です。",
+"src": [
+[
+"Rail transport in Venezuela - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Venezuela"
+]
+]
+}
+},
+"stations": {
+"Estación Cúa": {
+"name": "クア駅"
+},
+"Estación Charallave Sur": {
+"name": "チャラリャベ・南駅"
+},
+"Estación Charallave Norte": {
+"name": "チャラリャベ・北駅"
+},
+"Estación Caracas": {
+"name": "カラカス駅"
+},
+"La Rinconada": {
+"name": "ラ・リンコナダ"
+},
+"Yaritagua": {
+"name": "ヤリタグア"
+},
+"Chivacoa": {
+"name": "チバコア"
+},
+"Morón": {
+"name": "モロン"
+},
+"Cabletrén 5 de Julio": {
+"name": "カブレトレン・5・デ・フリオ"
+},
+"Independencia": {
+"name": "インデペンデンシア"
+},
+"Francisco de Miranda": {
+"name": "フランシスコ・デ・ミランダ"
+},
+"Monumental": {
+"name": "モヌメンタル"
+},
+"Los Sauces": {
+"name": "ロス・サウセス"
+},
+"El Viñedo": {
+"name": "エル・ビニェド"
+},
+"Majay": {
+"name": "マハイ"
+},
+"Guaparo": {
+"name": "グアパロ"
+},
+"Metro Las Mercedes": {
+"name": "メトロ・ラス・メルセデス"
+},
+"Metro Tamanaco": {
+"name": "メトロ・タマナコ"
+},
+"Metro Bolívar": {
+"name": "メトロ・ボリバル"
+},
+"Metro Chuao": {
+"name": "メトロ・チュアオ"
+},
+"Metro Bello Campo": {
+"name": "メトロ・ベリョ・カンポ"
+},
+"Metro Miranda II": {
+"name": "メトロ・ミランダ・II"
+},
+"Estación Cagua": {
+"name": "カグア駅"
+},
+"Estación Maracay": {
+"name": "マラカイ駅"
+},
+"Estación Mariara": {
+"name": "マリアラ駅"
+},
+"Estación San Joaquín": {
+"name": "サン・ホアキン駅"
+},
+"Estación Guacara": {
+"name": "グアカラ駅"
+},
+"Estación San Diego": {
+"name": "サン・ディエゴ駅"
+},
+"Estación Naguanagua - Simón Bolívar": {
+"name": "ナグアナグア・シモン・ボリバル駅"
+},
+"Puerto Cabello": {
+"name": "プエルト・カベリョ"
+},
+"Estación Acarigua": {
+"name": "アカリグア駅"
+},
+"Petare II": {
+"name": "ペタレ・II"
+},
+"19 de Abril": {
+"name": "19・デ・アブリル"
+},
+"5 de Julio": {
+"name": "5・デ・フリオ"
+},
+"Palo Verde": {
+"name": "パロ・ベルデ"
+},
+"Petare": {
+"name": "ペタレ"
+},
+"La California": {
+"name": "ラ・カリフォルニア"
+},
+"Los Cortijos": {
+"name": "ロス・コルティホス"
+},
+"Los Dos Caminos": {
+"name": "ロス・ドス・カミノス"
+},
+"Miranda": {
+"name": "ミランダ"
+},
+"Altamira": {
+"name": "アルタミラ"
+},
+"Chacao": {
+"name": "チャカオ"
+},
+"Chacaíto": {
+"name": "チャカイト"
+},
+"Sabana Grande": {
+"name": "サバナ・グランデ"
+},
+"Plaza Venezuela": {
+"name": "ベネスエラ広場"
+},
+"Colegio de Ingenieros": {
+"name": "コレヒオ・デ・インヘニエロス"
+},
+"Bellas Artes": {
+"name": "ベリャス・アルテス"
+},
+"Parque Carabobo": {
+"name": "カラボボ公園"
+},
+"La Hoyada": {
+"name": "ラ・オヤダ"
+},
+"Capitolio": {
+"name": "カピトリオ"
+},
+"Caño Amarillo": {
+"name": "カニョ・アマリリョ"
+},
+"Agua Salud": {
+"name": "アグア・サルド"
+},
+"Gato Negro": {
+"name": "ガト・ネグロ"
+},
+"Plaza Sucre": {
+"name": "スクレ広場"
+},
+"Pérez Bonalde": {
+"name": "ペレス・ボナルデ"
+},
+"Propatria": {
+"name": "プロパトリア"
+},
+"Zoológico": {
+"name": "ソロヒコ"
+},
+"Caricuao": {
+"name": "カリクアオ"
+},
+"Mamera": {
+"name": "マメラ"
+},
+"Antímano": {
+"name": "アンティマノ"
+},
+"Carapita": {
+"name": "カラピタ"
+},
+"La Yaguara": {
+"name": "ラ・ヤグアラ"
+},
+"La Paz": {
+"name": "ラ・パス"
+},
+"Artigas": {
+"name": "アルティガス"
+},
+"Maternidad": {
+"name": "マテルニダド"
+},
+"Capuchinos": {
+"name": "カプチノス"
+},
+"El Silencio": {
+"name": "エル・シレンシオ"
+},
+"Ruiz Pineda": {
+"name": "ルイス・ピネダ"
+},
+"Las Adjuntas": {
+"name": "ラス・アドフンタス"
+},
+"Ciudad Universitaria": {
+"name": "シウダド・ウニベルシタリア"
+},
+"Los Símbolos": {
+"name": "ロス・シンボロス"
+},
+"La Bandera": {
+"name": "ラ・バンデラ"
+},
+"El Valle": {
+"name": "エル・バリエ"
+},
+"Los Jardines": {
+"name": "ロス・ハルディネス"
+},
+"Coche": {
+"name": "コチェ"
+},
+"Mercado": {
+"name": "メルカド"
+},
+"Zona Rental": {
+"name": "ソナ・レンタル"
+},
+"Parque Central": {
+"name": "中央公園"
+},
+"Nuevo Circo": {
+"name": "ヌエボ・シルコ"
+},
+"Teatros": {
+"name": "テアトロス"
+},
+"Bello Monte": {
+"name": "ベリョ・モンテ"
+},
+"Independencia (L2)": {
+"name": "インデペンデンシア"
+},
+"Guaicaipuro (L2)": {
+"name": "グアイカイプロ"
+},
+"Alí Primera (L1)": {
+"name": "アリ・プリメラ"
+},
+"Ayacucho": {
+"name": "アヤクチョ"
+},
+"Las Ferias": {
+"name": "ラス・フェリアス"
+},
+"Palotal": {
+"name": "パロタル"
+},
+"Santa Rosa": {
+"name": "サンタ・ロサ"
+},
+"Michelena": {
+"name": "ミチェレナ"
+},
+"Lara": {
+"name": "ララ"
+},
+"Cedeño": {
+"name": "セデニョ"
+},
+"Rafael Urdaneta": {
+"name": "ラファエル・ウルダネタ"
+},
+"Altos de la Vanega": {
+"name": "アルトス・デ・ラ・バネガ"
+},
+"El Varillal": {
+"name": "エル・バリリャル"
+},
+"El Guayabal": {
+"name": "エル・グアヤバル"
+},
+"Sabaneta": {
+"name": "サバネタ"
+},
+"Urdaneta": {
+"name": "ウルダネタ"
+},
+"Libertador": {
+"name": "リベルタドル"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ベネズエラ）",
+"radius": 0.6,
+"other": "名前の登録がない廃線（ベネズエラ）",
+"cities": [
+[
+"アンデスのふもとの昔の線（トルヒーヨ・タチラ）",
+-70.9,
+9.4
+],
+[
+"アンデスのふもとの昔の線（トルヒーヨ・タチラ）",
+-71,
+9.5
+],
+[
+"アンデスのふもとの昔の線（トルヒーヨ・タチラ）",
+-72.3,
+8.2
+],
+[
+"アンデスのふもとの昔の線（トルヒーヨ・タチラ）",
+-72.2,
+8.6
+],
+[
+"カラカスのまわりの昔の線",
+-66.9,
+10.5
+],
+[
+"カラカスのまわりの昔の線",
+-66.7,
+10.4
+],
+[
+"カラカスのまわりの昔の線",
+-67.05,
+10.35
+],
+[
+"ボリバル鉄道の昔の線（トゥカカス〜アロア）",
+-68.9,
+10.45
+],
+[
+"ボリバル鉄道の昔の線（トゥカカス〜アロア）",
+-68.4,
+10.75
+]
+]
+}
+]
+}

@@ -1,0 +1,25 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がない廃線（スリナム）": {
+"name": "ラワ鉄道（パラマリボ〜オンフェルワハト〜カベル・廃止）など",
+"color": "#a0602a",
+"text": "首都パラマリボから、金のとれる奥地へ向けて造られた、線路の幅1000mmの鉄道です。1905年に最初の区間が開業し、1912年に約173kmになりました。奥の区間はダムの湖にしずみ、1980年代になくなりました。",
+"src": [
+[
+"Rail transport in Suriname - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Suriname"
+]
+],
+"future": "パラマリボの近くで、もう一度列車を走らせる案が、何度か出ています。"
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

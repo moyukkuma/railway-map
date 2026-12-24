@@ -1,0 +1,691 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"イバラ〜サン・ロレンソ線": {
+"name": "イバラ〜サン・ロレンソ線",
+"color": "#3a8a5a",
+"text": "アンデスの高い所から、太平洋の森の港サン・ロレンソへ一気に下りる線です。1957年に開業しました。いまは、ほとんどの区間が使われていません。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"キト〜イバラ線": {
+"name": "キト〜イバラ線",
+"color": "#5a7a9a",
+"text": "首都から北のイバラへ行く線です。1929年に開業しました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"バイーア・デ・カラケス〜チョネ線": {
+"name": "バイーア・デ・カラケス〜チョネ線",
+"color": "#9a7a3a",
+"text": "海の町とカカオの町を結んだ線です。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"プエルト・ボリバル〜マチャラ〜ピニャス線": {
+"name": "プエルト・ボリバル〜マチャラ〜ピニャス線",
+"color": "#8a6a4a",
+"text": "南の港から、バナナとカカオの町へのびた線です。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"シバンベ〜クエンカ線": {
+"name": "シバンベ〜クエンカ線",
+"color": "#8a5a8a",
+"text": "グアヤキル〜キト線から分かれて、南の世界遺産の街クエンカへ行った線です。1965年に開業しました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"グアヤキル〜キト線の昔の線路など": {
+"name": "グアヤキル〜キト線の昔の線路など",
+"color": "#a08a6a",
+"text": "グアヤキル〜キト線の、付けかえで残った線路などです。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"グアヤキル（ドゥラン）〜リオバンバ〜キト線": {
+"name": "グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+"color": "#c0392b",
+"text": "海の港から首都キトへ登る、1908年に開業した線です。「悪魔の鼻（ナリス・デル・ディアブロ）」というがけを、ジグザグに登ることで世界に知られます。2013年に観光の列車で全部の線がもどりましたが、2020年に会社がなくなり、列車が止まりました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"Ferrocarriles del Ecuador E. P.": {
+"name": "グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+"color": "#c0392b",
+"text": "海の港から首都キトへ登る、1908年に開業した線です。「悪魔の鼻（ナリス・デル・ディアブロ）」というがけを、ジグザグに登ることで世界に知られます。2013年に観光の列車で全部の線がもどりましたが、2020年に会社がなくなり、列車が止まりました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"Ferrocarriles del Ecuador E.P.": {
+"name": "グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+"color": "#c0392b",
+"text": "海の港から首都キトへ登る、1908年に開業した線です。「悪魔の鼻（ナリス・デル・ディアブロ）」というがけを、ジグザグに登ることで世界に知られます。2013年に観光の列車で全部の線がもどりましたが、2020年に会社がなくなり、列車が止まりました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"Línea Férrea": {
+"name": "グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+"color": "#c0392b",
+"text": "海の港から首都キトへ登る、1908年に開業した線です。「悪魔の鼻（ナリス・デル・ディアブロ）」というがけを、ジグザグに登ることで世界に知られます。2013年に観光の列車で全部の線がもどりましたが、2020年に会社がなくなり、列車が止まりました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"Via del Tren": {
+"name": "グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+"color": "#c0392b",
+"text": "海の港から首都キトへ登る、1908年に開業した線です。「悪魔の鼻（ナリス・デル・ディアブロ）」というがけを、ジグザグに登ることで世界に知られます。2013年に観光の列車で全部の線がもどりましたが、2020年に会社がなくなり、列車が止まりました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"puente negro": {
+"name": "短い線・近道の線（エクアドル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Casitagua": {
+"name": "グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+"color": "#c0392b",
+"text": "海の港から首都キトへ登る、1908年に開業した線です。「悪魔の鼻（ナリス・デル・ディアブロ）」というがけを、ジグザグに登ることで世界に知られます。2013年に観光の列車で全部の線がもどりましたが、2020年に会社がなくなり、列車が止まりました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"Ferrocarril Panamericana": {
+"name": "そのほかの廃線（エクアドル）",
+"color": "#8a8078",
+"text": "名前だけではくわしく分からない廃線です。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"Linea Ferrea": {
+"name": "グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+"color": "#c0392b",
+"text": "海の港から首都キトへ登る、1908年に開業した線です。「悪魔の鼻（ナリス・デル・ディアブロ）」というがけを、ジグザグに登ることで世界に知られます。2013年に観光の列車で全部の線がもどりましたが、2020年に会社がなくなり、列車が止まりました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"Linea Ibarra - Salinas": {
+"name": "イバラ〜サリナス線（自由の列車）",
+"color": "#3a8a6a",
+"text": "イバラ〜サン・ロレンソ線の一部で、観光の「自由の列車」が2010年代に走りました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"Línea 1 del Metro de Quito": {
+"name": "短い線・近道の線（エクアドル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea Ferrea": {
+"name": "短い線・近道の線（エクアドル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal Sibambe - Cuenca": {
+"name": "シバンベ〜クエンカ線",
+"color": "#8a5a8a",
+"text": "グアヤキル〜キト線から分かれて、南の世界遺産の街クエンカへ行った線です。1965年に開業しました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"Tranvía 4 Ríos": {
+"name": "短い線・近道の線（エクアドル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Urbina - Sibambe": {
+"name": "グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+"color": "#c0392b",
+"text": "海の港から首都キトへ登る、1908年に開業した線です。「悪魔の鼻（ナリス・デル・ディアブロ）」というがけを、ジグザグに登ることで世界に知られます。2013年に観光の列車で全部の線がもどりましたが、2020年に会社がなくなり、列車が止まりました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"VIAS AVANDONADAS TREN ENTRE ESTACIONES SIBAMBE- EL TAMBO": {
+"name": "シバンベ〜クエンカ線",
+"color": "#8a5a8a",
+"text": "グアヤキル〜キト線から分かれて、南の世界遺産の街クエンカへ行った線です。1965年に開業しました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"VIAS AVANDONADAS TREN ENTRE ESTACIONES SIBAMBE-EL TAMBO": {
+"name": "シバンベ〜クエンカ線",
+"color": "#8a5a8a",
+"text": "グアヤキル〜キト線から分かれて、南の世界遺産の街クエンカへ行った線です。1965年に開業しました。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"キト|subway|1": {
+"name": "キト地下鉄 1号線",
+"color": "#d0202a",
+"text": "2023年12月1日に開業した、エクアドルで最初の地下鉄です。長さ約22km、15の駅があり、世界でもとくに高い所を走ります。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+},
+"クエンカ|tram|Linea 1": {
+"name": "クエンカ路面電車",
+"color": "#c02a4a",
+"text": "2020年に開業した、世界遺産の街を走る路面電車です。街の中心では、電線のない所もあります。",
+"src": [
+[
+"Rail transport in Ecuador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ecuador"
+]
+]
+}
+},
+"stations": {
+"Alausí": {
+"name": "アラウシ"
+},
+"Guamote": {
+"name": "グアモテ"
+},
+"Huigra": {
+"name": "ウイグラ"
+},
+"Mancheno": {
+"name": "マンチェノ"
+},
+"Olimpo": {
+"name": "オリンポ"
+},
+"Sibambe": {
+"name": "シバンベ"
+},
+"Estación del Tren Riobamba": {
+"name": "トレン・リオバンバ駅"
+},
+"Riobamba": {
+"name": "リオバンバ"
+},
+"Colta": {
+"name": "コルタ"
+},
+"Luisa": {
+"name": "ルイサ"
+},
+"Urbina": {
+"name": "ウルビナ"
+},
+"Estaciòn del Tren": {
+"name": "エスタシオン・デル・トレン"
+},
+"Estación de Ferrocarril Ambato": {
+"name": "フェロカリル・アンバト駅"
+},
+"Ambato": {
+"name": "アンバト"
+},
+"San Miguel de Salcedo": {
+"name": "サン・ミゲル・デ・サルセド"
+},
+"Latacunga": {
+"name": "ラタクンガ"
+},
+"El Boliche": {
+"name": "エル・ボリチェ"
+},
+"Machachi": {
+"name": "マチャチ"
+},
+"Tambillo": {
+"name": "タンビリョ"
+},
+"Estación de tren Tambillo": {
+"name": "トレン・タンビリョ駅"
+},
+"Ibarra": {
+"name": "イバラ"
+},
+"Natabuela": {
+"name": "ナタブエラ"
+},
+"Estación Andrade Marín": {
+"name": "アンドラデ・マリン駅"
+},
+"San Roque": {
+"name": "サン・ロケ"
+},
+"Ilumán": {
+"name": "イルマン"
+},
+"Durán": {
+"name": "ドゥラン"
+},
+"El Recreo": {
+"name": "エル・レクレオ"
+},
+"Estación Metro de Quito El Recreo": {
+"name": "メトロ・デ・キト・エル・レクレオ駅"
+},
+"Chimbacalle": {
+"name": "チンバカリエ"
+},
+"Patacocha": {
+"name": "パタコチャ"
+},
+"El Labrador": {
+"name": "エル・ラブラドル"
+},
+"Quitumbe": {
+"name": "キトゥンベ"
+},
+"Estación de Ferrocarril El Tambo": {
+"name": "フェロカリル・エル・タンボ駅"
+},
+"Morán Valverde": {
+"name": "モラン・バルベルデ"
+},
+"Solanda": {
+"name": "ソランダ"
+},
+"Cardenal de la Torre": {
+"name": "カルデナル・デ・ラ・トレ"
+},
+"La Magdalena": {
+"name": "ラ・マグダレナ"
+},
+"San Francisco": {
+"name": "サン・フランシスコ"
+},
+"La Alameda": {
+"name": "ラ・アラメダ"
+},
+"El Ejido": {
+"name": "エル・エヒド"
+},
+"Universidad Central": {
+"name": "中央大学"
+},
+"Pradera": {
+"name": "プラデラ"
+},
+"La Carolina": {
+"name": "ラ・カロリナ"
+},
+"Iñaquito": {
+"name": "イニャキト"
+},
+"Jipijapa": {
+"name": "ヒピハパ"
+},
+"Tranvía - Nº 1 - Río Tarqui": {
+"name": "トランビア・ン・1・リオ・タルキ"
+},
+"Tranvía - Nº 2 - El Salado": {
+"name": "トランビア・ン・2・エル・サラド"
+},
+"Tranvía - Nº 3 - Misicata": {
+"name": "トランビア・ン・3・ミシカタ"
+},
+"Tranvía - Nº 4 - Río Yanuncay": {
+"name": "トランビア・ン・4・リオ・ヤヌンカイ"
+},
+"Tranvía - Nº 5 - Av. México": {
+"name": "トランビア・ン・5・大通り・メクシコ"
+},
+"Tranvía - Nº 6 - El Arenal": {
+"name": "トランビア・ン・6・エル・アレナル"
+},
+"Tranvía - Nº 7 - Río Tomebamba": {
+"name": "トランビア・ン・7・リオ・トメバンバ"
+},
+"Tranvía - Nº 8n - Ordoñez Lazo": {
+"name": "トランビア・ン・ン8・オルドニェス・ラソ"
+},
+"Tranvía - Nº 09n - Parque del Molinero": {
+"name": "トランビア・ン・ン09・公園・デル・モリネロ"
+},
+"Tranvía - Nº 10n - Sector la Cuadra": {
+"name": "トランビア・ン・ン10・セクトル・ラ・クアドラ"
+},
+"Tranvía - Nº 11n - Convención del 45": {
+"name": "トランビア・ン・ン11・コンベンシオン・デル・45"
+},
+"Tranvía - Nº 12n - M. 3 de Noviembre": {
+"name": "トランビア・ン・ン12・M・3・デ・ノビエンブレ"
+},
+"Tranvía - Nº 13n - Padre Aguirre": {
+"name": "トランビア・ン・ン13・パドレ・アギレ"
+},
+"Tranvía - Nº 16 - Chola Cuencana": {
+"name": "トランビア・ン・16・チョラ・クエンカナ"
+},
+"Tranvía - Nº 17 - Terminal Terrestre": {
+"name": "トランビア・ン・17・ターミナル・テレストレ"
+},
+"Tranvía - Nº 18 - Aeropuerto": {
+"name": "トランビア・ン・18空港"
+},
+"Tranvía - Nº 19 - Milchichig": {
+"name": "トランビア・ン・19・ミルチチグ"
+},
+"Tranvía - Nº 20 - Parque Industrial": {
+"name": "トランビア・ン・20・公園・インドゥストリアル"
+},
+"Tranvía - Nº 12s - Santo Domingo": {
+"name": "トランビア・ン・ス12・サント・ドミンゴ"
+},
+"Tranvía - Nº 10s - Corazón de Jesús": {
+"name": "トランビア・ン・ス10・コラソン・デ・ヘスス"
+},
+"Tranvía - Nº 9s - Unidad Nacional": {
+"name": "トランビア・ン・ス9・ウニダド・ナシオナル"
+},
+"Tranvía - Nº 8s - Gran Colombia": {
+"name": "トランビア・ン・ス8・グラン・コロンビア"
+},
+"Ascázubi": {
+"name": "アスカスビ"
+},
+"Cajas": {
+"name": "カハス"
+},
+"Cayambe": {
+"name": "カヤンベ"
+},
+"Checa": {
+"name": "チェカ"
+},
+"Chiriyacu": {
+"name": "チリヤク"
+},
+"Cumbayá": {
+"name": "クンバヤ"
+},
+"El Quinche": {
+"name": "エル・キンチェ"
+},
+"Otón": {
+"name": "オトン"
+},
+"Pifo": {
+"name": "ピフォ"
+},
+"Puembo": {
+"name": "プエンボ"
+},
+"San Rafael": {
+"name": "サン・ラファエル"
+},
+"Tabacundo": {
+"name": "タバクンド"
+},
+"Tumbaco": {
+"name": "トゥンバコ"
+},
+"Tupigachi": {
+"name": "トゥピガチ"
+},
+"Yaruquí": {
+"name": "ヤルキ"
+},
+"Estación Carchi": {
+"name": "カルチ駅"
+},
+"Lita": {
+"name": "リタ"
+},
+"Yaguachi": {
+"name": "ヤグアチ"
+},
+"Estación Valdez": {
+"name": "バルデス駅"
+},
+"Milagro": {
+"name": "ミラグロ"
+},
+"Naranjito": {
+"name": "ナランヒト"
+},
+"Hoja Blanca": {
+"name": "オハ・ブランカ"
+},
+"Otavalo": {
+"name": "オタバロ"
+},
+"Salinas": {
+"name": "サリナス"
+},
+"Bucay": {
+"name": "ブカイ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（エクアドル）",
+"radius": 0.6,
+"other": "名前の登録がない廃線（エクアドル）",
+"cities": [
+[
+"イバラ〜サン・ロレンソ線",
+-78.2,
+0.5
+],
+[
+"イバラ〜サン・ロレンソ線",
+-78.5,
+0.85
+],
+[
+"イバラ〜サン・ロレンソ線",
+-78.8,
+1.25
+],
+[
+"イバラ〜サン・ロレンソ線",
+-78.35,
+0.7
+],
+[
+"キト〜イバラ線",
+-78.4,
+0
+],
+[
+"キト〜イバラ線",
+-78.25,
+0.2
+],
+[
+"キト〜イバラ線",
+-78.15,
+0.3
+],
+[
+"バイーア・デ・カラケス〜チョネ線",
+-80.4,
+-0.6
+],
+[
+"バイーア・デ・カラケス〜チョネ線",
+-80.1,
+-0.7
+],
+[
+"プエルト・ボリバル〜マチャラ〜ピニャス線",
+-79.95,
+-3.27
+],
+[
+"プエルト・ボリバル〜マチャラ〜ピニャス線",
+-79.8,
+-3.45
+],
+[
+"プエルト・ボリバル〜マチャラ〜ピニャス線",
+-79.7,
+-3.65
+],
+[
+"シバンベ〜クエンカ線",
+-78.95,
+-2.4
+],
+[
+"シバンベ〜クエンカ線",
+-78.95,
+-2.7
+],
+[
+"シバンベ〜クエンカ線",
+-78.9,
+-2.85
+],
+[
+"グアヤキル〜キト線の昔の線路など",
+-79.6,
+-2.2
+],
+[
+"グアヤキル〜キト線の昔の線路など",
+-79,
+-2.2
+],
+[
+"グアヤキル〜キト線の昔の線路など",
+-78.75,
+-1.7
+],
+[
+"グアヤキル〜キト線の昔の線路など",
+-78.6,
+-1
+]
+]
+},
+{
+"match": "名前の登録がない鉄道（エクアドル）",
+"radius": 0.6,
+"other": "名前の登録がない鉄道（エクアドル）",
+"cities": [
+[
+"グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+-79.6,
+-2.15
+],
+[
+"グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+-79.2,
+-2.2
+],
+[
+"グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+-78.9,
+-2.2
+],
+[
+"グアヤキル（ドゥラン）〜リオバンバ〜キト線",
+-78.6,
+-0.7
+],
+[
+"キト〜イバラ線",
+-78.4,
+0
+],
+[
+"キト〜イバラ線",
+-78.2,
+0.2
+],
+[
+"イバラ〜サン・ロレンソ線",
+-78.2,
+0.5
+],
+[
+"イバラ〜サン・ロレンソ線",
+-78.5,
+0.9
+]
+]
+}
+]
+}

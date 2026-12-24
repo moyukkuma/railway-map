@@ -1,0 +1,139 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"マシューズ・リッジ〜ポート・カイトゥマ鉄道（廃止）": {
+"name": "マシューズ・リッジ〜ポート・カイトゥマ鉄道（廃止）",
+"color": "#7a5a6a",
+"text": "北西の森の中で、マンガンの石を船着き場まで運んだ鉄道です。1960年代に使われました。",
+"src": [
+[
+"Rail transport in Guyana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guyana"
+]
+]
+},
+"デメララ・エセキボ鉄道（フリード・エン・フープ〜パリカ・廃止）": {
+"name": "デメララ・エセキボ鉄道（フリード・エン・フープ〜パリカ・廃止）",
+"color": "#3a8a7a",
+"text": "デメララ川の西の海岸を走った、1897年に開業した鉄道です。1974年になくなりました。",
+"src": [
+[
+"Rail transport in Guyana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guyana"
+]
+]
+},
+"ジョージタウン〜ロシニョール鉄道（南アメリカ最初の鉄道・廃止）": {
+"name": "ジョージタウン〜ロシニョール鉄道（南アメリカ最初の鉄道・廃止）",
+"color": "#c08a1a",
+"text": "1848年11月に、ジョージタウン〜プレザンスで開業した、南アメリカで最初の鉄道です。さとうきびの海岸を走り、1972年になくなりました。",
+"src": [
+[
+"Rail transport in Guyana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guyana"
+]
+]
+},
+"Abandoned Demerara-Essequibo Railway": {
+"name": "そのほかの廃線（ガイアナ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Abandoned Georgetown - Rosignol Railway": {
+"name": "ジョージタウン〜ロシニョール鉄道（南アメリカ最初の鉄道・廃止）",
+"color": "#c08a1a",
+"text": "1848年11月に、ジョージタウン〜プレザンスで開業した、南アメリカで最初の鉄道です。さとうきびの海岸を走り、1972年になくなりました。",
+"src": [
+[
+"Rail transport in Guyana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guyana"
+]
+]
+},
+"Abandoned Georgetown - Rosignol railway": {
+"name": "ジョージタウン〜ロシニョール鉄道（南アメリカ最初の鉄道・廃止）",
+"color": "#c08a1a",
+"text": "1848年11月に、ジョージタウン〜プレザンスで開業した、南アメリカで最初の鉄道です。さとうきびの海岸を走り、1972年になくなりました。",
+"src": [
+[
+"Rail transport in Guyana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guyana"
+]
+]
+},
+"Abandoned Gorgetown - Rosignol railway": {
+"name": "ジョージタウン〜ロシニョール鉄道（南アメリカ最初の鉄道・廃止）",
+"color": "#c08a1a",
+"text": "1848年11月に、ジョージタウン〜プレザンスで開業した、南アメリカで最初の鉄道です。さとうきびの海岸を走り、1972年になくなりました。",
+"src": [
+[
+"Rail transport in Guyana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guyana"
+]
+]
+},
+"Adandoned Demerara-Essequibo Railway": {
+"name": "デメララ・エセキボ鉄道（フリード・エン・フープ〜パリカ・廃止）",
+"color": "#3a8a7a",
+"text": "デメララ川の西の海岸を走った、1897年に開業した鉄道です。1974年になくなりました。",
+"src": [
+[
+"Rail transport in Guyana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guyana"
+]
+]
+},
+"Adandoned Wismar - Rockstone Railway": {
+"name": "ウィスマー〜ロックストーン鉄道（廃止）",
+"color": "#8a6a3a",
+"text": "金をさがす人たちが、2つの大きな川の間を行き来するために使った、短い鉄道です。",
+"src": [
+[
+"Rail transport in Guyana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guyana"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ガイアナ）",
+"radius": 0.5,
+"other": "名前の登録がない廃線（ガイアナ）",
+"cities": [
+[
+"マシューズ・リッジ〜ポート・カイトゥマ鉄道（廃止）",
+-60.1,
+7.5
+],
+[
+"マシューズ・リッジ〜ポート・カイトゥマ鉄道（廃止）",
+-59.9,
+7.7
+],
+[
+"ジョージタウン〜ロシニョール鉄道（南アメリカ最初の鉄道・廃止）",
+-58.0,
+6.78
+],
+[
+"ジョージタウン〜ロシニョール鉄道（南アメリカ最初の鉄道・廃止）",
+-57.7,
+6.5
+],
+[
+"デメララ・エセキボ鉄道（フリード・エン・フープ〜パリカ・廃止）",
+-58.35,
+6.85
+]
+]
+}
+]
+}

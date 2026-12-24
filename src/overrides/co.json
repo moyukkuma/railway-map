@@ -1,0 +1,1623 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ククタ鉄道（ククタ〜プエルト・サンタンデール）": {
+"name": "ククタ鉄道（ククタ〜プエルト・サンタンデール）",
+"color": "#9a5a3a",
+"text": "ベネズエラとの国境の街ククタから、コーヒーを運んだ、1888年に開業した鉄道です。1960年ごろになくなりました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"カルタヘナ〜カラマル鉄道": {
+"name": "カルタヘナ〜カラマル鉄道",
+"color": "#2a8a9a",
+"text": "世界遺産の港カルタヘナと、マグダレナ川を結んだ、1894年に開業した鉄道です。1951年ごろになくなりました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"ボリバル鉄道（バランキーリャ〜サバニーリャ・プエルト・コロンビア）": {
+"name": "ボリバル鉄道（バランキーリャ〜サバニーリャ・プエルト・コロンビア）",
+"color": "#3a7aa0",
+"text": "1871年に開業した、いまのコロンビアの中ではとくに早い鉄道です。海に長くのびる桟橋につながっていました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"カルダス・リサラルダのコーヒー地方の昔の線": {
+"name": "カルダス・リサラルダのコーヒー地方の昔の線",
+"color": "#8a5a2a",
+"text": "コーヒーの山の街マニサレス、ペレイラ、アルメニアをつないだ線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"バジェ・カウカ地方の昔の線": {
+"name": "バジェ・カウカ地方の昔の線",
+"color": "#7a8a4a",
+"text": "さとうきびの平野の街カリやポパヤンのまわりの線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"トリマ・ウイラ地方の昔の線": {
+"name": "トリマ・ウイラ地方の昔の線",
+"color": "#9a7a4a",
+"text": "マグダレナ川の上流の町、イバゲ、ネイバなどの線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"アンティオキア地方の昔の線": {
+"name": "アンティオキア地方の昔の線",
+"color": "#5a7a5a",
+"text": "メデジンのまわりの山の線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"クンディナマルカ・ボヤカ地方の昔の線": {
+"name": "クンディナマルカ・ボヤカ地方の昔の線",
+"color": "#7a6a9a",
+"text": "ボゴタの高原から、まわりの町へのびた線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"マグダレナ・サンタンデール地方の昔の線": {
+"name": "マグダレナ・サンタンデール地方の昔の線",
+"color": "#6a8a8a",
+"text": "マグダレナ川の流れる平野の線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"トゥマコ〜エル・ディビソ（ナリーニョ鉄道）": {
+"name": "トゥマコ〜エル・ディビソ（ナリーニョ鉄道）",
+"color": "#8a8a5a",
+"text": "南のはしの太平洋の港トゥマコから、内陸へのびた鉄道です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril del Atlántico": {
+"name": "大西洋鉄道（チリグアナ〜サンタ・マルタ）",
+"color": "#3a7a5a",
+"text": "セサル地方の石炭を、カリブ海の港へ運ぶ、とても長い列車の走る線です。沿線のアラカタカは、作家ガルシア・マルケスのふるさとです。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril del Nordeste": {
+"name": "北東鉄道（ボゴタ〜トゥンハ〜ソガモソ）",
+"color": "#7a5a9a",
+"text": "ボゴタの高原から、ボヤカ地方の製鉄とセメントの町へ行く線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril del Norte": {
+"name": "北部鉄道（ボゴタ〜シパキラ〜バルボサ）",
+"color": "#8a3a5a",
+"text": "ボゴタの北へ行く線です。岩塩の中に造られた「塩の教会」で有名なシパキラへ、週末に、蒸気機関車の観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "通勤の電車「レヒオトラム・デル・ノルテ」を造る計画があり、2027年のなかばに造る会社を決める予定です。"
+},
+"Ferrocarril del Pacífico": {
+"name": "太平洋鉄道（ブエナベントゥーラ〜カリ〜ラ・フェリサ・アルメニア）",
+"color": "#2a6ab0",
+"text": "太平洋の港ブエナベントゥーラと、カリの平野を結ぶ線路の幅914mmの線です。1915年に、港とカリがつながりました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"La Caro–Zipaquirá": {
+"name": "北部鉄道（ボゴタ〜シパキラ〜バルボサ）",
+"color": "#8a3a5a",
+"text": "ボゴタの北へ行く線です。岩塩の中に造られた「塩の教会」で有名なシパキラへ、週末に、蒸気機関車の観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "通勤の電車「レヒオトラム・デル・ノルテ」を造る計画があり、2027年のなかばに造る会社を決める予定です。"
+},
+"Red Férrea del Atlántico": {
+"name": "大西洋鉄道（チリグアナ〜サンタ・マルタ）",
+"color": "#3a7a5a",
+"text": "セサル地方の石炭を、カリブ海の港へ運ぶ、とても長い列車の走る線です。沿線のアラカタカは、作家ガルシア・マルケスのふるさとです。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Sistema Ferroviario Central": {
+"name": "中央の鉄道（ラ・ドラーダ〜チリグアナほか）",
+"color": "#8a4a2a",
+"text": "マグダレナ川に沿って走る、国の真ん中の線です。1961年に、内陸と大西洋の海岸がこの線でつながりました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "貨物列車を増やすために、線路を直す計画が進められています。"
+},
+"Vía Ferroviaria Albania - Puerto Bolívar": {
+"name": "セレホン炭鉱鉄道（アルバニア〜プエルト・ボリーバル）",
+"color": "#5a5a5a",
+"text": "南アメリカでもとくに大きな炭鉱から、カリブ海の港へ石炭を運ぶ、線路の幅1435mm、長さ約150kmの線です。1980年代に開業しました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Antigua vía del Ferrocarril": {
+"name": "そのほかの廃線（コロンビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antiguo Acesso Tranvía Av.Caracas": {
+"name": "そのほかの廃線（コロンビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Equipamiento 3": {
+"name": "計画・工事中の短い線（コロンビア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Ferocarril de Caldas": {
+"name": "そのほかの廃線（コロンビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ferro-Bús a Puerto Berrío": {
+"name": "アンティオキア鉄道（プエルト・ベリーオ〜メデジン）",
+"color": "#2a7a3a",
+"text": "1874年に造りはじめた、マグダレナ川の港とメデジンを結ぶ線です。山をぬける長さ約3.7kmのラ・キエブラ・トンネルが、1929年に開業しました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "近郊の列車として、一部の線路を直す計画があります。"
+},
+"Ferrocaril del Norte": {
+"name": "北部鉄道（ボゴタ〜シパキラ〜バルボサ）",
+"color": "#8a3a5a",
+"text": "ボゴタの北へ行く線です。岩塩の中に造られた「塩の教会」で有名なシパキラへ、週末に、蒸気機関車の観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "通勤の電車「レヒオトラム・デル・ノルテ」を造る計画があり、2027年のなかばに造る会社を決める予定です。"
+},
+"Ferrocarril Cafetero": {
+"name": "計画・工事中の短い線（コロンビア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Ferrocarril De Antioquia": {
+"name": "アンティオキア鉄道（プエルト・ベリーオ〜メデジン）",
+"color": "#2a7a3a",
+"text": "1874年に造りはじめた、マグダレナ川の港とメデジンを結ぶ線です。山をぬける長さ約3.7kmのラ・キエブラ・トンネルが、1929年に開業しました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "近郊の列車として、一部の線路を直す計画があります。"
+},
+"Ferrocarril de Amaga": {
+"name": "アマガ鉄道（メデジン〜アマガ）",
+"color": "#6a7a4a",
+"text": "メデジンから南の、石炭とコーヒーの村へ行った線です。1911年に開業しました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril de Amagá": {
+"name": "アマガ鉄道（メデジン〜アマガ）",
+"color": "#6a7a4a",
+"text": "メデジンから南の、石炭とコーヒーの村へ行った線です。1911年に開業しました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril de Antioquia": {
+"name": "アンティオキア鉄道（プエルト・ベリーオ〜メデジン）",
+"color": "#2a7a3a",
+"text": "1874年に造りはじめた、マグダレナ川の港とメデジンを結ぶ線です。山をぬける長さ約3.7kmのラ・キエブラ・トンネルが、1929年に開業しました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "近郊の列車として、一部の線路を直す計画があります。"
+},
+"Ferrocarril de Caldas": {
+"name": "カルダス鉄道（ペレイラ〜マニサレス）",
+"color": "#8a4a3a",
+"text": "コーヒーの山の街マニサレスへ登った、1927年に開業した線です。1959年になくなりました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril de Girardot": {
+"name": "ヒラルド鉄道（ヒラルド〜ファカタティバ）",
+"color": "#a0602a",
+"text": "マグダレナ川の港ヒラルドから、ボゴタの高原へ登る線です。1909年に、ボゴタの方までつながりました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril de Girardot (bajo vegetación)": {
+"name": "そのほかの廃線（コロンビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ferrocarril de La Dorada": {
+"name": "ラ・ドラーダ鉄道（オンダ〜ラ・ドラーダ〜アンバレマ）",
+"color": "#b0803a",
+"text": "マグダレナ川の急な流れをよけるために造られた、1880年代に開業した鉄道です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril de La Sabana": {
+"name": "そのほかの廃線（コロンビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ferrocarril de Occidente": {
+"name": "西部鉄道（ラ・ピンタダ〜ラ・フェリサほか）",
+"color": "#6a8a5a",
+"text": "カウカ川の深い谷を通って、メデジンの方とカリの方をつないだ線です。1940年代に開業しました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril de Tolima-Huila": {
+"name": "トリマ・ウイラ鉄道（ヒラルド・エスピナル〜ネイバ）",
+"color": "#9a7a3a",
+"text": "マグダレナ川の上流へのびた線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril de la Sabana": {
+"name": "そのほかの廃線（コロンビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ferrocarril del Bucaramanga": {
+"name": "ブカラマンガ鉄道（プエルト・ウィルチェス〜ブカラマンガ）",
+"color": "#8a7a4a",
+"text": "マグダレナ川の港と、ブカラマンガの街を結ぶ線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril del Sur": {
+"name": "南部鉄道（ボゴタ〜シバテ・サルト・デル・テケンダマ）",
+"color": "#7a7a5a",
+"text": "ボゴタの南の、大きな滝テケンダマの方へ行った線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril del Sur - Ramal a la Estación Salto del Tequendama": {
+"name": "南部鉄道（ボゴタ〜シバテ・サルト・デル・テケンダマ）",
+"color": "#7a7a5a",
+"text": "ボゴタの南の、大きな滝テケンダマの方へ行った線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril del Sur - Ramal a la Estación San Miguel": {
+"name": "南部鉄道（ボゴタ〜シバテ・サルト・デル・テケンダマ）",
+"color": "#7a7a5a",
+"text": "ボゴタの南の、大きな滝テケンダマの方へ行った線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril del Tolima": {
+"name": "トリマ・ウイラ鉄道（ヒラルド・エスピナル〜ネイバ）",
+"color": "#9a7a3a",
+"text": "マグダレナ川の上流へのびた線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril del Tolima-Huila": {
+"name": "トリマ・ウイラ鉄道（ヒラルド・エスピナル〜ネイバ）",
+"color": "#9a7a3a",
+"text": "マグダレナ川の上流へのびた線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Ferrocarril del norte": {
+"name": "北部鉄道（ボゴタ〜シパキラ〜バルボサ）",
+"color": "#8a3a5a",
+"text": "ボゴタの北へ行く線です。岩塩の中に造られた「塩の教会」で有名なシパキラへ、週末に、蒸気機関車の観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "通勤の電車「レヒオトラム・デル・ノルテ」を造る計画があり、2027年のなかばに造る会社を決める予定です。"
+},
+"Funicular de Monserrate": {
+"name": "短い線・近道の線（コロンビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea 1": {
+"name": "ボゴタ地下鉄（メトロ）1号線（工事中）",
+"color": "#d03a3a",
+"text": "長い間計画だけだった、首都ボゴタの最初のメトロです。高架の上を、運転士のいない電車が走ります。長さは約24kmです。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "2026年11月の終わりの時点で、工事は85%をこえました。2028年に開業する予定です。"
+},
+"Malacate": {
+"name": "短い線・近道の線（コロンビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Puente Golondrinas": {
+"name": "そのほかの廃線（コロンビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Puente Pereira-Ulloa": {
+"name": "そのほかの廃線（コロンビア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal Idema Red Férrea del Atlántico": {
+"name": "短い線・近道の線（コロンビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal de maniobras - Línea 1": {
+"name": "計画・工事中の短い線（コロンビア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"RegioTram de Occidente": {
+"name": "レヒオトラム・デ・オクシデンテ（ボゴタ〜ファカタティバ・工事中）",
+"color": "#3a8ac0",
+"text": "昔の鉄道の道を使って、ボゴタと西の町を結ぶ、約40kmの電車です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "2026年12月の時点で、工事は47%ほど進んでいます。最初の車両は2027年のはじめに届く予定です。"
+},
+"Tranvía de Ayacucho": {
+"name": "短い線・近道の線（コロンビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tren de Puerto Mocho": {
+"name": "プエルト・モチョの列車",
+"color": "#3a9aa0",
+"text": "バランキーリャの海辺を走る観光の列車です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Tren del Café": {
+"name": "トレン・デル・カフェ",
+"color": "#8a5a2a",
+"text": "コーヒー地方の観光の列車の線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"Tunnel de la Quiebra - El Limon": {
+"name": "アンティオキア鉄道（プエルト・ベリーオ〜メデジン）",
+"color": "#2a7a3a",
+"text": "1874年に造りはじめた、マグダレナ川の港とメデジンを結ぶ線です。山をぬける長さ約3.7kmのラ・キエブラ・トンネルが、1929年に開業しました。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+],
+"future": "近郊の列車として、一部の線路を直す計画があります。"
+},
+"Vía férrea Chipirón T-B": {
+"name": "油田や港の線（コロンビア）",
+"color": "#7a7a7a",
+"text": "工場などへ入る短い線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"メデジン|subway|A": {
+"name": "メデジン地下鉄（メトロ）A線",
+"color": "#1a5aa0",
+"text": "1995年11月30日に開業した、谷を南北に走る高架の電車です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"メデジン|subway|B": {
+"name": "メデジン地下鉄（メトロ）B線",
+"color": "#e08a1a",
+"text": "1996年に開業した、街の中心から西へ行く線です。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+},
+"メデジン|tram|T-A": {
+"name": "メデジン アヤクーチョ路面電車",
+"color": "#2a9a5a",
+"text": "2016年に全部が開業した、ゴムのタイヤで急な坂を登る路面電車です。上でロープウェイにつながります。",
+"src": [
+[
+"Rail transport in Colombia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Colombia"
+]
+]
+}
+},
+"stations": {
+"Ciénaga": {
+"name": "シエナガ"
+},
+"Fundación": {
+"name": "フンダシオン"
+},
+"Bosconia": {
+"name": "ボスコニア"
+},
+"Chiriguaná": {
+"name": "チリグアナ"
+},
+"Estación Usaquén": {
+"name": "ウサケン駅"
+},
+"Estación San Antonio": {
+"name": "サン・アントニオ駅"
+},
+"La Caro": {
+"name": "ラ・カロ"
+},
+"Estación La Caro": {
+"name": "ラ・カロ駅"
+},
+"Estación Briceño": {
+"name": "ブリセニョ駅"
+},
+"Estación de Tocancipá": {
+"name": "トカンシパ駅"
+},
+"Estación Gachancipá": {
+"name": "ガチャンシパ駅"
+},
+"Estacion Sesquilé": {
+"name": "エスタシオン・セスキレ"
+},
+"Suesca": {
+"name": "スエスカ"
+},
+"Chocontá": {
+"name": "チョコンタ"
+},
+"Villapinzón": {
+"name": "ビリャピンソン"
+},
+"Estacion del tren LA NEVERA": {
+"name": "エスタシオン・デル・トレン・LA・ネベラ"
+},
+"Ventaquemada": {
+"name": "ベンタケマダ"
+},
+"Tierranegra": {
+"name": "ティエラネグラ"
+},
+"Tunja": {
+"name": "トゥンハ"
+},
+"Paipa": {
+"name": "パイパ"
+},
+"Duitama": {
+"name": "ドゥイタマ"
+},
+"Tibasosa": {
+"name": "ティバソサ"
+},
+"Sogamoso": {
+"name": "ソガモソ"
+},
+"Chicamocha": {
+"name": "チカモチャ"
+},
+"Belencito": {
+"name": "ベレンシト"
+},
+"Peña Blanca": {
+"name": "ペニャ・ブランカ"
+},
+"Antigua Estación de Tren de Barbosa": {
+"name": "バルボサ（旧駅）"
+},
+"Estación Nemocon": {
+"name": "ネモコン駅"
+},
+"Estación Nemocón": {
+"name": "ネモコン駅"
+},
+"Buenaventura": {
+"name": "ブエナベントゥラ"
+},
+"Córdoba": {
+"name": "コルドバ"
+},
+"Cisneros": {
+"name": "シスネロス"
+},
+"Dauga": {
+"name": "ダウガ"
+},
+"La Cumbre": {
+"name": "ラ・クンブレ"
+},
+"Puerto Isaac": {
+"name": "プエルト・イサク"
+},
+"Cali": {
+"name": "カリ"
+},
+"Palmira": {
+"name": "パルミラ"
+},
+"El Cerrito": {
+"name": "エル・セリト"
+},
+"Alvares Salas": {
+"name": "アルバレス・サラス"
+},
+"Buga": {
+"name": "ブガ"
+},
+"Bugalagrande": {
+"name": "ブガラグランデ"
+},
+"Estación del Ferrocarril de Andalucía": {
+"name": "フェロカリル・デ・アンダルシア駅"
+},
+"Estación del Ferrocarril de Tuluá": {
+"name": "フェロカリル・デ・トゥルア駅"
+},
+"Guacarí": {
+"name": "グアカリ"
+},
+"La Victoria": {
+"name": "ラ・ビクトリア"
+},
+"Obando": {
+"name": "オバンド"
+},
+"Zarzal": {
+"name": "サルサル"
+},
+"Estación Zipaquirá": {
+"name": "シパキラ駅"
+},
+"Campus Nueva Granada": {
+"name": "カンプス・ヌエバ・グラナダ"
+},
+"Estación de Tren de Cajicá": {
+"name": "トレン・デ・カヒカ駅"
+},
+"San Rafael": {
+"name": "サン・ラファエル"
+},
+"Barrancabermeja": {
+"name": "バランカベルメハ"
+},
+"Carare": {
+"name": "カラレ"
+},
+"San Juan": {
+"name": "サン・フアン"
+},
+"Puerto Olaya": {
+"name": "プエルト・オラヤ"
+},
+"Grecia": {
+"name": "グレシア"
+},
+"Argelia": {
+"name": "アルヘリア"
+},
+"Cocorná": {
+"name": "ココルナ"
+},
+"México": {
+"name": "メクシコ"
+},
+"La Miel": {
+"name": "ラ・ミエル"
+},
+"Puerto Triunfo": {
+"name": "プエルト・トリウンフォ"
+},
+"Estación Santiago Berrío": {
+"name": "サンティアゴ・ベリオ駅"
+},
+"Pita": {
+"name": "ピタ"
+},
+"Gamarra": {
+"name": "ガマラ"
+},
+"Providencia": {
+"name": "プロビデンシア"
+},
+"Palomos": {
+"name": "パロモス"
+},
+"Puente Soto": {
+"name": "プエンテ・ソト"
+},
+"Piedecuesta": {
+"name": "ピエデクエスタ"
+},
+"Ancón": {
+"name": "アンコン"
+},
+"Angelópolis": {
+"name": "アンヘロポリス"
+},
+"Itagui": {
+"name": "イタギ"
+},
+"La Quiebra": {
+"name": "ラ・キエブラ"
+},
+"Nicanor Restrepo": {
+"name": "ニカノル・レストレポ"
+},
+"Primavera": {
+"name": "プリマベラ"
+},
+"Salinas": {
+"name": "サリナス"
+},
+"Estación El Limón": {
+"name": "エル・リモン駅"
+},
+"Sofía": {
+"name": "ソフィア"
+},
+"San Jorge": {
+"name": "サン・ホルヘ"
+},
+"Conejo": {
+"name": "コネホ"
+},
+"Guacharacas": {
+"name": "グアチャラカス"
+},
+"Calera": {
+"name": "カレラ"
+},
+"Capilla María Auxiliadora": {
+"name": "カピリャ・マリア・アウクシリアドラ"
+},
+"Caramanta": {
+"name": "カラマンタ"
+},
+"Cristalina": {
+"name": "クリスタリナ"
+},
+"La Gloria": {
+"name": "ラ・グロリア"
+},
+"Malena": {
+"name": "マレナ"
+},
+"Monos": {
+"name": "モノス"
+},
+"Neftalí": {
+"name": "ネフタリ"
+},
+"Palestina": {
+"name": "パレスティナ"
+},
+"Pavas": {
+"name": "パバス"
+},
+"Sabaletas": {
+"name": "サバレタス"
+},
+"San José del Nus": {
+"name": "サン・ホセ・デル・ヌス"
+},
+"Cachipay": {
+"name": "カチパイ"
+},
+"El Ocaso": {
+"name": "エル・オカソ"
+},
+"La Capilla": {
+"name": "ラ・カピリャ"
+},
+"La Esperanza": {
+"name": "ラ・エスペランサ"
+},
+"La Florida": {
+"name": "ラ・フロリダ"
+},
+"Petaluma": {
+"name": "ペタルマ"
+},
+"Sebastopol": {
+"name": "セバストポル"
+},
+"Tablanca": {
+"name": "タブランカ"
+},
+"Zipacón": {
+"name": "シパコン"
+},
+"Doima": {
+"name": "ドイマ"
+},
+"El Hospicio": {
+"name": "エル・オスピシオ"
+},
+"La Mesa": {
+"name": "ラ・メサ"
+},
+"Estacion Las Margaritas": {
+"name": "エスタシオン・ラス・マルガリタス"
+},
+"San Joaquín": {
+"name": "サン・ホアキン"
+},
+"Anapoima": {
+"name": "アナポイマ"
+},
+"Apulo": {
+"name": "アプロ"
+},
+"La Salada": {
+"name": "ラ・サラダ"
+},
+"Portillo": {
+"name": "ポルティリョ"
+},
+"Pubenza": {
+"name": "プベンサ"
+},
+"Tocaima": {
+"name": "トカイマ"
+},
+"Guarinocito": {
+"name": "グアリノシト"
+},
+"Honda": {
+"name": "オンダ"
+},
+"La Dorada": {
+"name": "ラ・ドラダ"
+},
+"Mariquita": {
+"name": "マリキタ"
+},
+"Padilla": {
+"name": "パディリャ"
+},
+"Perico": {
+"name": "ペリコ"
+},
+"Purnia": {
+"name": "プルニア"
+},
+"San Felipe": {
+"name": "サン・フェリペ"
+},
+"Guayabal": {
+"name": "グアヤバル"
+},
+"Cambao": {
+"name": "カンバオ"
+},
+"Beltrán": {
+"name": "ベルトラン"
+},
+"Ambalema": {
+"name": "アンバレマ"
+},
+"de la Sabana": {
+"name": "デ・ラ・サバナ"
+},
+"Los Manzanos": {
+"name": "ロス・マンサノス"
+},
+"La Tribuna": {
+"name": "ラ・トリブナ"
+},
+"Los Alpes": {
+"name": "ロス・アルペス"
+},
+"Estación de Albán": {
+"name": "アルバン駅"
+},
+"Sasaima": {
+"name": "ササイマ"
+},
+"Namay": {
+"name": "ナマイ"
+},
+"Mave": {
+"name": "マベ"
+},
+"Bagazal": {
+"name": "バガサル"
+},
+"Villeta": {
+"name": "ビリエタ"
+},
+"Tobia": {
+"name": "トビア"
+},
+"Útica": {
+"name": "ウティカ"
+},
+"Guadero": {
+"name": "グアデロ"
+},
+"Dindal": {
+"name": "ディンダル"
+},
+"Colorados": {
+"name": "コロラドス"
+},
+"Cambras": {
+"name": "カンブラス"
+},
+"Puerto Salgar": {
+"name": "プエルト・サルガル"
+},
+"Golondrinas": {
+"name": "ゴロンドリナス"
+},
+"Estación San Pedro": {
+"name": "サン・ペドロ駅"
+},
+"Estacion Taladro 2": {
+"name": "エスタシオン・タラドロ・2"
+},
+"Estación Kilometro Ocho": {
+"name": "キロメトロ・オチョ駅"
+},
+"Antigua Estación de Pto Wilches": {
+"name": "プト・ウイルチェス（旧駅）"
+},
+"Estación El Crucero": {
+"name": "エル・クルセロ駅"
+},
+"Estación El Ruhr": {
+"name": "エル・ルル駅"
+},
+"Estación La Laguna": {
+"name": "ラ・ラグナ駅"
+},
+"Estación Lenguazaque": {
+"name": "レングアサケ駅"
+},
+"Estación El Rabanal": {
+"name": "エル・ラバナル駅"
+},
+"Estación Guachetá - La Isla": {
+"name": "グアチェタ・ラ・イスラ駅"
+},
+"Venecia": {
+"name": "ベネシア"
+},
+"Antigua Estación del Tren de Capellanía": {
+"name": "カペリャニア（旧駅）"
+},
+"Puerto Robles": {
+"name": "プエルト・ロブレス"
+},
+"Estación Puerto Robles": {
+"name": "プエルト・ロブレス駅"
+},
+"La Estacion": {
+"name": "ラ・エスタシオン"
+},
+"Susa": {
+"name": "スサ"
+},
+"Simijaca": {
+"name": "シミハカ"
+},
+"El Pintado": {
+"name": "エル・ピンタド"
+},
+"La Felisa": {
+"name": "ラ・フェリサ"
+},
+"El Retiro": {
+"name": "エル・レティロ"
+},
+"Arauca": {
+"name": "アラウカ"
+},
+"La Miranda": {
+"name": "ラ・ミランダ"
+},
+"Belalcázar": {
+"name": "ベラルカサル"
+},
+"Antigua Estación del Tren Cartago": {
+"name": "カルタゴ（旧駅）"
+},
+"Cartago": {
+"name": "カルタゴ"
+},
+"Jamundí": {
+"name": "ハムンディ"
+},
+"La Viga": {
+"name": "ラ・ビガ"
+},
+"Puerto Caldas": {
+"name": "プエルト・カルダス"
+},
+"Caldas": {
+"name": "カルダス"
+},
+"Potosí": {
+"name": "ポトシ"
+},
+"Villavieja": {
+"name": "ビリャビエハ"
+},
+"Natagaima": {
+"name": "ナタガイマ"
+},
+"Castilla": {
+"name": "カスティリャ"
+},
+"Buenos Aires": {
+"name": "ブエノス・アイレス"
+},
+"Chicoral": {
+"name": "チコラル"
+},
+"Espinal": {
+"name": "エスピナル"
+},
+"Flandes": {
+"name": "フランデス"
+},
+"Guamo": {
+"name": "グアモ"
+},
+"Palmarosa": {
+"name": "パルマロサ"
+},
+"Saldaña": {
+"name": "サルダニャ"
+},
+"Santa Ana": {
+"name": "サンタ・アナ"
+},
+"Taulao": {
+"name": "タウラオ"
+},
+"Estación Monserrate Funicular": {
+"name": "モンセラテ・フニクラル駅"
+},
+"Gibraltar": {
+"name": "ヒブラルタル"
+},
+"Avenida Boyacá": {
+"name": "ボヤカ大通り"
+},
+"Puente Aranda": {
+"name": "プエンテ・アランダ"
+},
+"Ulloa": {
+"name": "ウリョア"
+},
+"Estación 1 - Facatativá": {
+"name": "1・ファカタティバ駅"
+},
+"Estación 2 - El Corzo": {
+"name": "2・エル・コルソ駅"
+},
+"Estacíon 2 - El Corzo": {
+"name": "エスタシオン・2・エル・コルソ"
+},
+"El Corzo": {
+"name": "エル・コルソ"
+},
+"Estación 3 - Madrid": {
+"name": "3・マドリード駅"
+},
+"Madrid": {
+"name": "マドリード"
+},
+"Estación 4 - Madrid 2": {
+"name": "4・マドリード・2駅"
+},
+"Estación 5 - Mosquera": {
+"name": "5・モスケラ駅"
+},
+"Estación 6 - Mosquera 2": {
+"name": "6・モスケラ・2駅"
+},
+"Estación 7 - Funza": {
+"name": "7・フンサ駅"
+},
+"Estación 8 - Funza 2": {
+"name": "8・フンサ・2駅"
+},
+"Estación 9 - CATAM": {
+"name": "9・カタム駅"
+},
+"Fontibón": {
+"name": "フォンティボン"
+},
+"Estación 10 - Fontibón": {
+"name": "10・フォンティボン駅"
+},
+"Estación 11 - Av. Ciudad de Cali": {
+"name": "11・大通り・シウダド・デ・カリ駅"
+},
+"Estación 12 - Av. Boyaca": {
+"name": "12・大通り・ボヤカ駅"
+},
+"Estación 13 - Carrera 68": {
+"name": "13・カレラ・68駅"
+},
+"Estación 14 - Carrera 50": {
+"name": "14・カレラ・50駅"
+},
+"Estación 15 - Carrera 40": {
+"name": "15・カレラ・40駅"
+},
+"Estación 16 - NQS": {
+"name": "16・ンクス駅"
+},
+"Estación 17 - Calle 26": {
+"name": "17・通り・26駅"
+},
+"San Antonio": {
+"name": "サン・アントニオ"
+},
+"Estación Montenegro": {
+"name": "モンテネグロ駅"
+},
+"Estación Armenia": {
+"name": "アルメニア駅"
+},
+"La Estrella": {
+"name": "ラ・エストレリャ"
+},
+"Sabaneta": {
+"name": "サバネタ"
+},
+"Itagüí": {
+"name": "イタグイ"
+},
+"Envigado": {
+"name": "エンビガド"
+},
+"Ayurá": {
+"name": "アユラ"
+},
+"Estación del Metro Aguacatala": {
+"name": "メトロ・アグアカタラ駅"
+},
+"Poblado": {
+"name": "ポブラド"
+},
+"Estación del Metro Poblado": {
+"name": "メトロ・ポブラド駅"
+},
+"Industriales": {
+"name": "インドゥストリアレス"
+},
+"Exposiciones": {
+"name": "エクスポシシオネス"
+},
+"Alpujarra": {
+"name": "アルプハラ"
+},
+"Parque Berrío": {
+"name": "ベリオ公園"
+},
+"Prado": {
+"name": "プラド"
+},
+"Hospital": {
+"name": "病院"
+},
+"Universidad": {
+"name": "大学"
+},
+"Caribe": {
+"name": "カリベ"
+},
+"Tricentenario": {
+"name": "トリセンテナリオ"
+},
+"Acevedo": {
+"name": "アセベド"
+},
+"Madera": {
+"name": "マデラ"
+},
+"Bello": {
+"name": "ベリョ"
+},
+"Niquía": {
+"name": "ニキア"
+},
+"Suramericana": {
+"name": "スラメリカナ"
+},
+"Estadio": {
+"name": "エスタディオ"
+},
+"Floresta": {
+"name": "フロレスタ"
+},
+"Santa Lucía": {
+"name": "サンタ・ルシア"
+},
+"San Javier": {
+"name": "サン・ハビエル"
+},
+"Estación de Metro de la Estrella": {
+"name": "メトロ・デ・ラ・エストレリャ駅"
+},
+"Ancon": {
+"name": "アンコン"
+},
+"Barbosa": {
+"name": "バルボサ"
+},
+"Botero": {
+"name": "ボテロ"
+},
+"Camilo C": {
+"name": "カミロ・C"
+},
+"Copacabana": {
+"name": "コパカバナ"
+},
+"Girardota": {
+"name": "ヒラルドタ"
+},
+"Hatillo": {
+"name": "アティリョ"
+},
+"Isaza": {
+"name": "イササ"
+},
+"La Padrera": {
+"name": "ラ・パドレラ"
+},
+"Machado": {
+"name": "マチャド"
+},
+"Minas": {
+"name": "ミナス"
+},
+"Popalito": {
+"name": "ポパリト"
+},
+"Porcesito": {
+"name": "ポルセシト"
+},
+"San Julián": {
+"name": "サン・フリアン"
+},
+"Santiago": {
+"name": "サンティアゴ"
+},
+"Tablaza": {
+"name": "タブラサ"
+},
+"Yarumito": {
+"name": "ヤルミト"
+},
+"Jonás": {
+"name": "ホナス"
+},
+"Bolombolo": {
+"name": "ボロンボロ"
+},
+"Tarso": {
+"name": "タルソ"
+},
+"Puente Iglesias": {
+"name": "プエンテ・イグレシアス"
+},
+"Alejandro López": {
+"name": "アレハンドロ・ロペス"
+},
+"Cabañas": {
+"name": "カバニャス"
+},
+"Virginias": {
+"name": "ビルヒニアス"
+},
+"Estación propuesta de Tren Plan de Alvarez": {
+"name": "プロプエスタ・デ・トレン・プラン・デ・アルバレス駅"
+},
+"Puente Nacional": {
+"name": "プエンテ・ナシオナル"
+},
+"Armenia": {
+"name": "アルメニア"
+},
+"Cajibío": {
+"name": "カヒビオ"
+},
+"Campoalegre": {
+"name": "カンポアレグレ"
+},
+"Chinchiná": {
+"name": "チンチナ"
+},
+"Facatativá": {
+"name": "ファカタティバ"
+},
+"Guayabito": {
+"name": "グアヤビト"
+},
+"Gutiérrez": {
+"name": "グティエレス"
+},
+"Ibagué": {
+"name": "イバゲ"
+},
+"La Carmelita": {
+"name": "ラ・カルメリタ"
+},
+"La Marina": {
+"name": "ラ・マリナ"
+},
+"La Paila": {
+"name": "ラ・パイラ"
+},
+"La Selva": {
+"name": "ラ・セルバ"
+},
+"La Virginia": {
+"name": "ラ・ビルヒニア"
+},
+"Montenegro": {
+"name": "モンテネグロ"
+},
+"Morales": {
+"name": "モラレス"
+},
+"Morelia": {
+"name": "モレリア"
+},
+"Neiva": {
+"name": "ネイバ"
+},
+"Pereira": {
+"name": "ペレイラ"
+},
+"Piendamó": {
+"name": "ピエンダモ"
+},
+"Suárez": {
+"name": "スアレス"
+},
+"Timba": {
+"name": "ティンバ"
+},
+"Villega": {
+"name": "ビリエガ"
+},
+"Estación de Tren y Tranvia Golondrinas": {
+"name": "トレン・トランビア・ゴロンドリナス駅"
+},
+"Estación de Tren y Tranvía Nilo": {
+"name": "トレン・トランビア・ニロ駅"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（コロンビア）",
+"radius": 0.8,
+"other": "名前の登録がない廃線（コロンビア）",
+"cities": [
+[
+"ククタ鉄道（ククタ〜プエルト・サンタンデール）",
+-72.5,
+7.9
+],
+[
+"ククタ鉄道（ククタ〜プエルト・サンタンデール）",
+-72.4,
+8.35
+],
+[
+"カルタヘナ〜カラマル鉄道",
+-75.5,
+10.4
+],
+[
+"カルタヘナ〜カラマル鉄道",
+-75.1,
+10.25
+],
+[
+"ボリバル鉄道（バランキーリャ〜サバニーリャ・プエルト・コロンビア）",
+-74.85,
+10.98
+],
+[
+"カルダス・リサラルダのコーヒー地方の昔の線",
+-75.6,
+5
+],
+[
+"カルダス・リサラルダのコーヒー地方の昔の線",
+-75.7,
+4.75
+],
+[
+"カルダス・リサラルダのコーヒー地方の昔の線",
+-75.7,
+4.5
+],
+[
+"バジェ・カウカ地方の昔の線",
+-76.5,
+3.4
+],
+[
+"バジェ・カウカ地方の昔の線",
+-76.55,
+2.6
+],
+[
+"バジェ・カウカ地方の昔の線",
+-76.3,
+3.9
+],
+[
+"バジェ・カウカ地方の昔の線",
+-76.9,
+3.8
+],
+[
+"トリマ・ウイラ地方の昔の線",
+-75.2,
+4.4
+],
+[
+"トリマ・ウイラ地方の昔の線",
+-75.2,
+3.3
+],
+[
+"トリマ・ウイラ地方の昔の線",
+-74.9,
+4.2
+],
+[
+"トリマ・ウイラ地方の昔の線",
+-74.8,
+5
+],
+[
+"アンティオキア地方の昔の線",
+-75.5,
+6.3
+],
+[
+"アンティオキア地方の昔の線",
+-75,
+6.5
+],
+[
+"アンティオキア地方の昔の線",
+-75.8,
+5.9
+],
+[
+"クンディナマルカ・ボヤカ地方の昔の線",
+-74.1,
+4.7
+],
+[
+"クンディナマルカ・ボヤカ地方の昔の線",
+-73.6,
+5.5
+],
+[
+"クンディナマルカ・ボヤカ地方の昔の線",
+-73.8,
+5.1
+],
+[
+"クンディナマルカ・ボヤカ地方の昔の線",
+-74.3,
+4.6
+],
+[
+"クンディナマルカ・ボヤカ地方の昔の線",
+-74.5,
+5.2
+],
+[
+"マグダレナ・サンタンデール地方の昔の線",
+-73.7,
+7.2
+],
+[
+"マグダレナ・サンタンデール地方の昔の線",
+-74,
+8.5
+],
+[
+"マグダレナ・サンタンデール地方の昔の線",
+-74.1,
+10.5
+],
+[
+"マグダレナ・サンタンデール地方の昔の線",
+-73.3,
+7.3
+],
+[
+"トゥマコ〜エル・ディビソ（ナリーニョ鉄道）",
+-78.7,
+1.75
+],
+[
+"トゥマコ〜エル・ディビソ（ナリーニョ鉄道）",
+-78.3,
+1.4
+]
+]
+}
+]
+}
