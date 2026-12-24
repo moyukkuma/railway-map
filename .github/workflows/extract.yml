@@ -14,7 +14,7 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -yq osmium-tool
           mkdir -p extract
           UA="railway-map import (github.com/moyukkuma/railway-map)"
-          for r in north-america/greenland:Q223 europe/norway:Q25231; do
+          for r in europe/spain:Q29 europe/portugal:Q45 africa/canary-islands:Q5813 europe/slovenia:Q215 europe/croatia:Q224 europe/bosnia-herzegovina:Q225 europe/montenegro:Q236; do
             u=${r%%:*}; q=${r##*:}; n=$(basename $u)
             curl -4 -fsSL --retry 6 --retry-delay 15 --retry-all-errors -A "$UA" -o x.pbf https://download.geofabrik.de/$u-latest.osm.pbf
             osmium tags-filter -O -o extract/w-$n.osm.pbf x.pbf nwr/railway r/wikidata=$q r/ISO3166-2 nwr/disused:railway nwr/abandoned:railway nwr/razed:railway nwr/historic:railway nwr/construction:railway nwr/proposed:railway nwr/public_transport=stop_position,station r/route=railway,tracks,subway,light_rail,tram,monorail,funicular,train
