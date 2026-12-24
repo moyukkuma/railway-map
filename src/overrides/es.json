@@ -9525,7 +9525,7 @@
 "バレンシア|tram|4": {
 "name": "バレンシア 路面電車 4号線",
 "color": "#004A99",
-"text": "マス・デル・ロサリ〜ドル・リュチを走ります。1994年に、スペインで最初に復活した路面電車です。",
+"text": "マス・デル・ロサリ〜ドクトル・リュチを走ります。1994年に、スペインで最初に復活した路面電車です。",
 "src": [
 [
 "Rail transport in Spain - Wikipedia",
@@ -11082,7 +11082,7 @@
 "name": "サン・ヴィセント・セントレ"
 },
 "Universidad de Alicante": {
-"name": "デ・アリカンテ大学"
+"name": "アリカンテ大学"
 },
 "Caudete": {
 "name": "カウデテ"
@@ -16074,7 +16074,7 @@
 "name": "ガルガネス"
 },
 "Cap Negret": {
-"name": "カプ・ネグレト"
+"name": "カピタン・ネグレト"
 },
 "Olla Altea": {
 "name": "オリャ・アルテア"
@@ -16233,7 +16233,7 @@
 "name": "ミリアム・ブラスコ"
 },
 "Cabo Huertas / Cap de l'Horta": {
-"name": "カボ・ウエルタス・カプ・デ・ロルタ"
+"name": "カボ・ウエルタス・カピタン・デ・ロルタ"
 },
 "Av. Benidorm / Platja de San Joan": {
 "name": "ベニドルム大通り・プラジャ・デ・サン・ジョアン"
@@ -17295,7 +17295,7 @@
 "name": "プラジャ・レス・アレネス"
 },
 "Dr. Lluch": {
-"name": "ドル・リュチ"
+"name": "ドクトル・リュチ"
 },
 "Lloma Llarga Terramelar": {
 "name": "リョマ・リャルガ・テラメラル"
@@ -17850,7 +17850,7 @@
 "name": "フアン・デ・ラ・シエルバ"
 },
 "Alonso de Mendoza": {
-"name": "アロンソ・デ・メンドサ"
+"name": "アロンソ・デ・メンドーサ"
 },
 "Conservatorio": {
 "name": "コンセルバトリオ"
@@ -18363,7 +18363,7 @@
 "name": "エスピナルド"
 },
 "Universidad de Murcia": {
-"name": "デ・ムルシア大学"
+"name": "ムルシア大学"
 },
 "Servicios de investigación": {
 "name": "セルビシオス・デ・インベスティガシオン"
@@ -18705,7 +18705,7 @@
 "name": "リュイス・ムンタデス"
 },
 "Plaça Dr. Andreu": {
-"name": "ドル・アンドレウ広場"
+"name": "ドクトル・アンドレウ広場"
 },
 "Román Macaya": {
 "name": "ロマン・マカイア"
@@ -18975,5 +18975,6 @@
 "dropStations": [],
 "assign": [],
 "drop": [],
-"addRaw": []
+"addRaw": [],
+"near": []
 }

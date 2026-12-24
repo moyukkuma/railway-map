@@ -172,5 +172,6 @@
 "dropStations": [],
 "assign": [],
 "drop": [],
-"addRaw": []
+"addRaw": [],
+"near": []
 }

@@ -817,7 +817,6 @@
   "url": "https://download.geofabrik.de/south-america/brazil-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "areaStations": true,
-  "hold": true
+  "areaStations": true
  }
 }
