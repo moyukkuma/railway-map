@@ -1,0 +1,502 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"りん鉱石の線（パルミラの近く〜ホムス〜タルトゥース）": {
+"name": "りん鉱石の線（パルミラの近く〜ホムス〜タルトゥース）",
+"color": "#8a8a3a",
+"text": "砂漠のりん鉱石を港へ運ぶ線です。遺跡の街パルミラの近くを通ります。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"名前の登録がない線（ダマスカスのまわり）": {
+"name": "名前の登録がない線（ダマスカスのまわり）",
+"color": "#7a7a8a",
+"text": "首都のまわりの線です。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"名前の登録がない線（アレッポと北）": {
+"name": "名前の登録がない線（アレッポと北）",
+"color": "#7a8a7a",
+"text": "北の地方の、名前の登録がない区間です。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Aleppo <> Deir ez-Zur": {
+"name": "アレッポ〜ラッカ〜デリゾール線",
+"color": "#8a6a3a",
+"text": "ユーフラテス川にそって東へ行く、1970年代に開業した線です。戦争で大きくこわれました。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Aleppo <> Homs": {
+"name": "アレッポ〜ハマー〜ホムス線",
+"color": "#c0502a",
+"text": "水車の街ハマーを通る線です。1906年に、フランスの会社が開業しました。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+],
+"future": "2025年に、アレッポ〜ハマーなどの列車がもどりはじめました。"
+},
+"Aleppo Deir ez-Zur railway": {
+"name": "アレッポ〜ラッカ〜デリゾール線",
+"color": "#8a6a3a",
+"text": "ユーフラテス川にそって東へ行く、1970年代に開業した線です。戦争で大きくこわれました。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Deir Ez-Zur <>": {
+"name": "デリゾール〜ハサカ〜カーミシュリー線",
+"color": "#6a8a4a",
+"text": "北東の小麦と石油の地方へ行く線です。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Homs <> Latakia": {
+"name": "ホムス〜タルトゥース〜ラタキア線",
+"color": "#2a9ab0",
+"text": "地中海の港を結ぶ線です。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Karkamış - Nusaybin Hudut hattı": {
+"name": "バグダード鉄道（アレッポ〜トルコ国境〜ヌサイビン）",
+"color": "#7a4a8a",
+"text": "ドイツとオスマン帝国が、ベルリンからバグダードへ行くために造った鉄道の区間です。アガサ・クリスティも、この線でアレッポへ来ました。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"الخط الحديدي حلب - ميدان اكبس": {
+"name": "短い線・近道の線（シリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"سكة حديد الحجاز": {
+"name": "ヒジャーズ鉄道（ダマスカス〜ダルアー）",
+"color": "#a0402a",
+"text": "オスマン帝国が、聖地メディナへ行く巡礼の人のために造った、線路の幅1050mmの鉄道です。1908年にメディナへ着きました。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Aleppo <>Latakia": {
+"name": "アレッポ〜ラタキア線",
+"color": "#2a8a5a",
+"text": "山をこえて地中海へ出る、1975年に開業した線です。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Bağdat Demiryolu / Rêya hesinî li Bexda / سكة حديد بغداد": {
+"name": "バグダード鉄道（アレッポ〜トルコ国境〜ヌサイビン）",
+"color": "#7a4a8a",
+"text": "ドイツとオスマン帝国が、ベルリンからバグダードへ行くために造った鉄道の区間です。アガサ・クリスティも、この線でアレッポへ来ました。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Chemin de fer du Liban": {
+"name": "レバノンへの線（ダマスカス・ホムス延長鉄道）",
+"color": "#5a7a8a",
+"text": "フランスの会社が造った、レバノンへつながる線です。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Halep–Nusaybin demiryolu": {
+"name": "バグダード鉄道（アレッポ〜トルコ国境〜ヌサイビン）",
+"color": "#7a4a8a",
+"text": "ドイツとオスマン帝国が、ベルリンからバグダードへ行くために造った鉄道の区間です。アガサ・クリスティも、この線でアレッポへ来ました。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Hauran railway": {
+"name": "ハウラーン鉄道（ダマスカス〜ムザイリーブ・廃止）",
+"color": "#8a6a5a",
+"text": "1894年に開業した、いまのシリアで最初の鉄道です。ヒジャーズ鉄道ができて、なくなりました。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"Hedjaz Railway": {
+"name": "そのほかの廃線（シリア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Hejaz railway": {
+"name": "そのほかの廃線（シリア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Homs - Dimashq": {
+"name": "ホムス〜ダマスカス線",
+"color": "#2a6ab0",
+"text": "1983年に開業した、首都ダマスカスへ行く標準の幅の線です。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"former Hejaz Railway": {
+"name": "ヒジャーズ鉄道（ダマスカス〜ダルアー）",
+"color": "#a0402a",
+"text": "オスマン帝国が、聖地メディナへ行く巡礼の人のために造った、線路の幅1050mmの鉄道です。1908年にメディナへ着きました。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"جسر سكة حديد حلب برلين - بغداد": {
+"name": "バグダード鉄道（アレッポ〜トルコ国境〜ヌサイビン）",
+"color": "#7a4a8a",
+"text": "ドイツとオスマン帝国が、ベルリンからバグダードへ行くために造った鉄道の区間です。アガサ・クリスティも、この線でアレッポへ来ました。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"خط دمشق حمص و إمتداداتها": {
+"name": "レバノンへの線（ダマスカス・ホムス延長鉄道）",
+"color": "#5a7a8a",
+"text": "フランスの会社が造った、レバノンへつながる線です。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"شركة الخطوط الحديدية اللبنانية": {
+"name": "レバノンへの線（ダマスカス・ホムス延長鉄道）",
+"color": "#5a7a8a",
+"text": "フランスの会社が造った、レバノンへつながる線です。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+},
+"قطار برانت": {
+"name": "アレッポ〜アル・バーブ方面の昔の線",
+"color": "#8a7a6a",
+"text": "アレッポの東の、昔の鉄道の跡です。",
+"src": [
+[
+"Rail transport in Syria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Syria"
+]
+]
+}
+},
+"stations": {
+"حر بنفسه": {
+"name": "ヒルブナフサ"
+},
+"حماة": {
+"name": "ハマー"
+},
+"محطة كوكب": {
+"name": "カウカブ"
+},
+"محطة الحمدانية": {
+"name": "アル・ハムダニヤ"
+},
+"محطة أم الرجيم": {
+"name": "ウム・アル・ライイム"
+},
+"أبو الضهور": {
+"name": "アブー・アズ・ズフル"
+},
+"محطة تلاجين": {
+"name": "タライイン"
+},
+"الحميدية": {
+"name": "ハミディーヤ"
+},
+"الوضيحي": {
+"name": "ウデイヒ"
+},
+"Maskana": {
+"name": "マスカナ"
+},
+"al-Kasra": {
+"name": "アル・カスラ"
+},
+"جديدة خابور": {
+"name": "ジャディダト・ハブル"
+},
+"الكرامة": {
+"name": "アル・カラーマ"
+},
+"Al Furqon": {
+"name": "アル・フルコン"
+},
+"الرقة": {
+"name": "ラッカ"
+},
+"Al Salhiyyah - Deir ez-Zur": {
+"name": "アル・サルヒイヤ・デイル・エズ・ズル"
+},
+"الحسكة": {
+"name": "ハサカ"
+},
+"Xirbe Xezal": {
+"name": "クシルベ・クセザル"
+},
+"قامشلۆ": {
+"name": "カミシュリ"
+},
+"Banias": {
+"name": "バニアス"
+},
+"طرطوس": {
+"name": "タルトゥース"
+},
+"مركز صيانة قطارات": {
+"name": "車両整備場"
+},
+"محطة عكاري": {
+"name": "アカリ"
+},
+"محطة حمص": {
+"name": "ホムス"
+},
+"Gürpınar": {
+"name": "グルプナル"
+},
+"حلب": {
+"name": "アレッポ"
+},
+"بصرى": {
+"name": "ボスラ"
+},
+"نصيب": {
+"name": "ナスィーブ"
+},
+"محطة كوم غرز": {
+"name": "カウム・ガルズ"
+},
+"محطة قطار درعا": {
+"name": "ダラア"
+},
+"محطة إزرع": {
+"name": "イズラ"
+},
+"محطة محجة": {
+"name": "マハイジャ"
+},
+"محطة خبب": {
+"name": "ハバブ"
+},
+"محطة الجباب": {
+"name": "アル・ジバブ"
+},
+"محطة الكسوة": {
+"name": "キスワ"
+},
+"محطة القدم": {
+"name": "カダム"
+},
+"محطة قطار جسر الشغور": {
+"name": "ジスル・アッシュグール"
+},
+"اللاذقية": {
+"name": "ラタキア"
+},
+"القديمة- تل زيوان": {
+"name": "旧テル・ズィワーン"
+},
+"اليعربية": {
+"name": "ヤアルビア"
+},
+"محطة باب الحديد": {
+"name": "バブ・アル・ハディド"
+},
+"محطة دمير قابو": {
+"name": "ダミル・カブ"
+},
+"محطة قبور البيض": {
+"name": "クブル・アル・ビド"
+},
+"Çobanbey": {
+"name": "ソバンベイ"
+},
+"محطة المزيريب": {
+"name": "アル・ムザイリブ"
+},
+"محطة قطار الحجاز": {
+"name": "ヘジャズ"
+},
+"محطة مدينة المعارض": {
+"name": "ダマスカス・国際・フェアグラウンド"
+},
+"ضمير": {
+"name": "ドゥマイル"
+},
+"راجو": {
+"name": "ライウ"
+},
+"تل رفعت": {
+"name": "テル・リファアト"
+},
+"محطة قطمة": {
+"name": "カトマ"
+},
+"محطة قورت قولاق": {
+"name": "クルト・クラク"
+},
+"ميدان إكبس": {
+"name": "メイダン・エクビス"
+},
+"قطنا": {
+"name": "カタナー"
+},
+"Abu Kamal": {
+"name": "アブー・カマル"
+},
+"داريا": {
+"name": "ダーライヤー"
+},
+"محطة قطينة": {
+"name": "カティナ"
+},
+"كفر بهم": {
+"name": "カフル・ブフム"
+},
+"محطة الهامة": {
+"name": "エル・ハマ"
+},
+"محطة قطار الربوة": {
+"name": "ラブワ"
+},
+"محطة قطار جديدة الشيباني": {
+"name": "ジュダイデト・アッシャイバーニー"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（シリア）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（シリア）",
+"cities": [
+[
+"りん鉱石の線（パルミラの近く〜ホムス〜タルトゥース）",
+37.5,
+34.0
+],
+[
+"りん鉱石の線（パルミラの近く〜ホムス〜タルトゥース）",
+37.0,
+34.5
+],
+[
+"りん鉱石の線（パルミラの近く〜ホムス〜タルトゥース）",
+38.0,
+34.0
+],
+[
+"りん鉱石の線（パルミラの近く〜ホムス〜タルトゥース）",
+36.7,
+34.5
+],
+[
+"名前の登録がない線（ダマスカスのまわり）",
+36.5,
+33.5
+],
+[
+"名前の登録がない線（ダマスカスのまわり）",
+36.0,
+33.5
+],
+[
+"名前の登録がない線（アレッポと北）",
+36.5,
+35.0
+],
+[
+"名前の登録がない線（アレッポと北）",
+37.5,
+36.0
+],
+[
+"名前の登録がない線（アレッポと北）",
+36.0,
+35.5
+],
+[
+"名前の登録がない線（アレッポと北）",
+40.5,
+36.5
+]
+]
+}
+]
+}

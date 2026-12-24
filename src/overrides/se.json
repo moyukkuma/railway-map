@@ -7599,6 +7599,654 @@
 },
 "Kyrkeryd": {
 "name": "シュルケリュード"
+},
+"Lunds södra": {
+"name": "ルンドス・南"
+},
+"Lunds östra": {
+"name": "ルンドス・東"
+},
+"Revingehed": {
+"name": "レヴィンゲヘド"
+},
+"Revingeby": {
+"name": "レヴィンゲビュー"
+},
+"Södra Sandby": {
+"name": "南・サンドビュー"
+},
+"Lunds Västra": {
+"name": "ルンドス・西"
+},
+"Långshyttans": {
+"name": "ローングスヒュッタンス"
+},
+"Börringe": {
+"name": "ベリンゲ"
+},
+"Havgårds": {
+"name": "ハヴゴールドス"
+},
+"Stävesjös": {
+"name": "ステヴェシェス"
+},
+"Anderslövs": {
+"name": "アンデルスレヴス"
+},
+"Hönsinge": {
+"name": "ヘンシンゲ"
+},
+"Klagstorp": {
+"name": "クラグストルプ"
+},
+"Äspö": {
+"name": "エスペ"
+},
+"Smygehamns": {
+"name": "スミュゲハムンス"
+},
+"Hybo": {
+"name": "ヒュボ"
+},
+"Djursholms torg": {
+"name": "ユルスホルムス広場"
+},
+"Haberga stationshus": {
+"name": "ハベルガ・スタティオンスフス"
+},
+"Lappträsks": {
+"name": "ラップトレスクス"
+},
+"Vitvattnets": {
+"name": "ヴィトヴァットネトス"
+},
+"Karungi": {
+"name": "カルンギ"
+},
+"Brötjemarks": {
+"name": "ブレシェマルクス"
+},
+"Finspångs": {
+"name": "フィンスポーングス"
+},
+"Rinnebäck": {
+"name": "リンネベック"
+},
+"Lilla Harrie": {
+"name": "リッラ・ハリエ"
+},
+"Gårdstånga": {
+"name": "ゴールドストーンガ"
+},
+"Flyinge": {
+"name": "フリュインゲ"
+},
+"Holmby": {
+"name": "ホルムビュー"
+},
+"Frosta Hammarlunda": {
+"name": "フロスタ・ハマルルンダ"
+},
+"Hunneberga": {
+"name": "フンネベルガ"
+},
+"Täpperöd": {
+"name": "テッペレド"
+},
+"Öved": {
+"name": "エヴェド"
+},
+"Harlösa": {
+"name": "ハルレサ"
+},
+"Fjärdingslöv": {
+"name": "フィエルディングスレヴ"
+},
+"Alstad": {
+"name": "アルスタード"
+},
+"Marieberg": {
+"name": "マリエベリ"
+},
+"Klågerup": {
+"name": "クローゲルプ"
+},
+"Holmeja": {
+"name": "ホルメヤ"
+},
+"Kulladals": {
+"name": "クラダルス"
+},
+"Södervärns": {
+"name": "セデルヴェルンス"
+},
+"Vintrie": {
+"name": "ヴィントリエ"
+},
+"Hököpinge": {
+"name": "ヘケピンゲ"
+},
+"Håslöv": {
+"name": "ホースレヴ"
+},
+"Skegrie": {
+"name": "シェグリエ"
+},
+"Skytts Tommarp": {
+"name": "シュットス・トマルプ"
+},
+"Trelleborg Övre": {
+"name": "トレレボリ・エヴレ"
+},
+"Dunkers": {
+"name": "ドゥンケルス"
+},
+"Tvetaberg": {
+"name": "トヴェタベリ"
+},
+"Stålboga": {
+"name": "ストールボガ"
+},
+"Lillie": {
+"name": "リリエ"
+},
+"Skönnarbo": {
+"name": "シェンナルボ"
+},
+"Hjortkvarn": {
+"name": "ヨルトクヴァルン"
+},
+"Pålsboda": {
+"name": "ポールスボダ"
+},
+"Svennevads": {
+"name": "スヴェンネヴァドス"
+},
+"Borggårds": {
+"name": "ボルッゴールドス"
+},
+"Prästköps": {
+"name": "プレストケプス"
+},
+"Ljusfallshammars": {
+"name": "ユスファルスハマルス"
+},
+"Yxenhult": {
+"name": "ユクセンフルト"
+},
+"Skånes Fagerhult": {
+"name": "スコーネス・ファゲルフルト"
+},
+"Sege": {
+"name": "セゲ"
+},
+"Vartofta": {
+"name": "ヴァルトフタ"
+},
+"Hurva": {
+"name": "フルヴァ"
+},
+"Vollsjö": {
+"name": "ヴォルショー"
+},
+"Glemmingebro": {
+"name": "グレミンゲブロ"
+},
+"Hedvigsdals": {
+"name": "ヘドヴィグスダルス"
+},
+"Löderups": {
+"name": "レデルプス"
+},
+"Borrby": {
+"name": "ボルビュー"
+},
+"Sävsjöström": {
+"name": "セヴシェストレム"
+},
+"Älghult": {
+"name": "エリフルト"
+},
+"Lenhovda": {
+"name": "レンホヴダ"
+},
+"Övertorneå": {
+"name": "エヴェルトルネオ"
+},
+"Folkabo": {
+"name": "フォルカボ"
+},
+"Aspanäs": {
+"name": "アスパネース"
+},
+"Stora Mellby": {
+"name": "ストゥーラ・メルビュー"
+},
+"Mässbacken": {
+"name": "メッスバッケン"
+},
+"Lövberga": {
+"name": "レヴベルガ"
+},
+"Lövliden": {
+"name": "レヴリデン"
+},
+"Oxberg": {
+"name": "オクスベリ"
+},
+"Vidöstern": {
+"name": "ヴィデステルン"
+},
+"Bjurselefors": {
+"name": "ビュルセレフォルス"
+},
+"Skattungbyn": {
+"name": "スカットゥングビュン"
+},
+"Tjappsåive": {
+"name": "シャップソーイヴェ"
+},
+"Sandsele": {
+"name": "サンドセレ"
+},
+"Kilvamma": {
+"name": "シルヴァマ"
+},
+"Jansjön": {
+"name": "ヤンション"
+},
+"Höversby": {
+"name": "ヘヴェルスビュー"
+},
+"Nyhammars gamla": {
+"name": "ニュハマルス・ガムラ"
+},
+"Stavsjö": {
+"name": "スタヴショー"
+},
+"Stavsjöbruk": {
+"name": "スタヴシェブルク"
+},
+"Aspeboda": {
+"name": "アスペボダ"
+},
+"Tängstamon": {
+"name": "テングスタモン"
+},
+"Dala-Järna": {
+"name": "ダラ・イェルナ"
+},
+"Hinshult - Skoghult MÅJ": {
+"name": "ヒンスフルト・スコグフルト・MÅJ"
+},
+"Västra": {
+"name": "西"
+},
+"Åby": {
+"name": "オービュ"
+},
+"Vadstena": {
+"name": "ヴァドステナ"
+},
+"Grycksbo": {
+"name": "グリュックスボ"
+},
+"Landskrona gamla": {
+"name": "ランドスクロナ・ガムラ"
+},
+"Kerkejaure": {
+"name": "シェルケヤウレ"
+},
+"Alfta": {
+"name": "アルフタ"
+},
+"Lidköping Västra": {
+"name": "リドシェーピング・西"
+},
+"Moholms": {
+"name": "モホルムス"
+},
+"Kirunas gamla centralstation": {
+"name": "シルナス・ガムラ・中央"
+},
+"Stäkets gamla stationsområde": {
+"name": "ステケトス・ガムラ・スタティオンソムローデ"
+},
+"Auravägens": {
+"name": "アウラヴェゲンス"
+},
+"Norrköpings östra": {
+"name": "ノルケピングス・東"
+},
+"Stadsgårdens": {
+"name": "スタドスゴールデンス"
+},
+"Falkenbergs": {
+"name": "ファルケンベリス"
+},
+"Vikingavägens": {
+"name": "ヴィキンガヴェゲンス"
+},
+"Tranemo V": {
+"name": "トラネモ・V"
+},
+"Uddebo": {
+"name": "ウッデボ"
+},
+"Åkulla": {
+"name": "オークラ"
+},
+"Sonstorps": {
+"name": "ソンストルプス"
+},
+"Hällestads": {
+"name": "ヘレスタドス"
+},
+"Klinga": {
+"name": "クリンガ"
+},
+"Tarsta": {
+"name": "タルスタ"
+},
+"Sköllersta": {
+"name": "シェレルスタ"
+},
+"Hidingsta": {
+"name": "ヒディングスタ"
+},
+"Stortorps": {
+"name": "ストルトルプス"
+},
+"Örnsköldsviks": {
+"name": "エルンシェルドスヴィクス"
+},
+"Mölndals nedre": {
+"name": "メルンダルス・ネドレ"
+},
+"Halmstads Östra": {
+"name": "ハルムスタドス・東"
+},
+"Bragevägens": {
+"name": "ブラゲヴェゲンス"
+},
+"Djursholms Sveavägen": {
+"name": "ユルスホルムス・スヴェアヴェーゲン"
+},
+"Eddavägens": {
+"name": "エッダヴェゲンス"
+},
+"Hjulsbro": {
+"name": "ユルスブロ"
+},
+"Lärje": {
+"name": "レリエ"
+},
+"Söderhamns centralstation": {
+"name": "セデルハムンス・中央"
+},
+"Tingsdal": {
+"name": "ティングスダール"
+},
+"Vansbro": {
+"name": "ヴァンスブロ"
+},
+"Sollefteå": {
+"name": "ソレフテオ"
+},
+"Karlsby": {
+"name": "カルルスビュー"
+},
+"Godegårds": {
+"name": "ゴデゴールドス"
+},
+"Fiskeby": {
+"name": "フィシェビュー"
+},
+"Arlövs driftplats": {
+"name": "アルレヴス・ドリフトプラトス"
+},
+"Vretens": {
+"name": "ヴレテンス"
+},
+"Ekedalens": {
+"name": "エケダレンス"
+},
+"Fridene": {
+"name": "フリデネ"
+},
+"Varnhems": {
+"name": "ヴァルンヘムス"
+},
+"Forsmo": {
+"name": "フォルスモ"
+},
+"Gössäters": {
+"name": "ヨーッセテルス"
+},
+"Broddetorps": {
+"name": "ブロッデトルプス"
+},
+"Tådene": {
+"name": "トーデネ"
+},
+"Kortfors": {
+"name": "コルトフォルス"
+},
+"Strömtorps": {
+"name": "ストレムトルプス"
+},
+"Madängsholms": {
+"name": "マデングスホルムス"
+},
+"Granbergsdals": {
+"name": "グランベリスダルス"
+},
+"Norrköping goods": {
+"name": "ノルシェーピング・ゴオドス"
+},
+"Tärnsjö": {
+"name": "テルンショー"
+},
+"Buddbyns": {
+"name": "ブッドビュンス"
+},
+"Kalix östra": {
+"name": "カリクス・東"
+},
+"Bunns": {
+"name": "ブンンス"
+},
+"Örnsköldsviks västra": {
+"name": "エルンシェルドスヴィクス・西"
+},
+"Ryssby": {
+"name": "リュッスビュー"
+},
+"Målaskog": {
+"name": "モーラスコグ"
+},
+"Byholma": {
+"name": "ビュホルマ"
+},
+"Åsen": {
+"name": "オーセン"
+},
+"Timsfors": {
+"name": "ティムスフォルス"
+},
+"Åminne": {
+"name": "オーミンネ"
+},
+"Hånger": {
+"name": "ホーンゲル"
+},
+"Lagan": {
+"name": "ラガン"
+},
+"Norraryd": {
+"name": "ノラリュード"
+},
+"Urshult": {
+"name": "ウルスフルト"
+},
+"Bredåkra": {
+"name": "ブレドークラ"
+},
+"Konga": {
+"name": "コンガ"
+},
+"Ettebro": {
+"name": "エッテブロ"
+},
+"Vassmolösa": {
+"name": "ヴァッスモレサ"
+},
+"Kvarnlyckan": {
+"name": "クヴァルンリュッカン"
+},
+"Gräsgärde": {
+"name": "グレスゲルデ"
+},
+"Halltorp": {
+"name": "ハルトルプ"
+},
+"Söderåkra": {
+"name": "セデロークラ"
+},
+"Kalleguta": {
+"name": "カレグタ"
+},
+"Dalbyro": {
+"name": "ダルビュロ"
+},
+"Alböke": {
+"name": "アルベケ"
+},
+"Visby Hamn": {
+"name": "ヴィスビュー港"
+},
+"Visby": {
+"name": "ヴィスビュー"
+},
+"Tingstäde": {
+"name": "ティングステデ"
+},
+"Romakloster": {
+"name": "ロマクロステル"
+},
+"Hemse": {
+"name": "ヘムセ"
+},
+"Dune": {
+"name": "ドゥネ"
+},
+"Simunde": {
+"name": "シムンデ"
+},
+"Larsarve": {
+"name": "ラルサルヴェ"
+},
+"Ronehamn": {
+"name": "ロネハムン"
+},
+"Depps": {
+"name": "デップス"
+},
+"Kaupe": {
+"name": "カウペ"
+},
+"Levide": {
+"name": "レヴィデ"
+},
+"Stjärnarve": {
+"name": "シェルナルヴェ"
+},
+"Sproge": {
+"name": "スプロゲ"
+},
+"Silteby": {
+"name": "シルテビュー"
+},
+"Hablingbo": {
+"name": "ハブリングボ"
+},
+"Varbos": {
+"name": "ヴァルボス"
+},
+"Sanda": {
+"name": "サンダ"
+},
+"Skogs": {
+"name": "スコグス"
+},
+"Bander": {
+"name": "バンデル"
+},
+"Hogrän": {
+"name": "ホグレン"
+},
+"Isums": {
+"name": "イスムス"
+},
+"Stenstu": {
+"name": "ステンストゥ"
+},
+"Åsljunga": {
+"name": "オーシュンガ"
+},
+"Eket": {
+"name": "エケト"
+},
+"Stidsvig": {
+"name": "スティドスヴィグ"
+},
+"Kullsveden": {
+"name": "クルスヴェデン"
+},
+"Bispberg": {
+"name": "ビスプベリ"
+},
+"Kvarnsveden": {
+"name": "クヴァルンスヴェデン"
+},
+"Bomsarvet": {
+"name": "ボムサルヴェト"
+},
+"Olsbacka": {
+"name": "オルスバッカ"
+},
+"Sergels torg spårvagnshållplats": {
+"name": "セルゲルス・広場・スポールヴァグンスホールプラトス"
+},
+"Söderhamns gamla": {
+"name": "セデルハムンス・ガムラ"
+},
+"Öjkroken": {
+"name": "エイクロケン"
+},
+"Strömsunds": {
+"name": "ストレムスンドス"
+},
+"Malmö MLJ": {
+"name": "マルメ・MLJ"
+},
+"Mellansel": {
+"name": "メランセル"
+},
+"Almnäs": {
+"name": "アルムネース"
+},
+"Söderhamns västra": {
+"name": "セデルハムンス・西"
+},
+"Luleluspen": {
+"name": "ルレルスペン"
+},
+"Sköldinge": {
+"name": "シェルディンゲ"
+},
+"Nyköpings södra": {
+"name": "ニュケピングス・南"
 }
 },
 "dropStations": [],

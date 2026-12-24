@@ -6420,6 +6420,585 @@
 },
 "Drammen": {
 "name": "ドランメン"
+},
+"Verpelstad": {
+"name": "ヴェルペルスタ"
+},
+"Gjukastein": {
+"name": "ユカスタイン"
+},
+"Myrane": {
+"name": "ミュラネ"
+},
+"Lierstranda terminal": {
+"name": "リエルストラナ・テルミナル"
+},
+"Munkegata": {
+"name": "ムンケガータ"
+},
+"Lilletorget": {
+"name": "リレトルゲ"
+},
+"Narvik godsterminal Fagernes": {
+"name": "ナルヴィク・ゴドステルミナル・ファゲルネス"
+},
+"Galleberg": {
+"name": "ガレベルグ"
+},
+"Heskestad": {
+"name": "ヘスケスタ"
+},
+"Venjar": {
+"name": "ヴェニャル"
+},
+"Gleda": {
+"name": "グレダ"
+},
+"Hafslund": {
+"name": "ハフスルン"
+},
+"Haugamo": {
+"name": "ハウガモ"
+},
+"Stensarmen driftsbanegård": {
+"name": "ステンサルメン・ドリフトスバネゴールド"
+},
+"Hensmoen tømmerterminal": {
+"name": "ヘンスモエン・テメルテルミナル"
+},
+"Gausen driftsbanegård": {
+"name": "ガウセン・ドリフトスバネゴールド"
+},
+"Lillestrøm Nord": {
+"name": "リレストレム・北"
+},
+"Jarlsberg points": {
+"name": "ヤルルスベルグ・ポイントス"
+},
+"Vadfoss stoppested": {
+"name": "ヴァドフォッス・ストッペステ"
+},
+"Egne hjem": {
+"name": "エグネ・イェム"
+},
+"Loenga": {
+"name": "ロエンガ"
+},
+"Flesberg": {
+"name": "フレスベルグ"
+},
+"Namsos": {
+"name": "ナムソス"
+},
+"Søfteland": {
+"name": "セフテラン"
+},
+"Steinhaug": {
+"name": "スタインハウグ"
+},
+"Haugfjell": {
+"name": "ハウグフィエル"
+},
+"Rallerud": {
+"name": "ラレル"
+},
+"Røsta stoppested": {
+"name": "レスタ・ストッペステ"
+},
+"Hornnes": {
+"name": "ホルンネス"
+},
+"Evje": {
+"name": "エヴィエ"
+},
+"Snøan": {
+"name": "スネアン"
+},
+"Throndhjem": {
+"name": "トロンディエム"
+},
+"Langemyrterminalen": {
+"name": "ランゲミュルテルミナレン"
+},
+"Fagerheim": {
+"name": "ファゲルハイム"
+},
+"Vallekilen stoppested": {
+"name": "ヴァレキレン・ストッペステ"
+},
+"Dokka": {
+"name": "ドッカ"
+},
+"Røste": {
+"name": "レステ"
+},
+"Halmrastsæter": {
+"name": "ハルムラストセテル"
+},
+"Opperud": {
+"name": "オッペル"
+},
+"Klinkenberg": {
+"name": "クリンケンベルグ"
+},
+"Kluke": {
+"name": "クルケ"
+},
+"Gabrielstugua": {
+"name": "ガブリエルストゥグア"
+},
+"Steinsvoll": {
+"name": "スタインスヴォル"
+},
+"Kronborg": {
+"name": "クロンボルグ"
+},
+"Åvella": {
+"name": "オーヴェラ"
+},
+"Høgberget": {
+"name": "ヘグベルゲ"
+},
+"Skolen": {
+"name": "スコレン"
+},
+"Onstadmarken": {
+"name": "オンスタドマルケン"
+},
+"Noraker": {
+"name": "ノラケル"
+},
+"Fengslet": {
+"name": "フェングスレ"
+},
+"Holmestrand , inngang nord": {
+"name": "ホルメストラン・インンガング・ノルド"
+},
+"Smørstein stoppested": {
+"name": "スメルスタイン・ストッペステ"
+},
+"Adal": {
+"name": "アダル"
+},
+"Kobbervik": {
+"name": "コッベルヴィーク"
+},
+"Smørstein": {
+"name": "スメルスタイン"
+},
+"Skotterud": {
+"name": "スコッテル"
+},
+"Palmafoss stoppested": {
+"name": "パルマフォッス・ストッペステ"
+},
+"Hallstad": {
+"name": "ハルスタ"
+},
+"Sander": {
+"name": "サンデル"
+},
+"Takvam": {
+"name": "タクヴァム"
+},
+"Åmot": {
+"name": "オーモト"
+},
+"Svenningdal": {
+"name": "スヴェンニングダール"
+},
+"Mosby": {
+"name": "モスビュー"
+},
+"Stavne": {
+"name": "スタヴネ"
+},
+"Fossmarkli": {
+"name": "フォッスマルクリ"
+},
+"Fleskhus": {
+"name": "フレスクフス"
+},
+"Øvre Tinfos": {
+"name": "エヴレ・ティンフォス"
+},
+"Tretten": {
+"name": "トレッテン"
+},
+"Øyer": {
+"name": "オイエル"
+},
+"Melhus": {
+"name": "メルフス"
+},
+"Bergseng": {
+"name": "ベルグセング"
+},
+"Espa": {
+"name": "エスパ"
+},
+"Skulerud": {
+"name": "スクレル"
+},
+"Sperillen": {
+"name": "スペリレン"
+},
+"Hinna": {
+"name": "ヒンナ"
+},
+"Forus": {
+"name": "フォルス"
+},
+"Holandsvika": {
+"name": "ホランスヴィカ"
+},
+"Bromma": {
+"name": "ブロマ"
+},
+"Byglandsfjord": {
+"name": "ビュグランスフィオルド"
+},
+"Hølen": {
+"name": "ヘレン"
+},
+"Kjenn": {
+"name": "シェンン"
+},
+"Minde": {
+"name": "ミンデ"
+},
+"Valaskjold": {
+"name": "ヴァラショルド"
+},
+"Martodden": {
+"name": "マルトッデン"
+},
+"Presthus": {
+"name": "プレストゥス"
+},
+"Sluppen stoppested": {
+"name": "スルッペン・ストッペステ"
+},
+"Finneid": {
+"name": "フィンナイ"
+},
+"Solbakken": {
+"name": "ソルバッケン"
+},
+"Muruvik": {
+"name": "ムルヴィーク"
+},
+"Stavenesli stoppested": {
+"name": "スタヴェネスリ・ストッペステ"
+},
+"Lieråsen": {
+"name": "リエローセン"
+},
+"Sandnes": {
+"name": "サンドネス"
+},
+"Hærnesvik": {
+"name": "ヘルネスヴィーク"
+},
+"Dalseid": {
+"name": "ダルサイ"
+},
+"Kloppedal": {
+"name": "クロッペダール"
+},
+"Olderhaug": {
+"name": "オルデルハウグ"
+},
+"Kismul": {
+"name": "シスムル"
+},
+"Ulven": {
+"name": "ウルヴェン"
+},
+"Andfossen": {
+"name": "アンドフォッセン"
+},
+"Bergerfoss": {
+"name": "ベルゲルフォッス"
+},
+"Ramberg": {
+"name": "ラムベルグ"
+},
+"Hildestad plattform": {
+"name": "ヒルデスタ・プラットフォルム"
+},
+"Møglestu": {
+"name": "メグレストゥ"
+},
+"Storemyr stoppested": {
+"name": "ストレミュル・ストッペステ"
+},
+"Eikeland": {
+"name": "アイケラン"
+},
+"Iveland": {
+"name": "イヴェラン"
+},
+"Gåseflå": {
+"name": "ゴーセフロー"
+},
+"Hornesund": {
+"name": "ホルネスン"
+},
+"Moisund": {
+"name": "モイスン"
+},
+"Syrtveit": {
+"name": "シュルトヴァイト"
+},
+"Nomeland": {
+"name": "ノメラン"
+},
+"Tveitøyna": {
+"name": "トヴァイトイナ"
+},
+"Homevandsevja": {
+"name": "ホメヴァンドセヴィア"
+},
+"Gåseflådammen": {
+"name": "ゴーセフローダメン"
+},
+"Øvre Gåseflå": {
+"name": "エヴレ・ゴーセフロー"
+},
+"Kiledalen": {
+"name": "シレダレン"
+},
+"Eldsneset": {
+"name": "エルドスネセ"
+},
+"Slettefet": {
+"name": "スレッテフェ"
+},
+"Hanåsmoen": {
+"name": "ハノースモエン"
+},
+"Hanås": {
+"name": "ハノース"
+},
+"Strøyman": {
+"name": "ストロイマン"
+},
+"Hestvåg": {
+"name": "ヘストヴォーグ"
+},
+"Bjoråveien": {
+"name": "ビョローヴァイエン"
+},
+"Evjemoen": {
+"name": "エヴィエモエン"
+},
+"Flatebygd": {
+"name": "フラテビュグド"
+},
+"Follestø": {
+"name": "フォレスト"
+},
+"Vassenden": {
+"name": "ヴァッセンデン"
+},
+"Hægeland": {
+"name": "ヘゲラン"
+},
+"Løkken": {
+"name": "レッケン"
+},
+"Austvoll stoppested": {
+"name": "アウストヴォル・ストッペステ"
+},
+"Fjøsanger": {
+"name": "フィエサンゲル"
+},
+"Formofoss": {
+"name": "フォルモフォッス"
+},
+"Askim Næringspark": {
+"name": "アシム・ネリングスパルク"
+},
+"Holstad": {
+"name": "ホルスタ"
+},
+"Svenkerud stoppested": {
+"name": "スヴェンケル・ストッペステ"
+},
+"Maurholen stoppested": {
+"name": "マウルホレン・ストッペステ"
+},
+"Storforshei": {
+"name": "ストルフォルスハイ"
+},
+"Skien gamle": {
+"name": "シーエン・ガムレ"
+},
+"Lillesand": {
+"name": "リレサンド"
+},
+"Herland stoppested": {
+"name": "ヘルラン・ストッペステ"
+},
+"Lena": {
+"name": "レナ"
+},
+"Kraby stoppested": {
+"name": "クラビュー・ストッペステ"
+},
+"Skreia": {
+"name": "スクライア"
+},
+"Bøverbru": {
+"name": "ベヴェルブル"
+},
+"Kolbu": {
+"name": "コルブ"
+},
+"Bilitt stoppested": {
+"name": "ビリット・ストッペステ"
+},
+"Vennevoll": {
+"name": "ヴェンネヴォル"
+},
+"Narum": {
+"name": "ナルム"
+},
+"Schjøll": {
+"name": "シエル"
+},
+"Smeby": {
+"name": "スメビュー"
+},
+"Brandbu": {
+"name": "ブランドブ"
+},
+"Follestad stoppested": {
+"name": "フォレスタ・ストッペステ"
+},
+"Hønen": {
+"name": "ヘネン"
+},
+"Eikonrød": {
+"name": "アイコンロ"
+},
+"Stend": {
+"name": "ステンド"
+},
+"Tveite stoppested": {
+"name": "トヴァイテ・ストッペステ"
+},
+"Birkeland stoppested": {
+"name": "ビルケラン・ストッペステ"
+},
+"Flaksvatn": {
+"name": "フラクスヴァトン"
+},
+"Hillevåg": {
+"name": "ヒレヴォーグ"
+},
+"Osøren": {
+"name": "オセレン"
+},
+"Randsfjord": {
+"name": "ランドスフィオルド"
+},
+"Røykenvik": {
+"name": "ロイケンヴィーク"
+},
+"Såner": {
+"name": "ソーネル"
+},
+"Vikingskipet": {
+"name": "ヴィキングシペ"
+},
+"Hamre": {
+"name": "ハムレ"
+},
+"Fana": {
+"name": "ファナ"
+},
+"Rådal": {
+"name": "ローダール"
+},
+"Kalandseid": {
+"name": "カランサイ"
+},
+"Kuven stoppested": {
+"name": "クヴェン・ストッペステ"
+},
+"Wessels plass": {
+"name": "ヴェッセルス広場"
+},
+"Åker stoppested": {
+"name": "オーケル・ストッペステ"
+},
+"Kveka": {
+"name": "クヴェカ"
+},
+"Orvos": {
+"name": "オルヴォス"
+},
+"Gubberud stoppested": {
+"name": "グッベル・ストッペステ"
+},
+"Sandbukta": {
+"name": "サンドブクタ"
+},
+"Tunga": {
+"name": "トゥンガ"
+},
+"Brobekk": {
+"name": "ブロベック"
+},
+"Langset": {
+"name": "ラングセ"
+},
+"Bekkelaget terminal": {
+"name": "ベッケラゲ・テルミナル"
+},
+"Heimdal bilavlastningsterminal": {
+"name": "ハイムダール・ビラヴラストニングステルミナル"
+},
+"Jevnaker": {
+"name": "イェヴナケル"
+},
+"Ski Nord": {
+"name": "シ・北"
+},
+"Solheim sporveksel": {
+"name": "ソルハイム・スポルヴェクセル"
+},
+"Braskereidfoss": {
+"name": "ブラスケライドフォッス"
+},
+"Hove": {
+"name": "ホヴェ"
+},
+"Kattfoss": {
+"name": "カットフォッス"
+},
+"Åndalsnes godsterminal": {
+"name": "オンダルスネス・ゴドステルミナル"
+},
+"Hågår stoppested": {
+"name": "ホーゴール・ストッペステ"
+},
+"Engan stoppested": {
+"name": "エンガン・ストッペステ"
+},
+"Driva": {
+"name": "ドリヴァ"
+},
+"Kutjern": {
+"name": "クシェルン"
+},
+"Borgestad": {
+"name": "ボルゲスタ"
+},
+"Søberg": {
+"name": "ソベルグ"
 }
 },
 "dropStations": [],

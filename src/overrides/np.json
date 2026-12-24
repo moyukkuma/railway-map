@@ -1,0 +1,79 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Nepal Janakpur to Jaynagar Railway": {
+"name": "短い線・近道の線（ネパール）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Nepal Railways": {
+"name": "ジャナクプル鉄道（ジャイナガル〜クルタ〜バルディバス）",
+"color": "#c0302a",
+"text": "インドのジャイナガルから、聖地ジャナクプルへ行く線です。1937年に開業した小さな鉄道を、線路の幅1676mmに造り直して、2022年4月にもう一度開業しました。",
+"src": [
+[
+"Rail transport in Nepal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nepal"
+]
+]
+},
+"नेपाल रेलवे": {
+"name": "ジャナクプル鉄道（ジャイナガル〜クルタ〜バルディバス）",
+"color": "#c0302a",
+"text": "インドのジャイナガルから、聖地ジャナクプルへ行く線です。1937年に開業した小さな鉄道を、線路の幅1676mmに造り直して、2022年4月にもう一度開業しました。",
+"src": [
+[
+"Rail transport in Nepal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nepal"
+]
+]
+},
+"East West Railway": {
+"name": "東西鉄道（ネパール・工事中）",
+"color": "#d08a5a",
+"text": "国の南の平野を東西に走る、約1,000kmの鉄道の計画で、一部で工事をしています。",
+"src": [
+[
+"Rail transport in Nepal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nepal"
+]
+]
+}
+},
+"stations": {
+"खजुरी": {
+"name": "カジュリ"
+},
+"Mahinathpur": {
+"name": "マヒナトプル"
+},
+"Inarwa": {
+"name": "イナロワ"
+},
+"विदेह": {
+"name": "ビデハ"
+},
+"परबहा": {
+"name": "ペルバハ"
+},
+"जनकपुर रेलवे स्टेशन": {
+"name": "ジャナクプル"
+},
+"कुर्था": {
+"name": "クルタ"
+},
+"Bijalpura": {
+"name": "ビジャルプラ"
+},
+"लोहारपट्टी रेलवे स्टेशन": {
+"name": "ロハールパッティ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

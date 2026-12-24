@@ -12,7 +12,7 @@ JP=re.compile('[ぁ-んァ-ヶ一-龥々]')
 def clean(n):
     """名前から「駅」にあたる言葉をはずす。(名前, 駅の言葉があったか)"""
     n=re.sub(r'\s*[(（\[].*?[)）\]]','',n).strip();m=_w.sub(' ',n)
-    m=re.sub(r"(?i)^\s*(?:de l'|de la |de |du |des |d'|di |del |della |do |da |of |old |former |ex[- ]|antigua |ancienne |vecchia )+",'',re.sub(r'\s+',' ',m).strip(' -–,.:'))
+    m=re.sub(r"(?i)^\s*(?:ehemalige[rs]? |ehem\. |alter |alte |stary |stará |dawny |former |gamle |gamla |de l'|de la |de |du |des |d'|di |del |della |do |da |of |old |former |ex[- ]|antigua |ancienne |vecchia )+",'',re.sub(r'\s+',' ',m).strip(' -–,.:'))
     m=re.sub('(?:火车站|火車站|車站|车站|站|駅|역)$','',m.strip())
     return (m,True) if m and m!=n else (n,False)
 def norm(n):
@@ -49,7 +49,7 @@ def merge(ls,P):
         k0=add
         for i,d in near.items():
             if d>m+60 or any(KM(s[0],(x,y))<(1500 if s[1]==nn else 200) for s in have[i]): continue
-            s=dict(name=q.get('ja') or q['native'],ll=[x,y],status=st if ls[i]['status']!='unbuilt' else 'unbuilt',rank=2,native=q['native'],**({'en':q['en']} if q.get('en') else {}))
+            s=dict(name=q.get('ja') or q['native'],ll=[x,y],status=st if ls[i]['status']!='unbuilt' else 'unbuilt',rank=2,native=q['native'],**({'en':q['en']} if q.get('en') else {}),**({'jw':1} if q.get('ja') else {}))
             B=ls[i]['branches']
             if not B: B.append(dict(title='駅',stations=[]))
             B[-1]['stations'].append(s);have[i].append((s['ll'],nn));add+=1
@@ -82,7 +82,7 @@ if __name__=='__main__' and sys.argv[1]=='collect':
     grid=collections.defaultdict(list)
     for p in P: grid[int(p['ll'][0]//.01),int(p['ll'][1]//.01)].append(p)
     BW={p['wd']:p for p in P if p['wd']};PW=[]
-    DEAD={'Q11639308','Q56556915','Q19860854','Q30108381','Q63065035','Q109550760'};FUT={'Q12377751':'construction','Q64728694':'planned','Q811683':'planned','Q58778':'planned'}
+    DEAD={'Q11639308','Q56556915','Q19860854','Q30108381','Q63065035','Q109550760','Q55570340','Q109551035','Q56651571'};FUT={'Q12377751':'construction','Q64728694':'planned','Q811683':'planned','Q58778':'planned'}
     print(collections.Counter(v for e in D.values() for v in(e.get('P5817'),e.get('P5816')) if v).most_common(25))
     for k,e in D.items():
         l=e.get('l') or {};S={e.get('P5817'),e.get('P5816')}

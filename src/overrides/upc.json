@@ -12565,6 +12565,207 @@
 },
 "Saint Helena": {
 "name": "セント・ヘレナ"
+},
+"Arts District/6th Street": {
+"name": "アーツ・ディストリクト〜6丁目"
+},
+"Metolius": {
+"name": "メトリウス"
+},
+"Turlock": {
+"name": "ターロック"
+},
+"Livingston": {
+"name": "リヴィングストン"
+},
+"7th & Railyards": {
+"name": "7th・レーリヤーズ"
+},
+"Ceres": {
+"name": "セレス"
+},
+"Ripon": {
+"name": "リポン"
+},
+"National City": {
+"name": "ナショナル・シティ"
+},
+"Burbank Airport-HSR": {
+"name": "バーバンク空港・HSR"
+},
+"Maclay": {
+"name": "マクレー"
+},
+"Paxton": {
+"name": "パクストン"
+},
+"Victory": {
+"name": "ビクトリー"
+},
+"Vanowen": {
+"name": "バノウェン"
+},
+"Arleta": {
+"name": "アーレタ"
+},
+"Van Nuys/San Fernando": {
+"name": "ヴァンナイズ〜サンフェルナンド"
+},
+"Sherman Way": {
+"name": "シャーマン・ウェイ"
+},
+"Laurel Canyon": {
+"name": "ローレル・キャニオン"
+},
+"Roscoe": {
+"name": "ロスコー"
+},
+"Woodman": {
+"name": "ウッドマン"
+},
+"Nordhoff": {
+"name": "ノードホフ"
+},
+"Lambert": {
+"name": "ランバート"
+},
+"Southern Pacific": {
+"name": "サザン・パシフィック"
+},
+"Century City": {
+"name": "センチュリー・シティ"
+},
+"Westwood/UCLA": {
+"name": "ウェストウッド〜UCLA"
+},
+"Westwood/VA Hospital": {
+"name": "ウェストウッド〜VA病院"
+},
+"Mountain View": {
+"name": "マウンテン・ビュー"
+},
+"Monte": {
+"name": "モンテ"
+},
+"Monterey": {
+"name": "モンテリー"
+},
+"Orange Cove Santa Fe Railway": {
+"name": "オレンジ・カブ・サンタフェ鉄道"
+},
+"Bellflower": {
+"name": "ベルフラワー"
+},
+"Paramount/Rosecrans": {
+"name": "パラマウント〜ローズクランズ"
+},
+"Pioneer": {
+"name": "ピオニア"
+},
+"Pacific/Randolph": {
+"name": "パシフィック〜ランドールフ"
+},
+"Florence/Salt Lake": {
+"name": "フローレンス〜ソルトレイク"
+},
+"Arts/Industrial District": {
+"name": "アーツ〜工業・ディストリクト"
+},
+"Gardendale": {
+"name": "ガーデンダール"
+},
+"I-105/C Line": {
+"name": "I・105〜C線"
+},
+"Morton Visitor Center": {
+"name": "モルトン・ビジター・センター"
+},
+"Zoo": {
+"name": "動物園"
+},
+"Northern Pacific Railway": {
+"name": "ノーザン・パシフィック鉄道"
+},
+"Santa Anita": {
+"name": "サンタ・アニタ"
+},
+"Folsom Historic Railroad": {
+"name": "フォルソム・ヒストリック鉄道"
+},
+"Central Bar & Grill": {
+"name": "セントラル・バー・グリル"
+},
+"Historical Pacific Grove Whistle": {
+"name": "ヒストリカル・パシフィック・グローブ・ホイスル"
+},
+"Puyallup East": {
+"name": "ピアルアップ・イースト"
+},
+"Springfield": {
+"name": "スプリングフィールド"
+},
+"King City": {
+"name": "キング・シティ"
+},
+"Riverside": {
+"name": "リバーサイド"
+},
+"Ellensburg": {
+"name": "エレンスブールグ"
+},
+"Storey": {
+"name": "ストアリー"
+},
+"La Grande": {
+"name": "ラグランド"
+},
+"Gerber": {
+"name": "ガーバー"
+},
+"Alhambra": {
+"name": "アルハンブラ"
+},
+"Milwaukee Road": {
+"name": "ミルウォーキー・ロード"
+},
+"Salt Lake": {
+"name": "ソルトレイク"
+},
+"Yorba Linda": {
+"name": "ヨーバ・リンダ"
+},
+"Great Northern Passenger": {
+"name": "グレート・ノーザン・パッセンジャー"
+},
+"Burlington Northern Railroad": {
+"name": "バーリントン・ノーザン鉄道"
+},
+"Oregon Railway and Navigation Company – Dayton": {
+"name": "オレゴン鉄道・ナビゲーション・カンパニー〜デイトン"
+},
+"Great Northern": {
+"name": "グレート・ノーザン"
+},
+"Arcade": {
+"name": "アーケード"
+},
+"River": {
+"name": "リバー"
+},
+"Chicago, Milwaukee, St. Paul & Pacific Railroad-Kittitas": {
+"name": "シカゴ・ミルウォーキー・セントポール・パシフィック鉄道・キティタス"
+},
+"Issaquah": {
+"name": "イッサカー"
+},
+"Tenino": {
+"name": "テニーノ"
+},
+"El Rodeo": {
+"name": "エル・ロデオ"
+},
+"Placentia": {
+"name": "プラセンシア"
 }
 },
 "drop": [],

@@ -11250,6 +11250,240 @@
 },
 "Zürich Wipkingen": {
 "name": "チューリッヒ・ヴィプキンゲン"
+},
+"Standseilbahn Schwyz-Stoos": {
+"name": "シュタンドザイルバーン・シュヴィーツ・シュトース"
+},
+"Kerns-Kägiswil": {
+"name": "ケルンス・ケーギスヴィル"
+},
+"Halde": {
+"name": "ハルデ"
+},
+"Acquarossa-Comprovasco": {
+"name": "アックアロッサ・コンプロヴァスコ"
+},
+"Bisca Borgo": {
+"name": "ビスカ・ボルゴ"
+},
+"Brugaio": {
+"name": "ブルガイオ"
+},
+"Corzoneso": {
+"name": "コルツォネソ"
+},
+"Dongio": {
+"name": "ドンジョ"
+},
+"Leggiuna": {
+"name": "レッジュナ"
+},
+"Malvaglia Chiesa": {
+"name": "マルヴァリア・キエサ"
+},
+"Malvaglia Rongie": {
+"name": "マルヴァリア・ロンジエ"
+},
+"Motto-Ludiano": {
+"name": "モット・ルディアーノ"
+},
+"Lugano Piazza Manzoni": {
+"name": "ルガーノ・広場・マンツォーニ"
+},
+"Melchnau OJB": {
+"name": "メルヒナウ・OJB"
+},
+"Blausee-Mitholz": {
+"name": "ブラウゼー・ミトホルツ"
+},
+"Stationsgebäude": {
+"name": "シュタツョーンスゲーボイデ"
+},
+"Bahnhöfli": {
+"name": "バーンヘフリー"
+},
+"Sassa": {
+"name": "サッサ"
+},
+"Wolfhausen": {
+"name": "ヴォルフハウゼン"
+},
+"Gwatt": {
+"name": "ゲーヴァット"
+},
+"Weinfelden Süd": {
+"name": "ヴァインフェルデン・南"
+},
+"Les Eplatures": {
+"name": "エプラテュール"
+},
+"Giornico": {
+"name": "ジョルニコ"
+},
+"Mesocco": {
+"name": "メソッコ"
+},
+"Doppleschwand-Romoos": {
+"name": "ドプレシュヴァント・ローモース"
+},
+"Avegno": {
+"name": "アヴェニョ"
+},
+"Cevio": {
+"name": "チェヴィオ"
+},
+"Coglio-Giumaglio": {
+"name": "コリオ・ジュマリオ"
+},
+"Gordevio": {
+"name": "ゴルデヴィオ"
+},
+"Riveo": {
+"name": "リヴェオ"
+},
+"Someo": {
+"name": "ソメオ"
+},
+"Riazzino-Cugnasco": {
+"name": "リアッツィーノ・クニャスコ"
+},
+"Tesserete": {
+"name": "テッセレテ"
+},
+"Piani di Verdabbio": {
+"name": "ピアーニ・ディ・ヴェルダッビオ"
+},
+"Soazza": {
+"name": "ソアッツァ"
+},
+"Cabbiolo": {
+"name": "カッビオロ"
+},
+"Lostallo": {
+"name": "ロスタッロ"
+},
+"Sorte": {
+"name": "ソルテ"
+},
+"Molinazzio": {
+"name": "モリナッツィオ"
+},
+"Castione": {
+"name": "カスティオーネ"
+},
+"Roveredo": {
+"name": "ロヴェレド"
+},
+"Sant'Antonio": {
+"name": "サンタントニオ"
+},
+"Cevio Ospedale": {
+"name": "チェヴィオ病院"
+},
+"Locarno Piazza Castello": {
+"name": "ロカルノ・広場・カステッロ"
+},
+"Zürich Letten": {
+"name": "チューリッヒ・レッテン"
+},
+"Scherzligen": {
+"name": "シェルツリゲン"
+},
+"Güterbahnhof Basel Bad": {
+"name": "貨物駅・バーゼル・バート"
+},
+"Langholz": {
+"name": "ラングホルツ"
+},
+"Osogna-Cresciano": {
+"name": "オソニャ・クレシャーノ"
+},
+"Brünigbahnhof": {
+"name": "ブリューニグバーンホーフ"
+},
+"Güterbahnhof Bern Weyermannshaus": {
+"name": "貨物駅・ベルン・ヴァイルマンスハウス"
+},
+"Bern Fischermätteli": {
+"name": "ベルン・フィシャーメッテリー"
+},
+"Bützberg": {
+"name": "ビュッツベルク"
+},
+"Châtel-St-Denis GFM": {
+"name": "シャテル・サン・ドゥニ・GFM"
+},
+"Choindez": {
+"name": "シュワンデ"
+},
+"Convers": {
+"name": "コンヴェール"
+},
+"Derendingen": {
+"name": "デーレンディンゲン"
+},
+"Eriswil VHB": {
+"name": "エリースヴィル・VHB"
+},
+"Grüningen ex WMB": {
+"name": "グリューニンゲン・エクス・WMB"
+},
+"Inden LLB": {
+"name": "インデーン・LLB"
+},
+"Inkwil": {
+"name": "インクヴィル"
+},
+"Kriens KLB": {
+"name": "クリーンス・KLB"
+},
+"Leuzigen": {
+"name": "ロイツィゲン"
+},
+"Lüsslingen": {
+"name": "リュスリンゲン"
+},
+"Naters FO": {
+"name": "ナタース・FO"
+},
+"Niederlenz": {
+"name": "ニーダーレンツ"
+},
+"Ottikon ex WMB": {
+"name": "オッティコン・エクス・WMB"
+},
+"Rümikon-Mellikon": {
+"name": "リューミコン・メリコン"
+},
+"Soyhières-Bellerive": {
+"name": "スワイェール・ベルリヴ"
+},
+"Genève-La Praille": {
+"name": "ジュネヴ・ラ・プライユ"
+},
+"Lugano Vedeggio": {
+"name": "ルガーノ・ヴェデッジョ"
+},
+"Schweizerhalle": {
+"name": "シュヴァイツァーハレ"
+},
+"Bern Stöckacker": {
+"name": "ベルン・シュテッカッカー"
+},
+"Sihlbrugg": {
+"name": "ジールブルック"
+},
+"Männedorf Auf Dorf": {
+"name": "メンネドルフ・アウフ・ドルフ"
+},
+"Uetikon Grossdorf": {
+"name": "ウーエティコン・グロスドルフ"
+},
+"Witimatte": {
+"name": "ヴィーティーマッテ"
+},
+"Rohrfluh": {
+"name": "ロールフルー"
 }
 },
 "dropStations": [],

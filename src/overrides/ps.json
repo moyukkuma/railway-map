@@ -1,0 +1,55 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Afula-Nablus Railway": {
+"name": "アフーラ〜ジェニーン〜ナーブルス線・ガザの線など（オスマン・イギリス時代・廃止）",
+"color": "#8a7a6a",
+"text": "第一次世界大戦のころにオスマン帝国が造った線と、エジプトからガザを通ってハイファへ行った線の跡です。いま、パレスチナの中を走る鉄道はありません。",
+"src": [
+[
+"Rail transport in Palestine - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Palestine"
+]
+]
+},
+"Old Afula-Nablus Railway": {
+"name": "アフーラ〜ジェニーン〜ナーブルス線・ガザの線など（オスマン・イギリス時代・廃止）",
+"color": "#8a7a6a",
+"text": "第一次世界大戦のころにオスマン帝国が造った線と、エジプトからガザを通ってハイファへ行った線の跡です。いま、パレスチナの中を走る鉄道はありません。",
+"src": [
+[
+"Rail transport in Palestine - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Palestine"
+]
+]
+},
+"מנהרת רמין": {
+"name": "短い線・近道の線（パレスチナ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"名前の登録がない廃線（パレスチナ）": {
+"name": "アフーラ〜ジェニーン〜ナーブルス線・ガザの線など（オスマン・イギリス時代・廃止）",
+"color": "#8a7a6a",
+"text": "第一次世界大戦のころにオスマン帝国が造った線と、エジプトからガザを通ってハイファへ行った線の跡です。いま、パレスチナの中を走る鉄道はありません。",
+"src": [
+[
+"Rail transport in Palestine - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Palestine"
+]
+]
+}
+},
+"stations": {
+"Mas'udiya": {
+"name": "マスディヤ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

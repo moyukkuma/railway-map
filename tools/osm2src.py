@@ -208,6 +208,7 @@ for (n,ty,d),e in G.items():
     out.append(L)
 if not out: sys.exit('鉄道が見つかりませんでした')
 out.sort(key=lambda L:(not L.get('hsr'),not L.get('trunk'),L['name']))
+import stations_sup;stations_sup.merge(out,stations_sup.load(A.id))   # OSMの別の書き方の廃駅と Wikidata の廃駅・計画駅
 f=f'{ROOT}/src/regions/{A.id}.osm.json';json.dump(out,open(f,'w'),ensure_ascii=False,separators=(',',':'))
 # config.json に地域と表示範囲を足す（もうあれば範囲だけ更新）
 c=json.load(open(ROOT+'/src/config.json'));P=[p for L in out if L.get('trunk') for q in L['paths'] for p in q['coords']] or [p for L in out for q in L['paths'] for p in q['coords']]

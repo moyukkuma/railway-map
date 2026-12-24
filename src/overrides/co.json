@@ -1455,6 +1455,66 @@
 },
 "Estación de Tren y Tranvía Nilo": {
 "name": "トレン・トランビア・ニロ駅"
+},
+"tren Chusacá": {
+"name": "トレン・チュサカ"
+},
+"Portal Américas": {
+"name": "ポルタル・アメリカス"
+},
+"Ciudad Kennedy": {
+"name": "シウダド・ケネディ"
+},
+"Timiza": {
+"name": "ティミサ"
+},
+"Hospital de Kennedy": {
+"name": "ケネディ病院"
+},
+"7 PLMB": {
+"name": "7・プルンブ"
+},
+"SENA": {
+"name": "セナ"
+},
+"Santa Isabel": {
+"name": "サンタ・イサベル"
+},
+"Avenida Jiménez": {
+"name": "ヒメネス大通り"
+},
+"Central": {
+"name": "中央"
+},
+"Calle 45": {
+"name": "45通り"
+},
+"Calle 63": {
+"name": "63通り"
+},
+"Calle 72": {
+"name": "72通り"
+},
+"Betulia": {
+"name": "ベトゥリア"
+},
+"Nacederos": {
+"name": "ナセデロス"
+},
+"Ferrocarril Caldas": {
+"name": "フェロカリル・カルダス"
+},
+"Tren de Santander de Quilichao": {
+"name": "トレン・デ・サンタンデール・デ・キリチャオ"
+},
+"Tren de Timba": {
+"name": "トレン・デ・ティンバ"
+},
+"Tren La Balsa": {
+"name": "トレン・ラ・バルサ"
+},
+"Tren San José": {
+"name": "トレン・サン・ホセ"
 }
 },
 "dropStations": [],

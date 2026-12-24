@@ -2143,6 +2143,54 @@
 },
 "Medvode": {
 "name": "メドヴォデ"
+},
+"Železniška Repentabor": {
+"name": "ジェレズニシュカ・レペンタボル"
+},
+"Nekdanja železniška Mislinja": {
+"name": "ネクダニャ・ジェレズニシュカ・ミスリニャ"
+},
+"Santa Lucia di Portorose": {
+"name": "サンタ・ルツィア・ディ・ポルトロセ"
+},
+"Nekdanja železniška Borovnica": {
+"name": "ネクダニャ・ジェレズニシュカ・ボロヴニツァ"
+},
+"Železniško postajališče Mrtulek": {
+"name": "ジェレズニシュコ・ポスタヤリシュチェ・ムルトゥレク"
+},
+"Železniško postajališče Hrušica": {
+"name": "ジェレズニシュコ・ポスタヤリシュチェ・フルシツァ"
+},
+"Nekdanja železniška Dovje-Mojstrana": {
+"name": "ネクダニャ・ジェレズニシュカ・ドヴィエ・モイストラナ"
+},
+"Nekdanja železniška Kranjska Gora": {
+"name": "ネクダニャ・ジェレズニシュカ・クラニュスカ・ゴラ"
+},
+"Železniško postajališče Podkoren": {
+"name": "ジェレズニシュコ・ポスタヤリシュチェ・ポドコレン"
+},
+"Železniška Rateče-Planica": {
+"name": "ジェレズニシュカ・ラテチェ・プラニツァ"
+},
+"Scoffie": {
+"name": "スツォッフィエ"
+},
+"Semedella": {
+"name": "セメデラ"
+},
+"Lazzaretto-Risano": {
+"name": "ラッザレット・リサノ"
+},
+"železniška Izola": {
+"name": "ジェレズニシュカ・イゾラ"
+},
+"Portorose-Pirano": {
+"name": "ポルトロセ・ピラノ"
+},
+"Sezza": {
+"name": "セッザ"
 }
 },
 "dropStations": [],

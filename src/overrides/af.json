@@ -1,0 +1,217 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Akina-Andkhoy Rail Line": {
+"name": "アキナ〜アンドホイ〜シェベルガン線（トルクメニスタン方面）",
+"color": "#8a6a3a",
+"text": "トルクメニスタンから、北西の町アンドホイへ行く、2021年1月に開業した線です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Khaf – Herat railway": {
+"name": "ハフ〜ヘラート線（イラン方面）",
+"color": "#c0502a",
+"text": "イランからヘラートの近くへ行く、2020年12月に最初の区間が開業した線です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Mary–Towrgondi railway": {
+"name": "トルグンディ線（トルクメニスタン方面）",
+"color": "#7a8a5a",
+"text": "トルクメニスタンから国境の町へ入る短い線です。1960年ごろに開業しました。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"راه آهن مزارشریف - حیرتان": {
+"name": "ハイラトン〜マザリシャリフ線",
+"color": "#2a7ab0",
+"text": "2011年に開業した、ウズベキスタンからの、国で最初の本格的な鉄道です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"پل دوستی افغانستان و ازبکستان": {
+"name": "短い線・近道の線（アフガニスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Andkhoi - Herat railway": {
+"name": "国をめぐる鉄道の計画（アフガニスタン）",
+"color": "#8a8ab0",
+"text": "国の大きな街を輪のように結び、まわりの国とつなぐ鉄道の計画です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Andkhoi - Mazari-Sharif railway": {
+"name": "国をめぐる鉄道の計画（アフガニスタン）",
+"color": "#8a8ab0",
+"text": "国の大きな街を輪のように結び、まわりの国とつなぐ鉄道の計画です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Andkhoy-Sheberghan Rail Line": {
+"name": "アキナ〜アンドホイ〜シェベルガン線（トルクメニスタン方面）",
+"color": "#8a6a3a",
+"text": "トルクメニスタンから、北西の町アンドホイへ行く、2021年1月に開業した線です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Beshkapa-Kaldar Railway": {
+"name": "国をめぐる鉄道の計画（アフガニスタン）",
+"color": "#8a8ab0",
+"text": "国の大きな街を輪のように結び、まわりの国とつなぐ鉄道の計画です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Herat-Bamyan Railway": {
+"name": "国をめぐる鉄道の計画（アフガニスタン）",
+"color": "#8a8ab0",
+"text": "国の大きな街を輪のように結び、まわりの国とつなぐ鉄道の計画です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Kabul - Kandahar railway": {
+"name": "国をめぐる鉄道の計画（アフガニスタン）",
+"color": "#8a8ab0",
+"text": "国の大きな街を輪のように結び、まわりの国とつなぐ鉄道の計画です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Kolkhozabad-Shir Khan Bandar Railway": {
+"name": "国をめぐる鉄道の計画（アフガニスタン）",
+"color": "#8a8ab0",
+"text": "国の大きな街を輪のように結び、まわりの国とつなぐ鉄道の計画です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Mazar-e Sharif - Kunduz Railway": {
+"name": "国をめぐる鉄道の計画（アフガニスタン）",
+"color": "#8a8ab0",
+"text": "国の大きな街を輪のように結び、まわりの国とつなぐ鉄道の計画です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Qala-e Zal - Sirkhan Bandar Railway": {
+"name": "国をめぐる鉄道の計画（アフガニスタン）",
+"color": "#8a8ab0",
+"text": "国の大きな街を輪のように結び、まわりの国とつなぐ鉄道の計画です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Torghundi - Herat railway": {
+"name": "国をめぐる鉄道の計画（アフガニスタン）",
+"color": "#8a8ab0",
+"text": "国の大きな街を輪のように結び、まわりの国とつなぐ鉄道の計画です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+},
+"Uzbekistan - Afghanistan - Pakistan railway project": {
+"name": "アフガン縦断鉄道（テルメズ〜カブール〜ペシャワール・計画）",
+"color": "#8a7ac0",
+"text": "ウズベキスタンからパキスタンの海の港へ行く、高い山をこえる鉄道の計画です。",
+"src": [
+[
+"Rail transport in Afghanistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+]
+]
+}
+},
+"stations": {
+"اندخوی": {
+"name": "アンドイ"
+},
+"ایستگاه راه آهن شمتیغ افغانستان": {
+"name": "シャムティグ"
+},
+"ایستگاه راه آهن غوریان": {
+"name": "ゴリアン"
+},
+"ایستگاه راه آهن روزنک": {
+"name": "ルーザナク"
+},
+"ایستگاه راه آهن مزار شریف": {
+"name": "マザル・イ・シャリフ"
+},
+"Naibabat": {
+"name": "ナイババト"
+},
+"Taza Omid": {
+"name": "タザ・オミド"
+},
+"Jaira Tan": {
+"name": "ジャイラ・タン"
+},
+"Akinah": {
+"name": "アキナ"
+},
+"حیرتان": {
+"name": "ハイリタン"
+},
+"ایستگاه راه آهن فرودگاه مزار شریف": {
+"name": "トレイン・ターミナル・マザル・イ・シャリフ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

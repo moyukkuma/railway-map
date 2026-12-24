@@ -1,0 +1,447 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"الخط أزرق": {
+"name": "ドーハ・メトロ 青の線（計画）",
+"color": "#4a7ac0",
+"text": "これから造る線の計画です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"الخط الأحمر": {
+"name": "ドーハ・メトロ 赤の線",
+"color": "#c02a4a",
+"text": "2019年5月に開業した、国で最初の地下鉄です。空港と、サッカーのワールドカップの決勝が行われたルサイルを結びます。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"الخط الأخضر": {
+"name": "ドーハ・メトロ 緑の線",
+"color": "#2a8a4a",
+"text": "2019年12月に開業した線です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"الخط الذهبي": {
+"name": "短い線・近道の線（カタール）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"ドーハ|light_rail|OR": {
+"name": "ルサイル・トラム",
+"color": "#e08a2a",
+"text": "新しい街ルサイルを走る、2022年1月に開業した電車です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"ドーハ|light_rail|PK": {
+"name": "ルサイル・トラム",
+"color": "#e08a2a",
+"text": "新しい街ルサイルを走る、2022年1月に開業した電車です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"ドーハ|light_rail|Purple Line": {
+"name": "ルサイル・トラム",
+"color": "#e08a2a",
+"text": "新しい街ルサイルを走る、2022年1月に開業した電車です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"ドーハ|light_rail|TQ": {
+"name": "ルサイル・トラム",
+"color": "#e08a2a",
+"text": "新しい街ルサイルを走る、2022年1月に開業した電車です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"ドーハ|subway|Gold": {
+"name": "ドーハ・メトロ 金の線",
+"color": "#c09a3a",
+"text": "2019年11月に開業した線です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"ドーハ|subway|Green": {
+"name": "ドーハ・メトロ 緑の線",
+"color": "#2a8a4a",
+"text": "2019年12月に開業した線です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"ドーハ|subway|Red": {
+"name": "ドーハ・メトロ 赤の線",
+"color": "#c02a4a",
+"text": "2019年5月に開業した、国で最初の地下鉄です。空港と、サッカーのワールドカップの決勝が行われたルサイルを結びます。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"ドーハ|tram|Blue Line": {
+"name": "エデュケーション・シティ・トラム",
+"color": "#d0b02a",
+"text": "大学の集まる街を走る、2019年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"ドーハ|tram|Yellow Line": {
+"name": "エデュケーション・シティ・トラム",
+"color": "#d0b02a",
+"text": "大学の集まる街を走る、2019年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+},
+"ドーハ|tram|ترام:مشيرب": {
+"name": "ムシェイレブ・トラム",
+"color": "#7a5a9a",
+"text": "新しい街の中心を輪になって走る、無料の路面電車です。",
+"src": [
+[
+"Rail transport in Qatar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Qatar"
+]
+]
+}
+},
+"stations": {
+"السد": {
+"name": "アル・サド"
+},
+"القصر الأبيض": {
+"name": "ザ・ホワイト・パレス"
+},
+"الوكرة": {
+"name": "アル・ワクラ"
+},
+"لوسيل QNB": {
+"name": "QNB"
+},
+"مطار حمد الدولي مبنى 1": {
+"name": "ハマド・国際空港"
+},
+"الرفاع": {
+"name": "アル・リファ"
+},
+"المنصورة": {
+"name": "アル・マンスーラ"
+},
+"العزيزية": {
+"name": "アル・アジジヤ"
+},
+"راس بو عبود": {
+"name": "ラス・ブ・アブード"
+},
+"لقطيفية": {
+"name": "レグテフィヤ"
+},
+"المارينا - جنوب": {
+"name": "マリナ・南"
+},
+"المارينا - سنترال": {
+"name": "マリナ・中央"
+},
+"ونادي اليخوت": {
+"name": "ヨット・クラブ"
+},
+"المارينا - شمال": {
+"name": "マリナ・北"
+},
+"طرفة - جنوب": {
+"name": "タルファト・南"
+},
+"الوسل": {
+"name": "アル・ウェシル"
+},
+"نيفا": {
+"name": "ネファ"
+},
+"جبل ثعيلب - جنوب": {
+"name": "フォクス・ヒルズ・南"
+},
+"داون تاون لوسيل": {
+"name": "ダウンタウン・ルサイル"
+},
+"شارع الخيل": {
+"name": "アル・ハイル通り"
+},
+"جبل ثعيلب - شمال": {
+"name": "フォクス・ヒルズ・北"
+},
+"الحديقة الهلالية - شمال": {
+"name": "クレセント・パーク・北"
+},
+"روضة لوسيل": {
+"name": "ラウダト・ルサイル"
+},
+"أركية": {
+"name": "エルキヤ"
+},
+"استاد لوسيل": {
+"name": "ルサイルスタジアム"
+},
+"الياسمين": {
+"name": "ジャスミン"
+},
+"طرفة - شمال": {
+"name": "タルファト・北"
+},
+"وادي": {
+"name": "ワディ"
+},
+"سيف لوسيل - جنوب": {
+"name": "セエフ・ルサイル・南"
+},
+"ميدان السعد": {
+"name": "アル・サード・プラザ"
+},
+"سيف لوسيل - شمال": {
+"name": "セエフ・ルサイル・北"
+},
+"لوسيل": {
+"name": "ルサイル・QNB"
+},
+"المسجد الكبير": {
+"name": "グランド・マスジェド"
+},
+"Boulevard": {
+"name": "ブールバード"
+},
+"Crescent Junction": {
+"name": "クレセント・ジャンクション"
+},
+"المدينة الرياضية": {
+"name": "スポート・シティ"
+},
+"الوعب": {
+"name": "アル・ワアブ"
+},
+"السودان": {
+"name": "アル・スーダン"
+},
+"جوعان": {
+"name": "ジョアアン"
+},
+"بن محمود": {
+"name": "ビン・マームード"
+},
+"مشيرب": {
+"name": "ムシェイレブ"
+},
+"سوق واقف": {
+"name": "スク・ワキフ"
+},
+"المتحف الوطني": {
+"name": "ナショナル・博物館"
+},
+"البدع": {
+"name": "アル・ビダ"
+},
+"مستشفى حمد": {
+"name": "ハマド病院"
+},
+"المسيلة": {
+"name": "アル・メシラ"
+},
+"الريان القديم": {
+"name": "アル・ライヤン・アル・カデエム"
+},
+"الشقب": {
+"name": "アル・シャカブ"
+},
+"مكتبة قطر الوطنية": {
+"name": "カタール・ナショナル・ライブラリー"
+},
+"المدينة التعليمية": {
+"name": "エデュケーション・シティ"
+},
+"جامعة قطر": {
+"name": "カタール大学"
+},
+"كتارا": {
+"name": "カタラ"
+},
+"القصار": {
+"name": "アル・カサル"
+},
+"مركز المعارض": {
+"name": "DECC"
+},
+"الخليج الغربي": {
+"name": "西・ベイ"
+},
+"الكورنيش": {
+"name": "コーニッシュ"
+},
+"الدوحة الجديدة": {
+"name": "アル・ドーハ・アル・ジャデダ"
+},
+"أم غويلينة": {
+"name": "ウム・グウェリナ"
+},
+"المطار القديم": {
+"name": "アル・マタル・アル・カデエム"
+},
+"عقبة بن نافع": {
+"name": "オクバ・イブン・ナフィエ"
+},
+"المنطقة الحرة": {
+"name": "フリー・ゾーン"
+},
+"رأس بوفنطاس": {
+"name": "ラス・ブ・フォンタス"
+},
+"استاد المدينة التعليمية - شمال": {
+"name": "エデュケーション・シティ・スタジアム・北"
+},
+"استاد المدينة التعليمية - شرق": {
+"name": "エデュケーション・シティ・スタジアム・東"
+},
+"أكاديمية قطر - جنوب": {
+"name": "カタール・アカデミー・南"
+},
+"NorthNest": {
+"name": "ノルトネスト"
+},
+"أكاديمية قطر - شرق": {
+"name": "カタール・アカデミー・東"
+},
+"أكاديمية قطر - شمال": {
+"name": "カタール・アカデミー・北"
+},
+"المنطقة الخضراء الأكاديمية": {
+"name": "アカデミー・グリーン・スパイン"
+},
+"Al Shaqab": {
+"name": "アル・シャカブ"
+},
+"SouthNest": {
+"name": "ストネスト"
+},
+"Oxygen Park": {
+"name": "オキシゲン・パーク"
+},
+"Education City Mosque": {
+"name": "エデュケーション・シティ・モスク"
+},
+"Al Khater House": {
+"name": "アル・ハテル・ハウス"
+},
+"Multaqa": {
+"name": "ムルタカ"
+},
+"2015": {
+"name": "2015"
+},
+"Ceremonial Gate": {
+"name": "セレモニアル・ゲート"
+},
+"وادي مشيرب": {
+"name": "ワディ・ムシャイリブ"
+},
+"Galleria": {
+"name": "ガレリア"
+},
+"مصلى مشيرب": {
+"name": "ムシャイリブ・プレーヤー・グラウンド"
+},
+"Heritage Quarter": {
+"name": "ヘリタージュ・クオーター"
+},
+"Al-Baraha": {
+"name": "アル・バラハ"
+},
+"Sahat Al-Masjid": {
+"name": "サハト・アル・マスジド"
+},
+"Al Kahraba Street": {
+"name": "アル・カフラバ通り"
+},
+"Al Mariah st": {
+"name": "アル・マリア・スト"
+},
+"Sahat Al Nakheel": {
+"name": "サハト・アル・ナヘエル"
+},
+"Academy Station": {
+"name": "アカデミー駅"
+},
+"متحف": {
+"name": "マタフ"
+},
+"EC Community Housing 1": {
+"name": "EC・コミュニティー・ハウジング・1"
+},
+"EC Community Housing 2": {
+"name": "EC・コミュニティー・ハウジング・2"
+},
+"Researchery - West": {
+"name": "レセアルシェリ・西"
+},
+"Researchery": {
+"name": "レセアルシェリ"
+},
+"Hotels": {
+"name": "ホテルス"
+},
+"QNCC": {
+"name": "QNCC"
+},
+"Sidra": {
+"name": "シドラ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

@@ -1706,6 +1706,60 @@
 },
 "Grad": {
 "name": "グラード"
+},
+"Donji Brodac": {
+"name": "ドニ・ブロダツ"
+},
+"Trnjaci": {
+"name": "トルニャツィ"
+},
+"Velino Selo": {
+"name": "ヴェリノ・セロ"
+},
+"Željeznička Dvorovi": {
+"name": "ジェリエズニチカ・ドヴォロヴィ"
+},
+"Sarajevo narrow gauge": {
+"name": "サラエヴォ・ナロヴ・ガウゲ"
+},
+"Ševarlije": {
+"name": "シェヴァルリェ"
+},
+"Brod": {
+"name": "ブロド"
+},
+"Rajlovac Teretna": {
+"name": "ライロヴァツ・テレトナ"
+},
+"Sarajevo Teretna": {
+"name": "サラエヴォ・テレトナ"
+},
+"Bačevići": {
+"name": "バチェヴィチ"
+},
+"Čapljina narrow gauge": {
+"name": "チャプリナ・ナロヴ・ガウゲ"
+},
+"Jajce": {
+"name": "ヤイツェ"
+},
+"Buševići": {
+"name": "ブシェヴィチ"
+},
+"Železnička Gradačac": {
+"name": "ジェレズニチカ・グラダチャツ"
+},
+"Željeznička Banja stijena": {
+"name": "ジェリエズニチカ・バニャ・スティイェナ"
+},
+"Zenica Željezara": {
+"name": "ゼニツァ・ジェリエザラ"
+},
+"Sokolovići": {
+"name": "ソコロヴィチ"
+},
+"Стара жељезничка": {
+"name": "スタラ・ジェリエズニチカ"
 }
 },
 "dropStations": [],

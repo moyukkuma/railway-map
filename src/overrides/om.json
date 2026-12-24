@@ -1,0 +1,24 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がない鉄道（オマーン）": {
+"name": "アル・フータ洞窟の列車など（オマーン）",
+"color": "#8a7a5a",
+"text": "洞窟の入口まで、見物の人を運ぶ短い列車などです。国の本格的な鉄道は、これからです。",
+"src": [
+[
+"Rail transport in Oman - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Oman"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

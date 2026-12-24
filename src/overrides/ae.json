@@ -1,0 +1,542 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Etihad Rail Stage 1": {
+"name": "エティハド鉄道（グウェイファート〜アブダビ〜ドバイ〜フジャイラ）",
+"color": "#c0302a",
+"text": "2016年に硫黄を運ぶ線から始まり、2023年2月に、国をつらぬく貨物の線が全部開業しました。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+],
+"future": "お客さんの列車も走らせる準備が進んでいます。"
+},
+"الاتحاد للقطارات": {
+"name": "エティハド鉄道（グウェイファート〜アブダビ〜ドバイ〜フジャイラ）",
+"color": "#c0302a",
+"text": "2016年に硫黄を運ぶ線から始まり、2023年2月に、国をつらぬく貨物の線が全部開業しました。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+],
+"future": "お客さんの列車も走らせる準備が進んでいます。"
+},
+"Blue Line Metro": {
+"name": "ドバイ・メトロ 青の線（工事中）",
+"color": "#4a8ae0",
+"text": "2029年9月の開業をめざしている、新しい線です。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"Builder's Guild": {
+"name": "短い線・近道の線（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Dragon's Apprentice": {
+"name": "短い線・近道の線（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Dubai Tram": {
+"name": "短い線・近道の線（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Dubai Trolley": {
+"name": "短い線・近道の線（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Etihad Rail": {
+"name": "エティハド鉄道（グウェイファート〜アブダビ〜ドバイ〜フジャイラ）",
+"color": "#c0302a",
+"text": "2016年に硫黄を運ぶ線から始まり、2023年2月に、国をつらぬく貨物の線が全部開業しました。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+],
+"future": "お客さんの列車も走らせる準備が進んでいます。"
+},
+"Etihad Rail Sharjah Branch": {
+"name": "エティハド鉄道（グウェイファート〜アブダビ〜ドバイ〜フジャイラ）",
+"color": "#c0302a",
+"text": "2016年に硫黄を運ぶ線から始まり、2023年2月に、国をつらぬく貨物の線が全部開業しました。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+],
+"future": "お客さんの列車も走らせる準備が進んでいます。"
+},
+"Green Line Metro": {
+"name": "短い線・近道の線（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hafeet Rail": {
+"name": "ハフィート鉄道（アブダビ〜オマーンのソハール・工事中）",
+"color": "#e08a3a",
+"text": "オマーンの港ソハールへ行く、国境をこえる新しい線です。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"Jebel Ali Extension": {
+"name": "短い線・公園の列車（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "港への短い線や、公園の列車です。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"Khalifa Park Railroad": {
+"name": "短い線・公園の列車（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "港への短い線や、公園の列車です。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"PRT Line": {
+"name": "短い線・近道の線（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Palm Jumeirah Monorail": {
+"name": "短い線・近道の線（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Red Line Metro": {
+"name": "短い線・近道の線（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Shah Loop": {
+"name": "短い線・公園の列車（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "港への短い線や、公園の列車です。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"Ship Docking": {
+"name": "短い線・近道の線（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"العربات المعلقة": {
+"name": "短い線・公園の列車（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "港への短い線や、公園の列車です。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"ترام دبي": {
+"name": "短い線・近道の線（アラブ首長国連邦）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"ドバイ|monorail|Palm Jumeirah Monorail": {
+"name": "パーム・ジュメイラ・モノレール",
+"color": "#8a4a9a",
+"text": "やしの木の形の人工の島を走る、2009年に開業したモノレールです。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"ドバイ|monorail|Terminal 1 APM": {
+"name": "ドバイ空港の無人の電車",
+"color": "#7a9ab0",
+"text": "空港のターミナルの中を走ります。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"ドバイ|monorail|Terminal 3 APM": {
+"name": "ドバイ空港の無人の電車",
+"color": "#7a9ab0",
+"text": "空港のターミナルの中を走ります。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"ドバイ|subway|Green": {
+"name": "ドバイ・メトロ 緑の線",
+"color": "#2aa03a",
+"text": "2011年9月9日に開業した線です。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"ドバイ|subway|Red1": {
+"name": "ドバイ・メトロ 赤の線",
+"color": "#e02a2a",
+"text": "2009年9月9日に開業した、アラビア半島で最初の地下鉄です。運転する人のいない電車が走ります。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"ドバイ|subway|Red2": {
+"name": "ドバイ・メトロ 赤の線",
+"color": "#e02a2a",
+"text": "2009年9月9日に開業した、アラビア半島で最初の地下鉄です。運転する人のいない電車が走ります。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"ドバイ|tram|Dubai Trolley": {
+"name": "ドバイ・トラム",
+"color": "#e07a2a",
+"text": "2014年11月に開業した、海の近くの高いビルの街を走る路面電車です。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+},
+"ドバイ|tram|Tram": {
+"name": "ドバイ・トラム",
+"color": "#e07a2a",
+"text": "2014年11月に開業した、海の近くの高いビルの街を走る路面電車です。",
+"src": [
+[
+"Rail transport in the United Arab Emirates - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_United_Arab_Emirates"
+]
+]
+}
+},
+"stations": {
+"محطة الفجيرة": {
+"name": "フジェラ"
+},
+"دبي فيستيفال سيتي": {
+"name": "ドバイ・フェスティバル・シティ"
+},
+"سنتربوينت": {
+"name": "セントレポイント"
+},
+"إعمار العقارية": {
+"name": "エマール・プロパティーズ"
+},
+"سوق السيارات": {
+"name": "自動車市場"
+},
+"Auto Market": {
+"name": "オト市場"
+},
+"سيتي سنتر مردف": {
+"name": "シティ・中心・ミルディフ"
+},
+"الورقاء": {
+"name": "アル・ワルカア"
+},
+"سوق التنبن": {
+"name": "ドラゴン・マート"
+},
+"مدينة العالمية 1": {
+"name": "国際・シティ・1"
+},
+"مدينة العالمية 2": {
+"name": "インターナショナル・シティ2"
+},
+"واحة دبي السيليكون": {
+"name": "ドバイ・シリコン・オアシス"
+},
+"مدينة الأكاديمية": {
+"name": "アカデミック・シティ"
+},
+"الصفوح": {
+"name": "アル・スフ"
+},
+"دبي مارينا مول": {
+"name": "ドバイ・マリナ・モール"
+},
+"أبراج بحيرات جميرا": {
+"name": "ジュメイラ・レイクス・タワーズ"
+},
+"Dubai Trolley Station 1": {
+"name": "ドバイ・電車・駅・1"
+},
+"Dubai Trolley Station 3": {
+"name": "ドバイ・電車・駅・3"
+},
+"اي اند": {
+"name": "エ"
+},
+"PRT Line": {
+"name": "PRT・線"
+},
+"Masdar PRT Station Car Park": {
+"name": "マスダル・PRT・駅・カル・パーク"
+},
+"أكوافنتشر أتلانتس": {
+"name": "アトランティス・アカヴェントゥレ"
+},
+"بالم جيت وي": {
+"name": "パーム・ゲートウェイ"
+},
+"الفردان للصرافة": {
+"name": "アル・ファルダン・エクスチェンジ"
+},
+"حديقة الاتحاد": {
+"name": "アル・イティハド・パーク"
+},
+"مول نخلة جميرا": {
+"name": "パーム・ジュメイラ・モール"
+},
+"كونكورس دي": {
+"name": "コンコース・D"
+},
+"مبنى 1": {
+"name": "ターミナル・1"
+},
+"Concourse B": {
+"name": "コンコース・B"
+},
+"Concourse A": {
+"name": "コンコース・A"
+},
+"القصيص": {
+"name": "アル・クセス"
+},
+"المنطقة الحرة بمطار دبي": {
+"name": "ドバイ・空港・フリー・ゾーン"
+},
+"النهدة": {
+"name": "アル・ナフダ"
+},
+"الاستاد": {
+"name": "スタジアム"
+},
+"القيادة": {
+"name": "アル・キヤダ"
+},
+"أبو هيل": {
+"name": "アブー・ヘイル"
+},
+"أبوبكر الصديق": {
+"name": "アブー・ベイカー・アル・シディケ"
+},
+"صلاح الدين": {
+"name": "サラー・アル・ディン"
+},
+"الاتحاد": {
+"name": "ユニオン"
+},
+"Union": {
+"name": "ユニオン"
+},
+"بني ياس": {
+"name": "バニヤス広場"
+},
+"سوق الذهب": {
+"name": "ゴールド・スク"
+},
+"الرأس": {
+"name": "アル・ラス"
+},
+"الغبيبة": {
+"name": "アル・グベバ"
+},
+"شرف دي جي": {
+"name": "シャラフ・DG"
+},
+"برجمان": {
+"name": "ブル・ジュマン"
+},
+"عود ميثاء": {
+"name": "ウド・メタ"
+},
+"مدينة دبي الطبية": {
+"name": "ドバイ・ヘルスケア・シティ"
+},
+"الجداف": {
+"name": "アル・ジャダフ"
+},
+"الخور": {
+"name": "クリーク"
+},
+"طيران الإمارات": {
+"name": "エミレーツ"
+},
+"المطار- مبنى رقم 3": {
+"name": "ターミナル・3空港"
+},
+"المطار - مبنى رقم 3": {
+"name": "ターミナル・3空港"
+},
+"المطار - مبنى رقم 1": {
+"name": "ターミナル・1空港"
+},
+"القرهود": {
+"name": "アル・ガルフド"
+},
+"ديرة سيتي سنتر": {
+"name": "デイラ・シティ・中心"
+},
+"الرقة": {
+"name": "ラッカ"
+},
+"بنك أبو ظبي التجاري": {
+"name": "ADCB"
+},
+"ماكس": {
+"name": "マクス"
+},
+"المركز التجاري العالمي": {
+"name": "ワールド・トレード・中心"
+},
+"أبراج الإمارات": {
+"name": "エミレーツ・タワーズ"
+},
+"Financial Center": {
+"name": "ファイナンシャル・センター"
+},
+"دبي مول / برج خليفة": {
+"name": "ブルジュ・ハリファ"
+},
+"الخليج التجاري": {
+"name": "ビジネス・ベイ"
+},
+"جارمن": {
+"name": "ガルミン"
+},
+"إكويتي": {
+"name": "エキティ"
+},
+"مول الإمارات": {
+"name": "モール・オブ・ザ・エミレーツ"
+},
+"سوق التأمين": {
+"name": "インスランセマルケト"
+},
+"مدينة دبي للإنترنت": {
+"name": "ドバイ・インターネット・シティ"
+},
+"شوبا العقارية": {
+"name": "ソブハ・リアルティー"
+},
+"مركز دبي للسلع المتعددة": {
+"name": "DMCC"
+},
+"دهانات ناشونال": {
+"name": "ナショナル・ペインツ"
+},
+"الحدائق": {
+"name": "庭園"
+},
+"ديسكفدي جاردنز": {
+"name": "ディスカバリー・ガーデンズ"
+},
+"الفرجان": {
+"name": "アル・フルジャン"
+},
+"مجمع دبي للاستثمار": {
+"name": "ドバイ・インベストメント・パーク"
+},
+"مدينة اكسبو دبي": {
+"name": "エクスポ・シティ・ドバイ"
+},
+"صيدلية لايف": {
+"name": "ライフ・ファーマシー"
+},
+"دانوب": {
+"name": "ダニューブ"
+},
+"الطاقة": {
+"name": "エナジー"
+},
+"ابن بطوطة": {
+"name": "イブン・バトゥタ"
+},
+"Dubai Trolley Station 2": {
+"name": "ドバイ・電車・駅・2"
+},
+"قرية المعرفة": {
+"name": "ナレッジ・ヴィレッジ"
+},
+"نخلة جميرا": {
+"name": "パーム・ジュメイラ"
+},
+"مدينة دبي للإعلام": {
+"name": "ドバイ・メディア・シティ"
+},
+"الميناء السياحي": {
+"name": "ミナー・セヤヒ"
+},
+"أبراج المارينا": {
+"name": "マリナ・タワーズ"
+},
+"دبي مارينا": {
+"name": "ドバイ・マリナ"
+},
+"Jumeirah Beach Residence 1": {
+"name": "ジュメイラ・ビーチ・レジデンス・1"
+},
+"Jumeirah Beach Residence 2": {
+"name": "ジュメイラ・ビーチ・レジデンス・2"
+},
+"محطة أبوظبي": {
+"name": "アブー・ザビ・モハメド・ビン・ザーイド・シティ"
+},
+"محطة دبي": {
+"name": "ドバイ・アル・ヤライス"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

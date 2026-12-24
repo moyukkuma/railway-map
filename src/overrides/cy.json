@@ -15,7 +15,14 @@
 ]
 }
 },
-"stations": {},
+"stations": {
+"Prastio": {
+"name": "プラスティオ"
+},
+"Historic Çamlıköy Lefke , Cyprus": {
+"name": "ヒストリック・サムルコイ・レフケ・サイプラス"
+}
+},
 "dropStations": [],
 "assign": [],
 "drop": [],

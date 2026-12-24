@@ -167,6 +167,12 @@
 },
 "Antigua Estación del Ferrocarril": {
 "name": "（旧駅）"
+},
+"ferrocarril Managua": {
+"name": "フェロカリル・マナグア"
+},
+"Ferrocarril La Paz": {
+"name": "フェロカリル・ラ・パス"
 }
 },
 "dropStations": [],

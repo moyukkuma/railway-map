@@ -1,0 +1,1070 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"アシガバート〜ダショグズ線（カラクム砂漠の線）": {
+"name": "アシガバート〜ダショグズ線（カラクム砂漠の線）",
+"color": "#e08a2a",
+"text": "カラクム砂漠を南北に横切る、2006年に開業した線です。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"アムダリヤ川ぞいの線（トルクメナバート〜ケルキ・ダショグズ）": {
+"name": "アムダリヤ川ぞいの線（トルクメナバート〜ケルキ・ダショグズ）",
+"color": "#5a8aa0",
+"text": "大きなアムダリヤ川のそばの町をつなぐ線です。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"カスピ海の東の線（ベレケト〜カザフスタン・イラン）": {
+"name": "カスピ海の東の線（ベレケト〜カザフスタン・イラン）",
+"color": "#2a9a7a",
+"text": "2014年に全部が開業した、カザフスタンとイランを結ぶ線です。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）": {
+"name": "中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+"color": "#c0502a",
+"text": "1880年から、ロシアの軍がカスピ海から造った、中央アジアで最初の鉄道です。カラクム砂漠を横切って、1888年にサマルカンドへ着きました。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Amudaryo-Talimarjon": {
+"name": "アムダリヤ川ぞいの線",
+"color": "#5a8aa0",
+"text": "ウズベキスタンとの国境の川のそばの線です。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Asgabat–Türmenabat railway": {
+"name": "中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+"color": "#c0502a",
+"text": "1880年から、ロシアの軍がカスピ海から造った、中央アジアで最初の鉄道です。カラクム砂漠を横切って、1888年にサマルカンドへ着きました。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Atamurat - Ymamnazar": {
+"name": "短い線・近道の線（トルクメニスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Kerki-Kerkichi Bridge": {
+"name": "短い線・近道の線（トルクメニスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Kerki-Ymamnazar": {
+"name": "ケルキ〜イマムナザル〜アキナ線（アフガニスタン方面）",
+"color": "#a07a4a",
+"text": "2016年に開業した、アフガニスタンへ行く線です。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Mary-Serakhs": {
+"name": "テジェン〜サラフス線（イラン方面）",
+"color": "#6a5a9a",
+"text": "1996年に開業した、イランのマシュハドへつながる線です。国境で、線路の幅をかえます。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Mary–Towrgondi railway": {
+"name": "マリ〜セルヘタバト線（アフガニスタン方面）",
+"color": "#8a6a3a",
+"text": "遺跡の街メルヴから、国の南のはしへ行く、1898年に開業した線です。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Mashad-Sarakhs": {
+"name": "テジェン〜サラフス線（イラン方面）",
+"color": "#6a5a9a",
+"text": "1996年に開業した、イランのマシュハドへつながる線です。国境で、線路の幅をかえます。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"North–South Transnational Corridor": {
+"name": "カスピ海の東の線（ベレケト〜カザフスタン・イラン）",
+"color": "#2a9a7a",
+"text": "2014年に全部が開業した、カザフスタンとイランを結ぶ線です。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Talimarjon-Shairon": {
+"name": "短い線・近道の線（トルクメニスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Tejen–Sarahs railway": {
+"name": "テジェン〜サラフス線（イラン方面）",
+"color": "#6a5a9a",
+"text": "1996年に開業した、イランのマシュハドへつながる線です。国境で、線路の幅をかえます。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Termez-Amudarja": {
+"name": "アムダリヤ川ぞいの線",
+"color": "#5a8aa0",
+"text": "ウズベキスタンとの国境の川のそばの線です。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Turkmenabat-Farap": {
+"name": "中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+"color": "#c0502a",
+"text": "1880年から、ロシアの軍がカスピ海から造った、中央アジアで最初の鉄道です。カラクム砂漠を横切って、1888年にサマルカンドへ着きました。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Türkmenabat-Farap": {
+"name": "中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+"color": "#c0502a",
+"text": "1880年から、ロシアの軍がカスピ海から造った、中央アジアで最初の鉄道です。カラクム砂漠を横切って、1888年にサマルカンドへ着きました。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Ymamnazar-Akina Rail Line": {
+"name": "ケルキ〜イマムナザル〜アキナ線（アフガニスタン方面）",
+"color": "#a07a4a",
+"text": "2016年に開業した、アフガニスタンへ行く線です。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Закаспийский ход": {
+"name": "中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+"color": "#c0502a",
+"text": "1880年から、ロシアの軍がカスピ海から造った、中央アジアで最初の鉄道です。カラクム砂漠を横切って、1888年にサマルカンドへ着きました。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Ashgabat Monorail": {
+"name": "アシガバートのモノレール",
+"color": "#8a9ab0",
+"text": "オリンピックの公園の中をまわる、2016年に開業したモノレールです。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Naphtha Hill Decauville Railway": {
+"name": "石油の丘の小さな鉄道（廃止）",
+"color": "#8a7a6a",
+"text": "カスピ海の近くの、石油をほる丘の昔の鉄道です。",
+"src": [
+[
+"Rail transport in Turkmenistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Turkmenistan"
+]
+]
+},
+"Закаспийский  ход": {
+"name": "短い線・近道の線（トルクメニスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+}
+},
+"stations": {
+"Amyderýa": {
+"name": "アムデルジャ"
+},
+"Km 4234": {
+"name": "km 4234"
+},
+"Km 4200": {
+"name": "km 4200"
+},
+"Km 4211": {
+"name": "km 4211"
+},
+"Rzd. No 155": {
+"name": "信号場・155"
+},
+"Rzd. No 156": {
+"name": "信号場・156"
+},
+"Tallymerjen": {
+"name": "タルメルジェン"
+},
+"72-nji duralga": {
+"name": "72・ンジ・ドゥラルガ"
+},
+"87-nji duralga": {
+"name": "87・ンジ・ドゥラルガ"
+},
+"Aksuw stansiýasy": {
+"name": "アクスヴ・スタンシジャス"
+},
+"Armansagat stansiýasy": {
+"name": "アルマンサガト・スタンシジャス"
+},
+"Artyk stansiýasy": {
+"name": "アルトゥク・スタンシジャス"
+},
+"Berkarar": {
+"name": "ベルカラル"
+},
+"Duşak": {
+"name": "ドゥシャク"
+},
+"Dörtguýy": {
+"name": "ドルトグジュ"
+},
+"Garybata": {
+"name": "ガルバタ"
+},
+"Gowşut stansiýasy": {
+"name": "ゴヴシュト・スタンシジャス"
+},
+"Gäwers stansiýasy": {
+"name": "ガヴェルス・スタンシジャス"
+},
+"Göksüýri": {
+"name": "ゴクシュイリ"
+},
+"Kaka": {
+"name": "カカ"
+},
+"Parahat": {
+"name": "パラハト"
+},
+"Rzd. No 66": {
+"name": "信号場・66"
+},
+"Rzd. No 69": {
+"name": "信号場・69"
+},
+"Rzd. No 76": {
+"name": "信号場・76"
+},
+"Rzd. No 79": {
+"name": "信号場・79"
+},
+"Rzd. No 80": {
+"name": "信号場・80"
+},
+"Takyr": {
+"name": "タクル"
+},
+"Änew": {
+"name": "アネヴ"
+},
+"Ýaşlyk": {
+"name": "ジャシュルク"
+},
+"Tejen": {
+"name": "テジェン"
+},
+"Km 5": {
+"name": "km 5"
+},
+"Mollanepes": {
+"name": "モラネペス"
+},
+"Rzd. No 64": {
+"name": "信号場・64"
+},
+"Gurbangala": {
+"name": "グルバンガラ"
+},
+"Zähmet": {
+"name": "ザフメト"
+},
+"61-nji duralga": {
+"name": "61・ンジ・ドゥラルガ"
+},
+"Berkarar (Çygaji)": {
+"name": "ベルカラル"
+},
+"Bagtyýarlyk (Üçaji)": {
+"name": "バグトゥジャルルク"
+},
+"Razyezd № 57": {
+"name": "ラズエズド・57"
+},
+"Peşhi": {
+"name": "ペシュヒ"
+},
+"Rzd. No 54": {
+"name": "信号場・54"
+},
+"Repetek": {
+"name": "レペテク"
+},
+"51-nji razýezd": {
+"name": "51・ンジ・ラズジェズド"
+},
+"Garawülguýy": {
+"name": "ガラヴュルグジュ"
+},
+"50-nji razýezd": {
+"name": "50・ンジ・ラズジェズド"
+},
+"Balhana": {
+"name": "バルハナ"
+},
+"Zerger": {
+"name": "ゼルゲル"
+},
+"Ymamnazar": {
+"name": "ウマムナザル"
+},
+"Gulistan": {
+"name": "グリスタン"
+},
+"Serhetabat": {
+"name": "セルヘタバト"
+},
+"Km 312": {
+"name": "km 312"
+},
+"Rzd. No 199": {
+"name": "信号場・199"
+},
+"Km 305": {
+"name": "km 305"
+},
+"Km 302": {
+"name": "km 302"
+},
+"Km 296": {
+"name": "km 296"
+},
+"Çemenabat": {
+"name": "チェメナバト"
+},
+"Km 279": {
+"name": "km 279"
+},
+"Km 271": {
+"name": "km 271"
+},
+"Galaýmor": {
+"name": "ガライモル"
+},
+"Km 260": {
+"name": "km 260"
+},
+"Km 225": {
+"name": "km 225"
+},
+"Km 220": {
+"name": "km 220"
+},
+"Tagtabazar": {
+"name": "タグタバザル"
+},
+"Daşköpri": {
+"name": "ダシュコプリ"
+},
+"Saryýazy": {
+"name": "サルジャズ"
+},
+"Km 160": {
+"name": "km 160"
+},
+"Sandykgaçy": {
+"name": "サンドゥクガチュ"
+},
+"Km 145": {
+"name": "km 145"
+},
+"Km 140": {
+"name": "km 140"
+},
+"Ymambaba": {
+"name": "ウマンババ"
+},
+"Km 124": {
+"name": "km 124"
+},
+"Km 116": {
+"name": "km 116"
+},
+"Km 102": {
+"name": "km 102"
+},
+"Km 97": {
+"name": "km 97"
+},
+"Km 94": {
+"name": "km 94"
+},
+"Km 92": {
+"name": "km 92"
+},
+"Km 87": {
+"name": "km 87"
+},
+"Soltanbent": {
+"name": "ソルタンベント"
+},
+"Km 74": {
+"name": "km 74"
+},
+"Km 71": {
+"name": "km 71"
+},
+"Ýolöten": {
+"name": "ジョロテン"
+},
+"Km 51": {
+"name": "km 51"
+},
+"Talhatanbaba": {
+"name": "タルハタンババ"
+},
+"Semenik": {
+"name": "セメニク"
+},
+"Altyn Asyr": {
+"name": "アルトゥン・アスル"
+},
+"Sarahs": {
+"name": "サラフス"
+},
+"Serhetýaka": {
+"name": "セルヘトジャカ"
+},
+"Şanly": {
+"name": "シャンル"
+},
+"Polatly": {
+"name": "ポラトル"
+},
+"Kuwwat": {
+"name": "クッヴァト"
+},
+"Hazar": {
+"name": "ハザル"
+},
+"Bitaraplyk": {
+"name": "ビタラプルク"
+},
+"Ärsarybaba": {
+"name": "アルサルババ"
+},
+"Awlamyş": {
+"name": "アヴラムシュ"
+},
+"Gyzylgaýa": {
+"name": "グズルガジャ"
+},
+"Gökdere": {
+"name": "ゴクデレ"
+},
+"Ak ýol": {
+"name": "アク・ジョル"
+},
+"Akjadepe": {
+"name": "アクジャデペ"
+},
+"Akýaýla": {
+"name": "アクジャイラ"
+},
+"Arzuw": {
+"name": "アルズヴ"
+},
+"Balguýy": {
+"name": "バルグジュ"
+},
+"Bereket 2": {
+"name": "ベレケト・2"
+},
+"Bugdaýly": {
+"name": "ブグダイル"
+},
+"Burgun": {
+"name": "ブルグン"
+},
+"Däneata": {
+"name": "ダネアタ"
+},
+"Döwletýar": {
+"name": "ドヴレトジャル"
+},
+"Etrek": {
+"name": "エトレク"
+},
+"Madaw": {
+"name": "マダヴ"
+},
+"Uzboý": {
+"name": "ウズボイ"
+},
+"Ýasga": {
+"name": "ジャスガ"
+},
+"Ata": {
+"name": "アタ"
+},
+"Howuzhan": {
+"name": "ホヴズハン"
+},
+"Oguzhan": {
+"name": "オグズハン"
+},
+"Türkmenabat": {
+"name": "トルクメナバート"
+},
+"Aşgabat": {
+"name": "アシガバート"
+},
+"Bereket": {
+"name": "ベレケト"
+},
+"Bäherden": {
+"name": "バヘルデン"
+},
+"Gyzylarbat": {
+"name": "グズラルバト"
+},
+"Gökdepe": {
+"name": "ゴクデペ"
+},
+"Rzd. No 100": {
+"name": "信号場・100"
+},
+"Rzd. No 105": {
+"name": "信号場・105"
+},
+"Rzd. No 108": {
+"name": "信号場・108"
+},
+"Akjaguýma": {
+"name": "アクジャグイマ"
+},
+"Arkaç": {
+"name": "アルカチ"
+},
+"Aýdyň": {
+"name": "アイドゥン"
+},
+"Baleýşem": {
+"name": "バレイシェム"
+},
+"Balkanabat": {
+"name": "バルカナバート"
+},
+"Razdelnaya 123": {
+"name": "ラズデルナウア・123"
+},
+"Gyuşa": {
+"name": "グウシャ"
+},
+"M8": {
+"name": "M8"
+},
+"M1": {
+"name": "M1"
+},
+"M2": {
+"name": "M2"
+},
+"M3": {
+"name": "M3"
+},
+"M4": {
+"name": "M4"
+},
+"M5": {
+"name": "M5"
+},
+"M6": {
+"name": "M6"
+},
+"M7": {
+"name": "M7"
+},
+"Altyn köl": {
+"name": "アルトゥン・コル"
+},
+"Gurbansoltan eje": {
+"name": "グルバンソルタン・エジェ"
+},
+"Içoguz": {
+"name": "イチョグズ"
+},
+"Kazarma": {
+"name": "カザルマ"
+},
+"Kelete": {
+"name": "ケレテ"
+},
+"Lebap": {
+"name": "レバプ"
+},
+"Mukry": {
+"name": "ムクル"
+},
+"Rzd. No. 5": {
+"name": "信号場・5"
+},
+"Şamülki": {
+"name": "シャミュルキ"
+},
+"Jebel": {
+"name": "ジェベル"
+},
+"126-njy duralga": {
+"name": "126・ンジュ・ドゥラルガ"
+},
+"Belek": {
+"name": "ベレク"
+},
+"Rzd. No 132": {
+"name": "信号場・132"
+},
+"Daşoguz": {
+"name": "ダショグズ"
+},
+"Gubadag": {
+"name": "グバダグ"
+},
+"Km 468": {
+"name": "km 468"
+},
+"Km 474": {
+"name": "km 474"
+},
+"Km 486": {
+"name": "km 486"
+},
+"Rzd. No 178": {
+"name": "信号場・178"
+},
+"Zarpçy": {
+"name": "ザルプチュ"
+},
+"Sazakly": {
+"name": "サザクル"
+},
+"Bagtyýarlyk stansiýasy": {
+"name": "バグトゥジャルルク・スタンシジャス"
+},
+"Darganata": {
+"name": "ダルガナタ"
+},
+"Farap": {
+"name": "ファラプ"
+},
+"Gazojak": {
+"name": "ガゾジャク"
+},
+"Halkabat": {
+"name": "ハルカバト"
+},
+"Kelif (Keleft)": {
+"name": "ケリフ"
+},
+"Köýtendag": {
+"name": "コイテンダグ"
+},
+"Kükürty": {
+"name": "キュキュルトゥ"
+},
+"Razyezd No. 161": {
+"name": "ラズエズド・161"
+},
+"Rzd. No 160": {
+"name": "信号場・160"
+},
+"Rzd. No 161": {
+"name": "信号場・161"
+},
+"Rzd. No 174": {
+"name": "信号場・174"
+},
+"Rzd. No 175": {
+"name": "信号場・175"
+},
+"Rzd. No 176": {
+"name": "信号場・176"
+},
+"Rzd. No 48": {
+"name": "信号場・48"
+},
+"Burguçy": {
+"name": "ブルグチュ"
+},
+"Daşrabat": {
+"name": "ダシュラバト"
+},
+"Kerkiçi": {
+"name": "ケルキチ"
+},
+"Km 4255": {
+"name": "km 4255"
+},
+"Km 4265": {
+"name": "km 4265"
+},
+"Km 4268": {
+"name": "km 4268"
+},
+"Km 4275": {
+"name": "km 4275"
+},
+"Km 4282": {
+"name": "km 4282"
+},
+"Km 4294": {
+"name": "km 4294"
+},
+"170-nji duralga": {
+"name": "170・ンジ・ドゥラルガ"
+},
+"Azatlyk": {
+"name": "アザトルク"
+},
+"Boýnuzyn": {
+"name": "ボイヌズン"
+},
+"Dänew": {
+"name": "ダネヴ"
+},
+"Gabakly": {
+"name": "ガバクル"
+},
+"Galkynyş": {
+"name": "ガルクヌシュ"
+},
+"Garabekewül": {
+"name": "ガラベケヴュル"
+},
+"Halaç": {
+"name": "ハラチ"
+},
+"Pelwert": {
+"name": "ペルヴェルト"
+},
+"Rzd. No 171": {
+"name": "信号場・171"
+},
+"Saýat": {
+"name": "サジャト"
+},
+"Seýdi": {
+"name": "セイディ"
+},
+"Türkmenabat 2": {
+"name": "トルクメナバート・2"
+},
+"Kerki (Atamyrat)": {
+"name": "ケルキ"
+},
+"Görogly": {
+"name": "ゴログル"
+},
+"Lawak": {
+"name": "ラヴァク"
+},
+"Tahýadaş": {
+"name": "タフジャダシュ"
+},
+"Naymankul": {
+"name": "ナウマンクル"
+},
+"Maslahat": {
+"name": "マスラハト"
+},
+"Dostluk": {
+"name": "ドストルク"
+},
+"Şasenem": {
+"name": "シャセネム"
+},
+"Mian": {
+"name": "ミアン"
+},
+"Köneürgenç": {
+"name": "コネユルゲンチ"
+},
+"Saparmyrat Türkmenbaşy": {
+"name": "サパルムラト・トルクメンバシ"
+},
+"Rzd. No 5": {
+"name": "信号場・5"
+},
+"Oguzabat": {
+"name": "オグザバト"
+},
+"Rzd. No 4": {
+"name": "信号場・4"
+},
+"Ruhnama": {
+"name": "ルフナマ"
+},
+"Düýeli": {
+"name": "デュジェリ"
+},
+"129-njy duralga": {
+"name": "129・ンジュ・ドゥラルガ"
+},
+"Garateňir": {
+"name": "ガラテニル"
+},
+"Kaulya": {
+"name": "カウルア"
+},
+"Rzd. No 124": {
+"name": "信号場・124"
+},
+"Yagman": {
+"name": "ウアグマン"
+},
+"Ýaňyajy": {
+"name": "ジャヌアジュ"
+},
+"Türkmenbaşy": {
+"name": "トルクメンバシ"
+},
+"Rzd. No 2": {
+"name": "信号場・2"
+},
+"Sähra": {
+"name": "サフラ"
+},
+"Uzunsuw": {
+"name": "ウズンスヴ"
+},
+"Çitli": {
+"name": "チトリ"
+},
+"Akmaýanyň Ýoly": {
+"name": "アクマジャヌン・ジョル"
+},
+"Ýerbent": {
+"name": "ジェルベント"
+},
+"Kerwen": {
+"name": "ケルヴェン"
+},
+"Goç": {
+"name": "ゴチ"
+},
+"Isgender": {
+"name": "イスゲンデル"
+},
+"Janahyr": {
+"name": "ジャナフル"
+},
+"Rzd. No 112": {
+"name": "信号場・112"
+},
+"Bamy": {
+"name": "バム"
+},
+"Garagum 2": {
+"name": "ガラグム・2"
+},
+"Garagum": {
+"name": "ガラグム"
+},
+"Altyn Menzil": {
+"name": "アルトゥン・メンジル"
+},
+"Ruhybelent": {
+"name": "ルフベレント"
+},
+"Arçman": {
+"name": "アルチマン"
+},
+"Rzd. No 103": {
+"name": "信号場・103"
+},
+"Rzd. No 97": {
+"name": "信号場・97"
+},
+"Rzd. No. 103": {
+"name": "信号場・103"
+},
+"Rzd. No 96": {
+"name": "信号場・96"
+},
+"Rzd. No 1": {
+"name": "信号場・1"
+},
+"Babarap": {
+"name": "ババラプ"
+},
+"Büzmeýin": {
+"name": "ビュズメジン"
+},
+"Gypjak": {
+"name": "グプジャク"
+},
+"Owadan Depe": {
+"name": "オヴァダン・デペ"
+}
+},
+"dropStations": [
+"станция"
+],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（トルクメニスタン）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（トルクメニスタン）",
+"cities": [
+[
+"中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+53.5,
+39.8
+],
+[
+"中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+56.0,
+39.1
+],
+[
+"中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+58.4,
+37.95
+],
+[
+"中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+60.5,
+37.4
+],
+[
+"中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+61.9,
+37.6
+],
+[
+"中央アジア鉄道（トルクメンバシ〜アシガバート〜マリ〜トルクメナバート）",
+63.2,
+38.6
+],
+[
+"アシガバート〜ダショグズ線（カラクム砂漠の線）",
+58.6,
+39.5
+],
+[
+"アシガバート〜ダショグズ線（カラクム砂漠の線）",
+58.8,
+41.0
+],
+[
+"アシガバート〜ダショグズ線（カラクム砂漠の線）",
+59.8,
+41.8
+],
+[
+"アムダリヤ川ぞいの線（トルクメナバート〜ケルキ・ダショグズ）",
+62.2,
+40.5
+],
+[
+"アムダリヤ川ぞいの線（トルクメナバート〜ケルキ・ダショグズ）",
+61.0,
+41.3
+],
+[
+"アムダリヤ川ぞいの線（トルクメナバート〜ケルキ・ダショグズ）",
+64.5,
+38.0
+],
+[
+"アムダリヤ川ぞいの線（トルクメナバート〜ケルキ・ダショグズ）",
+65.5,
+37.6
+],
+[
+"アムダリヤ川ぞいの線（トルクメナバート〜ケルキ・ダショグズ）",
+66.5,
+37.8
+],
+[
+"カスピ海の東の線（ベレケト〜カザフスタン・イラン）",
+54.8,
+38.2
+],
+[
+"カスピ海の東の線（ベレケト〜カザフスタン・イラン）",
+55.0,
+40.5
+],
+[
+"カスピ海の東の線（ベレケト〜カザフスタン・イラン）",
+54.0,
+41.5
+]
+]
+}
+]
+}

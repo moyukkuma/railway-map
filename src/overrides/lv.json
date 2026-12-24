@@ -1945,6 +1945,486 @@
 },
 "Ventspils-1": {
 "name": "ヴェンツピルス・1"
+},
+"Alsungas Ziemeļu": {
+"name": "アルスンガス・ジエメリュ"
+},
+"Aizpute": {
+"name": "アイズプテ"
+},
+"Marijas": {
+"name": "マリヤス"
+},
+"Cīrava": {
+"name": "ツィーラヴァ"
+},
+"Dunalka": {
+"name": "ドゥナルカ"
+},
+"Lieģi": {
+"name": "リエギ"
+},
+"Elkuzeme": {
+"name": "エルクゼメ"
+},
+"Kazbari": {
+"name": "カズバリ"
+},
+"Apule railway": {
+"name": "アプレ・ライルヴァユ"
+},
+"Purmsāti": {
+"name": "プルムサーティ"
+},
+"Alsungas Dienvidu": {
+"name": "アルスンガス・ディエンヴィドゥ"
+},
+"Stagari": {
+"name": "スタガリ"
+},
+"Puikule": {
+"name": "プイクレ"
+},
+"Mežkadaga": {
+"name": "メジュカダガ"
+},
+"Aloja": {
+"name": "アロヤ"
+},
+"Staicele": {
+"name": "スタイツェレ"
+},
+"Pope": {
+"name": "ポペ"
+},
+"Lone": {
+"name": "ロネ"
+},
+"104.8 km": {
+"name": "104.8・クム"
+},
+"bij. Žīguru": {
+"name": "ビイ・ジーグル"
+},
+"Bij. Priekules": {
+"name": "ビイ・プリエクレス"
+},
+"bij. Balvu": {
+"name": "ビイ・バルヴ"
+},
+"Kocēnu": {
+"name": "コツェーヌ"
+},
+"Suvainiškis": {
+"name": "スヴァイニシュキス"
+},
+"Ērgļi": {
+"name": "エールグリ"
+},
+"Cekule": {
+"name": "ツェクレ"
+},
+"Rīva": {
+"name": "リーヴァ"
+},
+"Rīga Preču I": {
+"name": "リガ・プレチュ・I"
+},
+"Augšciems": {
+"name": "アウグシュツィエムス"
+},
+"Dubeņi": {
+"name": "ドゥベニ"
+},
+"Gavieze": {
+"name": "ガヴィエゼ"
+},
+"Susta": {
+"name": "ススタ"
+},
+"Paplaka": {
+"name": "パプラカ"
+},
+"Nereta": {
+"name": "ネレタ"
+},
+"Viesīte": {
+"name": "ヴィエシーテ"
+},
+"Jēkabpils": {
+"name": "イェーカブピルス"
+},
+"Vārnava": {
+"name": "ヴァールナヴァ"
+},
+"Dignāja": {
+"name": "ディグナーヤ"
+},
+"Kārpa": {
+"name": "カールパ"
+},
+"Stirna": {
+"name": "スティルナ"
+},
+"Ēdole": {
+"name": "エードレ"
+},
+"Kuldīga": {
+"name": "クルディーガ"
+},
+"Ventspils-Dienvidi": {
+"name": "ヴェンツピルス・ディエンヴィディ"
+},
+"Krustojums": {
+"name": "クルストユムス"
+},
+"Rāva": {
+"name": "ラーヴァ"
+},
+"Rolava": {
+"name": "ロラヴァ"
+},
+"Bārta": {
+"name": "バールタ"
+},
+"Jēči": {
+"name": "イェーチ"
+},
+"Pape": {
+"name": "パペ"
+},
+"Rucava": {
+"name": "ルツァヴァ"
+},
+"Dundaga": {
+"name": "ドゥンダガ"
+},
+"Kurči": {
+"name": "クルチ"
+},
+"Šlītere": {
+"name": "シュリーテレ"
+},
+"Krasnoflotskaya": {
+"name": "クラスノフロツカユア"
+},
+"Staldzene": {
+"name": "スタルゼネ"
+},
+"Akmeņdziras": {
+"name": "アクメニュジラス"
+},
+"Mežapostenis": {
+"name": "メジャポステニス"
+},
+"Rudiķi": {
+"name": "ルディキ"
+},
+"Vandzene": {
+"name": "ヴァンゼネ"
+},
+"Ķipati": {
+"name": "キパティ"
+},
+"Engure": {
+"name": "エングレ"
+},
+"Jādekši": {
+"name": "ヤーデクシ"
+},
+"Plava": {
+"name": "プラヴァ"
+},
+"Ploce": {
+"name": "プロツェ"
+},
+"Plātere": {
+"name": "プラーテレ"
+},
+"Remīne": {
+"name": "レミーネ"
+},
+"Roplaiņi": {
+"name": "ロプライニ"
+},
+"Saka": {
+"name": "サカ"
+},
+"Sidgunda": {
+"name": "シドグンダ"
+},
+"Suntaži": {
+"name": "スンタジ"
+},
+"Taurupe": {
+"name": "タウルペ"
+},
+"Tirza": {
+"name": "ティルザ"
+},
+"Upenieki": {
+"name": "ウペニエキ"
+},
+"Užava": {
+"name": "ウジャヴァ"
+},
+"Vatrāne": {
+"name": "ヴァトラーネ"
+},
+"Vērgale": {
+"name": "ヴェールガレ"
+},
+"Zūras": {
+"name": "ズーラス"
+},
+"Ķivuļi": {
+"name": "キヴリ"
+},
+"Jauncekule": {
+"name": "ヤウンツェクレ"
+},
+"Kangari": {
+"name": "カンガリ"
+},
+"Kapsēde": {
+"name": "カプセーデ"
+},
+"Kastrāne": {
+"name": "カストラーネ"
+},
+"Kursa": {
+"name": "クルサ"
+},
+"Kārde": {
+"name": "カールデ"
+},
+"Līčupe": {
+"name": "リーチュペ"
+},
+"Meirāni": {
+"name": "メイラーニ"
+},
+"Bajāri": {
+"name": "バヤーリ"
+},
+"Jaunlubāna": {
+"name": "ヤウンルバーナ"
+},
+"Prauliena": {
+"name": "プラウリエナ"
+},
+"Visagals": {
+"name": "ヴィサガルス"
+},
+"8. kilometrs": {
+"name": "8・キロメトルス"
+},
+"Lizums": {
+"name": "リズムス"
+},
+"Mazsalaca": {
+"name": "マズサラツァ"
+},
+"Rūjiena": {
+"name": "ルーイエナ"
+},
+"Platone": {
+"name": "プラトネ"
+},
+"Katvari": {
+"name": "カトヴァリ"
+},
+"Neiķene": {
+"name": "ネイキエネ"
+},
+"Pociems": {
+"name": "ポツィエムス"
+},
+"Purezers": {
+"name": "プレゼルス"
+},
+"Piksāri": {
+"name": "ピクサーリ"
+},
+"Garezers": {
+"name": "ガレゼルス"
+},
+"Auseklis": {
+"name": "アウセクリス"
+},
+"Iģe": {
+"name": "イギエ"
+},
+"Upšas": {
+"name": "ウプシャス"
+},
+"Jāņuparks": {
+"name": "ヤーニュパルクス"
+},
+"Valka": {
+"name": "ヴァルカ"
+},
+"Brocēni": {
+"name": "ブロツェーニ"
+},
+"Ķirbiļi": {
+"name": "キルビリ"
+},
+"Ipiķi": {
+"name": "イピキ"
+},
+"Naukšēni": {
+"name": "ナウクシェーニ"
+},
+"Omuļi": {
+"name": "オムリ"
+},
+"Ērģeme": {
+"name": "エールギエメ"
+},
+"Pedele": {
+"name": "ペデレ"
+},
+"Žuldiņi": {
+"name": "ジュルディニ"
+},
+"Salace": {
+"name": "サラツェ"
+},
+"Lagaste": {
+"name": "ラガステ"
+},
+"Zonepe": {
+"name": "ゾネペ"
+},
+"Pāle": {
+"name": "パーレ"
+},
+"Pavāri": {
+"name": "パヴァーリ"
+},
+"Ārciems": {
+"name": "アールツィエムス"
+},
+"Ozoli": {
+"name": "オゾリ"
+},
+"Kauguri": {
+"name": "カウグリ"
+},
+"Dauguļi": {
+"name": "ダウグリ"
+},
+"Zilaiskalns": {
+"name": "ジライスカルンス"
+},
+"Cempi": {
+"name": "ツェンピ"
+},
+"Jaunvāle": {
+"name": "ヤウンヴァーレ"
+},
+"Biksēja": {
+"name": "ビクセーヤ"
+},
+"Stariņi": {
+"name": "スタリニ"
+},
+"Skanste": {
+"name": "スカンステ"
+},
+"Daugavgrīva": {
+"name": "ダウガヴグリーヴァ"
+},
+"Stradi": {
+"name": "ストラディ"
+},
+"Medņi": {
+"name": "メドニ"
+},
+"Ezermala": {
+"name": "エゼルマラ"
+},
+"Litene": {
+"name": "リテネ"
+},
+"Piebalga": {
+"name": "ピエバルガ"
+},
+"Laicene": {
+"name": "ライツェネ"
+},
+"Alsviķi": {
+"name": "アルスヴィキ"
+},
+"Kuprava": {
+"name": "クプラヴァ"
+},
+"Vecumi": {
+"name": "ヴェツミ"
+},
+"Uriekste": {
+"name": "ウリエクステ"
+},
+"Ranka": {
+"name": "ランカ"
+},
+"Ubeja": {
+"name": "ウベヤ"
+},
+"Drusti": {
+"name": "ドルスティ"
+},
+"Dzērbene": {
+"name": "ゼールベネ"
+},
+"Meļļi": {
+"name": "メリ"
+},
+"Rāmuļi": {
+"name": "ラームリ"
+},
+"Amata": {
+"name": "アマタ"
+},
+"Pededze": {
+"name": "ペデゼ"
+},
+"Vīksna": {
+"name": "ヴィークスナ"
+},
+"Pakalnieši": {
+"name": "パカルニエシ"
+},
+"Idus": {
+"name": "イドゥス"
+},
+"Aizezere": {
+"name": "アイゼゼレ"
+},
+"Sproģi": {
+"name": "スプロギ"
+},
+"Svilte": {
+"name": "スヴィルテ"
+},
+"Mālupe": {
+"name": "マールペ"
+},
+"Salenieki": {
+"name": "サレニエキ"
+},
+"Lāčudārzs": {
+"name": "ラーチュダールズス"
+},
+"Beja": {
+"name": "ベヤ"
+},
+"Oši": {
+"name": "オシ"
+},
+"Kūdupe": {
+"name": "クードゥペ"
 }
 },
 "dropStations": [],

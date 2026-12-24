@@ -17877,6 +17877,192 @@
 },
 "Bransouze": {
 "name": "ブランソウゼ"
+},
+"Brno-Husovice": {
+"name": "ブルノ・フソヴィツェ"
+},
+"Kyjice": {
+"name": "キイツェ"
+},
+"Hesov": {
+"name": "ヘソフ"
+},
+"Čtyři Dvory": {
+"name": "チティジ・ドヴォリ"
+},
+"Odstavné S": {
+"name": "オドスタヴネー・ス"
+},
+"Most 1": {
+"name": "モスト・1"
+},
+"Jeníkov u Duchcova": {
+"name": "イェニーコフ・ウ・ドゥフツォヴァ"
+},
+"Plzeň-Koterov": {
+"name": "プルゼニ・コテロフ"
+},
+"Trojany": {
+"name": "トロヤニ"
+},
+"Praha-Bubeneč": {
+"name": "プラハ・ブベネチ"
+},
+"Dobrovice město": {
+"name": "ドブロヴィツェ・市内"
+},
+"Petřkovice": {
+"name": "ペトシュコヴィツェ"
+},
+"Praha-Hloubětín": {
+"name": "プラハ・フロウビェティーン"
+},
+"Staré Kladno": {
+"name": "スタレー・クラドノ"
+},
+"Praha-Karlín přístav": {
+"name": "プラハ・カルリーン・プシースタフ"
+},
+"Karviná-Doly": {
+"name": "カルヴィナー・ドリ"
+},
+"replika tramvajové zastávky v Žatci": {
+"name": "レプリカ・トラムヴァヨヴェー・ザスターフキ・フ・ジャトツィ"
+},
+"Levín": {
+"name": "レヴィーン"
+},
+"Habřina": {
+"name": "ハブジナ"
+},
+"Levínské Petrovice": {
+"name": "レヴィーンスケー・ペトロヴィツェ"
+},
+"Mukařov": {
+"name": "ムカジョフ"
+},
+"Verneřice": {
+"name": "ヴェルネジツェ"
+},
+"Vápenný Podol": {
+"name": "ヴァーペンニー・ポドル"
+},
+"Brandov": {
+"name": "ブランドフ"
+},
+"Ostrava báňské": {
+"name": "オストラヴァ・バーニスケー"
+},
+"Důl Staříč": {
+"name": "ドゥール・スタジーチ"
+},
+"Vysoké Veselí": {
+"name": "ヴィソケー・ヴェセリー"
+},
+"Kateřinky": {
+"name": "カテジンキ"
+},
+"Ostrava-Hrušov": {
+"name": "オストラヴァ・フルショフ"
+},
+"Slapany": {
+"name": "スラパニ"
+},
+"Praha jih": {
+"name": "プラハ・南"
+},
+"Předávací Praha-východ": {
+"name": "プシェダーヴァツィー・プラハ・東"
+},
+"Prostřední Suchá": {
+"name": "プロストシェドニー・スハー"
+},
+"podzemní vládní kryt na Klárově": {
+"name": "ポドゼムニー・ヴラードニー・クリト・ナ・クラーロヴィェ"
+},
+"staré Velké Meziříčí": {
+"name": "スタレー・ヴェルケー・メジジーチー"
+},
+"Chabařovice": {
+"name": "ハバジョヴィツェ"
+},
+"Děčín západ": {
+"name": "ジェチーン・西"
+},
+"Dubňany": {
+"name": "ドゥブニャニ"
+},
+"Jaroměř - nákladní": {
+"name": "ヤロムニェシュ・ナークラドニー"
+},
+"Drásov": {
+"name": "ドラーソフ"
+},
+"Brno – odstavné": {
+"name": "ブルノ・オドスタヴネー"
+},
+"Oldřichov u Duchcova": {
+"name": "オルジホフ・ウ・ドゥフツォヴァ"
+},
+"Želetice": {
+"name": "ジェレティツェ"
+},
+"Dražůvky": {
+"name": "ドラジューフキ"
+},
+"Praha-Malešice": {
+"name": "プラハ・マレシツェ"
+},
+"Veverská Bítýška": {
+"name": "ヴェヴェルスカー・ビーティーシュカ"
+},
+"Dolní Hamry": {
+"name": "ドルニー・ハムリ"
+},
+"Sázava-Velká Losenice": {
+"name": "サーザヴァ・ヴェルカー・ロセニツェ"
+},
+"Těšice": {
+"name": "チェシツェ"
+},
+"Tištín": {
+"name": "ティシュティーン"
+},
+"Koválovice-Osíčany": {
+"name": "コヴァーロヴィツェ・オシーチャニ"
+},
+"Prasklice": {
+"name": "プラスクリツェ"
+},
+"Uhřice u Kroměříže": {
+"name": "ウフジツェ・ウ・クロムニェジージェ"
+},
+"Morkovice": {
+"name": "モルコヴィツェ"
+},
+"Orlová": {
+"name": "オルロヴァー"
+},
+"Soubor věcí bývalého Severozápadní dráhy": {
+"name": "ソウボル・ヴィェツィー・ビーヴァレーホ・セヴェロザーパドニー・ドラーヒ"
+},
+"Vávrovice cukrovar": {
+"name": "ヴァーヴロヴィツェ・製糖工場"
+},
+"Horní Benešov": {
+"name": "ホルニー・ベネショフ"
+},
+"Vratislavice nad Nisou kyselka": {
+"name": "ヴラティスラヴィツェ・ナド・ニソウ・キセルカ"
+},
+"Dětřichov u Frýdlantu": {
+"name": "ジェトシホフ・ウ・フリードラントゥ"
+},
+"Kunratice u Frýdlantu": {
+"name": "クンラティツェ・ウ・フリードラントゥ"
+},
+"Praha-Karlín": {
+"name": "プラハ・カルリーン"
 }
 },
 "dropStations": [

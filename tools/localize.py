@@ -39,7 +39,7 @@ def apply(root,region,ls):
         k=s.get('native') or s['name'];v=SO.get(k,{});own=jn(s['han']) if s.get('han') and not HG.search(s['han']) else None
         if O.get('prefer')=='ja' and not HG.search(s['name']):   # 登録済みの日本語名を優先。「フェギ(回基)」のような形は漢字だけにする
             q=re.search('[(（]([^)）]+)',s['name']);q=q[1] if q else s['name'];own=jn(re.sub('駅$','',q))
-        old=v.get('old') if not v.get('on') or line in v['on'] else None;n=v.get('name') or own or han.get(k) or (jn(s['name']) if not HG.search(s['name']) else k)
+        old=v.get('old') if not v.get('on') or line in v['on'] else None;n=(jn(s['name']) if s.get('jw') else None) or v.get('name') or own or han.get(k) or (jn(s['name']) if not HG.search(s['name']) else k)
         if HG.search(n): n=kana(re.sub(r'\(.*?\)|역$','',n).strip()) or n
         if O.get('script')=='zh': n=re.sub(r'\s*[/]?\s*[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff\ufb50-\ufdff\ufe70-\ufeff\u0f00-\u0fff\u1800-\u18af\u200b-\u200f].*$','',n) or n;n=re.sub(r'\s*(駅|站)?[（(](廃止|廃棄|在建|予留|預留|建設中|規劃中|規画中|計画中|预留|予留|封閉改造中|待建|暂定|暫定|建设中|未開通)[)）]$','',n)
         r=dict(name=n,ll=s['ll'],status='abolished' if '폐지' in k else s['status'],rank=v.get('rank',s['rank']),_k=k,_x=(k,s.get('en')))

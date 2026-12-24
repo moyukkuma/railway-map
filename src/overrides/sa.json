@@ -1,0 +1,996 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がない線（東部州）": {
+"name": "名前の登録がない線（東部州）",
+"color": "#7a8a9a",
+"text": "石油の地方の線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"南北線（リヤド〜ハーイル〜クライヤート）": {
+"name": "南北線（リヤド〜ハーイル〜クライヤート）",
+"color": "#2a8a5a",
+"text": "2017年に開業した、北の砂漠を通って、ヨルダンの国境の近くへ行く、約1,250kmの長い線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Haramain high-speed rail": {
+"name": "ハラマイン高速線（メッカ〜ジッダ〜メディナ）",
+"color": "#d0302a",
+"text": "2018年10月に開業した、イスラム教の2つの聖地を結ぶ、時速300kmの高速線です。砂漠の砂とたたかいながら走ります。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Haramain high-speed rail (Jeddah Airport branch line)": {
+"name": "ハラマイン高速線（メッカ〜ジッダ〜メディナ）",
+"color": "#d0302a",
+"text": "2018年10月に開業した、イスラム教の2つの聖地を結ぶ、時速300kmの高速線です。砂漠の砂とたたかいながら走ります。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"قطار الحرمين السريع": {
+"name": "ハラマイン高速線（メッカ〜ジッダ〜メディナ）",
+"color": "#d0302a",
+"text": "2018年10月に開業した、イスラム教の2つの聖地を結ぶ、時速300kmの高速線です。砂漠の砂とたたかいながら走ります。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Dammam–Riyadh 2": {
+"name": "ダンマーム〜ホフーフ〜リヤド線",
+"color": "#1a5ab0",
+"text": "1951年に開業した、石油の街と首都を結ぶ、国でいちばん早い本格的な線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Line 1": {
+"name": "リヤド・メッカの地下鉄の線路",
+"color": "#8a8ab0",
+"text": "地下鉄の、工事中の線や、名前だけの短い区間です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Riyadh–Az Zabirah": {
+"name": "南北線（リヤド〜ハーイル〜クライヤート）",
+"color": "#2a8a5a",
+"text": "2017年に開業した、北の砂漠を通って、ヨルダンの国境の近くへ行く、約1,250kmの長い線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"الخط الثاني للمؤسسة العامة للخطوط الحديدية": {
+"name": "ダンマーム〜ホフーフ〜リヤド線",
+"color": "#1a5ab0",
+"text": "1951年に開業した、石油の街と首都を結ぶ、国でいちばん早い本格的な線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"قطار الجبيل": {
+"name": "りん鉱石・ジュバイルの線",
+"color": "#8a8a3a",
+"text": "北の砂漠のりん鉱石とボーキサイトを、ペルシア湾の港へ運ぶ、2011年ごろに開業した線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"قطار الجبيل الدمام": {
+"name": "りん鉱石・ジュバイルの線",
+"color": "#8a8a3a",
+"text": "北の砂漠のりん鉱石とボーキサイトを、ペルシア湾の港へ運ぶ、2011年ごろに開業した線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"قطار الدمام - الخط الأول": {
+"name": "ダンマーム〜ホフーフ〜リヤド線",
+"color": "#1a5ab0",
+"text": "1951年に開業した、石油の街と首都を結ぶ、国でいちばん早い本格的な線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"قطار الشمال": {
+"name": "南北線（リヤド〜ハーイル〜クライヤート）",
+"color": "#2a8a5a",
+"text": "2017年に開業した、北の砂漠を通って、ヨルダンの国境の近くへ行く、約1,250kmの長い線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"قطار الشمال الجنوب": {
+"name": "南北線（リヤド〜ハーイル〜クライヤート）",
+"color": "#2a8a5a",
+"text": "2017年に開業した、北の砂漠を通って、ヨルダンの国境の近くへ行く、約1,250kmの長い線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Highland tunnel": {
+"name": "ネオムの高速線（ザ・ライン・工事中）",
+"color": "#9a6ac0",
+"text": "砂漠の中に、まっすぐな長い街「ザ・ライン」を造る計画の、地下の高速の鉄道です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Jubail - Dammam Railway": {
+"name": "りん鉱石・ジュバイルの線",
+"color": "#8a8a3a",
+"text": "北の砂漠のりん鉱石とボーキサイトを、ペルシア湾の港へ運ぶ、2011年ごろに開業した線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Mecca Metro (Under Construction)": {
+"name": "リヤド・メッカの地下鉄の線路",
+"color": "#8a8ab0",
+"text": "地下鉄の、工事中の線や、名前だけの短い区間です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Neom Spine railway": {
+"name": "ネオムの高速線（ザ・ライン・工事中）",
+"color": "#9a6ac0",
+"text": "砂漠の中に、まっすぐな長い街「ザ・ライン」を造る計画の、地下の高速の鉄道です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Orange Line": {
+"name": "短い線・近道の線（サウジアラビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Red Line": {
+"name": "短い線・近道の線（サウジアラビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Saudi Bahrani Cement Factory Spur": {
+"name": "短い線（サウジアラビア）",
+"color": "#8a96a0",
+"text": "工場への短い線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"Saudi Bahrani Siding": {
+"name": "短い線（サウジアラビア）",
+"color": "#8a96a0",
+"text": "工場への短い線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"المسار الأحمر": {
+"name": "短い線・近道の線（サウジアラビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"المسار الازرق": {
+"name": "リヤド・メッカの地下鉄の線路",
+"color": "#8a8ab0",
+"text": "地下鉄の、工事中の線や、名前だけの短い区間です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"المسار البرتقالي": {
+"name": "短い線・近道の線（サウジアラビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"المسار البنفسجي": {
+"name": "短い線・近道の線（サウジアラビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"المسارين 4 و 6": {
+"name": "短い線・近道の線（サウジアラビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"خط سكة حديد الشمال": {
+"name": "短い線・近道の線（サウジアラビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"سكة حديد الحجاز القديمة": {
+"name": "ヒジャーズ鉄道（タブーク〜メディナ・廃止）",
+"color": "#a0402a",
+"text": "オスマン帝国が1908年に、聖地メディナまで造った、線路の幅1050mmの鉄道です。第一次世界大戦でこわされ、砂漠に、機関車や駅の跡が残っています。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"صلاح الدين الأيوبي": {
+"name": "リヤド・メッカの地下鉄の線路",
+"color": "#8a8ab0",
+"text": "地下鉄の、工事中の線や、名前だけの短い区間です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"قطار الشمال الجوف القريات": {
+"name": "南北線（リヤド〜ハーイル〜クライヤート）",
+"color": "#2a8a5a",
+"text": "2017年に開業した、北の砂漠を通って、ヨルダンの国境の近くへ行く、約1,250kmの長い線です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"قطار المشاعر": {
+"name": "メッカ巡礼鉄道（マシャーイル線）",
+"color": "#2a9a9a",
+"text": "2010年11月に開業した、1年のうち巡礼の数日間だけ、何百万人もの人を運ぶ電車です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"محطة مترو بارك آند رايد - 1Y1": {
+"name": "短い線・近道の線（サウジアラビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"نفق البغاز": {
+"name": "そのほかの廃線（サウジアラビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"メッカ|subway|S": {
+"name": "メッカ巡礼鉄道（マシャーイル線）",
+"color": "#2a9a9a",
+"text": "2010年11月に開業した、1年のうち巡礼の数日間だけ、何百万人もの人を運ぶ電車です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"リヤド|light_rail|Princess Nora bint Abdul Rahman University Automated People Mover": {
+"name": "ヌーラ王女大学の電車",
+"color": "#c06a9a",
+"text": "女の人のための、世界でもとくに大きな大学の中を走る、無人の電車です。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"リヤド|subway|1": {
+"name": "リヤド・メトロ 1号線",
+"color": "#1a5ab0",
+"text": "2024年12月に開業した、運転する人のいない地下鉄です。全部で6つの線、約176kmがいっぺんに造られました。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"リヤド|subway|2": {
+"name": "リヤド・メトロ 2号線",
+"color": "#2a8a4a",
+"text": "2024年12月に開業した、運転する人のいない地下鉄です。全部で6つの線、約176kmがいっぺんに造られました。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"リヤド|subway|3": {
+"name": "リヤド・メトロ 3号線",
+"color": "#d08a1a",
+"text": "2024年12月に開業した、運転する人のいない地下鉄です。全部で6つの線、約176kmがいっぺんに造られました。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"リヤド|subway|4": {
+"name": "リヤド・メトロ 4号線",
+"color": "#7a4a9a",
+"text": "2024年12月に開業した、運転する人のいない地下鉄です。全部で6つの線、約176kmがいっぺんに造られました。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"リヤド|subway|5": {
+"name": "リヤド・メトロ 5号線",
+"color": "#2a9ab0",
+"text": "2024年12月に開業した、運転する人のいない地下鉄です。全部で6つの線、約176kmがいっぺんに造られました。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+},
+"リヤド|subway|6": {
+"name": "リヤド・メトロ 6号線",
+"color": "#a05a2a",
+"text": "2024年12月に開業した、運転する人のいない地下鉄です。全部で6つの線、約176kmがいっぺんに造られました。",
+"src": [
+[
+"Rail transport in Saudi Arabia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saudi_Arabia"
+]
+]
+}
+},
+"stations": {
+"قطار الحرمين السريع - مكة": {
+"name": "ハラメン・ハイ・スピード・鉄道・メッカ"
+},
+"قطار الحرمين السريع - مطار الملك عبدالعزيز الدولي": {
+"name": "ハラメン・ハイ・スピード・鉄道・キング・アブドゥルアズィーズ・国際空港"
+},
+"قطار الحرمين السريع - السليمانية - جدة": {
+"name": "ハラメン・ハイ・スピード・鉄道・アル・スリマニヤ・ジッダ"
+},
+"King Abdullah Economic City": {
+"name": "キング・アブドゥッラー・エコノミック・シティ"
+},
+"قطار الحرمين السريع - المدينة المنورة": {
+"name": "ハラメン・ハイ・スピード・鉄道・メディナ"
+},
+"محطة الخرج": {
+"name": "アル・ハルジュ"
+},
+"محطة حرض": {
+"name": "ハラド"
+},
+"محطة قطار الشمال بالرياض": {
+"name": "リヤド・北"
+},
+"AZ10 TSMG": {
+"name": "AZ10・TSMG"
+},
+"Abqaiq": {
+"name": "アブケク"
+},
+"المؤسسة العامة للخطوط الحديدية": {
+"name": "アル・フフフ"
+},
+"محطة سكة حديد الرياض": {
+"name": "リヤド"
+},
+"حائل": {
+"name": "ヘイル"
+},
+"القريات": {
+"name": "アル・クライヤト"
+},
+"الجوف": {
+"name": "アル・ジャウフ"
+},
+"القصيم": {
+"name": "アル・カシム"
+},
+"محطة المجمعة": {
+"name": "マイマ"
+},
+"محطة طريق جدة": {
+"name": "ジッダ通り"
+},
+"جامعة الملك سعود": {
+"name": "キング・ソード大学"
+},
+"ساب": {
+"name": "SABB"
+},
+"محطة مترو د.سليمان الحبيب": {
+"name": "スライマーン・アル・ハビーブ博士"
+},
+"د. سليمان الحبيب": {
+"name": "ドル・スレマン・アル・ハビブ・グループ"
+},
+"مركز الملك عبدالله المالي": {
+"name": "キング・アブドゥッラー・ファイナンシャル・ディストリクト"
+},
+"الدار البيضاء": {
+"name": "アド・ダル・アル・ベダ"
+},
+"العزيزية": {
+"name": "アル・アジジア"
+},
+"سكيرينه": {
+"name": "スキリナ"
+},
+"محطة النقل العام": {
+"name": "交通・センター"
+},
+"مستشفى الإيمان": {
+"name": "アル・イマン病院"
+},
+"منفوحة": {
+"name": "マンフハ"
+},
+"النسيم": {
+"name": "アンナスィーム"
+},
+"محطة مترو النسيم": {
+"name": "アンナスィーム"
+},
+"محطة محيط": {
+"name": "ムヒト"
+},
+"محطة حفيرة": {
+"name": "ハフィラ"
+},
+"محطة بواطة": {
+"name": "ブワタ"
+},
+"محطة العنقاء": {
+"name": "アル・アンカ"
+},
+"محطة البوير": {
+"name": "アル・ブワイル"
+},
+"إصطبل عنتر": {
+"name": "イスタブル・アンタール"
+},
+"أبو النعم": {
+"name": "アブー・アン・ナアム"
+},
+"محطة جذَّاعة": {
+"name": "ジャダア"
+},
+"هدية": {
+"name": "ハディヤ"
+},
+"المدرج": {
+"name": "アル・ムダライ"
+},
+"ويبان": {
+"name": "ワイバン"
+},
+"طويرة": {
+"name": "トゥワイラ"
+},
+"البئر الجديد": {
+"name": "アル・ビル・アル・ジャディド"
+},
+"قلعة زمرد": {
+"name": "カラト・ズムルド"
+},
+"سهل المطران": {
+"name": "サール・アル・マトラン"
+},
+"مشهد": {
+"name": "マシュハド"
+},
+"البدائع": {
+"name": "アル・バデ"
+},
+"Mada'in Saleh": {
+"name": "マデン・セーレッ"
+},
+"أبو طاقة": {
+"name": "アブー・タカ"
+},
+"الأثيلي": {
+"name": "アル・ウタイリ"
+},
+"الأخضر": {
+"name": "アル・アフダル"
+},
+"الأسعد": {
+"name": "アル・アサド"
+},
+"الأوجرية": {
+"name": "アル・アウジャリヤ"
+},
+"الخميس": {
+"name": "アル・ハミス"
+},
+"الدار الحمراء": {
+"name": "アド・ダル・アル・ハムラ"
+},
+"المحتطب": {
+"name": "アル・ムフタタブ"
+},
+"المزحم": {
+"name": "アル・マズハム"
+},
+"المصطبغة": {
+"name": "アル・ムスタバガ"
+},
+"المطلع": {
+"name": "アル・ムタラ"
+},
+"برك": {
+"name": "バーク"
+},
+"خشم صنع": {
+"name": "ハシュム・サナ"
+},
+"ذات الحاج": {
+"name": "ザト・アル・ハッジ"
+},
+"قلعة المعظم": {
+"name": "カラト・アル・ムアザム"
+},
+"Halat Ammar Post": {
+"name": "ハラト・アマル・ポスト"
+},
+"Bir bin Hermas": {
+"name": "ビル・ビン・ヘルマス"
+},
+"Al-Hazm": {
+"name": "アル・ハズム"
+},
+"Tabuk": {
+"name": "タブク"
+},
+"Grain Al-Ghazal": {
+"name": "グレイン・アル・ガザル"
+},
+"Al-Mustabgha": {
+"name": "アル・ムスタブガ"
+},
+"Khanzeera": {
+"name": "ハンゼエラ"
+},
+"Al-Thamayel": {
+"name": "アル・タマイェル"
+},
+"Al-Uthaib": {
+"name": "アル・ウテブ"
+},
+"Al-Ula": {
+"name": "アル・ウラ"
+},
+"Al-Hafeerah": {
+"name": "アル・ハフェエラ"
+},
+"طريق هارون الرشيد": {
+"name": "ハルン・アル・ラシード通り"
+},
+"محطة مترو هارون الرشيد": {
+"name": "ハールーン・アッラシード"
+},
+"جامع الراجحي": {
+"name": "アル・ライヒ・グランド・モスク"
+},
+"محطة عرفات رقم 1": {
+"name": "アラファト・1"
+},
+"محطة عرفات رقم 2": {
+"name": "アラファト・2"
+},
+"محطة عرفات رقم 3": {
+"name": "アラファト・3"
+},
+"محطة مزدلفة رقم 1": {
+"name": "ムズダリファ・駅・1"
+},
+"محطة مزدلفة رقم 2": {
+"name": "ムズダリファ・駅・2"
+},
+"محطة مزدلفة رقم 3": {
+"name": "ムズダリファ・駅・3"
+},
+"محطة منى رقم 1": {
+"name": "ミナー・駅・1"
+},
+"محطة منى رقم 2": {
+"name": "ミナー・駅・2"
+},
+"قطار المشاعر - محطة منى 3 - الجمرات": {
+"name": "ジャマラト"
+},
+"Metro Station A1": {
+"name": "メトロ・駅・A1"
+},
+"Metro Station A2": {
+"name": "メトロ・駅・A2"
+},
+"Metro Station A3": {
+"name": "メトロ・駅・A3"
+},
+"Metro Station A4": {
+"name": "メトロ・駅・A4"
+},
+"Metro Station A5": {
+"name": "メトロ・駅・A5"
+},
+"Metro Station A6": {
+"name": "メトロ・駅・A6"
+},
+"Metro Station A7": {
+"name": "メトロ・駅・A7"
+},
+"Metro Station A8": {
+"name": "メトロ・駅・A8"
+},
+"Metro Station A9": {
+"name": "メトロ・駅・A9"
+},
+"Metro Station A10": {
+"name": "メトロ・駅・A10"
+},
+"Metro Station F1": {
+"name": "メトロ・駅・F1"
+},
+"Metro Station F2": {
+"name": "メトロ・駅・F2"
+},
+"Metro Station S2": {
+"name": "メトロ・駅・S2"
+},
+"Metro Station S1": {
+"name": "メトロ・駅・S1"
+},
+"المروج": {
+"name": "アル・ムロオイ"
+},
+"محطة حي الملك فهد": {
+"name": "キング・ファハド・ディストリクト"
+},
+"محطة حي الملك فهد 2": {
+"name": "キング・ファハド・ディストリクト・2"
+},
+"محطة": {
+"name": "STC"
+},
+"محطة الورود 2": {
+"name": "アル・ウルド・2"
+},
+"محطة العروبة": {
+"name": "アル・ウルバ"
+},
+"مصرف الانماء": {
+"name": "アル・インマ・バンク"
+},
+"بنك البلاد": {
+"name": "バンク・アル・ビラド"
+},
+"مكتبة الملك فهد": {
+"name": "キング・ファハド・ライブラリー"
+},
+"وزارة الداخلية": {
+"name": "ミニストリー・オブ・インテリア"
+},
+"المربع": {
+"name": "アル・ムオラバ"
+},
+"الجوزات": {
+"name": "パスポート・デパートメント"
+},
+"المتحف الوطني": {
+"name": "ナショナル・博物館"
+},
+"البطحاء": {
+"name": "アル・バタ"
+},
+"محطة قصر الحكم": {
+"name": "カース・アル・ホクム"
+},
+"محطة العود": {
+"name": "アル・オウド"
+},
+"محطة سكيرينه": {
+"name": "スキリナ"
+},
+"محطة منفوحة": {
+"name": "マンフハ"
+},
+"محطة مستشفى الإيمان": {
+"name": "アル・イマン病院"
+},
+"واحة الملك سلمان": {
+"name": "キング・サルマン・オアシス"
+},
+"مدينة الملك عبد العزيز للعلوم والتقنية": {
+"name": "キング・アブドゥルアズィーズ・シティ・フォル・サイエンス・・テクノロジー"
+},
+"التخصصي": {
+"name": "アト・タハスシ"
+},
+"الورود": {
+"name": "アル・ウルド"
+},
+"طريق الملك عبدالعزيز": {
+"name": "キング・アブドゥルアズィーズ通り"
+},
+"وزارة التعليم": {
+"name": "ミニストリー・オブ・エデュケーション"
+},
+"النزهة": {
+"name": "アン・ヌズハ"
+},
+"محطة معارض الرياض": {
+"name": "リヤド・エキシビション・センター"
+},
+"طريق خالد بن الوليد": {
+"name": "カリッド・ビン・アル・ウェアリード通り"
+},
+"الحمراء": {
+"name": "アル・ハムラ"
+},
+"الخليج": {
+"name": "アル・ハレエジュ"
+},
+"سيتي سنتر": {
+"name": "シティ・中心・イシュビリヤ"
+},
+"استاد الملك فهد": {
+"name": "キング・ファハドスタジアム"
+},
+"طويق": {
+"name": "トゥウェク"
+},
+"محطة الدوح": {
+"name": "アド・ドゥ"
+},
+"المحطة الغربية": {
+"name": "ウェスタン"
+},
+"شارع عائشة بنت أبي بكر": {
+"name": "エシャ・ビント・アビ・バクル通り"
+},
+"محطة ظهرة البديعة": {
+"name": "ザフラト・アル・バディア"
+},
+"سلطانة Sultanah": {
+"name": "スルタナ"
+},
+"سلطانة": {
+"name": "スルタナ"
+},
+"الجرادية": {
+"name": "アル・ジャラディヤ"
+},
+"مجمع المحاكم": {
+"name": "コーツ・コンプレックス"
+},
+"الحلة": {
+"name": "アル・ヒラ"
+},
+"المرقب": {
+"name": "アル・マルガブ"
+},
+"الصالحية": {
+"name": "アス・サルヒヤ"
+},
+"الصناعية الأولى": {
+"name": "ファースト・工業・シティ"
+},
+"سكة الحديد": {
+"name": "鉄道"
+},
+"الملز": {
+"name": "アル・マラズ"
+},
+"محطة حي جرير": {
+"name": "ジャリル・ディストリクト"
+},
+"محطة جامع الراجحي": {
+"name": "アル・ライヒ・グランド・モスク"
+},
+"شارع حسان بن ثابت": {
+"name": "ハッサン・イブン・タビト通り"
+},
+"خشم العان": {
+"name": "ハシュム・アル・アン"
+},
+"الربيع": {
+"name": "アル・ラビ"
+},
+"طريق عثمان بن عفان": {
+"name": "ウトマン・ビン・アファン通り"
+},
+"SABIC": {
+"name": "サビク"
+},
+"محطة جامعة الاميره نوره 1": {
+"name": "PNU・1"
+},
+"محطة جامعة الاميره نوره 2": {
+"name": "PNU・2"
+},
+"Airport T5": {
+"name": "T5空港"
+},
+"Airport T3-4": {
+"name": "T3・4空港"
+},
+"Airport T1-2": {
+"name": "T1・2空港"
+},
+"صلاح الدين": {
+"name": "サラハディン"
+},
+"السليمانية": {
+"name": "アス・スリマニヤ"
+},
+"الضباب": {
+"name": "アド・ザバブ"
+},
+"ميدان أبو ظبي": {
+"name": "アブー・ザビ広場"
+},
+"نادي الضباط": {
+"name": "オフィサーズ・クラブ"
+},
+"المؤسسة العامة للتأمينات الاجتماعية": {
+"name": "GOSI"
+},
+"الوزارات": {
+"name": "アル・ウィザラト"
+},
+"وزارة الدفاع": {
+"name": "ミニストリー・オブ・ディフェンス"
+},
+"وزاره البيئة والمياه والزراعة": {
+"name": "メワ"
+},
+"وزارة المالية": {
+"name": "ミニストリー・オブ・ファイナンス"
+},
+"As Salam": {
+"name": "アス・サラム"
+},
+"Khurais Road": {
+"name": "フレス通り"
+},
+"Al Andalus": {
+"name": "アル・アンダルス"
+},
+"اليرموك": {
+"name": "アル・ヤルムク"
+},
+"Granadia": {
+"name": "グラナディア"
+},
+"Medina": {
+"name": "メディナ"
+},
+"محطة قطار الدمام": {
+"name": "ダンマーム"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（サウジアラビア）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（サウジアラビア）",
+"cities": [
+[
+"南北線（リヤド〜ハーイル〜クライヤート）",
+39.0,
+31.5
+],
+[
+"南北線（リヤド〜ハーイル〜クライヤート）",
+44.0,
+27.5
+],
+[
+"南北線（リヤド〜ハーイル〜クライヤート）",
+47.0,
+24.5
+],
+[
+"南北線（リヤド〜ハーイル〜クライヤート）",
+43.0,
+27.0
+],
+[
+"名前の登録がない線（東部州）",
+49.5,
+25.5
+],
+[
+"名前の登録がない線（東部州）",
+50.0,
+26.2
+],
+[
+"名前の登録がない線（東部州）",
+49.0,
+27.4
+]
+]
+}
+]
+}

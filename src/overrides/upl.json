@@ -17117,6 +17117,219 @@
 },
 "Dalton Depot": {
 "name": "ダルトン・デポット"
+},
+"Madison": {
+"name": "マディソン"
+},
+"Morris": {
+"name": "モリス"
+},
+"Osage City": {
+"name": "オーセージ・シティ"
+},
+"Marysville": {
+"name": "マリスビル"
+},
+"Sylvan Grove": {
+"name": "シルバン・グローブ"
+},
+"Canton": {
+"name": "カントン"
+},
+"Milan": {
+"name": "ミラン"
+},
+"Green City Railroad": {
+"name": "グリーン・シティ鉄道"
+},
+"Emporia": {
+"name": "エンポリア"
+},
+"Albert Lea": {
+"name": "アルバート・リー"
+},
+"Council Grove Missouri, Kansas and Texas": {
+"name": "カウンシル・グローブ・ミズーリ・カンザス・テキサス"
+},
+"Rock Island": {
+"name": "ロック・アイランド"
+},
+"Union Pacific": {
+"name": "ユニオン・パシフィック"
+},
+"CGW": {
+"name": "CGW"
+},
+"Breda": {
+"name": "ブレーダ"
+},
+"Sheldon Train": {
+"name": "シェルドン・トレイン"
+},
+"Duluth & Iron Range Railroad Museum": {
+"name": "ダルース・アイアン・レンジ鉄道博物館"
+},
+"Fort Dodge Train": {
+"name": "フォート・ドッジ・トレイン"
+},
+"Barrett": {
+"name": "バレット"
+},
+"Boonville": {
+"name": "ブーンビル"
+},
+"Milwaukee Railroad Passenger": {
+"name": "ミルウォーキー鉄道・パッセンジャー"
+},
+"Dubuque": {
+"name": "ダビューク"
+},
+"Carrollton": {
+"name": "カロールトン"
+},
+"Finlayson": {
+"name": "フィンレイズン"
+},
+"Rushford": {
+"name": "ラッシュフォード"
+},
+"Aberdeen": {
+"name": "アバディーン"
+},
+"Brookings": {
+"name": "ブルーキング"
+},
+"Fairbury Rock Island and Freight House": {
+"name": "フェアビュリー・ロック・アイランド・フレイト・ハウス"
+},
+"Grand Island": {
+"name": "グランドアイランド"
+},
+"Moines Union": {
+"name": "モインズ・ユニオン"
+},
+"Minburn Railroad": {
+"name": "ミンバーン鉄道"
+},
+"Wichita Union": {
+"name": "ウィチタ・ユニオン"
+},
+"Chicago, Burlington Northern and Quincy": {
+"name": "シカゴ・バーリントン・ノーザン・クインシー"
+},
+"Chicago, Milwaukee, St. Paul and Pacific Railroad": {
+"name": "シカゴ・ミルウォーキー・セントポール・パシフィック鉄道"
+},
+"Chicago, Rock Island and Pacific Railroad-Wilton": {
+"name": "シカゴ・ロック・アイランド・パシフィック鉄道・ウィルトン"
+},
+"Chicago, Rock Island and Pacific Railroad Passenger": {
+"name": "シカゴ・ロック・アイランド・パシフィック鉄道・パッセンジャー"
+},
+"Java": {
+"name": "ジャバ"
+},
+"Moose Lake": {
+"name": "ムース・レイク"
+},
+"Minneapolis Great Northern": {
+"name": "ミネアポリス・グレート・ノーザン"
+},
+"Marion": {
+"name": "マリオン"
+},
+"West Liberty": {
+"name": "ウェスト・リバティー"
+},
+"Fergus Falls": {
+"name": "フェルグス・フォールズ"
+},
+"Fargo and Southern": {
+"name": "ファーゴ・サザン"
+},
+"Utica": {
+"name": "ユーティカ"
+},
+"Pipestone": {
+"name": "パイプストーン"
+},
+"Faribault": {
+"name": "ファリバルト"
+},
+"Sioux Falls": {
+"name": "スーフォールズ"
+},
+"Beatrice": {
+"name": "ビートリス"
+},
+"Scott City": {
+"name": "スコット・シティ"
+},
+"Fulda Museum": {
+"name": "フルダ博物館"
+},
+"Council Bluffs Transfer": {
+"name": "カウンシルブラフス・トランスファー"
+},
+"Pollock": {
+"name": "ポロック"
+},
+"Missouri, Iowa & Nebraska Railway Co. Depot-Weldon": {
+"name": "ミズーリ・アイオワ・ネブラスカ鉄道・コー・デポット・ウェルドン"
+},
+"Rock Island Passenger": {
+"name": "ロック・アイランド・パッセンジャー"
+},
+"Chicago, Rock Island and Pacific Passenger Depot-Pella": {
+"name": "シカゴ・ロック・アイランド・パシフィック・パッセンジャー・デポット・ペラ"
+},
+"Dubuque Freight House": {
+"name": "ダビューク・フレイト・ハウス"
+},
+"Walker": {
+"name": "ウォーカー"
+},
+"Moines Western Railway Freight House": {
+"name": "モインズ・ウェスタン鉄道・フレイト・ハウス"
+},
+"Chicago, Burlington and Quincy Railroad": {
+"name": "シカゴ・バーリントン・クインシー鉄道"
+},
+"Chicago, Milwaukee, St. Paul and Pacific": {
+"name": "シカゴ・ミルウォーキー・セントポール・パシフィック"
+},
+"Chicago, Milwaukee, St. Paul and Pacific and Lunchroom": {
+"name": "シカゴ・ミルウォーキー・セントポール・パシフィック・ランクルーム"
+},
+"Chicago, Milwaukee and St. Paul Freight House": {
+"name": "シカゴ・ミルウォーキー・セントポール・フレイト・ハウス"
+},
+"Cotton Belt Freight": {
+"name": "コットン・ベルト・フレイト"
+},
+"WCF & N Center Point and Substation": {
+"name": "WCF・N・センター・ポイント・サブステーション"
+},
+"Princeton": {
+"name": "プリンストン"
+},
+"Wahoo Burlington": {
+"name": "ウォーフー・バーリントン"
+},
+"Virginia": {
+"name": "バージニア"
+},
+"East Des Moines Union": {
+"name": "イースト・デモイン・ユニオン"
+},
+"Wilton, North Dakota Soo Line": {
+"name": "ウィルトン・ノース・ダコタ・スー線"
+},
+"Tower Train Museum": {
+"name": "タワー・トレイン博物館"
+},
+"Omaha Union": {
+"name": "オマハ・ユニオン"
 }
 },
 "drop": [],

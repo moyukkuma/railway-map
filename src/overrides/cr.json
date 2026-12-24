@@ -535,6 +535,18 @@
 },
 "Estación de tren propuesta Alajuela Centro": {
 "name": "トレン・プロプエスタ・アラフエラ・セントロ駅"
+},
+"Quebradas": {
+"name": "ケブラダス"
+},
+"Ciruelas": {
+"name": "シルエラス"
+},
+"Turrúcares": {
+"name": "トゥルカレス"
+},
+"La Purruja": {
+"name": "ラ・プルハ"
 }
 },
 "dropStations": [],

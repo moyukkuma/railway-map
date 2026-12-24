@@ -189,6 +189,24 @@
 },
 "Plateau": {
 "name": "プラト"
+},
+"Anyama – Centre": {
+"name": "アニャマ・中心"
+},
+"Abobo – Nord": {
+"name": "アボボ・北"
+},
+"Abobo – Banco": {
+"name": "アボボ・バンコ"
+},
+"Abobo – Université": {
+"name": "アボボ大学"
+},
+"Internationale": {
+"name": "国際"
+},
+"Adjamé – Agban": {
+"name": "アジャメ・アグバン"
 }
 },
 "dropStations": [],

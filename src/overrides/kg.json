@@ -1,0 +1,465 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"オシ・ジャララバードの線（フェルガナ盆地）": {
+"name": "オシ・ジャララバードの線（フェルガナ盆地）",
+"color": "#2a9a4a",
+"text": "南の街オシやジャララバードと、ウズベキスタンの線をつなぐ線です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"ルゴヴァヤ〜ビシュケク〜バルイクチ線": {
+"name": "ルゴヴァヤ〜ビシュケク〜バルイクチ線",
+"color": "#2a6ab0",
+"text": "カザフスタンから首都ビシュケク、イシク・クル湖へ行く、1924年に首都へ着いた線です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Bishkek 2 - Bishkek 1": {
+"name": "ルゴヴァヤ〜ビシュケク〜バルイクチ線",
+"color": "#2a6ab0",
+"text": "カザフスタンから首都ビシュケク、イシク・クル湖へ行く、1924年に首都へ着いた線です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Lugovaja - Bishkek": {
+"name": "ルゴヴァヤ〜ビシュケク〜バルイクチ線",
+"color": "#2a6ab0",
+"text": "カザフスタンから首都ビシュケク、イシク・クル湖へ行く、1924年に首都へ着いた線です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Луговая - Бишкек": {
+"name": "ルゴヴァヤ〜ビシュケク〜バルイクチ線",
+"color": "#2a6ab0",
+"text": "カザフスタンから首都ビシュケク、イシク・クル湖へ行く、1924年に首都へ着いた線です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Түрксіб": {
+"name": "トルクシブ鉄道（マイマクの区間）",
+"color": "#a0502a",
+"text": "カザフスタンの線が、国の北西のはしを通りぬける区間です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"'Five Nations Railway Corridor' proposed railway project": {
+"name": "五か国の鉄道（構想）",
+"color": "#9a9ac0",
+"text": "中国からキルギス、タジキスタン、アフガニスタンを通ってイランへ行く鉄道の構想です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Cholpon-Ata - Karakol railway": {
+"name": "イシク・クル湖の北の岸の線（計画）",
+"color": "#8aa0c0",
+"text": "観光地の湖の北を通って、カラコルへ行く線の計画です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Issyk-Kul - Tamchy - Cholpon-Ata railway": {
+"name": "イシク・クル湖の北の岸の線（計画）",
+"color": "#8aa0c0",
+"text": "観光地の湖の北を通って、カラコルへ行く線の計画です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Karakeche - Makmal": {
+"name": "南北を結ぶ線（コチコル〜カラケチェ〜マクマル・計画）",
+"color": "#8a8ac0",
+"text": "はなれている国の北と南の鉄道をつなぐ計画です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Kochkor - Karakeche": {
+"name": "南北を結ぶ線（コチコル〜カラケチェ〜マクマル・計画）",
+"color": "#8a8ac0",
+"text": "はなれている国の北と南の鉄道をつなぐ計画です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Kokand - Batken proposed railway project": {
+"name": "コーカンド〜バトケン線（構想）",
+"color": "#9a9ab0",
+"text": "ウズベキスタンからバトケンへ行く線の構想です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Балыкчы - Кочкор": {
+"name": "バルイクチ〜コチコル線",
+"color": "#7a8a4a",
+"text": "南の炭鉱の方へのばしている新しい線です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Северная транзитная Ж/Д": {
+"name": "南北を結ぶ線（コチコル〜カラケチェ〜マクマル・計画）",
+"color": "#8a8ac0",
+"text": "はなれている国の北と南の鉄道をつなぐ計画です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"Ферганский горный ж/д тоннель": {
+"name": "中国〜キルギス〜ウズベキスタン鉄道（トルガルト〜ジャララバード・工事中）",
+"color": "#e0402a",
+"text": "中国のカシュガルから、高い天山山脈をこえて、ウズベキスタンへ行く、長い間の夢だった線です。2024年12月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+],
+"future": "2030年ごろの完成をめざしています。"
+},
+"ж/д Балыкчы - Кочкор": {
+"name": "バルイクチ〜コチコル線",
+"color": "#7a8a4a",
+"text": "南の炭鉱の方へのばしている新しい線です。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+]
+},
+"ж/д Китай–Кыргызстан–Узбекистан": {
+"name": "中国〜キルギス〜ウズベキスタン鉄道（トルガルト〜ジャララバード・工事中）",
+"color": "#e0402a",
+"text": "中国のカシュガルから、高い天山山脈をこえて、ウズベキスタンへ行く、長い間の夢だった線です。2024年12月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+],
+"future": "2030年ごろの完成をめざしています。"
+},
+"ж/д туннель Нарын №1 (Джаман-Даван)": {
+"name": "中国〜キルギス〜ウズベキスタン鉄道（トルガルト〜ジャララバード・工事中）",
+"color": "#e0402a",
+"text": "中国のカシュガルから、高い天山山脈をこえて、ウズベキスタンへ行く、長い間の夢だった線です。2024年12月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+],
+"future": "2030年ごろの完成をめざしています。"
+},
+"мегамост Көк-Арт": {
+"name": "計画・工事中の短い線（キルギス）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"туннель Кош-Дөбө": {
+"name": "中国〜キルギス〜ウズベキスタン鉄道（トルガルト〜ジャララバード・工事中）",
+"color": "#e0402a",
+"text": "中国のカシュガルから、高い天山山脈をこえて、ウズベキスタンへ行く、長い間の夢だった線です。2024年12月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Kyrgyzstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kyrgyzstan"
+]
+],
+"future": "2030年ごろの完成をめざしています。"
+}
+},
+"stations": {
+"завод имени Ленина": {
+"name": "工場・レニナ"
+},
+"Бишкек 2": {
+"name": "ビシュケク・2"
+},
+"Лицей": {
+"name": "リツェイ"
+},
+"рзд. №141": {
+"name": "信号場・141"
+},
+"Кара-Балта": {
+"name": "カラ・バルタ"
+},
+"Беловодская": {
+"name": "ベロヴォドスカヤ"
+},
+"Казарма": {
+"name": "カザルマ"
+},
+"Бишкек I": {
+"name": "ビシュケク・1"
+},
+"Маловодное": {
+"name": "マロヴォドノエ"
+},
+"Сокулук": {
+"name": "ソクルク"
+},
+"Шалта": {
+"name": "シャルタ"
+},
+"Шопоков": {
+"name": "ショポコフ"
+},
+"ж/м Ала-Тоо": {
+"name": "ジ・ム・アラ・トオ"
+},
+"Первомайская": {
+"name": "ペルヴォマイスカヤ"
+},
+"3696 км": {
+"name": "3696km"
+},
+"Кайынды": {
+"name": "カウンドゥ"
+},
+"Вознесеновка": {
+"name": "ヴォズネセノフカ"
+},
+"Жоон-Дөбө": {
+"name": "ジョオン・ドボ"
+},
+"Маймак": {
+"name": "マイマク"
+},
+"Кочкор": {
+"name": "コチコル"
+},
+"Кольцо": {
+"name": "コルツォ"
+},
+"Багыш": {
+"name": "バグシュ"
+},
+"Көк-Жаңгак": {
+"name": "コク・ジャンガク"
+},
+"Восточная": {
+"name": "東"
+},
+"Товарная": {
+"name": "貨物駅"
+},
+"Карасу-Узбекский": {
+"name": "カラス・ウズベクスキー"
+},
+"Карьер": {
+"name": "カリエル"
+},
+"Кашгар": {
+"name": "カシュガル"
+},
+"Каямат-Куркол": {
+"name": "カヤマト・クルコル"
+},
+"Манас": {
+"name": "マナス"
+},
+"Рыбачье": {
+"name": "ルバチエ"
+},
+"Рыбачье-пляж": {
+"name": "ルバチエ・プリャジ"
+},
+"Токмок": {
+"name": "トクモク"
+},
+"Ивановка-1": {
+"name": "イヴァノフカ・1"
+},
+"Кант": {
+"name": "カント"
+},
+"Промзона": {
+"name": "プロムゾナ"
+},
+"38 km": {
+"name": "38km"
+},
+"Кызыл-Кия": {
+"name": "クズル・キヤ"
+},
+"14 км": {
+"name": "14km"
+},
+"20 км": {
+"name": "20km"
+},
+"25 км": {
+"name": "25km"
+},
+"381 км": {
+"name": "381km"
+},
+"398 км": {
+"name": "398km"
+},
+"Аламүдүн бекети": {
+"name": "アラムドゥン・ベケチ"
+},
+"Киршелк": {
+"name": "キルシェルク"
+},
+"Новопокровка": {
+"name": "ノヴォポクロフカ"
+},
+"Нооруз": {
+"name": "ノオルズ"
+},
+"Сельсовет": {
+"name": "セルソヴェト"
+},
+"Ош-1": {
+"name": "Ош-1"
+},
+"Ош-2": {
+"name": "Ош-2"
+},
+"Шамалды-Сай": {
+"name": "シャマルドゥ・サイ"
+},
+"Люксембург": {
+"name": "リュクセンブルグ"
+},
+"Дмитриевка": {
+"name": "ドミトリエフカ"
+},
+"Дачи": {
+"name": "ダチ"
+},
+"Покровка": {
+"name": "ポクロフカ"
+},
+"Искра": {
+"name": "イスクラ"
+},
+"Чымкоргон": {
+"name": "チュムコルゴン"
+},
+"Кемин": {
+"name": "ケミン"
+},
+"Кызыл Октябрь": {
+"name": "クズル・オクチャブリ"
+},
+"Жел-Арык": {
+"name": "ジェル・アルク"
+},
+"Разъезд №148": {
+"name": "信号場・148"
+},
+"Красный Мост": {
+"name": "クラスヌイ・モスト"
+},
+"Көк-Мойнок 2": {
+"name": "コク・モイノク・2"
+},
+"Көк - Мойнок 1": {
+"name": "コク・モイノク・1"
+},
+"ДЭУ": {
+"name": "デウ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（キルギス）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（キルギス）",
+"cities": [
+[
+"オシ・ジャララバードの線（フェルガナ盆地）",
+72.8,
+40.5
+],
+[
+"オシ・ジャララバードの線（フェルガナ盆地）",
+73.0,
+40.95
+],
+[
+"オシ・ジャララバードの線（フェルガナ盆地）",
+72.2,
+40.0
+],
+[
+"オシ・ジャララバードの線（フェルガナ盆地）",
+72.2,
+41.3
+],
+[
+"ルゴヴァヤ〜ビシュケク〜バルイクチ線",
+74.6,
+42.9
+],
+[
+"ルゴヴァヤ〜ビシュケク〜バルイクチ線",
+75.8,
+42.6
+]
+]
+}
+]
+}

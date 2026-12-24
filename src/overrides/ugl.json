@@ -21686,6 +21686,405 @@
 },
 "Carillon Park Railroad": {
 "name": "カリロン・パーク鉄道"
+},
+"Harlem CTA": {
+"name": "ハーレム・CTA"
+},
+"Oak Park CTA": {
+"name": "オーク・パーク・CTA"
+},
+"Austin CTA": {
+"name": "オースティン・CTA"
+},
+"St. Louis": {
+"name": "セントルイス"
+},
+"Cincinnati River Road": {
+"name": "シンシナティ・リバー・ロード"
+},
+"Menomonie Omaha": {
+"name": "メノモニー・オマハ"
+},
+"Gary": {
+"name": "ゲーリー"
+},
+"Pershing": {
+"name": "パーシング"
+},
+"Liberty Street": {
+"name": "リバティー・ストリート"
+},
+"Linn Street": {
+"name": "リン・ストリート"
+},
+"Brighton Place": {
+"name": "ブライトン・プレイス"
+},
+"Marshall Avenue": {
+"name": "マーシャル・アベニュー"
+},
+"Queensgate Yard": {
+"name": "クイーンスゲート・操車場"
+},
+"Hammond": {
+"name": "ハモンド"
+},
+"Pennsylvania": {
+"name": "ペンシルベニア"
+},
+"Malone Area Heritage Museum": {
+"name": "マロン・エリア・ヘリタージュ博物館"
+},
+"Crestline": {
+"name": "クレストライン"
+},
+"Green Bay": {
+"name": "グリーン・ベイ"
+},
+"Charlotte": {
+"name": "シャーロット"
+},
+"Amboy": {
+"name": "アンボーイ"
+},
+"New Carlisle": {
+"name": "ニュー・カーライル"
+},
+"Lake Street Transfer": {
+"name": "レイク・ストリート・トランスファー"
+},
+"Campbell": {
+"name": "キャンプベル"
+},
+"Cleveland": {
+"name": "クリーブランド"
+},
+"Michigan Central Railroad": {
+"name": "ミシガン・セントラル鉄道"
+},
+"Grand Rapids and Indiana Railroad": {
+"name": "グランドラピッズ・インディアナ鉄道"
+},
+"Warren": {
+"name": "ウォーレン"
+},
+"Orfordville": {
+"name": "オーフォードビル"
+},
+"Lowellville": {
+"name": "ロウエルビル"
+},
+"Chicago & Alton Train": {
+"name": "シカゴ・オルトン・トレイン"
+},
+"Columbus, Hocking Valley and Toledo Railway": {
+"name": "コロンバス・ホッキング・バレー・トレド鉄道"
+},
+"Waupaca": {
+"name": "ワウパカ"
+},
+"Willard Avenue": {
+"name": "ウィラード・アベニュー"
+},
+"Springfield Union": {
+"name": "スプリングフィールド・ユニオン"
+},
+"Stonefield Railroad": {
+"name": "ストーンフィールド鉄道"
+},
+"Stryker": {
+"name": "ストライカー"
+},
+"Ravenswood–Wilson": {
+"name": "ラベンスウッド〜ウィルソン"
+},
+"Congress/Wabash": {
+"name": "コングレス〜ワーバッシュ"
+},
+"Cragin": {
+"name": "クラジン"
+},
+"Syracuse": {
+"name": "シラキュース"
+},
+"Hartland": {
+"name": "ハートランド"
+},
+"Train Ride": {
+"name": "トレイン・ライド"
+},
+"Canton": {
+"name": "カントン"
+},
+"Ironton": {
+"name": "アイロントン"
+},
+"Fleet Feet": {
+"name": "フリート・フィート"
+},
+"Chester Park": {
+"name": "チェスター・パーク"
+},
+"Baltimore and Ohio Railroad": {
+"name": "ボルティモア・オハイオ鉄道"
+},
+"American Legion Post 382": {
+"name": "アメリカン・レギオン・ポスト・382"
+},
+"Board & Brush Bluffton": {
+"name": "ボード・ブラッシュ・ブラフトン"
+},
+"Torrence Road": {
+"name": "トレンス・ロード"
+},
+"Wellston": {
+"name": "ウェルストン"
+},
+"State": {
+"name": "ステート"
+},
+"Wentworth": {
+"name": "ウェントワース"
+},
+"White Heath": {
+"name": "ホワイト・ヒース"
+},
+"Monticello": {
+"name": "モンチケロ"
+},
+"Fond du Lac": {
+"name": "フォンデュラック"
+},
+"Pulaski CTA": {
+"name": "プラスキー・CTA"
+},
+"Hegewisch South Shore Line": {
+"name": "ヘジーイッシュ・サウス・ショア線"
+},
+"Train": {
+"name": "トレイン"
+},
+"The": {
+"name": "ザ"
+},
+"Watch Factory": {
+"name": "ウォッチ・ファクトリー"
+},
+"Monon Railroad Boulevard": {
+"name": "モノン鉄道・ブールバード"
+},
+"Terre Haute": {
+"name": "テレホート"
+},
+"Frederic": {
+"name": "フレデリック"
+},
+"East Dubuque": {
+"name": "イースト・ダビューク"
+},
+"Terre Haute Union": {
+"name": "テレホート・ユニオン"
+},
+"Cairo": {
+"name": "ケアロ"
+},
+"Logansport": {
+"name": "ロガンスポーツ"
+},
+"Whitewater Passenger": {
+"name": "ホワイトウォーター・パッセンジャー"
+},
+"North Water Terminal": {
+"name": "ノース・ウォーター・ターミナル"
+},
+"Barberton": {
+"name": "バーバートン"
+},
+"McCook": {
+"name": "ムクック"
+},
+"Lake Shore and Michigan Southern Passenger": {
+"name": "レイク・ショア・ミシガン・サザン・パッセンジャー"
+},
+"Great Central": {
+"name": "グレート・セントラル"
+},
+"Ambridge": {
+"name": "アンブリッジ"
+},
+"Wabash and Railway Express Agency": {
+"name": "ワーバッシュ・鉄道・エクスプレス・エージェンシー"
+},
+"Union": {
+"name": "ユニオン"
+},
+"29th": {
+"name": "29th"
+},
+"31st": {
+"name": "31st"
+},
+"33rd": {
+"name": "33rd"
+},
+"Buena": {
+"name": "ベナ"
+},
+"Chicago, Milwaukee and Saint Paul Railway Iron River": {
+"name": "シカゴ・ミルウォーキー・セントポール鉄道・アイアン・リバー"
+},
+"Euclid – East 120th": {
+"name": "ユークリッド〜イースト・120th"
+},
+"Grace": {
+"name": "グレース"
+},
+"Hamilton": {
+"name": "ハミルトン"
+},
+"Rose Hill": {
+"name": "ローズ・ヒル"
+},
+"Dayton Union": {
+"name": "デイトン・ユニオン"
+},
+"New Richmond, Wisconsin Soo Line": {
+"name": "ニュー・リッチモンド・ウィスコンシン・スー線"
+},
+"Mossville": {
+"name": "モスビル"
+},
+"Olmstead": {
+"name": "オームステッド"
+},
+"Akron Union": {
+"name": "アクロン・ユニオン"
+},
+"Springfield, Ohio": {
+"name": "スプリングフィールド・オハイオ"
+},
+"14th Place": {
+"name": "14th・プレイス"
+},
+"Cherry Street": {
+"name": "チェリー・ストリート"
+},
+"Kegley": {
+"name": "ケグリー"
+},
+"Muncie Union": {
+"name": "マンシー・ユニオン"
+},
+"Big Four": {
+"name": "ビッグ・フォー"
+},
+"West Bend": {
+"name": "ウェスト・ベンド"
+},
+"Neenah": {
+"name": "ニーナ"
+},
+"Loomis": {
+"name": "ルーミス"
+},
+"Wisconsin/Randolph": {
+"name": "ウィスコンシン〜ランドールフ"
+},
+"47th Street": {
+"name": "47丁目"
+},
+"Wheeling and Lake Erie RR Minerva": {
+"name": "ホイーリング・エリー湖鉄道・ミナーバ"
+},
+"Toledo and Ohio Central": {
+"name": "トレド・オハイオ・セントラル"
+},
+"Old": {
+"name": "オールド"
+},
+"Wheeling and Lake Erie Railroad": {
+"name": "ホイーリング・エリー湖鉄道"
+},
+"Trotwood": {
+"name": "トロッツウッド"
+},
+"Pittsburg, Cincinnati, and St. Louis": {
+"name": "ピッツバーグ・シンシナティ・セントルイス"
+},
+"West Alexandria": {
+"name": "ウェスト・アレクサンドリア"
+},
+"Oberlin Lake Shore and Michigan Southern": {
+"name": "オーバーリン・レイク・ショア・ミシガン・サザン"
+},
+"Tamms": {
+"name": "タムズ"
+},
+"New Albany and Salem": {
+"name": "ニュー・オールバニー・セーラム"
+},
+"Amo THI & E Interurban /Substation": {
+"name": "アモ・THI・E・インテラーバン〜サブステーション"
+},
+"El Paso freight": {
+"name": "エルパソ・フレイト"
+},
+"Louisville and Nashville": {
+"name": "ルイビル・ナッシュビル"
+},
+"P.C.C. & St. L. Railroad Freight": {
+"name": "P.C.C・セント・L鉄道・フレイト"
+},
+"Barnesville Baltimore and Ohio Railroad": {
+"name": "バーネスビル・ボルティモア・オハイオ鉄道"
+},
+"Chicago, Burlington & Quincy Railroad": {
+"name": "シカゴ・バーリントン・クインシー鉄道"
+},
+"Chicago, Burlington & Quincy": {
+"name": "シカゴ・バーリントン・クインシー"
+},
+"New Glarus": {
+"name": "ニュー・グラルス"
+},
+"Rice Lake": {
+"name": "ライス・レイク"
+},
+"Chicago and Northwestern": {
+"name": "シカゴ・ノースウェスタン"
+},
+"Chicago and Northwestern Railroad": {
+"name": "シカゴ・ノースウェスタン鉄道"
+},
+"Coal City": {
+"name": "コール・シティ"
+},
+"Englewood": {
+"name": "エングルウッド"
+},
+"Belleville Illinois Central Railroad": {
+"name": "ベルビル・イリノイ・セントラル鉄道"
+},
+"Houghton County Traction Company Ahmeek Streetcar": {
+"name": "ハウトン・カウンティ・トラクション・カンパニー・アーミーク・ストリートカー"
+},
+"Oxford Railroad and Junction House": {
+"name": "オックスフォード鉄道・ジャンクション・ハウス"
+},
+"Utica": {
+"name": "ユーティカ"
+},
+"CTA 54th Street Entrance": {
+"name": "CTA・54丁目・エントランス"
+},
+"Willow": {
+"name": "ウィロー"
+},
+"Market Street Terminal": {
+"name": "マーケット・ストリート・ターミナル"
+},
+"Randolph/Market": {
+"name": "ランドールフ〜マーケット"
 }
 },
 "drop": [],

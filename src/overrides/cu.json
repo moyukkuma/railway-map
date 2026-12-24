@@ -4020,6 +4020,18 @@
 },
 "San Vicente": {
 "name": "サン・ビセンテ"
+},
+"Ferrocarril Oeste": {
+"name": "フェロカリル・オエステ"
+},
+"Ferrocarriles de Marianao": {
+"name": "フェロカリレス・デ・マリアナオ"
+},
+"Terminal de Ómnibus Nacionales Matanzas": {
+"name": "ターミナル・デ・オムニブス・ナシオナレス・マタンサス"
+},
+"Trenes": {
+"name": "トレネス"
 }
 },
 "dropStations": [],

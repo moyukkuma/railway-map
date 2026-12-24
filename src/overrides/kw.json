@@ -1,0 +1,66 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Line 3": {
+"name": "計画・工事中の短い線（クウェート）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Line 4": {
+"name": "クウェートの地下鉄（計画）",
+"color": "#8a9ac0",
+"text": "街の地下鉄の計画です。",
+"src": [
+[
+"Rail transport in Kuwait - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kuwait"
+]
+]
+},
+"Line 5": {
+"name": "クウェートの地下鉄（計画）",
+"color": "#8a9ac0",
+"text": "街の地下鉄の計画です。",
+"src": [
+[
+"Rail transport in Kuwait - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kuwait"
+]
+]
+},
+"خطوط ٤": {
+"name": "クウェートの地下鉄（計画）",
+"color": "#8a9ac0",
+"text": "街の地下鉄の計画です。",
+"src": [
+[
+"Rail transport in Kuwait - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kuwait"
+]
+]
+},
+"名前の登録がない計画・建設中の線（クウェート）": {
+"name": "クウェートの鉄道（湾岸鉄道・計画）",
+"color": "#8a8ac0",
+"text": "サウジアラビアなど、ペルシア湾の国を結ぶ「湾岸鉄道」の区間として計画されています。",
+"src": [
+[
+"Rail transport in Kuwait - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kuwait"
+]
+]
+}
+},
+"stations": {
+"Fahaheel": {
+"name": "ファハヘエル"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

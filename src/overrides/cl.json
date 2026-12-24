@@ -4286,6 +4286,252 @@
 },
 "San Roque": {
 "name": "サン・ロケ"
+},
+"Estoril": {
+"name": "エストリル"
+},
+"Lapito": {
+"name": "ラピト"
+},
+"Quino": {
+"name": "キノ"
+},
+"Isidora Goyanechea": {
+"name": "イシドラ・ゴヤネチェア"
+},
+"Vespucio": {
+"name": "ベスプシオ"
+},
+"Hospital El Carmen": {
+"name": "エル・カルメン病院"
+},
+"Nueva San Martín": {
+"name": "ヌエバ・サン・マルティン"
+},
+"Pisagua": {
+"name": "ピサグア"
+},
+"Guardia Vieja": {
+"name": "グアルディア・ビエハ"
+},
+"Baldomero Lillo": {
+"name": "バルドメロ・リリョ"
+},
+"Cementerio Metropolitano": {
+"name": "セメンテリオ・メトロポリタノ"
+},
+"Gabriela Mistral": {
+"name": "ガブリエラ・ミストラル"
+},
+"Camino a Melipilla": {
+"name": "カミノ・ア・メリピリャ"
+},
+"Plaza Oeste": {
+"name": "オエステ広場"
+},
+"Segunda Transversal": {
+"name": "セグンダ・トランスベルサル"
+},
+"Matucana": {
+"name": "マトゥカナ"
+},
+"Parque de los Reyes": {
+"name": "ロス・レイェス公園"
+},
+"General Velásquez": {
+"name": "ヘネラル・ベラスケス"
+},
+"Radal": {
+"name": "ラダル"
+},
+"Cerro Navia": {
+"name": "セロ・ナビア"
+},
+"Huelén": {
+"name": "ウエレン"
+},
+"Brasil": {
+"name": "ブラシル"
+},
+"Vitacura": {
+"name": "ビタクラ"
+},
+"Parque Araucano": {
+"name": "アラウカノ公園"
+},
+"Gerónimo de Alderete": {
+"name": "ヘロニモ・デ・アルデレテ"
+},
+"Salvador Gutiérrez": {
+"name": "サルバドル・グティエレス"
+},
+"José Miguel Infante": {
+"name": "ホセ・ミゲル・インファンテ"
+},
+"Aeropuerto de Santiago": {
+"name": "デ・サンティアゴ空港"
+},
+"Desvío Los Choros": {
+"name": "デスビオ・ロス・チョロス"
+},
+"Trenes de Monte Patria": {
+"name": "トレネス・デ・モンテ・パトリア"
+},
+"Covadonga": {
+"name": "コバドンガ"
+},
+"Compañía": {
+"name": "コンパニア"
+},
+"Incienso": {
+"name": "インシエンソ"
+},
+"Agua Buena": {
+"name": "アグア・ブエナ"
+},
+"Pintacura": {
+"name": "ピンタクラ"
+},
+"Cuz-Cuz": {
+"name": "クス・クス"
+},
+"San Marcos": {
+"name": "サン・マルコス"
+},
+"Carachillas": {
+"name": "カラチリャス"
+},
+"Ladrillos": {
+"name": "ラドリリョス"
+},
+"Empalme N° 2": {
+"name": "エンパルメ・ン・2"
+},
+"Nancagua": {
+"name": "ナンカグア"
+},
+"Pichilemu": {
+"name": "ピチレム"
+},
+"Candelaria": {
+"name": "カンデラリア"
+},
+"Cuñibal": {
+"name": "クニバル"
+},
+"El Arrayán": {
+"name": "エル・アラヤン"
+},
+"La Luna": {
+"name": "ラ・ルナ"
+},
+"Los Ángeles": {
+"name": "ロス・アンヘレス"
+},
+"Triángulo": {
+"name": "トリアングロ"
+},
+"Perquín": {
+"name": "ペルキン"
+},
+"Deseada": {
+"name": "デセアダ"
+},
+"Renca": {
+"name": "レンカ"
+},
+"Mulchén": {
+"name": "ムルチェン"
+},
+"Rapelco": {
+"name": "ラペルコ"
+},
+"Tricauco": {
+"name": "トリカウコ"
+},
+"Guadaba": {
+"name": "グアダバ"
+},
+"Purén": {
+"name": "プレン"
+},
+"Nahuelbuta": {
+"name": "ナウエルブタ"
+},
+"Contulmo": {
+"name": "コントゥルモ"
+},
+"Empalme": {
+"name": "エンパルメ"
+},
+"Ñipas": {
+"name": "ニパス"
+},
+"Lago Ranco": {
+"name": "ラゴ・ランコ"
+},
+"Traiguén": {
+"name": "トライゲン"
+},
+"Campanario": {
+"name": "カンパナリオ"
+},
+"Charrúa": {
+"name": "チャルア"
+},
+"Cholguán": {
+"name": "チョルグアン"
+},
+"Colico": {
+"name": "コリコ"
+},
+"Biobío": {
+"name": "ビオビオ"
+},
+"Tijeral": {
+"name": "ティヘラル"
+},
+"Huépil": {
+"name": "ウエピル"
+},
+"Laguna Trupán": {
+"name": "ラグナ・トルパン"
+},
+"Osorn": {
+"name": "オソルン"
+},
+"Trupán": {
+"name": "トルパン"
+},
+"La Muñeca": {
+"name": "ラ・ムニェカ"
+},
+"Tres Pinos": {
+"name": "トレス・ピノス"
+},
+"Pehuén": {
+"name": "ペウエン"
+},
+"Cristales": {
+"name": "クリスタレス"
+},
+"Caimanes": {
+"name": "カイマネス"
+},
+"Las Astas": {
+"name": "ラス・アスタス"
+},
+"Socavón": {
+"name": "ソカボン"
+},
+"Panulcillo": {
+"name": "パヌルシリョ"
+},
+"Iquique": {
+"name": "イキケ"
+},
+"Ignao": {
+"name": "イグナオ"
 }
 },
 "dropStations": [],

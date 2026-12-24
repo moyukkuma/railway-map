@@ -1,0 +1,6179 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"西カザフスタンの線（アティラウ・マンギスタウ・オラル）": {
+"name": "西カザフスタンの線（アティラウ・マンギスタウ・オラル）",
+"color": "#4a8a7a",
+"text": "カスピ海と石油の地方の線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"アクトベ・コスタナイの線": {
+"name": "アクトベ・コスタナイの線",
+"color": "#7a7a4a",
+"text": "北西の草原の、クロムや鉄の鉱山の地方の線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"アスタナ・コクシェタウ・ペトロパヴルの線": {
+"name": "アスタナ・コクシェタウ・ペトロパヴルの線",
+"color": "#6a8a4a",
+"text": "北の小麦畑の地方の線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"カラガンダ・ジェズカズガン・バルハシの線": {
+"name": "カラガンダ・ジェズカズガン・バルハシの線",
+"color": "#8a6a4a",
+"text": "国の真ん中の、石炭と銅の地方の線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル・セメイ・オスケメンの線": {
+"name": "パヴロダル・セメイ・オスケメンの線",
+"color": "#8a5a7a",
+"text": "イルティシ川の地方の線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"アルマトイ・ジェティスの線": {
+"name": "アルマトイ・ジェティスの線",
+"color": "#4a7ab0",
+"text": "天山山脈のふもとの、国でいちばん大きな街アルマトイの地方の線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"シムケント・タラズ・クズロルダの線": {
+"name": "シムケント・タラズ・クズロルダの線",
+"color": "#a07a3a",
+"text": "南のシルクロードの町の地方の線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Agadyr - Mointy": {
+"name": "アガディル〜モインティ線",
+"color": "#8f1e5d",
+"text": "アガディルとモインティを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Aksu - Ekibastus": {
+"name": "アクス〜エキバストゥス線",
+"color": "#249252",
+"text": "アクスとエキバストゥスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Aktogay - Sayak": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Aktogay track 1": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Aqadyr - Mointy": {
+"name": "アカディル〜モインティ線",
+"color": "#18798a",
+"text": "アカディルとモインティを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Arys 1 - Arys 2": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Arys 2": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Astana - Karaganda": {
+"name": "アスタナ〜カラガンダ線",
+"color": "#63298e",
+"text": "アスタナとカラガンダを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Astana - Kokchetau": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Balkhash": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Beineu - Mangyshlak railway line": {
+"name": "ベイネウ〜マンギスタウ〜アクタウ線",
+"color": "#2a8a9a",
+"text": "カスピ海の港アクタウへ行く、1960年代に造られた線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Chu - Kijachti": {
+"name": "モインティ〜シュー線（飢えた草原の線）",
+"color": "#7a5a3a",
+"text": "バルハシ湖の西の、乾いた草原を通る、1953年に開業した線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Continental Landbridge": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Djusaken - Lokot": {
+"name": "セメイ〜ロコチ線（ロシア方面）",
+"color": "#a0502a",
+"text": "ロシアのシベリアへ行く、トルクシブ鉄道の北の区間です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Ekibastus - Pavlodar": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Kandagach - Makat railway line": {
+"name": "カンドゥアガシュ〜アティラウ〜ロシア国境線",
+"color": "#5a8a5a",
+"text": "石油の街アティラウを通って、ロシアのアストラハンの方へ行く線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Karaganda - Sharik": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Kijachti - Chu": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Kijachti - Mointy": {
+"name": "モインティ〜シュー線（飢えた草原の線）",
+"color": "#7a5a3a",
+"text": "バルハシ湖の西の、乾いた草原を通る、1953年に開業した線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Kijachti/Otar - Chu": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Kijachtiy - Mointy": {
+"name": "モインティ〜シュー線（飢えた草原の線）",
+"color": "#7a5a3a",
+"text": "バルハシ湖の西の、乾いた草原を通る、1953年に開業した線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Lugovaja": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lugovaja - Bishkek": {
+"name": "ルゴヴァジャ〜ビシュケク線",
+"color": "#188a40",
+"text": "ルゴヴァジャとビシュケクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Mointy - Kijachti": {
+"name": "モインティ〜シュー線（飢えた草原の線）",
+"color": "#7a5a3a",
+"text": "バルハシ湖の西の、乾いた草原を通る、1953年に開業した線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"North–South Transnational Corridor": {
+"name": "ウゼン〜トルクメニスタン国境線（南北回廊）",
+"color": "#3a9a7a",
+"text": "カスピ海の東を通って、イランへ行く、2013〜14年に開業した線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Semej - Djusaken": {
+"name": "セメイ〜ロコチ線（ロシア方面）",
+"color": "#a0502a",
+"text": "ロシアのシベリアへ行く、トルクシブ鉄道の北の区間です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Sharik - Agadir": {
+"name": "シャリク〜アガディル線",
+"color": "#676e2a",
+"text": "シャリクとアガディルを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Sharik - Zheskazgan": {
+"name": "シャリク〜ジェスカズガン線",
+"color": "#6e322a",
+"text": "シャリクとジェスカズガンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Shermonajkha": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tobol - Astana railway line": {
+"name": "コスタナイ〜アスタナ線・北の草原の線",
+"color": "#7a8a3a",
+"text": "小麦畑の広がる「処女地」の開拓のために、1950年代などに造られた線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Tobol - Kandagach railway line": {
+"name": "トボル〜カンドゥアガシュ線",
+"color": "#6a7a9a",
+"text": "北西の草原を通る線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Toshkent-Jizzax": {
+"name": "タシケント〜ジッザフ線",
+"color": "#9b4326",
+"text": "タシケントとジッザフを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Tretjakovo - Shemonaikha": {
+"name": "オスケメン（ウスチ・カメノゴルスク）のまわりの線",
+"color": "#8a5a7a",
+"text": "アルタイの山のふもとの、金属の工場の街を通る線です。シャル〜オスケメンは2008年に開業しました。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Verbindungskurve Chu": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Zharyq - Aqadyr": {
+"name": "ジャリク〜アカディル線",
+"color": "#384c93",
+"text": "ジャリクとアカディルを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Аксу-Дегелен": {
+"name": "アクス〜デゲレン線",
+"color": "#541a7e",
+"text": "アクスとデゲレンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Алматы (Түрксіб)": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Аркалыкский ход": {
+"name": "アルカリク線（エシル〜アルカリク〜シュバルコリ）",
+"color": "#8a7a5a",
+"text": "草原の中の、ボーキサイトの町アルカリクへ行く線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Арыс-Кандагач": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Астана – Қостанай теміржол желісінің инфрақұрылымы": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Астана–Тоболь (freight)": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ақсу-Дегелең": {
+"name": "セメイ〜デゲレン・アクス線",
+"color": "#7a6a5a",
+"text": "昔、核の実験をしていた土地のそばを通る線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Бейнеу - Шалкар": {
+"name": "ジェズカズガン〜シャルカル〜ベイネウ線",
+"color": "#e07a2a",
+"text": "2014年に開業した、国の真ん中の砂漠をまっすぐ横切って、カスピ海へ行く新しい線です。中国からヨーロッパへの近道です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Большегривское – Қостанай": {
+"name": "コスタナイ〜アスタナ線・北の草原の線",
+"color": "#7a8a3a",
+"text": "小麦畑の広がる「処女地」の開拓のために、1950年代などに造られた線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Екатеринбург — Алашкоу": {
+"name": "ペトロパヴル〜アスタナ〜カラガンダ〜モインティ〜アクトガイ〜ドスティク線（中国方面）",
+"color": "#c0302a",
+"text": "ロシアから、首都アスタナと炭鉱のカラガンダ、バルハシ湖を通って、中国の新疆へ行く、国を南北と東西につらぬく線です。1991年に中国とつながりました。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Ерейментау-Айсары": {
+"name": "エレイメンタウ〜アイサリ線",
+"color": "#7a9a5a",
+"text": "北の草原の線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Ершов – Илецк-1": {
+"name": "オラル（ウラリスク）を通る線（ロシアの線の区間）",
+"color": "#6a6a9a",
+"text": "ロシアの線が、カザフスタンの北西を通りぬける区間です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Жезказган - Саксаульская": {
+"name": "ジェズカズガン〜シャルカル〜ベイネウ線",
+"color": "#e07a2a",
+"text": "2014年に開業した、国の真ん中の砂漠をまっすぐ横切って、カスピ海へ行く新しい線です。中国からヨーロッパへの近道です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Жетыген – Казыбек бек": {
+"name": "ジェティゲン〜ホルゴス線（中国方面）",
+"color": "#d04a7a",
+"text": "2012年に全部が開業した、中国への2本目の線です。国境のホルゴスに、大きなコンテナの町「乾いた港」があります。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Жетіген – Қорғас": {
+"name": "ジェティゲン〜ホルゴス線（中国方面）",
+"color": "#d04a7a",
+"text": "2012年に全部が開業した、中国への2本目の線です。国境のホルゴスに、大きなコンテナの町「乾いた港」があります。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Зашита - Риддер": {
+"name": "ザシタ〜リドデル線",
+"color": "#219f4e",
+"text": "ザシタとリドデルを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Защита": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Защита - Риддер": {
+"name": "オスケメン（ウスチ・カメノゴルスク）のまわりの線",
+"color": "#8a5a7a",
+"text": "アルタイの山のふもとの、金属の工場の街を通る線です。シャル〜オスケメンは2008年に開業しました。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Защита - Усть-Каменогорск": {
+"name": "ザシチタ〜ウスチ・カメノゴルスク線",
+"color": "#537a1e",
+"text": "ザシチタとウスチ・カメノゴルスクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Защита - Шемонаиха": {
+"name": "オスケメン（ウスチ・カメノゴルスク）のまわりの線",
+"color": "#8a5a7a",
+"text": "アルタイの山のふもとの、金属の工場の街を通る線です。シャル〜オスケメンは2008年に開業しました。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Золотая Сопка - Карталы 1": {
+"name": "シベリア鉄道などのカザフスタンの区間",
+"color": "#5a7a5a",
+"text": "ロシアの線が、国の北のはしを通りぬける区間です。1896年に開業した、いまの国の中でとくに古い線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Индерская ветка": {
+"name": "カンドゥアガシュ〜アティラウ〜ロシア国境線",
+"color": "#5a8a5a",
+"text": "石油の街アティラウを通って、ロシアのアストラハンの方へ行く線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Казанский ход Транссиба": {
+"name": "シベリア鉄道などのカザフスタンの区間",
+"color": "#5a7a5a",
+"text": "ロシアの線が、国の北のはしを通りぬける区間です。1896年に開業した、いまの国の中でとくに古い線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Кокчетав-1 – Васильковка": {
+"name": "コクチェタフ・1〜ヴァシルコフカ線",
+"color": "#912d9e",
+"text": "コクチェタフ・1とヴァシルコフカを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Кокчетав-1 – Кокшетау 2": {
+"name": "コクチェタフ・1〜コクシェタウ・2線",
+"color": "#9c1b7a",
+"text": "コクチェタフ・1とコクシェタウ・2を結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Комбинатская - Жезказган": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Костанай - Тобол": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Костанай - Троицк": {
+"name": "コスタナイ〜トロイツク線",
+"color": "#861c78",
+"text": "コスタナイとトロイツクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Костанай/Тобол - Тройцк": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Никель – Қандыағаш": {
+"name": "トボル〜カンドゥアガシュ線",
+"color": "#6a7a9a",
+"text": "北西の草原を通る線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Оазис-Бейнеу": {
+"name": "ベイネウ〜マンギスタウ〜アクタウ線",
+"color": "#2a8a9a",
+"text": "カスピ海の港アクタウへ行く、1960年代に造られた線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Оскемен 1 - Зыряновск": {
+"name": "オスケメン・1〜ズリャノフスク線",
+"color": "#249252",
+"text": "オスケメン・1とズリャノフスクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Отар-Алматы (Турксиб)": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Павлодар-Аксу": {
+"name": "パヴロダル〜アクス線",
+"color": "#168278",
+"text": "パヴロダルとアクスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Петропавловск - Омск": {
+"name": "シベリア鉄道などのカザフスタンの区間",
+"color": "#5a7a5a",
+"text": "ロシアの線が、国の北のはしを通りぬける区間です。1896年に開業した、いまの国の中でとくに古い線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Семей-Дегелен": {
+"name": "セメイ〜デゲレン・アクス線",
+"color": "#7a6a5a",
+"text": "昔、核の実験をしていた土地のそばを通る線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Среднесиб": {
+"name": "シベリア鉄道などのカザフスタンの区間",
+"color": "#5a7a5a",
+"text": "ロシアの線が、国の北のはしを通りぬける区間です。1896年に開業した、いまの国の中でとくに古い線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Ташкентский ход": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Тобол - Троицк": {
+"name": "トボル〜トロイツク線",
+"color": "#758627",
+"text": "トボルとトロイツクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Тобыл - Қостанай": {
+"name": "コスタナイ〜アスタナ線・北の草原の線",
+"color": "#7a8a3a",
+"text": "小麦畑の広がる「処女地」の開拓のために、1950年代などに造られた線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"ТрансҚазақстан темір жол магистралы": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Турксиб": {
+"name": "トルクシブ鉄道（セメイ〜アクトガイ〜アルマトイ〜シュー）",
+"color": "#a0502a",
+"text": "シベリアと中央アジアを結ぶ、1930年に全部がつながった線です。ソ連の記録映画「トゥルクシブ」（1929年）で知られます。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Турксиб Шымкент-Арыс": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Тюлкубас (Турксиб)": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Түрксіб": {
+"name": "トルクシブ鉄道（セメイ〜アクトガイ〜アルマトイ〜シュー）",
+"color": "#a0502a",
+"text": "シベリアと中央アジアを結ぶ、1930年に全部がつながった線です。ソ連の記録映画「トゥルクシブ」（1929年）で知られます。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Урало-Каспийский ход": {
+"name": "カンドゥアガシュ〜アティラウ〜ロシア国境線",
+"color": "#5a8a5a",
+"text": "石油の街アティラウを通って、ロシアのアストラハンの方へ行く線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Уральский ход": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Усть-Каменогорск - Защита": {
+"name": "ザシチタ〜ウスチ・カメノゴルスク線",
+"color": "#537a1e",
+"text": "ザシチタとウスチ・カメノゴルスクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Усть-Каменогорск - Чарск": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Уфа – Toshkent": {
+"name": "オレンブルク〜タシケント鉄道（アクトベ〜クズロルダ〜シムケント）",
+"color": "#2a6ab0",
+"text": "1906年に開業した、ロシアと中央アジアを結ぶ線です。アラル海のそばと、宇宙へ行くロケットのバイコヌールの近くを通ります。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Хромтау − Алтынсарин темір жолы": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Чу (Турксиб)": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Шар - Өскемен": {
+"name": "オスケメン（ウスチ・カメノゴルスク）のまわりの線",
+"color": "#8a5a7a",
+"text": "アルタイの山のふもとの、金属の工場の街を通る線です。シャル〜オスケメンは2008年に開業しました。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Шарик – Жезқазған": {
+"name": "ジェズカズガン〜シャルカル〜ベイネウ線",
+"color": "#e07a2a",
+"text": "2014年に開業した、国の真ん中の砂漠をまっすぐ横切って、カスピ海へ行く新しい線です。中国からヨーロッパへの近道です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Шемонаиха": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Южно-Сибирская магистраль": {
+"name": "南シベリア鉄道（アスタナ〜パヴロダル方面）",
+"color": "#8a6a2a",
+"text": "南ウラルとシベリアの炭鉱を結ぶ、1950年代に全部が開業した線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"р. Жаксы Сарысу": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Қияқты": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Қостанай - Троицк": {
+"name": "コスタナイ〜トロイツク線",
+"color": "#861c78",
+"text": "コスタナイとトロイツクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"1 жол": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"1 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"10": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"10  путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"10 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"100": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"102 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"103": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"103 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"104": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"104 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"105": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"106": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"107": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"108": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"11": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"11  путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"12": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"12  путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"13": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"13  путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"14": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"14 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"15": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"15 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"16": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"17": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"18": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"19": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"1а": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"1б": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"2 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"22 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"22 путь ст.Обогатительная": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"28 путь ст.Обогатительная": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"3  путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"3 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"37путь ст.Обогатительная": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"38 путь ст.Обогатительная": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"4": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"4 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"43 путь ст.ОБогатительная": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"45 ауть ст.Обогатительная": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"5": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"5 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"6 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"6А путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"7": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"7 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"713 км –": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"713 км – Пост № 5": {
+"name": "シベリア鉄道などのカザフスタンの区間",
+"color": "#5a7a5a",
+"text": "ロシアの線が、国の北のはしを通りぬける区間です。1896年に開業した、いまの国の中でとくに古い線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"8": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"8 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"9": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"9 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Almaty1 - Almaty2": {
+"name": "アルマティ1〜アルマティ2線",
+"color": "#523285",
+"text": "アルマティ1とアルマティ2を結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Arys 2 - Turkestan": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Darbaza-Maktaaral": {
+"name": "ダルバザ〜マクタアラル線（工事中）",
+"color": "#c0a05a",
+"text": "タシケントを通らずに、ウズベキスタンのサマルカンドの方へ行くための新しい線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Djusaken": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ekibastus 1 - Ekibastus 2": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Future Almaty Metro Line 2": {
+"name": "アルマトイの新しい電車・地下鉄（計画）",
+"color": "#8a9ac0",
+"text": "街の新しい電車と、地下鉄3号線の計画です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Future Almaty Metro Line 3": {
+"name": "アルマトイの新しい電車・地下鉄（計画）",
+"color": "#8a9ac0",
+"text": "街の新しい電車と、地下鉄3号線の計画です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"LRT extension to Qosshy": {
+"name": "計画・工事中の短い線（カザフスタン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Pavlodar": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Proposed LRT extension": {
+"name": "計画・工事中の短い線（カザフスタン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Proposed North LRT extension": {
+"name": "計画・工事中の短い線（カザフスタン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Tarlan Astana": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Turkestan-Siberia Railway": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"«Бақты – Аягөз» теміржол желісі": {
+"name": "アヤゴズ〜バクティ線（中国方面・工事中）",
+"color": "#e08a5a",
+"text": "中国への3本目の線の工事です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Арал Теңізі-Жақсықылыш": {
+"name": "アラル・テニジ〜ジャクスクルシュ線",
+"color": "#358c49",
+"text": "アラル・テニジとジャクスクルシュを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Атасу – Каражал": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Атбасар - Краснознаменское": {
+"name": "アトバサル〜クラスノズナメンスコエ線",
+"color": "#468627",
+"text": "アトバサルとクラスノズナメンスコエを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Балалар темір жолы": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Бывшее трамвайное депо": {
+"name": "そのほかの廃線（カザフスタン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Бывший Карагандинский трамвай": {
+"name": "カラガンダの路面電車（廃止）",
+"color": "#8a7a6a",
+"text": "1950年に開業し、1997年になくなった路面電車です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Главный путь 8А": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Жанааул – Темиртау": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Жанатурмыс-Кокшетау 1": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Жезказган - Сатпаев": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Жомарт – Жайрем": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Жомартовский ход": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Жомарттың қимылы": {
+"name": "ジェティゲン〜ホルゴス線（中国方面）",
+"color": "#d04a7a",
+"text": "2012年に全部が開業した、中国への2本目の線です。国境のホルゴスに、大きなコンテナの町「乾いた港」があります。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Кимперсай – Коктау": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Кияхты-Шолпан": {
+"name": "キヤフトゥ〜ショルパン線",
+"color": "#829720",
+"text": "キヤフトゥとショルパンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Кокпекты –": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Коксу-Текели": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Комбинатская - Промышленная": {
+"name": "コンビナトスカヤ〜プロムシュレンナヤ線",
+"color": "#8a222f",
+"text": "コンビナトスカヤとプロムシュレンナヤを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"ЛРТ Алматы": {
+"name": "アルマトイの新しい電車・地下鉄（計画）",
+"color": "#8a9ac0",
+"text": "街の新しい電車と、地下鉄3号線の計画です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Мұқағали Мақатаев көшесі": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Новый путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Нура - Акбулак": {
+"name": "ヌラ〜アクブラク線",
+"color": "#5b1682",
+"text": "ヌラとアクブラクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Продление Алматы-2": {
+"name": "計画・工事中の短い線（カザフスタン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Продление до Барлык": {
+"name": "計画・工事中の短い線（カザフスタン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Путь на шлакоотвал 1": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Путь на шлакоотвал 2": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Путь на шлакоотвал 3": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Путь на шлакоотвал 5": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"РТИ": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Разезд Но. 14": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Рязано-Уральский ход": {
+"name": "カンドゥアガシュ〜アティラウ〜ロシア国境線",
+"color": "#5a8a5a",
+"text": "石油の街アティラウを通って、ロシアのアストラハンの方へ行く線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Сатпаев - Kohlgruben": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Семей-Дегелең": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Тараз-Алматы": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Тараз-Жанатас": {
+"name": "タラズ〜ジャナタス線",
+"color": "#287a68",
+"text": "タラズとジャナタスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Тараз-Жаңатас": {
+"name": "タラズ〜ジャナタス線",
+"color": "#8a8a3a",
+"text": "りん鉱石の町へ行く線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Токубай - Ушкулын": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Хромтау-Никельтау": {
+"name": "フロムタウ〜ニケルタウ線",
+"color": "#35498c",
+"text": "フロムタウとニケルタウを結ぶ線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Чаглинка – Конысбай": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Шлакоотвал": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Экибастуз-1 - Экибастуз-2": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Экибастуз-2 - Екибастуз-Северный 1": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Экибастуз-2 - Майкаин": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Экибастуз-2 - Обгонный пункт 116 км": {
+"name": "鉱山と炭鉱の線（エキバストゥズ・ジェズカズガンほか）",
+"color": "#6a6a6a",
+"text": "大きな露天の炭鉱や、銅・鉄・マンガンの鉱山への線です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"Экибастус 2 - Шидерты": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Южсиб": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"ст. Медная": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"ст. Медная, 2 путь": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"ст.Медная": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Қож үйіндісіне апаратын жол 4": {
+"name": "短い線・近道の線（カザフスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"アスタナ|light_rail|LRT": {
+"name": "アスタナ LRT",
+"color": "#2a9ad0",
+"text": "首都の空港と駅を結ぶ、運転する人のいない高架の電車です。長い工事のあと、2026年に開業しました。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"アルマトイ|subway|1": {
+"name": "アルマトイ地下鉄",
+"color": "#c0302a",
+"text": "2011年12月に開業した、国でただ1つの地下鉄です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"オスケメン|tram|1": {
+"name": "オスケメンの路面電車",
+"color": "#4a7ab0",
+"text": "1959年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"オスケメン|tram|2": {
+"name": "オスケメンの路面電車",
+"color": "#4a7ab0",
+"text": "1959年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"オスケメン|tram|3": {
+"name": "オスケメンの路面電車",
+"color": "#4a7ab0",
+"text": "1959年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"オスケメン|tram|4": {
+"name": "オスケメンの路面電車",
+"color": "#4a7ab0",
+"text": "1959年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"テミルタウ|tram|4": {
+"name": "テミルタウの路面電車",
+"color": "#7a7a8a",
+"text": "製鉄の街の路面電車です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|1": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|10": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|11": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|12": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|13": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|14": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|15": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|18": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|19": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|2": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|20": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|3": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|4": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|5": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|6": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+},
+"パヴロダル|tram|7": {
+"name": "パヴロダルの路面電車",
+"color": "#d08a2a",
+"text": "1965年に開業した、国でいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Kazakhstan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kazakhstan"
+]
+]
+}
+},
+"stations": {
+"Бастау": {
+"name": "バスタウ"
+},
+"Ақадыр": {
+"name": "アカドゥル"
+},
+"Ақадыр теміржол вокзалы": {
+"name": "アカドゥル・テミルジョル・ヴォクザル"
+},
+"Арыс-2": {
+"name": "アルス・2"
+},
+"Анар": {
+"name": "アナル"
+},
+"Қарағанды": {
+"name": "カラガンドゥ"
+},
+"Балхаш 2": {
+"name": "バルハシュ・2"
+},
+"№1": {
+"name": "№1"
+},
+"Бекет № 1": {
+"name": "ベケト・1"
+},
+"Бекет № 2": {
+"name": "ベケト・2"
+},
+"Устюрт": {
+"name": "ウスチュルト"
+},
+"№ 5": {
+"name": "№ 5"
+},
+"Бекет № 6": {
+"name": "ベケト・6"
+},
+"Бекет № 7": {
+"name": "ベケト・7"
+},
+"Сай-Утес": {
+"name": "サイ・ウテス"
+},
+"№ 8": {
+"name": "№ 8"
+},
+"Манат": {
+"name": "マナト"
+},
+"Бекет № 10": {
+"name": "ベケト・10"
+},
+"Разъезд № 11": {
+"name": "信号場・11"
+},
+"Разъезд № 12-Г": {
+"name": "信号場・12・グ"
+},
+"№ 13": {
+"name": "№ 13"
+},
+"Шетпе": {
+"name": "シェトペ"
+},
+"разъезд № 15": {
+"name": "信号場・15"
+},
+"Тамак": {
+"name": "タマク"
+},
+"Сарыбулак": {
+"name": "サルブラク"
+},
+"Хантау": {
+"name": "ハンタウ"
+},
+"Сункар": {
+"name": "スンカル"
+},
+"Жиделі": {
+"name": "ジデリ"
+},
+"Бірлік 2": {
+"name": "ビルリク・2"
+},
+"Бірлік I": {
+"name": "ビルリク・1"
+},
+"Ауыл": {
+"name": "アウウル"
+},
+"№41-темір жол айрығы": {
+"name": "41・テミル・ジョル・アイルグ"
+},
+"594 км пп": {
+"name": "594km地点・ププ"
+},
+"Белағаш": {
+"name": "ベラガシュ"
+},
+"6 км": {
+"name": "6km"
+},
+"№ 315": {
+"name": "№ 315"
+},
+"Теміркөпір": {
+"name": "テミルコピル"
+},
+"46 км": {
+"name": "46km"
+},
+"Калмаккырган": {
+"name": "カルマックルガン"
+},
+"Жақсымай": {
+"name": "ジャクスマイ"
+},
+"Шұбарқұдық": {
+"name": "シュバルクドゥク"
+},
+"102 км": {
+"name": "102km"
+},
+"Кенжалы": {
+"name": "ケンジャル"
+},
+"рзд. 142 км": {
+"name": "信号場・142km地点"
+},
+"Қарауылкелді": {
+"name": "カラウウルケルジ"
+},
+"174 км": {
+"name": "174km"
+},
+"Жарлы": {
+"name": "ジャルル"
+},
+"202 км": {
+"name": "202km"
+},
+"Ноғайты": {
+"name": "ノガイトゥ"
+},
+"236 км": {
+"name": "236km"
+},
+"Сағыз": {
+"name": "サグズ"
+},
+"265 км": {
+"name": "265km"
+},
+"279 км": {
+"name": "279km"
+},
+"Мукур": {
+"name": "ムクル"
+},
+"Жантерек": {
+"name": "ジャンテレク"
+},
+"Кенбай": {
+"name": "ケンバイ"
+},
+"Жамансор": {
+"name": "ジャマンソル"
+},
+"377 км": {
+"name": "377km"
+},
+"Макат": {
+"name": "マカト"
+},
+"Кара-Сай": {
+"name": "カラ・サイ"
+},
+"Бурылбайтал": {
+"name": "ブルルバイタル"
+},
+"Шығанақ": {
+"name": "シュガナク"
+},
+"Қайраткөл": {
+"name": "カイラトコル"
+},
+"Ушбалык": {
+"name": "ウシュバルク"
+},
+"Мыңарал": {
+"name": "ムナラル"
+},
+"Жастар": {
+"name": "ジャスタル"
+},
+"Қашқантеңіз": {
+"name": "カシュカンテニズ"
+},
+"Көктас": {
+"name": "コクタス"
+},
+"Сарышаған": {
+"name": "サルシャガン"
+},
+"Сулыжер": {
+"name": "スルジェル"
+},
+"Новалы": {
+"name": "ノヴァル"
+},
+"Весна": {
+"name": "ヴェスナ"
+},
+"1119 км": {
+"name": "1119km"
+},
+"Кара-Жингил": {
+"name": "カラ・ジンギル"
+},
+"Шешенкара": {
+"name": "シェシェンカラ"
+},
+"№9-темір жол айрығы": {
+"name": "9・テミル・ジョル・アイルグ"
+},
+"Мүңке": {
+"name": "ムンケ"
+},
+"Меркі": {
+"name": "メルキ"
+},
+"Шалдуар": {
+"name": "シャルドゥアル"
+},
+"Жетібай": {
+"name": "ジェチバイ"
+},
+"Zhanaözen": {
+"name": "ジャナゼン"
+},
+"Уэень": {
+"name": "ウエエニ"
+},
+"Акбобек": {
+"name": "アクボベク"
+},
+"Бопай": {
+"name": "ボパイ"
+},
+"Тайгыр": {
+"name": "タイグル"
+},
+"Курмаш": {
+"name": "クルマシュ"
+},
+"Бестортколь": {
+"name": "ベストルトコリ"
+},
+"Болашақ": {
+"name": "ボラシャク"
+},
+"Разъезд 45": {
+"name": "信号場・45"
+},
+"Айса": {
+"name": "アイサ"
+},
+"Сәкен Сейфуллин": {
+"name": "サケン・セイフリン"
+},
+"Шемонаиха": {
+"name": "シェモナイハ"
+},
+"150 км": {
+"name": "150km"
+},
+"Притобольская": {
+"name": "プリトボルスカヤ"
+},
+"Апановка": {
+"name": "アパノフカ"
+},
+"Казанбасы": {
+"name": "カザンバス"
+},
+"№ 70": {
+"name": "№ 70"
+},
+"Аманкарагай": {
+"name": "アマンカラガイ"
+},
+"Тургайский пролив": {
+"name": "トゥルガイスキー・プロリフ"
+},
+"Убоган": {
+"name": "ウボガン"
+},
+"Кушмурун": {
+"name": "クシュムルン"
+},
+"обгонный пункт № 73": {
+"name": "オブゴンヌイ・プンクト・73"
+},
+"Койбагар": {
+"name": "コイバガル"
+},
+"Обгонный пункт №75": {
+"name": "オブゴンヌイ・プンクト・75"
+},
+"Тюнгур": {
+"name": "チュングル"
+},
+"Челгаши": {
+"name": "チェルガシ"
+},
+"Жаныспай": {
+"name": "ジャヌスパイ"
+},
+"Ковыльное": {
+"name": "コヴルノエ"
+},
+"Сұрған": {
+"name": "スルガン"
+},
+"Есиль-1": {
+"name": "エシリ・1"
+},
+"Красивый-Казахский": {
+"name": "クラシヴイ・カザフスキー"
+},
+"Обгонный пункт №80": {
+"name": "オブゴンヌイ・プンクト・80"
+},
+"Жақсы": {
+"name": "ジャクス"
+},
+"Казахская": {
+"name": "カザフスカヤ"
+},
+"Перекатная": {
+"name": "ペレカトナヤ"
+},
+"Обгонный пункт №86": {
+"name": "オブゴンヌイ・プンクト・86"
+},
+"Атбасар-1": {
+"name": "アトバサル・1"
+},
+"разъезд 87": {
+"name": "信号場・87"
+},
+"Адыр": {
+"name": "アドゥル"
+},
+"628 км": {
+"name": "628km"
+},
+"Ирченко": {
+"name": "イルチェンコ"
+},
+"Қалқұтан": {
+"name": "カルクタン"
+},
+"Жалтыр": {
+"name": "ジャルトゥル"
+},
+"Астраханка": {
+"name": "アストラハンカ"
+},
+"Кара-Адыр": {
+"name": "カラ・アドゥル"
+},
+"Разъезд 93": {
+"name": "信号場・93"
+},
+"Тастак": {
+"name": "タスタク"
+},
+"Қосшоқы": {
+"name": "コスショク"
+},
+"Жайнак": {
+"name": "ジャイナク"
+},
+"№96-темір жол айрығы": {
+"name": "96・テミル・ジョル・アイルグ"
+},
+"Астана-1": {
+"name": "アスタナ・1"
+},
+"Майлин": {
+"name": "マイリン"
+},
+"Лисаковск": {
+"name": "リサコフスク"
+},
+"Арыстансор": {
+"name": "アルスタンソル"
+},
+"Арка": {
+"name": "アルカ"
+},
+"Алтынсарино": {
+"name": "アルトゥンサリノ"
+},
+"Талдыколь": {
+"name": "タルドゥコリ"
+},
+"Шолаксай": {
+"name": "ショラクサイ"
+},
+"Әйке": {
+"name": "アイケ"
+},
+"Теренсай": {
+"name": "テレンサイ"
+},
+"Кызылсай": {
+"name": "クズルサイ"
+},
+"1013 км": {
+"name": "1013km"
+},
+"1037 км": {
+"name": "1037km"
+},
+"1046 бп": {
+"name": "1046 бп"
+},
+"1050 км": {
+"name": "1050km"
+},
+"1070 км": {
+"name": "1070km"
+},
+"1080 км": {
+"name": "1080km"
+},
+"1097 км": {
+"name": "1097km"
+},
+"1104 бп": {
+"name": "1104 бп"
+},
+"1129 км": {
+"name": "1129km"
+},
+"1152 бп": {
+"name": "1152 бп"
+},
+"215 км": {
+"name": "215km"
+},
+"218 км": {
+"name": "218km"
+},
+"Аккудык": {
+"name": "アックドゥク"
+},
+"Бакай": {
+"name": "バカイ"
+},
+"Жазық": {
+"name": "ジャズク"
+},
+"Жарық": {
+"name": "ジャルク"
+},
+"Жоса": {
+"name": "ジョサ"
+},
+"Кудыксай": {
+"name": "クドゥクサイ"
+},
+"Разъезд №312": {
+"name": "信号場・312"
+},
+"Сарысай": {
+"name": "サルサイ"
+},
+"Тоқмансай": {
+"name": "トクマンサイ"
+},
+"Уйтас": {
+"name": "ウイタス"
+},
+"№ 118 бп": {
+"name": "№ 118 бп"
+},
+"№ 162": {
+"name": "№ 162"
+},
+"№ 192 бп": {
+"name": "№ 192 бп"
+},
+"№ 307": {
+"name": "№ 307"
+},
+"№ 310": {
+"name": "№ 310"
+},
+"№ 311": {
+"name": "№ 311"
+},
+"Жетысай": {
+"name": "ジェトゥサイ"
+},
+"Пахтаарал": {
+"name": "パフタアラル"
+},
+"Қазақстан темір жол айрығы": {
+"name": "カザクスタン・テミル・ジョル・アイルグ"
+},
+"Тагайлы": {
+"name": "タガイル"
+},
+"Аксу-2": {
+"name": "アクス・2"
+},
+"разъезд №1": {
+"name": "信号場・1"
+},
+"Приишимская": {
+"name": "プリイシムスカヤ"
+},
+"Кенская": {
+"name": "ケンスカヤ"
+},
+"Державинская": {
+"name": "デルジャヴィンスカヤ"
+},
+"Баранкульский": {
+"name": "バランクルスキー"
+},
+"Тасты-Талды": {
+"name": "タストゥ・タルドゥ"
+},
+"Фурманово": {
+"name": "フルマノヴォ"
+},
+"Аркалык": {
+"name": "アルカルク"
+},
+"Жалгызтал": {
+"name": "ジャルグズタル"
+},
+"Терісаққан": {
+"name": "テリサッカン"
+},
+"Майбулак": {
+"name": "マイブラク"
+},
+"Нурдала": {
+"name": "ヌルダラ"
+},
+"Дорожный": {
+"name": "ドロジヌイ"
+},
+"Шұбаркөл": {
+"name": "シュバルコル"
+},
+"Кызылжар": {
+"name": "クズルジャル"
+},
+"Жосалы": {
+"name": "ジョサル"
+},
+"Курорт Бурабай": {
+"name": "クロルト・ブラバイ"
+},
+"Көкшетау-1": {
+"name": "コクシェタウ・1"
+},
+"Құркөл": {
+"name": "クルコル"
+},
+"Коктобе": {
+"name": "コクトベ"
+},
+"Жұмыскер": {
+"name": "ジュムスケル"
+},
+"Май": {
+"name": "マイ"
+},
+"Кок-бекты": {
+"name": "コク・ベクトゥ"
+},
+"разъезд Алтаи": {
+"name": "信号場・アルタイ"
+},
+"разъезд Теректы": {
+"name": "信号場・テレクトゥ"
+},
+"Сам": {
+"name": "サム"
+},
+"Ноғайты темір жол айрығы": {
+"name": "ノガイトゥ・テミル・ジョル・アイルグ"
+},
+"Тұрыш": {
+"name": "トゥルシュ"
+},
+"разъезд Сарша": {
+"name": "信号場・サルシャ"
+},
+"разъезд Жаркум": {
+"name": "信号場・ジャルクム"
+},
+"разъезд Токсанбаи": {
+"name": "信号場・トクサンバイ"
+},
+"Кабель": {
+"name": "カベリ"
+},
+"Санкыбай": {
+"name": "サンクバイ"
+},
+"Сагыр": {
+"name": "サグル"
+},
+"Тассай": {
+"name": "タッサイ"
+},
+"Кампала": {
+"name": "カンパラ"
+},
+"Жанак": {
+"name": "ジャナク"
+},
+"Шукыр": {
+"name": "シュクル"
+},
+"Домбар": {
+"name": "ドンバル"
+},
+"Бегимбет": {
+"name": "ベギンベト"
+},
+"Байкадам": {
+"name": "バイカダム"
+},
+"Аккайтым": {
+"name": "アッカイトゥム"
+},
+"Сарыжиде": {
+"name": "サルジデ"
+},
+"Қостанай": {
+"name": "コスタナイ"
+},
+"297 км": {
+"name": "297km"
+},
+"Алкау": {
+"name": "アルカウ"
+},
+"Шоккарагай": {
+"name": "ショッカラガイ"
+},
+"Куншаш": {
+"name": "クンシャシュ"
+},
+"Танабаевский": {
+"name": "タナバエフスキー"
+},
+"Карагалинская": {
+"name": "カラガリンスカヤ"
+},
+"Жанасу": {
+"name": "ジャナス"
+},
+"Басагаш": {
+"name": "バサガシュ"
+},
+"Бармак": {
+"name": "バルマク"
+},
+"Сарыкөл": {
+"name": "サルコル"
+},
+"Дудаков": {
+"name": "ドゥダコフ"
+},
+"Коскуль": {
+"name": "コスクリ"
+},
+"Куприяновка": {
+"name": "クプリヤノフカ"
+},
+"Новоишимская": {
+"name": "ノヴォイシムスカヤ"
+},
+"Первая Целинная": {
+"name": "ペルヴァヤ・ツェリンナヤ"
+},
+"Шукуркуль": {
+"name": "シュクルクリ"
+},
+"Янко": {
+"name": "ヤンコ"
+},
+"Ботай": {
+"name": "ボタイ"
+},
+"Баянтай": {
+"name": "バヤンタイ"
+},
+"Саумалкөл": {
+"name": "サウマルコル"
+},
+"Уголки": {
+"name": "ウゴルキ"
+},
+"Карагай": {
+"name": "カラガイ"
+},
+"Васильковка": {
+"name": "ヴァシルコフカ"
+},
+"Аймақ": {
+"name": "アイマク"
+},
+"Ащи-Голь": {
+"name": "アシチ・ゴリ"
+},
+"Даут": {
+"name": "ダウト"
+},
+"Золоторунная": {
+"name": "ゾロトルンナヤ"
+},
+"Кзыл-Ту": {
+"name": "クズル・トゥ"
+},
+"Көкшетау 2": {
+"name": "コクシェタウ・2"
+},
+"Талшық": {
+"name": "タルシュク"
+},
+"Трофимовка": {
+"name": "トロフィモフカ"
+},
+"Чкалово": {
+"name": "チカロヴォ"
+},
+"131 км": {
+"name": "131km"
+},
+"2579 км": {
+"name": "2579km"
+},
+"2591 км": {
+"name": "2591km"
+},
+"2603 км": {
+"name": "2603km"
+},
+"2612 км": {
+"name": "2612km"
+},
+"Азат": {
+"name": "アザト"
+},
+"Жалғызтау": {
+"name": "ジャルグズタウ"
+},
+"Жаманащы": {
+"name": "ジャマナシチュ"
+},
+"Жанажол": {
+"name": "ジャナジョル"
+},
+"Жанатурмыс": {
+"name": "ジャナトゥルムス"
+},
+"Затон": {
+"name": "ザトン"
+},
+"Киялы": {
+"name": "キヤル"
+},
+"Кондратовка-Сибирская": {
+"name": "コンドラトフカ・シビルスカヤ"
+},
+"Мамлютка": {
+"name": "マムリュトカ"
+},
+"Орлёнок": {
+"name": "オルリョノク"
+},
+"Приречная": {
+"name": "プリレチナヤ"
+},
+"Смирново": {
+"name": "スミルノヴォ"
+},
+"Шагылы": {
+"name": "シャグル"
+},
+"Шаховский": {
+"name": "シャホフスキー"
+},
+"Қауданды": {
+"name": "カウダンドゥ"
+},
+"Петропавловск": {
+"name": "ペトロパヴロフスク"
+},
+"№ 10": {
+"name": "№ 10"
+},
+"Тениз": {
+"name": "テニズ"
+},
+"111 км": {
+"name": "111km"
+},
+"Тайынша": {
+"name": "タウンシャ"
+},
+"Разъезд № 17": {
+"name": "信号場・17"
+},
+"Джемантуз": {
+"name": "ドジェマントゥズ"
+},
+"№19-темір жол айрығы": {
+"name": "19・テミル・ジョル・アイルグ"
+},
+"Жасыл": {
+"name": "ジャスル"
+},
+"Черноярка": {
+"name": "チェルノヤルカ"
+},
+"Макинка": {
+"name": "マキンカ"
+},
+"Бурли-Казахский": {
+"name": "ブルリ・カザフスキー"
+},
+"333 км": {
+"name": "333km"
+},
+"Ельтай": {
+"name": "エルタイ"
+},
+"370 км": {
+"name": "370km"
+},
+"Родники": {
+"name": "ロドニキ"
+},
+"376 км": {
+"name": "376km"
+},
+"Ақкөл": {
+"name": "アッコル"
+},
+"402 км": {
+"name": "402km"
+},
+"Шортанды": {
+"name": "ショルタンドゥ"
+},
+"428 км": {
+"name": "428km"
+},
+"Төңкеріс": {
+"name": "トンケリス"
+},
+"№39-темір жол айрығы": {
+"name": "39・テミル・ジョル・アイルグ"
+},
+"Сороковая": {
+"name": "ソロコヴァヤ"
+},
+"разъезд 41": {
+"name": "信号場・41"
+},
+"Разъезд 42": {
+"name": "信号場・42"
+},
+"Бабатай": {
+"name": "ババタイ"
+},
+"Шептыкуль": {
+"name": "シェプトゥクリ"
+},
+"Вишневка": {
+"name": "ヴィシュネフカ"
+},
+"Осакаровка": {
+"name": "オサカロフカ"
+},
+"Актасты": {
+"name": "アクタストゥ"
+},
+"Шокай": {
+"name": "ショカイ"
+},
+"Астаховка": {
+"name": "アスタホフカ"
+},
+"Актау": {
+"name": "アクタウ"
+},
+"Мырза": {
+"name": "ムルザ"
+},
+"Нура": {
+"name": "ヌラ"
+},
+"Первое Мая": {
+"name": "ペルヴォエ・マヤ"
+},
+"697 км пост": {
+"name": "697km地点・信号所"
+},
+"Көкпекті": {
+"name": "コクペクチ"
+},
+"185 км": {
+"name": "185km"
+},
+"276 км": {
+"name": "276km"
+},
+"723 км": {
+"name": "723km"
+},
+"744 км": {
+"name": "744km"
+},
+"746 км": {
+"name": "746km"
+},
+"748 км": {
+"name": "748km"
+},
+"754 км": {
+"name": "754km"
+},
+"758 км": {
+"name": "758km"
+},
+"769 км О.П.": {
+"name": "769km地点・オプ"
+},
+"811 км": {
+"name": "811km"
+},
+"Акши": {
+"name": "アクシ"
+},
+"Аркарлы": {
+"name": "アルカルル"
+},
+"Ащыөзек": {
+"name": "アシチュオゼク"
+},
+"Ақжайдақ": {
+"name": "アクジャイダク"
+},
+"Ақшағыл": {
+"name": "アクシャグル"
+},
+"Балхаш 1": {
+"name": "バルハシュ・1"
+},
+"Бескөл": {
+"name": "ベスコル"
+},
+"Босаға": {
+"name": "ボサガ"
+},
+"Буйрек": {
+"name": "ブイレク"
+},
+"Бұрма": {
+"name": "ブルマ"
+},
+"Дария": {
+"name": "ダリヤ"
+},
+"Донгал": {
+"name": "ドンガル"
+},
+"Жайпақ": {
+"name": "ジャイパク"
+},
+"Жаксыбулак": {
+"name": "ジャクスブラク"
+},
+"Жалаңашкөл": {
+"name": "ジャラナシュコル"
+},
+"Жаңа Қарағанды": {
+"name": "ジャナ・カラガンドゥ"
+},
+"Жол нүктесі 767 км": {
+"name": "ジョル・ヌクテシ・767km地点"
+},
+"Киікті": {
+"name": "キイクチ"
+},
+"Кокдомбак": {
+"name": "コクドンバク"
+},
+"Коктума-2": {
+"name": "コクトゥマ・2"
+},
+"Колдар": {
+"name": "コルダル"
+},
+"Көктұма": {
+"name": "コクトゥマ"
+},
+"Көпшіл": {
+"name": "コプシル"
+},
+"Майқұдық": {
+"name": "マイクドゥク"
+},
+"Мойынты": {
+"name": "モウントゥ"
+},
+"Нилды": {
+"name": "ニルドゥ"
+},
+"Новый  Майкудук": {
+"name": "ノーヴイ・マイクドゥク"
+},
+"Орта-Дересин": {
+"name": "オルタ・デレシン"
+},
+"Паровозное Депо": {
+"name": "パロヴォズノエ・車庫"
+},
+"Предузловая": {
+"name": "プレドゥズロヴァヤ"
+},
+"Разъезд № 1": {
+"name": "信号場・1"
+},
+"Разъезд № 8": {
+"name": "信号場・8"
+},
+"Разъезд №16": {
+"name": "信号場・16"
+},
+"Разъезд №19": {
+"name": "信号場・19"
+},
+"Разъезд №2": {
+"name": "信号場・2"
+},
+"Разъезд №5": {
+"name": "信号場・5"
+},
+"Сайкан": {
+"name": "サイカン"
+},
+"Сарыкум": {
+"name": "サルクム"
+},
+"Сарысу": {
+"name": "サルス"
+},
+"Саяқ": {
+"name": "サヤク"
+},
+"Тагынкара": {
+"name": "タグンカラ"
+},
+"Токырау": {
+"name": "トクラウ"
+},
+"Шерубайнұра": {
+"name": "シェルバイヌラ"
+},
+"Шолькызыл": {
+"name": "ショルクズル"
+},
+"Шығыс Ақтоғай": {
+"name": "シュグス・アクトガイ"
+},
+"Қарабас": {
+"name": "カラバス"
+},
+"Қарамұрын": {
+"name": "カラムルン"
+},
+"Қарағанды-Сұрыптау": {
+"name": "カラガンドゥ・スルプタウ"
+},
+"Қарағанөзек": {
+"name": "カラガノゼク"
+},
+"Құлаайғыр": {
+"name": "クラアイグル"
+},
+"№ 1": {
+"name": "№ 1"
+},
+"№ 2": {
+"name": "№ 2"
+},
+"№ 3": {
+"name": "№ 3"
+},
+"№ 4": {
+"name": "№ 4"
+},
+"Достық": {
+"name": "ドストゥク"
+},
+"Торғай": {
+"name": "トルガイ"
+},
+"Нецветаевка": {
+"name": "ネツヴェタエフカ"
+},
+"Селеты": {
+"name": "セレトゥ"
+},
+"1177 км": {
+"name": "1177km"
+},
+"Вавилино": {
+"name": "ヴァヴィリノ"
+},
+"Тасқала": {
+"name": "タスカラ"
+},
+"1228 км": {
+"name": "1228km"
+},
+"Деркул": {
+"name": "デルクル"
+},
+"Перемётная": {
+"name": "ペレミョトナヤ"
+},
+"1257 км": {
+"name": "1257km"
+},
+"Ростошский": {
+"name": "ロストシュスキー"
+},
+"Кардон": {
+"name": "カルドン"
+},
+"Орал-Тауар": {
+"name": "オラル・タウアル"
+},
+"Орал": {
+"name": "オラル"
+},
+"Желаево": {
+"name": "ジェラエヴォ"
+},
+"Пойма": {
+"name": "ポイマ"
+},
+"Колузаново": {
+"name": "コルザノヴォ"
+},
+"Яик": {
+"name": "ヤイク"
+},
+"1338 км": {
+"name": "1338km"
+},
+"Таксай": {
+"name": "タクサイ"
+},
+"Алгабас": {
+"name": "アルガバス"
+},
+"1370 км": {
+"name": "1370km"
+},
+"Ангаты": {
+"name": "アンガトゥ"
+},
+"Гугня": {
+"name": "ググニャ"
+},
+"1473 км": {
+"name": "1473km"
+},
+"Амангельды": {
+"name": "アマンゲルドゥ"
+},
+"Жаркий": {
+"name": "ジャルキー"
+},
+"Пепел": {
+"name": "ペペル"
+},
+"Сулусай": {
+"name": "スルサイ"
+},
+"Тузово": {
+"name": "トゥゾヴォ"
+},
+"Шыңғырлау": {
+"name": "シュングルラウ"
+},
+"Жезқазған": {
+"name": "ジェズカズガン"
+},
+"Қостанкелді": {
+"name": "コスタンケルジ"
+},
+"разъезд 1": {
+"name": "信号場・1"
+},
+"разъезд 2": {
+"name": "信号場・2"
+},
+"Карсакбай": {
+"name": "カルサクバイ"
+},
+"разъезд 3": {
+"name": "信号場・3"
+},
+"разъезд 4": {
+"name": "信号場・4"
+},
+"разъезд Байконыр": {
+"name": "信号場・バイコヌル"
+},
+"рзд. №5": {
+"name": "信号場・5"
+},
+"разъезд 6": {
+"name": "信号場・6"
+},
+"Коктал": {
+"name": "コクタル"
+},
+"разъезд 7": {
+"name": "信号場・7"
+},
+"рзд. №8": {
+"name": "信号場・8"
+},
+"Косколь": {
+"name": "コスコリ"
+},
+"разъезд 10": {
+"name": "信号場・10"
+},
+"разъезд 11": {
+"name": "信号場・11"
+},
+"Разъезд № 12": {
+"name": "信号場・12"
+},
+"станция Промежуточная": {
+"name": "プロメジュトチナヤ"
+},
+"разъезд 13": {
+"name": "信号場・13"
+},
+"разъезд 14": {
+"name": "信号場・14"
+},
+"разъезд 15": {
+"name": "信号場・15"
+},
+"разъезд 16": {
+"name": "信号場・16"
+},
+"Абай": {
+"name": "アバイ"
+},
+"разъезд 17": {
+"name": "信号場・17"
+},
+"разъезд 18": {
+"name": "信号場・18"
+},
+"Карашеген": {
+"name": "カラシェゲン"
+},
+"19": {
+"name": "19"
+},
+"Сорбулак": {
+"name": "ソルブラク"
+},
+"Рзд. Мойынкум": {
+"name": "信号場・モウンクム"
+},
+"Жанаарна": {
+"name": "ジャナアルナ"
+},
+"Жетыген": {
+"name": "ジェトゥゲン"
+},
+"Курозек": {
+"name": "クロゼク"
+},
+"Екпинди": {
+"name": "エクピンジ"
+},
+"Жарсу": {
+"name": "ジャルス"
+},
+"Жинишкесу": {
+"name": "ジニシュケス"
+},
+"Шелек": {
+"name": "シェレク"
+},
+"Сиань Жетысу": {
+"name": "シアニ・ジェトゥス"
+},
+"Нурлы": {
+"name": "ヌルル"
+},
+"Ортакудык": {
+"name": "オルタクドゥク"
+},
+"Шарын": {
+"name": "シャルン"
+},
+"Таскарасу": {
+"name": "タスカラス"
+},
+"Айдарлы": {
+"name": "アイダルル"
+},
+"Керімағаш": {
+"name": "ケリマガシュ"
+},
+"Кундызды": {
+"name": "クンドゥズドゥ"
+},
+"Иинтал": {
+"name": "イインタル"
+},
+"Алтынкөл": {
+"name": "アルトゥンコル"
+},
+"275 км": {
+"name": "275km"
+},
+"Үлбі жүк тасымалдау стансасы": {
+"name": "ウルビ・ジュク・タスマルダウ・スタンサス"
+},
+"Коршуново": {
+"name": "コルシュノヴォ"
+},
+"Өскемен-1": {
+"name": "オスケメン・1"
+},
+"Казиевка": {
+"name": "カジエフカ"
+},
+"Глубочанка": {
+"name": "グルボチャンカ"
+},
+"Ертіс зауыты": {
+"name": "エルチス・ザウウトゥ"
+},
+"Предгорная": {
+"name": "プレドゴルナヤ"
+},
+"Аврора": {
+"name": "アヴロラ"
+},
+"Фестивальная": {
+"name": "フェスチヴァルナヤ"
+},
+"Рулиха": {
+"name": "ルリハ"
+},
+"Усть-Таловка": {
+"name": "ウスチ・タロフカ"
+},
+"Улькун": {
+"name": "ウルクン"
+},
+"Исян": {
+"name": "イシャン"
+},
+"Бускуль": {
+"name": "ブスクリ"
+},
+"31 км": {
+"name": "31km"
+},
+"Мағынай": {
+"name": "マグナイ"
+},
+"19 км": {
+"name": "19km"
+},
+"Еманкино": {
+"name": "エマンキノ"
+},
+"10 км": {
+"name": "10km"
+},
+"Карабау": {
+"name": "カラバウ"
+},
+"Сулы": {
+"name": "スル"
+},
+"Аксуат": {
+"name": "アクスアト"
+},
+"Белоградовка": {
+"name": "ベログラドフカ"
+},
+"Қостанай-Солтүстік": {
+"name": "コスタナイ・ソルトゥスチク"
+},
+"Ащелисайская": {
+"name": "アシチェリサイスカヤ"
+},
+"Кемпірсай": {
+"name": "ケンピルサイ"
+},
+"Некілтау": {
+"name": "ネキルタウ"
+},
+"Қырғылда": {
+"name": "クルグルダ"
+},
+"№ 305": {
+"name": "№ 305"
+},
+"Ақжігіт": {
+"name": "アクジギト"
+},
+"Кзыл-аскер": {
+"name": "クズル・アスケル"
+},
+"Зыряновск": {
+"name": "ズリャノフスク"
+},
+"Аксу 1": {
+"name": "アクス・1"
+},
+"2739 км": {
+"name": "2739km"
+},
+"Қарақоға": {
+"name": "カラコガ"
+},
+"2726 км": {
+"name": "2726km"
+},
+"Зарослое": {
+"name": "ザロスロエ"
+},
+"Булаев-1": {
+"name": "ブラエフ・1"
+},
+"2698 км": {
+"name": "2698km"
+},
+"Ганькино": {
+"name": "ガンキノ"
+},
+"2682 км": {
+"name": "2682km"
+},
+"Ярмы": {
+"name": "ヤルム"
+},
+"2664 км": {
+"name": "2664km"
+},
+"Тоқушы": {
+"name": "トクシュ"
+},
+"2652 км": {
+"name": "2652km"
+},
+"Асаново": {
+"name": "アサノヴォ"
+},
+"2639 км": {
+"name": "2639km"
+},
+"2632 км": {
+"name": "2632km"
+},
+"109 км": {
+"name": "109km"
+},
+"132 км": {
+"name": "132km"
+},
+"91 км": {
+"name": "91km"
+},
+"Известковый": {
+"name": "イズヴェストコヴィー"
+},
+"Чаган": {
+"name": "チャガン"
+},
+"Куль": {
+"name": "クリ"
+},
+"Талдынская": {
+"name": "タルドゥンスカヤ"
+},
+"34 км": {
+"name": "34km"
+},
+"22 км": {
+"name": "22km"
+},
+"Жалпак": {
+"name": "ジャルパク"
+},
+"123 км": {
+"name": "123km"
+},
+"Қайрақ": {
+"name": "カイラク"
+},
+"138 км": {
+"name": "138km"
+},
+"147 км": {
+"name": "147km"
+},
+"Медет": {
+"name": "メデト"
+},
+"156 км": {
+"name": "156km"
+},
+"Селекционная": {
+"name": "セレクツィオンナヤ"
+},
+"167 км": {
+"name": "167km"
+},
+"180 км": {
+"name": "180km"
+},
+"187 км": {
+"name": "187km"
+},
+"195 км": {
+"name": "195km"
+},
+"238 км": {
+"name": "238km"
+},
+"242 км": {
+"name": "242km"
+},
+"245 км": {
+"name": "245km"
+},
+"246 км": {
+"name": "246km"
+},
+"255 км": {
+"name": "255km"
+},
+"258 км": {
+"name": "258km"
+},
+"268 км": {
+"name": "268km"
+},
+"273 км": {
+"name": "273km"
+},
+"Джаркуль": {
+"name": "ドジャルクリ"
+},
+"Озерная": {
+"name": "オゼルナヤ"
+},
+"Пешковский Тупик": {
+"name": "ペシュコフスキー・トゥピク"
+},
+"Тоғызақ": {
+"name": "トグザク"
+},
+"Успеновка": {
+"name": "ウスペノフカ"
+},
+"2603 км ПК6": {
+"name": "2603km地点"
+},
+"2612 км ПК5": {
+"name": "2612km地点"
+},
+"Тереңөзек": {
+"name": "テレノゼク"
+},
+"Темирбулак": {
+"name": "テミルブラク"
+},
+"Железорудная": {
+"name": "ジェレゾルドナヤ"
+},
+"Чаглинка": {
+"name": "チャグリンカ"
+},
+"Малайсары": {
+"name": "マライサル"
+},
+"Raz'ezd No 30": {
+"name": "ラゼズド・ノ・30"
+},
+"Тары": {
+"name": "タル"
+},
+"Талдықұдық": {
+"name": "タルドゥクドゥク"
+},
+"Парковый": {
+"name": "パルコヴィー"
+},
+"Қабылсай": {
+"name": "カブルサイ"
+},
+"Ақтас": {
+"name": "アクタス"
+},
+"3227 км ПК2": {
+"name": "3227km地点"
+},
+"Калаш": {
+"name": "カラシュ"
+},
+"Шағыр": {
+"name": "シャグル"
+},
+"Монтайтас": {
+"name": "モンタイタス"
+},
+"Бақабұлақ": {
+"name": "バカブラク"
+},
+"Жылға": {
+"name": "ジュルガ"
+},
+"Майбұлақ": {
+"name": "マイブラク"
+},
+"Шанақ": {
+"name": "シャナク"
+},
+"3344 км": {
+"name": "3344km"
+},
+"Дарбаза": {
+"name": "ダルバザ"
+},
+"Ердаут": {
+"name": "エルダウト"
+},
+"Остановочный пункт №51": {
+"name": "オスタノヴォチヌイ・プンクト・51"
+},
+"Сарыағаш": {
+"name": "サルアガシュ"
+},
+"Бадам": {
+"name": "バダム"
+},
+"Кокбулак": {
+"name": "コクブラク"
+},
+"Черноводский": {
+"name": "チェルノヴォドスキー"
+},
+"Қорғасын": {
+"name": "コルガスン"
+},
+"Шымкент": {
+"name": "シュムケント"
+},
+"Кзыл-Сай": {
+"name": "クズル・サイ"
+},
+"Аксукент": {
+"name": "アクスケント"
+},
+"Ынтымақ": {
+"name": "イントゥマク"
+},
+"Састобе": {
+"name": "サストベ"
+},
+"Менлибай": {
+"name": "メンリバイ"
+},
+"Көктерек": {
+"name": "コクテレク"
+},
+"Түлкібас": {
+"name": "トゥルキバス"
+},
+"3392 км": {
+"name": "3392km"
+},
+"№115 басып озу пункті": {
+"name": "115・バスプ・オズ・プンクチ"
+},
+"Абайыл": {
+"name": "アバウル"
+},
+"3409 км": {
+"name": "3409km"
+},
+"Чокпак": {
+"name": "チョクパク"
+},
+"Боранды": {
+"name": "ボランドゥ"
+},
+"Сурум": {
+"name": "スルム"
+},
+"Күркіреусу": {
+"name": "クルキレウス"
+},
+"1612 км": {
+"name": "1612km"
+},
+"1653 км": {
+"name": "1653km"
+},
+"4031 км": {
+"name": "4031km"
+},
+"Іле": {
+"name": "イレ"
+},
+"Айнабұлақ": {
+"name": "アイナブラク"
+},
+"Алтындала": {
+"name": "アルトゥンダラ"
+},
+"Архарлы": {
+"name": "アルハルル"
+},
+"Аспара": {
+"name": "アスパラ"
+},
+"Ақсеңгір": {
+"name": "アクセンギル"
+},
+"Аңырақай": {
+"name": "アヌラカイ"
+},
+"Байсерке": {
+"name": "バイセルケ"
+},
+"Балгалы": {
+"name": "バルガル"
+},
+"Бахша": {
+"name": "バフシャ"
+},
+"Бел": {
+"name": "ベル"
+},
+"Боралдай": {
+"name": "ボラルダイ"
+},
+"Быжы": {
+"name": "ブジュ"
+},
+"Бөктер": {
+"name": "ボクテル"
+},
+"Дала": {
+"name": "ダラ"
+},
+"Жайлау": {
+"name": "ジャイラウ"
+},
+"Жетісу": {
+"name": "ジェチス"
+},
+"Жиренайғыр": {
+"name": "ジレナイグル"
+},
+"Жоламан": {
+"name": "ジョラマン"
+},
+"Жыңғылды": {
+"name": "ジュングルドゥ"
+},
+"Жібек жолы": {
+"name": "ジベク・ジョル"
+},
+"Кзыл Тан": {
+"name": "クズル・タン"
+},
+"Койкрыккан": {
+"name": "コイクルッカン"
+},
+"Копр": {
+"name": "コプル"
+},
+"Кулжабасы": {
+"name": "クルジャバス"
+},
+"Көксу": {
+"name": "コクス"
+},
+"Көкөзек": {
+"name": "ココゼク"
+},
+"Май-Тобе": {
+"name": "マイ・トベ"
+},
+"Малдыбай": {
+"name": "マルドゥバイ"
+},
+"Медеу": {
+"name": "メデウ"
+},
+"Моюн-Кум": {
+"name": "モユン・クム"
+},
+"Отар": {
+"name": "オタル"
+},
+"Саз": {
+"name": "サズ"
+},
+"Сайлы": {
+"name": "サイル"
+},
+"Сарыөзек": {
+"name": "サルオゼク"
+},
+"Тасқұм": {
+"name": "タスクム"
+},
+"Тауарасы": {
+"name": "タウアラス"
+},
+"Тәтті": {
+"name": "タッチ"
+},
+"Чильбастау": {
+"name": "チルバスタウ"
+},
+"Шилібастау": {
+"name": "シリバスタウ"
+},
+"Шыңырау": {
+"name": "シュヌラウ"
+},
+"станция Кумарык": {
+"name": "クマルク"
+},
+"Қазыбек бек ауылы": {
+"name": "カズベク・ベク・アウウル"
+},
+"Қайрат": {
+"name": "カイラト"
+},
+"Қонаев": {
+"name": "コナエフ"
+},
+"Қопа": {
+"name": "コパ"
+},
+"Қордай": {
+"name": "コルダイ"
+},
+"Қосқұдық": {
+"name": "コスクドゥク"
+},
+"Қызылтаң": {
+"name": "クズルタン"
+},
+"Құлантөбе": {
+"name": "クラントベ"
+},
+"Құлақшын": {
+"name": "クラクシュン"
+},
+"Құрқұдық": {
+"name": "クルクドゥク"
+},
+"Алматы-1": {
+"name": "アルマトゥ・1"
+},
+"Қорағаты": {
+"name": "コラガトゥ"
+},
+"Луговой": {
+"name": "ルゴヴォイ"
+},
+"Razezd No 27": {
+"name": "ラゼズド・ノ・27"
+},
+"Айғыржал": {
+"name": "アイグルジャル"
+},
+"Акбулак": {
+"name": "アクブラク"
+},
+"Акузек": {
+"name": "アクゼク"
+},
+"Алаайғыр": {
+"name": "アラアイグル"
+},
+"Алажиде": {
+"name": "アラジデ"
+},
+"Алтын-калацкая": {
+"name": "アルトゥン・カラツカヤ"
+},
+"Арганты": {
+"name": "アルガントゥ"
+},
+"Аягөз": {
+"name": "アヤゴズ"
+},
+"Ақбалық": {
+"name": "アクバルク"
+},
+"Ақбұлақ": {
+"name": "アクブラク"
+},
+"Ақтоғай": {
+"name": "アクトガイ"
+},
+"Ақшолақ": {
+"name": "アクショラク"
+},
+"Ақыртөбе": {
+"name": "アクルトベ"
+},
+"Байшешек": {
+"name": "バイシェシェク"
+},
+"Балыкты-Коль": {
+"name": "バルクトゥ・コリ"
+},
+"Делбегетей": {
+"name": "デルベゲテイ"
+},
+"Егізқызыл": {
+"name": "エギズクズル"
+},
+"Егінсу": {
+"name": "エギンス"
+},
+"Енрекей": {
+"name": "エンレケイ"
+},
+"Еспе": {
+"name": "エスペ"
+},
+"ЖД разъезд №9": {
+"name": "ジド・信号場・9"
+},
+"Жалғыз Төбе": {
+"name": "ジャルグズ・トベ"
+},
+"Жасказах": {
+"name": "ジャスカザフ"
+},
+"Жиланды": {
+"name": "ジランドゥ"
+},
+"Жуз-агач": {
+"name": "ジュズ・アガチ"
+},
+"Жыргалы": {
+"name": "ジュルガル"
+},
+"Кайракты": {
+"name": "カイラクトゥ"
+},
+"Каракультас": {
+"name": "カラクルタス"
+},
+"Караой": {
+"name": "カラオイ"
+},
+"Кемер": {
+"name": "ケメル"
+},
+"Керегетас": {
+"name": "ケレゲタス"
+},
+"Кокшалпин": {
+"name": "コクシャルピン"
+},
+"Кумтобе": {
+"name": "クムトベ"
+},
+"Курышдаласы": {
+"name": "クルシュダラス"
+},
+"Көктөбе": {
+"name": "コクトベ"
+},
+"Көшкентал": {
+"name": "コシュケンタル"
+},
+"Лепсі": {
+"name": "レプシ"
+},
+"Матай": {
+"name": "マタイ"
+},
+"Молалы": {
+"name": "モラル"
+},
+"Нарбота": {
+"name": "ナルボタ"
+},
+"Пияз": {
+"name": "ピヤズ"
+},
+"Разъезд № 22": {
+"name": "信号場・22"
+},
+"Разьезд Береке": {
+"name": "ラジエズド・ベレケ"
+},
+"Разьезд № 47": {
+"name": "ラジエズド・47"
+},
+"Сарыкурак": {
+"name": "サルクラク"
+},
+"Суырлы": {
+"name": "スウルル"
+},
+"Суықбұлақ": {
+"name": "スウクブラク"
+},
+"Талас": {
+"name": "タラス"
+},
+"Тараз": {
+"name": "タラズ"
+},
+"Таңсық": {
+"name": "タンスク"
+},
+"Темеклы": {
+"name": "テメクル"
+},
+"Уч-Булак": {
+"name": "ウチ・ブラク"
+},
+"Чарская": {
+"name": "チャルスカヤ"
+},
+"Шоптыхак": {
+"name": "ショプトゥハク"
+},
+"Шоқпар": {
+"name": "ショクパル"
+},
+"Шу": {
+"name": "シュ"
+},
+"Шөлдала": {
+"name": "ショルダラ"
+},
+"разъезд №16": {
+"name": "信号場・16"
+},
+"рзд. №12": {
+"name": "信号場・12"
+},
+"рзд. №15": {
+"name": "信号場・15"
+},
+"рзд. №4": {
+"name": "信号場・4"
+},
+"рзд. №6": {
+"name": "信号場・6"
+},
+"рзд. №7": {
+"name": "信号場・7"
+},
+"Қалпе": {
+"name": "カルペ"
+},
+"Қапанбұлақ": {
+"name": "カパンブラク"
+},
+"Қаратас": {
+"name": "カラタス"
+},
+"Қарақұм": {
+"name": "カラクム"
+},
+"Құмшағал": {
+"name": "クムシャガル"
+},
+"Үшбиік": {
+"name": "ウシュビイク"
+},
+"Үштөбе": {
+"name": "ウシュトベ"
+},
+"№ 21": {
+"name": "№ 21"
+},
+"№ 24": {
+"name": "№ 24"
+},
+"№ 31": {
+"name": "№ 31"
+},
+"№1-темір жол айрығы": {
+"name": "1・テミル・ジョル・アイルグ"
+},
+"№3-темір жол айрығы": {
+"name": "3・テミル・ジョル・アイルグ"
+},
+"№33 темір жол айрығы": {
+"name": "33・テミル・ジョル・アイルグ"
+},
+"рзд. 402 км": {
+"name": "信号場・402km地点"
+},
+"рзд. 414 км": {
+"name": "信号場・414km地点"
+},
+"Доссор": {
+"name": "ドッソル"
+},
+"рзд. 441 км": {
+"name": "信号場・441km地点"
+},
+"Искине": {
+"name": "イスキネ"
+},
+"Таскескен": {
+"name": "タスケスケン"
+},
+"Карабатано": {
+"name": "カラバタノ"
+},
+"Атырау": {
+"name": "アトゥラウ"
+},
+"Аққыстау": {
+"name": "アックスタウ"
+},
+"Тендык": {
+"name": "テンドゥク"
+},
+"Өскемен станциясы": {
+"name": "オスケメン・スタンツィヤス"
+},
+"Абыла": {
+"name": "アブラ"
+},
+"Айтек": {
+"name": "アイテク"
+},
+"Акдала": {
+"name": "アクダラ"
+},
+"Аккум": {
+"name": "アックム"
+},
+"Актайлак": {
+"name": "アクタイラク"
+},
+"Ана-Куль": {
+"name": "アナ・クリ"
+},
+"Арыс 1": {
+"name": "アルス・1"
+},
+"Ақмая": {
+"name": "アクマヤ"
+},
+"Ақшоқат": {
+"name": "アクショカト"
+},
+"Байгакум": {
+"name": "バイガクム"
+},
+"Белкуль": {
+"name": "ベルクリ"
+},
+"Беш-Арык": {
+"name": "ベシュ・アルク"
+},
+"Бирказан": {
+"name": "ビルカザン"
+},
+"Боройнак": {
+"name": "ボロイナク"
+},
+"Буребай": {
+"name": "ブレバイ"
+},
+"Бәйгеқұм": {
+"name": "バイゲクム"
+},
+"Бөртескен": {
+"name": "ボルテスケン"
+},
+"Вокзал": {
+"name": "駅"
+},
+"Джалагаш": {
+"name": "ドジャラガシュ"
+},
+"Екпінді": {
+"name": "エクピンジ"
+},
+"Жайылма": {
+"name": "ジャウルマ"
+},
+"Жаңақорған": {
+"name": "ジャナコルガン"
+},
+"Кабылкуль": {
+"name": "カブルクリ"
+},
+"Кайршакты": {
+"name": "カイルシャクトゥ"
+},
+"Кара-Узяк": {
+"name": "カラ・ウジャク"
+},
+"Караирим": {
+"name": "カライリム"
+},
+"Каракеткен": {
+"name": "カラケトケン"
+},
+"Керкелмес": {
+"name": "ケルケルメス"
+},
+"Кизил-Там": {
+"name": "キジル・タム"
+},
+"Коктонды": {
+"name": "コクトンドゥ"
+},
+"Коскаракум": {
+"name": "コスカラクム"
+},
+"Куншагыр": {
+"name": "クンシャグル"
+},
+"Майлыкум": {
+"name": "マイルクム"
+},
+"Майлытоғай": {
+"name": "マイルトガイ"
+},
+"Отрабат": {
+"name": "オトラバト"
+},
+"Разъезд №14": {
+"name": "信号場・14"
+},
+"Сатымсай": {
+"name": "サトゥムサイ"
+},
+"Сауран": {
+"name": "サウラン"
+},
+"Соло-Тюбе": {
+"name": "ソロ・チュベ"
+},
+"Талап": {
+"name": "タラプ"
+},
+"Тартоғай": {
+"name": "タルトガイ"
+},
+"Темір": {
+"name": "テミル"
+},
+"Темір  ауылдық ЖД вогзал": {
+"name": "テミル・アウウルドゥク・ジド・ヴォグザル"
+},
+"Төменарық": {
+"name": "トメナルク"
+},
+"Шиелі": {
+"name": "シエリ"
+},
+"Шойтобе": {
+"name": "ショイトベ"
+},
+"Шорнак": {
+"name": "ショルナク"
+},
+"разъезд Тобыр": {
+"name": "信号場・トブル"
+},
+"Қарақоңыр": {
+"name": "カラコヌル"
+},
+"Қостүйін": {
+"name": "コストゥイン"
+},
+"Қызылорда": {
+"name": "クズロルダ"
+},
+"Ұзынқұдық": {
+"name": "ウズンクドゥク"
+},
+"№ 26 темір жол айрығы": {
+"name": "26・テミル・ジョル・アイルグ"
+},
+"№ 30": {
+"name": "№ 30"
+},
+"№ 32": {
+"name": "№ 32"
+},
+"№11-темір жол айрығы": {
+"name": "11・テミル・ジョル・アイルグ"
+},
+"№16 жол айрығы": {
+"name": "16・ジョル・アイルグ"
+},
+"№18 темір жол айрығы": {
+"name": "18・テミル・ジョル・アイルグ"
+},
+"№20-темір жол айрығы": {
+"name": "20・テミル・ジョル・アイルグ"
+},
+"№22-темір жол айрығы": {
+"name": "22・テミル・ジョル・アイルグ"
+},
+"№37 Остановочный Пункт": {
+"name": "37・オスタノヴォチヌイ・プンクト"
+},
+"Түркістан": {
+"name": "トゥルキスタン"
+},
+"Урдазы": {
+"name": "ウルダズ"
+},
+"№107-А": {
+"name": "№107-А"
+},
+"Хор-Хут": {
+"name": "ホル・フト"
+},
+"Белтакыр": {
+"name": "ベルタクル"
+},
+"Кемесалған": {
+"name": "ケメサルガン"
+},
+"Диірментөбе": {
+"name": "ジイルメントベ"
+},
+"Төретам": {
+"name": "トレタム"
+},
+"о.п. № 103": {
+"name": "103"
+},
+"Акжар": {
+"name": "アクジャル"
+},
+"Разьезд Бостандик": {
+"name": "ラジエズド・ボスタンジク"
+},
+"Байқожа": {
+"name": "バイコジャ"
+},
+"Тубек": {
+"name": "トゥベク"
+},
+"№99-темір жол айрығы": {
+"name": "99・テミル・ジョル・アイルグ"
+},
+"Майлыбас": {
+"name": "マイルバス"
+},
+"Кызыласкер": {
+"name": "クズラスケル"
+},
+"Көбек": {
+"name": "コベク"
+},
+"Ойынды": {
+"name": "オウンドゥ"
+},
+"Алтай": {
+"name": "アルタイ"
+},
+"Қазалы": {
+"name": "カザル"
+},
+"Бекбауыл": {
+"name": "ベクバウウル"
+},
+"Үкілісай": {
+"name": "ウキリサイ"
+},
+"Қамыстыбас": {
+"name": "カムストゥバス"
+},
+"№92-темір жол айрығы": {
+"name": "92・テミル・ジョル・アイルグ"
+},
+"№91-темір жол айрығы": {
+"name": "91・テミル・ジョル・アイルグ"
+},
+"Шөміш": {
+"name": "ショミシュ"
+},
+"Аралқұм": {
+"name": "アラルクム"
+},
+"разъезд Соршиккан": {
+"name": "信号場・ソルシッカン"
+},
+"Сапақ": {
+"name": "サパク"
+},
+"Тасбөгет": {
+"name": "タスボゲト"
+},
+"№87-темір жол айрығы \"Алтықұдық\"": {
+"name": "87・テミル・ジョル・アイルグ・アルトゥクドゥク"
+},
+"Арал теңізі": {
+"name": "アラル・テニジ"
+},
+"2364 км ПК2": {
+"name": "2364km地点"
+},
+"Сарышығанақ": {
+"name": "サルシュガナク"
+},
+"Көнту": {
+"name": "コントゥ"
+},
+"Құмсағыз": {
+"name": "クムサグズ"
+},
+"Тербенбес": {
+"name": "テルベンベス"
+},
+"Сексеуіл": {
+"name": "セクセウイル"
+},
+"Құрылық": {
+"name": "クルルク"
+},
+"Сарыүлек": {
+"name": "サルウレク"
+},
+"Шоқысу": {
+"name": "ショクス"
+},
+"Заря Востока": {
+"name": "ザリャ・ヴォストカ"
+},
+"Ақеспе": {
+"name": "アケスペ"
+},
+"Қарашоқат": {
+"name": "カラショカト"
+},
+"Шагыр": {
+"name": "シャグル"
+},
+"Шиликты": {
+"name": "シリクトゥ"
+},
+"Тоғыз": {
+"name": "トグズ"
+},
+"Шенды": {
+"name": "シェンドゥ"
+},
+"Тосбулак": {
+"name": "トスブラク"
+},
+"Жылан": {
+"name": "ジュラン"
+},
+"Кособа": {
+"name": "コソバ"
+},
+"Кеңдала": {
+"name": "ケンダラ"
+},
+"Көпмола": {
+"name": "コプモラ"
+},
+"Қопатай": {
+"name": "コパタイ"
+},
+"Үшқурай": {
+"name": "ウシュクライ"
+},
+"Шалқар": {
+"name": "シャルカル"
+},
+"Бүйректөбе": {
+"name": "ブイレクトベ"
+},
+"Ұлпан": {
+"name": "ウルパン"
+},
+"Кок-Бек": {
+"name": "コク・ベク"
+},
+"№ 65": {
+"name": "№ 65"
+},
+"Кайдауыл (Соленая)": {
+"name": "カイダウウル"
+},
+"№ 64": {
+"name": "№ 64"
+},
+"Кайыр": {
+"name": "カウル"
+},
+"Кауылжыр": {
+"name": "カウウルジュル"
+},
+"Қотыртас": {
+"name": "コトゥルタス"
+},
+"Кзылсаз": {
+"name": "クズルサズ"
+},
+"разъезд №60": {
+"name": "信号場・60"
+},
+"Біршоғыр": {
+"name": "ビルショグル"
+},
+"Алабас": {
+"name": "アラバス"
+},
+"Кулама": {
+"name": "クラマ"
+},
+"Тас": {
+"name": "タス"
+},
+"Ізімбет": {
+"name": "イジンベト"
+},
+"Айрыктас": {
+"name": "アイルクタス"
+},
+"Алга": {
+"name": "アルガ"
+},
+"Ақкемер": {
+"name": "アッケメル"
+},
+"Ақтөбе-1": {
+"name": "アクトベ・1"
+},
+"Бахтиозино": {
+"name": "バフチオジノ"
+},
+"Бестамак": {
+"name": "ベスタマク"
+},
+"Жайсаң": {
+"name": "ジャイサン"
+},
+"Жалгыз-Агач": {
+"name": "ジャルグズ・アガチ"
+},
+"Жамансу": {
+"name": "ジャマンス"
+},
+"Жем": {
+"name": "ジェム"
+},
+"Жіңішке": {
+"name": "ジニシュケ"
+},
+"Жұрын": {
+"name": "ジュルン"
+},
+"Камыссай": {
+"name": "カムッサイ"
+},
+"Конжар": {
+"name": "コンジャル"
+},
+"Красномадьярский": {
+"name": "クラスノマジヤルスキー"
+},
+"Кудык": {
+"name": "クドゥク"
+},
+"Кумсай": {
+"name": "クムサイ"
+},
+"Кыргыз": {
+"name": "クルグズ"
+},
+"Мартук": {
+"name": "マルトゥク"
+},
+"Потуй": {
+"name": "ポトゥイ"
+},
+"Разъезд №38": {
+"name": "信号場・38"
+},
+"Талдысай": {
+"name": "タルドゥサイ"
+},
+"Тамды": {
+"name": "タムドゥ"
+},
+"Шаруа": {
+"name": "シャルア"
+},
+"рзд. №33": {
+"name": "信号場・33"
+},
+"Қандыағаш": {
+"name": "カンドゥアガシュ"
+},
+"Қаратоғай": {
+"name": "カラトガイ"
+},
+"Қурайлы": {
+"name": "クライル"
+},
+"Қызғалдақты": {
+"name": "クズガルダクトゥ"
+},
+"Әлжан": {
+"name": "アルジャン"
+},
+"№ 36-темір жол айрығы": {
+"name": "36・テミル・ジョル・アイルグ"
+},
+"№ 43": {
+"name": "№ 43"
+},
+"№ 45": {
+"name": "№ 45"
+},
+"№ 47-темір жол айрығы": {
+"name": "47・テミル・ジョル・アイルグ"
+},
+"№ 51": {
+"name": "№ 51"
+},
+"Хромтау": {
+"name": "フロムタウ"
+},
+"Жаңа-Өскемен": {
+"name": "ジャナ・オスケメン"
+},
+"Улан": {
+"name": "ウラン"
+},
+"Аиртау": {
+"name": "アイルタウ"
+},
+"Екаша": {
+"name": "エカシャ"
+},
+"Бурсак": {
+"name": "ブルサク"
+},
+"ЖД станция Шалабай": {
+"name": "ジド・シャラバイ"
+},
+"Сарыжал": {
+"name": "サルジャル"
+},
+"Жаңаарқа": {
+"name": "ジャナアルカ"
+},
+"82 км": {
+"name": "82km"
+},
+"69 км": {
+"name": "69km"
+},
+"Көктіңкөлі": {
+"name": "コクチンコリ"
+},
+"№43-темір жол айрығы": {
+"name": "43・テミル・ジョル・アイルグ"
+},
+"№33-темір жол айрығы": {
+"name": "33・テミル・ジョル・アイルグ"
+},
+"17 км темір жол айрығы": {
+"name": "17km地点・テミル・ジョル・アイルグ"
+},
+"106 км": {
+"name": "106km"
+},
+"115 км": {
+"name": "115km"
+},
+"116 км": {
+"name": "116km"
+},
+"135 км": {
+"name": "135km"
+},
+"55 км": {
+"name": "55km"
+},
+"76 км": {
+"name": "76km"
+},
+"85 км": {
+"name": "85km"
+},
+"89 км": {
+"name": "89km"
+},
+"90 км": {
+"name": "90km"
+},
+"Баталы": {
+"name": "バタル"
+},
+"Елімай": {
+"name": "エリマイ"
+},
+"Зааят": {
+"name": "ザアヤト"
+},
+"Тарановская": {
+"name": "タラノフスカヤ"
+},
+"Тобыл": {
+"name": "トブル"
+},
+"Разъезд 101": {
+"name": "信号場・101"
+},
+"102": {
+"name": "102"
+},
+"Сарыоба": {
+"name": "サルオバ"
+},
+"Еркеншилик": {
+"name": "エルケンシリク"
+},
+"Едіге": {
+"name": "エジゲ"
+},
+"Ерейментау": {
+"name": "エレイメンタウ"
+},
+"Коржункуль": {
+"name": "コルジュンクリ"
+},
+"Өлеңті": {
+"name": "オレンチ"
+},
+"Обгонный пункт 112 км": {
+"name": "オブゴンヌイ・プンクト・112km地点"
+},
+"Бозшакөл": {
+"name": "ボズシャコル"
+},
+"Шідерті": {
+"name": "シデルチ"
+},
+"Өту нүктесі 116 км": {
+"name": "オトゥ・ヌクテシ・116km地点"
+},
+"Экибастуз-1": {
+"name": "エキバストゥズ・1"
+},
+"Атыгай": {
+"name": "アトゥガイ"
+},
+"Майқайың": {
+"name": "マイカウン"
+},
+"Карасор": {
+"name": "カラソル"
+},
+"Калкаман": {
+"name": "カルカマン"
+},
+"Тасқұдық": {
+"name": "タスクドゥク"
+},
+"Спутник": {
+"name": "スプトニク"
+},
+"Жолкудук": {
+"name": "ジョルクドゥク"
+},
+"№ 433 бп": {
+"name": "№ 433 бп"
+},
+"Красноармейка-Казахская": {
+"name": "クラスノアルメイカ・カザフスカヤ"
+},
+"Маралды": {
+"name": "マラルドゥ"
+},
+"Павлодар": {
+"name": "パヴロダル"
+},
+"Шакат": {
+"name": "シャカト"
+},
+"Шарбакты": {
+"name": "シャルバクトゥ"
+},
+"рзд. №125": {
+"name": "信号場・125"
+},
+"Құрқамыс": {
+"name": "クルカムス"
+},
+"№ 434 бп": {
+"name": "№ 434 бп"
+},
+"Қияқты": {
+"name": "キヤクトゥ"
+},
+"Боржакты": {
+"name": "ボルジャクトゥ"
+},
+"Құрық": {
+"name": "クルク"
+},
+"713 км": {
+"name": "713km"
+},
+"Караганда-Угольная": {
+"name": "カラガンダ・ウゴルナヤ"
+},
+"Алматы-2": {
+"name": "アルマトゥ・2"
+},
+"Баум тоғайы": {
+"name": "バウム・トガウ"
+},
+"Дүйсекен": {
+"name": "ドゥイセケン"
+},
+"Жібек Жолы": {
+"name": "ジベク・ジョル"
+},
+"Нұра": {
+"name": "ヌラ"
+},
+"Астана Жұлдызы": {
+"name": "アスタナ・ジュルドゥズ"
+},
+"Әуежай": {
+"name": "アウエジャイ"
+},
+"Нұрлы Жол": {
+"name": "ヌルル・ジョル"
+},
+"Каражал": {
+"name": "カラジャル"
+},
+"Ақтай": {
+"name": "アクタイ"
+},
+"Атасу": {
+"name": "アタス"
+},
+"Балалар темір жолы": {
+"name": "バララル・テミル・ジョル"
+},
+"Новый Майкудук": {
+"name": "ノーヴイ・マイクドゥク"
+},
+"Жаңаауыл": {
+"name": "ジャナアウウル"
+},
+"14 км": {
+"name": "14km"
+},
+"Аққұдық": {
+"name": "アックドゥク"
+},
+"17 км": {
+"name": "17km"
+},
+"Темиртау": {
+"name": "テミルタウ"
+},
+"Сатпаев": {
+"name": "サトパエフ"
+},
+"Жезказган": {
+"name": "ジェズカズガン"
+},
+"Жайрем": {
+"name": "ジャイレム"
+},
+"Жомарт": {
+"name": "ジョマルト"
+},
+"Мыс": {
+"name": "ムス"
+},
+"Қож үйіндісі": {
+"name": "コジ・ウインジシ"
+},
+"Жаңа": {
+"name": "ジャナ"
+},
+"Боздала темір жол айрығы": {
+"name": "ボズダラ・テミル・ジョル・アイルグ"
+},
+"Кішік": {
+"name": "キシク"
+},
+"Тасоба": {
+"name": "タソバ"
+},
+"Айбат": {
+"name": "アイバト"
+},
+"Шолпан": {
+"name": "ショルパン"
+},
+"Көмір кені": {
+"name": "コミル・ケニ"
+},
+"Ортас": {
+"name": "オルタス"
+},
+"Дачи": {
+"name": "ダチ"
+},
+"Тегісжол": {
+"name": "テギスジョル"
+},
+"Соқыр": {
+"name": "ソクル"
+},
+"Текелі": {
+"name": "テケリ"
+},
+"Промышленное": {
+"name": "プロムシュレンノエ"
+},
+"Сол Ертіс": {
+"name": "ソル・エルチス"
+},
+"Жаңатас": {
+"name": "ジャナタス"
+},
+"Чебакты": {
+"name": "チェバクトゥ"
+},
+"Табақбұлақ": {
+"name": "タバクブラク"
+},
+"Ақтаутас": {
+"name": "アクタウタス"
+},
+"Қаратау": {
+"name": "カラタウ"
+},
+"80 км": {
+"name": "80km"
+},
+"63 км": {
+"name": "63km"
+},
+"56 км": {
+"name": "56km"
+},
+"Жұма": {
+"name": "ジュマ"
+},
+"41 км": {
+"name": "41km"
+},
+"37 км": {
+"name": "37km"
+},
+"35 км": {
+"name": "35km"
+},
+"Аса": {
+"name": "アサ"
+},
+"27 км": {
+"name": "27km"
+},
+"Шайқорық": {
+"name": "シャイコルク"
+},
+"Бурыл": {
+"name": "ブルル"
+},
+"Токубай": {
+"name": "トクバイ"
+},
+"Үшқұлын": {
+"name": "ウシュクルン"
+},
+"Экибастуз-2": {
+"name": "エキバストゥズ・2"
+},
+"Экибастуз 3": {
+"name": "エキバストゥズ・3"
+},
+"Мыңжылдық Аллеясы": {
+"name": "ムンジュルドゥク・アレヤス"
+},
+"Театр": {
+"name": "テアトル"
+},
+"Ұлттық Мұражай": {
+"name": "ウルットゥク・ムラジャイ"
+},
+"Министрліктер Үйі": {
+"name": "ミニストルリクテル・ウイ"
+},
+"Бәйтерек": {
+"name": "バイテレク"
+},
+"Сығанақ": {
+"name": "スガナク"
+},
+"Жекпе Жек Сарайы": {
+"name": "ジェクペ・ジェク・サラウ"
+},
+"Астана Арена": {
+"name": "アスタナ・アレナ"
+},
+"Ұлы Дала": {
+"name": "ウル・ダラ"
+},
+"Университет": {
+"name": "ウニヴェルシテト"
+},
+"Мәңгілік Ел": {
+"name": "マンギリク・エル"
+},
+"Есіл": {
+"name": "エシル"
+},
+"Атамекен;Есіл": {
+"name": "アタメケンエシル"
+},
+"Райымбек батыра": {
+"name": "ラウンベク・バトゥラ"
+},
+"Алмалы": {
+"name": "アルマル"
+},
+"Байқоңыр": {
+"name": "バイコヌル"
+},
+"Мұхтар Әуезов атындағы театры": {
+"name": "ムフタル・アウエゾフ・アトゥンダグ・テアトル"
+},
+"Алатау": {
+"name": "アラタウ"
+},
+"Сайран": {
+"name": "サイラン"
+},
+"Мәскеу": {
+"name": "マスケウ"
+},
+"Сарыарқа": {
+"name": "サルアルカ"
+},
+"Бауыржан Момышұлы": {
+"name": "バウウルジャン・モムシュル"
+},
+"Қалқаман": {
+"name": "カルカマン"
+},
+"Усть-Каменогорский вокзал": {
+"name": "ウスチ・カメノゴルスキー・駅"
+},
+"Трамвайный парк": {
+"name": "トラムヴァイヌイ・パルク"
+},
+"Библиотека имени Пушкина": {
+"name": "ビブリオテカ・プシュキナ"
+},
+"Дом связи": {
+"name": "ドム・スヴャジ"
+},
+"улица Кирова": {
+"name": "ウリツァ・キロヴァ"
+},
+"Халык банк": {
+"name": "ハルク・バンク"
+},
+"Автовокзал": {
+"name": "アフトヴォクザル"
+},
+"Дом юстиции": {
+"name": "ドム・ユスチツィー"
+},
+"улица Лермонтова": {
+"name": "ウリツァ・レルモントヴァ"
+},
+"Кинотеатр Юбилейный": {
+"name": "キノテアトル・ユビレイヌイ"
+},
+"улица Михаэлиса": {
+"name": "ウリツァ・ミハエリサ"
+},
+"улица Шолохова": {
+"name": "ウリツァ・ショロホヴァ"
+},
+"Тракторная улица": {
+"name": "トラクトルナヤ・ウリツァ"
+},
+"Союзтеплострой": {
+"name": "ソユズテプロストロイ"
+},
+"Казцинк": {
+"name": "カズツィンク"
+},
+"Дворец спорта": {
+"name": "ドヴォレツ・スポルタ"
+},
+"Смирнова": {
+"name": "スミルノヴァ"
+},
+"Тургенева": {
+"name": "トゥルゲネヴァ"
+},
+"Казгипроцветмет": {
+"name": "カズギプロツヴェトメト"
+},
+"Хлебзавод": {
+"name": "フレブザヴォド"
+},
+"Дом дружбы": {
+"name": "ドム・ドルジブ"
+},
+"Машзавод": {
+"name": "マシュザヴォド"
+},
+"Гипермаркет Адем": {
+"name": "ギペルマルケト・アデム"
+},
+"Училище": {
+"name": "ウチリシチェ"
+},
+"Электротовары": {
+"name": "エレクトロトヴァル"
+},
+"Пограничная": {
+"name": "ポグラニチナヤ"
+},
+"Кривонога": {
+"name": "クリヴォノガ"
+},
+"Авроры": {
+"name": "アヴロル"
+},
+"Бажова": {
+"name": "バジョヴァ"
+},
+"Переезд": {
+"name": "ペレエズド"
+},
+"Промбаза": {
+"name": "プロンバザ"
+},
+"ЦПП": {
+"name": "ツププ"
+},
+"Заводоуправление": {
+"name": "ザヴォドウプラヴレニエ"
+},
+"Гостиница Миттал": {
+"name": "ゴスチニツァ・ミッタル"
+},
+"Парк отдыха Восток": {
+"name": "公園・オトドゥハ・ヴォストク"
+},
+"Экспресс": {
+"name": "エクスプレッス"
+},
+"Народный банк": {
+"name": "ナロドヌイ・バンク"
+},
+"Кинотеатр Комсомолец": {
+"name": "キノテアトル・コムソモレツ"
+},
+"Казактелеком": {
+"name": "カザクテレコム"
+},
+"ДК Металлургов": {
+"name": "ドク・メタルルゴフ"
+},
+"3-й микрорайон": {
+"name": "3・イ・ミクロラヨン"
+},
+"Магазин Башмачок": {
+"name": "マガジン・バシュマチョク"
+},
+"Площадь Гагарина": {
+"name": "プロシチャジ・ガガリナ"
+},
+"31-ый Квартал": {
+"name": "31・イイ・クヴァルタル"
+},
+"Трампарк": {
+"name": "トランパルク"
+},
+"Темиртауская улица": {
+"name": "テミルタウスカヤ・ウリツァ"
+},
+"Кастинг": {
+"name": "カスチング"
+},
+"Аспаптар зауыты": {
+"name": "アスパプタル・ザウウトゥ"
+},
+"Автоцех": {
+"name": "アフトツェフ"
+},
+"Жеміс-көкөніс базары": {
+"name": "ジェミス・ココニス・バザル"
+},
+"Фермерлер базары": {
+"name": "フェルメルレル・バザル"
+},
+"Тұлпар Автосервисі": {
+"name": "トゥルパル・アフトセルヴィシ"
+},
+"Депо": {
+"name": "車庫"
+},
+"Машина жасау зауыты": {
+"name": "マシナ・ジャサウ・ザウウトゥ"
+},
+"Лермонтов көшесі": {
+"name": "レルモントフ・コシェシ"
+},
+"Қайырбаев көшесі": {
+"name": "カウルバエフ・コシェシ"
+},
+"Оқушылар сарайы": {
+"name": "オクシュラル・サラウ"
+},
+"Естай": {
+"name": "エスタイ"
+},
+"Рахмет базары": {
+"name": "ラフメト・バザル"
+},
+"Орталық стадион": {
+"name": "オルタルク・スタジオン"
+},
+"Максим Горький": {
+"name": "マクシム・ゴルキー"
+},
+"Асыл коммуналдық базары": {
+"name": "アスル・コンムナルドゥク・バザル"
+},
+"Инновациялық Еуразия университеті": {
+"name": "インノヴァツィヤルク・エウラジヤ・ウニヴェルシテチ"
+},
+"1-ші қалалық аурухана": {
+"name": "1・シ・カラルク・アウルハナ"
+},
+"Торайғыров университеті": {
+"name": "トライグロフ・ウニヴェルシテチ"
+},
+"Аймауытов атындағы театр": {
+"name": "アイマウウトフ・アトゥンダグ・テアトル"
+},
+"Сарыарқа шағынауданы": {
+"name": "サルアルカ・シャグナウダヌ"
+},
+"Камзин": {
+"name": "カムジン"
+},
+"ЖМБ": {
+"name": "ジンブ"
+},
+"ЖЭО-1": {
+"name": "ЖЭО-1"
+},
+"Алюминий зауыты": {
+"name": "アリュミニー・ザウウトゥ"
+},
+"АЗС": {
+"name": "アズス"
+},
+"Дорстрой": {
+"name": "ドルストロイ"
+},
+"Автожолдар басқармасы": {
+"name": "アフトジョルダル・バスカルマス"
+},
+"ЖБИ-4": {
+"name": "ЖБИ-4"
+},
+"Жол полициясы": {
+"name": "ジョル・ポリツィヤス"
+},
+"Кадет корпусы": {
+"name": "カデト・コルプス"
+},
+"Автобаған 3076": {
+"name": "アフトバガン・3076"
+},
+"Орманды": {
+"name": "オルマンドゥ"
+},
+"улица Ворушина": {
+"name": "ウリツァ・ヴォルシナ"
+},
+"Айгүл дүкені": {
+"name": "アイグル・ドゥケニ"
+},
+"Чокин": {
+"name": "チョキン"
+},
+"Марғұлан Университеті": {
+"name": "マルグラン・ウニヴェルシテチ"
+},
+"Медицина академиясы": {
+"name": "メジツィナ・アカデミヤス"
+},
+"ШҚЦ": {
+"name": "シュクツ"
+},
+"Усолье шағын ауданы": {
+"name": "ウソリエ・シャグン・アウダヌ"
+},
+"Балалар ауруханасы": {
+"name": "バララル・アウルハナス"
+},
+"Ломов": {
+"name": "ロモフ"
+},
+"Темиржолы": {
+"name": "テミルジョル"
+},
+"Облыстық филармония": {
+"name": "オブルストゥク・フィラルモニヤ"
+},
+"Лермонтов": {
+"name": "レルモントフ"
+},
+"Қайырбаев": {
+"name": "カウルバエフ"
+},
+"Мәшһүр Жүсіп мешіті": {
+"name": "マシュフル・ジュシプ・メシチ"
+},
+"Экономикалық колледж": {
+"name": "エコノミカルク・コレドジ"
+},
+"Толстой": {
+"name": "トルストイ"
+},
+"Облыстық стоматология": {
+"name": "オブルストゥク・ストマトロギヤ"
+},
+"Академик Шокин": {
+"name": "アカデミク・ショキン"
+},
+"Гагарин": {
+"name": "ガガリン"
+},
+"Амангелді": {
+"name": "アマンゲルジ"
+},
+"Сулпак СҮ": {
+"name": "スルパク・ス"
+},
+"Рембыттехника": {
+"name": "レンブッテフニカ"
+},
+"№2 Емхана": {
+"name": "2・エムハナ"
+},
+"Бейбітшілік": {
+"name": "ベイビトシリク"
+},
+"Мотель Автомобилист": {
+"name": "モテリ・アフトモビリスト"
+},
+"Сүт зауыты": {
+"name": "スト・ザウウトゥ"
+},
+"Радиозауыт": {
+"name": "ラジオザウウト"
+},
+"Веснет": {
+"name": "ヴェスネト"
+},
+"Қарағай боры": {
+"name": "カラガイ・ボル"
+},
+"Дачи-1": {
+"name": "ダチ・1"
+},
+"Дачи-2": {
+"name": "ダチ・2"
+},
+"По требованию": {
+"name": "ポ・トレボヴァニユ"
+},
+"Дачи-3": {
+"name": "ダチ・3"
+},
+"Мұнайшы бақшасы": {
+"name": "ムナイシュ・バクシャス"
+},
+"Фрутти": {
+"name": "フルッチ"
+},
+"СУ-ТЭЦ-3": {
+"name": "ス・テツ・3"
+},
+"ТЭЦ-3": {
+"name": "ТЭЦ-3"
+},
+"ПНПЗ": {
+"name": "プンプズ"
+},
+"Химпром": {
+"name": "ヒンプロム"
+},
+"РМЦ Химпром": {
+"name": "ルムツ・ヒンプロム"
+},
+"Интернат": {
+"name": "インテルナト"
+},
+"1 Дачи": {
+"name": "1・ダチ"
+},
+"Ладожская": {
+"name": "ラドジスカヤ"
+},
+"Қазақстан правдасы": {
+"name": "カザクスタン・プラヴダス"
+},
+"Баймолдин": {
+"name": "バイモルジン"
+},
+"Жаяу Мұса": {
+"name": "ジャヤウ・ムサ"
+},
+"Қамқор ТҚС": {
+"name": "カムコル・トクス"
+},
+"Реалбаза": {
+"name": "レアルバザ"
+},
+"Аквилон": {
+"name": "アクヴィロン"
+},
+"Бараккуль": {
+"name": "バラックリ"
+},
+"Калмакколь": {
+"name": "カルマッコリ"
+},
+"Тахтаброд": {
+"name": "タフタブロド"
+},
+"Атбасар-2": {
+"name": "アトバサル・2"
+},
+"Балапан": {
+"name": "バラパン"
+},
+"Лесотарный цех": {
+"name": "レソタルヌイ・ツェフ"
+},
+"УПТК": {
+"name": "ウプトク"
+},
+"Цех обжига": {
+"name": "ツェフ・オブジガ"
+},
+"Ақ Жайық": {
+"name": "アク・ジャウク"
+},
+"Денисовка": {
+"name": "デニソフカ"
+},
+"Дөң": {
+"name": "ドン"
+},
+"Карабалык": {
+"name": "カラバルク"
+},
+"Махамбет": {
+"name": "マハンベト"
+},
+"Напорная": {
+"name": "ナポルナヤ"
+},
+"Песчаная": {
+"name": "ペシチャナヤ"
+},
+"Пост Карьерный": {
+"name": "信号所・カリエルヌイ"
+},
+"Сазанкурак": {
+"name": "サザンクラク"
+},
+"Тимир": {
+"name": "チミル"
+},
+"Шакубай": {
+"name": "シャクバイ"
+},
+"Щебзавод": {
+"name": "シチェブザヴォド"
+},
+"Ақтау порты": {
+"name": "アクタウ・ポルトゥ"
+},
+"Кентау": {
+"name": "ケンタウ"
+},
+"Ерсай": {
+"name": "エルサイ"
+},
+"5 км": {
+"name": "5km"
+},
+"Казыкурт": {
+"name": "カズクルト"
+},
+"Текесу": {
+"name": "テケス"
+},
+"Novorudnaya": {
+"name": "ノヴォルドナヤ"
+},
+"Буркитты": {
+"name": "ブルキットゥ"
+},
+"Индустриальная": {
+"name": "インドゥストリアルナヤ"
+},
+"Карабулак": {
+"name": "カラブラク"
+},
+"Курмангазы": {
+"name": "クルマンガズ"
+},
+"Отыз": {
+"name": "オトゥズ"
+},
+"Павлодар Оңтүстік": {
+"name": "パヴロダル・オントゥスチク"
+},
+"Промышленная": {
+"name": "プロムシュレンナヤ"
+},
+"Риддер": {
+"name": "リドデル"
+},
+"Стан 1700": {
+"name": "スタン・1700"
+},
+"Степногорск": {
+"name": "ステプノゴルスク"
+},
+"Талдықорған": {
+"name": "タルドゥコルガン"
+},
+"Тентек": {
+"name": "テンテク"
+},
+"Химзавод": {
+"name": "ヒムザヴォド"
+},
+"Экибастус 3": {
+"name": "エキバストゥス・3"
+},
+"Әуеайлақ": {
+"name": "アウエアイラク"
+},
+"Спортивная": {
+"name": "スポルチヴナヤ"
+},
+"Кожанбай": {
+"name": "コジャンバイ"
+},
+"Мыңкөл": {
+"name": "ムンコル"
+},
+"Осенний": {
+"name": "オセンニー"
+},
+"Тұрсымбай": {
+"name": "トゥルスンバイ"
+},
+"Уәлиханов": {
+"name": "ウアリハノフ"
+},
+"Қызылтұз": {
+"name": "クズルトゥズ"
+},
+"Айсары": {
+"name": "アイサル"
+},
+"Алтынтау": {
+"name": "アルトゥンタウ"
+},
+"Бауманская": {
+"name": "バウマンスカヤ"
+},
+"ГМЗ": {
+"name": "グムズ"
+},
+"Дегелең": {
+"name": "デゲレン"
+},
+"Енбекшильдер": {
+"name": "エンベクシルデル"
+},
+"Заводская": {
+"name": "ザヴォドスカヤ"
+},
+"Зерновая": {
+"name": "ゼルノヴァヤ"
+},
+"Пляж": {
+"name": "プリャジ"
+},
+"Пресногорьковская": {
+"name": "プレスノゴルコフスカヤ"
+},
+"СПЗ": {
+"name": "スプズ"
+},
+"Электродепо": {
+"name": "エレクトロデポ"
+},
+"Қайранкөл": {
+"name": "カイランコル"
+},
+"Семей": {
+"name": "セメイ"
+},
+"Астана Нұрлы-Жол": {
+"name": "アスタナ・ヌルル・ジョル"
+},
+"Ащысу": {
+"name": "アシチュス"
+},
+"Ботақара": {
+"name": "ボタカラ"
+},
+"Воронинская": {
+"name": "ヴォロニンスカヤ"
+},
+"Жаңа-Семей": {
+"name": "ジャナ・セメイ"
+},
+"Жітіқара": {
+"name": "ジチカラ"
+},
+"Жәнібек": {
+"name": "ジャニベク"
+},
+"Каратомар": {
+"name": "カラトマル"
+},
+"Перелески": {
+"name": "ペレレスキ"
+},
+"Союзная": {
+"name": "ソユズナヤ"
+},
+"Увальненский": {
+"name": "ウヴァルネンスキー"
+},
+"Әйтеке би": {
+"name": "アイテケ・ビ"
+},
+"117 км": {
+"name": "117km"
+},
+"Афанасьево": {
+"name": "アファナシエヴォ"
+},
+"Байтерек": {
+"name": "バイテレク"
+},
+"Баксай": {
+"name": "バクサイ"
+},
+"Бекбеке": {
+"name": "ベクベケ"
+},
+"Дина Нұрпейісова разъезі": {
+"name": "ジナ・ヌルペイソヴァ・ラズエジ"
+},
+"Женыс": {
+"name": "ジェヌス"
+},
+"Жолтобе": {
+"name": "ジョルトベ"
+},
+"Исатай": {
+"name": "イサタイ"
+},
+"Карагайлы": {
+"name": "カラガイル"
+},
+"Кульсары": {
+"name": "クルサル"
+},
+"Молодость": {
+"name": "モロドスチ"
+},
+"Мугоджары": {
+"name": "ムゴドジャル"
+},
+"Мыңадыр": {
+"name": "ムナドゥル"
+},
+"Нарын": {
+"name": "ナルン"
+},
+"Пост № 5": {
+"name": "信号所・5"
+},
+"Равнинный": {
+"name": "ラヴニンヌイ"
+},
+"Разъезд № 9": {
+"name": "信号場・9"
+},
+"Разъезд №10": {
+"name": "信号場・10"
+},
+"Разъезд №4": {
+"name": "信号場・4"
+},
+"Сайқын": {
+"name": "サイクン"
+},
+"Саумалколь": {
+"name": "サウマルコリ"
+},
+"Тенгиз": {
+"name": "テンギズ"
+},
+"Толтыр": {
+"name": "トルトゥル"
+},
+"Топар": {
+"name": "トパル"
+},
+"Туманное": {
+"name": "トゥマンノエ"
+},
+"Түйемойнақ": {
+"name": "トゥエモイナク"
+},
+"Шокпартогай": {
+"name": "ショクパルトガイ"
+},
+"Шунгай": {
+"name": "シュンガイ"
+},
+"разъезд №5": {
+"name": "信号場・5"
+},
+"разъезд №7": {
+"name": "信号場・7"
+},
+"рзд. №11": {
+"name": "信号場・11"
+},
+"рзд. №14": {
+"name": "信号場・14"
+},
+"рзд. №157": {
+"name": "信号場・157"
+},
+"рзд. №16": {
+"name": "信号場・16"
+},
+"рзд. №465": {
+"name": "信号場・465"
+},
+"рзд. №467": {
+"name": "信号場・467"
+},
+"рзд. №468": {
+"name": "信号場・468"
+},
+"рзд. №469": {
+"name": "信号場・469"
+},
+"рзд. №470": {
+"name": "信号場・470"
+},
+"рзд. №472": {
+"name": "信号場・472"
+},
+"рзд. №496": {
+"name": "信号場・496"
+},
+"№ 6": {
+"name": "№ 6"
+},
+"№ 6 темір жол айрығы": {
+"name": "6・テミル・ジョル・アイルグ"
+},
+"№ 9 темір жол айрығы": {
+"name": "9・テミル・ジョル・アイルグ"
+},
+"№189-темір жол айрығы": {
+"name": "189・テミル・ジョル・アイルグ"
+},
+"366 км": {
+"name": "366km"
+},
+"Алмазная": {
+"name": "アルマズナヤ"
+},
+"БП 3 км": {
+"name": "БП 3km"
+},
+"Бейнеу": {
+"name": "ベイネウ"
+},
+"Боранқұл": {
+"name": "ボランクル"
+},
+"Братская": {
+"name": "ブラトスカヤ"
+},
+"Восточная": {
+"name": "東"
+},
+"Горная": {
+"name": "ゴルナヤ"
+},
+"Городская": {
+"name": "ゴロドスカヤ"
+},
+"Донская": {
+"name": "ドンスカヤ"
+},
+"Жигули": {
+"name": "ジグリ"
+},
+"Западная": {
+"name": "西"
+},
+"Ивановская": {
+"name": "イヴァノフスカヤ"
+},
+"Коркол": {
+"name": "コルコル"
+},
+"Маңғыстау": {
+"name": "マングスタウ"
+},
+"Минская": {
+"name": "ミンスカヤ"
+},
+"Оазис": {
+"name": "オアジス"
+},
+"Пригородная": {
+"name": "プリゴロドナヤ"
+},
+"Разъезд": {
+"name": "信号場"
+},
+"Разъезд №463": {
+"name": "信号場・463"
+},
+"Разъезд №464": {
+"name": "信号場・464"
+},
+"Северная": {
+"name": "北"
+},
+"Теректі": {
+"name": "テレクチ"
+},
+"Томская": {
+"name": "トムスカヤ"
+},
+"Юбилейная": {
+"name": "ユビレイナヤ"
+},
+"Ясная": {
+"name": "ヤスナヤ"
+},
+"рзд. №461": {
+"name": "信号場・461"
+},
+"рзд. №60": {
+"name": "信号場・60"
+},
+"№460 темір жол төсемі": {
+"name": "460・テミル・ジョル・トセミ"
+},
+"Құрық порты": {
+"name": "クルク・ポルトゥ"
+},
+"Желдикара": {
+"name": "ジェルジカラ"
+},
+"Жарма": {
+"name": "ジャルマ"
+},
+"Сайрам": {
+"name": "サイラム"
+},
+"Тоғыс": {
+"name": "トグス"
+},
+"20 км": {
+"name": "20km"
+},
+"4 км": {
+"name": "4km"
+},
+"40 км": {
+"name": "40km"
+},
+"Дос": {
+"name": "ドス"
+},
+"47 км": {
+"name": "47km"
+},
+"66 км": {
+"name": "66km"
+},
+"23 км": {
+"name": "23km"
+},
+"33 км": {
+"name": "33km"
+},
+"Черемшанка": {
+"name": "チェレムシャンカ"
+},
+"299 км": {
+"name": "299km"
+},
+"307 км": {
+"name": "307km"
+},
+"Ермаковка": {
+"name": "エルマコフカ"
+},
+"45 км": {
+"name": "45km"
+},
+"49 км": {
+"name": "49km"
+},
+"57 км": {
+"name": "57km"
+},
+"Огневка": {
+"name": "オグネフカ"
+},
+"Серебрянка": {
+"name": "セレブリャンカ"
+},
+"Үлбіқұрылыс": {
+"name": "ウルビクルルス"
+},
+"Тишинская": {
+"name": "チシンスカヤ"
+},
+"95 км": {
+"name": "95km"
+},
+"100 км": {
+"name": "100km"
+},
+"Селезнёвка": {
+"name": "セレズニョフカ"
+},
+"Бұқтырма": {
+"name": "ブクトゥルマ"
+},
+"122 км": {
+"name": "122km"
+},
+"136 км": {
+"name": "136km"
+},
+"Заводинка": {
+"name": "ザヴォジンカ"
+},
+"148 км": {
+"name": "148km"
+},
+"Тұрғысын": {
+"name": "トゥルグスン"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（カザフスタン）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（カザフスタン）",
+"cities": [
+[
+"西カザフスタンの線（アティラウ・マンギスタウ・オラル）",
+52.0,
+47.2
+],
+[
+"西カザフスタンの線（アティラウ・マンギスタウ・オラル）",
+52.5,
+44.0
+],
+[
+"西カザフスタンの線（アティラウ・マンギスタウ・オラル）",
+51.4,
+51.2
+],
+[
+"西カザフスタンの線（アティラウ・マンギスタウ・オラル）",
+55.0,
+45.5
+],
+[
+"アクトベ・コスタナイの線",
+57.2,
+50.3
+],
+[
+"アクトベ・コスタナイの線",
+63.6,
+53.2
+],
+[
+"アクトベ・コスタナイの線",
+62.0,
+51.5
+],
+[
+"アスタナ・コクシェタウ・ペトロパヴルの線",
+71.4,
+51.2
+],
+[
+"アスタナ・コクシェタウ・ペトロパヴルの線",
+69.4,
+53.3
+],
+[
+"アスタナ・コクシェタウ・ペトロパヴルの線",
+69.1,
+54.9
+],
+[
+"アスタナ・コクシェタウ・ペトロパヴルの線",
+67.0,
+52.0
+],
+[
+"カラガンダ・ジェズカズガン・バルハシの線",
+73.0,
+49.8
+],
+[
+"カラガンダ・ジェズカズガン・バルハシの線",
+67.7,
+47.8
+],
+[
+"カラガンダ・ジェズカズガン・バルハシの線",
+74.5,
+47.0
+],
+[
+"パヴロダル・セメイ・オスケメンの線",
+77.0,
+52.3
+],
+[
+"パヴロダル・セメイ・オスケメンの線",
+80.2,
+50.4
+],
+[
+"パヴロダル・セメイ・オスケメンの線",
+82.6,
+49.9
+],
+[
+"アルマトイ・ジェティスの線",
+77.0,
+43.5
+],
+[
+"アルマトイ・ジェティスの線",
+78.5,
+45.0
+],
+[
+"アルマトイ・ジェティスの線",
+80.5,
+45.5
+],
+[
+"シムケント・タラズ・クズロルダの線",
+69.6,
+42.4
+],
+[
+"シムケント・タラズ・クズロルダの線",
+71.4,
+42.9
+],
+[
+"シムケント・タラズ・クズロルダの線",
+65.5,
+44.8
+]
+]
+},
+{
+"match": "名前の登録がない廃線（カザフスタン）",
+"radius": 99.0,
+"other": "名前の登録がない廃線（カザフスタン）",
+"cities": [
+[
+"名前の登録がない廃線（カザフスタン・西）",
+52.5,
+47.5
+],
+[
+"名前の登録がない廃線（カザフスタン・アクトベ・コスタナイ）",
+60.5,
+51.5
+],
+[
+"名前の登録がない廃線（カザフスタン・アスタナ・北）",
+70.0,
+52.5
+],
+[
+"名前の登録がない廃線（カザフスタン・カラガンダ・中部）",
+71.0,
+48.5
+],
+[
+"名前の登録がない廃線（カザフスタン・パヴロダル・東）",
+79.0,
+51.0
+],
+[
+"名前の登録がない廃線（カザフスタン・アルマトイ）",
+78.0,
+44.5
+],
+[
+"名前の登録がない廃線（カザフスタン・シムケント・南）",
+68.0,
+43.5
+]
+]
+}
+]
+}

@@ -844,6 +844,27 @@
 },
 "Rivera": {
 "name": "リベラ"
+},
+"Manga": {
+"name": "マンガ"
+},
+"Cordón": {
+"name": "コルドン"
+},
+"Mansavillagra": {
+"name": "マンサビリャグラ"
+},
+"Churchill": {
+"name": "チュルチル"
+},
+"Fray Marcos": {
+"name": "フライ・マルコス"
+},
+"Central General Artigas": {
+"name": "中央・ヘネラル・アルティガス"
+},
+"Noroeste": {
+"name": "ノロエステ"
 }
 },
 "dropStations": [],

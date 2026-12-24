@@ -1,0 +1,2582 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"タシケントのまわりの線": {
+"name": "タシケントのまわりの線",
+"color": "#4a7ab0",
+"text": "首都のまわりの線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"ウルゲンチ〜ヌクス〜クングラード〜ベイネウ線（アラル海の西の線）": {
+"name": "ウルゲンチ〜ヌクス〜クングラード〜ベイネウ線（アラル海の西の線）",
+"color": "#2a8a7a",
+"text": "アムダリヤ川の下流から、ウスチュルト台地を通って、カザフスタンへ行く、1972年に全部が開業した線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"ナヴォイ〜ウチクドゥク線": {
+"name": "ナヴォイ〜ウチクドゥク線",
+"color": "#b08a2a",
+"text": "金とウランの鉱山の砂漠を通る線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"タシケント〜ジザフ〜サマルカンド線（昔からの線）": {
+"name": "タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+"color": "#8a5a2a",
+"text": "1899年ごろに、カスピ海からの鉄道がタシケントへ着いた線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"フェルガナ盆地の線（コーカンド〜ナマンガン・アンディジャン）": {
+"name": "フェルガナ盆地の線（コーカンド〜ナマンガン・アンディジャン）",
+"color": "#2a9a4a",
+"text": "綿と絹の、人のたくさん住む盆地をまわる線です。1899年に開業しました。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"グザル〜クムクルガン〜テルメズ・デナウ線": {
+"name": "グザル〜クムクルガン〜テルメズ・デナウ線",
+"color": "#a05a4a",
+"text": "2007年に開業した、日本のお金も使って造った、けわしい山をこえる線です。アフガニスタンの方へ行きます。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"ナヴォイ〜ブハラ〜カルシ線": {
+"name": "ナヴォイ〜ブハラ〜カルシ線",
+"color": "#7a6a3a",
+"text": "南の砂漠の街を結ぶ線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Buxoro - Miskin": {
+"name": "ブハラ〜ミスキン線",
+"color": "#5a7ab0",
+"text": "キジルクム砂漠を通って、ブハラとヒヴァの方をまっすぐ結ぶ、2017年ごろに開業した新しい線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Miskin - Buxara": {
+"name": "ブハラ〜ミスキン線",
+"color": "#5a7ab0",
+"text": "キジルクム砂漠を通って、ブハラとヒヴァの方をまっすぐ結ぶ、2017年ごろに開業した新しい線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Miskin - Buxoro": {
+"name": "ブハラ〜ミスキン線",
+"color": "#5a7ab0",
+"text": "キジルクム砂漠を通って、ブハラとヒヴァの方をまっすぐ結ぶ、2017年ごろに開業した新しい線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Miskin - Úrgenish": {
+"name": "ミスキン〜ウルゲンチ〜ヒヴァ線",
+"color": "#c06a8a",
+"text": "世界遺産のオアシスの街ヒヴァへ行く線です。2018年にヒヴァまで開業しました。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Miskin-Xazarasp": {
+"name": "ミスキン〜ウルゲンチ〜ヒヴァ線",
+"color": "#c06a8a",
+"text": "世界遺産のオアシスの街ヒヴァへ行く線です。2018年にヒヴァまで開業しました。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Navoiy - Buxoro": {
+"name": "ナヴォイ〜ブハラ〜カルシ線",
+"color": "#7a6a3a",
+"text": "南の砂漠の街を結ぶ線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Qarshi/Nawoi-Samarkand": {
+"name": "サマルカンド〜カルシ〜キタブ・タリマルジョン線",
+"color": "#6a5a8a",
+"text": "南の街カルシのまわりの線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Qashqadaryo (1)": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Samarkand-Qarshi": {
+"name": "サマルカンド〜カルシ〜キタブ・タリマルジョン線",
+"color": "#6a5a8a",
+"text": "南の街カルシのまわりの線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Samarqand-Buxoro tezyurar temir yoʻli": {
+"name": "タシケント〜サマルカンド〜ブハラ高速線（アフロシヨブ号）",
+"color": "#d0302a",
+"text": "2011年に、中央アジアで最初の高速列車「アフロシヨブ」が走りはじめた線です。青いタイルの都サマルカンドやブハラへ行きます。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Samarqand-Qarshi": {
+"name": "サマルカンド〜カルシ〜キタブ・タリマルジョン線",
+"color": "#6a5a8a",
+"text": "南の街カルシのまわりの線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Tashkent–Samarkand Classic Railway Line": {
+"name": "タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+"color": "#8a5a2a",
+"text": "1899年ごろに、カスピ海からの鉄道がタシケントへ着いた線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Toshkent-Samarqand tezyurar temir yoʻli": {
+"name": "タシケント〜サマルカンド〜ブハラ高速線（アフロシヨブ号）",
+"color": "#d0302a",
+"text": "2011年に、中央アジアで最初の高速列車「アフロシヨブ」が走りはじめた線です。青いタイルの都サマルカンドやブハラへ行きます。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"(Buxoro-)Proletarobod-Qashqadaryo(-Qarshi)": {
+"name": "ナヴォイ〜ブハラ〜カルシ線",
+"color": "#7a6a3a",
+"text": "南の砂漠の街を結ぶ線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"(Buxoro-)Proletarobod-Qorovulbozor(-Qarshi)": {
+"name": "ナヴォイ〜ブハラ〜カルシ線",
+"color": "#7a6a3a",
+"text": "南の砂漠の街を結ぶ線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"(Navoiy-) Rzd. No. 42 - Proletarobod (-Qarshi)": {
+"name": "ナヴォイ〜ブハラ〜カルシ線",
+"color": "#7a6a3a",
+"text": "南の砂漠の街を結ぶ線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"(Navoiy-) Tichlik - Konimex (-Uchkuduk)": {
+"name": "ナヴォイ〜ウチクドゥク線",
+"color": "#b08a2a",
+"text": "金とウランの鉱山の砂漠を通る線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Angren - Pop": {
+"name": "アングレン〜ポプ線（カムチク・トンネル）",
+"color": "#e07a1a",
+"text": "2016年6月に開業した、フェルガナ盆地へ、ほかの国を通らずに行く線です。約19.2kmのカムチク・トンネルは、中央アジアでいちばん長い鉄道トンネルです。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Asgabat–Türmenabat railway": {
+"name": "ブハラ〜トルクメニスタン国境線",
+"color": "#a0702a",
+"text": "カスピ海からの昔の鉄道の続きです。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Bekobod-Jizzax": {
+"name": "タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+"color": "#8a5a2a",
+"text": "1899年ごろに、カスピ海からの鉄道がタシケントへ着いた線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Buxoro - Tinchlik": {
+"name": "ナヴォイ〜ウチクドゥク線",
+"color": "#b08a2a",
+"text": "金とウランの鉱山の砂漠を通る線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Guliston - Ghafurov railway": {
+"name": "タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+"color": "#8a5a2a",
+"text": "1899年ごろに、カスピ海からの鉄道がタシケントへ着いた線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Kanimekh (track 2)": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Karakatta track 2": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kashkadarya-Qarshi": {
+"name": "サマルカンド〜カルシ〜キタブ・タリマルジョン線",
+"color": "#6a5a8a",
+"text": "南の街カルシのまわりの線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Miskin track 5": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Namangan - Kokand railway": {
+"name": "フェルガナ盆地の線（コーカンド〜ナマンガン・アンディジャン）",
+"color": "#2a9a4a",
+"text": "綿と絹の、人のたくさん住む盆地をまわる線です。1899年に開業しました。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Navoiy-Karakatta": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Navoiy-Uchquduq": {
+"name": "ナヴォイ〜ウチクドゥク線",
+"color": "#b08a2a",
+"text": "金とウランの鉱山の砂漠を通る線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Nókis - Miskin": {
+"name": "ミスキン〜ヌクス〜クングラード線",
+"color": "#2a8a7a",
+"text": "ひからびてしまったアラル海の近くの、カラカルパクスタンを通る線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Qarshi-Talimarjon": {
+"name": "サマルカンド〜カルシ〜キタブ・タリマルジョン線",
+"color": "#6a5a8a",
+"text": "南の街カルシのまわりの線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Qashqadaryo (7)": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Qońırat - Taqıyatas - Nókis": {
+"name": "ミスキン〜ヌクス〜クングラード線",
+"color": "#2a8a7a",
+"text": "ひからびてしまったアラル海の近くの、カラカルパクスタンを通る線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Qumqo‘rg‘on-Denau": {
+"name": "グザル〜クムクルガン〜テルメズ・デナウ線",
+"color": "#a05a4a",
+"text": "2007年に開業した、日本のお金も使って造った、けわしい山をこえる線です。アフガニスタンの方へ行きます。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Qumqo‘rg‘on-Qarshi": {
+"name": "グザル〜クムクルガン〜テルメズ・デナウ線",
+"color": "#a05a4a",
+"text": "2007年に開業した、日本のお金も使って造った、けわしい山をこえる線です。アフガニスタンの方へ行きます。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Qumqo‘rg‘on-Termez": {
+"name": "グザル〜クムクルガン〜テルメズ・デナウ線",
+"color": "#a05a4a",
+"text": "2007年に開業した、日本のお金も使って造った、けわしい山をこえる線です。アフガニスタンの方へ行きます。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Samarqand - Jizzax": {
+"name": "タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+"color": "#8a5a2a",
+"text": "1899年ごろに、カスピ海からの鉄道がタシケントへ着いた線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Talimarjon-Shairon": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Talimarjon-Zhairon": {
+"name": "サマルカンド〜カルシ〜キタブ・タリマルジョン線",
+"color": "#6a5a8a",
+"text": "南の街カルシのまわりの線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Tashguzar-Kurkumgan": {
+"name": "グザル〜クムクルガン〜テルメズ・デナウ線",
+"color": "#a05a4a",
+"text": "2007年に開業した、日本のお金も使って造った、けわしい山をこえる線です。アフガニスタンの方へ行きます。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Tashkent - Saryagach": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Tashkent rail bypass": {
+"name": "タシケントの街をよける線",
+"color": "#8a8a9a",
+"text": "街の外をまわる貨物の線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Tinchlik": {
+"name": "ナヴォイ〜ウチクドゥク線",
+"color": "#b08a2a",
+"text": "金とウランの鉱山の砂漠を通る線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Tinchlik - Uchkuduk/Buxoro": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Toshkent-Jizzax": {
+"name": "タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+"color": "#8a5a2a",
+"text": "1899年ごろに、カスピ海からの鉄道がタシケントへ着いた線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Yangiyer-Dashtobod": {
+"name": "タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+"color": "#8a5a2a",
+"text": "1899年ごろに、カスピ海からの鉄道がタシケントへ着いた線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Zhairon-Karshi": {
+"name": "サマルカンド〜カルシ〜キタブ・タリマルジョン線",
+"color": "#6a5a8a",
+"text": "南の街カルシのまわりの線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Зелёный мост": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ташкенская железная дорога": {
+"name": "カザフスタン国境〜タシケント線",
+"color": "#2a6ab0",
+"text": "1906年に開業した、ロシアからの線の終わりの区間です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Ташкент (Тукумачи) - Ангрен (Вокзал Ангрен - 109 км)": {
+"name": "タシケント〜アングレン線",
+"color": "#7a7a7a",
+"text": "炭鉱の町アングレンへ行く線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Түрксіб": {
+"name": "カザフスタン国境〜タシケント線",
+"color": "#2a6ab0",
+"text": "1906年に開業した、ロシアからの線の終わりの区間です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Уфа – Toshkent": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Kokand - Khujand railway": {
+"name": "フェルガナ盆地の線（コーカンド〜ナマンガン・アンディジャン）",
+"color": "#2a9a4a",
+"text": "綿と絹の、人のたくさん住む盆地をまわる線です。1899年に開業しました。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Chilonzor yo'li": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Chovos-Yangiyer": {
+"name": "タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+"color": "#8a5a2a",
+"text": "1899年ごろに、カスピ海からの鉄道がタシケントへ着いた線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Jizzax-Samarqand": {
+"name": "タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+"color": "#8a5a2a",
+"text": "1899年ごろに、カスピ海からの鉄道がタシケントへ着いた線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Kitab-Qarshi": {
+"name": "サマルカンド〜カルシ〜キタブ・タリマルジョン線",
+"color": "#6a5a8a",
+"text": "南の街カルシのまわりの線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Kokand - Batken proposed railway project": {
+"name": "コーカンド〜バトケン線（構想）",
+"color": "#9a9ac0",
+"text": "キルギスのバトケンへ行く線の構想です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Nókis - Shımbay": {
+"name": "ミスキン〜ヌクス〜クングラード線",
+"color": "#2a8a7a",
+"text": "ひからびてしまったアラル海の近くの、カラカルパクスタンを通る線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Qarshi": {
+"name": "サマルカンド〜カルシ〜キタブ・タリマルジョン線",
+"color": "#6a5a8a",
+"text": "南の街カルシのまわりの線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Xovos-Bekobod": {
+"name": "そのほかの廃線（ウズベキスタン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Доп рельс": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Дополнительная линия рельсового пути до склада №4": {
+"name": "短い線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い貨物の線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"Кольцевая линия": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Линия Тридцатилетия независимости Узбекистана": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Музей ЖД техники": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Новая линия": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ремонт": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Темир йўл Назорат Ўтиш дарвозаси 5": {
+"name": "短い線・近道の線（ウズベキスタン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"サマルカンド|tram|1": {
+"name": "サマルカンドの路面電車",
+"color": "#c0702a",
+"text": "1973年になくなった路面電車が、2017年にもどりました。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"サマルカンド|tram|2": {
+"name": "サマルカンドの路面電車",
+"color": "#c0702a",
+"text": "1973年になくなった路面電車が、2017年にもどりました。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"タシュケント|subway|1": {
+"name": "タシケント地下鉄 チランザル線",
+"color": "#d0302a",
+"text": "1977年11月に開業した、中央アジアで最初の地下鉄です。モザイクやシャンデリアのある、美しい駅で知られます。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"タシュケント|subway|2": {
+"name": "タシケント地下鉄 ウズベキスタン線",
+"color": "#2a5ac0",
+"text": "1984年に開業しました。宇宙飛行士の絵のある駅があります。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"タシュケント|subway|3": {
+"name": "タシケント地下鉄 ユヌサバード線",
+"color": "#2a9a4a",
+"text": "2001年に開業しました。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+},
+"タシュケント|subway|4": {
+"name": "タシケント地下鉄 環状線",
+"color": "#c0a02a",
+"text": "2020年に最初の区間が開業した、街の外側をまわる高架の線です。",
+"src": [
+[
+"Rail transport in Uzbekistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uzbekistan"
+]
+]
+}
+},
+"stations": {
+"Янгиабад": {
+"name": "ヤンギアバド"
+},
+"Машак": {
+"name": "マシャク"
+},
+"Tuztepa": {
+"name": "トゥズテパ"
+},
+"Акчука": {
+"name": "アクチュカ"
+},
+"Dáwtóbe": {
+"name": "ドヴトベ"
+},
+"Jakasay": {
+"name": "ジャカサイ"
+},
+"Sozakdar": {
+"name": "ソザクダル"
+},
+"Alabuga": {
+"name": "アラブガ"
+},
+"Uchachik": {
+"name": "ウチャチク"
+},
+"Azanir": {
+"name": "アザニル"
+},
+"No 36": {
+"name": "No 36"
+},
+"Малик": {
+"name": "マリク"
+},
+"No 38": {
+"name": "No 38"
+},
+"Qiziltepa": {
+"name": "キジルテパ"
+},
+"No 39": {
+"name": "No 39"
+},
+"To'dako'l": {
+"name": "トダコル"
+},
+"No 41": {
+"name": "No 41"
+},
+"42 temir yo'l raz`ezdi": {
+"name": "42・テミル・ラゼズディ"
+},
+"Maroqand": {
+"name": "マロカンド"
+},
+"Улугбек": {
+"name": "ウルグベク"
+},
+"Qashqadaryo": {
+"name": "カシュカダリョ"
+},
+"Alato'n": {
+"name": "アラトン"
+},
+"Ayritom": {
+"name": "アイリトム"
+},
+"Nekuz": {
+"name": "ネクズ"
+},
+"Улус": {
+"name": "ウルス"
+},
+"Гумбаз": {
+"name": "グンバズ"
+},
+"Samarqand": {
+"name": "サマルカンド"
+},
+"Juma": {
+"name": "ジュマ"
+},
+"Kattaqo'rg'on Yangi": {
+"name": "カッタコルゴン・ヤンギ"
+},
+"No 29": {
+"name": "No 29"
+},
+"Зирабулак": {
+"name": "ジラブラク"
+},
+"No 30": {
+"name": "No 30"
+},
+"No 31": {
+"name": "No 31"
+},
+"Зиевуддин": {
+"name": "ジエヴドジン"
+},
+"No 32": {
+"name": "No 32"
+},
+"No 33": {
+"name": "No 33"
+},
+"Buxoro 1": {
+"name": "ブハラ・1"
+},
+"Navoiy": {
+"name": "ナヴォイ"
+},
+"Бинокор": {
+"name": "ビノコル"
+},
+"Джам": {
+"name": "ドジャム"
+},
+"Jizzax": {
+"name": "ジッザフ"
+},
+"10": {
+"name": "10"
+},
+"No 9": {
+"name": "No 9"
+},
+"Zarbdor": {
+"name": "ザルブドル"
+},
+"No 7": {
+"name": "No 7"
+},
+"No 6": {
+"name": "No 6"
+},
+"No 5": {
+"name": "No 5"
+},
+"Dashtobod": {
+"name": "ダシュトボド"
+},
+"Robot": {
+"name": "ロボト"
+},
+"Янгиер-Новый": {
+"name": "ヤンギエル・ノーヴイ"
+},
+"Boyovut": {
+"name": "ボヨヴト"
+},
+"3441 км": {
+"name": "3441km"
+},
+"Axunbabayev": {
+"name": "アフンババイェヴ"
+},
+"Baliqchi": {
+"name": "バリクチ"
+},
+"Baxt": {
+"name": "バフト"
+},
+"Boboyorov": {
+"name": "ボボヨロヴ"
+},
+"Chinoz": {
+"name": "チノズ"
+},
+"Doʻstlik": {
+"name": "ドストリク"
+},
+"Erkin": {
+"name": "エルキン"
+},
+"Gulbaxor": {
+"name": "グルバホル"
+},
+"Mehnat": {
+"name": "メフナト"
+},
+"Mustaqillik": {
+"name": "独立"
+},
+"Navroʻz": {
+"name": "ナヴロズ"
+},
+"Nov": {
+"name": "ノヴ"
+},
+"Olmazor": {
+"name": "オルマゾル"
+},
+"Oqoltin": {
+"name": "オコルティン"
+},
+"Oydin": {
+"name": "オイディン"
+},
+"Oʻrtaovul": {
+"name": "オルタオヴル"
+},
+"Oʻzbekiston": {
+"name": "オズベキストン"
+},
+"Paxta": {
+"name": "パフタ"
+},
+"Qamariston": {
+"name": "カマリストン"
+},
+"Qovunchi": {
+"name": "コヴンチ"
+},
+"Ramadan": {
+"name": "ラマダン"
+},
+"Ref depo": {
+"name": "レフ・デポ"
+},
+"Shurizak": {
+"name": "シュリザク"
+},
+"Sirdaryo": {
+"name": "シルダリョ"
+},
+"Ulgurji": {
+"name": "ウルグルジ"
+},
+"Yangi Chinoz": {
+"name": "ヤンギ・チノズ"
+},
+"Yangiyo'l": {
+"name": "ヤンギヨル"
+},
+"Zangiota": {
+"name": "ザンギオタ"
+},
+"Дустлик": {
+"name": "ドゥストリク"
+},
+"Guliston": {
+"name": "グリストン"
+},
+"Bulungʻur": {
+"name": "ブルングル"
+},
+"No 19": {
+"name": "No 19"
+},
+"No 20": {
+"name": "No 20"
+},
+"Paxtaboshi": {
+"name": "パフタボシ"
+},
+"No 148": {
+"name": "No 148"
+},
+"No 149": {
+"name": "No 149"
+},
+"Касан": {
+"name": "カサン"
+},
+"Серный Завод": {
+"name": "セルヌイ・ザヴォド"
+},
+"No 146": {
+"name": "No 146"
+},
+"No 145": {
+"name": "No 145"
+},
+"Қоровулбозор": {
+"name": "コロヴルボゾル"
+},
+"Qorovulbozor-tovar": {
+"name": "コロヴルボゾル・トヴァル"
+},
+"Qorovulbazar neft ombori": {
+"name": "コロヴルバザル・ネフト・オンボリ"
+},
+"Qorovulbazar neftni qayta ishlash zavodi": {
+"name": "コロヴルバザル・ネフトニ・カイタ・イシュラシュ・ザヴォディ"
+},
+"No 143": {
+"name": "No 143"
+},
+"Kagan": {
+"name": "カガン"
+},
+"Каган": {
+"name": "カガン"
+},
+"Кармана": {
+"name": "カルマナ"
+},
+"Qo‘l": {
+"name": "コル"
+},
+"Orzu": {
+"name": "オルズ"
+},
+"Chodak": {
+"name": "チョダク"
+},
+"Kon": {
+"name": "コン"
+},
+"Temiryo'lobod": {
+"name": "テミリョロボド"
+},
+"Qo‘shminor": {
+"name": "コシュミノル"
+},
+"Pop-2": {
+"name": "Pop-2"
+},
+"Разъезд № 47": {
+"name": "信号場・47"
+},
+"Xovos": {
+"name": "ホヴォス"
+},
+"Yangiyer": {
+"name": "ヤンギイェル"
+},
+"Yangiyer janubi": {
+"name": "ヤンギイェル・ジャヌビ"
+},
+"Sharq": {
+"name": "シャルク"
+},
+"Farhod": {
+"name": "ファルホド"
+},
+"Bekobod": {
+"name": "ベコボド"
+},
+"Konimex": {
+"name": "コニメフ"
+},
+"Каракатта": {
+"name": "カラカッタ"
+},
+"Qoʻqon 1": {
+"name": "ココン・1"
+},
+"10 km": {
+"name": "10km"
+},
+"15 km": {
+"name": "15km"
+},
+"18 km": {
+"name": "18km"
+},
+"21 km": {
+"name": "21km"
+},
+"Buvayda": {
+"name": "ブヴァイダ"
+},
+"26 km": {
+"name": "26km"
+},
+"Navbahor": {
+"name": "ナヴバホル"
+},
+"31 km": {
+"name": "31km"
+},
+"35 km": {
+"name": "35km"
+},
+"Gulbax": {
+"name": "グルバフ"
+},
+"43 km": {
+"name": "43km"
+},
+"Pop-1": {
+"name": "Pop-1"
+},
+"49 km": {
+"name": "49km"
+},
+"Chust": {
+"name": "チュスト"
+},
+"60 km": {
+"name": "60km"
+},
+"65 km": {
+"name": "65km"
+},
+"Xo'jand (72 km)": {
+"name": "ホジャンド"
+},
+"72 km": {
+"name": "72km"
+},
+"Toʻraqoʻrgʻon": {
+"name": "トラコルゴン"
+},
+"83 km": {
+"name": "83km"
+},
+"Rovuston": {
+"name": "ロヴストン"
+},
+"Adjibugut": {
+"name": "アドジブグト"
+},
+"Yetimtov": {
+"name": "イェティムトヴ"
+},
+"Мустакиллик": {
+"name": "ムスタキリク"
+},
+"рзд. 306 км": {
+"name": "信号場・306km地点"
+},
+"Tinchlik": {
+"name": "ティンチリク"
+},
+"No139": {
+"name": "No139"
+},
+"Zafarobod": {
+"name": "ザファロボド"
+},
+"Разъезд": {
+"name": "信号場"
+},
+"Таракиёт. рзд. 304 км": {
+"name": "タラキヨト・信号場・304km地点"
+},
+"Назархан": {
+"name": "ナザルハン"
+},
+"Койбак": {
+"name": "コイバク"
+},
+"Караозек": {
+"name": "カラオゼク"
+},
+"Badai": {
+"name": "バダイ"
+},
+"Beruniy-1": {
+"name": "ベルニイ・1"
+},
+"Tórtkúl": {
+"name": "トルトクル"
+},
+"Taqıyatas-Pristan": {
+"name": "タキャタス・プリスタン"
+},
+"Elobod": {
+"name": "エロボド"
+},
+"Surhon": {
+"name": "スルホン"
+},
+"Zaribdor": {
+"name": "ザリブドル"
+},
+"Elbayon": {
+"name": "エルバヨン"
+},
+"Qumqo‘rg‘on": {
+"name": "クムコルゴン"
+},
+"No 12": {
+"name": "No 12"
+},
+"No 13": {
+"name": "No 13"
+},
+"No 14": {
+"name": "No 14"
+},
+"Gʻallaorol": {
+"name": "ガラオロル"
+},
+"No 15": {
+"name": "No 15"
+},
+"No 16": {
+"name": "No 16"
+},
+"Lalmikor": {
+"name": "ラルミコル"
+},
+"No 18": {
+"name": "No 18"
+},
+"No 21": {
+"name": "No 21"
+},
+"Jomboy": {
+"name": "ジョンボイ"
+},
+"Zarafshon": {
+"name": "ザラフション"
+},
+"4181 km": {
+"name": "4181km"
+},
+"No 154": {
+"name": "No 154"
+},
+"Жайрон": {
+"name": "ジャイロン"
+},
+"Toshgʻuzor": {
+"name": "トシュグゾル"
+},
+"3447 км": {
+"name": "3447km"
+},
+"Ирджарская": {
+"name": "イルドジャルスカヤ"
+},
+"Do'stlik": {
+"name": "ドストリク"
+},
+"Paxtakor": {
+"name": "パフタコル"
+},
+"Chamanzor": {
+"name": "チャマンゾル"
+},
+"No 11": {
+"name": "No 11"
+},
+"Jizzax 2": {
+"name": "ジッザフ・2"
+},
+"Daliguzar": {
+"name": "ダリグザル"
+},
+"Sobir Rahimov": {
+"name": "ソビル・ラヒモヴ"
+},
+"Nazarbek": {
+"name": "ナザルベク"
+},
+"Aeroport": {
+"name": "アエロポルト"
+},
+"Salor": {
+"name": "サロル"
+},
+"To'qimachi": {
+"name": "トキマチ"
+},
+"Toshkent-Janubiy": {
+"name": "タシケント・南"
+},
+"Toshkent-Yo'lovchi": {
+"name": "タシケント・ヨロヴチ"
+},
+"Аэропорт": {
+"name": "空港"
+},
+"Вокзал Ташкент": {
+"name": "駅・タシュケント"
+},
+"Железнодорожный Колледж": {
+"name": "ジェレズノドロジヌイ・コレドジ"
+},
+"ТашМИ": {
+"name": "タシュミ"
+},
+"Школа №83": {
+"name": "シュコラ・83"
+},
+"ул. Авлиё ота": {
+"name": "ウル・アヴリヨ・オタ"
+},
+"ул.Элбек": {
+"name": "ウルエルベク"
+},
+"улица Кичик Бешагач": {
+"name": "ウリツァ・キチク・ベシャガチ"
+},
+"Angren": {
+"name": "アングレン"
+},
+"106 km": {
+"name": "106km"
+},
+"Obliq": {
+"name": "オブリク"
+},
+"Казак Аул": {
+"name": "カザク・アウル"
+},
+"Aqcha": {
+"name": "アクチャ"
+},
+"85 km": {
+"name": "85km"
+},
+"Qaraxtay": {
+"name": "カラフタイ"
+},
+"Oxunboboyev": {
+"name": "オフンボボイェヴ"
+},
+"76 km": {
+"name": "76km"
+},
+"73 km": {
+"name": "73km"
+},
+"Ohangaron": {
+"name": "オハンガロン"
+},
+"61 км": {
+"name": "61km"
+},
+"Ozodlik": {
+"name": "オゾドリク"
+},
+"Акмал Икрамов": {
+"name": "アクマル・イクラモフ"
+},
+"44 km": {
+"name": "44km"
+},
+"22 km": {
+"name": "22km"
+},
+"3 км": {
+"name": "3km"
+},
+"6 км": {
+"name": "6km"
+},
+"Jaloir": {
+"name": "ジャロイル"
+},
+"Kuchluk": {
+"name": "クチルク"
+},
+"No 134": {
+"name": "No 134"
+},
+"No 135": {
+"name": "No 135"
+},
+"Yomgirchi": {
+"name": "ヨムギルチ"
+},
+"Yoriq": {
+"name": "ヨリク"
+},
+"3346 км": {
+"name": "3346km"
+},
+"Keles": {
+"name": "ケレス"
+},
+"Chuqursoy": {
+"name": "チュクルソイ"
+},
+"Jomiy": {
+"name": "ジョミイ"
+},
+"Arikboshi": {
+"name": "アリクボシ"
+},
+"Rapkon": {
+"name": "ラプコン"
+},
+"Yaypan": {
+"name": "ヤイパン"
+},
+"No 3": {
+"name": "No 3"
+},
+"No 4": {
+"name": "No 4"
+},
+"Chinor": {
+"name": "チノル"
+},
+"Qarshi": {
+"name": "カルシ"
+},
+"Dasht": {
+"name": "ダシュト"
+},
+"Shoʻrtan": {
+"name": "ショルタン"
+},
+"Gʻuzor": {
+"name": "グゾル"
+},
+"59 km": {
+"name": "59km"
+},
+"Qamashi": {
+"name": "カマシ"
+},
+"93 km": {
+"name": "93km"
+},
+"Yakkabogʻ": {
+"name": "ヤッカボグ"
+},
+"108 км": {
+"name": "108km"
+},
+"Танхоз": {
+"name": "タンホズ"
+},
+"Kitob": {
+"name": "キトブ"
+},
+"Taqırkól": {
+"name": "タクルクル"
+},
+"Qumshumgúl": {
+"name": "クムシュムグル"
+},
+"Texnopark": {
+"name": "テフノパルク"
+},
+"Qipchok": {
+"name": "キプチョク"
+},
+"Temir yo'l vokzali": {
+"name": "鉄道駅"
+},
+"Beruniy": {
+"name": "ベルニイ"
+},
+"Yoshlik bogʻi": {
+"name": "ヨシュリク・ボギ"
+},
+"Katta Ariq": {
+"name": "カッタ・アリク"
+},
+"Qozizoda Rumiy": {
+"name": "コジゾダ・ルミイ"
+},
+"Choy Fabrika": {
+"name": "チョイ・ファブリカ"
+},
+"Tarix Muzeyi": {
+"name": "タリフ・ムゼイ"
+},
+"Bog'isaroy": {
+"name": "ボギサロイ"
+},
+"Damariq": {
+"name": "ダマリク"
+},
+"Barkamol Avlod Markasi": {
+"name": "バルカモル・アヴロド・マルカシ"
+},
+"Sug'diyona Maskani": {
+"name": "スグディヨナ・マスカニ"
+},
+"Merhabo": {
+"name": "メルハボ"
+},
+"Buyuk Ipak Yo'li": {
+"name": "ブユク・イパク・ヨリ"
+},
+"Amir Temur": {
+"name": "アミル・テムル"
+},
+"Musiqa": {
+"name": "ムシカ"
+},
+"Sulim Yo'Li": {
+"name": "スリム・ヨリ"
+},
+"Turizm kolleji": {
+"name": "トゥリズム・コレジ"
+},
+"Huquqshunoslik kolleji": {
+"name": "フククシュノスリク・コレジ"
+},
+"Sartepa massivi": {
+"name": "サルテパ・マッシヴィ"
+},
+"Siyob bozori": {
+"name": "シヨブ・ボゾリ"
+},
+"Dahbed": {
+"name": "ダフベド"
+},
+"Baxtli hayot": {
+"name": "バフトリ・ハヨト"
+},
+"Buyuk turon": {
+"name": "ブユク・トゥロン"
+},
+"Shirin": {
+"name": "シリン"
+},
+"Rudakiy": {
+"name": "ルダキイ"
+},
+"Saodat": {
+"name": "サオダト"
+},
+"Farxod": {
+"name": "ファルホド"
+},
+"Chuqub yoʻl": {
+"name": "チュクブ"
+},
+"Bank kolleji": {
+"name": "バンク・コレジ"
+},
+"Afrosiyob": {
+"name": "アフロシヨブ"
+},
+"Yangihayot": {
+"name": "ヤンギハヨト"
+},
+"Sergeli": {
+"name": "セルゲリ"
+},
+"O‘zgarish": {
+"name": "オズガリシュ"
+},
+"Choshtepa": {
+"name": "チョシュテパ"
+},
+"Chilonzor": {
+"name": "チロンゾル"
+},
+"Mirzo Ulugʻbek": {
+"name": "ミルゾ・ウルグベク"
+},
+"Novza": {
+"name": "ノヴザ"
+},
+"Milliy bogʻ": {
+"name": "ミリイ・ボグ"
+},
+"Xalqlar Do'stligi": {
+"name": "ハルクラル・ドストリギ"
+},
+"Mustaqillik maydoni": {
+"name": "独立広場"
+},
+"Amir Temur Xiyoboni": {
+"name": "アミル・テムル・ヒヨボニ"
+},
+"Amir Temur xiyoboni": {
+"name": "アミル・テムル・ヒヨボニ"
+},
+"Hamid Olimjon": {
+"name": "ハミド・オリムジョン"
+},
+"Pushkin": {
+"name": "プシュキン"
+},
+"Chorsu": {
+"name": "チョルス"
+},
+"Gʻafur Gʻulom": {
+"name": "ガフル・グロム"
+},
+"Алишер Навоий": {
+"name": "アリシェル・ナヴォイイ"
+},
+"Узбекистан": {
+"name": "ウズベキスタン"
+},
+"Alisher Navoiy": {
+"name": "アリシェル・ナヴォイ"
+},
+"Kosmonavtlar": {
+"name": "コスモナヴトラル"
+},
+"Oybek": {
+"name": "オイベク"
+},
+"Toshkent": {
+"name": "タシケント"
+},
+"Машиносозлар": {
+"name": "マシノソズラル"
+},
+"Mashinasozlar": {
+"name": "マシナソズラル"
+},
+"Turkiston": {
+"name": "トゥルキストン"
+},
+"Yunusobod": {
+"name": "ユヌソボド"
+},
+"Shahriston": {
+"name": "シャフリストン"
+},
+"Bodomzor": {
+"name": "ボドムゾル"
+},
+"Minor": {
+"name": "ミノル"
+},
+"Минор": {
+"name": "ミノル"
+},
+"Abdulla Qodiriy": {
+"name": "アブドゥラ・コディリイ"
+},
+"Yunus Rajabiy": {
+"name": "ユヌス・ラジャビイ"
+},
+"Mingoʻrik": {
+"name": "ミンゴリク"
+},
+"Turon": {
+"name": "トゥロン"
+},
+"Quruvchilar": {
+"name": "クルヴチラル"
+},
+"Xonobod": {
+"name": "ホノボド"
+},
+"Tolarik": {
+"name": "トラリク"
+},
+"Qiyot": {
+"name": "キヨト"
+},
+"Matonat": {
+"name": "マトナト"
+},
+"Qo‘yliq": {
+"name": "コイリク"
+},
+"Yangiobod": {
+"name": "ヤンギオボド"
+},
+"Rohat": {
+"name": "ロハト"
+},
+"Алмас": {
+"name": "アルマス"
+},
+"Tuzel": {
+"name": "トゥゼル"
+},
+"Yashnobod": {
+"name": "ヤシュノボド"
+},
+"Ходжаикан": {
+"name": "ホドジャイカン"
+},
+"Shirin vakzali": {
+"name": "シリン駅"
+},
+"Jumırtaw": {
+"name": "ジュムルタヴ"
+},
+"Okcha (96 km)": {
+"name": "オクチャ"
+},
+"Арнасай": {
+"name": "アルナサイ"
+},
+"Биржа": {
+"name": "ビルジャ"
+},
+"завод РЭТ": {
+"name": "工場・レト"
+},
+"Текстиль Комбинат": {
+"name": "テクスチリ・コンビナト"
+},
+"Kabelniy": {
+"name": "カベルニイ"
+},
+"Akcha": {
+"name": "アクチャ"
+},
+"Andijon 1": {
+"name": "アンディジャン・1"
+},
+"Andijon 2": {
+"name": "アンディジャン・2"
+},
+"Asaka": {
+"name": "アサカ"
+},
+"Niyozbek": {
+"name": "ニヨズベク"
+},
+"Poytugʻ": {
+"name": "ポイトゥグ"
+},
+"Quva": {
+"name": "クヴァ"
+},
+"Savay": {
+"name": "サヴァイ"
+},
+"Uchqoʻrgʻon": {
+"name": "ウチコルゴン"
+},
+"Xo'jakent": {
+"name": "ホジャケント"
+},
+"Yangiariq": {
+"name": "ヤンギアリク"
+},
+"Jaslıq": {
+"name": "ジャスルク"
+},
+"Kunxoja": {
+"name": "クンホジャ"
+},
+"Кунходжа": {
+"name": "クンホドジャ"
+},
+"Bog'ot": {
+"name": "ボゴト"
+},
+"Muruntov": {
+"name": "ムルントヴ"
+},
+"Pitnak": {
+"name": "ピトナク"
+},
+"Ташкура": {
+"name": "タシュクラ"
+},
+"Buxoro 2": {
+"name": "ブハラ・2"
+},
+"Qo'rako'l": {
+"name": "コラコル"
+},
+"Olot": {
+"name": "オロト"
+},
+"Kattaqo'rg'on": {
+"name": "カッタコルゴン"
+},
+"Farg‘ona 1": {
+"name": "ファルゴナ・1"
+},
+"Farg‘ona 2": {
+"name": "ファルゴナ・2"
+},
+"Margʻilon": {
+"name": "マルギロン"
+},
+"Oltiariq": {
+"name": "オルティアリク"
+},
+"Qirguli": {
+"name": "キルグリ"
+},
+"Quvasoy": {
+"name": "クヴァソイ"
+},
+"Qaqir": {
+"name": "カキル"
+},
+"Dehqonobod": {
+"name": "デフコノボド"
+},
+"Jarqo'rg'on": {
+"name": "ジャルコルゴン"
+},
+"Noushaxar": {
+"name": "ノウシャハル"
+},
+"Nurbuloq": {
+"name": "ヌルブロク"
+},
+"Okjar": {
+"name": "オクジャル"
+},
+"Sariosiyo": {
+"name": "サリオシヨ"
+},
+"To'ytepa": {
+"name": "トイテパ"
+},
+"Башлык": {
+"name": "バシュルイク"
+},
+"Вагонное депо": {
+"name": "ヴァゴンノエ・デポ"
+},
+"Кушбеги": {
+"name": "クシュベギ"
+},
+"Ташкент-Товарный": {
+"name": "タシュケント・貨物駅"
+},
+"17-sonli tutashuv": {
+"name": "17・ソンリ・トゥタシュヴ"
+},
+"26 км": {
+"name": "26km"
+},
+"4148 км": {
+"name": "4148km"
+},
+"420 km": {
+"name": "420km"
+},
+"449 km": {
+"name": "449km"
+},
+"51 km": {
+"name": "51km"
+},
+"547 км": {
+"name": "547km"
+},
+"564 км": {
+"name": "564km"
+},
+"595 km": {
+"name": "595km"
+},
+"606 км": {
+"name": "606km"
+},
+"609 км": {
+"name": "609km"
+},
+"612 км": {
+"name": "612km"
+},
+"615 км": {
+"name": "615km"
+},
+"618 км": {
+"name": "618km"
+},
+"Abadan": {
+"name": "アバダン"
+},
+"Altınkól": {
+"name": "アルトンクル"
+},
+"Amantaytov": {
+"name": "アマンタイトヴ"
+},
+"Aq-Tóbe": {
+"name": "アク・トベ"
+},
+"Ayapbergen": {
+"name": "アヤプベルゲン"
+},
+"Barsa-kelmes": {
+"name": "バルサ・ケルメス"
+},
+"Bostan": {
+"name": "ボスタン"
+},
+"Burgutli": {
+"name": "ブルグトリ"
+},
+"Ellikqala": {
+"name": "エリッカラ"
+},
+"Gurlan": {
+"name": "グルラン"
+},
+"Hazorasp": {
+"name": "ハゾラスプ"
+},
+"Kiyiksay": {
+"name": "キイクサイ"
+},
+"Mangit": {
+"name": "マンギト"
+},
+"Miskin": {
+"name": "ミスキン"
+},
+"Muborak": {
+"name": "ムボラク"
+},
+"Murgak": {
+"name": "ムルガク"
+},
+"Nishon": {
+"name": "ニション"
+},
+"No 140": {
+"name": "No 140"
+},
+"No 141": {
+"name": "No 141"
+},
+"No 142": {
+"name": "No 142"
+},
+"No 23": {
+"name": "No 23"
+},
+"No 26": {
+"name": "No 26"
+},
+"No 27": {
+"name": "No 27"
+},
+"No 28": {
+"name": "No 28"
+},
+"Qaraqalpaqstan": {
+"name": "カラカルパクスタン"
+},
+"Qipchoq": {
+"name": "キプチョク"
+},
+"Qizilquduq": {
+"name": "キジルクドゥク"
+},
+"Qon'ırat": {
+"name": "コンラト"
+},
+"Quwanısh": {
+"name": "クヴァンシュ"
+},
+"Qırıqqız": {
+"name": "クルックズ"
+},
+"Rawshan": {
+"name": "ラヴシャン"
+},
+"Shomanay": {
+"name": "ショマナイ"
+},
+"Shımbay": {
+"name": "シュンバイ"
+},
+"Uchquduq-2": {
+"name": "ウチクドゥク・2"
+},
+"Urganch": {
+"name": "ウルガンチ"
+},
+"Urganch Aeroporti": {
+"name": "ウルガンチ・アエロポルティ"
+},
+"Xatep": {
+"name": "ハテプ"
+},
+"Xojeli": {
+"name": "ホジェリ"
+},
+"Yakkatut": {
+"name": "ヤッカトゥト"
+},
+"Yangi Zarafshon": {
+"name": "ヤンギ・ザラフション"
+},
+"Ájiniyaz": {
+"name": "ジニヤズ"
+},
+"Бердах": {
+"name": "ベルダフ"
+},
+"Блокпост 3795 км": {
+"name": "信号所・3795km地点"
+},
+"Бузаубай": {
+"name": "ブザウバイ"
+},
+"Дунгулюк": {
+"name": "ドゥングリュク"
+},
+"Истиклол": {
+"name": "イスチクロル"
+},
+"Куралы": {
+"name": "クラルイ"
+},
+"Майлисай": {
+"name": "マイリサイ"
+},
+"Нурабад": {
+"name": "ヌラバド"
+},
+"Питняк": {
+"name": "ピトニャク"
+},
+"Разъезд № 43": {
+"name": "信号場・43"
+},
+"Учкудук": {
+"name": "ウチクドゥク"
+},
+"Ханки": {
+"name": "ハンキ"
+},
+"Ходжадавлет": {
+"name": "ホドジャダヴレト"
+},
+"Шават": {
+"name": "シャヴァト"
+},
+"Шарислан": {
+"name": "シャリスラン"
+},
+"Шуманай": {
+"name": "シュマナイ"
+},
+"№ 2 nazorat punkti": {
+"name": "2・ナゾラト・プンクティ"
+},
+"Nókis": {
+"name": "ンキス"
+},
+"Xiva": {
+"name": "ヒヴァ"
+},
+"No 152": {
+"name": "No 152"
+},
+"Kengsoy": {
+"name": "ケングソイ"
+},
+"Kajirma": {
+"name": "カジルマ"
+},
+"Bo`zaxo`r": {
+"name": "ボザホル"
+},
+"Jarquduq": {
+"name": "ジャルクドゥク"
+},
+"No 162": {
+"name": "No 162"
+},
+"Sherobod Sement": {
+"name": "シェロボド・セメント"
+},
+"Koradahna": {
+"name": "コラダフナ"
+},
+"Chashmaihafizon": {
+"name": "チャシュマイハフィゾン"
+},
+"Okrabot": {
+"name": "オクラボト"
+},
+"Jartepa": {
+"name": "ジャルテパ"
+},
+"Urgut": {
+"name": "ウルグト"
+},
+"Oknazar": {
+"name": "オクナザル"
+},
+"Boldir": {
+"name": "ボルディル"
+},
+"Sovxoz Nabiev": {
+"name": "ソヴホズ・ナビエヴ"
+},
+"Sho'rob": {
+"name": "ショロブ"
+},
+"Darband": {
+"name": "ダルバンド"
+},
+"No 163": {
+"name": "No 163"
+},
+"Sherobod": {
+"name": "シェロボド"
+},
+"Boysun": {
+"name": "ボイスン"
+},
+"Kofrun": {
+"name": "コフルン"
+},
+"Pulhokim": {
+"name": "プルホキム"
+},
+"Feruza": {
+"name": "フェルザ"
+},
+"Hamza": {
+"name": "ハムザ"
+},
+"Nurhayot": {
+"name": "ヌルハヨト"
+},
+"Qodiriya": {
+"name": "コディリヤ"
+},
+"Shahriobod": {
+"name": "シャフリオボド"
+},
+"Aranchi": {
+"name": "アランチ"
+},
+"Barraj": {
+"name": "バラジュ"
+},
+"Baytqo‘rg‘on": {
+"name": "バイトコルゴン"
+},
+"Bo'stonliq": {
+"name": "ボストンリク"
+},
+"Bostanlik": {
+"name": "ボスタンリク"
+},
+"Botanika": {
+"name": "ボタニカ"
+},
+"Bo‘zsuv": {
+"name": "ボズスヴ"
+},
+"Chinorkent": {
+"name": "チノルケント"
+},
+"Gʻazalkent": {
+"name": "ガザルケント"
+},
+"Iskandar": {
+"name": "イスカンダル"
+},
+"Oronchi": {
+"name": "オロンチ"
+},
+"Pargos": {
+"name": "パルゴス"
+},
+"Parkent": {
+"name": "パルケント"
+},
+"Po'latquyuvchi": {
+"name": "ポラトクユヴチ"
+},
+"Qibray": {
+"name": "キブライ"
+},
+"Qoronqul": {
+"name": "コロンクル"
+},
+"Каранкуль": {
+"name": "カランクリ"
+},
+"Чирчик": {
+"name": "チルチク"
+},
+"110 км": {
+"name": "110km"
+},
+"Suvonobod": {
+"name": "スヴォノボド"
+},
+"Kudukli": {
+"name": "クドゥクリ"
+},
+"Yurchi": {
+"name": "ユルチ"
+},
+"Denov": {
+"name": "デノヴ"
+},
+"Tangimush": {
+"name": "タンギムシュ"
+},
+"4430 км": {
+"name": "4430km"
+},
+"Xayrobod": {
+"name": "ハイロボド"
+},
+"4447 км": {
+"name": "4447km"
+},
+"102 km": {
+"name": "102km"
+},
+"113 km": {
+"name": "113km"
+},
+"139 km": {
+"name": "139km"
+},
+"151 km": {
+"name": "151km"
+},
+"162 km": {
+"name": "162km"
+},
+"334 km": {
+"name": "334km"
+},
+"342 km": {
+"name": "342km"
+},
+"344 km": {
+"name": "344km"
+},
+"348 km": {
+"name": "348km"
+},
+"352 km": {
+"name": "352km"
+},
+"361 km": {
+"name": "361km"
+},
+"370 km": {
+"name": "370km"
+},
+"388 km": {
+"name": "388km"
+},
+"395 km": {
+"name": "395km"
+},
+"Akbarobod": {
+"name": "アクバロボド"
+},
+"Amu-Zang": {
+"name": "アム・ザング"
+},
+"Andijon-Janubiy": {
+"name": "アンディジャン・南"
+},
+"Andijon-Shimoliy": {
+"name": "アンディジャン・北"
+},
+"Andijonlik": {
+"name": "アンディジョンリク"
+},
+"Arlyaki": {
+"name": "アルリャキ"
+},
+"Baktriya": {
+"name": "バクトリヤ"
+},
+"Chortoq": {
+"name": "チョルトク"
+},
+"Dhalair": {
+"name": "ドハライル"
+},
+"Etimshak": {
+"name": "エティムシャク"
+},
+"Fayziobod": {
+"name": "ファイジオボド"
+},
+"Furqoat": {
+"name": "フルコアト"
+},
+"G'alaba": {
+"name": "ガラバ"
+},
+"Guruchmozor": {
+"name": "グルチモゾル"
+},
+"Haqqulobod": {
+"name": "ハックロボド"
+},
+"Kuygan-yor": {
+"name": "クイガン・ヨル"
+},
+"Mehnatobod": {
+"name": "メフナトボド"
+},
+"Namangan": {
+"name": "ナマンガン"
+},
+"No 165": {
+"name": "No 165"
+},
+"No164": {
+"name": "No164"
+},
+"Qo'g'ay": {
+"name": "コガイ"
+},
+"Qoratepa": {
+"name": "コラテパ"
+},
+"Shahrixon": {
+"name": "シャフリホン"
+},
+"Sho'rchi": {
+"name": "ショルチ"
+},
+"Sultonobod": {
+"name": "スルトノボド"
+},
+"Surhony": {
+"name": "スルホニ"
+},
+"Tally": {
+"name": "タリ"
+},
+"Termiz": {
+"name": "テルメズ"
+},
+"Uchqizil": {
+"name": "ウチキジル"
+},
+"Uychi": {
+"name": "ウイチ"
+},
+"Xotinrabot": {
+"name": "ホティンラボト"
+},
+"Yangi Elboyan": {
+"name": "ヤンギ・エルボヤン"
+},
+"Yangi-Kishlak": {
+"name": "ヤンギ・キシュラク"
+},
+"Касканьяр": {
+"name": "カスカニヤル"
+},
+"Тентаксай": {
+"name": "テンタクサイ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（ウズベキスタン）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（ウズベキスタン）",
+"cities": [
+[
+"タシケントのまわりの線",
+69.3,
+41.3
+],
+[
+"タシケントのまわりの線",
+70.0,
+41.0
+],
+[
+"フェルガナ盆地の線（コーカンド〜ナマンガン・アンディジャン）",
+71.0,
+40.5
+],
+[
+"フェルガナ盆地の線（コーカンド〜ナマンガン・アンディジャン）",
+71.8,
+40.5
+],
+[
+"フェルガナ盆地の線（コーカンド〜ナマンガン・アンディジャン）",
+72.4,
+40.8
+],
+[
+"フェルガナ盆地の線（コーカンド〜ナマンガン・アンディジャン）",
+71.6,
+41.0
+],
+[
+"ナヴォイ〜ブハラ〜カルシ線",
+64.5,
+39.8
+],
+[
+"ナヴォイ〜ブハラ〜カルシ線",
+65.4,
+40.1
+],
+[
+"ナヴォイ〜ブハラ〜カルシ線",
+65.8,
+38.9
+],
+[
+"タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+67.0,
+39.7
+],
+[
+"タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+68.3,
+40.2
+],
+[
+"タシケント〜ジザフ〜サマルカンド線（昔からの線）",
+68.9,
+40.6
+],
+[
+"グザル〜クムクルガン〜テルメズ・デナウ線",
+67.3,
+37.4
+],
+[
+"グザル〜クムクルガン〜テルメズ・デナウ線",
+67.6,
+38.0
+],
+[
+"グザル〜クムクルガン〜テルメズ・デナウ線",
+66.6,
+38.4
+],
+[
+"グザル〜クムクルガン〜テルメズ・デナウ線",
+67.9,
+38.3
+],
+[
+"ウルゲンチ〜ヌクス〜クングラード〜ベイネウ線（アラル海の西の線）",
+60.6,
+41.6
+],
+[
+"ウルゲンチ〜ヌクス〜クングラード〜ベイネウ線（アラル海の西の線）",
+59.6,
+42.5
+],
+[
+"ウルゲンチ〜ヌクス〜クングラード〜ベイネウ線（アラル海の西の線）",
+58.8,
+43.1
+],
+[
+"ウルゲンチ〜ヌクス〜クングラード〜ベイネウ線（アラル海の西の線）",
+57.0,
+44.5
+],
+[
+"ナヴォイ〜ウチクドゥク線",
+64.5,
+41.5
+],
+[
+"ナヴォイ〜ウチクドゥク線",
+63.6,
+42.1
+]
+]
+},
+{
+"match": "名前の登録がない廃線（ウズベキスタン）",
+"radius": 99.0,
+"other": "名前の登録がない廃線（ウズベキスタン）",
+"cities": [
+[
+"名前の登録がない廃線（ウズベキスタン・タシケント・フェルガナ）",
+70.5,
+40.8
+],
+[
+"名前の登録がない廃線（ウズベキスタン・サマルカンド・ブハラ）",
+65.5,
+39.7
+],
+[
+"名前の登録がない廃線（ウズベキスタン・西（ヌクス））",
+60.0,
+42.5
+],
+[
+"名前の登録がない廃線（ウズベキスタン・南）",
+67.0,
+38.0
+]
+]
+}
+]
+}

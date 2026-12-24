@@ -1380,6 +1380,24 @@
 },
 "Parque Mariscal Santa Cruz": {
 "name": "マリスカル・サンタ・クルス公園"
+},
+"Buen Retiro": {
+"name": "ブエン・レティロ"
+},
+"Parotani": {
+"name": "パロタニ"
+},
+"Trenes Central La Paz": {
+"name": "トレネス・中央・ラ・パス"
+},
+"Uncía": {
+"name": "ウンシア"
+},
+"Yamparaez": {
+"name": "ヤンパラエス"
+},
+"Tarabuco": {
+"name": "タラブコ"
 }
 },
 "dropStations": [],

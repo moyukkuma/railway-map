@@ -418,6 +418,51 @@
 },
 "Villa Marina Horse Tram Terminus": {
 "name": "ヴィラ・マリナ・ホース・路面電車・ターミナル"
+},
+"Knockaloe and branch line": {
+"name": "クノカロエ・・ブランチ・ライン"
+},
+"Sulby Glen": {
+"name": "スルビ・グレン"
+},
+"Ballaugh": {
+"name": "バラウグ"
+},
+"Lezayre": {
+"name": "レザイレ"
+},
+"Sulby Bridge": {
+"name": "スルビ橋"
+},
+"Ballacraine": {
+"name": "バラクライネ"
+},
+"Crosby": {
+"name": "クロスビー"
+},
+"Gob-y-Deigan": {
+"name": "ゴブ・イ・デイガン"
+},
+"St John's": {
+"name": "セント・ジョーンズ"
+},
+"Kirk Michael": {
+"name": "カーク・ミチェル"
+},
+"Peel Road": {
+"name": "ピール通り"
+},
+"Ramsey": {
+"name": "ラムジー"
+},
+"Waterfall": {
+"name": "ウォーターフォール"
+},
+"Braddan Bridge": {
+"name": "ブラダン橋"
+},
+"Quarterbridge": {
+"name": "クオーターブリッジ"
 }
 },
 "dropStations": [],

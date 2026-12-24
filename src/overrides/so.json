@@ -15,7 +15,11 @@
 ]
 }
 },
-"stations": {},
+"stations": {
+"Mogadishu": {
+"name": "モガディシュ"
+}
+},
 "dropStations": [],
 "assign": [],
 "drop": [],

@@ -32753,6 +32753,642 @@
 },
 "Duffs-Scully Junction Station": {
 "name": "ダフス・スカリー・ジャンクション"
+},
+"Wellfleet": {
+"name": "ウェルフリート"
+},
+"Junction Whitehall": {
+"name": "ジャンクション・ホワイトホール"
+},
+"Adams Square": {
+"name": "アダムズ・スクエア"
+},
+"Boston and Maine Railroad": {
+"name": "ボストン・メイン鉄道"
+},
+"North Wilbraham": {
+"name": "ノース・ウィルブラハム"
+},
+"Gorham Savings Bank": {
+"name": "ゴーハム・セービングス・バンク"
+},
+"Yarmouth Junction": {
+"name": "ヤーマス・ジャンクション"
+},
+"Center": {
+"name": "センター"
+},
+"Lindermer": {
+"name": "リンダーマー"
+},
+"Lambertville": {
+"name": "ランバートビル"
+},
+"Hancock": {
+"name": "ハンコック"
+},
+"New Haven Junction": {
+"name": "ニューヘイブン・ジャンクション"
+},
+"Bucksport": {
+"name": "バックスポート"
+},
+"Caldwell": {
+"name": "カルドウェル"
+},
+"Verona": {
+"name": "ベロナ"
+},
+"Tremont": {
+"name": "トレモント"
+},
+"Tuckahoe": {
+"name": "タッカホー"
+},
+"Carlton Hill": {
+"name": "カールトン・ヒル"
+},
+"Passaic Park": {
+"name": "パッサイク・パーク"
+},
+"Park Place": {
+"name": "パーク・プレイス"
+},
+"Rutland Water Tower and Train": {
+"name": "ラトランド・ウォーター・タワー・トレイン"
+},
+"The Wayland": {
+"name": "ザ・ウェイランド"
+},
+"Tower Hill": {
+"name": "タワー・ヒル"
+},
+"East Sudbury": {
+"name": "イースト・サドベリー"
+},
+"Hudson": {
+"name": "ハドソン"
+},
+"Lamokin Street": {
+"name": "ラモキン・ストリート"
+},
+"Coudersport and Port Allegany": {
+"name": "カウダースポーツ・ポート・アレガニー"
+},
+"Dedham": {
+"name": "デッドハム"
+},
+"North Truro": {
+"name": "ノース・トゥルーロ"
+},
+"North Abington": {
+"name": "ノース・アビントン"
+},
+"Gardner": {
+"name": "ガードナー"
+},
+"Califon": {
+"name": "カリフォン"
+},
+"Homestead": {
+"name": "ホームステッド"
+},
+"City Square": {
+"name": "シティ・スクエア"
+},
+"Yarmouth": {
+"name": "ヤーマス"
+},
+"Bennington": {
+"name": "ベニントン"
+},
+"Phillipsburg Union": {
+"name": "フィリップスブーグ・ユニオン"
+},
+"Great Meadows": {
+"name": "グレート・メドウズ"
+},
+"Allamuchy Freight House": {
+"name": "アラムチー・フレイト・ハウス"
+},
+"Pierce's Bridge": {
+"name": "ピアスズ・ブリッジ"
+},
+"Arlington Heights": {
+"name": "アーリントン・ハイツ"
+},
+"Brattle": {
+"name": "ブラトル"
+},
+"College Hill": {
+"name": "カレッジ・ヒル"
+},
+"Mill Plain": {
+"name": "ミル・プレーン"
+},
+"Danbury Railway Museum": {
+"name": "ダンベリー鉄道博物館"
+},
+"Pennington": {
+"name": "ペニントン"
+},
+"Raritan River Freight": {
+"name": "ラリタン・リバー・フレイト"
+},
+"Neponset": {
+"name": "ネポンセット"
+},
+"Newton Upper Falls": {
+"name": "ニュートン・アッパー・フォールズ"
+},
+"Greendell": {
+"name": "グリーンデル"
+},
+"Johnsonburg": {
+"name": "ジョンソンバーグ"
+},
+"North Newark": {
+"name": "ノース・ニューアーク"
+},
+"Wanaque–Midvale": {
+"name": "ワナクエ〜ミッドバール"
+},
+"Haskell": {
+"name": "ハスケル"
+},
+"Delaware Water Gap": {
+"name": "デラウェア・ウォーター・ギャップ"
+},
+"Blairstown": {
+"name": "ブレアスタウン"
+},
+"Hainesburg": {
+"name": "ヘインスブーグ"
+},
+"Ferry Street": {
+"name": "フェリー・ストリート"
+},
+"East Ferry Street": {
+"name": "イースト・フェリー・ストリート"
+},
+"Newark Transfer": {
+"name": "ニューアーク・トランスファー"
+},
+"Huntingdon Valley": {
+"name": "ハンティンドン・バレー"
+},
+"Grassland": {
+"name": "グラスランド"
+},
+"Ocean City 34th Street": {
+"name": "オーシャン・シティ・34丁目"
+},
+"Lackawanna Terminal": {
+"name": "ラッカワナ・ターミナル"
+},
+"Mont Clare": {
+"name": "モント・クレア"
+},
+"Airside Terminal": {
+"name": "エアサイド・ターミナル"
+},
+"Landside Terminal": {
+"name": "ランドサイド・ターミナル"
+},
+"Round Top": {
+"name": "ラウンド・トップ"
+},
+"Fair Haven": {
+"name": "フェア・ヘイブン"
+},
+"Shawmont": {
+"name": "ショーモント"
+},
+"Pecksville": {
+"name": "ペックスビル"
+},
+"Southbridge": {
+"name": "サウスブリッジ"
+},
+"Blackstone": {
+"name": "ブラックストーン"
+},
+"Shrewsbury": {
+"name": "シュルーズベリー"
+},
+"North Easton": {
+"name": "ノース・イーストン"
+},
+"Barnstead Parade": {
+"name": "バーンステッド・パレード"
+},
+"Pleasant Street": {
+"name": "プレザント・ストリート"
+},
+"Boston and Providence Railroad": {
+"name": "ボストン・プロビデンス鉄道"
+},
+"Boston, Revere Beach and Lynn Railroad terminal at Rowes Wharf": {
+"name": "ボストン・リバー・ビーチ・リン鉄道・ターミナル・ローズ・ワーフ"
+},
+"West Arlington": {
+"name": "ウェスト・アーリントン"
+},
+"Pennsylvania Railroad Passenger": {
+"name": "ペンシルベニア鉄道・パッセンジャー"
+},
+"BR&P Passenger": {
+"name": "BR&P・パッセンジャー"
+},
+"Great Notch": {
+"name": "グレート・ノッチ"
+},
+"Cotton Valley Rail Trail": {
+"name": "コットン・バレー・レール・トレイル（線路跡の道）"
+},
+"Falmouth": {
+"name": "ファルマス"
+},
+"Gray Gables": {
+"name": "グレー・ギャブルス"
+},
+"North McKees Rocks": {
+"name": "ノース・ムチーズ・ロックス"
+},
+"West Quincy": {
+"name": "ウェスト・クインシー"
+},
+"Western Maryland Freight Office": {
+"name": "ウェスタン・メリーランド・フレイト・オフィス"
+},
+"Churchville": {
+"name": "チャッチビル"
+},
+"Wilkes-Barre": {
+"name": "ウィルクスバリ"
+},
+"Quakertown": {
+"name": "クエーカータウン"
+},
+"Kennebunk": {
+"name": "ケンカバンク"
+},
+"Athol Union": {
+"name": "アソル・ユニオン"
+},
+"Raymond Historical Society": {
+"name": "レイモンド・ヒストリカル・ソサイエティー"
+},
+"Grand Trunk": {
+"name": "グランド・トランク"
+},
+"Grannas": {
+"name": "グランナス"
+},
+"Marienville": {
+"name": "マリエンビル"
+},
+"PRR Christiana": {
+"name": "PRR・クリスチャナ"
+},
+"Maryland & Pennsylvania RR": {
+"name": "メリーランド・ペンシルベニア鉄道"
+},
+"Ligonier Valley Rail Road Museum": {
+"name": "リゴニエ・バレー・レール・ロード博物館"
+},
+"Rochelle Park": {
+"name": "ロシェル・パーク"
+},
+"Hobson's Bar & Kitchen": {
+"name": "ホブソンズ・バー・キッチン"
+},
+"Troy": {
+"name": "トロイ"
+},
+"Potter Place": {
+"name": "ポッター・プレイス"
+},
+"Wolfeboro": {
+"name": "ウルフィーボロ"
+},
+"Tobyhanna": {
+"name": "トビアナ"
+},
+"Trolley": {
+"name": "電車"
+},
+"Rockingham": {
+"name": "ロッキンガム"
+},
+"Eastern": {
+"name": "イースタン"
+},
+"Ephrata": {
+"name": "エフラータ"
+},
+"Chesham": {
+"name": "チェシャム"
+},
+"Hinsdale, N.H": {
+"name": "ヒンスダール・N.H"
+},
+"Harrisville": {
+"name": "ハリスビル"
+},
+"South Paris": {
+"name": "サウス・パリス"
+},
+"North Berwick": {
+"name": "ノース・ベリック"
+},
+"Brooks": {
+"name": "ブルックス"
+},
+"Lake City": {
+"name": "レイク・シティ"
+},
+"Winchester Highlands": {
+"name": "ウィンチェスター・ハイランド"
+},
+"Springdale Cemetery": {
+"name": "スプリングダール・セメテリー"
+},
+"Atlantic City Union": {
+"name": "アトランティックシティ・ユニオン"
+},
+"Willimantic": {
+"name": "ウィリマンティック"
+},
+"Birdsboro": {
+"name": "バードスボロ"
+},
+"Bangor Union": {
+"name": "バンゴー・ユニオン"
+},
+"Bass River": {
+"name": "バス・リバー"
+},
+"Eastham": {
+"name": "イースタム"
+},
+"Taunton": {
+"name": "トーントン"
+},
+"Gorham": {
+"name": "ゴーハム"
+},
+"Brewster": {
+"name": "ブリュースター"
+},
+"Lechmere Warehouse": {
+"name": "レクミア・ウェアハウス"
+},
+"Zoological Garden": {
+"name": "ゾーロジカル・ガーデン"
+},
+"Orleans": {
+"name": "オーリアンズ"
+},
+"Cambridge Springs": {
+"name": "ケンブリッジ・スプリングス"
+},
+"Harbor": {
+"name": "ハーバー"
+},
+"Everett": {
+"name": "エバレット"
+},
+"Georgetown": {
+"name": "ジョージタウン"
+},
+"Reading Railroad Outer": {
+"name": "レディング鉄道・アウター"
+},
+"Ithan": {
+"name": "イタン"
+},
+"North Bennington": {
+"name": "ノース・ベニントン"
+},
+"Wissinoming": {
+"name": "ウィッシノミング"
+},
+"Spring Garden Street": {
+"name": "スプリング・ガーデン・ストリート"
+},
+"Waltham North": {
+"name": "ワルトハム・ノース"
+},
+"Barmouth": {
+"name": "バーマス"
+},
+"Beaufort": {
+"name": "ビューフォート"
+},
+"Boustead": {
+"name": "バウステッド"
+},
+"Bryn Athyn": {
+"name": "ブリン・アチン"
+},
+"East Stroudsburg": {
+"name": "イースト・ストラウドスブーグ"
+},
+"Manhattan Transfer": {
+"name": "マンハッタン・トランスファー"
+},
+"Finderne": {
+"name": "フィンダーヌ"
+},
+"Fishers": {
+"name": "フィッシャーズ"
+},
+"Frankford Junction": {
+"name": "フランクフォード・ジャンクション"
+},
+"George School": {
+"name": "ジョージ・スクール"
+},
+"Glen Mills": {
+"name": "グレン・ミルズ"
+},
+"Holland": {
+"name": "ホランド"
+},
+"Hyannisport": {
+"name": "ヒアニスポーツ"
+},
+"Medfield Junction": {
+"name": "メッドフィールド・ジャンクション"
+},
+"Newtown": {
+"name": "ニュータウン"
+},
+"North Hawthorne": {
+"name": "ノース・ホートホーン"
+},
+"Shisler Avenue": {
+"name": "シスラー・アベニュー"
+},
+"South Truro": {
+"name": "サウス・トゥルーロ"
+},
+"Southampton": {
+"name": "サウサンプトン"
+},
+"Walnut Hill": {
+"name": "ウォルナット・ヒル"
+},
+"Washington": {
+"name": "ワシントン"
+},
+"Watertown Yard": {
+"name": "ウォータータウン・操車場"
+},
+"West Chester University": {
+"name": "ウェスト・チェスター大学"
+},
+"West Falmouth": {
+"name": "ウェスト・ファルマス"
+},
+"Woodmont": {
+"name": "ウッドモント"
+},
+"Canadian Pacific Railway": {
+"name": "カナディアン・パシフィック鉄道"
+},
+"Federal Street": {
+"name": "フェデラル・ストリート"
+},
+"Boston and Albany Railroad": {
+"name": "ボストン・オールバニー鉄道"
+},
+"New York and New England Railroad": {
+"name": "ニューヨーク・ニューイングランド鉄道"
+},
+"Spring City": {
+"name": "スプリング・シティ"
+},
+"Wall Street": {
+"name": "ウォール・ストリート"
+},
+"Cross Street": {
+"name": "クロス・ストリート"
+},
+"East Paterson": {
+"name": "イースト・パターソン"
+},
+"Midway": {
+"name": "ミッドウェー"
+},
+"Mount Holly": {
+"name": "マウント・ホリー"
+},
+"Chicopee Junction": {
+"name": "チコピー・ジャンクション"
+},
+"Groton": {
+"name": "グロトン"
+},
+"East Holliston": {
+"name": "イースト・ホリストン"
+},
+"Holliston": {
+"name": "ホリストン"
+},
+"Duncannon": {
+"name": "ダンキャノン"
+},
+"Central Street": {
+"name": "セントラル・ストリート"
+},
+"Pepperell": {
+"name": "ペパレル"
+},
+"Sudbury": {
+"name": "サドベリー"
+},
+"Alton Bay": {
+"name": "オルトン・ベイ"
+},
+"Onset": {
+"name": "オンセット"
+},
+"North Harwich": {
+"name": "ノース・ハリッジ"
+},
+"Pleasant Lake": {
+"name": "プレザント・レイク"
+},
+"West Chatham": {
+"name": "ウェスト・チャタム"
+},
+"Woburn": {
+"name": "ウォーブル"
+},
+"Morrisville": {
+"name": "モリスビル"
+},
+"Johnson Railroad": {
+"name": "ジョンソン鉄道"
+},
+"Manayunk West": {
+"name": "マナユンク・ウェスト"
+},
+"Brockway": {
+"name": "ブロックウェイ"
+},
+"McKeesport Transportation Center": {
+"name": "ムキースポーツ・交通・センター"
+},
+"Wakefield Centre": {
+"name": "ウェイクフィールド・センター"
+},
+"Slatington": {
+"name": "スラティントン"
+},
+"Laurys": {
+"name": "ローリーズ"
+},
+"Lehighton": {
+"name": "レハイトン"
+},
+"Flemington Junction": {
+"name": "フレミントン・ジャンクション"
+},
+"Hackensack": {
+"name": "ハッケンザック"
+},
+"Philadelphia, Wilmington and Baltimore Railroad Freight Shed": {
+"name": "フィラデルフィア・ウィルミントン・ボルティモア鉄道・フレイト・シェッド"
+},
+"Putnam": {
+"name": "プットナム"
+},
+"Somerville Junction": {
+"name": "サマービル・ジャンクション"
+},
+"South Dennis": {
+"name": "サウス・デニス"
+},
+"Woods Hole": {
+"name": "ウッズ・ホール"
+},
+"Pompton Junction": {
+"name": "ポンプトン・ジャンクション"
+},
+"Cromby": {
+"name": "クロンビー"
+},
+"Stone Haven": {
+"name": "ストーン・ヘイブン"
+},
+"West Homestead Yard": {
+"name": "ウェスト・ホームステッド・操車場"
+},
+"Pennsylvania Railroad Freight": {
+"name": "ペンシルベニア鉄道・フレイト"
 }
 },
 "drop": [],

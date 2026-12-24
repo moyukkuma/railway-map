@@ -37,7 +37,101 @@
 ]
 }
 },
-"stations": {},
+"stations": {
+"Grande Chaloupe": {
+"name": "グランド・シャルプ"
+},
+"Sainte-Suzanne": {
+"name": "サント・シュザン"
+},
+"Mare": {
+"name": "マル"
+},
+"Port": {
+"name": "港"
+},
+"Saint-Denis": {
+"name": "サン・ドゥニ"
+},
+"Saint-Benoît": {
+"name": "サン・ブノワ"
+},
+"Saint-André": {
+"name": "サンタンドレ"
+},
+"Cambuston": {
+"name": "カンブストン"
+},
+"Sainte-Marie": {
+"name": "サント・マリ"
+},
+"Saint-Paul": {
+"name": "サン・ポル"
+},
+"Saint-Gilles-les-Bains": {
+"name": "サン・ジル・バン"
+},
+"Saint-Leu": {
+"name": "サン・ル"
+},
+"Bras-Panon": {
+"name": "ブラス・パノン"
+},
+"Ravine-des-Chèvres": {
+"name": "ラヴィン・デ・シェヴレス"
+},
+"Sainte-Clotilde": {
+"name": "サント・クロティルド"
+},
+"Montagne": {
+"name": "モンタニ"
+},
+"Possession": {
+"name": "ポセシオン"
+},
+"Bois-Rouge": {
+"name": "ボイス・ルージュ"
+},
+"Rivière-des-Roches": {
+"name": "川・デ・ロシェス"
+},
+"Rivière-du-Mât": {
+"name": "川・デュ・マト"
+},
+"Bout-de-l'Étang": {
+"name": "ブト・ド・レタング"
+},
+"Cap Homard / Boucan Canot": {
+"name": "カプ・ホマルド"
+},
+"Pointe des Châteaux": {
+"name": "ポワント・デ・シャトクス"
+},
+"Grande Ravine / la Souris Blanche": {
+"name": "グランド・ラヴィン"
+},
+"la-Saline-les-Bas": {
+"name": "ラ・サリン・バス"
+},
+"Hermitage-les-Bas": {
+"name": "ハーミテージ・バス"
+},
+"Quatre-Robinets": {
+"name": "カトル・ロビネト"
+},
+"Étang-Salé les Bains": {
+"name": "エタング・サレ・ベン"
+},
+"Étang-Salé": {
+"name": "エタング・サレ"
+},
+"Pierrefonds / La Saline": {
+"name": "ピエレフォンド"
+},
+"Saint-Pierre": {
+"name": "サン・ピエール"
+}
+},
 "dropStations": [],
 "assign": [],
 "drop": [],

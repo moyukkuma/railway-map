@@ -1,0 +1,1163 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"バクー〜イェヴラフ〜ギャンジャ〜ジョージア国境線（本線）": {
+"name": "バクー〜イェヴラフ〜ギャンジャ〜ジョージア国境線（本線）",
+"color": "#c0302a",
+"text": "1883年に開業した、バクーの石油を黒海へ運んだ本線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"バクー〜スムガイト〜ヤラマ線（ロシア方面）": {
+"name": "バクー〜スムガイト〜ヤラマ線（ロシア方面）",
+"color": "#2a6ab0",
+"text": "カスピ海にそって、ロシアのダゲスタンへ行く、1900年に開業した線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"バクーのまわりの電車の線（アプシェロン半島）": {
+"name": "バクーのまわりの電車の線（アプシェロン半島）",
+"color": "#e07a2a",
+"text": "世界で最初のころから石油をほってきた半島を走る線です。バクー〜サブンチュは、1880年に開業した国で最初の鉄道で、1926年には、ソ連で最初の電車が走りました。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"アラト〜サリャン〜ランキャラン〜アスタラ線（イラン方面）": {
+"name": "アラト〜サリャン〜ランキャラン〜アスタラ線（イラン方面）",
+"color": "#2a8a6a",
+"text": "カスピ海の南西の岸を走る、1941年に開業した線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"アラト〜イミシュリ〜ホラディズ線": {
+"name": "アラト〜イミシュリ〜ホラディズ線",
+"color": "#8a5a2a",
+"text": "アラス川の平野を走る線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"イェヴラフ〜シャキ〜バラカン線": {
+"name": "イェヴラフ〜シャキ〜バラカン線",
+"color": "#6a8a3a",
+"text": "大カフカスの山のふもとの町へ行く、1986年に開業した線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"ナヒチェヴァンの線（シャルール〜ジュルファ〜オルドゥバード）": {
+"name": "ナヒチェヴァンの線（シャルール〜ジュルファ〜オルドゥバード）",
+"color": "#5a7a9a",
+"text": "本土からはなれた、ナヒチェヴァンの中を走る線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"31 poçt şöbəsi Keşlə": {
+"name": "短い線・近道の線（アゼルバイジャン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bərdə-Ağdam dəmir yolu": {
+"name": "バルダ〜アグダム〜ハンカンディ線",
+"color": "#7a4a9a",
+"text": "戦争でこわれた街アグダムと、カラバフの街へ行く線です。2025年に、ハンカンディまで列車がもどりました。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Horadiz-Ağbənd dəmir yolu": {
+"name": "ホラディズ〜アグバンド線（造り直し中）",
+"color": "#d0502a",
+"text": "戦争でなくなった、イランの国境ぞいの線を、もう一度造っています。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Ləki-Qəbələ dəmir yolu": {
+"name": "ラキ〜ガバラ線",
+"color": "#2a8a5a",
+"text": "山のふもとの観光の町ガバラへ行く、新しい線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Алят-Джульфинский ход": {
+"name": "アラト〜ジュルファ線（イランの国境ぞい）",
+"color": "#8a5a2a",
+"text": "アラス川とイランの国境にそって走り、ナヒチェヴァンへつながっていた線です。1990年代の戦争で、西の区間がなくなりました。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Аляь-Джульфинский ход": {
+"name": "アラト〜ジュルファ線（イランの国境ぞい）",
+"color": "#8a5a2a",
+"text": "アラス川とイランの国境にそって走り、ナヒチェヴァンへつながっていた線です。1990年代の戦争で、西の区間がなくなりました。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Ниахичеванский ход": {
+"name": "ナヒチェヴァンの線（シャルール〜ジュルファ〜オルドゥバード）",
+"color": "#5a7a9a",
+"text": "本土からはなれた、ナヒチェヴァンの中を走る線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"پل آهنی جلفا": {
+"name": "短い線・近道の線（アゼルバイジャン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Azərbaycan - Iran railway link": {
+"name": "アスタラ〜イラン国境線",
+"color": "#3a8aa0",
+"text": "イランのアスタラへ、国境の川をわたる線です。2018年に開業しました。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Ağdam-Xankəndi dəmir yolu": {
+"name": "バルダ〜アグダム〜ハンカンディ線",
+"color": "#7a4a9a",
+"text": "戦争でこわれた街アグダムと、カラバフの街へ行く線です。2025年に、ハンカンディまで列車がもどりました。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Bakı Metropoliteni": {
+"name": "バクー地下鉄 赤の線",
+"color": "#d0302a",
+"text": "1967年11月に開業した、ソ連で5番目の地下鉄です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Bakı Metropoliteni - Bənövşəyi xətt": {
+"name": "短い線・近道の線（アゼルバイジャン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Bakı Metropoliteni - Qırmızı xətt": {
+"name": "バクー地下鉄 赤の線",
+"color": "#d0302a",
+"text": "1967年11月に開業した、ソ連で5番目の地下鉄です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Bakı Metropoliteni - Yaşıl xətt": {
+"name": "バクー地下鉄 緑の線",
+"color": "#2a8a3a",
+"text": "街の北と西の住宅地へ行く線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Bakı funikulyoru": {
+"name": "短い線・近道の線（アゼルバイジャン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bakı metropoliteni (C. Cabbarlı - Xətai)": {
+"name": "短い線・近道の線（アゼルバイジャン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bakı metropoliteni - Yaşıl xətt": {
+"name": "バクー地下鉄 緑の線",
+"color": "#2a8a3a",
+"text": "街の北と西の住宅地へ行く線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Fətəli xan": {
+"name": "短い線（アゼルバイジャン）",
+"color": "#8a96a0",
+"text": "短い貨物の線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Mincivan - Kapan railway": {
+"name": "ミンジヴァン〜カパン線（アルメニア方面・廃止）",
+"color": "#8a7a6a",
+"text": "アルメニアの鉱山の町カパンへ行った線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"Нахичеванский ход": {
+"name": "ナヒチェヴァンの線（シャルール〜ジュルファ〜オルドゥバード）",
+"color": "#5a7a9a",
+"text": "本土からはなれた、ナヒチェヴァンの中を走る線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"バクー|subway|1": {
+"name": "バクー地下鉄 赤の線",
+"color": "#d0302a",
+"text": "1967年11月に開業した、ソ連で5番目の地下鉄です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"バクー|subway|2": {
+"name": "バクー地下鉄 緑の線",
+"color": "#2a8a3a",
+"text": "街の北と西の住宅地へ行く線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"バクー|subway|2B": {
+"name": "バクー地下鉄 緑の線",
+"color": "#2a8a3a",
+"text": "街の北と西の住宅地へ行く線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+},
+"バクー|subway|3": {
+"name": "バクー地下鉄 紫の線",
+"color": "#8a3a9a",
+"text": "2016年4月に開業した新しい線です。",
+"src": [
+[
+"Rail transport in Azerbaijan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Azerbaijan"
+]
+]
+}
+},
+"stations": {
+"Köçərli": {
+"name": "コチャルリ"
+},
+"Təzəkənd": {
+"name": "タザカンド"
+},
+"Ağdam": {
+"name": "アグダム"
+},
+"Ağdam Dəmiryolu Vağzalı": {
+"name": "アグダム・ダミリョル・ヴァグザル"
+},
+"Mərcanlı": {
+"name": "マルジャンル"
+},
+"Şükürbəyli": {
+"name": "シキルバイリ"
+},
+"Qumlaq": {
+"name": "グムラグ"
+},
+"Ağdaş": {
+"name": "アグダシュ"
+},
+"Qəbələ Stansiyası": {
+"name": "ガバラ"
+},
+"116 km": {
+"name": "116km"
+},
+"Qara Günə": {
+"name": "ガラ・ギナ"
+},
+"Saatlı": {
+"name": "サアトル"
+},
+"Stansiya": {
+"name": "スタンシヤ"
+},
+"Yeni Ələt": {
+"name": "イェニ・アラト"
+},
+"İmişli": {
+"name": "イミシュリ"
+},
+"Şirvan-Çeşidləmə": {
+"name": "シルヴァン・チェシドラマ"
+},
+"Ordubad": {
+"name": "オルドゥバド"
+},
+"Culfa": {
+"name": "ジュルファ"
+},
+"198 km": {
+"name": "198km"
+},
+"Horadiz": {
+"name": "ホラディズ"
+},
+"Naxçıvan": {
+"name": "ナヒチェヴァン"
+},
+"Askeran": {
+"name": "アスケラン"
+},
+"Vağzal deposu": {
+"name": "ヴァグザル・デポス"
+},
+"Xankəndi Dəmiryol Vağzalı": {
+"name": "ハンカンディ・ヴァグザル"
+},
+"Xankəndi stansiyası": {
+"name": "ハンカンディ"
+},
+"Y99": {
+"name": "Y99"
+},
+"20 Sentyabr": {
+"name": "20・センティアブル"
+},
+"8 Noyabr": {
+"name": "8・ノヤブル"
+},
+"Xocəsən": {
+"name": "ホジャサン"
+},
+"Ulduz": {
+"name": "ウルドゥズ"
+},
+"28 May": {
+"name": "28・マイ"
+},
+"Cəfər Cabbarlı": {
+"name": "ジャファル・ジャッバルル"
+},
+"Nizami": {
+"name": "ニザミ"
+},
+"Şəhidlər Xiyabanı": {
+"name": "シャヒドラル・ヒヤバヌ"
+},
+"Bəhram Gur": {
+"name": "バフラム・グル"
+},
+"Şah İsmayıl Xətai": {
+"name": "シャフ・イスマユル・ハタイ"
+},
+"Ağbənd": {
+"name": "アグバンド"
+},
+"Zəngilan": {
+"name": "ザンギラン"
+},
+"Qışlaq": {
+"name": "グシュラグ"
+},
+"Şayıflı": {
+"name": "シャユフル"
+},
+"Sədərək": {
+"name": "サダラク"
+},
+"Sharur": {
+"name": "スハルル"
+},
+"İçərişəhər": {
+"name": "イチャリシャハル"
+},
+"Sahil": {
+"name": "サヒル"
+},
+"Gənclik": {
+"name": "ガンジュリク"
+},
+"Nəriman Nərimanov": {
+"name": "ナリマン・ナリマノヴ"
+},
+"Koroğlu": {
+"name": "コログル"
+},
+"Qara Qarayev": {
+"name": "ガラ・ガライェヴ"
+},
+"Neftçilər": {
+"name": "ネフトチラル"
+},
+"Xalqlar Dostluğu": {
+"name": "ハルグラル・ドストルグ"
+},
+"Əhmədli": {
+"name": "アフマドリ"
+},
+"Həzi Aslanov": {
+"name": "ハジ・アスラノヴ"
+},
+"Bakmil": {
+"name": "バクミル"
+},
+"Dərnəgül": {
+"name": "ダルナギル"
+},
+"Azadlıq prospekti": {
+"name": "アザドルグ・プロスペクティ"
+},
+"Nəsimi": {
+"name": "ナシミ"
+},
+"Memar Əcəmi": {
+"name": "メマル・アジャミ"
+},
+"20 Yanvar": {
+"name": "20・ヤンヴァル"
+},
+"İnşaatçılar": {
+"name": "インシャアトチュラル"
+},
+"Elmlər Akademiyası": {
+"name": "エルムラル・アカデミヤス"
+},
+"Avtovağzal": {
+"name": "アヴトヴァグザル"
+},
+"51 km": {
+"name": "51km"
+},
+"Agdam": {
+"name": "アグダム"
+},
+"Soltanlı": {
+"name": "ソルタンル"
+},
+"Mincivan": {
+"name": "ミンジヴァン"
+},
+"Giləzi": {
+"name": "ギラジ"
+},
+"Qusarçay Stansiyası": {
+"name": "グサルチャイ"
+},
+"Qızıl Burun Stansiyası": {
+"name": "グズル・ブルン"
+},
+"Sarvan stansiyası": {
+"name": "サルヴァン"
+},
+"Siyəzən": {
+"name": "シヤザン"
+},
+"Xaçmaz stansiyası": {
+"name": "ハチマズ"
+},
+"Şabran Stansiyası": {
+"name": "シャブラン"
+},
+"Binǝ Stansiyası": {
+"name": "ビン"
+},
+"Pirşağı Stansiyası": {
+"name": "ピルシャグ"
+},
+"Suraxanı Dəmiryol Stansiyası": {
+"name": "スラハヌ"
+},
+"Abşeron": {
+"name": "アブシェロン"
+},
+"Binəqədi": {
+"name": "ビナガディ"
+},
+"Depo": {
+"name": "デポ"
+},
+"Depo \\ Yaşma Bağları": {
+"name": "デポ・ヤシュマ・バグラル"
+},
+"Dərnəgül stansiyası": {
+"name": "ダルナギル"
+},
+"Keşlə stansiyası": {
+"name": "ケシュラ"
+},
+"PO": {
+"name": "PO"
+},
+"Puta Stansiyası": {
+"name": "プタ"
+},
+"Sumqayıt": {
+"name": "スムガイト"
+},
+"Sumqayıtçay": {
+"name": "スムガユトチャイ"
+},
+"Sumqayıtçay Stansiyası": {
+"name": "スムガユトチャイ"
+},
+"Xırdalan Stansiyası": {
+"name": "フルダラン"
+},
+"Zeynalabdin Tağıyev Stansiyası": {
+"name": "ゼイナラブディン・タグイェヴ"
+},
+"№10": {
+"name": "№10"
+},
+"Qaradağ Stansiyası": {
+"name": "ガラダグ"
+},
+"495 km": {
+"name": "495km"
+},
+"Yeni Ələt Deposu": {
+"name": "イェニ・アラト・デポス"
+},
+"Baş Ələt Stansiyası": {
+"name": "バシュ・アラト"
+},
+"Astara": {
+"name": "アスタラ"
+},
+"Atbulaq Stansiyas;": {
+"name": "アトブラグ・スタンシヤス"
+},
+"Nəvahi stansiyası": {
+"name": "ナヴァヒ"
+},
+"Qamışlıq": {
+"name": "ガムシュルグ"
+},
+"111 km": {
+"name": "111km"
+},
+"Liman": {
+"name": "リマン"
+},
+"Şirvan Sərnişin Dəmiryol Stansiyası": {
+"name": "シルヴァン・サルニシン"
+},
+"Daşburun": {
+"name": "ダシュブルン"
+},
+"Vǝtǝgǝ": {
+"name": "ヴトグ"
+},
+"Nehrəm": {
+"name": "ネフラム"
+},
+"Qarğalıq": {
+"name": "ガルガルグ"
+},
+"Alabaşli Stansiyası": {
+"name": "アラバシュリ"
+},
+"Bərdə": {
+"name": "バルダ"
+},
+"DEPO Kürəkçay \\ Borsunlu": {
+"name": "DEPO・キラクチャイ・ボルスンル"
+},
+"Dəllər Stansiyası": {
+"name": "ダラル"
+},
+"Gəncə": {
+"name": "ギャンジャ"
+},
+"Kürəkçay Stansiyası \\ Borsunlu": {
+"name": "キラクチャイ・ボルスンル"
+},
+"Ləki Stansiyası": {
+"name": "ラキ"
+},
+"Mingəçevir Stansiyası": {
+"name": "ミンガチェヴィル"
+},
+"Quşçu Stansiyası": {
+"name": "グシュチュ"
+},
+"Quşçu Yük stansiyası": {
+"name": "グシュチュ・イイク"
+},
+"Qızılca Stansiyası": {
+"name": "グズルジャ"
+},
+"Stansiya Alabaşlı": {
+"name": "スタンシヤ・アラバシュル"
+},
+"Yevlax Stansiyası": {
+"name": "イェヴラフ"
+},
+"Zazalı Stansiyası": {
+"name": "ザザル"
+},
+"Şəmkir Təzəkənd Stansiyası": {
+"name": "シャムキル・タザカンド"
+},
+"Əlikənd Stansiyası": {
+"name": "アリカンド"
+},
+"Ağstafa Stansiyası": {
+"name": "アグスタファ"
+},
+"Böyük Kəsik Stansiyası": {
+"name": "ボイイク・カシク"
+},
+"Köçəsgər Stansiyası": {
+"name": "コチャスガル"
+},
+"Poylu Stansiyası Ağstafa": {
+"name": "ポイル・アグスタファ"
+},
+"Qovlar Stansiyası": {
+"name": "ゴヴラル"
+},
+"Tovuz Stansiyasi": {
+"name": "トヴズ・スタンシヤシ"
+},
+"Y14": {
+"name": "Y14"
+},
+"Y15": {
+"name": "Y15"
+},
+"Y16": {
+"name": "Y16"
+},
+"Məhəmməd Hadi": {
+"name": "マハマド・ハディ"
+},
+"Qazax Stansiyası": {
+"name": "ガザフ"
+},
+"Salahlı Stansiyası": {
+"name": "サラフル"
+},
+"Soyuqbulaq Stansiyası": {
+"name": "ソユグブラグ"
+},
+"Yeni Poylu Stansiyası": {
+"name": "イェニ・ポイル"
+},
+"Zəyəm Stansiyası": {
+"name": "ザヤム"
+},
+"Balakən stansiyası": {
+"name": "バラカン"
+},
+"151 km": {
+"name": "151km"
+},
+"Zaqatala": {
+"name": "ザガタラ"
+},
+"Naib Bulaq": {
+"name": "ナイブ・ブラグ"
+},
+"Qorağan Stansiyası": {
+"name": "ゴラガン"
+},
+"Bayan Stansiyası": {
+"name": "バヤン"
+},
+"Qax Stansiyası": {
+"name": "ガフ"
+},
+"Göynük": {
+"name": "ゴイニク"
+},
+"Şəki stansiyası": {
+"name": "シャキ"
+},
+"Şəkikənd stansiyası": {
+"name": "シャキカンド"
+},
+"Səbuhı": {
+"name": "サブフ"
+},
+"Yalama": {
+"name": "ヤラマ"
+},
+"Ləcət": {
+"name": "ラジャト"
+},
+"Xudat": {
+"name": "フダト"
+},
+"2487 Km": {
+"name": "2487km"
+},
+"2511 Km": {
+"name": "2511km"
+},
+"Çarxı Stansiyası": {
+"name": "チャルフ"
+},
+"2515 Km": {
+"name": "2515km"
+},
+"Gilgilçay": {
+"name": "ギルギルチャイ"
+},
+"2540 km": {
+"name": "2540km"
+},
+"2644 km": {
+"name": "2644km"
+},
+"Zarat": {
+"name": "ザラト"
+},
+"Kyurdakhany": {
+"name": "キュルダクハニ"
+},
+"PP": {
+"name": "PP"
+},
+"Sitalçay Dəmiryol Stansiyası": {
+"name": "シタルチャイ"
+},
+"Yaşma Stansiyası": {
+"name": "ヤシュマ"
+},
+"Çeşidləmə Stansiyası": {
+"name": "チェシドラマ"
+},
+"Dəliməmmədli Depo": {
+"name": "ダリママドリ・デポ"
+},
+"Dəliməmmədli Stansiyası": {
+"name": "ダリママドリ"
+},
+"Xanabad Stansiyası": {
+"name": "ハナバド"
+},
+"BakElektroAvtomat Stansiyası": {
+"name": "バケレクトロアヴトマト"
+},
+"Bakıxanov Stansiyası": {
+"name": "バクハノヴ"
+},
+"Biləcəri Qəsəbə Stansiyası": {
+"name": "ビラジャリ・ガサバ"
+},
+"Bülbülə Stansiyası": {
+"name": "ビルビラ"
+},
+"Corat": {
+"name": "ジョラト"
+},
+"Dübəndi Stansiyası": {
+"name": "ディバンディ"
+},
+"Goradil Stansiyası": {
+"name": "ゴラディル"
+},
+"Keşlə Stansiyası": {
+"name": "ケシュラ"
+},
+"Lökbatan Stansiyası": {
+"name": "ロクバタン"
+},
+"Montin \\ Nərimanov Stansiyası": {
+"name": "モンティン・ナリマノヴ"
+},
+"Muxtarov Stansiyası": {
+"name": "ムフタロヴ"
+},
+"Məmmədli Stansiyası": {
+"name": "ママドリ"
+},
+"Novxanı Stansiyası": {
+"name": "ノヴハヌ"
+},
+"Sabunçu Stansiyası": {
+"name": "サブンチュ"
+},
+"Sarıqaya": {
+"name": "サルガヤ"
+},
+"Stansiya Aşağı Güzdək": {
+"name": "スタンシヤ・アシャグ・ギズダク"
+},
+"Suraxanı Stansiyası": {
+"name": "スラハヌ"
+},
+"Yeni Suraxanı Stansiyası": {
+"name": "イェニ・スラハヌ"
+},
+"Zabrat 1 Stansiyası": {
+"name": "ザブラト・1"
+},
+"Zabrat 2 Stansiyası": {
+"name": "ザブラト・2"
+},
+"Zirə Stansiyası": {
+"name": "ジラ"
+},
+"Şonqar": {
+"name": "ションガル"
+},
+"Əmircan Stansiyası": {
+"name": "アミルジャン"
+},
+"Əzizbəyov Stansiyası": {
+"name": "アジズバヨヴ"
+},
+"№6": {
+"name": "№6"
+},
+"Bakı Dəmiryol Stansiyası": {
+"name": "バクー"
+},
+"Sǝngǝçal Stansiyası": {
+"name": "スングチャル"
+},
+"Çöl Göylər Stansiyası": {
+"name": "チョル・ゴイラル"
+},
+"Qobustan Stansiyası": {
+"name": "ゴブスタン"
+},
+"Bərgüşad stansiyası": {
+"name": "バルギシャド"
+},
+"Hacıqabul Dəmiryol Stansiyası": {
+"name": "ハジュガブル"
+},
+"Kürdǝmir Stansiyası": {
+"name": "キルドミル"
+},
+"Muğan stansiyası": {
+"name": "ムガン"
+},
+"Müsuslü Stansiyası": {
+"name": "ミススリ"
+},
+"Pirsaat Stansiyası": {
+"name": "ピルサアト"
+},
+"Sığırlı Stansiyası": {
+"name": "スグルル"
+},
+"Xıdırlı Stansiyası": {
+"name": "フドゥルル"
+},
+"Ucar Stansiyası": {
+"name": "ウジャル"
+},
+"65 km": {
+"name": "65km"
+},
+"1-ci Mədən stansiyası Neftçala": {
+"name": "1・ジ・マダン・ネフトチャラ"
+},
+"Salyan Stansiyası": {
+"name": "サリャン"
+},
+"82 km": {
+"name": "82km"
+},
+"Cəlilabad": {
+"name": "ジャリラバド"
+},
+"Qırmızıkənd stansiyası": {
+"name": "グルムズカンド"
+},
+"132 km": {
+"name": "132km"
+},
+"135 km": {
+"name": "135km"
+},
+"172 km": {
+"name": "172km"
+},
+"Lənkəran": {
+"name": "ランカラン"
+},
+"Masallı": {
+"name": "マサル"
+},
+"Qasımlı": {
+"name": "ガスムル"
+},
+"159 km": {
+"name": "159km"
+},
+"Xələc": {
+"name": "ハラジュ"
+},
+"178 km": {
+"name": "178km"
+},
+"182 km": {
+"name": "182km"
+},
+"Bəhmənli": {
+"name": "バフマンリ"
+},
+"187 km": {
+"name": "187km"
+},
+"194 km": {
+"name": "194km"
+},
+"Hacılı": {
+"name": "ハジュル"
+},
+"Aşağı Aza": {
+"name": "アシャグ・アザ"
+},
+"Başbaşı": {
+"name": "バシュバシュ"
+},
+"Dərəşam": {
+"name": "ダラシャム"
+},
+"Dəstə": {
+"name": "ダスタ"
+},
+"Goran Stansiyası": {
+"name": "ゴラン"
+},
+"Pussiani": {
+"name": "プッシアニ"
+},
+"Qarabörk": {
+"name": "ガラボルク"
+},
+"Qıvraq": {
+"name": "グヴラグ"
+},
+"Salamalik": {
+"name": "サラマリク"
+},
+"Taşarkh": {
+"name": "タシャルクフ"
+},
+"Yaycı": {
+"name": "ヤイジュ"
+},
+"Şahtaxtı": {
+"name": "シャフタフトゥ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（アゼルバイジャン）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（アゼルバイジャン）",
+"cities": [
+[
+"バクー〜イェヴラフ〜ギャンジャ〜ジョージア国境線（本線）",
+49.3,
+40.05
+],
+[
+"バクー〜イェヴラフ〜ギャンジャ〜ジョージア国境線（本線）",
+48.8,
+40.15
+],
+[
+"バクー〜イェヴラフ〜ギャンジャ〜ジョージア国境線（本線）",
+48.0,
+40.35
+],
+[
+"バクー〜イェヴラフ〜ギャンジャ〜ジョージア国境線（本線）",
+47.2,
+40.6
+],
+[
+"バクー〜イェヴラフ〜ギャンジャ〜ジョージア国境線（本線）",
+46.4,
+40.7
+],
+[
+"バクー〜イェヴラフ〜ギャンジャ〜ジョージア国境線（本線）",
+45.6,
+41.0
+],
+[
+"バクー〜イェヴラフ〜ギャンジャ〜ジョージア国境線（本線）",
+45.1,
+41.35
+],
+[
+"バクー〜スムガイト〜ヤラマ線（ロシア方面）",
+49.6,
+40.7
+],
+[
+"バクー〜スムガイト〜ヤラマ線（ロシア方面）",
+49.2,
+41.0
+],
+[
+"バクー〜スムガイト〜ヤラマ線（ロシア方面）",
+48.8,
+41.4
+],
+[
+"バクー〜スムガイト〜ヤラマ線（ロシア方面）",
+48.55,
+41.75
+],
+[
+"バクーのまわりの電車の線（アプシェロン半島）",
+49.95,
+40.45
+],
+[
+"バクーのまわりの電車の線（アプシェロン半島）",
+50.2,
+40.4
+],
+[
+"アラト〜サリャン〜ランキャラン〜アスタラ線（イラン方面）",
+49.1,
+39.7
+],
+[
+"アラト〜サリャン〜ランキャラン〜アスタラ線（イラン方面）",
+48.9,
+39.1
+],
+[
+"アラト〜サリャン〜ランキャラン〜アスタラ線（イラン方面）",
+48.8,
+38.6
+],
+[
+"アラト〜イミシュリ〜ホラディズ線",
+48.6,
+39.7
+],
+[
+"アラト〜イミシュリ〜ホラディズ線",
+48.0,
+39.8
+],
+[
+"アラト〜イミシュリ〜ホラディズ線",
+47.4,
+39.5
+],
+[
+"イェヴラフ〜シャキ〜バラカン線",
+47.0,
+41.0
+],
+[
+"イェヴラフ〜シャキ〜バラカン線",
+46.7,
+41.4
+],
+[
+"イェヴラフ〜シャキ〜バラカン線",
+46.4,
+41.65
+],
+[
+"ナヒチェヴァンの線（シャルール〜ジュルファ〜オルドゥバード）",
+45.1,
+39.5
+],
+[
+"ナヒチェヴァンの線（シャルール〜ジュルファ〜オルドゥバード）",
+45.5,
+39.1
+],
+[
+"ナヒチェヴァンの線（シャルール〜ジュルファ〜オルドゥバード）",
+45.9,
+38.95
+]
+]
+}
+]
+}

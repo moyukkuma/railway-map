@@ -1,0 +1,328 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ドゥシャンベ〜トゥルスンゾダ線（ウズベキスタン方面）": {
+"name": "ドゥシャンベ〜トゥルスンゾダ線（ウズベキスタン方面）",
+"color": "#c0502a",
+"text": "1929年に首都ドゥシャンベへ着いた線です。大きなアルミの工場の町トゥルスンゾダを通ります。",
+"src": [
+[
+"Rail transport in Tajikistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tajikistan"
+]
+]
+},
+"フジャンドの線（北の線）": {
+"name": "フジャンドの線（北の線）",
+"color": "#2a6ab0",
+"text": "アレクサンドロス大王の町の伝説のある、北の街フジャンドを通る線です。1899年ごろに開業しました。",
+"src": [
+[
+"Rail transport in Tajikistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tajikistan"
+]
+]
+},
+"ボフタル〜シャフルトゥズ線": {
+"name": "ボフタル〜シャフルトゥズ線",
+"color": "#8a6a3a",
+"text": "南のウズベキスタン国境へ行く線です。",
+"src": [
+[
+"Rail transport in Tajikistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tajikistan"
+]
+]
+},
+"Dushanbe - Kurganteppa railway": {
+"name": "ドゥシャンベ〜ボフタル〜クロブ線",
+"color": "#2a8a5a",
+"text": "首都と南の街を結ぶ線です。ヴァフダト〜ヨヴォンの区間は、2016年に開業しました。",
+"src": [
+[
+"Rail transport in Tajikistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tajikistan"
+]
+]
+},
+"Guliston - Ghafurov railway": {
+"name": "フジャンドの線（北の線）",
+"color": "#2a6ab0",
+"text": "アレクサンドロス大王の町の伝説のある、北の街フジャンドを通る線です。1899年ごろに開業しました。",
+"src": [
+[
+"Rail transport in Tajikistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tajikistan"
+]
+]
+},
+"Kurganteppa - Kulob railway": {
+"name": "ドゥシャンベ〜ボフタル〜クロブ線",
+"color": "#2a8a5a",
+"text": "首都と南の街を結ぶ線です。ヴァフダト〜ヨヴォンの区間は、2016年に開業しました。",
+"src": [
+[
+"Rail transport in Tajikistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tajikistan"
+]
+]
+},
+"Shahrtuz-Bokhtar": {
+"name": "ボフタル〜シャフルトゥズ線",
+"color": "#8a6a3a",
+"text": "南のウズベキスタン国境へ行く線です。",
+"src": [
+[
+"Rail transport in Tajikistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tajikistan"
+]
+]
+},
+"Kokand - Khujand railway": {
+"name": "フジャンドの線（北の線）",
+"color": "#2a6ab0",
+"text": "アレクサンドロス大王の町の伝説のある、北の街フジャンドを通る線です。1899年ごろに開業しました。",
+"src": [
+[
+"Rail transport in Tajikistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tajikistan"
+]
+]
+},
+"'Five Nations Railway Corridor' proposed railway project": {
+"name": "五か国の鉄道（構想）",
+"color": "#9a9ac0",
+"text": "中国からキルギス、タジキスタン、アフガニスタンを通ってイランへ行く鉄道の構想です。",
+"src": [
+[
+"Rail transport in Tajikistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tajikistan"
+]
+]
+},
+"Samarqand - Panjikent": {
+"name": "サマルカンド〜パンジケント線（構想）",
+"color": "#9a9ab0",
+"text": "ウズベキスタンのサマルカンドへ行く線の構想です。",
+"src": [
+[
+"Rail transport in Tajikistan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tajikistan"
+]
+]
+}
+},
+"stations": {
+"Хатлон": {
+"name": "ハトロン"
+},
+"Вахш": {
+"name": "ヴァフシュ"
+},
+"Ёвон": {
+"name": "ヨヴォン"
+},
+"Бахор": {
+"name": "バホル"
+},
+"Бустан": {
+"name": "ブスタン"
+},
+"Вахдат": {
+"name": "ヴァフダト"
+},
+"Рохаты": {
+"name": "ロハトゥイ"
+},
+"Пролетарск 2": {
+"name": "プロレタルスク・2"
+},
+"Меҳробод-Пролетарск": {
+"name": "メフロボド・プロレタルスク"
+},
+"Нов": {
+"name": "ノフ"
+},
+"Кӯлоб": {
+"name": "クロブ"
+},
+"Олимтой": {
+"name": "オリムトイ"
+},
+"Данғара": {
+"name": "ダンガラ"
+},
+"Сангтуда": {
+"name": "サングトゥダ"
+},
+"Джалолиддини Руми": {
+"name": "ドジャロリドジニ・ルミ"
+},
+"Бурёбоф": {
+"name": "ブリョボフ"
+},
+"Қубодиён": {
+"name": "クボジヨン"
+},
+"Шаҳртуз": {
+"name": "シャフルトゥズ"
+},
+"Конибодом": {
+"name": "コニボドム"
+},
+"Ханака": {
+"name": "ハナカ"
+},
+"Чептура": {
+"name": "チェプトゥラ"
+},
+"Деваштич": {
+"name": "デヴァシュチチ"
+},
+"Исфара": {
+"name": "イスファラ"
+},
+"Дигмай": {
+"name": "ジグマイ"
+},
+"Кайраккум": {
+"name": "カイラックム"
+},
+"Каракчикум": {
+"name": "カラクチクム"
+},
+"Костакоз": {
+"name": "コスタコズ"
+},
+"Маданият": {
+"name": "マダニヤト"
+},
+"Махрам": {
+"name": "マフラム"
+},
+"Хуҷанд": {
+"name": "フジャンド"
+},
+"Зархок": {
+"name": "ザルホク"
+},
+"Нафтобод": {
+"name": "ナフトボド"
+},
+"Шуроб": {
+"name": "シュロブ"
+},
+"4613 км": {
+"name": "4613km"
+},
+"4616 км": {
+"name": "4616km"
+},
+"4646 км": {
+"name": "4646km"
+},
+"4653 км": {
+"name": "4653km"
+},
+"4657 км": {
+"name": "4657km"
+},
+"4663 км": {
+"name": "4663km"
+},
+"4666 км": {
+"name": "4666km"
+},
+"Айни": {
+"name": "アイニ"
+},
+"Душанбе": {
+"name": "ドゥシャンベ"
+},
+"Душанбе-II": {
+"name": "ドゥシャンベ・2"
+},
+"Душанбедарья": {
+"name": "ドゥシャンベダリヤ"
+},
+"Ипподром 4679 км": {
+"name": "イッポドロム・4679km地点"
+},
+"Масложиркомбинат": {
+"name": "マスロジルコンビナト"
+},
+"Пахтаабад": {
+"name": "パフタアバド"
+},
+"Пекарня": {
+"name": "ペカルニャ"
+},
+"Текстиль": {
+"name": "テクスチリ"
+},
+"Хлоп Завод": {
+"name": "フロプ・ザヴォド"
+},
+"Хошады": {
+"name": "ホシャドゥイ"
+},
+"Регар": {
+"name": "レガル"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（タジキスタン）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（タジキスタン）",
+"cities": [
+[
+"ドゥシャンベ〜トゥルスンゾダ線（ウズベキスタン方面）",
+68.7,
+38.55
+],
+[
+"ドゥシャンベ〜トゥルスンゾダ線（ウズベキスタン方面）",
+68.2,
+38.5
+],
+[
+"ボフタル〜シャフルトゥズ線",
+68.5,
+37.6
+],
+[
+"ボフタル〜シャフルトゥズ線",
+68.2,
+37.2
+],
+[
+"ボフタル〜シャフルトゥズ線",
+69.0,
+37.9
+],
+[
+"フジャンドの線（北の線）",
+69.6,
+40.25
+],
+[
+"フジャンドの線（北の線）",
+70.4,
+40.3
+],
+[
+"フジャンドの線（北の線）",
+69.0,
+40.0
+]
+]
+}
+]
+}

@@ -13815,6 +13815,438 @@
 },
 "Decatur": {
 "name": "デカター"
+},
+"34th Street": {
+"name": "34丁目"
+},
+"42nd Street": {
+"name": "42丁目"
+},
+"Eighth Avenue": {
+"name": "8番街"
+},
+"Niverville": {
+"name": "ニバービル"
+},
+"Queens Boulevard": {
+"name": "クイーンズ・ブールバード"
+},
+"Ashbourne": {
+"name": "アッシュボーン"
+},
+"East Avenue": {
+"name": "イースト・アベニュー"
+},
+"Elmwood": {
+"name": "エルムード"
+},
+"Halfway": {
+"name": "ハーフウェイ"
+},
+"Highland": {
+"name": "ハイランド"
+},
+"Rowlands": {
+"name": "ローランド"
+},
+"Sunset": {
+"name": "サンセット"
+},
+"Winton": {
+"name": "ウィントン"
+},
+"Hinsdale Street": {
+"name": "ヒンスダール・ストリート"
+},
+"Eastern Parkway": {
+"name": "イースタン・パークウェイ"
+},
+"Sumner Avenue": {
+"name": "サマー・アベニュー"
+},
+"Park Avenue": {
+"name": "パーク・アベニュー"
+},
+"Worth Street": {
+"name": "ワース・ストリート"
+},
+"Chatham Square": {
+"name": "チャタム・スクエア"
+},
+"Rivington Street": {
+"name": "リビントン・ストリート"
+},
+"Inn": {
+"name": "イン"
+},
+"Dykeman's": {
+"name": "ダイクマンズ"
+},
+"Towner's": {
+"name": "タウナーズ"
+},
+"Chaumont": {
+"name": "チョーモント"
+},
+"Kingston Union": {
+"name": "キングストン・ユニオン"
+},
+"Boston Corners": {
+"name": "ボストン・コーナーズ"
+},
+"Copake Falls": {
+"name": "コペーク・フォールズ"
+},
+"Pine Hill": {
+"name": "パイン・ヒル"
+},
+"Arkville": {
+"name": "アークビル"
+},
+"Batavia New York Central": {
+"name": "バタビア・ニュー・ヨーク・セントラル"
+},
+"Batavia Lehigh Valley": {
+"name": "バタビア・リーハイ・バレー"
+},
+"Truxton": {
+"name": "トルクストン"
+},
+"Cortland": {
+"name": "コートランド"
+},
+"Anderson – Jerome Avenue": {
+"name": "アンダーソン〜ジェロム・アベニュー"
+},
+"Sedgwick Avenue": {
+"name": "セッドグイック・アベニュー"
+},
+"Hillsdale": {
+"name": "ヒルズデール"
+},
+"Martindale": {
+"name": "マーチンダール"
+},
+"Kaaterskill Junction": {
+"name": "カータースキル・ジャンクション"
+},
+"38th Street": {
+"name": "38丁目"
+},
+"Lake Shore and Michigan Southern": {
+"name": "レイク・ショア・ミシガン・サザン"
+},
+"Fulton Ferry": {
+"name": "フルトン・フェリー"
+},
+"Haines Falls": {
+"name": "ヘインズ・フォールズ"
+},
+"Blue Point": {
+"name": "ブルー・ポイント"
+},
+"Republic": {
+"name": "リパブリック"
+},
+"Eastport": {
+"name": "イースポート"
+},
+"Manorville": {
+"name": "マノービル"
+},
+"Middletown": {
+"name": "ミドルタウン"
+},
+"New York, Ontario & Western Railway Company Middletown": {
+"name": "ニュー・ヨーク・オンタリオ・ウェスタン鉄道・カンパニー・ミドルタウン"
+},
+"Yorktown Heights": {
+"name": "ヨークタウン・ハイツ"
+},
+"Fallsburg Town Hall": {
+"name": "フォールスブーグ・タウン・ホール"
+},
+"Ghent": {
+"name": "ゲント"
+},
+"Philmont": {
+"name": "フィルモント"
+},
+"O & W at Port Ben": {
+"name": "O・W・ポート・ベン"
+},
+"52nd Street": {
+"name": "52丁目"
+},
+"65th Street Terminal": {
+"name": "65丁目・ターミナル"
+},
+"34th Street Ferry": {
+"name": "34丁目・フェリー"
+},
+"Willsboro": {
+"name": "ウィルスボロ"
+},
+"Harbor Road": {
+"name": "ハーバー・ロード"
+},
+"West New Brighton": {
+"name": "ウェスト・ニュー・ブライトン"
+},
+"Red Creek": {
+"name": "レッド・クリーク"
+},
+"Mexico Railroad": {
+"name": "メキシコ鉄道"
+},
+"Kaaterskill": {
+"name": "カータースキル"
+},
+"156th Street": {
+"name": "156丁目"
+},
+"161st Street": {
+"name": "161丁目"
+},
+"Lehigh Valley": {
+"name": "リーハイ・バレー"
+},
+"Edgerton Park": {
+"name": "エッジャートン・パーク"
+},
+"Emerson": {
+"name": "エマーソン"
+},
+"Lexington": {
+"name": "レキシントン"
+},
+"Lyell Avenue": {
+"name": "リエル・アベニュー"
+},
+"Main & Oak": {
+"name": "メイン・オーク"
+},
+"Erie Railroad": {
+"name": "エリー鉄道"
+},
+"Ozone Park": {
+"name": "オゾン・パーク"
+},
+"Brooklyn Manor": {
+"name": "ブルックリン・マナー"
+},
+"Union": {
+"name": "ユニオン"
+},
+"40th Street": {
+"name": "40丁目"
+},
+"Hanover Square": {
+"name": "ハノーバー・スクエア"
+},
+"Waterford Public Library": {
+"name": "ウォーターフォード・パブリック・ライブラリー"
+},
+"Big Indian": {
+"name": "ビッグ・インディアン"
+},
+"Boiceville": {
+"name": "ボイスビル"
+},
+"Stony Hollow": {
+"name": "ストニー・ホロー"
+},
+"Wading River": {
+"name": "ウェイディング・リバー"
+},
+"Rocky Point": {
+"name": "ロッキー・ポイント"
+},
+"30th Street": {
+"name": "30丁目"
+},
+"Highview": {
+"name": "ハイビュー"
+},
+"Lake George": {
+"name": "レイク・ジョージ"
+},
+"Greenwich and Johnsonville": {
+"name": "グリニッジ・ジョンソンビル"
+},
+"Flemingville": {
+"name": "フレミングビル"
+},
+"NBT Bank Stadium OnTrack": {
+"name": "NBT・バンク・スタジアム・オントラック"
+},
+"Napanoch": {
+"name": "ナパノッチ"
+},
+"Wurtsboro": {
+"name": "ウルツボロ"
+},
+"Hurleyville": {
+"name": "ハーレイビル"
+},
+"Ellenville": {
+"name": "エレンビル"
+},
+"Slingerlands D&H Freight": {
+"name": "スリンジャーランド・D&H・フレイト"
+},
+"Painted Post-Erwin Museum at the": {
+"name": "ペインテッド・ポスト・アーウィン博物館"
+},
+"Monticello": {
+"name": "モンチケロ"
+},
+"Yaphank": {
+"name": "ヤップハンク"
+},
+"Colonie": {
+"name": "コロニー"
+},
+"Watervliet": {
+"name": "ウォータブリエット"
+},
+"Mechanicville": {
+"name": "メカニックビル"
+},
+"Buffalo Central Terminal": {
+"name": "バッファロー・セントラル・ターミナル"
+},
+"Laurel Hill": {
+"name": "ローレル・ヒル"
+},
+"New Brighton": {
+"name": "ニュー・ブライトン"
+},
+"Hobart": {
+"name": "ホバート"
+},
+"Rockaway Junction": {
+"name": "ロッカウェイ・ジャンクション"
+},
+"Willow Tree": {
+"name": "ウィロー・ツリー"
+},
+"Avon": {
+"name": "エイヴォン"
+},
+"Corning": {
+"name": "コーニング"
+},
+"Salamanca": {
+"name": "サラマンカ"
+},
+"180th Street – Bronx Park": {
+"name": "180丁目〜ブロンクス・パーク"
+},
+"Belair Road": {
+"name": "ビレア・ロード"
+},
+"Cedar Avenue": {
+"name": "セダー・アベニュー"
+},
+"Dunton": {
+"name": "ダントン"
+},
+"Fleischmann's": {
+"name": "フレッシュマンズ"
+},
+"Fort Wadsworth": {
+"name": "フォート・ウォッドソース"
+},
+"Grumman": {
+"name": "グルム"
+},
+"Kingston Point": {
+"name": "キングストン・ポイント"
+},
+"Millwood": {
+"name": "ミルウッド"
+},
+"Nassau": {
+"name": "ナッソー"
+},
+"Parkside": {
+"name": "パークサイド"
+},
+"Mayville": {
+"name": "メイビル"
+},
+"Penny Bridge": {
+"name": "ペニー・ブリッジ"
+},
+"Railroad Terminal Historic District": {
+"name": "鉄道・ターミナル・ヒストリック・ディストリクト"
+},
+"Rego Park": {
+"name": "レゴ・パーク"
+},
+"South Beach": {
+"name": "サウス・ビーチ"
+},
+"South Gilboa": {
+"name": "サウス・ギルボア"
+},
+"Stamford": {
+"name": "スタンフォード"
+},
+"Tannersville": {
+"name": "タナースビル"
+},
+"Wentworth Avenue": {
+"name": "ウェントワース・アベニュー"
+},
+"Winfield Junction": {
+"name": "ウィンフィールド・ジャンクション"
+},
+"Kouwenhoven": {
+"name": "コウエンホブウン"
+},
+"Rugby": {
+"name": "ラグビー"
+},
+"Red House": {
+"name": "レッド・ハウス"
+},
+"Sidney Union": {
+"name": "シドニー・ユニオン"
+},
+"Clinton": {
+"name": "クリントン"
+},
+"Quaker Ridge": {
+"name": "クエーカー・リッジ"
+},
+"Andes": {
+"name": "アンデス"
+},
+"New Paltz": {
+"name": "ニュー・パルツ"
+},
+"Orchard Park": {
+"name": "オーチャード・パーク"
+},
+"Depew": {
+"name": "ディピュー"
+},
+"Rondout": {
+"name": "ロンドアウト"
+},
+"Graham": {
+"name": "グラハム"
+},
+"1906 Trolley Waiting": {
+"name": "1906電車・ウェイティング"
+},
+"Theater": {
+"name": "シーター"
+},
+"Troy Avenue": {
+"name": "トロイ・アベニュー"
 }
 },
 "drop": [],
