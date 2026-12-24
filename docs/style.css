@@ -36,3 +36,4 @@ p{margin:0 0 12px}.meta,.small{color:var(--sub);font-size:14px}
 @media(min-width:861px){#sheet,#sheet.tall{left:10px;right:auto;top:calc(var(--top) + 112px);bottom:14px;height:auto;width:400px;border-radius:12px}#grab{height:14px;pointer-events:none}#grab::before{display:none}#menu{right:auto}}
 @media(max-width:860px){body.open .maplibregl-ctrl-bottom-right,body.open .maplibregl-ctrl-bottom-left{bottom:46dvh}body.tall .maplibregl-ctrl-bottom-right,body.tall .maplibregl-ctrl-bottom-left{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#num{position:fixed;left:10px;top:calc(var(--top) + 108px);z-index:1;margin:0;padding:3px 10px;border-radius:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);font-size:12px;line-height:1.5;font-variant-numeric:tabular-nums;pointer-events:none;max-width:calc(100% - 20px)}#num b{font-weight:500;color:var(--sub)}

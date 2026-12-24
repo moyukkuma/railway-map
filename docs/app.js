@@ -14,7 +14,7 @@ const KINDS=[['a','現役'],['f','貨物線'],['x','廃線'],['p','計画・建�
 const BASES=[['osm','地図'],['photo','衛星・航空写真'],['y1974','1974〜78年の写真'],['y1961','1961〜69年の写真'],['y1945','1945〜50年の写真'],['plain','白地図']];
 const GSI='<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>',EOX='<a href="https://cloudless.eox.at">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)';
 const store={get(k){try{return localStorage.getItem('railmap.'+k)}catch(_){return null}},set(k,v){try{localStorage.setItem('railmap.'+k,v)}catch(_){}}};
-let over=new Set(store.get('over2')??'bna'),I,map,base=store.get('base')||'osm',on=new Set(store.get('on3')??(store.get('on2')??'afxpb')+'u'),curLine='',lines=[],byId=new Map(),panel='',ofm;
+let over=new Set(store.get('over3')??(store.get('over2')??'bna')+'k'),I,map,base=store.get('base')||'osm',on=new Set(store.get('on3')??(store.get('on2')??'afxpb')+'u'),curLine='',lines=[],byId=new Map(),panel='',ofm;
 if(!BASES.some(b=>b[0]===base))base='osm';
 const V=()=>'?v='+encodeURIComponent(I.built),cache=new Map();
 function getJSON(u){if(!cache.has(u)){const p=fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.json()});p.catch(()=>cache.delete(u));cache.set(u,p)}return cache.get(u)}
@@ -101,6 +101,7 @@ function railLayers(){
    'circle-color':['match',['get','s'],'abolished',INK,['suspended','planned','construction','unbuilt'],'#7b8886','#fff'],
    'circle-stroke-color':['match',['get','s'],['brt','freight'],['get','c'],['abolished','suspended','planned','construction','unbuilt'],'#fff',INK],
    'circle-stroke-width':['interpolate',['linear'],['zoom'],5.4,1,12,2.4]}});
+ if(over.has('w'))for(const s of ORDER)if(STYLE[s]){const [,,da]=STYLE[s].find(x=>!x[0]);L.unshift({id:'w-'+s,type:'line',source:'world','source-layer':'lines',maxzoom:5,filter:['all',['==',['get','s'],s],kindF()],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':['get','c'],'line-width':['interpolate',['linear'],['zoom'],0,.5,3,1,5,1.8],...(da?{'line-dasharray':[2.5,2]}:{})}})}
  L.push({id:'sel',type:'circle',source:'sel',paint:{'circle-radius':14,'circle-color':'#ffd400','circle-opacity':.35,'circle-stroke-color':'#d39a00','circle-stroke-width':3}});
  /* 文字は上のレイヤーほど先に場所を取る：主要駅 → 路線名 → そのほかの駅 */
  const stName=(t,k,f,z,size)=>({id:`${k}-${t}`,type:'symbol',...ss(t),minzoom:z,filter:['all',f,stF()],layout:{'text-field':['get','l'],'text-font':FONT,'text-size':size,'text-variable-anchor':['left','right','bottom','top'],'text-radial-offset':.75,'text-justify':'auto','text-padding':3,'text-max-width':20,'symbol-sort-key':['get','r']},paint:{'text-color':['match',['get','s'],'brt',['get','c'],'abolished','#51605d',INK],'text-halo-color':'#fff','text-halo-width':1.8}});
@@ -114,6 +115,7 @@ let selPt={type:'FeatureCollection',features:[]};
 async function applyStyle(){
  const b=await baseStyle();borders(b);const src={...b.sources,sel:{type:'geojson',data:selPt}};
  for(const t of I.tilesets)if(live.has(t.id))src['r-'+t.id]=railSrc(t);
+ if(over.has('w'))src.world={type:'vector',url:pm('tiles/world.pmtiles',I.worldv)};
  label0=b.labels[0]?.id||'';const rl=railLayers(),k=rl.findIndex(l=>l.id.startsWith('st-'));if(k<0)rl.push(...b.labels);else rl.splice(k,0,...b.labels);
  const st={version:8,projection:{type:'globe'},sources:src,layers:[...b.layers,...rl]};
  if(b.sprite)st.sprite=b.sprite;if(b.glyphs)st.glyphs=b.glyphs;
@@ -135,6 +137,7 @@ const REG=id=>I.regions.find(r=>r.id===id)||{name:id,country:''};
 
 function samp(st){return `<svg width="46" height="14" viewBox="0 0 46 14">${STYLE[st].map(([c,w,d,r])=>c&&st!=='hsr'&&!['reused','dedicated','construction'].includes(st)?'':`<path d="M3 7H43" stroke="${c?'var(--bg)':'var(--sub)'}" stroke-width="${w}"${d?` stroke-dasharray="${d}"`:''}${r?' stroke-linecap="round"':''}/>`).join('')}</svg>`}
 function pLayers(){open(`<h2>地図と線の種類</h2><h3>背景</h3><div class="chips">${BASES.map(([k,t])=>`<button type="button" data-base="${k}" aria-pressed="${k===base}">${t}</button>`).join('')}</div>
+ <h3>表示</h3><div class="chips">${[['w','引いても全部の国の線を出す'],['k','路線数と駅数']].map(([k,t])=>`<button type="button" data-over="${k}" aria-pressed="${over.has(k)}">${t}</button>`).join('')}</div><p class="small" style="margin-top:8px">「引いても全部の国の線を出す」は、世界や大陸を見わたすときに使います。オフのときは、引くと主な線だけになります。</p>
  <h3>写真と白地図に重ねるもの</h3><div class="chips">${[['b','国境線'],['n','国名'],['a','地域名（県・州・省）'],['c','都市名']].map(([k,t])=>`<button type="button" data-over="${k}" aria-pressed="${over.has(k)}">${t}</button>`).join('')}</div><p class="small" style="margin-top:8px">点線は、国どうしの話し合いが決着していない境目や停戦の線です。国境の引き方は元データ（Natural Earth・OpenStreetMap）によるもので、特定の主張を支持するものではありません。</p>
  <p class="small" style="margin-top:8px">昔の写真は日本だけで、写真が残っている所を拡大すると出ます。</p>
  <h3>表示する線</h3><div class="chips">${KINDS.map(([k,t])=>`<button type="button" data-on="${k}" aria-pressed="${on.has(k)}">${t}</button>`).join('')}</div>
@@ -202,6 +205,27 @@ async function station(label,ll,ids){
  setLine('');open(`<h2>${esc(label)}</h2><p class="meta">${esc(kana)}</p>${h}`);setSel(ll);
 }
 
+/* ---- 画面に出ている路線と駅を数える ---- */
+const GK={abolished:'x',reused:'x',freight:'f',construction:'p',planned:'p',unbuilt:'p',brt:'b'};let nt,nseq=0;const cnt=()=>{clearTimeout(nt);nt=setTimeout(count,350)};
+async function count(){
+ const el=$('num');el.hidden=!over.has('k');if(el.hidden||!map?.style)return;
+ const T=act(),f=n=>n.toLocaleString('ja'),z=map.getZoom(),me=++nseq;let a=0,b=0;
+ if(z<5.4){   // 引いた画面では、場所ごとの集計から数える
+  const [C]=await Promise.all([getJSON('data/count.json?v='+I.countv),cat()]).catch(()=>[]);if(!C||me!==nseq)return;
+  const m=map.getBounds(),w=m.getWest(),e=m.getEast(),all=z<1.8||e-w>=300,X=l=>Math.floor((l+180)/360*32),Y=l=>{const r=Math.max(-85,Math.min(85,l))*Math.PI/180;return Math.max(0,Math.min(31,Math.floor((1-Math.asinh(Math.tan(r))/Math.PI)*16)))},S=new Set();
+  if(!all)for(let x=X(w);x<=X(e);x++)for(let y=Y(m.getNorth());y<=Y(m.getSouth());y++)S.add(((x%32)+32)%32*32+y);
+  let i=0;for(const c of C.lines)for(const q of c){const l=lines[i++];if(!on.has(GK[l.status]||'a')||!on.has('u')&&l.name.includes('登録がない'))continue;if(all||q.some(k=>S.has(k)))a++}
+  for(const k in C.st)if(all||S.has(+k))for(const g in C.st[k])if([...g].some(x=>on.has(x)))b+=C.st[k][g];
+ }else{
+  const id=new Set(),st=new Set(),W=map.getContainer(),box=[[0,0],[W.clientWidth,W.clientHeight]];
+  const L=ORDER.flatMap(s=>T.map(t=>`l-${s}-0-${t}`)).filter(l=>map.getLayer(l)),P=T.map(t=>'st-'+t).filter(l=>map.getLayer(l));
+  for(const q of map.queryRenderedFeatures(box,{layers:L}))id.add(q.properties.id);
+  for(const q of map.queryRenderedFeatures(box,{layers:P}))st.add(q.properties.l+'|'+q.properties.i);
+  a=id.size;b=st.size;
+ }
+ el.innerHTML=`<b>この画面</b> ${f(a)}路線・${f(b)}駅　<b>全部</b> ${f(I.count)}路線・${f(I.stcount)}駅`;
+}
+
 /* ---- 操作 ---- */
 async function click(e){
  const r=innerWidth>860?7:14,box=[[e.point.x-r,e.point.y-r],[e.point.x+r,e.point.y+r]],T=act(),d=f=>{const p=map.project(f.geometry.coordinates);return Math.hypot(p.x-e.point.x,p.y-e.point.y)};
@@ -216,7 +240,7 @@ async function click(e){
 $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
  if(D.line)select(D.line);
  else if(D.base){base=D.base;store.set('base',base);restyle();pLayers()}
- else if(D.over){over.has(D.over)?over.delete(D.over):over.add(D.over);store.set('over2',[...over].join(''));restyle();b.setAttribute('aria-pressed',over.has(D.over))}
+ else if(D.over){over.has(D.over)?over.delete(D.over):over.add(D.over);store.set('over3',[...over].join(''));D.over==='k'?count():restyle();b.setAttribute('aria-pressed',over.has(D.over))}
  else if(D.on){on.has(D.on)?on.delete(D.on):on.add(D.on);store.set('on3',[...on].join(''));restyle();b.setAttribute('aria-pressed',on.has(D.on))}
  else if(D.view){size(false);fit(I.views.find(v=>v[0]===D.view)[2])}
  else if(D.st){const s=JSON.parse(D.st);station(s[0],[s[1],s[2]],s[5].split(',')).then(()=>map.easeTo({center:[s[1],s[2]],zoom:Math.max(map.getZoom(),13),padding:pad()}))}
@@ -242,7 +266,7 @@ class Saved{
  }
 }
 async function tidy(){   // 古くなった部品を消す。増えすぎたら全部消す
- try{const c=await box,ks=await c.keys(),ok=new Set([...I.tilesets.map(t=>t.v),I.landv]);if(ks.length>8000)return caches.delete('railmap-tiles');
+ try{const c=await box,ks=await c.keys(),ok=new Set([...I.tilesets.map(t=>t.v),I.landv,I.worldv]);if(ks.length>8000)return caches.delete('railmap-tiles');
   for(const k of ks)if(!ok.has(new URL(k.url).searchParams.get('v')))c.delete(k)}catch(_){}
 }
 
@@ -251,7 +275,7 @@ async function start(){
  try{I=await (window.railIndex||fetch('data/index.json',{cache:'no-cache'})).then(r=>{if(!r.ok)throw 0;return r.json()})}catch(e){toast('データを読み込めませんでした。再読み込みしてください');return}
  if(!document.createElement('canvas').getContext('webgl2')){clearTimeout(tt);$('toast').textContent='このブラウザでは地図を描画できません（WebGL2が使えません）。別のブラウザで開くか、ハードウェアアクセラレーションを有効にしてください';$('toast').hidden=false;return}
  const pr=new pmtiles.Protocol();maplibregl.addProtocol('pmtiles',pr.tile);
- for(const [f,v] of [...I.tilesets.map(t=>[t.file,t.v]),['tiles/land.pmtiles',I.landv]])pr.add(new pmtiles.PMTiles(new Saved(pm(f,v).slice(10))));
+ for(const [f,v] of [...I.tilesets.map(t=>[t.file,t.v]),['tiles/land.pmtiles',I.landv],['tiles/world.pmtiles',I.worldv]])pr.add(new pmtiles.PMTiles(new Saved(pm(f,v).slice(10))));
  const h=new URLSearchParams(location.hash.slice(1)),line=h.get('line'),v=I.views.find(x=>x[0]===I.defaultView)[2];curLine=line||'';if(line)cat().catch(()=>{});
  {const m=(h.get('m')||'').split('/').map(Number),z=m[0],d=360/2**z*(innerWidth/512)/2;for(const t of m.length>2&&m.every(Number.isFinite)?need(m[2]-d,m[1]-d*innerHeight/innerWidth,m[2]+d,m[1]+d*innerHeight/innerWidth,z):need(...v,5))live.add(t.id)}
  map=new maplibregl.Map({container:'map',style:await applyStyle(),bounds:[[v[0],v[1]],[v[2],v[3]]],fitBoundsOptions:{padding:20},hash:'m',maxZoom:18,minZoom:1,pixelRatio:Math.min(devicePixelRatio||1,2),refreshExpiredTiles:false,fadeDuration:150,attributionControl:false,dragRotate:false,pitchWithRotate:false,touchPitch:false,localIdeographFontFamily:'"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif'});
@@ -259,7 +283,7 @@ async function start(){
  map.addControl(new maplibregl.AttributionControl({compact:true}),'bottom-left');
  map.addControl(new maplibregl.NavigationControl({showCompass:false}),'bottom-right');map.addControl(new maplibregl.GeolocateControl({trackUserLocation:true}),'bottom-right');map.addControl(new maplibregl.ScaleControl(),'bottom-right');
  map.on('click',click);map.once('load',()=>document.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
- let mt=0;map.on('move',()=>{const n=performance.now();if(n-mt>250){mt=n;ensure()}});map.on('moveend',()=>ensure());map.on('style.load',()=>ensure());
+ let mt=0;map.on('move',()=>{const n=performance.now();if(n-mt>250){mt=n;ensure()}});map.on('moveend',()=>ensure());map.on('style.load',()=>ensure());map.on('idle',cnt);
  if(!line)await new Promise(r=>{map.once('idle',r);setTimeout(r,6000)});setTimeout(tidy,8000);
  try{await cat()}catch(_){return}
  if(line&&byId.has(line))select(line,!h.has('m'));

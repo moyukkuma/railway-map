@@ -43,7 +43,7 @@ _h=SRC+'osm-countries.json';HOLD={k for k,v in json.load(open(_h)).items() if v.
 cfg['regions']=[r for r in cfg['regions'] if r['id'] not in HOLD];cfg['viewGroups']=[g for g in cfg['viewGroups'] if not set(g[1])&HOLD]
 _m=SRC+'freight/moved.json';MOVED=set(json.load(open(_m))) if os.path.exists(_m) else set()   # 位置をOSMのものに置き換えた路線
 # OSMのタイルは大きいので、地域のまとまりごとに分ける（1ファイル100MBまで。変わらないファイルは履歴も増えない）
-PART={**{r:'osm_in' for r in 'inn inc ine ini ins inw'.split()},**{r:'osm_ru' for r in 'rfe rsi rur rvo rnw rkg rce rso rnc'.split()},**{r:'osm_eu' for r in 'eng sct wls nir irl lu fr ch ua tr'.split()},**{r:'osm_ce' for r in 'be nl dn dw dm ds do pl by'.split()},**{r:'osm_am' for r in 'ny sf'.split()},**{r:'osm_us' for r in 'une ugl upl use usc umt upc uak'.split()},**{r:'osm_ca' for r in 'cae caw'.split()},**{r:'osm_oc' for r in 'nz syd aue aun auw'.split()}}
+PART={**{r:'osm_in' for r in 'inn inc ine ini ins inw'.split()},**{r:'osm_ru' for r in 'rfe rsi rur rvo rnw rkg rce rso rnc'.split()},**{r:'osm_eu' for r in 'eng sct wls nir irl lu fr ch ua tr'.split()},**{r:'osm_ce' for r in 'be nl dn dw dm ds do pl by'.split()},**{r:'osm_al' for r in 'at cz it si hr ba me al'.split()},**{r:'osm_ib' for r in 'es pt'.split()},**{r:'osm_ca' for r in 'gl sj'.split()},**{r:'osm_am' for r in 'ny sf'.split()},**{r:'osm_us' for r in 'une ugl upl use usc umt upc uak'.split()},**{r:'osm_ca' for r in 'cae caw'.split()},**{r:'osm_oc' for r in 'nz syd aue aun auw'.split()}}
 tk=lambda ts,region:PART.get(region,ts) if ts=='osm' else ts
 CAT=[];feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set();allst=[];tot=collections.Counter()
 for d in('data','tiles'): shutil.rmtree(OUT+d,ignore_errors=True);os.makedirs(OUT+d)
@@ -92,6 +92,13 @@ for m in keep:
     z=5 if m['rank']<2 else 8 if m['rank']==2 else 12;xy=rd([m['x'],m['y']])
     feats[tk(m['ts'],m['region'])]['stations'].append(dict(type='Feature',properties=dict(l=m['label'],r=m['rank'],s=m['st'],c=m['c'],g=''.join(sorted(m['g'])),i=','.join(m['ids'])),tippecanoe=dict(minzoom=z),geometry=dict(type='Point',coordinates=xy)))
     sj[m['region']+'.'+m['ts']].append([m['label'],*xy,m['kana'] or '',1 if m['st']=='abolished' else 0,[IX[i] for i in m['ids']]])
+C5=lambda x,y:min(31,max(0,int((x+180)/360*32)))*32+min(31,max(0,int((1-math.asinh(math.tan(math.radians(max(-85,min(85,y)))))/math.pi)*16)))
+lc=collections.defaultdict(set)   # 線の通るズーム5のタイル。引いた画面で路線を数えるため
+for fs in feats.values():
+    for F in fs['lines']: lc[F['properties']['id']].update(C5(*c) for c in F['geometry']['coordinates'])
+SC=collections.defaultdict(collections.Counter)
+for m in keep: SC[C5(m['x'],m['y'])][''.join(sorted(m['g']))]+=1
+J(dict(lines=[[sorted(lc[r[0]]) for r in c] for c in CAT],st=SC),OUT+'data/count.json')
 J(CAT,OUT+'data/cat.json');SF=collections.defaultdict(dict)
 for n,c in enumerate(cats): c['stations']=len(sj[c['key']]);SF[tk(c['ts'],c['region']) if c['ts']=='osm' else 'jp'][n]=sj[c['key']]
 for k,d in SF.items(): J(d,OUT+f'data/stations/{k}.json')
@@ -117,10 +124,23 @@ for t in cfg['tilesets']:
   for i in [t['id']]+(sorted(set(PART.values())) if t['id']=='osm' else []):
     if i not in feats: continue
     tile(i,feats[i],['-Z2','-z12','-r1','-pf','-pk','-pS']);used.append(dict(t,id=i,file=f"tiles/{i}.pmtiles",v=HS(OUT+f'tiles/{i}.pmtiles'),cells=cells(feats[i])))
+# 引いて見るときに、全部の国の線をまとめて出すための軽い地図（画面でオンにしたときだけ読む）
+WL=[]
+for fs in feats.values():
+    for F in fs['lines']:
+        q=F['properties'];n=q['id'];WL.append((n,F))
+LK=collections.Counter()
+for n,F in WL: LK[n]+=sum(math.hypot((a[0]-b[0])*math.cos(math.radians(a[1])),a[1]-b[1])*111.3 for a,b in zip(F['geometry']['coordinates'],F['geometry']['coordinates'][1:]))
+wf=[]
+for n,F in WL:
+    q=F['properties'];k=LK[n];z=0 if q['t'] or q['s']=='hsr' or k>400 else 1 if k>150 else 2 if k>50 else 3 if k>15 else 4
+    if k<4: continue
+    wf.append(dict(type='Feature',properties={x:q[x] for x in('s','c','g','u') if x in q},tippecanoe=dict(minzoom=z),geometry=F['geometry']))
+tile('world',dict(lines=wf),['-Z0','-z4','-pf','--simplification=6','-ac','-ao','--drop-smallest-as-needed','-M','450000'])
 land=SRC+'land.geojson'
 if os.path.exists(land):
     subprocess.run(['tippecanoe','-q','-f','-o',OUT+'tiles/land.pmtiles','-l','land','-Z0','-z8','-pf','-pk','land.geojson'],check=True,cwd=SRC)
-J(dict(cfg,tilesets=used,catalogs=cats,catv=HS(OUT+'data/cat.json'),stfiles=stfiles,landv=HS(OUT+'tiles/land.pmtiles') if os.path.exists(land) else '',built=datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),count=sum(tot.values())),OUT+'data/index.json')
+J(dict(cfg,tilesets=used,catalogs=cats,catv=HS(OUT+'data/cat.json'),countv=HS(OUT+'data/count.json'),stfiles=stfiles,landv=HS(OUT+'tiles/land.pmtiles') if os.path.exists(land) else '',worldv=HS(OUT+'tiles/world.pmtiles'),stcount=len(keep),built=datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),count=sum(tot.values())),OUT+'data/index.json')
 print('路線',sum(tot.values()),dict(tot),'駅',sum(c['stations'] for c in cats))
 for f in sorted(glob.glob(OUT+'tiles/*')):
     mb=os.path.getsize(f)/1e6;print(f'{os.path.basename(f)} {mb:.2f}MB'+('  ← GitHubに置ける1ファイル100MBを超えています' if mb>100 else ''))

@@ -82,7 +82,7 @@ def apply(root,region,ls):
             z=sorted((ref[i].distance(q),i) for i in TT.query(q.buffer(tol)));z=[x for x in z if x[0]<tol]
             return min(i for v,i in z if v<z[0][0]+.0006) if z else None
         for L in ls:
-            if not re.fullmatch(r['match'],L.get('native') or L['name']): new.append(L);continue
+            if not re.fullmatch(r['match'],L.get('native') or L['name']) or L['status'] in r.get('skip',()): new.append(L);continue
             H={}
             for p in L['paths']:
                 c=p['coords'];runs=[]

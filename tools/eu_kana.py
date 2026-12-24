@@ -31,7 +31,7 @@ def syl(L,lang):
         elif c=='j' and lang=='fr' and o.endswith('イ'): o+='ユ'
         elif c=='j' and lang=='fr': o+='イユ' if x is None else 'イ'
         elif c==x and c in 'nm': o+='ン'
-        elif c==x and c in 'lr': pass
+        elif c==x and c in 'lr': o+='ッ' if lang=='it' else ''
         elif c==x: o+='ッ'
         else: o+=END.get(c,'')
         i+=1
@@ -88,8 +88,10 @@ def preload(ws,lang):
     json.dump(CA,open(CF,'w'),ensure_ascii=False)
 def it(w):
     w=w.lower();w=re.sub('[àá]','a',w);w=re.sub('[èé]','e',w);w=re.sub('[ìí]','i',w);w=re.sub('[òó]','o',w);w=re.sub('[ùú]','u',w)
-    for a,b in(('cch(?=[ie])','kk'),('ch(?=[ie])','k'),('gh(?=[ie])','g'),('sci(?=[aou])','S'),('sc(?=[ie])','S'),('cci(?=[aou])','CC'),('cc(?=[ie])','CC'),('ci(?=[aou])','C'),('c(?=[ie])','C'),('ggi(?=[aou])','ZZ'),('gg(?=[ie])','ZZ'),('gi(?=[aou])','Z'),('g(?=[ie])','Z'),('gn','N'),('gli(?=[aou])','lj'),('gli','li'),('qu','kw'),('zz','cc_'),('z','c_'),('c(?!_)','k'),('_',''),('h',''),('x','ks')): w=re.sub(a,b,w)
-    return syl([(c,0,0) if c in COL else c for c in w if c in COL or c in ROW],'it')
+    for a,b in(('cch(?=[ie])','kk'),('ch(?=[ie])','k'),('gh(?=[ie])','Q'),('sch(?=[ie])','sk'),('sci(?=[aou])','S'),('sc(?=[ie])','S'),('cci(?=[aou])','CC'),('cc(?=[ie])','CC'),('ci(?=[aou])','C'),('c(?=[ie])','C'),('ggi(?=[aou])','ZZ'),('gg(?=[ie])','ZZ'),('gi(?=[aou])','Z'),('g(?=[ie])','Z'),('gn','N'),('gli(?=[aou])','li'),('gli','li'),('qu','kw'),('zz','c_c_'),('z','c_'),('c(?!_)','k'),('_',''),('h',''),('x','ks'),('Q','g'),('y','i')): w=re.sub(a,b,w)
+    L=[(c,0,0) if c in COL else c for c in w if c in COL or c in ROW]
+    if sum(isinstance(c,tuple) for c in L)>2 and re.search('(an[oaie]|in[oaie]|on[eia]|al[ei]|or[ei]|at[oaie]|os[oa]|ar[oaei]|ut[oa]|ur[oa]|es[ei]|it[oa]|et[oa]|er[oaie]|iv[oa]|ol[oaie]|av[ea]|ag[oa])$',w) and isinstance(L[-3],tuple) and not re.search('(ol[oaie]|[lr]ic[oa])$',w): L[-3]=(L[-3][0],1,0)
+    return syl(L,'it').replace('クウェ','クエ').replace('クワ','クア').replace('クウィ','クイ')
 def tr(w):
     w=w.replace('İ','i').replace('I','ı').lower().replace('â','a').replace('î','i').replace('û','u')
     w=re.sub('ğ(?=[^aeıioöuü]|$)','_',w);w=w.replace('ğ','');w=re.sub('([kg])ö',r'\1Jo',w)
@@ -131,7 +133,7 @@ XD=_t('''Plzeň=プルゼニ|Szczecin=シュチェチン|Praha=プラハ|Grenze=
 XI=_t('''Lugano=ルガーノ|Bellinzona=ベッリンツォーナ|Locarno=ロカルノ|Chiasso=キアッソ|Mendrisio=メンドリジオ|Stazione=駅|FFS=|San=サン|S.=サン|Monte=モンテ|Domodossola=ドモドッソラ|Como=コモ|Milano=ミラノ|Airolo=アイロロ|Generoso=ジェネローゾ|Brè=ブレ|Salvatore=サルヴァトーレ|Paradiso=パラディーゾ''')
 XT=_t('''İstanbul=イスタンブール|Istanbul=イスタンブール|Ankara=アンカラ|İzmir=イズミル|Izmir=イズミル|Bursa=ブルサ|Antalya=アンタルヤ|Konya=コンヤ|Adana=アダナ|Mersin=メルスィン|Kayseri=カイセリ|Sivas=スィヴァス|Samsun=サムスン|Eskişehir=エスキシェヒル|Afyonkarahisar=アフィヨンカラヒサール|Afyon=アフィヨン|Denizli=デニズリ|Edirne=エディルネ|Kapıkule=カプクレ|Halkalı=ハルカル|Sirkeci=シルケジ|Haydarpaşa=ハイダルパシャ|Taksim=タクスィム|Kadıköy=カドゥキョイ|Üsküdar=ユスキュダル|Gebze=ゲブゼ|İzmit=イズミット|Pendik=ペンディク|Erzurum=エルズルム|Erzincan=エルズィンジャン|Kars=カルス|Van=ヴァン|Tatvan=タトヴァン|Diyarbakır=ディヤルバクル|Kurtalan=クルタラン|Malatya=マラティヤ|Elazığ=エラズー|Gaziantep=ガズィアンテプ|Şanlıurfa=シャンルウルファ|Mardin=マルディン|Nusaybin=ヌサイビン|İskenderun=イスケンデルン|Zonguldak=ゾングルダク|Karabük=カラビュク|Kütahya=キュタヒヤ|Balıkesir=バルケスィル|Bandırma=バンドゥルマ|Manisa=マニサ|Uşak=ウシャク|Selçuk=セルチュク|Aydın=アイドゥン|Isparta=ウスパルタ|Burdur=ブルドゥル|Eğirdir=エイルディル|Trabzon=トラブゾン|Kocaeli=コジャエリ|Sakarya=サカリヤ|Çanakkale=チャナッカレ|Kapıköy=カプキョイ|Galata=ガラタ|Köprüsü=橋|Eminönü=エミニョニュ|Beyoğlu=ベイオール|Tünel=テュネル|Sultanahmet=スルタンアフメット|Kapalıçarşı=グランドバザール|Üniversite=大学|Üniversitesi=大学|Universitesi=大学|Hastane=病院|Hastanesi=病院|Şehir=市立|Eğitim=研修|Araştırma=研究|Havalimanı=空港|Havaalanı=空港|Gar=駅|Garı=駅|İstasyon=駅|İstasyonu=駅|Otogar=バスターミナル|Otogarı=バスターミナル|Terminal=ターミナル|Belediye=市役所|Belediyesi=市役所|Meydan=広場|Meydanı=広場|Merkez=中央|Stadyum=スタジアム|Stadyumu=スタジアム|Stadı=スタジアム|Cami=モスク|Camii=モスク|Lise=高校|Lisesi=高校|Okulu=学校|Okul=学校|Park=公園|Parkı=公園|Müze=博物館|Müzesi=博物館|Caddesi=通り|Cad.=通り|Mahallesi=地区|Sanayi=工業団地|Sitesi=団地|OSB=工業団地|Adliye=裁判所|Adliyesi=裁判所|Adalet=司法|Sarayı=宮殿|Valilik=県庁|Kampüs=キャンパス|Kampüsü=キャンパス|Fakültesi=学部|Tıp=医|Fuar=見本市会場|Hal=市場|Liman=港|Limanı=港|Mezarlığı=墓地|Müselles=三角線|Eski=旧|Yeni=イェニ|Kuzey=北|Güney=南|Doğu=東|Batı=西|ve=・|Lojistik=物流|Köy=キョイ|Atatürk=アタテュルク|Cumhuriyet=ジュムフリイェト|Millet=ミッレト|Bahçesi=庭園|Kültür=文化|Merkezi=センター|Spor=スポーツ|Salonu=ホール|Metro=地下鉄駅|İskele=桟橋|Hat=線|YHT=高速鉄道駅|AVM=ショッピングセンター|Büyükşehir=大都市|Tersane=造船所|Kale=城|Durak=停留所|Şehir Hastanesi=市立病院|km=km''')
 XU=_t('''вул=通り|Вул=通り|Вул.=通り|Пл.=広場|Пл=広場|пл=広場|Парк=公園|Перемоги=ペレモヒ（勝利）|Незалежності=ネザレジュノスティ（独立）|Київ=キーウ|Київська=キーウスカ|Львів=リヴィウ|Одеса=オデーサ|Харків=ハルキウ|Дніпро=ドニプロ|Запоріжжя=ザポリージャ|Донецьк=ドネツィク|Луганськ=ルハンシク|Полтава=ポルタヴァ|Кременчук=クレメンチュク|Чернігів=チェルニヒウ|Чернівці=チェルニウツィー|Івано=イヴァノ|Франківськ=フランキウスク|Тернопіль=テルノーピリ|Хмельницький=フメリニツキー|Хмельницького=フメリニツキー|Вінниця=ヴィーンヌィツャ|Житомир=ジトーミル|Рівне=リウネ|Луцьк=ルツク|Ковель=コーヴェリ|Ужгород=ウージュホロド|Мукачево=ムカチェヴォ|Мукачеве=ムカチェヴォ|Чоп=チョプ|Суми=スームィ|Конотоп=コノトプ|Черкаси=チェルカースィ|Кропивницький=クロピウニツキー|Миколаїв=ミコライウ|Херсон=ヘルソン|Маріуполь=マリウポリ|Бердянськ=ベルジャンシク|Мелітополь=メリトポリ|Сімферополь=シンフェロポリ|Севастополь=セヴァストポリ|Керч=ケルチ|Євпаторія=エウパトリヤ|Феодосія=フェオドシヤ|Джанкой=ジャンコイ|Кривий=クリヴィー|Ріг=リフ|Жмеринка=ジュメルィンカ|Козятин=コジャティン|Фастів=ファスチウ|Знам'янка=ズナミャンカ|Знам’янка=ズナミャンカ|Лозова=ロゾヴァ|Краматорськ=クラマトルスク|Слов'янськ=スロヴャンスク|Слов’янськ=スロヴャンスク|Покровськ=ポクロウスク|Авдіївка=アウジーイウカ|Бахмут=バフムート|Чорнобиль=チョルノービリ|Прип'ять=プリピャチ|Янів=ヤニウ|Коростень=コロステン|Сарни=サルヌィ|Стрий=ストリイ|Самбір=サンビル|Рахів=ラーヒウ|Коломия=コロムィヤ|Ізмаїл=イズマイール|Рені=レニ|Бориспіль=ボリスピリ|Дарниця=ダルヌィツャ|Кам'янське=カミャンスケ|Умань=ウーマニ|Біла=ビーラ|Церква=ツェールクヴァ|Головний=中央駅|Головна=中央駅|Пасажирський=旅客駅|Пасажирська=旅客駅|Пас.=旅客駅|Пас=旅客駅|Товарний=貨物駅|Товарна=貨物駅|Вантажний=貨物駅|Вантажна=貨物駅|Сортувальний=操車場|Сортувальна=操車場|Сорт.=操車場|Північний=北|Північна=北|Південний=南|Південна=南|Західний=西|Західна=西|Східний=東|Східна=東|Центральний=中央|Центральна=中央|Центр=中心|Порт=港|вокзал=駅|Вокзал=駅|Залізничний=鉄道|Автовокзал=バスターミナル|Автостанція=バスターミナル|Аеропорт=空港|вулиця=通り|Вулиця=通り|вул.=通り|проспект=大通り|Проспект=大通り|просп.=大通り|пр.=大通り|площа=広場|Площа=広場|пл.=広場|Майдан=広場|бульвар=並木通り|Бульвар=並木通り|провулок=小路|парк=公園|Парк=公園|лікарня=病院|Лікарня=病院|Поліклініка=診療所|поліклініка=診療所|школа=学校|Школа=学校|завод=工場|Завод=工場|заводу=工場|Університет=大学|університет=大学|Інститут=研究所|інститут=研究所|Депо=車庫|депо=車庫|Стадіон=スタジアム|стадіон=スタジアム|Ринок=市場|ринок=市場|Музей=博物館|Театр=劇場|театр=劇場|Цирк=サーカス|Міст=橋|міст=橋|Метро=地下鉄駅|метро=地下鉄駅|Станція=|станція=|ст.=|ст.м.=地下鉄駅|м.=|Набережна=川岸|Кладовище=墓地|кладовище=墓地|Церква=教会|Пост=信号所|пост=信号所|Блок-пост=信号所|Блокпост=信号所|блок-пост=信号所|Роз'їзд=信号場|роз'їзд=信号場|Роз’їзд=信号場|Рзд.=信号場|рзд.=信号場|Рзд=信号場|рзд=信号場|імені=|ім.=|Новий=ノーヴィ|Нова=ノヴァ|Нове=ノーヴェ|Старий=スタリー|Старе=スタレ|Стара=スタラ|Великий=ヴェリキー|Велика=ヴェリカ|Великі=ヴェリキ|та=・|і=・|на=ナ|І=1|ІІ=2|ІІІ=3|I=1|II=2|III=3''')
-TL='通り 大通り 並木通り 広場 公園 駅 地下鉄駅 中央駅 学校 工場 病院 橋 バスターミナル 停留所 小路 市場 港 空港 大学 スタジアム 墓地 教会'.split()
+TL='団地 劇場 市役所 診療所 折り返し 車庫 水道局 火葬場 見本市会場 動物園 通り 大通り 並木通り 広場 公園 駅 地下鉄駅 中央駅 学校 工場 病院 橋 バスターミナル 停留所 小路 市場 港 空港 大学 スタジアム 墓地 教会'.split()
 def _join(o):
     o=[x for x in o if x]
     if len(o)>1 and o[0] in TL and not re.fullmatch(r'\d+',o[1]): o=o[1:]+[o[0]]
@@ -275,10 +277,84 @@ def belgian(q,ll):
     if y>50.74 or y>50.69 and x<4.0 and x>2.9: return nl(q)
     if x>5.95 and 50.2<y<50.75 and re.search('dorf|en$|bach|heim|ä|ü|ö',q): return de(q)
     return fr(q)
+AT=dict([('ヴィーン','ウィーン'),('ドーナウ','ドナウ'),('ヨーハン','ヨハン'),('マリーアー','マリア'),('マリーア','マリア'),('ヴィラッハ','フィラッハ'),('ヴェーエル・','ヴィーナー・'),('グムンデン','グムンデン'),('ゲームンデン','グムンデン'),('ユップス','イップス'),('ユプス','イップス'),('ユッブス','イップス'),('ヴォルクラ','フェルク'),('アー・デー・','アン・デア・'),('ゲニグル','グニーグル'),('マルヘック','マルヒェック'),('デーエル・','ドクトル・'),('ヴァイトホーフェン・イップス','ヴァイトホーフェン・アン・デア・イップス'),('ペーター・','ペーター・'),('・ネー',''),('・ガセ','・ガッセ'),('ティーロール','チロル'),('エステーマライン・エステーローレンツェン','ザンクト・マライン・ザンクト・ローレンツェン'),('ターミネル','ターミナル'),('シュタディオーン','シュタディオン'),('レーオンハルト','レオンハルト'),('ヨーゼーフス','ヨーゼフス'),('ルードルフ','ルドルフ'),('アン・デア・セイフェン','アン・デア・ザーフェン'),('インネンツェントルム','センター')])
+def austrian(q):
+    old=False;m=re.match(r"\[?(?:Ehem\.?|ehem\.?|Ehemalige[rs]?|ehemalige[rs]?|Alte[rs]?|alte[rs]?) (?:Bahnhof|Haltestelle|Hst\.?|Bf\.?|Haltepunkt|Station|Ausweiche|Ladestelle|Lade- und Haltestelle|Verladestelle)?\s*(.+?)\]?$",q)
+    if m: q=m[1];old=True
+    q=re.sub(r'\bSt\.(?=[A-Z])','St. ',q);q=re.sub(r'\b(Haltestelle|Hst\.?|Bf\.) (?=[A-ZÄÖÜ])','',q)
+    n=german(q)
+    if not n: return None
+    for a,b in AT.items(): n=n.replace(a,b)
+    n=re.sub('湖(?=[ァ-ヴ])','ゼー',n);n=re.sub(r'(?<=[ァ-ヴー])ガセ(?=・|$)','ガッセ',n)
+    return n+('（旧駅）' if old else '')
 def german(q):
     q=re.sub(r'(?<=\S)\s*\([^)]*\)','',q);q=re.sub(r'^(?:S\+U|U\+S|S/U|U|S) (?=\w)','',q);q=re.sub(r' (?:Hp|HP|Hst|Bf)$','',q)
     q=re.sub(r'\((?:[A-Z][a-z]{0,3}\.?|[A-Z]{2,4}|DB|U|S|tief|S-Bahn|Fernbf|[a-z]\w*)\)','',q);q=re.sub(r'\s*\(b(?:ei)?\.? .*?\)','',q);q=re.sub(r'\bHBF\b','Hbf',q);q=re.sub(r'(?<=\w) (?:S-Bahn|U-Bahn)$','',q)
     return de(q)
+XC=_t('''Franzensbad=フランツェンスバート|Bad=バート|Brambach=ブランバッハ|Furth=フルト|im=イム|Wald=ヴァルト|Ebersbach=エーバースバッハ|Johanngeorgenstadt=ヨハンゲオルゲンシュタット|Falkenau=ファルケナウ|Graslitz=グラスリッツ|Zwotental=ツヴォーテンタール|Meidling=マイドリング|Wien=ウィーン|Stockerau=シュトッケラウ|Marktredwitz=マルクトレドヴィッツ|Hof=ホーフ|Nürnberg=ニュルンベルク|vjezd=|中央駅=中央駅|マサリク駅=マサリク駅|プラハ側郊外=プラハ側郊外|Žďár=ジュジャール|Žďárec=ジュジャーレツ|Žďárná=ジュジャールナー|pod=ポド|Pod=ポド|v=フ|nad=ナド|u=ウ|náměstí=広場|Náměstí=広場|nám=広場|zastávka=停留所|Zastávka=停留所|nádraží=駅|Nádraží=駅|nádr=駅|žst=駅|Praha=プラハ|Prahy=プラヒ|Prague=プラハ|Praze=プラハ|Brno=ブルノ|Brna=ブルナ|Ostrava=オストラヴァ|Ostravy=オストラヴィ|Ostravou=オストラヴォウ|Plzeň=プルゼニ|Plzně=プルズニェ|Olomouc=オロモウツ|Liberec=リベレツ|Děčín=ジェチーン|Hradec=フラデツ|Králové=クラーロヴェー|Pardubice=パルドゥビツェ|město=市内|Město=ムニェスト|Mesto=ムニェスト|hlavní=中央|Hlavní=中央|hl=中央|hl.n=中央駅|hln=中央駅|předměstí=郊外|střed=中心|sídliště=団地|Sídliště=団地|třída=大通り|Třída=大通り|tř=大通り|most=橋|sady=公園|park=公園|Park=公園|divadlo=劇場|Divadlo=劇場|radnice=市役所|Radnice=市役所|nemocnice=病院|Nemocnice=病院|Poliklinika=診療所|poliklinika=診療所|škola=学校|Škola=学校|zahrada=庭園|Zoologická=動物の|vodárna=水道局|smyčka=折り返し|Vozovna=車庫|vozovna=車庫|hřbitovy=墓地|hřbitov=墓地|Hřbitov=墓地|Hřbitovy=墓地|Krematorium=火葬場|krematorium=火葬場|obec=村|Muzeum=ムゼウム（博物館）|muzeum=博物館|Výstaviště=見本市会場|výstaviště=見本市会場|Zoo=動物園|ZOO=動物園|Letiště=空港|letiště=空港|Mosnov=モシュノフ|Univerzita=大学|univerzita=大学|Pošta=郵便局|pošta=郵便局|Hotel=ホテル|Stadion=スタジアム|stadion=スタジアム|Úřad=役所|úřad=役所|státní=国|hranice=境|Hranice=フラニツェ|východ=東|západ=西|sever=北|jih=南|Východ=東|Západ=西|horní=上|dolní=下|Horní=ホルニー|Dolní=ドルニー|MPD=小さな鉄道|I=I|P=P|Pavlova=パヴロヴァ|II=II|III=III|IV=IV|km=km|n=ナド|N=ナド|n.L=ナド・ラベム|L=ラベム|odb=分岐|odbočka=分岐|výhybna=信号場|Depo=車庫|depo=車庫|Masarykovo=マサリク|Hostivař=ホスティヴァシュ|Lysá=リサー|Smíchov=スミーホフ|Smíchovské=スミーホフ|Holešovice=ホレショヴィツェ|Pražského=プラジュスケーホ|Křižíkova=クジジーコヴァ|Jičín=イチーン|Jindřichův=インジフーフ|Jeseník=イェセニーク|České=チェスケー|Budějovice=ブジェヨヴィツェ|Zdice=ズジツェ|Kladno=クラドノ|Beroun=ベロウン|Cheb=ヘプ|Aš=アシュ|Gmünd=グミュント|NÖ=ニーダーエスターライヒ|Zittau=ツィッタウ|Louis=ルイ|Strossmayerovo=ストロスマイヤー|Eden=エデン|Flora=フローラ|Motol=モトル|Barrandov=バランドフ|Tesco=テスコ|IKEA=イケア|Dioss=|Museum=博物館|Kunovice=クノヴィツェ|Ztracenka=ズトラツェンカ|Dr=博士|gen=ゲネラーラ|sv=聖|Sv=聖|Svatého=スヴァテーホ|cukrovar=製糖工場|lom=採石場|důl=炭鉱|rozvodna=変電所|seř=操車場|st=|OÚ=村役場|ČD=|MHD=|bývalá=旧|zrušená=旧|''')
+def czk(w):
+    w=w.lower()
+    for a,b in (('ch','x'),('qu','kv'),('ph','f'),('ck','k'),('w','v'),('ü','y'),('ö','e'),('ä','e'),('ß','s'),
+      ('^ji','i'),('^jí','í'),('dě','Zě'),('tě','Cě'),('ně','Ně'),('mě','mNě'),('d(?=[ií])','D'),('n(?=[ií])','N'),('ď','Z'),('ť','C'),('ň(?=[aeiouáéíóú])','N'),('ň','N'),
+      ('dž','Z'),('dř','Z'),('(?<=[ptkxfsSCc])ř','S'),('ř(?=[ptkxfsšSCcč])','S'),('ř$','S'),('ř','Z'),('š','S'),('č','C'),('ž','Z'),('x','h')): w=re.sub(a,b,w)
+    w=re.sub('SS','S',w)
+    if w.endswith('ie'): w=w[:-2]+'ije'
+    w=re.sub('v(?=[ptksSCchf]|$)','f',w);w=re.sub('z(?=[ptkSCch]|$)','s',w);w=re.sub('Z(?=[ptkch]|$)','S',w);w=re.sub('d$','t',w);w=re.sub('b(?=[ptksSCch]|$)','p',w);w=re.sub('g$','k',w)
+    w=re.sub('D','Z',w);w=re.sub('y','i',w);w=re.sub('ý','í',w);w=re.sub('ů','ú',w)
+    L=[];V=dict(zip('áéíóú','aeiou'))
+    for i,c in enumerate(w):
+        if c in 'aeiou': L.append((c,0,0))
+        elif c in V: L.append((V[c],1,0))
+        elif c=='ě':
+            if L and L[-1] in('Z','C','N'): L.append(('e',0,0))
+            else: L+=['j',('e',0,0)]
+        elif c=='j' and i+1<len(w) and w[i+1] not in 'aeiouáéíóúě': L.append('j')
+        elif c in ROW: L.append(c)
+    s=syl(L,'cz')
+    return re.sub('ニュ$|ニュ(?=[カ-ヂツ-ドハ-ポ])','ニ',s).replace('イイ','イ').replace('ビエ','ビェ').replace('ピエ','ピェ').replace('ミエ','ミェ').replace('ヴイェ','ヴィェ').replace('ヴィエ','ヴィェ').replace('ムニュ','ムニュ')
+def czech(q):
+    q=re.sub(r'\bhl\.? ?n(?:ádr)?\.?\b|hlavní nádraží|Hlavní nádraží','中央駅',q);q=re.sub(r'Masarykovo nádraží','マサリク駅',q);q=re.sub(r'(?:[Pp]ražské předměstí)','プラハ側郊外',q)
+    m=re.match(r'(?:[Nn]áměstí|[Nn]ám\.) (.+)$',q);q=m[1]+' náměstí' if m else q
+    m=re.match(r'(?:Sídliště|Vozovna|Nemocnice|Poliklinika|Hřbitov|Škola|Stadion|Divadlo|Krematorium|[Tt]řída|Nádraží) (.+)$',q);q=m[1]+' '+q[:q.index(' ')] if m else q
+    return simple(q,XC,czk,'[A-Za-zÁ-ž]')
+XI.update(_t('''Marsiglia=マルセイユ|Ligure=リーグレ|Iseo=イゼーオ|Arnoldstein=アルノルトシュタイン|Hermagor=ヘルマゴーア|Lucia=ルチア|Stefano=ステファノ|Bagheria=バゲリーア|Cinque=チンクエ|Oreto=オレート|Brennero=ブレンネロ|Lambro=ランブロ|Cristoforo=クリストーフォロ|Domenico=ドメニコ|Francesco=フランチェスコ|Paolo=パオロ|Albero=アルベロ|Lamezia=ラメツィア|Eufemia=エウフェミア|Antonio=アントニオ|Isili=イジリ|Mandas=マンダス|Arbatax=アルバタクス|Tevere=テヴェレ|Subiaco=スビアーコ|Garda=ガルダ|Trapani=トラーパニ|Rocca=ロッカ|Assago=アッサーゴ|Fiorentino=フィオレンティーノ|Roma=ローマ|Napoli=ナポリ|Torino=トリノ|Venezia=ヴェネツィア|Firenze=フィレンツェ|Bologna=ボローニャ|Genova=ジェノヴァ|Palermo=パレルモ|Verona=ヴェローナ|Trieste=トリエステ|Bari=バーリ|Catania=カターニア|Messina=メッシーナ|Padova=パドヴァ|Trento=トレント|Bolzano=ボルツァーノ|Merano=メラーノ|Brescia=ブレシア|Bergamo=ベルガモ|Modena=モデナ|Parma=パルマ|Pisa=ピサ|Siena=シエーナ|Perugia=ペルージャ|Ancona=アンコーナ|Livorno=リヴォルノ|Rimini=リミニ|Ravenna=ラヴェンナ|Ferrara=フェラーラ|Vicenza=ヴィチェンツァ|Treviso=トレヴィーゾ|Udine=ウーディネ|Gorizia=ゴリツィア|Pescara=ペスカーラ|Foggia=フォッジャ|Lecce=レッチェ|Taranto=ターラント|Brindisi=ブリンディジ|Cagliari=カリアリ|Sassari=サッサリ|Olbia=オルビア|Siracusa=シラクーザ|Ragusa=ラグーザ|Agrigento=アグリジェント|Trapani=トラーパニ|Caltanissetta=カルタニッセッタ|Reggio=レッジョ|Calabria=カラブリア|Emilia=エミリア|Cosenza=コゼンツァ|Catanzaro=カタンザーロ|Potenza=ポテンツァ|Matera=マテーラ|Salerno=サレルノ|Sorrento=ソレント|Pompei=ポンペイ|Ercolano=エルコラーノ|Caserta=カゼルタ|Benevento=ベネヴェント|Avellino=アヴェッリーノ|Campobasso=カンポバッソ|Aquila=アクイラ|Terni=テルニ|Orte=オルテ|Orvieto=オルヴィエート|Assisi=アッシジ|Foligno=フォリーニョ|Arezzo=アレッツォ|Lucca=ルッカ|Pistoia=ピストイア|Prato=プラート|Spezia=スペツィア|Savona=サヴォーナ|Ventimiglia=ヴェンティミリア|Sanremo=サンレモ|Imperia=インペリア|Cuneo=クーネオ|Asti=アスティ|Alessandria=アレッサンドリア|Novara=ノヴァーラ|Vercelli=ヴェルチェッリ|Biella=ビエッラ|Aosta=アオスタ|Ivrea=イヴレーア|Varese=ヴァレーゼ|Lecco=レッコ|Sondrio=ソンドリオ|Tirano=ティラーノ|Pavia=パヴィア|Cremona=クレモナ|Mantova=マントヴァ|Piacenza=ピアチェンツァ|Lodi=ローディ|Monza=モンツァ|Saronno=サロンノ|Malpensa=マルペンサ|Fiumicino=フィウミチーノ|Viterbo=ヴィテルボ|Civitavecchia=チヴィタヴェッキア|Termini=テルミニ|Tiburtina=ティブルティーナ|Stazione=駅|stazione=駅|Centrale=中央|C.le=中央|Cle=中央|Porta=ポルタ|Nuova=ヌオーヴァ|Susa=スーザ|Marittima=マリッティマ|Via=通り|Viale=大通り|Corso=大通り|Piazza=広場|P.za=広場|Piazzale=広場|Largo=広場|Fs=|RhB=|MC=|M2=M2|Nuovo=ヌオーヴォ|Casale=カザーレ|Casal=カザル|V.le=大通り|Wagner=ワーグナー|Zagarolo=ザガローロ|Vecchio=ヴェッキオ|Duomo=ドゥオーモ|Ospedale=病院|Università=大学|Aeroporto=空港|Parco=公園|Stadio=スタジアム|Capolinea=終点|Fermata=停留所|Deposito=車庫|Cimitero=墓地|Museo=博物館|Fiera=見本市会場|Scalo=貨物駅|FS=|FN=|FNM=|RFI=|Ex=旧|ex=旧|di=ディ|del=デル|dei=デイ|della=デッラ|delle=デッレ|degli=デッリ|dell=デル|d=ディ|sul=スル|sull=スル|al=アル|alla=アッラ|S=サン|Sta=サンタ|Ca=カ|M1=M1|M2=M2|M3=M3|M4=M4|M5=M5|Rho=ロー|Lido=リード|Isola=イーゾラ|Repubblica=レプッブリカ|Mestre=メストレ|Udine=ウーディネ|Pordenone=ポルデノーネ|Belluno=ベッルーノ|Rovigo=ロヴィーゴ|Forlì=フォルリ|Cesena=チェゼーナ|Faenza=ファエンツァ|Imola=イーモラ|Pesaro=ペーザロ|Macerata=マチェラータ|Teramo=テーラモ|Chieti=キエーティ|Sulmona=スルモーナ|Avezzano=アヴェッツァーノ|Frosinone=フロジノーネ|Latina=ラティーナ|Formia=フォルミア|Gaeta=ガエータ|Barletta=バルレッタ|Andria=アンドリア|Trani=トラーニ|Altamura=アルタムーラ|Gravina=グラヴィーナ|Crotone=クロトーネ|Paola=パオラ|Tropea=トロペーア|Rosarno=ロザルノ|Villa=ヴィッラ|Taormina=タオルミーナ|Enna=エンナ|Gela=ジェーラ|Oristano=オリスターノ|Nuoro=ヌーオロ|Iglesias=イグレシアス|Carbonia=カルボーニア|Carrara=カッラーラ|Massa=マッサ|Viareggio=ヴィアレッジョ|Empoli=エンポリ|Grosseto=グロッセート|Bardonecchia=バルドネッキア|Modane=モダーヌ|Brennero=ブレンネロ|Brenner=ブレンナー|Tarvisio=タルヴィジオ|Villach=フィラッハ|Fiumefreddo=フィウメフレッド|Colosseo=コロッセオ|Vaticano=ヴァチカン|Vaticani=ヴァチカン|Cadorna=カドルナ|Lingotto=リンゴット|Bicocca=ビコッカ|Centro=チェントロ|Nord=北|Sud=南|Est=東|Ovest=西|Garibaldi=ガリバルディ|Ostia=オスティア|Pontebba=ポンテッバ|Cortina=コルティナ|Ampezzo=ダンペッツォ|Calalzo=カラルツォ|Cristo=クリスト|Eur=エウル|EUR=エウル|Magliana=マリアーナ'''))
+ST_='via viale corso piazza p.za p.zza piazzale largo ospedale università aeroporto parco stadio capolinea fermata deposito cimitero museo stazione'.split()
+def italian(q,ll=(0,0)):
+    m=re.match(r"(?i)(?:ex|vecchia|antica) (?:stazione|fermata|scalo)?(?: ferroviaria)?(?: fs)?(?: -)?\s*(?:di |del |della )?(.+)$",q.strip())
+    if m and re.match('(?i)ex |vecchia staz|antica staz',q): return (italian(m[1],ll) or '')+'（旧駅）'
+    x,y=ll
+    if x>13.3 and y>45.5 and re.search(r'[/-].*[žščj]',q): q=re.split(r'\s*/\s*| - ',q)[0]
+    p=[z.strip() for z in re.split(r"\s*/\s*|\s+-\s+|(?<=[a-z)]) (?=(?:Via|Viale|Corso|Piazza|Piazzale|Largo) )",q) if z.strip()]
+    if len(p)>1 and not(y>45.95 and 10.3<x<12.6): return '・'.join(dict.fromkeys(z for z in (_ital1(w,ll) for w in p) if z)) or None
+    return _ital1(q,ll)
+def _ital1(q,ll):
+    q=q.replace('’',"'");x,y=ll
+    if '/' in q or ' - ' in q:
+        p=[z.strip() for z in re.split(r'/| - ',q) if z.strip()]
+        if len(p)==2 and y>45.95 and 10.3<x<12.6: # 南チロル（ドイツ語とイタリア語の2つの名前）
+            g=lambda z:len(re.findall('(?i)ä|ö|ü|sch|ck|tz|w|k|bach|en$|berg|tal|dorf|ch$|er$|ing$|ns$|rf|ß|ls$',z));q=min(p,key=g) if g(p[0])!=g(p[1]) else next((z for z in p if z[-1] in 'aeio'),p[-1])
+        elif len(p)==2 and re.search('(?i)strasse|straße|platz|bahnhof',p[0]): q=p[1]
+    q=re.sub(r"\(.*?\)",'',q).strip();q=re.sub(r"\bC\.le\b|\bC\.LE\b",'Centrale',q);q=re.sub(r"\bP\.(?=[A-Zz])",'Porta ',q) if 0 else q
+    q=re.sub(r"(?i)\b(d|l|dell|nell|sull|all|sant|quell|bell|un|c)'(?=[a-zà-ù])",lambda m:m[1]+'’',q);q=re.sub(r"\bS\. ?(?=[A-Z])",'San ',q)
+    W=[w for w in re.split(r"[\s\-–/,()\"“”«».]+",q) if w];o=[]
+    if len(W)>1 and W[0].lower() in ST_ and not(W[0].lower()=='stazione' and len(W)<2):
+        W=W[1:]+[W[0].capitalize()]
+        while len(W)>2 and W[0].lower() in('di','del','della','dei','delle','degli','dell'): W=W[1:]
+    for w in W:
+        c=w.capitalize() if w.isupper() and len(w)>3 else w
+        if w in XI: o.append(XI[w]);continue
+        if c in XI: o.append(XI[c]);continue
+        if re.fullmatch(r"[\dA-Z&+°]+",w): o.append(w);continue
+        m=re.match(r"(.+)’(.+)",c)
+        if m:
+            a=m[1].lower();r=XI.get(m[2]) or it(m[2])
+            h={'d':dict(ア='ダ',イ='ディ',ウ='ドゥ',エ='デ',オ='ド'),'l':dict(ア='ラ',イ='リ',ウ='ル',エ='レ',オ='ロ'),'t':dict(ア='タ',イ='ティ',ウ='トゥ',エ='テ',オ='ト')}
+            k={'d':'','l':'','un':'ウ'}.get(a);z=h['t' if a=='sant' else 'd' if a=='d' else 'l'].get(r[:1])
+            o.append(({'dell':'デッ','nell':'ネッ','sull':'スッ','all':'アッ','sant':'サン','quell':'クエッ','bell':'ベッ','d':'','l':'','un':'','c':''}[a]+z+r[1:]) if z else r);continue
+        c=c.strip("'’")
+        if re.search('(?i)ä|ö|ü|sch(?![ie])|ck|tz|ß|bach|berg$|dorf',c): o.append(de(c));continue
+        c and o.append(it(c) if re.search('[A-Za-zà-ù]',c) else c)
+    return _join(o)
 if __name__=='__main__':
     import random,sys
     random.seed(int(sys.argv[2]) if len(sys.argv)>2 else 3);R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'

@@ -224,3 +224,76 @@ by|ポラツク〜マラジェチナ〜リダ線|Полацк/Круляўшчы
 by|ポラツク〜ヴィーツェプスク〜スモレンスク線|Полацк/Віцебск|ラトビアのダウガフピルスから、ロシアのスモレンスクへ向かう、1866年に開業した線です。|
 by|マズィル〜カリンカヴィチ〜ジュロビン線|Калінкавічы/Жлобiн|南のウクライナと、北のロシアをつなぐ線の一部です。|
 by|リダ〜フロドナ・ヴァウカヴィスク線|Ліда/Масты/Гродна;Масты/Ваўкавыск-Цэнтральны|古い城の街フロドナへ向かう線です。フロドナを通るサンクトペテルブルク〜ワルシャワの線は、1862年に開業した、国で最初の鉄道です。|
+at|ウィーンSバーンの真ん中の線（マイドリング〜フロリツドルフ）|Wien Meidling/Wien Matzleinsdorfer Platz/Wien Hauptbahnhof/Wien Quartier Belvedere/Wien Rennweg/Wien Mitte/Wien Praterstern/Wien Traisengasse/Wien Handelskai/Wien Floridsdorf|ウィーンの街を南北につらぬき、朝から晩まで、たくさんの近郊電車が走る「幹線（シュタムシュトレッケ）」です。1962年に、いまの近郊電車の運転が始まりました。|2026年の秋から、線路やホームを新しくするために、一部を長く止めて工事をしています。
+at|西部線（ウィーン〜リンツ〜ザルツブルク）|Wien Westbahnhof/Wien Hütteldorf/Purkersdorf Zentrum/Neulengbach/St. Pölten/Melk/Pöchlarn/Amstetten/St. Valentin/Enns/Linz Hauptbahnhof/Wels/Lambach/Attnang-Puchheim/Vöcklabruck/Straßwalchen/Salzburg Hauptbahnhof;Wien Meidling/Tullnerfeld/St. Pölten|オーストリアの東西をつらぬく、いちばん大事な線です。皇后エリーザベトの名前をつけた会社が、1858年にウィーン〜リンツ、1860年にザルツブルクまでを開業しました。2012年12月に、ウィーン〜ザンクト・ペルテンの新しい線ができ、列車は時速230kmで走ります。|リンツ〜ヴェルスを4本の線路にする工事などが続いています。
+at|南部線（ウィーン〜ゼメリング〜グラーツ〜シュピールフェルト）|Wien Hauptbahnhof/Wien Meidling/Mödling/Baden/Wiener Neustadt Hauptbahnhof/Gloggnitz/Payerbach-Reichenau/Semmering/Mürzzuschlag/Kapfenberg/Bruck an der Mur/Frohnleiten/Graz Hauptbahnhof/Leibnitz/Spielfeld-Straß|ウィーンから、アドリア海の港トリエステをめざした線です。グロックニッツ〜ミュルツツーシュラークの「ゼメリング鉄道」は、1854年に開業した、世界で最初の本格的な山の鉄道です。石の高い橋とトンネルで峠を越え、1998年に、鉄道として世界で最初に世界遺産になりました。|峠の下を通る長さ27.3kmのゼメリング基底トンネルは、2024年11月に掘り終わりました。2029年12月に開業する予定です。
+at|コーラルム線（グラーツ〜クラーゲンフルト）|Graz Hauptbahnhof/Hengsberg/Weststeiermark/St. Paul im Lavanttal/Kühnsdorf-Klopeiner See/Klagenfurt Hauptbahnhof|2025年12月12日に開業式をし、14日のダイヤ改正から全部の区間を列車が走っている、長さ約130kmの新しい線です。長さ約33kmのコーラルムトンネルを通り、グラーツ〜クラーゲンフルトは、いちばん速い列車で41分になりました。|2029年12月にゼメリング基底トンネルができると、ウィーンとの間がもっと速くなります。
+at|ルドルフ線（ブルック〜レオーベン〜クラーゲンフルト〜フィラッハ〜タルヴィジオ）|Bruck an der Mur/Leoben Hauptbahnhof/St. Michael/Knittelfeld/Judenburg/Unzmarkt/Neumarkt in Steiermark/Friesach/St. Veit an der Glan@14.3745,46.7668/Klagenfurt Hauptbahnhof/Pörtschach am Wörthersee/Villach Hauptbahnhof/Arnoldstein;St. Veit an der Glan@14.3745,46.7668/Feldkirchen in Kärnten/Villach Hauptbahnhof|皇太子ルドルフの名前をつけた会社が、1868年から造った線です。ウィーンとイタリアのヴェネツィアを結ぶ列車が通ります。|
+at|エンスタール線（ビショフスホーフェン〜ゼルツタール〜レオーベン）|Bischofshofen/Radstadt/Schladming/Stainach-Irdning/Liezen/Selzthal/Trieben/St. Michael|アルプスの谷を東西に走る、1875年に開業した線です。スキーの町シュラートミングを通ります。|
+at|ザルツブルク〜ヴェルグル線（ギーゼラ線）|Salzburg Hauptbahnhof/Hallein/Bischofshofen/Schwarzach-St. Veit/Zell am See/Saalfelden/Kitzbühel/Wörgl Hauptbahnhof|国の中だけを通って、ザルツブルクとインスブルックの方を結ぶ、1875年に開業した線です。湖の町ツェル・アム・ゼーと、スキーの町キッツビューエルを通ります。急ぐ列車は、近道のドイツのローゼンハイムを通ります。|
+at|タウエルン線（シュヴァルツァッハ〜フィラッハ）|Schwarzach-St. Veit/Bad Hofgastein/Bad Gastein/Böckstein/Mallnitz-Obervellach/Spittal-Millstättersee/Villach Hauptbahnhof|高いタウエルンの山を、長さ約8.4kmのトンネルで越える、1909年に全部が開業した線です。ドイツとバルカン半島を結ぶ近道です。自動車を列車に乗せて運ぶ列車もあります。2024年の終わりから2025年の夏まで、古いトンネルなどを直すために運休していました。|
+at|下インタール線（クーフシュタイン〜インスブルック）|Kufstein/Wörgl Hauptbahnhof/Jenbach/Schwaz/Hall in Tirol/Innsbruck Hauptbahnhof|ドイツとの国境から、イン川の谷を登る、1858年に開業した線です。2012年に、トンネルの多い新しい線がならんで開業しました。|ヴェルグルから国境へも、新しい線の計画があります。
+at|ブレンナー線（インスブルック〜ブレンナー）|Innsbruck Hauptbahnhof/Matrei am Brenner/Steinach am Brenner/Brenner@11.5055,47.0025|アルプスの峠をトンネルなしで越える、1867年に開業した線です。標高1,371mのブレンナー駅が、イタリアとの国境です。|峠の下を通るブレンナー基底トンネルの工事が続いています。2026年7月28日に、2本の本トンネルが国境の下でつながりました。開業は2032年の予定でしたが、2026年10月に、2034年へ延びると発表されました。
+at|アールベルク線（インスブルック〜ブルーデンツ）|Innsbruck Hauptbahnhof/Telfs-Pfaffenhofen/Ötztal/Imst-Pitztal/Landeck-Zams/St. Anton am Arlberg/Langen am Arlberg/Bludenz|西のはしの山を、長さ約10.6kmのトンネルで越える、1884年に開業した線です。鉄の大きなトリサンナ橋を渡ります。冬は雪崩で止まることもあります。|
+at|フォアアールベルク線（ブルーデンツ〜ブレゲンツ〜リンダウ）|Bludenz/Feldkirch/Dornbirn/Bregenz/Lochau-Hörbranz;Feldkirch/Grenze@9.553,47.23;Lauterach/Hard-Fussach/Lustenau|ボーデン湖の岸へ下る、1872年に開業した線です。となりのリヒテンシュタインを通って、スイスへ行く線も分かれます。|
+at|ミッテンヴァルト線（インスブルック〜ゼーフェルト〜ドイツ国境）|Innsbruck Hauptbahnhof/Innsbruck Westbf/Hochzirl/Seefeld in Tirol/Scharnitz|がけに沿って、イン川の谷から一気に登る、1912年に開業した線です。はじめから電気で走った山の線です。|
+at|アウサーフェルン線（ロイテ〜エーアヴァルト）|Ehrwald-Zugspitzbahn/Lermoos/Reutte in Tirol/Vils Stadt|ドイツのガルミッシュとケンプテンの間で、オーストリアを通りぬける、1913年に全部つながった線です。|
+at|東部線（ウィーン〜ブルック〜ハンガリー国境）|Wien Hauptbahnhof/Himberg/Gramatneusiedl/Bruck an der Leitha/Parndorf@16.871,47.987/Nickelsdorf|ブダペストへ向かう線です。ウィーン〜ブルックは1846年に開業しました。いまはウィーンとブダペストを結ぶ、いちばん速い道です。|
+at|マルヒェック東部線（ウィーン〜マルヒェック）|Wien Stadlau/Raasdorf/Siebenbrunn-Leopoldsdorf/Marchegg|スロヴァキアのブラチスラヴァへ向かう、1870年に開業した線です。2本の線路にし、電気で走れるようにする工事をしています。|
+at|北部線（ウィーン〜ゲンゼルンドルフ〜ベルンハルツタール）|Wien Praterstern/Wien Floridsdorf/Wien Leopoldau/Deutsch-Wagram/Gänserndorf/Angern an der March/Dürnkrut/Hohenau/Bernhardsthal|1837年に開業した、オーストリアで最初の蒸気の鉄道「皇帝フェルディナント北部鉄道」です。はじめは、フロリツドルフ〜ドイチュ・ヴァーグラムの約13kmでした。いまはチェコのブルノやプラハへ向かいます。|
+at|北西線（ウィーン〜シュトッケラウ〜ズノイモ）|Wien Floridsdorf/Korneuburg/Stockerau/Hollabrunn/Retz;Stockerau/Absdorf-Hippersdorf|チェコのズノイモへ向かう線です。シュトッケラウまでは1841年、レッツの方は1871年に開業しました。|
+at|フランツ・ヨーゼフ線（ウィーン〜グミュント）|Wien Franz-Josefs-Bahnhof/Wien Heiligenstadt/Klosterneuburg Weidling/Tulln an der Donau/Absdorf-Hippersdorf/Eggenburg/Sigmundsherberg/Göpfritz/Schwarzenau/Gmünd NÖ|皇帝の名前がついた、1870年に開業した線です。ドナウ川の岸から、森の多い北西の高原へ登り、チェコへ向かいます。|
+at|ラー線（ウィーン〜ミステルバッハ〜ラー）|Wien Leopoldau/Wolkersdorf/Mistelbach/Laa an der Thaya|ぶどう畑の丘を通る、1870年に開業した線です。前はチェコのブルノまで続いていました。|
+at|トゥルン〜ザンクト・ペルテン線|Tulln an der Donau/Herzogenburg/St. Pölten;Herzogenburg/Krems an der Donau;Absdorf-Hippersdorf/Hadersdorf am Kamp/Krems an der Donau|ドナウ川の両岸の町を結ぶ線です。ワインの町クレムスへ行けます。|
+at|カンプタール線（ハーダースドルフ〜ジークムンツヘルベルク）|Hadersdorf am Kamp/Langenlois/Gars-Thunau/Horn/Sigmundsherberg|カンプ川の谷を登る、1889年に開業した線です。|
+at|ヴァッハウ線（クレムス〜エンマースドルフ）|Krems an der Donau/Dürnstein-Oberloiben/Spitz a.d. Donau/Emmersdorf an der Donau|世界遺産のヴァッハウの谷を、ドナウ川のすぐ横で走る、1909年に開業した線です。いまは春から秋に、観光の列車が走ります。|
+at|ポッテンドルフ線（ウィーン〜ヴァンパースドルフ〜ウィーナー・ノイシュタット）|Wien Meidling/Achau/Ebreichsdorf/Wampersdorf/Wiener Neustadt Hauptbahnhof|南部線の東をならんで走る「ポッテンドルフ線」です。2本の線路にする工事が進み、ウィーンから南へ行く列車を分け合います。|
+at|アスパング線（ウィーナー・ノイシュタット〜フリートベルク〜フェーリング）|Wiener Neustadt Hauptbahnhof/Aspang Markt/Friedberg/Hartberg/Fürstenfeld/Fehring|丘の多い東の地方を南北に走る線です。アスパングまでは1881年、丘を越える区間は1910年に開業しました。|
+at|グラーツ〜フェーリング線（シュタイアーマルク東部線）|Graz Hauptbahnhof/Graz Ostbahnhof/Gleisdorf/Feldbach/Fehring/Jennersdorf|ハンガリーのセントゴットハールドへ向かう、1873年に開業した線です。電気で走れるようにする工事をしています。|
+at|シュピールフェルト〜バート・ラートカースブルク線|Spielfeld-Straß/Mureck/Bad Radkersburg|スロヴェニアとの国境のムール川に沿う、1885年に開業した線です。|
+at|グラーツ・ケーフラッハ鉄道|Graz Hauptbahnhof/Lieboch/Voitsberg/Köflach;Lieboch/Deutschlandsberg Stadt/Wies-Eibiswald|炭鉱のために造られた、1860年に開業した線です。ケーフラッハの近くには、白い馬リピッツァーナーのふるさとがあります。|
+at|ザルツカンマーグート線（アットナング・プーフハイム〜シュタイナハ・イルドニング）|Attnang-Puchheim/Gmunden/Ebensee Landungsplatz/Bad Ischl/Bad Goisern/Hallstatt/Obertraun Dachsteinhöhlen/Bad Aussee/Bad Mitterndorf/Stainach-Irdning|湖と山の景色の中を走る、1877年に開業した線です。世界遺産の町ハルシュタットの駅は、湖の向こう岸にあり、船に乗りかえて町へ行きます。|
+at|ピュールン線（リンツ〜キルヒドルフ〜ゼルツタール）|Linz Hauptbahnhof/Traun/Rohr-Bad Hall/Kirchdorf an der Krems/Windischgarsten/Spital am Pyhrn/Ardning/Selzthal|アルプスを南北に越える線です。1906年に、長さ約4.8kmのボスルックトンネルができて、全部がつながりました。|
+at|リンツ〜ズンメラウ線|Linz Hauptbahnhof/St. Georgen an der Gusen/Pregarten/Freistadt/Summerau;St. Valentin/Mauthausen|チェコのチェスケー・ブジェヨヴィツェへ向かう線です。1832年にできた、ヨーロッパ大陸でとても古い馬の鉄道の役目を、1870年代に受けつぎました。|
+at|パッサウ線（ヴェルス〜パッサウ）|Wels/Grieskirchen-Gallspach/Neumarkt-Kallham/Schärding|ドイツのパッサウへ向かう、1861年に開業した線です。ウィーンとフランクフルトを結ぶ特急が通ります。|
+at|インフィアテル線（ノイマルクト〜リート〜ブラウナウ）|Neumarkt-Kallham/Ried im Innkreis/Braunau am Inn|イン川の近くの、なだらかな畑の中を走る線です。|
+at|アットナング・プーフハイム〜シェルディング線|Attnang-Puchheim/Ried im Innkreis/Schärding|1877年に開業した、南の湖の地方と、イン川を結ぶ線です。|
+at|マッティヒタール線（シュタインドルフ〜ブラウナウ）|Steindorf bei Straßwalchen/Friedburg/Mattighofen/Braunau am Inn|オートバイの工場の町マッティヒホーフェンを通る、1873年に開業した線です。|
+at|エンス川の線（ザンクト・ヴァレンティン〜シュタイアー〜クライライフリング〜ヒーフラウ）|St. Valentin/Steyr/Garsten/Weyer an der Enns/Kleinreifling/Hieflau;Hieflau/Admont/Selzthal|エンス川の深い谷を走る、1872年までに開業した線です。ゲゾイゼの岩の谷を通ります。ヒーフラウ〜ゼルツタールは、いまは貨物列車が中心です。|
+at|アムシュテッテン〜クライライフリング線|Amstetten/Waidhofen an der Ybbs/Weyer an der Enns/Kleinreifling|イップス川の谷を登る、1872年に開業した線です。|
+at|ドナウ岸線（マウトハウゼン〜ザンクト・ニコラ）|Mauthausen/Perg/Grein-Bad Kreuzen/St. Nikola-Struden|ドナウ川の北の岸を走る、1898年から開業した線です。クレムスの方へ続く区間は、一部がなくなりました。|
+at|トライゼン線（ザンクト・ペルテン〜トライゼン〜ハインフェルト）|St. Pölten/Wilhelmsburg an der Traisen/Traisen/Lilienfeld/Schrambach;Traisen/Hainfeld|アルプスのふもとの谷に入る、1877年に開業した線です。|
+at|エアラウフタール線（ペヒラルン〜シャイプス）|Pöchlarn/Wieselburg/Scheibbs|エアラウフ川の谷を登る、1877年に開業した線です。|
+at|ウィーナー・ノイシュタット〜ショプロン線（マッタースブルク線）|Wiener Neustadt Hauptbahnhof/Mattersburg/Loipersbach-Schattendorf|1847年に開業した線です。いちどハンガリーのショプロンを通って、またオーストリアのドイチュクロイツへ入る列車があります。|
+at|ウィーナー・ノイシュタット〜プーフベルク線（シュネーベルク鉄道）|Wiener Neustadt Hauptbahnhof/Willendorf/Grünbach am Schneeberg/Puchberg am Schneeberg|1897年に開業した線です。終点で、山へ登る歯車の鉄道に乗りかえます。|
+at|グーテンシュタイン線|Wiener Neustadt Hauptbahnhof/Wöllersdorf/Pernitz-Muggendorf/Gutenstein|ピースティング川の谷を登る、1877年に開業した線です。|
+at|レオーバースドルフ〜ヴァイセンバッハ線|Leobersdorf/Berndorf Stadt/Weissenbach-Neuhaus|トリースティング川の谷に入る、1877年に開業した線です。前はもっと西へ続いていました。|
+at|ブルゲンラントの線（パルンドルフ〜アイゼンシュタット〜ヴルカプロダースドルフ）|Parndorf@16.871,47.987/Neusiedl am See/Purbach am Neusiedlersee/Eisenstadt/Wulkaprodersdorf/Ebenfurth|浅くて大きなノイジードル湖のそばを走る線です。オーストリアとハンガリーが、いっしょに持つ「ラープ・エーデンブルク鉄道（GySEV）」の線がつながっています。|
+at|ノイジードル湖鉄道|Neusiedl am See/Gols/Frauenkirchen/Pamhagen|湖の東の平らな野原を、ハンガリーへ向かう、1897年に開業した線です。|
+at|プレスブルク線（ウィーン〜空港〜ヴォルフスタール）|Wien Mitte/Wien Simmering/Schwechat/Flughafen Wien/Fischamend/Petronell-Carnuntum/Hainburg an der Donau Personenbf/Wolfsthal|ウィーンの空港を通る線です。1914年に開業したときは、いまのスロヴァキアの首都ブラチスラヴァまで行く、街と街を結ぶ電車でした。|
+at|ウィーン郊外線（ヒュッテルドルフ〜ハンデルスカイ）|Wien Hütteldorf/Wien Ottakring/Wien Hernals/Wien Gersthof/Wien Heiligenstadt/Wien Handelskai|1898年に開業した市街鉄道の1つです。建築家オットー・ヴァーグナーがつくった、美しい駅が残ります。一度やめましたが、1987年に近郊電車S45として生き返りました。|
+at|ドラウタール線（シュピッタール〜リエンツ〜サン・カンディド）|Spittal-Millstättersee/Greifenburg-Weißensee/Oberdrauburg/Lienz/Sillian|ドラウ川をさかのぼって、イタリアの南チロルへ入る、1871年に開業した線です。|
+at|ガイルタール線（アルノルトシュタイン〜ヘルマゴーア）|Arnoldstein/Nötsch/Hermagor|1894年に開業した線です。ヘルマゴーアから先は、2016年に列車がなくなり、線路の上をこぐ自転車が走っています。|
+at|カラヴァンケン線（フィラッハ〜ローゼンバッハ）|Villach Hauptbahnhof/Faak am See/Ledenitzen/Rosenbach|長さ約8kmのカラヴァンケントンネルで、スロヴェニアのイェセニツェへぬける、1906年に開業した線です。|
+at|ローゼンタール線（クラーゲンフルト〜ローゼンバッハ）|Klagenfurt Hauptbahnhof/Maria Rain/Weizelsdorf/Feistritz im Rosental/Rosenbach|ドラウ川の谷を通る、1906年に開業した線です。|
+at|ラヴァント谷の線（ツェルトヴェーク〜ヴォルフスベルク〜ザンクト・パウル）|Zeltweg/Bad St. Leonhard/Wolfsberg/St. Paul im Lavanttal|コーラルムの山の西の谷を南北に走る、1879〜1900年に開業した線です。|
+at|ブライブルク線（クラーゲンフルト〜ブライブルク〜スロヴェニア国境）|Klagenfurt Hauptbahnhof/Grafenstein/Völkermarkt-Kühnsdorf/Bleiburg@14.787,46.574|スロヴェニアのマリボルへ向かう、1863年に開業した線です。|
+at|アルム谷の線（ヴェルス〜グリューナウ）|Wels/Sattledt/Pettenbach/Scharnstein-Mühldorf/Grünau im Almtal|アルム川をさかのぼる、1901年までに開業した線です。|
+at|ミュールクライス線（リンツ・ウーアファール〜アイゲン・シュレーグル）|Linz Urfahr/Rottenegg/Neuhaus-Niederwaldkirchen/Rohrbach-Berg/Aigen-Schlägl|ドナウ川の北の丘へ登る、1888年に開業した線です。ほかの鉄道と線路がつながっていません。|「リンツ地域都市鉄道」で、リンツ中央駅まで直通させる計画があります。
+at|ドナウラント線（ウィーンの貨物の線）|Wien Zentralfriedhof/Wien Kaiserebersdorf|ウィーンの街の外側を回り、大きな貨物の操車場やドナウ川の港をつなぐ線です。|
+cz|プラハ〜ジェチーン線（エルベ川の線）|Praha-Holešovice/Praha-Bubeneč/Roztoky u Prahy/Kralupy nad Vltavou/Vraňany/Roudnice nad Labem/Lovosice/Ústí nad Labem hlavní nádraží/Děčín hlavní nádraží/Dolní Žleb;Praha Masarykovo nádraží/Praha-Bubeneč|ヴルタヴァ川とエルベ川の岸を走って、ドイツのドレスデンへ向かう、1850〜51年に開業した線です。プラハとベルリンを結ぶ特急が通ります。|ドイツへの新しい高速線の計画があります。
+cz|プラハ〜コリーン〜パルドゥビツェ〜チェスカー・トシェボヴァー線|Praha hlavní nádraží/Praha-Libeň/Praha-Běchovice/Český Brod/Poříčany/Pečky/Kolín/Přelouč/Pardubice hlavní nádraží/Choceň/Ústí nad Orlicí/Česká Třebová;Praha Masarykovo nádraží/Praha-Libeň|1845年8月に、プラハへ最初の蒸気の列車が着いた線です。オロモウツからプラハへの線として造られました。いまもチェコでいちばんたくさんの列車が走ります。|
+cz|チェスカー・トシェボヴァー〜ブルノ線|Česká Třebová/Svitavy/Letovice/Skalice nad Svitavou/Blansko/Brno hlavní nádraží|スヴィタヴァ川の谷を、たくさんのトンネルでぬける、1849年に開業した線です。|
+cz|ブルノ〜ブジェツラフ線|Brno hlavní nádraží/Modřice/Rajhrad/Vranovice/Šakvice/Zaječí/Břeclav/Lanžhot|1839年に、ウィーンからブルノへ来た、いまのチェコで最初の蒸気の鉄道「皇帝フェルディナント北部鉄道」の一部です。|高速線 RS2 を造る計画があります。
+cz|チェスカー・トシェボヴァー〜オロモウツ〜プシェロフ線|Česká Třebová/Třebovice v Čechách/Zábřeh na Moravě/Mohelnice/Olomouc hlavní nádraží/Přerov|1845年に、プラハ〜オロモウツの線の一部として開業しました。プシェロフ〜オロモウツは1841年に開業しています。|
+cz|プシェロフ〜オストラヴァ〜ボフミーン線|Přerov/Hranice na Moravě/Suchdol nad Odrou/Studénka/Ostrava-Svinov/Ostrava hlavní nádraží/Bohumín|「モラヴィアの門」と呼ばれる低い峠を通って、炭鉱と製鉄の街オストラヴァと、ポーランドへ向かう、1847年に開業した線です。|高速線 RS1 の「モラヴィアの門」の区間が、この線にならんで造られる予定です。
+cz|プシェロフ〜ブジェツラフ線|Přerov/Hulín/Otrokovice/Staré Město u Uherského Hradiště/Moravský Písek/Hodonín/Břeclav|モラヴァ川の平らな土地を走る、1841年に開業した線です。|
+cz|ボフミーン〜チェスキー・チェシーン〜モスティ線|Bohumín/Dětmarovice/Karviná hlavní nádraží/Český Těšín/Třinec/Bystřice/Mosty u Jablunkova|スロヴァキアのジリナへ向かう、1871年に開業した線です。製鉄の街トシネツを通ります。|
+cz|プラハ〜プルゼニ線|Praha-Smíchov/Praha-Radotín/Řevnice/Beroun/Zdice/Hořovice/Rokycany/Plzeň hlavní nádraží;Praha hlavní nádraží/Praha-Smíchov|ビールの街プルゼニへ行く、1862年に開業した線です。2018年に、プルゼニの手前に、長さ約4.1kmのエイポヴィツェトンネルができて速くなりました。|プラハ〜ベロウンに、長いトンネルを造る計画があります。
+cz|プルゼニ〜ヘプ線|Plzeň hlavní nádraží/Plzeň-Křimice/Stříbro/Planá u Mariánských Lázní/Mariánské Lázně/Cheb|温泉の街マリアーンスケー・ラーズニェを通る、1872年に開業した線です。|
+cz|プルゼニ〜ドマジュリツェ〜フルト・イム・ヴァルト線|Plzeň hlavní nádraží/Stod/Domažlice/Česká Kubice|ドイツのミュンヘンへ向かう、1861年に開業した線です。|速く走れるようにする計画があります。
+cz|プラハ〜ターボル〜チェスケー・ブジェヨヴィツェ線|Praha hlavní nádraží/Praha-Zahradní Město/Praha-Hostivař/Říčany/Benešov u Prahy/Olbramovice/Tábor/Veselí nad Lužnicí/České Budějovice|1871年に開業した、南ボヘミアへ行く線です。2本の線路の、速い線に造り直しています。|ネマニツェ〜シェヴェティーンの長いトンネルの区間で、工事をしています。
+cz|チェスケー・ブジェヨヴィツェ〜ホルニー・ドヴォジシュチェ線|České Budějovice/Kaplice/Rybník/Horní Dvořiště|オーストリアのリンツへ向かう線です。1832年の馬の鉄道の役目を、1871年に受けつぎました。|
+cz|ウースティー・ナド・ラベム〜モスト〜ホムトフ〜ヘプ線|Ústí nad Labem hlavní nádraží/Teplice v Čechách/Bílina/Most/Chomutov/Kadaň-Prunéřov/Klášterec nad Ohří/Karlovy Vary/Sokolov/Cheb|北の褐炭の炭田と、温泉の街カルロヴィ・ヴァリを通る線です。1858年から1871年にかけて開業しました。|
+cz|エルベ川右岸の線（ニンブルク〜ムニェルニーク〜ウースティー〜ジェチーン）|Lysá nad Labem/Všetaty/Mělník/Štětí/Litoměřice město/Ústí nad Labem-Střekov/Děčín východ;Kolín/Poděbrady/Nymburk hlavní nádraží/Lysá nad Labem;Praha hlavní nádraží/Praha-Vysočany/Čelákovice/Lysá nad Labem|エルベ川の右の岸を通る、1873〜74年に開業した線です。貨物列車がたくさん走ります。|
+cz|コリーン〜ハヴリーチクーフ・ブロト〜ブルノ線|Kolín/Kutná Hora hlavní nádraží/Čáslav/Havlíčkův Brod/Žďár nad Sázavou/Křižanov/Tišnov/Brno-Královo Pole/Brno-Židenice|1870年ごろに開業した線を、1953年に新しい2本の線路の線につなげました。貨物列車と、急ぐ列車のもう1つの道です。|

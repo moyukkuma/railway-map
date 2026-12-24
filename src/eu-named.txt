@@ -298,3 +298,211 @@ pl~.*(Kolej Sowiogórska).*~フクロウ山地の鉄道（ジェルジョニュ�
 pl~.*(tramwaj|Tramwaj).*~路面電車の計画と昔の路面電車（ポーランド）~#a07a4a~なくなった街の路面電車の跡と、これからの計画です。
 pl~.*(Kleinbahn|Kreisbahn|Strandbahn|[Kk]olej wąsk|Tory wask|Koleje Cukrowni|cukrow|[Kk]olej [Ll]eśna|Kolej [Pp]ol|Kolej Drzewna|KrKD|Powiat|Kolej Folwarczna|Fronołow|Kolej szprot|Sochaczew).*~狭軌・森や砂の鉄道（ポーランド）~~
 pl~.*(Nieukończona).*~造りかけでやめた線（ポーランド）~#7a7a9a~戦争や国の変化で、できあがらなかった線です。
+# オーストリア
+at~Mariazellerbahn~マリアツェル鉄道（ザンクト・ペルテン〜マリアツェル）~#c8a000~巡礼の町マリアツェルへ登る、線路の幅760mmの山の鉄道です。1898年から開業し、1911年に電気になりました。金色の電車「天国への階段（ヒンメルストレッペ）」が走ります。
+at~Murtalbahn~ムール谷鉄道（ウンツマルクト〜タムスヴェーク）~#a02a3a~ムール川の上流を走る、1894年に開業した、線路の幅760mmの鉄道です。蒸気機関車の列車も走ります。
+at~St\. Andrä – Mauterndorf|Taurachbahn~タウラッハ鉄道（マウテルンドルフ）~#5a8a4a~ムール谷鉄道の先の区間で、標高の高い草原を走る保存鉄道です。
+at~Waldviertelbahn.*~ヴァルトフィアテル鉄道（グミュント〜グロース・ゲルングス・リーチャウ）~#3a7a4a~北西の森の地方を走る、1900〜03年に開業した、線路の幅760mmの鉄道です。いまは春から秋に観光の列車が走ります。
+at~Jenbach – Mayrhofen|Zillertalbahn~ツィラータール鉄道（イェンバッハ〜マイルホーフェン）~#c0302a~1902年に全部が開業した、線路の幅760mmの鉄道です。谷の人の足として、いまもよく使われています。
+at~Jenbach – Achensee|Achenseebahn~アッヘンゼー鉄道（イェンバッハ〜ゼースピッツ）~#8a3a2a~1889年に開業した、古い蒸気機関車が歯車で坂を登る鉄道です。湖の船とつながります。
+at~Zell am See – Krimml~ピンツガウ地方鉄道（ツェル・アム・ゼー〜クリムル）~#2a6ab0~大きな滝のある村クリムルへ向かう、1898年に開業した、線路の幅760mmの鉄道です。2021年7月の大水で、谷の奥の線路がこわれました。
+at~Pinzgauer Lokalbahn~ピンツガウ地方鉄道の、大水でこわれた区間~#8a96a8~2021年7月の大水でこわれ、OpenStreetMapでは使われていない線になっている区間です。
+at~(Salzburg – Lamprechtshausen.*|Strecke Salzburg – Lamprechtshausen|Salzkammergut Lokalbahn)~ザルツブルク地方鉄道（ザルツブルク〜ランプレヒツハウゼン・オスターミーティング）~#d0202a~1886年に開業し、1909年に電気になった、ザルツブルクの北の近郊電車です。2014年にオスターミーティングまで延びました。~街の真ん中のミラベル広場の方へ、地下で延ばす計画がありましたが、2024年11月の住民投票で反対が多くなりました。
+at~(Linz – Niederspaching.*|Lokalbahn Linz – Waizenkirchen|Ehemalige LILO-Strecke)~リンツ地方鉄道（リンツ〜エーファーディング〜ノイマルクト・ポイアーバッハ）~#3a9a8a~「LILO」と呼ばれる、1912年に電気の鉄道として全部が開業した近郊の線です。
+at~(Vöcklamarkt – Attersee)~アッター湖鉄道（フェクラマルクト〜アッターゼー）~#2a90b0~1913年に開業した、湖へ向かう小さな電車です。
+at~(Traunseetram)~トラウン湖トラム（グムンデン〜フォルヒドルフ）~#2a7ac0~グムンデンの路面電車と、郊外の線フォルヒドルフ線をつないで、2018年に直通が始まった電車です。
+at~(Lambach.*Vorchdorf.*|Lambach – Gmunden.*)~ランバッハ〜フォルヒドルフ線~#5a8ab0~1903年に開業した、小さな電車の線です。
+at~(Lokalbahn Lambach – Haag)~ランバッハ〜ハーク線（廃止）~#7a7a5a~1901年に開業した電気の地方鉄道です。2009年に列車がなくなりました。
+at~(Bludenz – Schruns)~モンタフォン鉄道（ブルーデンツ〜シュルンス）~#2a9a5a~1905年に開業した、山にかこまれたモンタフォン谷の電車です。
+at~(Puchberg – Hochschneeberg)~シュネーベルク登山鉄道（プーフベルク〜ホーホシュネーベルク）~#c86a2a~1897年に開業した、オーストリアでいちばん高い所まで登る歯車の鉄道です。いまは「サラマンダー」という緑色の列車が走ります。
+at~(St\. Wolfgang – Schafbergspitze)~シャーフベルク登山鉄道~#a83a3a~ヴォルフガング湖から山の上へ登る、1893年に開業した歯車の鉄道です。オーストリアでいちばん急な坂の蒸気の鉄道で、映画「サウンド・オブ・ミュージック」にも出てきます。
+at~(Feistritztalbahn|Weizer Bahn)~ヴァイツ線とファイストリッツ谷鉄道（グライスドルフ〜ヴァイツ〜ビルクフェルト）~#6a8a3a~グライスドルフ〜ヴァイツは1889年に開業した近郊の線です。その先は、1911年に開業した線路の幅760mmの鉄道で、蒸気の列車が走ることで知られました。
+at~(Gleichenberger Bahn)~グライヒェンベルク鉄道（フェルトバッハ〜バート・グライヒェンベルク）~#b07a3a~温泉の町へ向かう、1931年に開業した電車です。
+at~(Übelbacherbahn)~ユーベルバッハ線（ペッガウ〜ユーベルバッハ）~#5a9a7a~1919年に開業した、谷へ入る小さな電車です。
+at~(Lokalbahn Mixnitz – St\. Erhard)~ミクスニッツ〜ザンクト・エーアハルト線（ブライテナウ鉄道）~#8a7a5a~鉱石を運ぶために1913年に開業した、線路の幅760mmの電気の貨物鉄道です。
+at~(Erzbergbahn|Vordernberger Bahn)~エルツベルク鉄道（フォルデルンベルク〜アイゼンエルツ）~#8a4a3a~鉄の山「エルツベルク」をこえる、1891年に開業した急な坂の線です。はじめは歯車で登りました。いまは観光の列車が走ります。
+at~(Stainzerbahn)~シュタインツ鉄道（プレディング〜シュタインツ）~#9a5a8a~1892年に開業した、線路の幅760mmの線です。「びんのワイン列車」と呼ばれる観光の列車が走ります。
+at~(Ybbstalbahn.*|Krumpe|Citybahn Waidhofen)~イップスタール鉄道（ヴァイトホーフェン〜ルンツ〜キーンベルク）~#3a8a8a~1896〜99年に開業した、線路の幅760mmの山の鉄道です。真ん中の区間はなくなりましたが、山を越える区間は保存鉄道として残っています。
+at~(Dienstbahn der Internationalen Rheinregulierung|Rheinbähnle)~ライン川の工事の鉄道（ルステナウ）~#6a7a9a~ライン川の堤防を造る石を運ぶために、1892年から使われた、線路の幅750mmの鉄道です。いまは観光の列車が走ります。
+at~(Retz – Drosendorf)~レッツ〜ドローゼンドルフ線（レーブラウス・エクスプレス）~#8a5a9a~ぶどう畑と森を通る、1910年に開業した線です。いまは観光の列車が走ります。
+at~(Gurktalbahn)~グルクタール鉄道~#7a8a4a~1898年に開業した、線路の幅760mmの線です。1974年から、オーストリアで最初の保存鉄道の1つとして一部が走ります。
+at~(Steyr Lokalbhf.*|Steyrtalbahn)~シュタイアータール鉄道~#5a6a3a~1889年に開業した、オーストリアで最初の、線路の幅760mmの地方鉄道です。1982年にやめたあと、保存鉄道が走っています。
+at~(Höllentalbahn)~ヘレンタール鉄道（パイエルバッハ〜ヒルシュヴァング）~#7a5a3a~1926年に開業した、電気の小さな鉄道です。いまは保存鉄道です。
+at~(Kaltenleutgebner Bahn)~カルテンロイトゲーベン線~#8a8a5a~ウィーンの南西のはしの、1883年に開業した短い線です。
+at~(Görtschitztalbahn)~ゲルチッツタール線~#9a7a4a~鉄とセメントの谷に入る、1869年に開業した線です。先の方はなくなりました。
+at~(Rosentalbahn|Ferlacher Bahn)~フェルラッハ線・ローゼンタールの昔の線~#a08a4a~ローゼンタール線から、鉄砲づくりの町フェルラッハへ分かれる線などです。
+at~(Reschenbahn)~レッシェン鉄道（ランデック〜マルス・造りかけでやめた線）~#8a6aa8~オーストリアのランデックと、イタリアのマルスを、レッシェン峠でつなごうとした線です。第一次世界大戦のとき1918年に工事を始めましたが、できあがりませんでした。いまもトンネルなどが残っています。~つなぐ案は、いまもときどき話し合われています。~unbuilt
+at~(ehem\. Pferdeeisenbahn.*|Koněspřežná.*|Linie der Pferde.*)~ブドヴァイス〜リンツ〜グムンデン馬車鉄道~#8a5a2a~1832年にリンツまで、1836年にグムンデンまで開業した、馬が引く鉄道です。塩を運ぶために造られ、ヨーロッパ大陸で最初の長い鉄道の1つです。ケルシュバウムの駅が博物館として残っています。
+at~(Neue Westbahn|Westbahn)~新しい西部線（リンツ〜ヴェルス・その先）~#3a7ac0~西部線を4本の線路に増やす工事や計画です。リンツ〜ヴェルスで工事が進んでいます。
+at~(Neue Unterinntalbahn|Unterinntalbahn)~下インタールの新しい線（クンドル〜クーフシュタイン・計画）~#4a8ab8~ブレンナー基底トンネルにつながる北の道として、4本の線路にする計画です。ドイツ側の新しい線とつながります。
+at~(Brennerbasistunnel.*)~ブレンナー基底トンネル（インスブルック〜フォルテッツァ）~#c04a2a~アルプスの下を通る、長さ55kmのトンネルです。いまあるインスブルックを回るトンネルと合わせると64kmになり、地下の鉄道としては世界でいちばん長くなります。2026年7月28日に、2本の本トンネルが、オーストリアとイタリアの国境の下でつながりました。~開業は2032年の予定でしたが、2026年10月に、造っている会社が2034年に延びると発表しました。
+at~(Umfahrung Innsbruck|Umfahrungsbahn Innsbruck.*)~インスブルックを回る線（インタールトンネル・1944年の線）~#8a6a5a~街を通らずにブレンナー線へ入るトンネルの線は、1994年に開業しました。1944〜45年には、空襲をさけるための仮の線がありました。
+at~(Verbindungsbahn)~ウィーン連絡線（ヒュッテルドルフ〜マイドリング）~#5a7aa8~西部線と南部線をつなぐ、1860年に開業した線です。~線路を高くして、新しい駅を造る工事をしています。
+at~(Pottendorfer Linie)~ポッテンドルフ線の新しい線と昔の線~#6a8ab8~2本の線路にするための新しい線と、使わなくなった区間です。
+at~(Pyhrnbahn)~ピュールン線の新しい線と昔の線~#7a8a9a~2本の線路にする計画の区間と、使わなくなった区間です。
+at~(Regional Stadtbahn Linz)~リンツ地域都市鉄道（計画）~#2a9a9a~ミュールクライス線を、リンツの街の地下を通して中央駅へつなぎ、大学やガルノイキルヒェンの方へも延ばす計画です。~2030年代のはじめの開業を目ざしています。
+at~(U5)~ウィーン地下鉄 U5線（計画の区間）~#00a0a0~ウィーンで6番目の地下鉄の線です。いまU2線が使っているカールスプラッツ〜ラートハウスの線路を受けつぎ、フランクプラッツまで1駅延ばします。運転士のいない電車が走ります。~フランクプラッツ駅の建物は2026年の秋にできあがり、開業は2030年の予定です。ヘルナルスへ延ばす工事は、2028年から始める予定です。
+at~(U2)~ウィーン地下鉄 U2線の延長（マッツラインスドルファー・プラッツ・ウィーナーベルク）~#a05a9a~ラートハウスから南へ、新しいトンネルで延ばす工事です。~マッツラインスドルファー・プラッツまでは2030年に開業する予定です。その先のウィーナーベルクへの工事は、2030年から始める予定です。
+at~(U1)~ウィーン地下鉄 U1線の延長の案~#c84a4a~ロートノイジードルの方へ延ばす案です。
+at~(Drautalbahn|Jauntalbahn|Rudolfsbahn|Lavanttalbahn)~ケルンテンの昔の線（コーラルム線ができて使わなくなった区間など）~#8a7a6a~新しいコーラルム線ができて、使わなくなった区間や、山あいのなくなった線です。1959〜62年には、国境を通らずにラヴァント谷へ行ける「ヤウンタール線」が造られ、高さ96mの鉄橋が残っています。
+at~(Wien Hbf – Parndorf.*)~東部線（ウィーン〜ブルック〜ハンガリー国境）~~
+at~(Wien Meidling – Gänserndorf.*)~北部線（ウィーン〜ゲンゼルンドルフ〜ベルンハルツタール）~~
+at~(Karawankentunnel)~カラヴァンケントンネルの昔の線路~#8a8a8a~長さ約8kmのトンネルで、2本あった線路を1本にした跡です。
+at~(Leobersdorfer Bahn.*)~レオーバースドルフ線の廃止区間（ヴァイセンバッハ〜ザンクト・ペルテン）~#7a8a5a~1877年に開業した線の西の区間です。2004年に旅客の列車がなくなり、いまは自転車の道などになっています。
+at~(Pulkautalbahn)~プルカウ谷の線（ツェルンドルフ〜ジークムンツヘルベルク）~#8a8a4a~ぶどう畑の谷を通る線です。1988年に旅客の列車がなくなりました。
+at~(Donauuferbahn)~ドナウ岸線の昔の区間~#6a8a9a~ドナウ川の北の岸を走った線の、なくなった区間です。
+at~(Burgenlandbahn|Oberloisdorf - Bük|Pinkatalbahn|Güssinger Bahn|Raaberbahn)~ブルゲンラントとハンガリーを結んだ昔の線~#9a6a5a~1921年までハンガリーだった地方の線です。国境ができて、街と街をつなぐ役目を失い、少しずつなくなりました。
+at~(Sulmtalbahn|AB Gleinstätten)~ズルムタール線（ライプニッツ〜プルフィング）~#7a9a6a~1907年に開業した地方の線です。1967年までに旅客の列車がなくなりました。
+at~(Gerbe|ehemalige Bregenzerwaldbahn|Bregenzerwaldbahn)~ブレゲンツの森鉄道（ブレゲンツ〜ベツァウ）~#3a8a5a~1902年に開業した、線路の幅760mmの鉄道です。落石で1980年に止まり、1983年にやめました。奥の約5kmは「ヴェルダーベーンレ」という保存鉄道になっています。
+at~(Gletscherbahn Kaprun 2|Gletscherexpress)~カプルン氷河の地下ケーブルカー~#7a7a8a~1974年に開業した、スキー場へ登るケーブルカーです。2000年11月11日にトンネルの中で火事がおき、155人が亡くなりました。そのあとは使われず、いまは空中のロープウェイで登ります。
+at~(Semmering.*|Semmeringbasistunnel.*)~ゼメリング基底トンネル（グロックニッツ〜ミュルツツーシュラーク）~#c06a2a~世界遺産のゼメリング峠の下を通る、長さ27.3kmのトンネルです。2024年11月に掘り終わり、いまは線路や電気の工事をしています。~2029年12月に開業する予定です。
+at~(Weinviertel Draisine|Draisinentour)~線路の上をこぐ自転車（ドライジーネ）の線~#9a9a4a~列車がなくなった線路の上を、人がこぐ車で走れる所です。
+at~(Lokalbahn Göpfritz – Raabs)~ゲプフリッツ〜ラープス線~#8a8a6a~1900年に開業した北の地方の線です。1995年に旅客の列車がなくなりました。
+at~(Stillgelegte Bahnstrecke Mauthausen.*|Alte Bahntrasse St\. Valentin.*)~マウトハウゼンの昔の線~#8a7a7a~ザンクト・ヴァレンティン〜マウトハウゼン〜ガイスバッハの線の、使わなくなった区間です。
+at~.*(Waldbahn|Feldbahn|Heeresfeldbahn|Bockerlbahn|bergwerk).*~森や工場の小さな鉄道（オーストリア）~#7a8a5a~木や石を運ぶために使われた、線路の幅のせまい鉄道です。ほとんどは、もうありません。
+at~(AB .*|.*[Ss]chleppbahn.*|Stieglbahn|Werkbahn.*|.*Schlachthofgleis|Gleisanschluss.*|Anschlussbahn.*|Ölhafenbahn.*|Zipfergleis)~工場や港への引込線（オーストリア）~#7a7a7a~工場や港へ、貨物の車を入れるための線です。
+at~.*([Ss]tandseilbahn|Hartkaiserbahn|Hungerburgbahn|Schlossalmbahn|Erlebnisbergbahn|Drahtseilbahn|Schrägaufzug|schrägaufzug|Reißeck).*~山や街のケーブルカーと昔のケーブルカー（オーストリア）~#9a6a3a~つなで引かれて坂を登る鉄道です。もうなくなったものもあります。
+at~(.*[Ss]traßenbahn.*|Linie .*|Südwestlinie|Verbindung Südwestlinie.*|Umlegung.*|Verlängerung O.*|Ehem\. Stadtbahntrasse|Verbindungsbogen.*|Messebahn|Florianerbahn|Lokalbahn Innsbruck-Hall.*)~路面電車の計画と昔の路面電車（オーストリア）~#a07a4a~街の電車を延ばす計画と、なくなった線の跡です。
+at~(Raaberbahn.*|Spange Horn|Marchegger Ostbahn|Verbindung (Ostbahn|Koralmbahn).*|Pielachtunnel|Aspangbahn|Arlbergbahn.*|Südbahn.*|Nordwestbahn|Zillertalbahn)~線路を増やす計画・小さな付けかえの跡（オーストリア）~#8a8aa8~2本目の線路や近道を造る計画と、線路を付けかえた跡です。
+at~(Museumsbahn|Museumsfeldbahn.*|Nostalgiebahnen.*)~博物館の小さな鉄道（オーストリア）~#6a9a6a~昔の車両を走らせている、短い線です。
+# チェコ
+cz~RS ?1\b.*|VRT Slezsko|Stanice Praha-východ.*|Vlečka pro stavbu RS 1.*~高速線 RS1（プラハ〜ブルノ〜オストラヴァ・計画）~#c03a5a~チェコで最初の、時速320kmの高速線の計画です。プラハ〜イフラヴァの近く〜ブルノと、プシェロフ〜オストラヴァの「モラヴィアの門」の区間があります。~いちばん進んでいる「モラヴィアの門」は、2028〜29年に工事を始める予定です。
+cz~RS ?2\b.*|RS 2a.*~高速線 RS2（ブルノ〜ブジェツラフ・ズノイモ・計画）~#c86a3a~ブルノから、ウィーンとブラチスラヴァの方へ向かう高速線の計画です。
+cz~RS ?4\b.*|Tachlovický tunel|Libeňský přesmyk|Vysokovská spojka~高速線 RS4 などの計画（プラハ〜ドレスデンなど）~#5a5ac0~プラハから、ロヴォシツェとウースティー・ナド・ラベムを通って、ドイツのドレスデンへ向かう高速線です。国境のクルシュネー山脈は、長いトンネルでぬける計画です。プラハ〜ベロウンの長いトンネルの計画もまとめています。
+cz~RS ?5\b.*~高速線 RS5（プラハ〜フラデツ・クラーロヴェー〜ポーランド・計画）~#3a9a7a~プラハから北東へ、ポーランドのヴロツワフへ向かう高速線の計画です。
+cz~Metro D~プラハ地下鉄 D線（工事中・計画）~#4a6ac0~プラハで4本目の地下鉄です。はじめて運転士のいない電車が走ります。2022年4月に工事が始まりました。~はじめの区間のパンクラーツ〜ノヴェー・ドヴォリは、2032年の後半に開業する予定です。そのあと、南のピースニツェと、北のナームニェスティー・ミールへ延ばします。
+cz~(TT .*|Boskovická spojka)~路面電車や近道の線の計画（チェコ）~#a07a4a~街の路面電車を延ばす線や、鉄道の近道を造る計画です。
+cz~(228 .*|229 .*)~インジフーフ・フラデツ狭軌鉄道~#7a5a2a~線路の幅760mmの、山と森を走る鉄道です。ノヴァー・ビストジツェへの線は1897年、オブラタニへの線は1906年に開業しました。2024年10月に、動かしていた会社がやめました。
+cz~(298 .*)~トジェメシュナー〜オソブラハ線（狭軌）~#7a6a3a~1898年に開業した、線路の幅760mmの線です。国の鉄道の会社が動かす、ただ1つの狭軌の線です。
+cz~(195 .*|Rybník.*Lipno.*)~リブニーク〜リプノ・ナド・ヴルタヴォウ線~#3a8a4a~1911年に開業した、はじめから電気で走った山の線です。
+cz~(202 .*)~ターボル〜ベヒニェ線~#c04a3a~1903年に、技師フランティシェク・クジジークが造った、いまのチェコで最初の電気の鉄道です。
+cz~(Koněspřežn.*(Budějovice|železnice).*|Koněspřežka České.*)~ブドヴァイス〜リンツ〜グムンデン馬車鉄道~#8a5a2a~チェスケー・ブジェヨヴィツェ（ブドヴァイス）から、オーストリアのリンツへ、1832年に全部が開業した、馬が引く鉄道です。塩を運ぶために造られ、ヨーロッパ大陸で最初の長い鉄道の1つです。
+cz~(Lánská koněspřežka|Koněspřežka Velký Osek.*)~プラハ〜ラーニ馬車鉄道など~#8a6a3a~1830年に、プラハから西の森へ造られた、馬が引く鉄道の跡などです。
+cz~(Ústecko-teplická dráha.*|Trať Podmokly.*|Zrušená trať Duchcovsko.*)~炭鉱の会社の昔の線（ウースティー・テプリツェ・ジェチーン）~#7a6a5a~北の褐炭の炭田で、19世紀の後半に、いくつもの会社がきそって造った線です。
+cz~(Železniční trať Chomutov--Reitzenhain|Doupovská dráha)~クルシュネー山脈とドウポフの昔の線~#8a7a5a~ドイツのライツェンハインへ山を越えた線と、軍の演習場になって村ごとなくなったドウポフへの線です。
+cz~(Nedostavěná.*|Strousbergova železnice)~造りかけでやめた線（オパヴァ〜フルネクなど）~#8a6aa8~1873年の不景気などで、できあがらなかった線です。
+cz~(Kladensko.*|Báňská dráha|zaniklá trať Slaný.*)~炭鉱と鉱山の線（クラドノ・オストラヴァ）~#5a5a5a~1850年代から、炭鉱や鉄の鉱山と、工場を結んだ線です。オストラヴァの炭鉱の線は、いまも貨物列車が走ります。
+cz~(Železniční zkušební.*|Velim.*|zkušební.*)~鉄道の試験線（ヴェリムなど）~#6a7a8a~新しい車両の走り方をためすための、輪になった線です。1周約13kmの大きな輪で、時速200km以上で走れます。
+cz~(293 .*)~デスナー鉄道（シュンペルク〜コウティ）~#3a9aa0~1904年に開業した、山のふもとの村が持っている線です。
+cz~(Mladějovská.*|Zbýšovská.*|Kolínská řepařská drážka|Muz.*|251 - Šakvice - Hustopeče.*XX)~工場の跡を走る保存鉄道（ムラジェヨフなど）~#6a9a5a~粘土やサトウダイコンを運んだ小さな鉄道を、いまは観光の列車が走っています。
+cz~(?i:.*(řepařsk|řepní|lesní|úzkokolejk|úzkorozchodn|drážk|pionýrsk|stavební dráha).*)~畑や森や工場の小さな鉄道（チェコ）~#7a8a5a~製糖工場へサトウダイコンを運ぶ線や、森の木を運ぶ線など、線路の幅のせまい鉄道です。ほとんどは、もうありません。
+cz~(?i:.*(vlečk|dráha-vlečka).*)~工場や炭鉱への引込線（チェコ）~#7a7a7a~工場や炭鉱へ、貨物の車を入れるための線です。もうなくなったものもあります。
+cz~(Zruš\. tram.*)~オストラヴァの昔の路面電車（スヴィノフ〜クリムコヴィツェ）~#a0803a~1925年に開業し、1978年になくなった、村へ向かう路面電車です。
+cz~(?i:(původní|bývalá|býv\.|zrušená|stará|zaniklá|trasa původní).*)~付けかえた線の跡・昔の線（チェコ）~#8a8078~線路をまっすぐにしたり、ダムを造ったりして、使わなくなった区間です。
+cz~(Přeložka koridoru|SJKD|Koridor D204.*|Modernizace.*)~線路を新しくする計画と工事（チェコ）~#8a8aa8~古い線を、速く走れるように付けかえる計画と工事です。ブルノ〜プシェロフは、時速200kmで走れる2本の線路にします。
+# イタリア
+it~(Torino-Milano \(Alta Velocità\)|Linea Diretta Torino-Milano)~高速線 トリノ〜ミラノ~#c00020~長さ約125kmの高速線です。2006年のトリノのオリンピックに合わせてノヴァーラまで、2009年12月にミラノまで開業しました。時速300kmで走ります。
+it~(Ferrovia (ad alta velocità )?Milano – Bologna.*|Ferrovia Milano-Bologna AV/AC|Ferrovia ad alta velocità.*Bologna.*)~高速線 ミラノ〜ボローニャ~#c00020~2008年12月に開業した高速線です。レッジョ・エミリアには、波のような形の駅があります。
+it~(Ferrovia Bologna-Firenze \(alta velocità\)|Bologna-Firenze \(alta velocità\)|Interconnessione San Ruffillo)~高速線 ボローニャ〜フィレンツェ~#c00020~アペニン山脈の下を、ほとんどトンネルで通る、2009年12月に開業した高速線です。
+it~(Direttissima.*|Ferrovia Direttissima.*|Ferrovia Roma Firenze|Ferrovia Firenze Roma|Interconnessione Direttissima.*)~高速線 フィレンツェ〜ローマ（ディレッティッシマ）~#b0102a~ヨーロッパで最初に開業した高速線です。1977年2月に最初の区間が、1992年に全部が開業しました。在来の線と、たくさんの近道でつながっています。
+it~(Ferrovia Roma – Napoli \(alta velocità\)|TAV|Interconnessione TAV Gricignano)~高速線 ローマ〜ナポリ~#c00020~2005年12月に開業した高速線です。赤い特急「フレッチャロッサ」と、民間の会社の「イタロ」が走ります。
+it~(Ferrovia Napoli-Salerno \(alta velocità\))~高速線 ナポリ〜サレルノ~#c00020~ヴェスヴィオ山のふもとを通る、2008年に開業した高速線です。
+it~(Ferrovia Salerno – Reggio Calabria \(alta velocità\)|AV Salerno.*|Interconnessione (Romagnano|Praia|Battipaglia).*|Lotto 0)~高速線 サレルノ〜レッジョ・カラブリア（工事中・計画）~#d05a6a~イタリアの「長ぐつ」のつま先まで、高速線を延ばす計画です。~最初の区間のバッティパーリア〜ロマニャーノで工事が進み、2028年ごろの開業を目ざしています。
+it~(Napoli-Bari AV/AC|Tratta .*Napoli-Bari.*|Variante Cancello.*)~高速線 ナポリ〜バーリ（工事中・一部開業）~#d0404a~ナポリから、アペニン山脈をトンネルでぬけて、アドリア海のバーリへ行く線です。ボヴィーノ〜チェルヴァーロなど、できた所から使っています。全部できると、3時間半かかっていたのが2時間になります。~2028年から順に開業し、長いトンネルのある区間もふくめて全部ができるのは、2030年ごろの見こみです。
+it~(Ferrovia Milano-Verona AV/AC|Ferrovia Milano – Verona.*|TAV Milano-Verona-Venezia|Ferrovia Verona – Venezia \(alta.*|Ferrovia Verona – Venezia \(var.*|Nuova linea.*Verona.*)~高速線 ミラノ〜ヴェローナ〜ヴェネツィア（一部開業・工事中）~#d0404a~ミラノ〜ブレシアは2016年に開業しました。パドヴァ〜ヴェネツィアは2007年に開業しています。~ブレシア〜ヴェローナの工事が進み、2027年ごろの開業を目ざしています。その先のヴィチェンツァの方でも工事をしています。
+it~(Ferrovia Milano-Genova \(alta velocità\)|Interconnessione di Voltri.*|.*Terzo Valico.*)~高速線 ジェノヴァ〜ミラノ（テルツォ・ヴァリコ・工事中）~#d0404a~ジェノヴァの港から、山の下を長さ約27kmのトンネルでぬけて、ミラノの方へ向かう、長さ53kmの新しい線です。~トンネルはほとんど掘り終わりました。開業は2028年の予定でしたが、2026年9月に、2029年へ延びると発表されました。
+it~(Nuova Linea Torino-Lione|Ligne Nouvelle Lyon.*|Tratta italiana della Torino.*|Interconnessione Susa.*|Cunicolo.*Moncenisio.*)~リヨン〜トリノ新線（モン・スニ基底トンネル・工事中）~#d0404a~アルプスの下を、長さ約57.5kmのトンネルでぬけて、フランスとイタリアを結ぶ線です。~2033年ごろの開業を目ざしています。反対する運動も長く続いています。
+it~(Neue Brennerbahn.*|Nuova ferrovia del Brennero|Circonvallazione di (Trento|Bolzano).*|Verknüpfung.*|Interconnessione Trento.*|Linea del Brennero \(alta.*|Riggertalschleife.*|Ferrovia del Brennero)~ブレンナーの新しい線（フォルテッツァ〜ヴェローナ・計画と工事）~#c04a2a~ブレンナー基底トンネルに南からつながる、新しい線です。フォルテッツァ〜ポンテ・ガルデーナや、トレントの街を回るトンネルから工事をしています。
+it~(Brennerbasistunnel.*|Galleria di Base del Brennero.*)~ブレンナー基底トンネル（インスブルック〜フォルテッツァ）~#c04a2a~アルプスの下を通る、長さ55kmのトンネルです。いまあるインスブルックを回るトンネルと合わせると64kmになり、地下の鉄道としては世界でいちばん長くなります。2026年7月28日に、2本の本トンネルが、オーストリアとイタリアの国境の下でつながりました。~開業は2032年の予定でしたが、2026年10月に、造っている会社が2034年に延びると発表しました。
+it~(Ferrovia Palermo-Catania AC|Linea Palermo - Catania - Messina.*|Ferrovia Messina-Catania AC|Binario Pari.*|Tratta Dittaino.*|Cunicolo di sicurezza.*|Variante LS PA-CT|Velocizzazione LS.*|Variante/interconnessione LS|Variante di Gornalunga|Bretella PA-SR.*|Raddoppio.*Fiumetorto.*)~シチリアの新しい線（パレルモ〜カターニア〜メッシーナ・工事中）~#c86a4a~シチリア島の大きな街を、速い線でつなぐ工事です。~全部ができるのは2033年ごろの見こみです。
+it~(Collegamento stabile.*)~メッシーナ海峡大橋（計画）~#8a5ac0~イタリア本土とシチリア島を結ぶ、柱と柱の間が約3,300mの、世界でいちばん長いつり橋の計画です。道路と鉄道が通ります。いまは、列車ごと船にのせて海峡を渡っています。~2025年8月に政府が計画を認めましたが、同じ年の10月に会計検査院が認めませんでした。まだ工事は始まっていません。
+it~(Ferrovia Adriatica.*|Ferrovia Bologna – Ancona|Variante di Falconara|Raddoppio.*Termoli.*)~アドリア海線（ボローニャ〜アンコーナ〜バーリ〜レッチェ）~#1a6ab0~アドリア海の岸を南北に走る、長さ約750kmの大事な線です。1861〜66年に開業しました。
+it~(Ferrovia Tirrenica Meridionale|Ferrovia Eccellente – Rosarno|Nuova Galleria Santomarco|Variante di tracciato San Nicola.*)~南ティレニア海線（サレルノ〜レッジョ・カラブリア）~#2a7a9a~ティレニア海の岸を、トンネルをぬけながら南へ走る線です。1895年に全部がつながりました。シチリア島へ渡る船の駅ヴィッラ・サン・ジョヴァンニを通ります。
+it~(Ferrovia Tirrenica|Galleria (Gianicolo-Pamphili|Quattro Venti).*|Pisa.*Vada.*|Ferrovia Pisa-Vada.*|Pisa–Rome railway|Ferrovia Roma-Civitavecchia|.*リヴォルノ＝ローマ線.*)~ティレニア海線（ピサ〜リヴォルノ〜ローマ）~#2a7aa0~海の近くを通って、ピサとローマを結ぶ線です。ローマ〜チヴィタヴェッキアは1859年に開業しました。
+it~(Ferrovia Jonica|Lunetta di Sibari)~イオニア海線（ターラント〜クロトーネ〜レッジョ・カラブリア）~#3a9ab0~「長ぐつ」の底の海岸を走る、1875年に開業した、長さ約470kmの線です。
+it~(Ferrovia Genova-Pisa.*|La Spezia-Pisa|Galleria di Monte La Guardia)~ジェノヴァ〜ピサ線（チンクエ・テッレの海岸線）~#2a8ac0~がけの海岸を、トンネルをつなげて走る、1874年に開業した線です。世界遺産の5つの村「チンクエ・テッレ」に、駅が1つずつあります。
+it~(Ferrovia Genova-Ventimiglia.*|Raddoppio Andora Finale|Bretella di Pra'|Galleria (Croce|Capo).*)~ジェノヴァ〜ヴェンティミリア線（リヴィエラの海岸線）~#3a90b8~花の海岸リヴィエラを通って、フランスのニースへつながる、1872年に開業した線です。海岸の古い線路を、山側の2本の線路に付けかえてきました。~アンドーラ〜フィナーレの区間を、山側へ移す計画があります。
+it~(Ferrovia Torino-Genova.*|Ferrovia succursale dei Giovi)~トリノ〜ジェノヴァ線（ジョーヴィ線）~#8a3a5a~サルデーニャ王国の時代の1853年に開業した線です。ジェノヴァの裏の急な坂を、はじめは特別な機関車で登りました。
+it~(Ferrovia Torino-Modane|Torino-Modane|Ferrovia Torino - Modane|Traforo ferroviario del Frejus|Ligne de Culoz à Modane)~トリノ〜モダーヌ線（フレジュス線）~#7a4a9a~長さ約13.7kmのフレジュス鉄道トンネルで、フランスへぬける線です。1871年に開業した、アルプスで最初の長い鉄道トンネルです。2023年8月にフランス側で山がくずれて止まりましたが、2025年3月に再び走りはじめました。
+it~(Ferrovia Domodossola-Milano|Simplon Tunnel.*|Galleria.*Sempione.*)~ミラノ〜ドモドッソラ線（シンプロン線）~#9a3a4a~マッジョーレ湖の岸を通って、スイスへ行く線です。長さ約19.8kmのシンプロントンネルは1906年に開業し、長い間、世界でいちばん長い鉄道トンネルでした。
+it~(Brennerbahn.*|Ferrovia del Brennero .*)~ブレンナー線（ヴェローナ〜ボルツァーノ〜ブレンネロ）~#a04a3a~アルプスの峠をこえて、オーストリアのインスブルックへ行く線です。ボルツァーノまでは1859年、峠は1867年に開業しました。
+it~(Pontebbana|Vecchia ferrovia Pontebbana|Udine - Tarvisio.*|Ferrovia Pontebbana.*|ex.*Pontebbana.*)~ポンテッバ線（ウーディネ〜タルヴィジオ）~#5a7a3a~オーストリアのフィラッハへ向かう線です。1879年に開業し、2000年に、トンネルの多い新しい線になりました。古い線の跡は、自転車の道として人気があります。
+it~(Vinschgaubahn.*|Ferrovia della Val Venosta)~ヴァル・ヴェノスタ鉄道（メラーノ〜マッレス）~#c8a020~リンゴ畑の広がる谷を登る、1906年に開業した線です。1990年にやめましたが、2005年に、南チロルの県の力で生き返りました。~電気の電車を走らせる工事をしています。
+it~(Pustertalbahn.*|Ferrovia della Val Pusteria|Spittal-Millstättersee.*)~プステリア谷の線（フォルテッツァ〜サン・カンディド）~#5a8a5a~ドロミテの山の北を通って、オーストリアのリエンツへ行く、1871年に開業した線です。
+it~(Bahnstrecke Bozen – Meran.*|raddoppio Merano.*)~ボルツァーノ〜メラーノ線~#8a6a3a~1881年に開業した、温泉の街メラーノへ行く線です。~2本の線路にする計画があります。
+it~(Rittner Bahn.*)~レノン鉄道（ソプラボルツァーノ〜コッラルボ）~#a03a3a~ボルツァーノの上の高原を走る、1907年に開業した小さな電車です。はじめは街から歯車で登りましたが、いまはロープウェイで上がります。
+it~(Mendelbahn.*|Standseilbahn.*|.*[Ff]unicolar.*|Vecchia Ferrovia Stresa.*|Ferrovia Stresa.*|Ferrovia Pugliano.*|Funivia.*)~ケーブルカーと山の鉄道（イタリア）~#9a6a3a~つなや歯車で坂を登る鉄道です。ヴェスヴィオ山を登った鉄道や、マッジョーレ湖のモッタローネ山の鉄道など、もうなくなったものもあります。
+it~(ex Ferrovia Ora-Predazzo|Ferrovia Ora.*|Fleimstalbahn.*)~フィエンメ谷鉄道（オーラ〜プレダッツォ）~#7a8a6a~第一次世界大戦のときに、オーストリアの軍が造りはじめた、1917〜18年に開業した線です。1963年になくなりました。
+it~(Fahrplanfeld 950.*|Bernina.*)~レーティッシュ鉄道 ベルニナ線（ティラーノ〜サン・モリッツ）~#d02020~スイスの赤い電車が、イタリアのティラーノまで来ます。1908〜10年に開業し、世界遺産になっています。
+it~(Ferrovia delle Centovalli.*|Ferrovia Vigezzina.*)~ヴィジェッツォ谷・チェントヴァッリ鉄道（ドモドッソラ〜ロカルノ）~#2a6ac0~たくさんの橋で深い谷を渡り、スイスのロカルノへ行く、1923年に開業した山の電車です。
+it~(Ferrovia Transalpina.*)~ボーヒン線（ゴリツィア〜イェセニツェ）~#5a6a9a~オーストリアが、トリエステへの近道として1906年に造った線です。
+it~(Ferrovia Cuneo-Ventimiglia|Ligne de Coni.*)~クーネオ〜ヴェンティミリア線（テンダ線）~#3a8a6a~たくさんのトンネルと橋で山を越え、フランスの村を通って海へ出る、1928年に全部が開業した線です。戦争でこわれ、1979年に再び開業しました。
+it~(Ferrovia Circumetnea|ex-Ferrovia Circumetnea|Ex ferrovia Circumetnea)~エトナ山周遊鉄道（カターニア〜リポスト）~#c86a1a~火山のエトナ山のまわりを、ぐるりと回る、1895〜98年に開業した鉄道です。黒い溶岩の野原を走ります。線路の幅は950mmです。~カターニアの側は、地下鉄に変える工事をしています。
+it~(Ferrovia Napoli[- ]*Ottaviano.*|Sedime ex Ferrovia Vesuviana|Ferrovia (Torre Annunziata – Sorrento|Barra – Poggiomarino|Botteghelle.*|Napoli-Sorrento.*|Torre Annunziata – Castellammare.*))~チルクムヴェスヴィアーナ鉄道~#b02a2a~ヴェスヴィオ山のまわりを走り、ポンペイの遺跡とソレントへ行ける、1890年に始まった近郊の鉄道です。線路の幅は950mmです。
+it~(Ferrovia Cumana.*|Ferrovia Circumflegrea.*)~クマーナ線・チルクムフレグレア線（ナポリ〜トッレガヴェータ）~#d0702a~ナポリから西の火山の土地「フレグレイ平野」へ向かう、2本の近郊の線です。クマーナ線は1889年、チルクムフレグレア線は1962年から開業しました。
+it~(Ferrovia Alifana.*|Tracciato Vecchia Alifana.*|Ferrovia Napoli-Piedimonte.*)~アリファーナ鉄道（ナポリ・サンタ・マリア・カプア・ヴェーテレ〜ピエディモンテ・マテーゼ）~#8a8a3a~1914年に開業した線です。ナポリに近い区間は1976年になくなり、いまの地下鉄11号線に生まれかわりました。
+it~(Ferrovia della Valle Caudina)~ヴァッレ・カウディーナ線（カンチェッロ〜ベネヴェント）~#7a9a4a~1913年に開業した、ナポリとベネヴェントを結ぶ線です。
+it~(Passante Ferroviario di Napoli|Metronapoli Linea 2.*)~ナポリの地下を通る線（ポッツオーリ〜ジャントゥルコ・地下鉄2号線）~#2a5aa0~1925年に開業した、国の鉄道が街の地下を通る線です。イタリアの大きな街で最初の地下の鉄道といわれます。
+it~(Passante ferroviario di Milano|Passante Centrale.*)~ミラノの地下を通る線（パッサンテ）~#2a6ab0~1997年から開業した、郊外の電車が街の下を通りぬける線です。
+it~(Ferrovia Cintura di Milano|Ferrovia Cintura sud.*)~ミラノを回る線~#6a7a9a~街の外側をぐるりと回って、いろいろな線をつなぐ線です。
+it~(Anello ferroviario|Chiusura Anello.*)~パレルモの輪の線（アネッロ）~#3a9a8a~パレルモの港と街の中心を回る線です。2026年10月に、ポリテアーマ駅とポルト駅ができました。~残りの区間をつないで、輪にする工事をしています。
+it~(Ferrovia Brescia-Iseo-Edolo)~ブレシア〜イゼーオ〜エードロ線~#4a9a6a~イゼーオ湖の岸を通って、アルプスのふもとへ行く、1885〜1909年に開業した線です。~カモニカ谷で、水素で走る列車を使う計画が進んでいます。
+it~(Ferrovia Tirano-Lecco)~レッコ〜ティラーノ線（ヴァルテッリーナ線）~#3a7a9a~コモ湖の岸を走る線です。1902年に、三相交流という電気で走った、世界でもとても早い、幹線の電気の鉄道です。
+it~(Ferrovia Milano-(Asso|Saronno.*)|Ferrovia Saronno-(Laveno|Novara|Como|Seregno).*|Ferrovia Milano-Seveso.*)~フェッロヴィーエ・ノルド（ミラノ〜サロンノ〜コモ・ラヴェーノ・ノヴァーラ・アッソ）~#3a8a3a~ミラノのカドルナ駅から北へ向かう、国ではない会社が造った線です。1879年から開業しました。いまは空港への電車も走ります。
+it~(Ferrovia Busto Arsizio-Malpensa.*|Collegamento.*Malpensa.*)~マルペンサ空港線~#5a9ad0~ミラノのマルペンサ空港へ行く線です。1999年に開業しました。~空港からガッララーテへつなぐ新しい線を造っています。
+it~(Ferrovia Olimpino II|Ferrovia Milano-Chiasso)~ミラノ〜コモ〜キアッソ線~#8a5a4a~スイスのゴッタルド線につながる、1849〜75年に開業した線です。モンテ・オリンピーノの2本目のトンネルを通ります。
+it~(Ferrovia Bologna-Firenze|Linea Bologna-Firenze|Ferrovia Firenze Bologna|Galleria.*Appennino.*)~ボローニャ〜プラート〜フィレンツェ線（アペニンのディレッティッシマ）~#9a4a6a~長さ約18.5kmの大アペニントンネルを通る、1934年に開業した線です。それまでの急なポレッターナ線にかわる、大事な道になりました。
+it~(Ferrovia Porrettana|Bologna-Pistoia.*|Porrettana.*)~ポレッターナ線（ボローニャ〜ポッレッタ〜ピストイア）~#8a6a4a~1864年に開業した、アペニン山脈をこえる最初の線です。49のトンネルと35の橋があります。
+it~(Ferrovia Faentina|Galleria degli Allocchi.*|Borgo San Lorenzo - Pontassieve|Ferrovia Pontassieve.*)~ファエンツァ線（フィレンツェ〜ファエンツァ）~#7a8a3a~山の村をぬける、1893年に全部が開業した線です。大雨や山くずれで、止まることがあります。
+it~(Ferrovia Centrale Umbra|Ferrovia Terni.*San Sepolcro.*)~ウンブリア中央鉄道（テルニ〜ペルージャ〜サンセポルクロ）~#3a9a5a~緑の丘の地方を南北に走る、1915年に開業した線です。
+it~(Ferrovia (dell'Appennino Centrale|Appennino Centrale)|Ex Ferrovia Appennino Centrale)~中央アペニン鉄道（アレッツォ〜フォッサート・ディ・ヴィーコ）~#8a7a5a~1886年に開業した、線路の幅950mmの山の鉄道です。戦争でこわされ、1944年になくなりました。
+it~(Ferrovia Roma[- –]*Viterbo|Roma-Capranica-Viterbo|FL3.*|FL3 Roma.*|Ferrovia Roma-Capranica-Viterbo|Galleria.*Viterbo.*)~ローマ〜カプラニカ〜ヴィテルボ線（FL3）~#4a7a5a~1894年に開業した線です。ローマの街の中では、バチカンの近くのサン・ピエトロ駅を通ります。~北の区間を、2本の線路にする計画があります。
+it~(Roma-Civita ?[Cc]astellana-Viterbo|.*Riano - Morlupo.*|Ferrovia Roma-Viterbo)~ローマ〜チヴィタ・カステッラーナ〜ヴィテルボ線（ローマ・ノルド線）~#d08a2a~フラミーニオ広場の地下の駅から出る、1932年に全部が開業した電車です。~リアーノ〜モルルーポを2本の線路にする工事をしています。
+it~(Ex Ferrovia Roma ?-? ?Fiuggi.*|Ex ferrovia Roma-Fiuggi.*|Ferrovia Roma-Fiuggi.*|Ex Ferrovia (Fiuggi|Vico).*|Ferrovia Roma-Giardinetti|Ex diramazione San Cesareo.*)~ローマ〜フィウッジ〜フロジノーネ鉄道~#8a5a6a~1916〜17年に開業した、線路の幅950mmの鉄道です。少しずつ短くなり、最後に残ったローマのラツィアーリ〜チェントチェッレの区間も、いまは新しい電車の線に造り直す計画です。
+it~(.*[Tt]ranvie dei Castelli.*|Ex Tramvie dei Castelli)~ローマの丘の町の路面電車「カステッリ」（廃止）~#a0703a~1903年から、ローマとフラスカーティやカステル・ガンドルフォなど南東の丘の町を結んだ路面電車です。1965年までになくなりました。
+it~(Metro [A-E]\d? ?\(.*|Prolungamento Metro [A-E].*|Metro [DE].*|MAL.*|Prolungamento Metromare.*|People Mover FCO.*)~ローマの地下鉄の計画（C線の延長・D線など）~#c8903a~C線をヴェネツィア広場からバチカンの方へ延ばす工事と、A・B線の延長、D線などの計画です。~C線のヴェネツィア広場駅は、2032年の予定です。
+it~(.*[Mm]etrotramvia.*|Tramvia .*(progett|costruz|approv|Laurentina|Aurelio|Vigna Clara|Ponte Mammolo).*|Corridoio tramviario.*|Raccordo metropolitano Porta.*)~ローマの新しい路面電車の計画~#b0803a~テルミニ駅からバチカンの方へ行く線など、新しい路面電車の計画と工事です。
+it~(.*Cintura Nord.*|Prolungamento in variante.*|Raddoppio Valle Aurelia.*|.*Tor di Quinto.*|Ex sedime.*)~ローマの北を回る線（工事中・計画）~#8a8aa8~ローマの街の北をぐるりと回って輪にする線です。造りかけのまま長く止まっていましたが、ヴァッレ・アウレリア〜ヴィーニャ・クララを2022年に使いはじめ、残りを造っています。
+it~(Linea M\d.*|Prolungamento M4.*|Metrotranvia .*|T2 Pendolina.*|Tranvia Milano - Seregno|Linea [1-9]|Linea \d+ .*|Linea (1|2) .*|Prolungamento (Ferrovia San Giorgio|Linea).*|Metropolitana di (Genova|Catania|Salerno).*|MetroSassari.*|Metrocagliari.*|Progetto (Linea|esecutivo).*|SIR ?\d.*|Linea SIR.*|Tram \d+|Linea T\d.*|Tramvia della Musica.*|Linea 10|Napoli - S\. Maria C\.V.*|Linea 2 .*)~街の地下鉄と電車の計画・工事（イタリア）~#b07a4a~ミラノ、トリノ、ナポリ、ジェノヴァ、カターニア、パレルモ、パドヴァなどで、地下鉄や電車を延ばす計画と工事です。
+it~(ex Sparanise.*|Ferrovia Sparanise-Gaeta)~スパラニーゼ〜フォルミア〜ガエータ線~#8a7a6a~1892年に開業した、海へ向かう線です。戦争と、列車がへったことで、なくなりました。
+it~(Ferrovia Velletri – Terracina|Ferrovia Priverno – Terracina)~ヴェッレトリ〜プリヴェルノ〜テッラチーナ線~#7a8a5a~1892年に開業した海への線です。真ん中は戦争のあとなくなり、残ったテッラチーナへの線も、2012年の山くずれで止まっています。
+it~(Ferrovia Avellino – Rocchetta.*)~アヴェッリーノ〜ロッケッタ・サンタントニオ線（イルピニア線）~#6a8a4a~ワインの村と山をぬける、1895年に開業した線です。ふだんの列車は2010年になくなり、いまは観光の列車が走ります。
+it~(Ferrovia Sulmona – Carpinone)~スルモーナ〜カルピノーネ線（イタリアのシベリア鉄道）~#4a7a9a~標高1,268mの駅がある高い山の草原を走る、1897年に開業した線です。雪の多さから「イタリアのシベリア鉄道」と呼ばれ、観光の列車が走ります。
+it~(Ferrovia Mandas-Arbatax|Ferrovia Isili-Sorgono|Ferrovia Sassari-Tempio.*|Ferrovia Macomer-Bosa)~トレニーノ・ヴェルデ（サルデーニャの緑の小さな列車）~#3a8a4a~サルデーニャ島の、だれも住まない山と森を走る、線路の幅950mmの観光の鉄道です。1888年から開業しました。
+it~(Linea Monserrato.*|Ferrovia (Macomer-Nuoro|Sassari-Alghero|Sassari-Sorso)|Tracciato originario Monserrato.*)~サルデーニャ島の狭軌の線（モンセッラート〜イジリなど）~#7a9a3a~いまも人の足として列車が走る、線路の幅950mmの線です。
+it~(Ferrovia (Isili – Villacidro|Villamar – Ales|Siliqua.*|Monti-Tempio.*)|Ex tracciato FCS.*|ex Iglesias.*|Ex ferrovia Iglesias.*|Vecchia ferrovia Tirso.*|Ferrovia abbandonata Chilivani.*)~サルデーニャ島の昔の狭軌の線~#8a8a5a~島の村と鉱山を結んだ線です。1950年代の中ごろから1970年代までに、なくなりました。
+it~(Ferrovia Cagliari – Golfo Aranci|Ferrovia Cagliari.*Olbia.*|Variante Bauladu|Ex tratto ferrovia Cagliari.*)~サルデーニャ縦断線（カリアリ〜オリスターノ〜オルビア）~#2a8a9a~島の南の都カリアリと、本土からの船が着く北東の港を結ぶ、1883年に全部が開業した線です。
+it~(Ferrovia Bari – Matera|Ferrovia Altamura.*|ex Linea Matera Bari.*|.*Ferrovia Potenza – Pignola.*|\|light_rail\|FAL)~アップロ・ルカーネ鉄道（バーリ〜マテーラ・ポテンツァ）~#c06a2a~洞くつの家の街マテーラへ行く、線路の幅950mmの鉄道です。1915年から開業しました。
+it~(Ferrovia (Bari – Martina Franca – Taranto|Martina Franca – Lecce|Bari – Casamassima.*|Novoli – Gagliano|Maglie – Gagliano|Zollino.*|Gallipoli.*|Lecce – Otranto|Casarano.*))~スド・エスト鉄道（バーリ〜マルティーナ・フランカ〜ターラント・レッチェ・ガッリーポリ）~#2a9a4a~とんがり屋根の家の村アルベロベッロを通り、「長ぐつ」のかかとのすみずみまで行く線です。1900年代のはじめまでに、ほとんどができました。
+it~(Ferrovia Bari – Barletta|Tranvia Bari-Barletta)~バーリ北鉄道（バーリ〜ビトント〜バルレッタ）~#3a5aa0~1965年に開業した近郊の線です。空港も通ります。2016年7月に、1本しか線路のない所で列車どうしがぶつかる大きな事故があり、2本の線路にする工事と、安全にする工事をしました。
+it~(Ferrovia San Severo – Peschici.*)~ガルガーノ鉄道（サン・セヴェーロ〜ペスキチ）~#3aa0a0~海につき出たガルガーノ半島へ行く、1931年に開業した電車です。
+it~(.*Sangritana.*|Vecchia Ferrovia San Vito.*|Ferrovia Marina di S\. Vito.*|Ferrovia Archi.*)~サングリターナ鉄道~#7a6a9a~アドリア海から山のカステル・ディ・サングロへ、1912〜15年に開業した線です。山の奥の区間は、列車が走らなくなりました。
+it~(Ferrovia (Cosenza [-–] Catanzaro Lido|Cosenza-.*Camigliatello.*|Gioia Tauro.*|Soverato.*|Crotone.*|Vibo Valentia.*|Gioiosa.*|Spezzano.*)|Metropolitana di Catanzaro|Ferrovia Lagonegro.*)~カラブリアの狭軌の鉄道（コゼンツァ〜カタンザーロなど）~#a06a3a~「長ぐつ」のつま先の山を走る、線路の幅950mmの鉄道です。海や山の村への線は、ほとんどなくなりました。
+it~(Ferrovia Sicignano – Lagonegro)~シチニャーノ〜ラゴネグロ線~#7a7a5a~1892年に開業した、谷を南へ下る線です。1987年に列車が止まり、バスになりました。
+it~(Ferrovia Trento-Malé-Mezzana)~トレント〜マレー〜メッツァーナ線~#c03a6a~1909年に開業した、リンゴの谷を登る電車です。
+it~(Ferrovia Torino-Ceres|Ferrovia Canavesana)~トリノ〜チェレス線・カナヴェーゼ線~#5a8a9a~トリノから北の谷へ行く、1860年代から開業した線です。トリノ空港の駅があります。2024年1月に、街の下の新しいトンネルで、国の鉄道とつながりました。
+it~(Ferrovia Ivrea - Aosta|Ferrovia Aosta-Pré.*|Ferrovia Chivasso-Ivrea.*)~アオスタ谷の線（キヴァッソ〜アオスタ〜プレ・サン・ディディエ）~#5a6a8a~モンブランのふもとへ向かう谷の線です。アオスタまでは1886年に開業しました。~電気で走れるようにする工事のため、2024年1月からイヴレーア〜アオスタの列車を止めています。
+it~(Ferrovia Genova - Casella)~ジェノヴァ〜カゼッラ鉄道~#2a8a8a~ジェノヴァの港の街から、裏の山へ登る、1929年に開業した小さな電車です。
+it~(Ferrovia (Casentinese|Arezzo-Sinalunga))~カゼンティーノ線・シナルンガ線（アレッツォ）~#9a8a3a~アレッツォから、北の山の谷と、南の畑の町へ行く、地方の会社の線です。北の線は1888年に開業しました。
+it~(Ferrovia (Reggio Emilia.*|Suzzara.*|Ferrara.*|Casalecchio.*|Dogato.*)|Parma - Suzz?arra.*|Modena - Sassuolo|Bologna[- ]Portomaggiore|Bologna - Portomaggiore|Bologna - Vignola|Ferrara-Codigoro|Budrio.*|.*SEFTA.*|ex ferrovia (Spilamberto.*|Bagnolo.*|Reggio.*|Barco.*|Rolo.*|Ostellato.*|Cavezzo.*|Castel ?[Bb]olognese.*)|Ex Ferrovia Rolo.*|ex tracciato ferrovia Ferrara-Copparo|Ferrovia Massa Lombarda.*)~エミリア・ロマーニャの地方の線（レッジョ・モデナ・フェラーラ・ボローニャ）~#4a9a9a~平らな畑の町を結ぶ、1880年代から開業した地方の会社の線です。いまは州の会社がまとめて持っています。なくなった線もたくさんあります。
+it~(Ferrovia (Bologna - Verona|Verona - Bologna|Modena - Verona)|Modena - Verona|.*ex.*Bologna-Verona.*|Ex ferrovia Bologna-Verona)~ボローニャ〜ヴェローナ線・モデナ〜ヴェローナ線~#8a4a3a~ポー川を渡って、北と中部をつなぐ線です。ボローニャ〜ヴェローナは、2008年までに2本の線路の新しい道に付けかわりました。
+it~(Ferrovia Milano-Venezia|Ferrovia Padova - Venezia.*|Interconnessione Venezia|Linea dei Bivi)~ミラノ〜ヴェローナ〜ヴェネツィア線~#1a5a9a~パドヴァ〜メストレは1842年に開業し、1846年に海の上の長い橋でヴェネツィアの島へ渡りました。1857年に、ミラノまで全部がつながりました。
+it~(Ferrovia Venezia Santa Lucia - Sacile|Gemona - Sacile|Ferrovia Venezia.*Udine.*)~ヴェネツィア〜トレヴィーゾ〜ウーディネ線・ジェモーナ線~#5a5a9a~北東の街を結ぶ、1851〜60年に開業した線です。サチーレ〜ジェモーナは、地震や水の害のあと生き返り、観光の列車も走ります。
+it~(Ferrovia Primolano - Venezia.*|Ferrovia Trento - Primolano|Ferrovia Trento-Venezia.*)~トレント〜バッサーノ〜ヴェネツィア線（ヴァルスガーナ線）~#6a7a4a~ブレンタ川の深い谷を通る線です。1896年と1910年に開業しました。
+it~(Udine - Trieste C\.le|Portgruaro.*|Nova Gorica.*|Ferrovia.*Ronchi.*Trieste.*|Linea di cintura di Trieste|Ferrovia Trieste Campo.*)~トリエステへの線（ウーディネ・ポルトグルアーロ〜トリエステ）~#3a6a9a~がけの上からアドリア海が見える線です。1857年に、ウィーンからトリエステへの南部鉄道が全部つながりました。
+it~(Ferrovia Roma – Sulmona – Pescara)~ローマ〜スルモーナ〜ペスカーラ線~#7a5a8a~アペニン山脈をこえて、2つの海を結ぶ、1888年に全部が開業した線です。
+it~(Ferrovia Orte – Falconara|Raddoppio PM228.*|Raddoppio Spoleto.*|Orte-Falconara)~オルテ〜フォリーニョ〜ファルコナーラ線~#5a8a7a~ローマとアドリア海のアンコーナを結ぶ、1866年に開業した線です。~2本の線路にする工事と計画が進んでいます。
+it~(Ferrovia Roma – Cassino – Napoli|.*Roma-Cassino-Napoli.*|.*Napoli-Cassino-Roma.*)~ローマ〜カッシーノ〜ナポリ線~#8a6a2a~1862〜63年に全部が開業した、ローマとナポリを結んだ最初の線です。
+it~(Ferrovia Roma – Formia – Napoli)~ローマ〜フォルミア〜ナポリ線（ディレッティッシマ）~#a08a2a~海の近くをまっすぐ走る、1927年に開業した線です。
+it~(Ferrovia (Napoli – Salerno|Salerno-Napoli|Napoli–Salerno.*))~ナポリ〜サレルノ線（ナポリ〜ポルティチの最初の鉄道）~#c0402a~1839年10月3日に、ナポリ〜ポルティチの約7.6kmが、イタリアで最初の鉄道として開業しました。そのときの工場は、いまピエトラルサ国立鉄道博物館になっています。
+it~(Ferrovia Milano-Lecco|Ferrovia Milano-Monza.*)~ミラノ〜モンツァ〜レッコ線~#b04a4a~ミラノ〜モンツァは1840年8月に開業した、イタリアで2番目の鉄道です。
+it~(Linea Messina Centrale - Palermo.*|Fiumetorto – Messina|Galleria (Peloritana|dei Peloritani).*)~メッシーナ〜パレルモ線~#2a7aa8~シチリア島の北の海岸を走る、1895年に全部が開業した線です。
+it~(Linea Messina - Siracusa|Ferrovia Catania-Siracusa.*|Variante nodo di Catania.*)~メッシーナ〜カターニア〜シラクーザ線~#3a7ab8~エトナ山のふもとの海岸を走る、1866〜71年に開業した線です。~カターニア空港の滑走路をのばすため、線路を地下に入れる工事をしています。
+it~(Linea Palermo Notarbartolo.*|Ferrovia Trapani - Palermo.*|Ferrovia.*Alcamo.*)~パレルモ〜トラーパニ線~#5a9a5a~シチリアの西のはしへ行く線です。1880〜81年に、南のカステルヴェトラーノを回る線ができました。~近道のミロ経由の線は2013年から止まっていて、直して電気で走れるようにする工事をしています。
+it~(Linea Catania - Caltagirone - Gela)~カターニア〜カルタジローネ〜ジェーラ線~#9a8a4a~焼き物の街カルタジローネを通る線です。1979年に全部がつながりました。カルタジローネ〜ジェーラは、2011年に橋がくずれて止まっています。
+it~(Linea Caltanissetta Xirbi - Gela.*|Ferrovia Caltanissetta-Gela.*)~カルタニッセッタ〜ジェーラ〜ラグーザ〜シラクーザ線~#a07a4a~世界遺産のバロックの街ラグーザ、モーディカ、ノートを通る、1891〜93年に全部がつながった線です。
+it~(Linea Catania Centrale - Agrigento.*|Linea Agrigento Centrale - Palermo.*|Linea Caltanissetta Centrale.*|.*Bicocca.*Catenanuova.*)~パレルモ〜カターニア線・アグリジェント線~#8a7a3a~シチリア島の真ん中の、小麦と昔の硫黄の鉱山の土地を通る、1885年までに開業した線です。
+it~(Ferrovia Noto – Pachino)~ノート〜パキーノ線~#8a8a5a~イタリアでいちばん南まで行った、1935年に開業した線です。1986年に列車がなくなりました。~観光の列車のために、直す工事をしています。
+it~(Ferrovia della Val Seriana|Ferrovia della Valle Brembana)~ベルガモの2つの谷の昔の鉄道~#8a7a4a~セリアーナ谷（1884年開業）とブレンバーナ谷（1906年開業）の線です。1960年代になくなり、いまはその跡に、新しい電車や自転車の道があります。
+it~(Ferrovia del Moncenisio)~モン・スニ峠の鉄道（フェル鉄道）~#7a5a5a~トンネルができる前の1868〜71年に、峠の上をこえた、真ん中にもう1本レールのある鉄道です。技師フェルが造りました。
+it~(Laaser Marmorbahn.*)~ラーサの大理石の鉄道~#9a9aa8~白い大理石を山から下ろすために、1930年に開業した、急な坂の設備と小さな鉄道です。
+it~(Parenzana)~パレンツァーナ鉄道（トリエステ〜ポレチュ）~#8a6a8a~1902年に開業した、線路の幅760mmの線です。トリエステから、いまのスロヴェニアとクロアチアを通りました。1935年になくなり、いまは自転車の道です。
+it~(Ravenna Port access|Interporto.*|Raccordo.*|raccordo.*|ex raccordo.*|Ex raccordo.*|diramazione.*|Linea [Mm]erci.*|Linea ferroviaria industriale|Vecchio [Rr]accordo.*|Binario .*|ex scalo.*|Ferrovia Rosarno-San.*|linea alta|Ferrovia militare.*|Linee Celeri.*XX)~港や工場への引込線（イタリア）~#7a7a7a~港や工場へ、貨物の車を入れるための線です。もうなくなったものもあります。
+it~(?i:.*(decauville|cava |cave |miniera|arpy|ribolla|lignit|teleferica).*)~鉱山や石切り場の小さな鉄道（イタリア）~#7a8a5a~石や炭を運んだ、線路の幅のせまい鉄道です。ほとんどは、もうありません。
+it~(Circuito di prova.*|.*Circuito San Donato.*)~鉄道の試験線（ボローニャ・サン・ドナート）~#6a7a8a~新しい車両の走り方をためすための、輪になった線です。
+it~(.*[Mm]inimetrò.*|Pisa Mover)~街の小さな乗り物（ペルージャ・ピサ）~#c0503a~ペルージャのミニメトロと、ピサの空港と駅を結ぶ「ピサムーバー」です。
+it~(Bivio.*|Diramazione Verona.*)~ヴェローナの短い連絡線~#7a8a9a~いろいろな線が集まるヴェローナで、線と線をつなぐ近道と、貨物の駅「クアドランテ・エウローパ」への線です。
+it~(Ferrovia Centrale Toscana)~中央トスカーナ線（エンポリ〜シエーナ〜キウージ）~#a8602a~糸杉とぶどう畑の丘を通る、1849〜62年に開業した線です。シエーナで向きを変えて走ります。
+it~(Linea di cintura di Bologna)~ボローニャを回る線~#6a7a9a~街の北をぐるりと回って、いろいろな線をつなぐ、おもに貨物の線です。
+it~(Ferrovia Meridionale)~フィレンツェ〜アレッツォ〜キウージ〜ローマ線（在来線の区間）~#7a7a3a~高速線ができる前から、フィレンツェとローマを結んできた線です。
+it~(Villach – Arnoldstein.*)~フィラッハ〜タルヴィジオ線~#5a7a3a~オーストリアのフィラッハと、イタリアのタルヴィジオを結ぶ線です。

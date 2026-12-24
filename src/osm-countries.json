@@ -650,5 +650,28 @@
     "spurs": true,
     "routes": true,
     "areaStations": true
+  },
+  "at": {
+    "name": "オーストリア",
+    "url": "https://download.geofabrik.de/europe/austria-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "cz": {
+    "name": "チェコ",
+    "url": "https://download.geofabrik.de/europe/czech-republic-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "it": {
+    "name": "イタリア",
+    "url": "https://download.geofabrik.de/europe/italy-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
   }
 }
