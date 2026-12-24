@@ -24,7 +24,7 @@ p{margin:0 0 12px}.meta,.small{color:var(--sub);font-size:14px}
 .chips button,.act button{min-height:44px;padding:4px 14px;border:1.5px solid var(--rule);background:var(--bg);border-radius:22px;font-size:15px;font-weight:500;display:inline-flex;align-items:center;gap:8px;text-align:left}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .row{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:6px 0;border:0;border-bottom:1px solid var(--rule);background:none;text-align:left}
-.row>i{width:12px;height:12px;border-radius:50%;flex:none}.row span{flex:1;overflow-wrap:anywhere}.row small{color:var(--sub);flex:none}
+.row>i{width:12px;height:12px;border-radius:50%;flex:none}.row span{flex:1;overflow-wrap:anywhere}.row span i{display:block;font-style:normal;font-size:12px;color:var(--sub);line-height:1.35}.row small{color:var(--sub);flex:none}
 #body details{border-bottom:1px solid var(--rule)}#body summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;font-weight:700;cursor:pointer}#body summary small{color:var(--sub);font-weight:400}
 .key{list-style:none;margin:0;padding:0;font-size:15px}.key li{display:flex;gap:12px;align-items:center;padding:5px 0}.key svg,.st svg{flex:none}
 .st{list-style:none;margin:0;padding:0}.st li{display:grid;grid-template-columns:44px 1fr;column-gap:8px;align-items:center;min-height:42px}.st.km li{grid-template-columns:44px 44px 1fr}

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "aq-hektor",
+  "name": "ヘクトル捕鯨基地の手押し鉄道（デセプション島）",
+  "operator": "",
+  "kind": "rail",
+  "color": "#8a5a3a",
+  "colorSource": "custom",
+  "status": "abolished",
+  "summary": "南極半島の北の、火山の島デセプション島にあった捕鯨の基地で、人の手で動かした小さな線路です。基地は1912年から1931年まで使われました。線路の一部がいまも残っていると伝えられています。くわしい線路の形の記録は見つかっていないため、線は基地のあった場所を示すだけのものです。（ラインカラーはこのマップで決めた色です）",
+  "paths": [
+   {
+    "status": "abolished",
+    "approx": true,
+    "coords": [
+     [
+      -60.5665,
+      -62.9795
+     ],
+     [
+      -60.56,
+      -62.9785
+     ]
+    ]
+   }
+  ],
+  "branches": [
+   {
+    "title": "場所（概略）",
+    "stations": [
+     {
+      "name": "ホエラーズ湾（捕鯨基地の跡）",
+      "ll": [
+       -60.564,
+       -62.9791
+      ],
+      "status": "abolished",
+      "rank": 2,
+      "note": "位置はおおよそ"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   [
+    "Deception Island - Wikipedia",
+    "https://en.wikipedia.org/wiki/Deception_Island"
+   ],
+   [
+    "Rail transport in Antarctica（Railway Suppliers の紹介）",
+    "https://railwaysuppliers.ca/news/fun-fact-friday-2022-12-02"
+   ]
+  ]
+ },
+ {
+  "id": "aq-dumont",
+  "name": "デュモン・デュルヴィル基地の荷揚げの線路",
+  "operator": "",
+  "kind": "rail",
+  "color": "#3a6a9a",
+  "colorSource": "custom",
+  "status": "freight",
+  "summary": "フランスの南極基地で、船から荷物を上げるために、桟橋の近くに敷かれた小さな狭い線路です。南緯66度40分にあり、世界でいちばん南の鉄道として紹介されています。いまも使われているかは確かめられていません。くわしい線路の形の記録は見つかっていないため、線は場所を示すだけのものです。（ラインカラーはこのマップで決めた色です）",
+  "paths": [
+   {
+    "status": "freight",
+    "approx": true,
+    "coords": [
+     [
+      140.0005,
+      -66.664
+     ],
+     [
+      140.0035,
+      -66.6628
+     ]
+    ]
+   }
+  ],
+  "branches": [
+   {
+    "title": "場所（概略）",
+    "stations": [
+     {
+      "name": "デュモン・デュルヴィル基地",
+      "ll": [
+       140.0017,
+       -66.6635
+      ],
+      "status": "freight",
+      "rank": 2,
+      "note": "位置はおおよそ"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   [
+    "Rail transport in South Georgia and the South Sandwich Islands - Wikipedia",
+    "https://en.wikipedia.org/wiki/Rail_transport_in_South_Georgia_and_the_South_Sandwich_Islands"
+   ]
+  ]
+ }
+]

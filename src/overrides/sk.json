@@ -1,0 +1,19600 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ブラチスラヴァ〜トルナヴァ〜トレンチーン〜ジリナ線（ヴァーフ川の線）": {
+"name": "ブラチスラヴァ〜トルナヴァ〜トレンチーン〜ジリナ線（ヴァーフ川の線）",
+"color": "#854c32",
+"text": "国でいちばん大事な線です。ブラチスラヴァ〜スヴェティー・ユルは1840年9月に、馬が引く鉄道として開業しました。いまのスロバキアで最初の鉄道です。いまは時速160kmで走れるように造り直されています。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ジリナ〜ポプラト〜コシツェ線（コシツェ〜ボフミーン鉄道）": {
+"name": "ジリナ〜ポプラト〜コシツェ線（コシツェ〜ボフミーン鉄道）",
+"color": "#861c43",
+"text": "高タトラの山を見ながら走る、1870〜72年に開業した線です。いまのチェコのボフミーンとコシツェを結ぶ鉄道として造られ、国の東と西をつなぐ柱になっています。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+],
+"future": "リプトフスキー・ミクラーシュ〜ポプラトなどで、速く走れるように線路を造り直しています。"
+},
+"ジリナ〜チャドツァ線（チェコ・ポーランド方面）": {
+"name": "ジリナ〜チャドツァ線（チェコ・ポーランド方面）",
+"color": "#9b2692",
+"text": "キスツァ川の谷をのぼって、チェコのオストラヴァとポーランドへ向かう線です。1871年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ブラチスラヴァ〜ノヴェー・ザームキ〜シュトゥーロヴォ線（ハンガリー方面）": {
+"name": "ブラチスラヴァ〜ノヴェー・ザームキ〜シュトゥーロヴォ線（ハンガリー方面）",
+"color": "#7a286f",
+"text": "ブダペストへ向かう、1850年に開業した国際線です。プラハ〜ブダペストの特急が走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ブラチスラヴァ〜クーティ線（チェコ方面）": {
+"name": "ブラチスラヴァ〜クーティ線（チェコ方面）",
+"color": "#a6ad1e",
+"text": "チェコのブジェツラフ、プラハへ向かう国際線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ブラチスラヴァ〜ルソウツェ線（ハンガリー方面）": {
+"name": "ブラチスラヴァ〜ルソウツェ線（ハンガリー方面）",
+"color": "#3a2f7d",
+"text": "ドナウ川をわたって、ハンガリーのヘジェシュハロムへ向かう線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ブラチスラヴァ〜ドゥナイスカー・ストレダ〜コマールノ線": {
+"name": "ブラチスラヴァ〜ドゥナイスカー・ストレダ〜コマールノ線",
+"color": "#4228a3",
+"text": "ドナウ川にはさまれた、平らな畑の「ジトニー島」を走る線です。人がとても多いのに、線路が1本しかありません。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コマールノ〜ノヴェー・ザームキ線": {
+"name": "コマールノ〜ノヴェー・ザームキ線",
+"color": "#85324c",
+"text": "ドナウ川の港町コマールノへ行く線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"パラーリコヴォ〜レヴィツェ〜ズヴォレン線": {
+"name": "パラーリコヴォ〜レヴィツェ〜ズヴォレン線",
+"color": "#228a6d",
+"text": "フロン川の谷をのぼって、国の真ん中のズヴォレンへ行く線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ノヴェー・ザームキ〜シュラニ〜ニトラ〜プリエヴィザ線": {
+"name": "ノヴェー・ザームキ〜シュラニ〜ニトラ〜プリエヴィザ線",
+"color": "#7a1e2f",
+"text": "古い都の街ニトラを通り、炭鉱の街プリエヴィザへ行く線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"レオポルドフ〜ニトラ〜コザーロウツェ線": {
+"name": "レオポルドフ〜ニトラ〜コザーロウツェ線",
+"color": "#1c2086",
+"text": "西の丘を横切る線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"トレンチーン〜ヒノラニ線": {
+"name": "トレンチーン〜ヒノラニ線",
+"color": "#3e8532",
+"text": "1901年に開業した、丘をこえる線です。お客さんの列車がなくなったり、もどったりしてきました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ブラチスラヴァ〜ガランタ〜レオポルドフ線（セレチ線）": {
+"name": "ブラチスラヴァ〜ガランタ〜レオポルドフ線（セレチ線）",
+"color": "#2881a3",
+"text": "ヴァーフ川の下流で、2つの大きな線をつなぐ線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"トルナヴァ〜クーティ線": {
+"name": "トルナヴァ〜クーティ線",
+"color": "#2b8259",
+"text": "カルパチアの山のはしをこえて、チェコへぬける線です。貨物の近道になっています。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"クーティ〜スカリツァ線": {
+"name": "クーティ〜スカリツァ線",
+"color": "#387493",
+"text": "チェコの国境の町スカリツァへ行く線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ヤブロニツァ〜ブレゾヴァー・ポト・ブラドロム線": {
+"name": "ヤブロニツァ〜ブレゾヴァー・ポト・ブラドロム線",
+"color": "#9f9e21",
+"text": "山のふもとの町へ入る短い線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ノヴェー・メスト〜ミヤヴァ〜ヴルボウツェ線（チェコ方面）": {
+"name": "ノヴェー・メスト〜ミヤヴァ〜ヴルボウツェ線（チェコ方面）",
+"color": "#30a41d",
+"text": "白カルパチアの丘をこえて、チェコのヴェセリーへ行く線です。1929年に全部が開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ゾホル〜マラツキ〜プラヴェツキー・ミクラーシュ線": {
+"name": "ゾホル〜マラツキ〜プラヴェツキー・ミクラーシュ線",
+"color": "#913072",
+"text": "小カルパチアの山のふもとを走る線です。いまは、夏の週末などに列車が走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"トレンチアンスカ・テプラー〜チェコ国境線（ヴラーラ峠）": {
+"name": "トレンチアンスカ・テプラー〜チェコ国境線（ヴラーラ峠）",
+"color": "#722276",
+"text": "1888年に開業した、ヴラーラ峠をこえてチェコへ行く線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"プーホフ〜ルーキ線（チェコ方面）": {
+"name": "プーホフ〜ルーキ線（チェコ方面）",
+"color": "#861c78",
+"text": "1937年に全部が開業した、チェコのモラヴィアへぬける線です。チェコとスロバキアが1つの国だった時代に、東西をつなぐために造られました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"チャドツァ〜マコウ線": {
+"name": "チャドツァ〜マコウ線",
+"color": "#827316",
+"text": "キスツァ川の谷の奥へ入る線です。1914〜15年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ジリナ〜ライェツ線": {
+"name": "ジリナ〜ライェツ線",
+"color": "#269b5d",
+"text": "温泉の町を通る、1899年に開業した短い線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"クラリョヴァニ〜トルステナー線（オラヴァ川の線）": {
+"name": "クラリョヴァニ〜トルステナー線（オラヴァ川の線）",
+"color": "#7c8e29",
+"text": "がけの上のオラヴァ城の下を走る、1899年に開業した線です。昔はポーランドへ続いていました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ヴルートキ〜マルティン〜バンスカー・ビストリツァ線": {
+"name": "ヴルートキ〜マルティン〜バンスカー・ビストリツァ線",
+"color": "#2b298e",
+"text": "山を22のトンネルでぬける、1940年に開業した「ハルマネツの線」です。チェレモシュネー・トンネルは長さ約4.7kmで、国でいちばん長いトンネルです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ホルナー・シュトゥブニャ〜クレムニツァ〜フロンスカー・ドゥーブラヴァ線": {
+"name": "ホルナー・シュトゥブニャ〜クレムニツァ〜フロンスカー・ドゥーブラヴァ線",
+"color": "#972071",
+"text": "金貨づくりの町クレムニツァへ向かって、ぐるぐると曲がりながら山をくだる線です。1872年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ホルナー・シュトゥブニャ〜プリエヴィザ線": {
+"name": "ホルナー・シュトゥブニャ〜プリエヴィザ線",
+"color": "#97204c",
+"text": "炭鉱の町ハンドロヴァーを通る、1931年に開業した山の線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ズヴォレン〜バンスカー・ビストリツァ線": {
+"name": "ズヴォレン〜バンスカー・ビストリツァ線",
+"color": "#6e582a",
+"text": "国の真ん中の2つの街を結ぶ線です。1873年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"バンスカー・ビストリツァ〜ブレズノ〜マルゲツァニ線（フロン谷の線）": {
+"name": "バンスカー・ビストリツァ〜ブレズノ〜マルゲツァニ線（フロン谷の線）",
+"color": "#9b264a",
+"text": "山の景色が国でもとくに美しい線です。チェルヴェナー・スカラ〜マルゲツァニは1936年に開業し、テルガールトでは、線路がぐるりと1回りして高さをかせぐループがあります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"フロンスカー・ドゥーブラヴァ〜バンスカー・シュチアウニツァ線（若者の線）": {
+"name": "フロンスカー・ドゥーブラヴァ〜バンスカー・シュチアウニツァ線（若者の線）",
+"color": "#993239",
+"text": "世界遺産の銀の町へ登る線です。1949年に、たくさんの若者が働いて、せまい線路に代わる新しい線を造ったので「若者の線」と呼ばれます。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ズヴォレン〜クルピナ〜シャヒ線": {
+"name": "ズヴォレン〜クルピナ〜シャヒ線",
+"color": "#588f1e",
+"text": "南のハンガリーの国境へ行く線です。1925年に全部が開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ズヴォレン〜ルチェネツ〜フィリャコヴォ線": {
+"name": "ズヴォレン〜ルチェネツ〜フィリャコヴォ線",
+"color": "#287a54",
+"text": "1871年に開業した、南へ向かう大事な線です。ハンガリーのハトヴァンへ続きます。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+],
+"future": "線路を付けかえて、まっすぐにする計画があります。"
+},
+"フィリャコヴォ〜イェセンスケー〜プレシヴェツ〜コシツェ線（南の線）": {
+"name": "フィリャコヴォ〜イェセンスケー〜プレシヴェツ〜コシツェ線（南の線）",
+"color": "#762c67",
+"text": "国の南を、カルストの洞くつの多い地方を通って東西に走る線です。1955年に、ロジュニャヴァ〜トゥルニャの山をぬける区間ができて、つながりました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"イェセンスケー〜リマフスカー・ソボタ〜ブレズノ線": {
+"name": "イェセンスケー〜リマフスカー・ソボタ〜ブレズノ線",
+"color": "#1c8676",
+"text": "急な坂で、昔は歯車を使った区間のある山の線です。1896年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"プレシヴェツ〜ムラーニ線": {
+"name": "プレシヴェツ〜ムラーニ線",
+"color": "#1c8669",
+"text": "鉄やマグネサイトの鉱山の谷へ入る線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"プレシヴェツ〜スラヴォショウツェ線": {
+"name": "プレシヴェツ〜スラヴォショウツェ線",
+"color": "#8e7a29",
+"text": "紙の工場の村へ行く谷の線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ロジュニャヴァ〜ドプシナー線": {
+"name": "ロジュニャヴァ〜ドプシナー線",
+"color": "#298e5f",
+"text": "美しい館のあるベトリアルを通って、昔の鉱山の町ドプシナーへ行く線です。1874年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ブレズノ〜チスツェ支線（ルチェネツ〜カリノヴォ〜ウテカーチ線）": {
+"name": "ブレズノ〜チスツェ支線（ルチェネツ〜カリノヴォ〜ウテカーチ線）",
+"color": "#497d2f",
+"text": "ガラスの工場の村へ行く、山の谷の線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ルチェネツ〜ヴェリキー・クルチーシュ線": {
+"name": "ルチェネツ〜ヴェリキー・クルチーシュ線",
+"color": "#2c7634",
+"text": "ハンガリーの中を通って炭鉱の町へ行く、めずらしい線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ポプラト〜ケジュマロク〜プラヴェチ線": {
+"name": "ポプラト〜ケジュマロク〜プラヴェチ線",
+"color": "#8a1842",
+"text": "高タトラの東のふもとの、古い町をつなぐ線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ストゥデニー・ポトク〜タトランスカー・ロムニツァ線": {
+"name": "ストゥデニー・ポトク〜タトランスカー・ロムニツァ線",
+"color": "#6b8220",
+"text": "高タトラの山のふもとへ行く、1895年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"タトラ電気鉄道（ポプラト〜スタリー・スモコヴェツ〜シュトルプスケー・プレソ）": {
+"name": "タトラ電気鉄道（ポプラト〜スタリー・スモコヴェツ〜シュトルプスケー・プレソ）",
+"color": "#572d89",
+"text": "高タトラの山のふもとを走る、線路の幅1000mmの電車です。1908年に開業し、山歩きの人やスキーの人を運びます。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"シュトルバ〜シュトルプスケー・プレソ歯車鉄道": {
+"name": "シュトルバ〜シュトルプスケー・プレソ歯車鉄道",
+"color": "#242d7e",
+"text": "山の湖シュトルプスケー・プレソへ、歯車で登る鉄道です。1896年に開業し、1933年にやめたあと、1970年のスキーの世界大会に合わせてもどりました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"スピシュスカー・ノヴァー・ヴェス〜レヴォチャ線": {
+"name": "スピシュスカー・ノヴァー・ヴェス〜レヴォチャ線",
+"color": "#1d3ba4",
+"text": "世界遺産の町レヴォチャへ行く、1892年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"スピシュスケー・ヴラヒ〜スピシュスケー・ポドフラジエ線": {
+"name": "スピシュスケー・ヴラヒ〜スピシュスケー・ポドフラジエ線",
+"color": "#a38b28",
+"text": "世界遺産の大きな城スピシュ城のふもとへ行く線です。1895年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"キサク〜プレショウ〜プラヴェチ線（ポーランド方面）": {
+"name": "キサク〜プレショウ〜プラヴェチ線（ポーランド方面）",
+"color": "#9b264a",
+"text": "東の街プレショウを通って、ポーランドのクラクフへぬける線です。1876年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"プレショウ〜バルデヨウ線": {
+"name": "プレショウ〜バルデヨウ線",
+"color": "#9c1b5b",
+"text": "世界遺産の古い町バルデヨウへ行く、1893年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"プレショウ〜ストラーシュスケ線": {
+"name": "プレショウ〜ストラーシュスケ線",
+"color": "#99a823",
+"text": "「ハヌショウツェの線」と呼ばれる、大きな橋のある線です。1943年に開業し、戦争でこわされて造り直されました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"トレビショウ〜ヴラノウ線": {
+"name": "トレビショウ〜ヴラノウ線",
+"color": "#38937a",
+"text": "東の平野を走る線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ〜チエルナ・ナト・チソウ線（ウクライナ方面）": {
+"name": "コシツェ〜チエルナ・ナト・チソウ線（ウクライナ方面）",
+"color": "#549b26",
+"text": "ウクライナの国境へ行く線です。チエルナ・ナト・チソウには、線路の幅のちがうウクライナとの、大きな積みかえの駅があります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+],
+"future": "ウクライナから、ヨーロッパと同じ幅の線路をのばす計画とつながっています。"
+},
+"ミハリャニ〜フメンネー〜メドジラボルツェ線（ポーランド方面）": {
+"name": "ミハリャニ〜フメンネー〜メドジラボルツェ線（ポーランド方面）",
+"color": "#3a2786",
+"text": "ウプクフ峠をこえてポーランドへ行く、1873年に開業した線です。メドジラボルツェは、画家アンディ・ウォーホルの両親のふるさとの近くです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"フメンネー〜スタクチーン線": {
+"name": "フメンネー〜スタクチーン線",
+"color": "#86511c",
+"text": "国のいちばん東の山のふもとへ行く線です。1912年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"バーノウツェ〜ヴェリケー・カプシャニ線（マチョウツェ）": {
+"name": "バーノウツェ〜ヴェリケー・カプシャニ線（マチョウツェ）",
+"color": "#8e293c",
+"text": "ウクライナの国境のマチョウツェへ行く、貨物の線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"広い線路の線（ŠRT・マチョウツェ〜ハニスカ）": {
+"name": "広い線路の線（ŠRT・マチョウツェ〜ハニスカ）",
+"color": "#688a18",
+"text": "ウクライナから、コシツェの製鉄所へ鉄の石を運ぶ、線路の幅1520mmの貨物線です。長さは約88kmで、1966年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+],
+"future": "この広い線路を、ブラチスラヴァやウィーンの方まで延ばす案がありました。"
+},
+"コシツェ〜チャニャ線（ハンガリー方面）": {
+"name": "コシツェ〜チャニャ線（ハンガリー方面）",
+"color": "#69298e",
+"text": "ハンガリーのミシュコルツ、ブダペストへ行く、1860年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"モルダヴァ〜メゼウ線": {
+"name": "モルダヴァ〜メゼウ線",
+"color": "#29398e",
+"text": "鉄を打つ職人の町メゼウへ行く線です。1894年に開業しました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ズラテー・モラウツェ〜シュラニ線": {
+"name": "ズラテー・モラウツェ〜シュラニ線",
+"color": "#1e24ad",
+"text": "丘の畑の中を走る線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"チャタ〜レヴィツェ線・シャヒ線": {
+"name": "チャタ〜レヴィツェ線・シャヒ線",
+"color": "#228a74",
+"text": "フロン川とイペリ川のそばを走る、南の平野の線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"シャリャ〜ネデト線": {
+"name": "シャリャ〜ネデト線",
+"color": "#762222",
+"text": "平野の村へ行く短い線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"トヴルドショウツェ〜コズマーロウツェ周辺の線": {
+"name": "トヴルドショウツェ〜コズマーロウツェ周辺の線",
+"color": "#351a7e",
+"text": "工場の町トルマチェへ行く短い線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"プリエヴィザ〜ニトリアンスケ・プラウノ線": {
+"name": "プリエヴィザ〜ニトリアンスケ・プラウノ線",
+"color": "#188a47",
+"text": "谷の奥の村へ行く短い線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"トポリチャニ〜ズベヒ・ラドシナ線": {
+"name": "トポリチャニ〜ズベヒ・ラドシナ線",
+"color": "#229720",
+"text": "丘の村へ行く線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"3: Komárom–Komárom oh.": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"884 00 Mosty u Jablunkova státní hranice - Chotěbuz": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Bralský tunel": {
+"name": "ハルマネツの線のトンネル",
+"color": "#6a6a8a",
+"text": "ヴルートキ〜バンスカー・ビストリツァ線の、山をぬけるトンネルです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Bralský viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bratislava - Devínska Nová Ves (- Marchegg)": {
+"name": "ブラチスラヴァ〜マルヒェック線（オーストリア方面）",
+"color": "#3a6ab0",
+"text": "オーストリアのウィーンへ行く線です。1848年に、いまのスロバキアで最初の蒸気の列車が、この線でウィーンの方から来ました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Bratislava - št. hranica (- Kittsee - Wien)": {
+"name": "ブラチスラヴァ・ペトルジャルカ〜キットゼー線（オーストリア方面）",
+"color": "#4a7ac0",
+"text": "ウィーンへ行く、もう1本の線です。1945年に切れたあと、1998年にもどりました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Budatínska spojka": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bujanovský tunel": {
+"name": "ブヤノウスキー・トンネル（コシツェ〜マルゲツァニ）",
+"color": "#6a7a9a",
+"text": "1955年に開業した、長さ約3.4kmのトンネルなどです。ダムの湖をよけるために、線路を付けかえました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Bánovecká spojka": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Chotársky viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Grehelský tunel I": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Grehelský tunel II": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Handlovský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Handlovský viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Harmanecký tunel I": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Harmanecký tunel II": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hájnický tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Jablonický tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Jablonovský tunel": {
+"name": "ヤブロノウスキー・トンネル",
+"color": "#7a6a8a",
+"text": "1955年に開業した、カルストの山をぬける長さ約3.1kmのトンネルです。この完成で、南の線がつながりました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Japenský tunel I": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Japenský tunel II": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kačický (Banskobystrický) tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Komárňanský železničný most": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kosienský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kostiviarsky viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kysacká spojka": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Linia kolejowa nr 107 Nowy Zagórz - Łupków": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Linia kolejowa nr 96 Tarnów - Leluchów": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Nový železničný Kraľovanský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pekelský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Polkanovský tunel I": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Polkanovský tunel II": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pstruhársky most": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pstruhársky tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Robkynský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ružínsky tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Strečniansky tunel I": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Strečniansky tunel II": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Strečniansky tunel III": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Sávolyho most": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tufenský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Diel": {
+"name": "ハルマネツの線のトンネル",
+"color": "#6a6a8a",
+"text": "ヴルートキ〜バンスカー・ビストリツァ線の、山をぬけるトンネルです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Tunel Dolinský I": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Dolinský II": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Milochov": {
+"name": "ヴァーフ川の線の新しいトンネル",
+"color": "#5a7ab0",
+"text": "速い列車のために造られたトンネルです。トゥレツキー・ヴルフ・トンネルは、国で最初の時速200km用のトンネルです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Turecký vrch": {
+"name": "ヴァーフ川の線の新しいトンネル",
+"color": "#5a7ab0",
+"text": "速い列車のために造られたトンネルです。トゥレツキー・ヴルフ・トンネルは、国で最初の時速200km用のトンネルです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Ulmanský tunel I": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ulmanský tunel II": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ulmanský tunel III": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ulmanský tunel IV": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ulmanský tunel V": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Uľanský viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Viadukt Glozy": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Viadukt Na Vode": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Viadukt Čierna voda": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"sdf": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Čabradský tunel I": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Čabradský tunel II": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Čremošniansky tunel": {
+"name": "ハルマネツの線のトンネル",
+"color": "#6a6a8a",
+"text": "ヴルートキ〜バンスカー・ビストリツァ線の、山をぬけるトンネルです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Štiavnický tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Štubniansky tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ťahanovský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Banska Bystrica-Harmanec": {
+"name": "バンスカー・ビストリツァ〜ハルマネツの昔の線",
+"color": "#8a8a6a",
+"text": "ハルマネツの線が新しく造られる前の、古い線路の区間です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Banská Bystrica – Harmanec": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Banský vlak": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Banský vláčik": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Besnický tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bratislava Tram 7101": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bývalá železničná trať do Gabčíkova": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bývalý most banskej železnice": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Chmarošský viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Chrenovecká spojka": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Devánský viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Dobrá Voda - Lalkova skala (pod zrúcaninou hradu) - Široká - Kút": {
+"name": "そのほかの森林鉄道のあと（スロバキア）",
+"color": "#8a9a7a",
+"text": "木や石を運び出すために造られた、線路の幅の狭い鉄道のあとです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Dolný láf": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gelnický tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Gánovská estakáda": {
+"name": "計画・工事中の短い線（スロバキア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Hamrický tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hanušovský viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Historická lesná úvraťová železnica": {
+"name": "キスツァ・オラヴァ森林鉄道（ヴィヒロウカ）",
+"color": "#5a8a4a",
+"text": "急な坂を、行ったり来たりのジグザグ（スイッチバック）で登る森林鉄道です。1926年につながり、1971年にやめましたが、いまは一部を観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Hollóházi Porcelángyár ipv.": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Hontianske Tesáre-Ladzany-Záholík 760 mm": {
+"name": "ホンティアンスケ・テサーレ〜ラドザニ〜ザーホリーク線",
+"color": "#757a1e",
+"text": "ホンティアンスケ・テサーレとザーホリークを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Horný láf": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Hrabovecký viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hrebienok → Starý Smokovec": {
+"name": "スタリー・スモコヴェツ〜フレビエノクのケーブルカー",
+"color": "#8a4a3a",
+"text": "高タトラの山へ登る、1908年に開業したケーブルカーです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Hronska Dubrava-Banska Štiavnica 1000 mm": {
+"name": "フロンスカー・ドゥーブラヴァ〜バンスカー・シュチアウニツァの昔の狭い線",
+"color": "#9a8a5a",
+"text": "1873年に開業した、線路の幅1000mmの線です。1949年に、新しい「若者の線」に変わりました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Hronska Dúbrava-Banska Štiavnica 1000 mm": {
+"name": "フロンスカー・ドゥーブラヴァ〜バンスカー・シュチアウニツァの昔の狭い線",
+"color": "#9a8a5a",
+"text": "1873年に開業した、線路の幅1000mmの線です。1949年に、新しい「若者の線」に変わりました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Hronský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hybská lesná železnica 1943-1944": {
+"name": "そのほかの森林鉄道のあと（スロバキア）",
+"color": "#8a9a7a",
+"text": "木や石を運び出すために造られた、線路の幅の狭い鉄道のあとです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Jarabský tunel I": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Jarabský tunel II": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Komárom-Komarno régi / stary": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Korytnička": {
+"name": "コリトニチュカ線（ルジョンベロク〜コリトニツァ温泉）",
+"color": "#9a7a4a",
+"text": "温泉へ行った、線路の幅760mmの線です。1974年にやめました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Košická detská železnica": {
+"name": "コシツェ子ども鉄道",
+"color": "#d05a8a",
+"text": "チェルメリの谷を走る、線路の幅1000mmの観光の鉄道です。1955〜56年に開業し、子どもたちが駅の仕事を手伝います。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Kremnický tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Krupinický viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kysucko-oravská lesná železnica": {
+"name": "キスツァ・オラヴァ森林鉄道（ヴィヒロウカ）",
+"color": "#5a8a4a",
+"text": "急な坂を、行ったり来たりのジグザグ（スイッチバック）で登る森林鉄道です。1926年につながり、1971年にやめましたが、いまは一部を観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Lesná železnica Katarínka": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lipovecký viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lupkovský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Malá stanica Smolenice – Prekážka – Fabrika Dobrá Voda": {
+"name": "そのほかの森林鉄道のあと（スロバキア）",
+"color": "#8a9a7a",
+"text": "木や石を運び出すために造られた、線路の幅の狭い鉄道のあとです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Marcheggský most": {
+"name": "計画・工事中の短い線（スロバキア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Margecanská spojka": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Michaľanska spojka": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Miesto státia mostu lesnej úzkokoľajky": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Miľavský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Mlynecký tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Mníšek nad Hnilcom-Smolnicka Huta": {
+"name": "ゲルニツァ〜スモルニーク線",
+"color": "#8a6a4a",
+"text": "鉱山の町スモルニークへ行った、線路の幅1000mmの線です。1884年に開業し、1965年ごろになくなりました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Modernizácia trate Žilina - Košice, úsek Liptovský Mikuláš - Poprad-Tatry, 5. etapa.": {
+"name": "リプトフスキー・ミクラーシュ〜ポプラトの新しい線路（工事中）",
+"color": "#6a8ac0",
+"text": "ジリナ〜コシツェ線を、速く走れるように造り直す工事です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Most zrušenej trati Banska Bystrica – Harmanec": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Myjavský viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Nemcovský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Neresnický tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Nitrianska poľná železnica": {
+"name": "ニトラ農業鉄道",
+"color": "#8a7a3a",
+"text": "農業の博物館の中を走る、砂糖の大根を運んだ畑の鉄道の保存線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Oravská lesná železnica": {
+"name": "キスツァ・オラヴァ森林鉄道（ヴィヒロウカ）",
+"color": "#5a8a4a",
+"text": "急な坂を、行ったり来たりのジグザグ（スイッチバック）で登る森林鉄道です。1926年につながり、1971年にやめましたが、いまは一部を観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Oravský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Orlovská spojka": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"PLŽ": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Papradský viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Perbenyik / Pribeník – Királyhelmec / Kráľovský Chlmec": {
+"name": "プリベニーク〜クラーリョフスキー・フルメツ狭軌鉄道",
+"color": "#9a6a5a",
+"text": "ハンガリーの側から続いていた、ボドログ川のそばの軽便鉄道です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Petržalka-Nové mesto": {
+"name": "ペトルジャルカの昔の線路",
+"color": "#8a8a8a",
+"text": "ドナウ川の南の、いまは使われていない古い線路です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Pod Dielom": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Poriaďský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pozostatok lesnej úzkokoľajky": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Pozostatok lesnej úzkokoľajnej trate": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Pozůstatky lesní železnice Stuzhycya-Príkry": {
+"name": "東の山などの昔の森林鉄道（スロバキア）",
+"color": "#7a8a6a",
+"text": "木を運び出すために造られた、線路の幅の狭い鉄道のあとです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Pozůstatky lesní železnice Ulič - Kolbasov": {
+"name": "東の山などの昔の森林鉄道（スロバキア）",
+"color": "#7a8a6a",
+"text": "木を運び出すために造られた、線路の幅の狭い鉄道のあとです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Pozůstatky lesní železnice Zábroď - Ulič - Nová Sedlica": {
+"name": "東の山などの昔の森林鉄道（スロバキア）",
+"color": "#7a8a6a",
+"text": "木を運び出すために造られた、線路の幅の狭い鉄道のあとです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Ružbašský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Skalický tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Solivarská úzkorozchodná železnica": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Starý Smokovec → Hrebienok": {
+"name": "スタリー・スモコヴェツ〜フレビエノクのケーブルカー",
+"color": "#8a4a3a",
+"text": "高タトラの山へ登る、1908年に開業したケーブルカーです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Starý železničný Kraľovanský tunel": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Stratenský tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Strážčanská spojka": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Strážčiansky tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Telgártsky tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Telgártsky viadukt": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tisovecký tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tomášovská spojka": {
+"name": "ブヤノウスキー・トンネル（コシツェ〜マルゲツァニ）",
+"color": "#6a7a9a",
+"text": "1955年に開業した、長さ約3.4kmのトンネルなどです。ダムの湖をよけるために、線路を付けかえました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Trasa bývalej lesnej železnice Vígľaš - Kyslinky": {
+"name": "東の山などの昔の森林鉄道（スロバキア）",
+"color": "#7a8a6a",
+"text": "木を運び出すために造られた、線路の幅の狭い鉄道のあとです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Trať 180 (pôvodné teleso)": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Trať mládeže": {
+"name": "フロンスカー・ドゥーブラヴァ〜バンスカー・シュチアウニツァ線（若者の線）",
+"color": "#993239",
+"text": "世界遺産の銀の町へ登る線です。1949年に、たくさんの若者が働いて、せまい線路に代わる新しい線を造ったので「若者の線」と呼ばれます。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Trenčianska elektrická železnica": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Bartoška": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Blaufus": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Hrenca I": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Hrenca II": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Kečka": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Malá Skalka": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Palúdza": {
+"name": "計画・工事中の短い線（スロバキア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Tunel Pitelová": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Pod Poľanou": {
+"name": "ハルマネツの線のトンネル",
+"color": "#6a6a8a",
+"text": "ヴルートキ〜バンスカー・ビストリツァ線の、山をぬけるトンネルです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Tunel Pod Vlčkom": {
+"name": "ハルマネツの線のトンネル",
+"color": "#6a6a8a",
+"text": "ヴルートキ〜バンスカー・ビストリツァ線の、山をぬけるトンネルです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Tunel Sohler": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Sohler (galéria)": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Turček": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Veľká Skalka": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel Zlatno-Kokava nad Rimavicou": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Tunel pod Dielikom": {
+"name": "ハルマネツの線のトンネル",
+"color": "#6a6a8a",
+"text": "ヴルートキ〜バンスカー・ビストリツァ線の、山をぬけるトンネルです。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Twinliner Koliesko - Priehyba": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Vlečka VÚ Hronsek": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vlečka do ÚVN": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Výhybňa Štôla": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Zohor–Záhorská Ves": {
+"name": "ゾホル〜ザーホルスカー・ヴェス線",
+"color": "#7a8a4a",
+"text": "オーストリアとの国境の川、モラヴァ川のほとりの村へ行く線です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Zrušená trať Počkaj - Baňa Lucia": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Zásobovacia koľaj bývalej kotolne": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"bývalá železnica Gelnica - Smolník": {
+"name": "ゲルニツァ〜スモルニーク線",
+"color": "#8a6a4a",
+"text": "鉱山の町スモルニークへ行った、線路の幅1000mmの線です。1884年に開業し、1965年ごろになくなりました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"odbočka Kamenistou dolinou": {
+"name": "チエルニー・フロン鉄道の昔の線",
+"color": "#7a8a5a",
+"text": "谷の奥の森へ、木を運ぶためにのびていた線です。いちばん長いときは、全部で130kmほどありました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"odbočka do Kamenistej doliny": {
+"name": "チエルニー・フロン鉄道の昔の線",
+"color": "#7a8a5a",
+"text": "谷の奥の森へ、木を運ぶためにのびていた線です。いちばん長いときは、全部で130kmほどありました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"pomník lesnej železnice": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"pozemná lanová drahá": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"pôvodná električková trať do Karlovej Vsi": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"pôvodná trasa električkovej trate do Karlovej Vsi": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"stará trasa TEŽ": {
+"name": "タトラ電気鉄道や路面電車の昔の線",
+"color": "#8a8a7a",
+"text": "付けかえや廃止で、使われなくなった線路です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"vlečka do tehelní": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"zrušená električková trať na Hviezdoslavovom námestí": {
+"name": "タトラ電気鉄道や路面電車の昔の線",
+"color": "#8a8a7a",
+"text": "付けかえや廃止で、使われなくなった線路です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"zrušená električková trať na Štefánikovej ulici": {
+"name": "タトラ電気鉄道や路面電車の昔の線",
+"color": "#8a8a7a",
+"text": "付けかえや廃止で、使われなくなった線路です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"zrušená železničná trať Kamenistou dolinou ČHŽ": {
+"name": "チエルニー・フロン鉄道の昔の線",
+"color": "#7a8a5a",
+"text": "谷の奥の森へ、木を運ぶためにのびていた線です。いちばん長いときは、全部で130kmほどありました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"|light_rail|Os 81XX": {
+"name": "タトラ電気鉄道（ポプラト〜スタリー・スモコヴェツ〜シュトルプスケー・プレソ）",
+"color": "#572d89",
+"text": "高タトラの山のふもとを走る、線路の幅1000mmの電車です。1908年に開業し、山歩きの人やスキーの人を運びます。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"|light_rail|Os 82XX": {
+"name": "タトラ電気鉄道（ポプラト〜スタリー・スモコヴェツ〜シュトルプスケー・プレソ）",
+"color": "#572d89",
+"text": "高タトラの山のふもとを走る、線路の幅1000mmの電車です。1908年に開業し、山歩きの人やスキーの人を運びます。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"|tram|TREŽ": {
+"name": "トレンチアンスカ・テプラー〜トレンチアンスケ・テプリツェ電気鉄道",
+"color": "#c0602a",
+"text": "温泉の町へ行く、長さ約6kmで、線路の幅760mmの小さな電車です。1909年に開業しました。いまは夏などに走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Čachtická spojka": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Čachtický tunel": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Čertov most": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Čiernohronská lesná železnica": {
+"name": "チエルニー・フロン鉄道の昔の線",
+"color": "#7a8a5a",
+"text": "谷の奥の森へ、木を運ぶためにのびていた線です。いちばん長いときは、全部で130kmほどありました。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Čiernohronská železnica": {
+"name": "チエルニー・フロン鉄道（フロネツ〜チエルニー・バログ）",
+"color": "#4a8a3a",
+"text": "1909年から木を運んだ、線路の幅760mmの森林鉄道です。1982年にやめたあと、若い人たちが直して、1992年から観光の列車が走ります。村のサッカー場では、客席の前を列車が通ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ŽSR 112: Zohor – Plavecký Mikuláš": {
+"name": "ゾホル〜マラツキ〜プラヴェツキー・ミクラーシュ線",
+"color": "#913072",
+"text": "小カルパチアの山のふもとを走る線です。いまは、夏の週末などに列車が走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"Železničná trať Komárno - Kolárovo": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Železničný podchod zrušenej trati Banská Bystrica – Harmanec": {
+"name": "そのほかの廃線（スロバキア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"železniční most": {
+"name": "短い線・近道の線（スロバキア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"コシツェ|light_rail|R1": {
+"name": "コシツェ ライトレール R1線",
+"color": "#0377ae",
+"text": "スタニチネー広場〜フストゥプニー・アレアール・ニッポン・ステエルを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|light_rail|R2": {
+"name": "コシツェ ライトレール R2線",
+"color": "#0377ae",
+"text": "ヴァジェカー〜フストゥプニー・アレアール・ニッポン・ステエルを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|light_rail|R3": {
+"name": "コシツェ ライトレール R3線",
+"color": "#0377ae",
+"text": "ハヴリーチコヴァ〜フストゥプニー・アレアール・ニッポン・ステエルを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|light_rail|R4": {
+"name": "コシツェ ライトレール R4線",
+"color": "#0377ae",
+"text": "フストゥプニー・アレアール・ニッポン・ステエル〜ボタニカー・ザーフラダを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|light_rail|R5": {
+"name": "コシツェ ライトレール R5線",
+"color": "#0377ae",
+"text": "フストゥプニー・アレアール・ニッポン・ステエル〜リバを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|light_rail|R6": {
+"name": "コシツェ ライトレール R6線",
+"color": "#0377ae",
+"text": "ドプラヴニー・ポドニク・メスタ・コシツェ〜フストゥプニー・アレアール・ニッポン・ステエルを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|light_rail|R7": {
+"name": "コシツェ ライトレール R7線",
+"color": "#0377ae",
+"text": "アムフィテアーテル〜フストゥプニー・アレアール・ニッポン・ステエルを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|tram|1": {
+"name": "コシツェ 路面電車 1号線",
+"color": "#0066cc",
+"text": "ハヴリーチコヴァ〜ヴァジェカーを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|tram|2": {
+"name": "コシツェ 路面電車 2号線",
+"color": "#d2005c",
+"text": "スタニチネー広場〜ハヴリーチコヴァを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|tram|3": {
+"name": "コシツェ 路面電車 3号線",
+"color": "#55bace",
+"text": "スタニチネー広場〜ヴァジェカーを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|tram|5": {
+"name": "コシツェ 路面電車 5号線",
+"color": "#0377ae",
+"text": "スタニチネー広場〜オプホドネー・ツェントルム・オプティマを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|tram|6": {
+"name": "コシツェ 路面電車 6号線",
+"color": "#ea7b08",
+"text": "スタニチネー広場〜ハヴリーチコヴァを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|tram|7": {
+"name": "コシツェ 路面電車 7号線",
+"color": "#5cbf14",
+"text": "ソハ・ヤーナ・パヴラ・イ〜ボタニカー・ザーフラダを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"コシツェ|tram|9": {
+"name": "コシツェ 路面電車 9号線",
+"color": "#f5d907",
+"text": "マラトーヌ・ミェル広場〜ヴァジェカーを走ります。1891年に馬が引く軌道で始まりました。R線は、町の南の大きな製鉄所へ働く人を運ぶ、速い路面電車です。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ブラチスラヴァ|tram|1": {
+"name": "ブラチスラヴァ 路面電車 1号線",
+"color": "#F56200",
+"text": "中央駅〜ル・シュトゥーラ広場を走ります。1895年に開業した、線路の幅1000mmの路面電車です。ドナウ川をわたって、南のペトルジャルカまで走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ブラチスラヴァ|tram|3": {
+"name": "ブラチスラヴァ 路面電車 3号線",
+"color": "#E31E24",
+"text": "ユジュネー・市内〜コミサールキを走ります。1895年に開業した、線路の幅1000mmの路面電車です。ドナウ川をわたって、南のペトルジャルカまで走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ブラチスラヴァ|tram|4": {
+"name": "ブラチスラヴァ 路面電車 4号線",
+"color": "#5071B9",
+"text": "ズラテー・ピェスキ〜プリ・クリージを走ります。1895年に開業した、線路の幅1000mmの路面電車です。ドナウ川をわたって、南のペトルジャルカまで走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+},
+"ブラチスラヴァ|tram|9": {
+"name": "ブラチスラヴァ 路面電車 9号線",
+"color": "#849717",
+"text": "アストロノミカー〜クーティキを走ります。1895年に開業した、線路の幅1000mmの路面電車です。ドナウ川をわたって、南のペトルジャルカまで走ります。",
+"src": [
+[
+"Rail transport in Slovakia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovakia"
+]
+]
+}
+},
+"stations": {
+"Devínska Nová Ves": {
+"name": "デヴィーンスカ・ノヴァー・ヴェス"
+},
+"Bratislava-Lamač": {
+"name": "ブラチスラヴァ・ラマチ"
+},
+"Bratislava-Železná studienka": {
+"name": "ブラチスラヴァ・ジェレズナー・ストゥディエンカ"
+},
+"Alpinka": {
+"name": "アルピンカ"
+},
+"Kubátkovia": {
+"name": "クバートコヴィア"
+},
+"Skanzen": {
+"name": "スカンゼン"
+},
+"Chmúra": {
+"name": "フムーラ"
+},
+"Sedlo Beskyd": {
+"name": "セドロ・ベスキト"
+},
+"Hrebienok": {
+"name": "フレビェノク"
+},
+"Starý Smokovec": {
+"name": "スタリー・スモコヴェツ"
+},
+"Ružomberok - Malé nádražie": {
+"name": "ルジョンベロク・マレー・ナードラジエ"
+},
+"Ružomberok - Stanica Zápalkáreň": {
+"name": "ルジョンベロク・スタニツァ・ザーパルカーレニ"
+},
+"Čermeľ": {
+"name": "チェルメル"
+},
+"Vpred": {
+"name": "フプレト"
+},
+"Mlynky zastávka": {
+"name": "ムリンキ停留所"
+},
+"Brána": {
+"name": "ブラーナ"
+},
+"Stanica Tanečník": {
+"name": "スタニツァ・タネチニーク"
+},
+"Tanečník": {
+"name": "タネチニーク"
+},
+"Depo": {
+"name": "デポ"
+},
+"Dedina": {
+"name": "デジナ"
+},
+"nákladiště Chýžka na Stužici": {
+"name": "ナークラジシュテ・ヒーシュカ・ナ・ストゥジツィ"
+},
+"Telgárt penzión": {
+"name": "テルガールト・ペンジオーン"
+},
+"Lučivná": {
+"name": "ルチヴナー"
+},
+"Banská Štiavnica": {
+"name": "バンスカー・シュチアウニツァ"
+},
+"Banský Studenec": {
+"name": "バンスキー・ストゥデネツ"
+},
+"Banská Belá": {
+"name": "バンスカー・ベラー"
+},
+"Kozelník": {
+"name": "コゼルニーク"
+},
+"Hronská Dúbrava": {
+"name": "フロンスカー・ドゥーブラヴァ"
+},
+"Zohor": {
+"name": "ゾホル"
+},
+"Lábske jazero": {
+"name": "ラープスケ・ヤゼロ"
+},
+"Vysoká pri Morave": {
+"name": "ヴィソカー・プリ・モラヴェ"
+},
+"Vysoká pri Morave zastávka": {
+"name": "ヴィソカー・プリ・モラヴェ停留所"
+},
+"Záhorská Ves": {
+"name": "ザーホルスカー・ヴェス"
+},
+"Štrbské Pleso": {
+"name": "シュトルプスケー・プレソ"
+},
+"Popradské Pleso": {
+"name": "ポプラドスケー・プレソ"
+},
+"Vyšné Hágy": {
+"name": "ヴィシュネー・ハーギ"
+},
+"Nová Polianka": {
+"name": "ノヴァー・ポリャンカ"
+},
+"Danielov Dom": {
+"name": "ダニエロフ・ドム"
+},
+"Tatranská Polianka": {
+"name": "タトランスカー・ポリャンカ"
+},
+"Tatranské Zruby": {
+"name": "タトランスケー・ズルビ"
+},
+"Sibír": {
+"name": "シビール"
+},
+"Nový Smokovec": {
+"name": "ノヴィー・スモコヴェツ"
+},
+"Dolný Smokovec": {
+"name": "ドルニー・スモコヴェツ"
+},
+"Pod lesom": {
+"name": "ポト・レソム"
+},
+"Nová Lesná": {
+"name": "ノヴァー・レスナー"
+},
+"Veľký Slavkov": {
+"name": "ヴェルキー・スラフコフ"
+},
+"Poprad-Tatry TEŽ": {
+"name": "ポプラト・タトリ・テシュ"
+},
+"Pekná Vyhliadka": {
+"name": "ペクナー・ヴィフリャドカ"
+},
+"Horný Smokovec": {
+"name": "ホルニー・スモコヴェツ"
+},
+"Tatranská Lesná": {
+"name": "タトランスカー・レスナー"
+},
+"Stará Lesná": {
+"name": "スタラー・レスナー"
+},
+"Tatranská Lomnica": {
+"name": "タトランスカー・ロムニツァ"
+},
+"Trenčianska Teplá": {
+"name": "トレンチャンスカ・テプラー"
+},
+"Trenčianska Teplá obec": {
+"name": "トレンチャンスカ・テプラー・村"
+},
+"Trenčianska Teplá zastávka": {
+"name": "トレンチャンスカ・テプラー停留所"
+},
+"Kaňová": {
+"name": "カニョヴァー"
+},
+"Trenčianske Teplice sídlisko": {
+"name": "トレンチャンスケ・テプリツェ・シードリスコ"
+},
+"Trenčianske Teplice zastávka": {
+"name": "トレンチャンスケ・テプリツェ停留所"
+},
+"Trenčianske Teplice": {
+"name": "トレンチャンスケ・テプリツェ"
+},
+"Chvatimech ČHZ": {
+"name": "フヴァティメフ・チフス"
+},
+"Chvatimech": {
+"name": "フヴァティメフ"
+},
+"Valaská, Obec": {
+"name": "ヴァラスカー・オベツ"
+},
+"Hronec": {
+"name": "フロネツ"
+},
+"Hronec zlievareň": {
+"name": "フロネツ・ズリエヴァレニ"
+},
+"Hronec námestie": {
+"name": "フロネツ広場"
+},
+"Svätý Ján": {
+"name": "スヴェティー・ヤーン"
+},
+"Šánske": {
+"name": "シャーンスケ"
+},
+"Nový Krám": {
+"name": "ノヴィー・クラーム"
+},
+"Vydrovo - Korytárske": {
+"name": "ヴィドロヴォ・コリタールスケ"
+},
+"Vydrovo - Koliba": {
+"name": "ヴィドロヴォ・コリバ"
+},
+"Čierny Balog": {
+"name": "チエルニ・バロク"
+},
+"Dobroč": {
+"name": "ドブロチ"
+},
+"Plavecké Podhradie": {
+"name": "プラヴェケー・ポドフラディエ"
+},
+"Sološnica": {
+"name": "ソロシュニツァ"
+},
+"Rohožník": {
+"name": "ロホジュニーク"
+},
+"Kuchyňa": {
+"name": "クヒニャ"
+},
+"Pernek pri Zohore": {
+"name": "ペルネク・プリ・ゾホレ"
+},
+"Jablonové": {
+"name": "ヤブロノヴェー"
+},
+"Lozorno": {
+"name": "ロゾルノ"
+},
+"Kolárovo": {
+"name": "コラーロヴォ"
+},
+"Staničné námestie": {
+"name": "スタニチネー広場"
+},
+"Senný trh": {
+"name": "センニー・トルフ"
+},
+"Námestie osloboditeľov": {
+"name": "オスロボジテロフ広場"
+},
+"Dom umenia": {
+"name": "ドム・ウメニャ"
+},
+"Krajský súd": {
+"name": "クライスキー・スート"
+},
+"Jánošíkova": {
+"name": "ヤーノシーコヴァ"
+},
+"Idanská": {
+"name": "イダンスカー"
+},
+"SOŠ automobilová": {
+"name": "ソシュ・アウトモビロヴァー"
+},
+"Kruhový objazd, Moldavská": {
+"name": "クルホヴィー・オビャズト・モルダフスカー"
+},
+"Moldavská, obchodné centrá": {
+"name": "モルダフスカー・オプホドネー・ツェントラー"
+},
+"Obchodné centrum Optima": {
+"name": "オプホドネー・ツェントルム・オプティマ"
+},
+"Perešská": {
+"name": "ペレシュスカー"
+},
+"Poľov, rázcestie": {
+"name": "ポロフ・ラースツェスティエ"
+},
+"Ludvíkov dvor": {
+"name": "ルドヴィーコフ・ドヴォル"
+},
+"Valcovne NIPPON STEEL": {
+"name": "ヴァルツォヴネ・ニッポン・ステエル"
+},
+"Vstupný areál NIPPON STEEL": {
+"name": "フストゥプニー・アレアール・ニッポン・ステエル"
+},
+"Važecká": {
+"name": "ヴァジェカー"
+},
+"Rovníková": {
+"name": "ロヴニーコヴァー"
+},
+"Ladožská": {
+"name": "ラドジュスカー"
+},
+"Uralská": {
+"name": "ウラルスカー"
+},
+"Dneperská": {
+"name": "ドネペルスカー"
+},
+"Levočská": {
+"name": "レヴォチスカー"
+},
+"VSS, križovatka": {
+"name": "フッス・クリジョヴァトカ"
+},
+"Autocamping": {
+"name": "アウトツァンピンク"
+},
+"Rozvojová": {
+"name": "ロズヴォヨヴァー"
+},
+"Železníky, križovatka": {
+"name": "ジェレズニーキ・クリジョヴァトカ"
+},
+"Alejová, gymnázium": {
+"name": "アレヨヴァー・ギムナージュム"
+},
+"Kruhový objazd, Alejová": {
+"name": "クルホヴィー・オビャズト・アレヨヴァー"
+},
+"Havlíčkova": {
+"name": "ハヴリーチコヴァ"
+},
+"Okresný úrad": {
+"name": "オクレスニー・ウーラト"
+},
+"Poliklinika Sever": {
+"name": "ポリクリニカ・セヴェル"
+},
+"Bocatiova": {
+"name": "ボツァティオヴァ"
+},
+"Námestie Maratónu mieru": {
+"name": "マラトーヌ・ミェル広場"
+},
+"Radnica Starého mesta": {
+"name": "ラドニツァ・スタレーホ・メスタ"
+},
+"Amfiteáter": {
+"name": "アムフィテアーテル"
+},
+"Nová nemocnica": {
+"name": "ノヴァー病院"
+},
+"Kino Družba": {
+"name": "キノ・ドルジュバ"
+},
+"Magistrát mesta Košice": {
+"name": "マギストラート・メスタ・コシツェ"
+},
+"Bernolákova": {
+"name": "ベルノラーコヴァ"
+},
+"Spoločenský pavilón": {
+"name": "スポロチェンスキー・パヴィローン"
+},
+"Kruhový objazd, Tr. SNP": {
+"name": "クルホヴィー・オビャズト・トル・スンプ"
+},
+"Zimná": {
+"name": "ジムナー"
+},
+"Technická univerzita": {
+"name": "テフニカー・ウニヴェルジタ"
+},
+"Botanická záhrada": {
+"name": "ボタニカー・ザーフラダ"
+},
+"Astória": {
+"name": "アストーリャ"
+},
+"Stará nemocnica": {
+"name": "スタラー病院"
+},
+"Ryba": {
+"name": "リバ"
+},
+"Dopravný podnik mesta Košice": {
+"name": "ドプラヴニー・ポドニク・メスタ・コシツェ"
+},
+"Hlavná pošta": {
+"name": "フラヴナー・ポシュタ"
+},
+"Holubyho": {
+"name": "ホルビホ"
+},
+"Verejný cintorín": {
+"name": "ヴェレイニー墓地"
+},
+"Južná trieda č. 125": {
+"name": "ユジュナー・トリエダ・チ・125"
+},
+"Socha Jána Pavla II.": {
+"name": "ソハ・ヤーナ・パヴラ・イ"
+},
+"Katastrálny úrad": {
+"name": "カタストラールニ・ウーラト"
+},
+"Hlavná stanica": {
+"name": "中央駅"
+},
+"Pod stanicou": {
+"name": "ポト・スタニツォウ"
+},
+"Úrad vlády SR": {
+"name": "ウーラト・ヴラーディ・スル"
+},
+"STU": {
+"name": "ストゥ"
+},
+"Vysoká": {
+"name": "ヴィソカー"
+},
+"Poštová": {
+"name": "ポシュトヴァー"
+},
+"Centrum": {
+"name": "ツェントルム"
+},
+"Šafárikovo nám.": {
+"name": "シャファーリコヴォ広場"
+},
+"Jesenského": {
+"name": "イェセンスケーホ"
+},
+"Nám. Ľ. Štúra": {
+"name": "ル・シュトゥーラ広場"
+},
+"Južné mesto": {
+"name": "ユジュネー・市内"
+},
+"Lúčanka": {
+"name": "ルーチャンカ"
+},
+"Veľký Draždiak": {
+"name": "ヴェルキー・ドラジュディアク"
+},
+"Pajštúnska": {
+"name": "パイシュトゥーンスカ"
+},
+"Zrkadlový háj": {
+"name": "ズルカドロヴィー・ハーイ"
+},
+"Gessayova": {
+"name": "ゲッサイオヴァ"
+},
+"Jungmannova": {
+"name": "ユングマンノヴァ"
+},
+"Farského": {
+"name": "ファルスケーホ"
+},
+"Sad Janka Kráľa": {
+"name": "サト・ヤンカ・クラーラ"
+},
+"Mariánska": {
+"name": "マリアーンスカ"
+},
+"Americké nám.": {
+"name": "アメリケー広場"
+},
+"Blumentál": {
+"name": "ブルメンタール"
+},
+"Račianske mýto": {
+"name": "ラチャンスケ・ミート"
+},
+"Ursínyho": {
+"name": "ウルシーニホ"
+},
+"Pionierska": {
+"name": "ピオニエルスカ"
+},
+"Riazanská": {
+"name": "リャザンスカー"
+},
+"Mladá garda": {
+"name": "ムラダー・ガルダ"
+},
+"Nám. Biely kríž": {
+"name": "ビェリ・クリーシュ広場"
+},
+"Stn. Vinohrady": {
+"name": "ストン・ヴィノフラディ"
+},
+"Depo Krasňany": {
+"name": "デポ・クラスニャニ"
+},
+"Malokrasňanská": {
+"name": "マロクラスニャンスカー"
+},
+"Pekná cesta": {
+"name": "ペクナー・ツェスタ"
+},
+"Černockého": {
+"name": "チェルノケーホ"
+},
+"Hečkova": {
+"name": "ヘチコヴァ"
+},
+"Hybešova": {
+"name": "ヒベショヴァ"
+},
+"Detvianska": {
+"name": "デトヴィアンスカ"
+},
+"Záhumenice": {
+"name": "ザーフメニツェ"
+},
+"Púchovská": {
+"name": "プーホフスカー"
+},
+"Komisárky": {
+"name": "コミサールキ"
+},
+"Zlaté piesky": {
+"name": "ズラテー・ピェスキ"
+},
+"Shopping Palace": {
+"name": "スホッピンク・パラツェ"
+},
+"Vajnorská": {
+"name": "ヴァイノルスカー"
+},
+"Jurajov dvor": {
+"name": "ユラヨフ・ドヴォル"
+},
+"Magnetová": {
+"name": "マグネトヴァー"
+},
+"Odborárska": {
+"name": "オドボラールスカ"
+},
+"Kuchajda": {
+"name": "クハイダ"
+},
+"MiÚ Nové Mesto": {
+"name": "ミウー・ノヴェー・メスト"
+},
+"Nová doba": {
+"name": "ノヴァー・ドバ"
+},
+"Česká": {
+"name": "チェスカー"
+},
+"Trnavské mýto": {
+"name": "トルナフスケー・ミート"
+},
+"Krížna": {
+"name": "クリージュナ"
+},
+"Most SNP": {
+"name": "モスト・スンプ"
+},
+"Vodná veža": {
+"name": "ヴォドナー・ヴェジャ"
+},
+"Chatam Sófer": {
+"name": "ハタム・ソーフェル"
+},
+"Kráľovské údolie": {
+"name": "クラーロフスケー・ウードリエ"
+},
+"Lanfranconi": {
+"name": "ランフランツォニ"
+},
+"Riviéra": {
+"name": "リヴィェーラ"
+},
+"Segnerova": {
+"name": "セグネロヴァ"
+},
+"Nad lúčkami": {
+"name": "ナト・ルーチカミ"
+},
+"Nám. sv. Františka": {
+"name": "スフ・フランティシュカ広場"
+},
+"Borská": {
+"name": "ボルスカー"
+},
+"Kútiky": {
+"name": "クーティキ"
+},
+"Dolné Krčace": {
+"name": "ドルネー・クルチャツェ"
+},
+"Horné Krčace": {
+"name": "ホルネー・クルチャツェ"
+},
+"Záluhy": {
+"name": "ザールヒ"
+},
+"Švantnerova": {
+"name": "シュヴァントネロヴァ"
+},
+"Alexyho": {
+"name": "アレヒホ"
+},
+"Drobného": {
+"name": "ドロブネーホ"
+},
+"Podvornice": {
+"name": "ポドヴォルニツェ"
+},
+"Pri kríži": {
+"name": "プリ・クリージ"
+},
+"Stn. Nové Mesto": {
+"name": "ストン・ノヴェー・メスト"
+},
+"Astronomická": {
+"name": "アストロノミカー"
+},
+"Chlumeckého": {
+"name": "フルメケーホ"
+},
+"Súmračná": {
+"name": "スームラチナー"
+},
+"Tomášikova": {
+"name": "トマーシコヴァ"
+},
+"Herlianska": {
+"name": "ヘルリャンスカ"
+},
+"Nemocnica Ružinov": {
+"name": "ルジノフ病院"
+},
+"Líščie nivy": {
+"name": "リーシュチエ・ニヴィ"
+},
+"Saleziáni": {
+"name": "サレジアーニ"
+},
+"Kapucínska": {
+"name": "カプツィーンスカ"
+},
+"Balvany": {
+"name": "バルヴァニ"
+},
+"Bratislava-Slovany": {
+"name": "ブラチスラヴァ・スロヴァニ"
+},
+"Hadovce": {
+"name": "ハドフツェ"
+},
+"Kameničná": {
+"name": "カメニチナー"
+},
+"Komárno škola": {
+"name": "コマールノ・シュコラ"
+},
+"Malé Tŕnie": {
+"name": "マレー・トルニエ"
+},
+"Čalovec": {
+"name": "チャロヴェツ"
+},
+"Plavecký Mikuláš": {
+"name": "プラヴェキー・ミクラーシュ"
+},
+"Boleráz": {
+"name": "ボレラース"
+},
+"Bratislava predmestie": {
+"name": "ブラチスラヴァ・郊外"
+},
+"Bratislava-Rača": {
+"name": "ブラチスラヴァ・ラチャ"
+},
+"Bíňa": {
+"name": "ビーニャ"
+},
+"Dolné Krškany": {
+"name": "ドルネー・クルシュカニ"
+},
+"Dolný Štál": {
+"name": "ドルニー・シュタール"
+},
+"Dunajská Streda": {
+"name": "ドゥナイスカー・ストレダ"
+},
+"Gbely zastávka": {
+"name": "グベリ停留所"
+},
+"Hlohovec": {
+"name": "フロホヴェツ"
+},
+"Hronský Beňadik": {
+"name": "フロンスキー・ベニャジク"
+},
+"Hul": {
+"name": "フル"
+},
+"Jablonica": {
+"name": "ヤブロニツァ"
+},
+"Komárno": {
+"name": "コマールノ"
+},
+"Komárno závody": {
+"name": "コマールノ・ザーヴォディ"
+},
+"Križovany nad Dudváhom": {
+"name": "クリジョヴァニ・ナト・ドゥドヴァーホム"
+},
+"Kľačany": {
+"name": "クラチャニ"
+},
+"Lehnice": {
+"name": "レフニツェ"
+},
+"Leopoldov zastávka": {
+"name": "レオポルドフ停留所"
+},
+"Malá Maňa": {
+"name": "マラー・マニャ"
+},
+"Nemčanka": {
+"name": "ネムチャンカ"
+},
+"Nová Baňa": {
+"name": "ノヴァー・バニャ"
+},
+"Pezinok": {
+"name": "ペジノク"
+},
+"Rybany": {
+"name": "リバニ"
+},
+"Siladice": {
+"name": "シラジツェ"
+},
+"Smolenice": {
+"name": "スモレニツェ"
+},
+"Tlmače": {
+"name": "トルマチェ"
+},
+"Topoľčianky": {
+"name": "トポルチャンキ"
+},
+"Trenčianska Turná": {
+"name": "トレンチャンスカ・トゥルナー"
+},
+"Veľké Bielice": {
+"name": "ヴェルケー・ビェリツェ"
+},
+"Veľké Kostoľany": {
+"name": "ヴェルケー・コストラニ"
+},
+"Veľké Leváre": {
+"name": "ヴェルケー・レヴァーレ"
+},
+"Veľký Meder": {
+"name": "ヴェルキー・メデル"
+},
+"Vráble": {
+"name": "ヴラーブレ"
+},
+"Zemianska Olča": {
+"name": "ゼミャンスカ・オルチャ"
+},
+"Zemianske Kostoľany": {
+"name": "ゼミャンスケ・コストラニ"
+},
+"Úľany nad Žitavou": {
+"name": "ウーラニ・ナト・ジタヴォウ"
+},
+"Čab-Sila": {
+"name": "チャプ・シラ"
+},
+"Čachtice": {
+"name": "チャフティツェ"
+},
+"Šenkvice": {
+"name": "シェンクヴィツェ"
+},
+"Horné Srnie": {
+"name": "ホルネー・スルニエ"
+},
+"Nemšová": {
+"name": "ネムショヴァー"
+},
+"Ladce": {
+"name": "ラドツェ"
+},
+"Púchov": {
+"name": "プーホフ"
+},
+"Považská Bystrica": {
+"name": "ポヴァジュスカー・ビストリツァ"
+},
+"Tupá": {
+"name": "トゥパー"
+},
+"Žarnovica": {
+"name": "ジャルノヴィツァ"
+},
+"Malé Straciny": {
+"name": "マレー・ストラツィニ"
+},
+"Žiar nad Hronom": {
+"name": "ジャル・ナト・フロノム"
+},
+"Žiar nad Hronom zastávka": {
+"name": "ジャル・ナト・フロノム停留所"
+},
+"Blhovce": {
+"name": "ブルホフツェ"
+},
+"Fiľakovo": {
+"name": "フィラコヴォ"
+},
+"Kalinovo": {
+"name": "カリノヴォ"
+},
+"Maša": {
+"name": "マシャ"
+},
+"Poltár": {
+"name": "ポルタール"
+},
+"Stožok": {
+"name": "ストジョク"
+},
+"Vígľaš": {
+"name": "ヴィーグラシュ"
+},
+"Zvolen osobná stanica": {
+"name": "ズヴォレン・オソブナー駅"
+},
+"Hnúšťa zastávka": {
+"name": "フヌーシュチャ停留所"
+},
+"Hutníky": {
+"name": "フトニーキ"
+},
+"Lubeník": {
+"name": "ルベニーク"
+},
+"Michaľany": {
+"name": "ミハラニ"
+},
+"Plešivec": {
+"name": "プレシヴェツ"
+},
+"Streda nad Bodrogom": {
+"name": "ストレダ・ナト・ボドロゴム"
+},
+"Tisovec": {
+"name": "ティソヴェツ"
+},
+"Tornaľa": {
+"name": "トルナラ"
+},
+"Utekáč": {
+"name": "ウテカーチ"
+},
+"Vojany ŠRT": {
+"name": "ヴォヤニ・シュルト"
+},
+"Zlatno": {
+"name": "ズラトノ"
+},
+"Čerhov": {
+"name": "チェルホフ"
+},
+"Čečejovce": {
+"name": "チェチェヨフツェ"
+},
+"Čierna nad Tisou ŠRT": {
+"name": "チエルナ・ナト・チソウ・シュルト"
+},
+"Trebišov ŠRT": {
+"name": "トレビショフ・シュルト"
+},
+"Handlová": {
+"name": "ハンドロヴァー"
+},
+"Barca": {
+"name": "バルツァ"
+},
+"Betliar": {
+"name": "ベトリャル"
+},
+"Bystré": {
+"name": "ビストレー"
+},
+"Dobšiná": {
+"name": "ドプシナー"
+},
+"Dvorianky": {
+"name": "ドヴォリャンキ"
+},
+"Gelnica": {
+"name": "ゲルニツァ"
+},
+"Hatalov": {
+"name": "ハタロフ"
+},
+"Jasov": {
+"name": "ヤソフ"
+},
+"Kapušany pri Prešove": {
+"name": "カプシャニ・プリ・プレショヴェ"
+},
+"Krompachy": {
+"name": "クロンパヒ"
+},
+"Margecany": {
+"name": "マルゲツァニ"
+},
+"Markušovce": {
+"name": "マルクショフツェ"
+},
+"Michalovce": {
+"name": "ミハロフツェ"
+},
+"Mníšek nad Hnilcom": {
+"name": "ムニーシェク・ナト・フニルツォム"
+},
+"Muráň": {
+"name": "ムラーニ"
+},
+"Nižná Slaná": {
+"name": "ニジュナー・スラナー"
+},
+"Ochtiná": {
+"name": "オフティナー"
+},
+"Parchovany": {
+"name": "パルホヴァニ"
+},
+"Polomka": {
+"name": "ポロムカ"
+},
+"Prakovce": {
+"name": "プラコフツェ"
+},
+"Prešov": {
+"name": "プレショウ"
+},
+"Prešov mesto": {
+"name": "プレショウ・市内"
+},
+"Slavošovce": {
+"name": "スラヴォショフツェ"
+},
+"Snina": {
+"name": "スニナ"
+},
+"Spišská Nová Ves": {
+"name": "スピシュスカー・ノヴァー・ヴェス"
+},
+"Spišské Vlachy": {
+"name": "スピシュスケー・ヴラヒ"
+},
+"Stakčín": {
+"name": "スタクチーン"
+},
+"Vranov nad Topľou predmestie": {
+"name": "ヴラノフ・ナト・トプロウ・郊外"
+},
+"Šarišské Lúky": {
+"name": "シャリシュスケー・ルーキ"
+},
+"Bytča": {
+"name": "ビトチャ"
+},
+"Bytčica": {
+"name": "ビトチツァ"
+},
+"Dolný Hričov": {
+"name": "ドルニー・フリチョフ"
+},
+"Istebné": {
+"name": "イステブネー"
+},
+"Kysucké Nové Mesto": {
+"name": "キスケー・ノヴェー・メスト"
+},
+"Levoča": {
+"name": "レヴォチャ"
+},
+"Liptovský Mikuláš": {
+"name": "リプトフスキー・ミクラーシュ"
+},
+"Martin": {
+"name": "マルティン"
+},
+"Oravský Podzámok": {
+"name": "オラフスキー・ポドザーモク"
+},
+"Podolínec": {
+"name": "ポドリーネツ"
+},
+"Poprad-Spišská Sobota": {
+"name": "ポプラト・スピシュスカー・ソボタ"
+},
+"Porúbka": {
+"name": "ポループカ"
+},
+"Priekopa": {
+"name": "プリエコパ"
+},
+"Prievidza nákladná stanica": {
+"name": "プリエヴィドザ・ナークラドナー駅"
+},
+"Príbovce-Rakovo": {
+"name": "プリーボフツェ・ラコヴォ"
+},
+"Radvaň nad Laborcom": {
+"name": "ラドヴァニ・ナト・ラボルツォム"
+},
+"Rajec": {
+"name": "ライェツ"
+},
+"Ružomberok - Hlavná stanica": {
+"name": "ルジョンベロク中央駅"
+},
+"Spišská Belá": {
+"name": "スピシュスカー・ベラー"
+},
+"Staškov": {
+"name": "スタシュコフ"
+},
+"Turany": {
+"name": "トゥラニ"
+},
+"Turzovka": {
+"name": "トゥルゾフカ"
+},
+"Tvrdošín": {
+"name": "トヴルドシーン"
+},
+"Varín": {
+"name": "ヴァリーン"
+},
+"Vrútky": {
+"name": "ヴルートキ"
+},
+"Vrútky nákladná stanica": {
+"name": "ヴルートキ・ナークラドナー駅"
+},
+"Štrbské Pleso OŽ": {
+"name": "シュトルプスケー・プレソ・オシュ"
+},
+"Poprad-Tatry": {
+"name": "ポプラト・タトリ"
+},
+"Tatranský Lieskovec": {
+"name": "タトランスキー・リエスコヴェツ"
+},
+"Štrba": {
+"name": "シュトルバ"
+},
+"Štrba OŽ": {
+"name": "シュトルバ・オシュ"
+},
+"Malacky": {
+"name": "マラキ"
+},
+"Slavošovce obec": {
+"name": "スラヴォショフツェ・村"
+},
+"Vydrník": {
+"name": "ヴィドルニーク"
+},
+"Gánovce": {
+"name": "ガーノフツェ"
+},
+"Brodno": {
+"name": "ブロドノ"
+},
+"Bratislava-Vrakuňa": {
+"name": "ブラチスラヴァ・ヴラクニャ"
+},
+"Košice": {
+"name": "コシツェ"
+},
+"Štrba zastávka": {
+"name": "シュトルバ停留所"
+},
+"Bratislava-Vinohrady": {
+"name": "ブラチスラヴァ・ヴィノフラディ"
+},
+"Vazovova": {
+"name": "ヴァゾヴォヴァ"
+},
+"Obratisko Kútiky": {
+"name": "オブラティスコ・クーティキ"
+},
+"Alekšince": {
+"name": "アレクシンツェ"
+},
+"Andač": {
+"name": "アンダチ"
+},
+"Bajč": {
+"name": "バイチ"
+},
+"Bartošova Lehôtka": {
+"name": "バルトショヴァ・レフオトカ"
+},
+"Behynce": {
+"name": "ベヒンツェ"
+},
+"Beluša": {
+"name": "ベルシャ"
+},
+"Bernolákovo": {
+"name": "ベルノラーコヴォ"
+},
+"Beša": {
+"name": "ベシャ"
+},
+"Biskupová": {
+"name": "ビスクポヴァー"
+},
+"Bodza": {
+"name": "ボドザ"
+},
+"Bolešov": {
+"name": "ボレショフ"
+},
+"Borský Mikuláš": {
+"name": "ボルスキー・ミクラーシュ"
+},
+"Borčice": {
+"name": "ボルチツェ"
+},
+"Bošany": {
+"name": "ボシャニ"
+},
+"Branč": {
+"name": "ブランチ"
+},
+"Bratislava hlavná stanica": {
+"name": "ブラチスラヴァ中央駅"
+},
+"Bratislava-Nové Mesto": {
+"name": "ブラチスラヴァ・ノヴェー・メスト"
+},
+"Bratislava-Petržalka": {
+"name": "ブラチスラヴァ・ペトルジャルカ"
+},
+"Bratislava-Vajnory": {
+"name": "ブラチスラヴァ・ヴァイノリ"
+},
+"Brestovany": {
+"name": "ブレストヴァニ"
+},
+"Brestovec": {
+"name": "ブレストヴェツ"
+},
+"Brezová pod Bradlom": {
+"name": "ブレゾヴァー・ポト・ブラドロム"
+},
+"Brezová pod Bradlom zastávka": {
+"name": "ブレゾヴァー・ポト・ブラドロム停留所"
+},
+"Brodské": {
+"name": "ブロドスケー"
+},
+"Brunovce": {
+"name": "ブルノフツェ"
+},
+"Buková": {
+"name": "ブコヴァー"
+},
+"Bystričany": {
+"name": "ビストリチャニ"
+},
+"Bzenica": {
+"name": "ブゼニツァ"
+},
+"Báhoň": {
+"name": "バーホニ"
+},
+"Bánov": {
+"name": "バーノフ"
+},
+"Bánovce nad Bebravou": {
+"name": "バーノフツェ・ナト・ベブラヴォウ"
+},
+"Bíňovce": {
+"name": "ビーニョフツェ"
+},
+"Bývalá železničná zastávka Vrakuňa": {
+"name": "ビーヴァラー・ジェレズニチナー・停留所・ヴラクニャ"
+},
+"Cerová-Lieskové": {
+"name": "ツェロヴァー・リエスコヴェー"
+},
+"Chotín": {
+"name": "ホティーン"
+},
+"Chrabrany": {
+"name": "フラブラニ"
+},
+"Chrenovec": {
+"name": "フレノヴェツ"
+},
+"Chynorany": {
+"name": "ヒノラニ"
+},
+"Cífer": {
+"name": "ツィーフェル"
+},
+"Devínske Jazero": {
+"name": "デヴィーンスケ・ヤゼロ"
+},
+"Diakovce": {
+"name": "ディアコフツェ"
+},
+"Diviaky": {
+"name": "ジヴィアキ"
+},
+"Dohňany": {
+"name": "ドフニャニ"
+},
+"Dolná Seč": {
+"name": "ドルナー・セチ"
+},
+"Dolné Hámre": {
+"name": "ドルネー・ハームレ"
+},
+"Dolné Kočkovce": {
+"name": "ドルネー・コチコフツェ"
+},
+"Dolné Naštice": {
+"name": "ドルネー・ナシュティツェ"
+},
+"Dolný Bar": {
+"name": "ドルニー・バル"
+},
+"Drahovce zastávka": {
+"name": "ドラホフツェ停留所"
+},
+"Dražovce": {
+"name": "ドラジョフツェ"
+},
+"Dubnica nad Váhom": {
+"name": "ドゥブニツァ・ナト・ヴァーホム"
+},
+"Dulov": {
+"name": "ドゥロフ"
+},
+"Dunajov": {
+"name": "ドゥナヨフ"
+},
+"Dvory nad Žitavou": {
+"name": "ドヴォリ・ナト・ジタヴォウ"
+},
+"Dyčka": {
+"name": "ディチカ"
+},
+"Galanta": {
+"name": "ガランタ"
+},
+"Gbelce": {
+"name": "グベルツェ"
+},
+"Gbely": {
+"name": "グベリ"
+},
+"Gáň": {
+"name": "ガーニ"
+},
+"Hlboké": {
+"name": "フルボケー"
+},
+"Hliník nad Hronom": {
+"name": "フリニーク・ナト・フロノム"
+},
+"Holíč nad Moravou": {
+"name": "ホリーチ・ナト・モラヴォウ"
+},
+"Horná Streda": {
+"name": "ホルナー・ストレダ"
+},
+"Horná Zlatná": {
+"name": "ホルナー・ズラトナー"
+},
+"Horná Štubňa": {
+"name": "ホルナー・シュトゥブニャ"
+},
+"Horná Štubňa obec": {
+"name": "ホルナー・シュトゥブニャ・村"
+},
+"Horná Štubňa zastávka": {
+"name": "ホルナー・シュトゥブニャ停留所"
+},
+"Horné Ozorovce": {
+"name": "ホルネー・オゾロフツェ"
+},
+"Horný Hričov": {
+"name": "ホルニー・フリチョフ"
+},
+"Horný Pial": {
+"name": "ホルニー・ピャル"
+},
+"Horovce": {
+"name": "ホロフツェ"
+},
+"Hrachovište": {
+"name": "フラホヴィシュテ"
+},
+"Hradište pod Vrátnom": {
+"name": "フラジシュテ・ポト・ヴラートノム"
+},
+"Hronské Kľačany": {
+"name": "フロンスケー・クラチャニ"
+},
+"Hurbanovo": {
+"name": "フルバノヴォ"
+},
+"Ilava": {
+"name": "イラヴァ"
+},
+"Ivanka pri Dunaji": {
+"name": "イヴァンカ・プリ・ドゥナイ"
+},
+"Ivanka pri Nitre": {
+"name": "イヴァンカ・プリ・ニトレ"
+},
+"Jablonica obec": {
+"name": "ヤブロニツァ・村"
+},
+"Jalovec": {
+"name": "ヤロヴェツ"
+},
+"Jatov": {
+"name": "ヤトフ"
+},
+"Jazernica": {
+"name": "ヤゼルニツァ"
+},
+"Jelenec": {
+"name": "イェレネツ"
+},
+"Jelšovce": {
+"name": "イェルショフツェ"
+},
+"Jesenské údolie": {
+"name": "イェセンスケー・ウードリエ"
+},
+"Kalná nad Hronom": {
+"name": "カルナー・ナト・フロノム"
+},
+"Kamanová": {
+"name": "カマノヴァー"
+},
+"Kapince": {
+"name": "カピンツェ"
+},
+"Kláštor pod Znievom": {
+"name": "クラーシュトル・ポト・ズニエヴォム"
+},
+"Klčovany": {
+"name": "クルチョヴァニ"
+},
+"Kmeťovo": {
+"name": "クメチョヴォ"
+},
+"Komjatice": {
+"name": "コミャティツェ"
+},
+"Komárno zriaďovacia stanica": {
+"name": "コマールノ・ズリャジョヴァツャ駅"
+},
+"Koniarovce": {
+"name": "コニャロフツェ"
+},
+"Konská pri Rajci": {
+"name": "コンスカー・プリ・ライツィ"
+},
+"Kopčany": {
+"name": "コプチャニ"
+},
+"Kostolná-Záriečie": {
+"name": "コストルナー・ザーリエチエ"
+},
+"Kozárovce": {
+"name": "コザーロフツェ"
+},
+"Kozárovce zastávka": {
+"name": "コザーロフツェ停留所"
+},
+"Koš": {
+"name": "コシュ"
+},
+"Košeca": {
+"name": "コシェツァ"
+},
+"Košťany nad Turcom": {
+"name": "コシュチャニ・ナト・トゥルツォム"
+},
+"Kremnica": {
+"name": "クレムニツァ"
+},
+"Kremnické Bane": {
+"name": "クレムニケー・バネ"
+},
+"Krpeľany": {
+"name": "クルペラニ"
+},
+"Krušovce": {
+"name": "クルショフツェ"
+},
+"Krásno nad Kysucou": {
+"name": "クラースノ・ナト・キスツォウ"
+},
+"Kuklov": {
+"name": "ククロフ"
+},
+"Kvetoslavov": {
+"name": "クヴェトスラヴォフ"
+},
+"Kvetoslavov zastávka": {
+"name": "クヴェトスラヴォフ停留所"
+},
+"Kátov": {
+"name": "カートフ"
+},
+"Kútniky": {
+"name": "クートニキ"
+},
+"Kúty": {
+"name": "クーティ"
+},
+"Kľače": {
+"name": "クラチェ"
+},
+"Ladice": {
+"name": "ラジツェ"
+},
+"Lednické Rovne": {
+"name": "レドニケー・ロヴネ"
+},
+"Leopoldov": {
+"name": "レオポルドフ"
+},
+"Levice": {
+"name": "レヴィツェ"
+},
+"Lietavská Lúčka": {
+"name": "リエタフスカー・ルーチカ"
+},
+"Lok": {
+"name": "ロク"
+},
+"Ludanice": {
+"name": "ルダニツェ"
+},
+"Lužianky": {
+"name": "ルジャンキ"
+},
+"Lysá pod Makytou": {
+"name": "リサー・ポト・マキトウ"
+},
+"Lúky pod Makytou": {
+"name": "ルーキ・ポト・マキトウ"
+},
+"Lúčnica nad Žitavou": {
+"name": "ルーチニツァ・ナト・ジタヴォウ"
+},
+"Madunice": {
+"name": "マドゥニツェ"
+},
+"Makov": {
+"name": "マコフ"
+},
+"Malá Paka": {
+"name": "マラー・パカ"
+},
+"Malé Ripňany": {
+"name": "マレー・リプニャニ"
+},
+"Malé Zálužie": {
+"name": "マレー・ザールジエ"
+},
+"Malý Čepčín": {
+"name": "マリー・チェプチーン"
+},
+"Martin-Sever": {
+"name": "マルティン・セヴェル"
+},
+"Martinová": {
+"name": "マルティノヴァー"
+},
+"Maňa": {
+"name": "マニャ"
+},
+"Maňa zastávka": {
+"name": "マニャ停留所"
+},
+"Melčice": {
+"name": "メルチツェ"
+},
+"Michal na Ostrove": {
+"name": "ミハル・ナ・オストロヴェ"
+},
+"Michal nad Žitavou": {
+"name": "ミハル・ナト・ジタヴォウ"
+},
+"Miloslavov": {
+"name": "ミロスラヴォフ"
+},
+"Mlynárce": {
+"name": "ムリナールツェ"
+},
+"Mníchova Lehota": {
+"name": "ムニーホヴァ・レホタ"
+},
+"Moravský Svätý Ján": {
+"name": "モラフスキー・スヴェティー・ヤーン"
+},
+"Myjava": {
+"name": "ミヤヴァ"
+},
+"Mýtna Nová Ves": {
+"name": "ミートナ・ノヴァー・ヴェス"
+},
+"Neded": {
+"name": "ネデト"
+},
+"Nedožery": {
+"name": "ネドジェリ"
+},
+"Nezbudská Lúčka-Strečno": {
+"name": "ネズブドスカー・ルーチカ・ストレチノ"
+},
+"Nitra": {
+"name": "ニトラ"
+},
+"Nitra zastávka": {
+"name": "ニトラ停留所"
+},
+"Nitrianske Pravno": {
+"name": "ニトリャンスケ・プラヴノ"
+},
+"Nižný Kelčov": {
+"name": "ニジュニー・ケルチョフ"
+},
+"Nosice": {
+"name": "ノシツェ"
+},
+"Nová Stráž": {
+"name": "ノヴァー・ストラーシュ"
+},
+"Nová Ves nad Žitavou": {
+"name": "ノヴァー・ヴェス・ナト・ジタヴォウ"
+},
+"Nová Vieska": {
+"name": "ノヴァー・ヴィェスカ"
+},
+"Nováky": {
+"name": "ノヴァーキ"
+},
+"Nové Košariská": {
+"name": "ノヴェー・コシャリスカー"
+},
+"Nové Mesto nad Váhom": {
+"name": "ノヴェー・メスト・ナト・ヴァーホム"
+},
+"Nové Sady": {
+"name": "ノヴェー・サディ"
+},
+"Nové Zámky": {
+"name": "ノヴェー・ザームキ"
+},
+"Ochodnica": {
+"name": "オホドニツァ"
+},
+"Okoličná na Ostrove": {
+"name": "オコリチナー・ナ・オストロヴェ"
+},
+"Okoč": {
+"name": "オコチ"
+},
+"Ondrochov": {
+"name": "オンドロホフ"
+},
+"Orechová Potôň": {
+"name": "オレホヴァー・ポトゥオニ"
+},
+"Oslany": {
+"name": "オスラニ"
+},
+"Ostratice": {
+"name": "オストラティツェ"
+},
+"Osuské": {
+"name": "オススケー"
+},
+"Oščadnica": {
+"name": "オシュチャドニツァ"
+},
+"Palárikovo": {
+"name": "パラーリコヴォ"
+},
+"Paprad": {
+"name": "パプラト"
+},
+"Partizánske": {
+"name": "パルティザーンスケ"
+},
+"Partizánske zastávka": {
+"name": "パルティザーンスケ停留所"
+},
+"Pezinok-Grinava": {
+"name": "ペジノク・グリナヴァ"
+},
+"Piešťany": {
+"name": "ピェシュチャニ"
+},
+"Plavecký Štvrtok": {
+"name": "プラヴェキー・シュトヴルトク"
+},
+"Plevník-Drienové": {
+"name": "プレヴニーク・ドリエノヴェー"
+},
+"Podhorany": {
+"name": "ポドホラニ"
+},
+"Podhájska": {
+"name": "ポドハーイスカ"
+},
+"Podunajské Biskupice": {
+"name": "ポドゥナイスケー・ビスクピツェ"
+},
+"Podvysoká": {
+"name": "ポドヴィソカー"
+},
+"Poluvsie": {
+"name": "ポルフシエ"
+},
+"Poriadie": {
+"name": "ポリャディエ"
+},
+"Považany": {
+"name": "ポヴァジャニ"
+},
+"Považská Teplá": {
+"name": "ポヴァジュスカー・テプラー"
+},
+"Pozba": {
+"name": "ポズバ"
+},
+"Pravenec": {
+"name": "プラヴェネツ"
+},
+"Predmier": {
+"name": "プレドミェル"
+},
+"Preseľany nad Nitrou zastávka": {
+"name": "プレセラニ・ナト・ニトロウ停留所"
+},
+"Pribeta": {
+"name": "プリベタ"
+},
+"Prievidza": {
+"name": "プリエヴィドザ"
+},
+"Pruské": {
+"name": "プルスケー"
+},
+"Psiare": {
+"name": "プシャレ"
+},
+"Pusté Úľany": {
+"name": "プステー・ウーラニ"
+},
+"Púchov zastávka": {
+"name": "プーホフ停留所"
+},
+"Púchov závody": {
+"name": "プーホフ・ザーヴォディ"
+},
+"Radava": {
+"name": "ラダヴァ"
+},
+"Radošina": {
+"name": "ラドシナ"
+},
+"Rajecké Teplice": {
+"name": "ライェケー・テプリツェ"
+},
+"Raková": {
+"name": "ラコヴァー"
+},
+"Raková-Zemanov": {
+"name": "ラコヴァー・ゼマノフ"
+},
+"Reca": {
+"name": "レツァ"
+},
+"Remäta": {
+"name": "レメタ"
+},
+"Rišňovce": {
+"name": "リシュニョフツェ"
+},
+"Rovinka": {
+"name": "ロヴィンカ"
+},
+"Rudina": {
+"name": "ルジナ"
+},
+"Rudno nad Hronom": {
+"name": "ルドノ・ナト・フロノム"
+},
+"Ruskovce": {
+"name": "ルスコフツェ"
+},
+"Rusovce": {
+"name": "ルソフツェ"
+},
+"Ráztočno": {
+"name": "ラーストチノ"
+},
+"Sedmerovec": {
+"name": "セドメロヴェツ"
+},
+"Sekule": {
+"name": "セクレ"
+},
+"Senec": {
+"name": "セネツ"
+},
+"Senica": {
+"name": "セニツァ"
+},
+"Sereď": {
+"name": "セレシュ"
+},
+"Skalica na Slovensku": {
+"name": "スカリツァ・ナ・スロヴェンスク"
+},
+"Skalité": {
+"name": "スカリテー"
+},
+"Skalité zastávka": {
+"name": "スカリテー停留所"
+},
+"Sklené pri Handlovej": {
+"name": "スクレネー・プリ・ハンドロヴェイ"
+},
+"Slažany": {
+"name": "スラジャニ"
+},
+"Slepčany": {
+"name": "スレプチャニ"
+},
+"Sládkovičovo": {
+"name": "スラードコヴィチョヴォ"
+},
+"Soblahov": {
+"name": "ソブラホフ"
+},
+"Stará Kremnička": {
+"name": "スタラー・クレムニチカ"
+},
+"Stará Turá": {
+"name": "スタラー・トゥラー"
+},
+"Staškov zastávka": {
+"name": "スタシュコフ停留所"
+},
+"Strekov": {
+"name": "ストレコフ"
+},
+"Strelenka": {
+"name": "ストレレンカ"
+},
+"Sučany": {
+"name": "スチャニ"
+},
+"Svinná": {
+"name": "スヴィンナー"
+},
+"Svrčinovec": {
+"name": "スヴルチノヴェツ"
+},
+"Svrčinovec zastávka": {
+"name": "スヴルチノヴェツ停留所"
+},
+"Svätý Jur": {
+"name": "スヴェティー・ユル"
+},
+"Tekovská Breznica": {
+"name": "テコフスカー・ブレズニツァ"
+},
+"Tekovské Lužany": {
+"name": "テコフスケー・ルジャニ"
+},
+"Tekovský Hrádok": {
+"name": "テコフスキー・フラードク"
+},
+"Tesárske Mlyňany": {
+"name": "テサールスケ・ムリニャニ"
+},
+"Tešedíkovo": {
+"name": "テシェジーコヴォ"
+},
+"Topoľnica": {
+"name": "トポルニツァ"
+},
+"Topoľčany": {
+"name": "トポルチャニ"
+},
+"Trenčianske Bohuslavice": {
+"name": "トレンチャンスケ・ボフスラヴィツェ"
+},
+"Trenčianske Jastrabie": {
+"name": "トレンチャンスケ・ヤストラビェ"
+},
+"Trenčín": {
+"name": "トレンチーン"
+},
+"Trenčín predmestie": {
+"name": "トレンチーン・郊外"
+},
+"Trenčín-Opatová": {
+"name": "トレンチーン・オパトヴァー"
+},
+"Trenčín-Zlatovce": {
+"name": "トレンチーン・ズラトフツェ"
+},
+"Trnava": {
+"name": "トルナヴァ"
+},
+"Trnava predmestie": {
+"name": "トルナヴァ・郊外"
+},
+"Trnovec nad Váhom": {
+"name": "トルノヴェツ・ナト・ヴァーホム"
+},
+"Turzovka zastávka": {
+"name": "トゥルゾフカ停留所"
+},
+"Turček": {
+"name": "トゥルチェク"
+},
+"Turčianske Teplice": {
+"name": "トゥルチャンスケ・テプリツェ"
+},
+"Tvrdošovce": {
+"name": "トヴルドショフツェ"
+},
+"Vaďovce": {
+"name": "ヴァジョフツェ"
+},
+"Veľká Paka": {
+"name": "ヴェルカー・パカ"
+},
+"Veľké Blahovo": {
+"name": "ヴェルケー・ブラホヴォ"
+},
+"Veľké Kozmálovce": {
+"name": "ヴェルケー・コズマーロフツェ"
+},
+"Veľké Ripňany": {
+"name": "ヴェルケー・リプニャニ"
+},
+"Veľké Uherce": {
+"name": "ヴェルケー・ウヘルツェ"
+},
+"Veľký Biel": {
+"name": "ヴェルキー・ビェル"
+},
+"Veľký Kýr": {
+"name": "ヴェルキー・キール"
+},
+"Višňové": {
+"name": "ヴィシュニョヴェー"
+},
+"Vlčany": {
+"name": "ヴルチャニ"
+},
+"Volkovce": {
+"name": "ヴォルコフツェ"
+},
+"Voznica": {
+"name": "ヴォズニツァ"
+},
+"Vrbovce": {
+"name": "ヴルボフツェ"
+},
+"Vrbovce zastávka": {
+"name": "ヴルボフツェ停留所"
+},
+"Vysoká nad Kysucou": {
+"name": "ヴィソカー・ナト・キスツォウ"
+},
+"Výhybňa Slanský Dvor": {
+"name": "ヴィーヒブニャ・スランスキー・ドヴォル"
+},
+"Výčapy-Opatovce": {
+"name": "ヴィーチャピ・オパトフツェ"
+},
+"Zbehy": {
+"name": "ズベヒ"
+},
+"Zbehy obec": {
+"name": "ズベヒ・村"
+},
+"Zbyňov": {
+"name": "ズビニョフ"
+},
+"Zlatná na Ostrove": {
+"name": "ズラトナー・ナ・オストロヴェ"
+},
+"Zlaté Moravce": {
+"name": "ズラテー・モラフツェ"
+},
+"Zlaté Moravce závody": {
+"name": "ズラテー・モラフツェ・ザーヴォディ"
+},
+"Zlaté Moravce-Prílepy": {
+"name": "ズラテー・モラフツェ・プリーレピ"
+},
+"Záriečie": {
+"name": "ザーリエチエ"
+},
+"Závod": {
+"name": "ザーヴォト"
+},
+"Čab-Sila zastávka": {
+"name": "チャプ・シラ停留所"
+},
+"Čadca": {
+"name": "チャドツァ"
+},
+"Čadca (Makovské nástupište)": {
+"name": "チャドツァ"
+},
+"Čadca mesto": {
+"name": "チャドツァ・市内"
+},
+"Čadca zastávka": {
+"name": "チャドツァ停留所"
+},
+"Čakajovce": {
+"name": "チャカヨフツェ"
+},
+"Čierne pri Čadci": {
+"name": "チエルネ・プリ・チャドツィ"
+},
+"Čierne pri Čadci zastávka": {
+"name": "チエルネ・プリ・チャドツィ停留所"
+},
+"Čierne-Polesie": {
+"name": "チエルネ・ポレシエ"
+},
+"Čremošné": {
+"name": "チレモシュネー"
+},
+"Ľudovítov": {
+"name": "ルドヴィートフ"
+},
+"Šajdíkove Humence": {
+"name": "シャイジーコヴェ・フメンツェ"
+},
+"Šaľa": {
+"name": "シャラ"
+},
+"Šaštín-Stráže": {
+"name": "シャシュティーン・ストラージェ"
+},
+"Šelpice": {
+"name": "シェルピツェ"
+},
+"Šurany": {
+"name": "シュラニ"
+},
+"Šurany zastávka": {
+"name": "シュラニ停留所"
+},
+"Šúrovce": {
+"name": "シューロフツェ"
+},
+"Šútovo-Ratkovo": {
+"name": "シュートヴォ・ラトコヴォ"
+},
+"Žabokreky nad Nitrou": {
+"name": "ジャボクレキ・ナト・ニトロウ"
+},
+"Žihárec": {
+"name": "ジハーレツ"
+},
+"Žihárec zastávka": {
+"name": "ジハーレツ停留所"
+},
+"Žilina osobná stanica": {
+"name": "ジリナ・オソブナー駅"
+},
+"Žilina predmestie": {
+"name": "ジリナ・郊外"
+},
+"Žilina-Solinky": {
+"name": "ジリナ・ソリンキ"
+},
+"Žilina-Teplička tranzitná skupina": {
+"name": "ジリナ・テプリチカ・トランジトナー・スクピナ"
+},
+"Žilina-Záriečie": {
+"name": "ジリナ・ザーリエチエ"
+},
+"Žirany": {
+"name": "ジラニ"
+},
+"Skalité pod Poľanou": {
+"name": "スカリテー・ポト・ポラノウ"
+},
+"Skalité-Kudlov": {
+"name": "スカリテー・クドロフ"
+},
+"Skalité-Serafínov": {
+"name": "スカリテー・セラフィーノフ"
+},
+"Kraľovany": {
+"name": "クラロヴァニ"
+},
+"Kraľovany zastávka": {
+"name": "クラロヴァニ停留所"
+},
+"Párnica": {
+"name": "パールニツァ"
+},
+"Stankovany": {
+"name": "スタンコヴァニ"
+},
+"Ľubochňa": {
+"name": "ルボフニャ"
+},
+"Jastrabá": {
+"name": "ヤストラバー"
+},
+"Šášovské Podhradie": {
+"name": "シャーショフスケー・ポドフラディエ"
+},
+"Bíňa zastávka": {
+"name": "ビーニャ停留所"
+},
+"Harmanec jaskyňa": {
+"name": "ハルマネツ・鍾乳洞"
+},
+"Hronovce": {
+"name": "フロノフツェ"
+},
+"Mužla": {
+"name": "ムジュラ"
+},
+"Pohronský Ruskov": {
+"name": "ポフロンスキー・ルスコフ"
+},
+"Čata": {
+"name": "チャタ"
+},
+"Želiezovce": {
+"name": "ジェリエゾフツェ"
+},
+"Bielovce": {
+"name": "ビェロフツェ"
+},
+"Dolný Harmanec": {
+"name": "ドルニー・ハルマネツ"
+},
+"Dudince": {
+"name": "ドゥジンツェ"
+},
+"Harmanec": {
+"name": "ハルマネツ"
+},
+"Ipeľský Sokolec": {
+"name": "イペルスキー・ソコレツ"
+},
+"Jalná": {
+"name": "ヤルナー"
+},
+"Kamenný Most nad Hronom": {
+"name": "カメンニー・モスト・ナト・フロノム"
+},
+"Kamenín": {
+"name": "カメニーン"
+},
+"Pastovce": {
+"name": "パストフツェ"
+},
+"Trnavá Hora": {
+"name": "トルナヴァー・ホラ"
+},
+"Vyškovce nad Ipľom": {
+"name": "ヴィシュコフツェ・ナト・イプロム"
+},
+"Zalaba": {
+"name": "ザラバ"
+},
+"Štúrovo": {
+"name": "シュトゥーロヴォ"
+},
+"Štúrovo tranzitná skupina": {
+"name": "シュトゥーロヴォ・トランジトナー・スクピナ"
+},
+"Dvorníky": {
+"name": "ドヴォルニーキ"
+},
+"Hontianske Tesáre": {
+"name": "ホンティアンスケ・テサーレ"
+},
+"Slatina": {
+"name": "スラティナ"
+},
+"Terany": {
+"name": "テラニ"
+},
+"Uľanka": {
+"name": "ウランカ"
+},
+"Švošov": {
+"name": "シュヴォショフ"
+},
+"Veličná": {
+"name": "ヴェリチナー"
+},
+"Dolný Kubín zastávka": {
+"name": "ドルニー・クビーン停留所"
+},
+"Dolný Kubín": {
+"name": "ドルニー・クビーン"
+},
+"Mokraď": {
+"name": "モクラシュ"
+},
+"Hrboltová": {
+"name": "フルボルトヴァー"
+},
+"Kostiviarska": {
+"name": "コスティヴィアルスカ"
+},
+"Banská Bystrica mesto": {
+"name": "バンスカー・ビストリツァ・市内"
+},
+"Chľaba zastávka": {
+"name": "フラバ停留所"
+},
+"Hrkovce": {
+"name": "フルコフツェ"
+},
+"Radvaň": {
+"name": "ラドヴァニ"
+},
+"Hontianske Nemce": {
+"name": "ホンティアンスケ・ネムツェ"
+},
+"Banská Bystrica": {
+"name": "バンスカー・ビストリツァ"
+},
+"Devičie": {
+"name": "デヴィチエ"
+},
+"Domaníky": {
+"name": "ドマニーキ"
+},
+"Ružomberok-Rybárpole": {
+"name": "ルジョンベロク・リバールポレ"
+},
+"Breziny": {
+"name": "ブレジニ"
+},
+"Babiná": {
+"name": "バビナー"
+},
+"Bzovská Lehôtka": {
+"name": "ブゾフスカー・レフオトカ"
+},
+"Bzovík": {
+"name": "ブゾヴィーク"
+},
+"Dobrá Niva": {
+"name": "ドブラー・ニヴァ"
+},
+"Dobrá Niva zastávka": {
+"name": "ドブラー・ニヴァ停留所"
+},
+"Hronsek": {
+"name": "フロンセク"
+},
+"Krupina": {
+"name": "クルピナ"
+},
+"Krupina predmestie": {
+"name": "クルピナ・郊外"
+},
+"Podzámčok": {
+"name": "ポドザームチョク"
+},
+"Sliač kúpele": {
+"name": "スリャチ・温泉"
+},
+"Sása-Pliešovce": {
+"name": "サーサ・プリエショフツェ"
+},
+"Veľká Lúka": {
+"name": "ヴェルカー・ルーカ"
+},
+"Vlkanová": {
+"name": "ヴルカノヴァー"
+},
+"Zvolen mesto": {
+"name": "ズヴォレン・市内"
+},
+"Zvolen nákladná stanica": {
+"name": "ズヴォレン・ナークラドナー駅"
+},
+"Šahy": {
+"name": "シャヒ"
+},
+"Slovenská Ľupča-Príboj": {
+"name": "スロヴェンスカー・ルプチャ・プリーボイ"
+},
+"Šalková": {
+"name": "シャルコヴァー"
+},
+"Bziny": {
+"name": "ブジニ"
+},
+"Ružomberok": {
+"name": "ルジョンベロク"
+},
+"Slovenská Ľupča": {
+"name": "スロヴェンスカー・ルプチャ"
+},
+"Lučatín": {
+"name": "ルチャティーン"
+},
+"Pstruša": {
+"name": "プストルシャ"
+},
+"Zvolenská Slatina": {
+"name": "ズヴォレンスカー・スラティナ"
+},
+"Medzibrod": {
+"name": "メドジブロト"
+},
+"Veľký Krtíš": {
+"name": "ヴェルキー・クルティーシュ"
+},
+"Ľubietová": {
+"name": "ルビェトヴァー"
+},
+"Brusno kúpele": {
+"name": "ブルスノ・温泉"
+},
+"Lisková zastávka": {
+"name": "リスコヴァー停留所"
+},
+"Medzibrodie nad Oravou": {
+"name": "メドジブロディエ・ナト・オラヴォウ"
+},
+"Oravský Podzámok zastávka": {
+"name": "オラフスキー・ポドザーモク停留所"
+},
+"Liptovská Teplá": {
+"name": "リプトフスカー・テプラー"
+},
+"Horná Lehota": {
+"name": "ホルナー・レホタ"
+},
+"Sedliacka Dubová": {
+"name": "セドリャカ・ドゥボヴァー"
+},
+"Dlhá nad Oravou": {
+"name": "ドルハー・ナト・オラヴォウ"
+},
+"Krivá": {
+"name": "クリヴァー"
+},
+"Podbiel": {
+"name": "ポドビェル"
+},
+"Detva": {
+"name": "デトヴァ"
+},
+"Nemecká": {
+"name": "ネメカー"
+},
+"Dubová": {
+"name": "ドゥボヴァー"
+},
+"Kriváň": {
+"name": "クリヴァーニ"
+},
+"Podkriváň": {
+"name": "ポドクリヴァーニ"
+},
+"Predajná": {
+"name": "プレダイナー"
+},
+"Liptovské Vlachy": {
+"name": "リプトフスケー・ヴラヒ"
+},
+"Lopej": {
+"name": "ロペイ"
+},
+"Nižná": {
+"name": "ニジュナー"
+},
+"Krásna Hôrka": {
+"name": "クラースナ・フオルカ"
+},
+"Výh. Paludza": {
+"name": "ヴィーフ・パルドザ"
+},
+"Podbrezová": {
+"name": "ポドブレゾヴァー"
+},
+"Trstená": {
+"name": "トルステナー"
+},
+"Okoličné": {
+"name": "オコリチネー"
+},
+"Podtureň": {
+"name": "ポドトゥレニ"
+},
+"Valaská": {
+"name": "ヴァラスカー"
+},
+"Brezno": {
+"name": "ブレズノ"
+},
+"Píla": {
+"name": "ピーラ"
+},
+"Brezno mesto": {
+"name": "ブレズノ・市内"
+},
+"Mýtna": {
+"name": "ミートナ"
+},
+"Brezno-Halny": {
+"name": "ブレズノ・ハルニ"
+},
+"Bušince": {
+"name": "ブシンツェ"
+},
+"Lovinobaňa": {
+"name": "ロヴィノバニャ"
+},
+"Lovinobaňa zastávka": {
+"name": "ロヴィノバニャ停留所"
+},
+"Podrečany": {
+"name": "ポドレチャニ"
+},
+"Liptovský Hrádok": {
+"name": "リプトフスキー・フラードク"
+},
+"Bujakovo zastávka": {
+"name": "ブヤコヴォ停留所"
+},
+"Kráľova Lehota": {
+"name": "クラーロヴァ・レホタ"
+},
+"Brezno-Rohozná": {
+"name": "ブレズノ・ロホズナー"
+},
+"Beňuš": {
+"name": "ベニシュ"
+},
+"Cinobaňa": {
+"name": "ツィノバニャ"
+},
+"Gašparovo": {
+"name": "ガシュパロヴォ"
+},
+"Katarínska Huta": {
+"name": "カタリーンスカ・フタ"
+},
+"Tomášovce": {
+"name": "トマーショフツェ"
+},
+"Kalonda": {
+"name": "カロンダ"
+},
+"Lučenec": {
+"name": "ルチェネツ"
+},
+"Michalová zastávka": {
+"name": "ミハロヴァー停留所"
+},
+"Mikušovce": {
+"name": "ミクショフツェ"
+},
+"Mládzovo": {
+"name": "ムラードゾヴォ"
+},
+"Opatová pri Lučenci": {
+"name": "オパトヴァー・プリ・ルチェンツィ"
+},
+"Rapovce": {
+"name": "ラポフツェ"
+},
+"Veľká Ves": {
+"name": "ヴェルカー・ヴェス"
+},
+"Breznička": {
+"name": "ブレズニチカ"
+},
+"Holiša": {
+"name": "ホリシャ"
+},
+"Michalová": {
+"name": "ミハロヴァー"
+},
+"Pohronská Polhora": {
+"name": "ポフロンスカー・ポルホラ"
+},
+"Prša": {
+"name": "プルシャ"
+},
+"Slaná Lehota": {
+"name": "スラナー・レホタ"
+},
+"Zelené": {
+"name": "ゼレネー"
+},
+"České Brezovo": {
+"name": "チェスケー・ブレゾヴォ"
+},
+"Belina": {
+"name": "ベリナ"
+},
+"Fiľakovo zastávka": {
+"name": "フィラコヴォ停留所"
+},
+"Kokava nad Rimavicou - Liešnica": {
+"name": "コカヴァ・ナト・リマヴィツォウ・リエシュニツァ"
+},
+"Radzovce": {
+"name": "ラドゾフツェ"
+},
+"Šiatorská Bukovinka": {
+"name": "シャトルスカー・ブコヴィンカ"
+},
+"Bacúch": {
+"name": "バツーフ"
+},
+"Kokava nad Rimavicou": {
+"name": "コカヴァ・ナト・リマヴィツォウ"
+},
+"Zbojská": {
+"name": "ズボイスカー"
+},
+"Šíd": {
+"name": "シート"
+},
+"Hajnáčka": {
+"name": "ハイナーチカ"
+},
+"Tisovec-Bánovo": {
+"name": "ティソヴェツ・バーノヴォ"
+},
+"Čamovce": {
+"name": "チャモフツェ"
+},
+"Gortva": {
+"name": "ゴルトヴァ"
+},
+"Hačava": {
+"name": "ハチャヴァ"
+},
+"Hačava skálie": {
+"name": "ハチャヴァ・スカーリエ"
+},
+"Hnúšťa": {
+"name": "フヌーシュチャ"
+},
+"Hodejov": {
+"name": "ホデヨフ"
+},
+"Hrachovo": {
+"name": "フラホヴォ"
+},
+"Jesenské": {
+"name": "イェセンスケー"
+},
+"Kociha": {
+"name": "コツィハ"
+},
+"Likier": {
+"name": "リキエル"
+},
+"Nižný Skálnik": {
+"name": "ニジュニー・スカールニク"
+},
+"Rimavská Baňa": {
+"name": "リマフスカー・バニャ"
+},
+"Rimavská Píla": {
+"name": "リマフスカー・ピーラ"
+},
+"Rimavská Sobota": {
+"name": "リマフスカー・ソボタ"
+},
+"Rimavské Brezovo": {
+"name": "リマフスケー・ブレゾヴォ"
+},
+"Rimavské Janovce obec": {
+"name": "リマフスケー・ヤノフツェ・村"
+},
+"Rimavské Zalužany": {
+"name": "リマフスケー・ザルジャニ"
+},
+"Tisovec závody": {
+"name": "ティソヴェツ・ザーヴォディ"
+},
+"Veľké Teriakovce": {
+"name": "ヴェルケー・テリャコフツェ"
+},
+"Čerenčany": {
+"name": "チェレンチャニ"
+},
+"Rimavské Janovce": {
+"name": "リマフスケー・ヤノフツェ"
+},
+"Polomka - Hámor": {
+"name": "ポロムカ・ハーモル"
+},
+"Tisovec mesto": {
+"name": "ティソヴェツ・市内"
+},
+"Závadka nad Hronom obec": {
+"name": "ザーヴァドカ・ナト・フロノム・村"
+},
+"Závadka nad Hronom zastávka": {
+"name": "ザーヴァドカ・ナト・フロノム停留所"
+},
+"Heľpa": {
+"name": "ヘルパ"
+},
+"Východná": {
+"name": "ヴィーホドナー"
+},
+"Pohorelská Maša": {
+"name": "ポホレルスカー・マシャ"
+},
+"Pohorelá": {
+"name": "ポホレラー"
+},
+"Važec": {
+"name": "ヴァジェツ"
+},
+"Nová Maša": {
+"name": "ノヴァー・マシャ"
+},
+"Vaľkovňa": {
+"name": "ヴァルコヴニャ"
+},
+"Muránska Dlhá Lúka": {
+"name": "ムラーンスカ・ドルハー・ルーカ"
+},
+"Jesenské zastávka": {
+"name": "イェセンスケー停留所"
+},
+"Revúca": {
+"name": "レヴーツァ"
+},
+"Červená Skala": {
+"name": "チェルヴェナー・スカラ"
+},
+"Mokrá Lúka": {
+"name": "モクラー・ルーカ"
+},
+"Dubovec": {
+"name": "ドゥボヴェツ"
+},
+"Revúcka Lehota": {
+"name": "レヴーカ・レホタ"
+},
+"Telgárt": {
+"name": "テルガールト"
+},
+"Svit": {
+"name": "スヴィト"
+},
+"Tatranská Lomnica zastávka": {
+"name": "タトランスカー・ロムニツァ停留所"
+},
+"Veľká Lomnica-Golf": {
+"name": "ヴェルカー・ロムニツァ・ゴルフ"
+},
+"Studený Potok": {
+"name": "ストゥデニー・ポトク"
+},
+"Huncovce": {
+"name": "フンツォフツェ"
+},
+"Matejovce pri Poprade": {
+"name": "マテヨフツェ・プリ・ポプラデ"
+},
+"Podhorany pri Kežmarku": {
+"name": "ポドホラニ・プリ・ケジュマルク"
+},
+"Toporec": {
+"name": "トポレツ"
+},
+"Veľká Lomnica": {
+"name": "ヴェルカー・ロムニツァ"
+},
+"Bušovce": {
+"name": "ブショフツェ"
+},
+"Forbasy": {
+"name": "フォルバシ"
+},
+"Kežmarok": {
+"name": "ケジュマロク"
+},
+"Kežmarok zastávka": {
+"name": "ケジュマロク停留所"
+},
+"Kežmarok-Pradiareň": {
+"name": "ケジュマロク・プラディアレニ"
+},
+"Nižné Ružbachy": {
+"name": "ニジュネー・ルジュバヒ"
+},
+"Spišská Belá zastávka": {
+"name": "スピシュスカー・ベラー停留所"
+},
+"Strážky zastávka": {
+"name": "ストラーシュキ停留所"
+},
+"Chmeľnica": {
+"name": "フメルニツァ"
+},
+"Plavnica": {
+"name": "プラヴニツァ"
+},
+"Stará Ľubovňa": {
+"name": "スタラー・ルボヴニャ"
+},
+"Hromoš": {
+"name": "フロモシュ"
+},
+"Orlov": {
+"name": "オルロフ"
+},
+"Plaveč": {
+"name": "プラヴェチ"
+},
+"Čirč": {
+"name": "チルチ"
+},
+"Ďurková": {
+"name": "ジュルコヴァー"
+},
+"Ľubotín": {
+"name": "ルボティーン"
+},
+"Bardejov": {
+"name": "バルデヨフ"
+},
+"Hertník": {
+"name": "ヘルトニーク"
+},
+"Krivany": {
+"name": "クリヴァニ"
+},
+"Kľušov": {
+"name": "クルショフ"
+},
+"Pusté Pole": {
+"name": "プステー・ポレ"
+},
+"Šiba": {
+"name": "シバ"
+},
+"Bartošovce": {
+"name": "バルトショフツェ"
+},
+"Demjata": {
+"name": "デミャタ"
+},
+"Demjata obec": {
+"name": "デミャタ・村"
+},
+"Fulianka": {
+"name": "フリャンカ"
+},
+"Hankovce": {
+"name": "ハンコフツェ"
+},
+"Hrabovec nad Laborcom": {
+"name": "フラボヴェツ・ナト・ラボルツォム"
+},
+"Koškovce": {
+"name": "コシュコフツェ"
+},
+"Krásny Brod": {
+"name": "クラースニ・ブロト"
+},
+"Lada": {
+"name": "ラダ"
+},
+"Lipany": {
+"name": "リパニ"
+},
+"Lipníky": {
+"name": "リプニーキ"
+},
+"Medzilaborce": {
+"name": "メドジラボルツェ"
+},
+"Medzilaborce mesto": {
+"name": "メドジラボルツェ・市内"
+},
+"Monastyr": {
+"name": "モナスティル"
+},
+"Nižná Šebastová": {
+"name": "ニジュナー・シェバストヴァー"
+},
+"Nižné Čabiny": {
+"name": "ニジュネー・チャビニ"
+},
+"Orkucany": {
+"name": "オルクツァニ"
+},
+"Pavlovce": {
+"name": "パヴロフツェ"
+},
+"Pečovská Nová Ves": {
+"name": "ペチョフスカー・ノヴァー・ヴェス"
+},
+"Raslavice": {
+"name": "ラスラヴィツェ"
+},
+"Rožkovany": {
+"name": "ロシュコヴァニ"
+},
+"Sabinov": {
+"name": "サビノフ"
+},
+"Sukov": {
+"name": "スコフ"
+},
+"Tulčík": {
+"name": "トゥルチーク"
+},
+"Vaniškovce": {
+"name": "ヴァニシュコフツェ"
+},
+"Veľký Šariš": {
+"name": "ヴェルキー・シャリシュ"
+},
+"Volica": {
+"name": "ヴォリツァ"
+},
+"Vyšné Čabiny": {
+"name": "ヴィシュネー・チャビニ"
+},
+"Zbudské Dlhé": {
+"name": "ズブドスケー・ドルヘー"
+},
+"Červenica": {
+"name": "チェルヴェニツァ"
+},
+"Šarišské Michaľany": {
+"name": "シャリシュスケー・ミハラニ"
+},
+"Belá nad Cirochou": {
+"name": "ベラー・ナト・ツィロホウ"
+},
+"Brekov": {
+"name": "ブレコフ"
+},
+"Dlhé nad Cirochou": {
+"name": "ドルヘー・ナト・ツィロホウ"
+},
+"Dlhé nad Cirochou obec": {
+"name": "ドルヘー・ナト・ツィロホウ・村"
+},
+"Drienovská Nová Ves": {
+"name": "ドリエノフスカー・ノヴァー・ヴェス"
+},
+"Haniska pri Prešove": {
+"name": "ハニスカ・プリ・プレショヴェ"
+},
+"Hanušovce nad Topľou": {
+"name": "ハヌショフツェ・ナト・トプロウ"
+},
+"Hanušovce nad Topľou mesto": {
+"name": "ハヌショフツェ・ナト・トプロウ・市内"
+},
+"Hažín nad Cirochou": {
+"name": "ハジーン・ナト・ツィロホウ"
+},
+"Hencovce": {
+"name": "ヘンツォフツェ"
+},
+"Hlinné": {
+"name": "フリンネー"
+},
+"Humenné": {
+"name": "フメンネー"
+},
+"Humenné mesto": {
+"name": "フメンネー・市内"
+},
+"Kamenica nad Cirochou": {
+"name": "カメニツァ・ナト・ツィロホウ"
+},
+"Kamenica nad Cirochou dvor": {
+"name": "カメニツァ・ナト・ツィロホウ・ドヴォル"
+},
+"Kendice": {
+"name": "ケンジツェ"
+},
+"Kochanovce": {
+"name": "コハノフツェ"
+},
+"Komárany": {
+"name": "コマーラニ"
+},
+"Modra nad Cirochou": {
+"name": "モドラ・ナト・ツィロホウ"
+},
+"Nacina Ves": {
+"name": "ナツィナ・ヴェス"
+},
+"Nižný Hrabovec": {
+"name": "ニジュニー・フラボヴェツ"
+},
+"Pusté Čemerné": {
+"name": "プステー・チェメルネー"
+},
+"Snina mesto": {
+"name": "スニナ・市内"
+},
+"Snina predmestie": {
+"name": "スニナ・郊外"
+},
+"Soľ": {
+"name": "ソル"
+},
+"Spišské Podhradie": {
+"name": "スピシュスケー・ポドフラディエ"
+},
+"Strážske": {
+"name": "ストラージュスケ"
+},
+"Udavské": {
+"name": "ウダフスケー"
+},
+"Vranov - Ortáše": {
+"name": "ヴラノフ・オルターシェ"
+},
+"Vranov nad Topľou": {
+"name": "ヴラノフ・ナト・トプロウ"
+},
+"Vranovské Dlhé": {
+"name": "ヴラノフスケー・ドルヘー"
+},
+"Čierne nad Topľou": {
+"name": "チエルネ・ナト・トプロウ"
+},
+"Ľubiša": {
+"name": "ルビシャ"
+},
+"Budkovce": {
+"name": "ブドコフツェ"
+},
+"Budkovce ŠRT": {
+"name": "ブドコフツェ・シュルト"
+},
+"Bystrany na Spiši": {
+"name": "ビストラニ・ナ・スピシ"
+},
+"Bánovce nad Ondavou": {
+"name": "バーノフツェ・ナト・オンダヴォウ"
+},
+"Drahňov": {
+"name": "ドラフニョフ"
+},
+"Drienovská Nová Ves obec": {
+"name": "ドリエノフスカー・ノヴァー・ヴェス・村"
+},
+"Dúbravka": {
+"name": "ドゥーブラフカ"
+},
+"Hrinište": {
+"name": "フリニシュテ"
+},
+"Jaklovce": {
+"name": "ヤクロフツェ"
+},
+"Katúň": {
+"name": "カトゥーニ"
+},
+"Kluknava": {
+"name": "クルクナヴァ"
+},
+"Kostoľany nad Hornádom": {
+"name": "コストラニ・ナト・ホルナードム"
+},
+"Kysak": {
+"name": "キサク"
+},
+"Laškovce": {
+"name": "ラシュコフツェ"
+},
+"Levočské Lúky": {
+"name": "レヴォチスケー・ルーキ"
+},
+"Ličartovce": {
+"name": "リチャルトフツェ"
+},
+"Malá Lodina": {
+"name": "マラー・ロジナ"
+},
+"Margecany zastávka": {
+"name": "マルゲツァニ停留所"
+},
+"Maťovce": {
+"name": "マチョフツェ"
+},
+"Maťovce ŠRT": {
+"name": "マチョフツェ・シュルト"
+},
+"Michalovce zastávka": {
+"name": "ミハロフツェ停留所"
+},
+"Milhostov": {
+"name": "ミルホストフ"
+},
+"Obišovce": {
+"name": "オビショフツェ"
+},
+"Petrovce nad Laborcom": {
+"name": "ペトロフツェ・ナト・ラボルツォム"
+},
+"Richnava": {
+"name": "リフナヴァ"
+},
+"Ružín": {
+"name": "ルジーン"
+},
+"Sačurov": {
+"name": "サチュロフ"
+},
+"Sečovce": {
+"name": "セチョフツェ"
+},
+"Sečovská Polianka": {
+"name": "セチョフスカー・ポリャンカ"
+},
+"Spišské Vlachy mesto": {
+"name": "スピシュスケー・ヴラヒ・市内"
+},
+"Trebejov": {
+"name": "トレベヨフ"
+},
+"Veľká Lodina": {
+"name": "ヴェルカー・ロジナ"
+},
+"Vojčice": {
+"name": "ヴォイチツェ"
+},
+"Biel": {
+"name": "ビェル"
+},
+"Bohdanovce": {
+"name": "ボフダノフツェ"
+},
+"Borša": {
+"name": "ボルシャ"
+},
+"Chrasť nad Hornádom": {
+"name": "フラスチ・ナト・ホルナードム"
+},
+"Dobrá": {
+"name": "ドブラー"
+},
+"Gelnica mesto": {
+"name": "ゲルニツァ・市内"
+},
+"Gelnica zastávka": {
+"name": "ゲルニツァ停留所"
+},
+"Geča": {
+"name": "ゲチャ"
+},
+"Gyňov": {
+"name": "ギニョフ"
+},
+"Haniska pri Košiciach": {
+"name": "ハニスカ・プリ・コシツャフ"
+},
+"Harichovce": {
+"name": "ハリホフツェ"
+},
+"Helcmanovce": {
+"name": "ヘルツマノフツェ"
+},
+"Kalša": {
+"name": "カルシャ"
+},
+"Kechnec": {
+"name": "ケフネツ"
+},
+"Košice predmestie": {
+"name": "コシツェ・郊外"
+},
+"Krišovská Liesková": {
+"name": "クリショフスカー・リエスコヴァー"
+},
+"Krásna nad Hornádom": {
+"name": "クラースナ・ナト・ホルナードム"
+},
+"Kuzmice": {
+"name": "クズミツェ"
+},
+"Lastovce": {
+"name": "ラストフツェ"
+},
+"Letanovce": {
+"name": "レタノフツェ"
+},
+"Matejovce nad Hornádom": {
+"name": "マテヨフツェ・ナト・ホルナードム"
+},
+"Nižná Myšľa": {
+"name": "ニジュナー・ミシュラ"
+},
+"Olcnava": {
+"name": "オルツナヴァ"
+},
+"Prakovce zastávka": {
+"name": "プラコフツェ停留所"
+},
+"Pribeník": {
+"name": "プリベニーク"
+},
+"Ruskov": {
+"name": "ルスコフ"
+},
+"Seňa": {
+"name": "セニャ"
+},
+"Slanec": {
+"name": "スラネツ"
+},
+"Slančík ŠRT": {
+"name": "スランチーク・シュルト"
+},
+"Slovenské Nové Mesto": {
+"name": "スロヴェンスケー・ノヴェー・メスト"
+},
+"Smižany": {
+"name": "スミジャニ"
+},
+"Somotor": {
+"name": "ソモトル"
+},
+"Spišské Tomášovce": {
+"name": "スピシュスケー・トマーショフツェ"
+},
+"Stanča": {
+"name": "スタンチャ"
+},
+"Teplička nad Hornádom": {
+"name": "テプリチカ・ナト・ホルナードム"
+},
+"Trebišov": {
+"name": "トレビショフ"
+},
+"Trebišov zastávka": {
+"name": "トレビショフ停留所"
+},
+"Valaliky": {
+"name": "ヴァラリキ"
+},
+"Valaliky terminál": {
+"name": "ヴァラリキ・テルミナール"
+},
+"Veľaty": {
+"name": "ヴェラティ"
+},
+"Veľká Ida": {
+"name": "ヴェルカー・イダ"
+},
+"Veľké Kapušany": {
+"name": "ヴェルケー・カプシャニ"
+},
+"Veľké Kapušany zastávka": {
+"name": "ヴェルケー・カプシャニ停留所"
+},
+"Veľký Horeš": {
+"name": "ヴェルキー・ホレシュ"
+},
+"Vojany": {
+"name": "ヴォヤニ"
+},
+"Vyšná Myšľa": {
+"name": "ヴィシュナー・ミシュラ"
+},
+"Vítkovce": {
+"name": "ヴィートコフツェ"
+},
+"Úpor": {
+"name": "ウーポル"
+},
+"Čaňa": {
+"name": "チャニャ"
+},
+"Čeľovce": {
+"name": "チェロフツェ"
+},
+"Čierna nad Tisou": {
+"name": "チエルナ・ナト・チソウ"
+},
+"Čierna nad Tisou zastávka": {
+"name": "チエルナ・ナト・チソウ停留所"
+},
+"Čierna nad Tisou št. hr.": {
+"name": "チエルナ・ナト・チソウ・国・境"
+},
+"Ťahanovce": {
+"name": "チャハノフツェ"
+},
+"Žakarovce": {
+"name": "ジャカロフツェ"
+},
+"Cestice": {
+"name": "ツェスティツェ"
+},
+"Debraď": {
+"name": "デブラシュ"
+},
+"Medzev": {
+"name": "メドゼフ"
+},
+"Mokrance": {
+"name": "モクランツェ"
+},
+"Moldava nad Bodvou": {
+"name": "モルダヴァ・ナト・ボドヴォウ"
+},
+"Moldava nad Bodvou mesto": {
+"name": "モルダヴァ・ナト・ボドヴォウ・市内"
+},
+"Počkaj": {
+"name": "ポチカイ"
+},
+"Spišský Štiavnik": {
+"name": "スピシュスキー・シュティアヴニク"
+},
+"Švedlár": {
+"name": "シュヴェドラール"
+},
+"Švedlár zastávka": {
+"name": "シュヴェドラール停留所"
+},
+"Abovce": {
+"name": "アボフツェ"
+},
+"Bohúňovo": {
+"name": "ボフーニョヴォ"
+},
+"Dedinky": {
+"name": "デジンキ"
+},
+"Dobšinská Ľadová Jaskyňa": {
+"name": "ドプシンスカー・ラドヴァー・ヤスキニャ"
+},
+"Drienovec": {
+"name": "ドリエノヴェツ"
+},
+"Dvorníky-Zádiel": {
+"name": "ドヴォルニーキ・ザーディエル"
+},
+"Gemer": {
+"name": "ゲメル"
+},
+"Gemerská Hôrka": {
+"name": "ゲメルスカー・フオルカ"
+},
+"Gemerská Hôrka zastávka": {
+"name": "ゲメルスカー・フオルカ停留所"
+},
+"Gemerská Panica": {
+"name": "ゲメルスカー・パニツァ"
+},
+"Gemerská Poloma": {
+"name": "ゲメルスカー・ポロマ"
+},
+"Gemerský Milhosť": {
+"name": "ゲメルスキー・ミルホスチ"
+},
+"Gočovo": {
+"name": "ゴチョヴォ"
+},
+"Henckovce": {
+"name": "ヘンコフツェ"
+},
+"Hnilec": {
+"name": "フニレツ"
+},
+"Hrhov": {
+"name": "フルホフ"
+},
+"Hucín": {
+"name": "フツィーン"
+},
+"Jablonov nad Turňou": {
+"name": "ヤブロノフ・ナト・トゥルニョウ"
+},
+"Jelšava": {
+"name": "イェルシャヴァ"
+},
+"Jelšavská Teplica": {
+"name": "イェルシャフスカー・テプリツァ"
+},
+"Jovice": {
+"name": "ヨヴィツェ"
+},
+"Kunova Teplica": {
+"name": "クノヴァ・テプリツァ"
+},
+"Lenartovce": {
+"name": "レナルトフツェ"
+},
+"Lipovník": {
+"name": "リポヴニーク"
+},
+"Mlynky": {
+"name": "ムリンキ"
+},
+"Nadabula": {
+"name": "ナダブラ"
+},
+"Nižná Slaná obec": {
+"name": "ニジュナー・スラナー・村"
+},
+"Nálepkovo": {
+"name": "ナーレプコヴォ"
+},
+"Nálepkovo-Peklisko": {
+"name": "ナーレプコヴォ・ペクリスコ"
+},
+"Orávka": {
+"name": "オラーフカ"
+},
+"Pašková": {
+"name": "パシュコヴァー"
+},
+"Rakovec": {
+"name": "ラコヴェツ"
+},
+"Riečka": {
+"name": "リエチカ"
+},
+"Rimavská Seč": {
+"name": "リマフスカー・セチ"
+},
+"Rochovce": {
+"name": "ロホフツェ"
+},
+"Roštár": {
+"name": "ロシュタール"
+},
+"Rožňava": {
+"name": "ロジュニャヴァ"
+},
+"Rožňava mesto": {
+"name": "ロジュニャヴァ・市内"
+},
+"Rožňava predmestie": {
+"name": "ロジュニャヴァ・郊外"
+},
+"Slavec jaskyňa": {
+"name": "スラヴェツ・鍾乳洞"
+},
+"Stará Voda": {
+"name": "スタラー・ヴォダ"
+},
+"Stratená": {
+"name": "ストラテナー"
+},
+"Sykavka": {
+"name": "シカフカ"
+},
+"Tretí Hámor": {
+"name": "トレティー・ハーモル"
+},
+"Turňa nad Bodvou": {
+"name": "トゥルニャ・ナト・ボドヴォウ"
+},
+"Vernár": {
+"name": "ヴェルナール"
+},
+"Vidová": {
+"name": "ヴィドヴァー"
+},
+"Vlachovo": {
+"name": "ヴラホヴォ"
+},
+"Vlachovo obec": {
+"name": "ヴラホヴォ・村"
+},
+"Včelince": {
+"name": "フチェリンツェ"
+},
+"Čoltovo": {
+"name": "チョルトヴォ"
+},
+"Číž kúpele": {
+"name": "チーシュ・温泉"
+},
+"Štrkovec": {
+"name": "シュトルコヴェツ"
+},
+"Štítnik": {
+"name": "シュティートニク"
+},
+"Štítnik mesto": {
+"name": "シュティートニク・市内"
+}
+},
+"dropStations": [],
+"assign": [
+{
+"match": "(?!(?:Bralský\\ tunel|Bratislava\\ \\-\\ Devínska\\ Nová\\ Ves\\ \\(\\-\\ Marchegg\\)|Bratislava\\ \\-\\ št\\.\\ hranica\\ \\(\\-\\ Kittsee\\ \\-\\ Wien\\)|Bujanovský\\ tunel|Dobrá\\ Voda\\ \\-\\ Lalkova\\ skala\\ \\(pod\\ zrúcaninou\\ hradu\\)\\ \\-\\ Široká\\ \\-\\ Kút|Historická\\ lesná\\ úvraťová\\ železnica|Hrebienok\\ →\\ Starý\\ Smokovec|Hybská\\ lesná\\ železnica\\ 1943\\-1944|Jablonovský\\ tunel|Korytnička|Košická\\ detská\\ železnica|Kysucko\\-oravská\\ lesná\\ železnica|Malá\\ stanica\\ Smolenice\\ –\\ Prekážka\\ –\\ Fabrika\\ Dobrá\\ Voda|Mníšek\\ nad\\ Hnilcom\\-Smolnicka\\ Huta|Nitrianska\\ poľná\\ železnica|Oravská\\ lesná\\ železnica|Perbenyik\\ /\\ Pribeník\\ –\\ Királyhelmec\\ /\\ Kráľovský\\ Chlmec|Starý\\ Smokovec\\ →\\ Hrebienok|Tomášovská\\ spojka|Trať\\ mládeže|Tunel\\ Diel|Tunel\\ Pod\\ Poľanou|Tunel\\ Pod\\ Vlčkom|Tunel\\ pod\\ Dielikom|Zohor–Záhorská\\ Ves|bývalá\\ železnica\\ Gelnica\\ \\-\\ Smolník|\\|light_rail\\|Os\\ 81XX|\\|light_rail\\|Os\\ 82XX|\\|tram\\|TREŽ|Čiernohronská\\ železnica|Čremošniansky\\ tunel|ŽSR\\ 112:\\ Zohor\\ –\\ Plavecký\\ Mikuláš|コシツェ\\|light_rail\\|R1|コシツェ\\|light_rail\\|R2|コシツェ\\|light_rail\\|R3|コシツェ\\|light_rail\\|R4|コシツェ\\|light_rail\\|R5|コシツェ\\|light_rail\\|R6|コシツェ\\|light_rail\\|R7|コシツェ\\|tram\\|1|コシツェ\\|tram\\|2|コシツェ\\|tram\\|3|コシツェ\\|tram\\|5|コシツェ\\|tram\\|6|コシツェ\\|tram\\|7|コシツェ\\|tram\\|9|ブラチスラヴァ\\|tram\\|1|ブラチスラヴァ\\|tram\\|3|ブラチスラヴァ\\|tram\\|4|ブラチスラヴァ\\|tram\\|9|名前の登録がない廃線（スロバキア）|名前の登録がない引込線・専用線（スロバキア）|名前の登録がない計画・建設中の線（スロバキア）|名前の登録がない路面電車（スロバキア）)$).*",
+"lines": [
+[
+"ブラチスラヴァ〜トルナヴァ〜トレンチーン〜ジリナ線（ヴァーフ川の線）",
+[
+[
+17.1065,
+48.159
+],
+[
+17.114,
+48.1597
+],
+[
+17.1218,
+48.1687
+],
+[
+17.1233,
+48.1716
+],
+[
+17.1237,
+48.1799
+],
+[
+17.1261,
+48.1835
+],
+[
+17.1407,
+48.1904
+],
+[
+17.1698,
+48.2162
+],
+[
+17.1718,
+48.2173
+],
+[
+17.1872,
+48.2238
+],
+[
+17.1903,
+48.2251
+],
+[
+17.1922,
+48.2262
+],
+[
+17.1936,
+48.2272
+],
+[
+17.1976,
+48.2306
+],
+[
+17.2016,
+48.234
+],
+[
+17.2028,
+48.2351
+],
+[
+17.2037,
+48.2364
+],
+[
+17.2063,
+48.2402
+],
+[
+17.2081,
+48.242
+],
+[
+17.2097,
+48.2431
+],
+[
+17.2156,
+48.2462
+],
+[
+17.2174,
+48.2473
+],
+[
+17.2156,
+48.2462
+],
+[
+17.2115,
+48.2441
+],
+[
+17.2097,
+48.2431
+],
+[
+17.2088,
+48.2426
+],
+[
+17.2081,
+48.242
+],
+[
+17.2069,
+48.2409
+],
+[
+17.2063,
+48.2402
+],
+[
+17.2057,
+48.2395
+],
+[
+17.2037,
+48.2364
+],
+[
+17.2028,
+48.2351
+],
+[
+17.2016,
+48.234
+],
+[
+17.1977,
+48.2307
+],
+[
+17.1976,
+48.2306
+],
+[
+17.1936,
+48.2272
+],
+[
+17.1922,
+48.2262
+],
+[
+17.1913,
+48.2257
+],
+[
+17.1903,
+48.2251
+],
+[
+17.1872,
+48.2238
+],
+[
+17.1718,
+48.2173
+],
+[
+17.1708,
+48.2168
+],
+[
+17.1698,
+48.2162
+],
+[
+17.1653,
+48.2128
+],
+[
+17.1585,
+48.2069
+],
+[
+17.1653,
+48.2129
+],
+[
+17.1697,
+48.2162
+],
+[
+17.1717,
+48.2173
+],
+[
+17.1915,
+48.2258
+],
+[
+17.2015,
+48.234
+],
+[
+17.2066,
+48.2407
+],
+[
+17.2073,
+48.2414
+],
+[
+17.2088,
+48.2426
+],
+[
+17.2651,
+48.28
+],
+[
+17.2939,
+48.293
+],
+[
+17.3039,
+48.3015
+],
+[
+17.3098,
+48.3047
+],
+[
+17.3211,
+48.3073
+],
+[
+17.3312,
+48.3069
+],
+[
+17.3687,
+48.2945
+],
+[
+17.3874,
+48.2923
+],
+[
+17.4461,
+48.304
+],
+[
+17.582,
+48.3686
+],
+[
+17.5888,
+48.3702
+],
+[
+17.5964,
+48.3689
+],
+[
+17.5898,
+48.3702
+],
+[
+17.5879,
+48.3703
+],
+[
+17.5851,
+48.3698
+],
+[
+17.586,
+48.37
+],
+[
+17.5879,
+48.3703
+],
+[
+17.5888,
+48.3703
+],
+[
+17.5898,
+48.3702
+],
+[
+17.6071,
+48.3676
+],
+[
+17.6424,
+48.3749
+],
+[
+17.6662,
+48.3709
+],
+[
+17.6818,
+48.3731
+],
+[
+17.6871,
+48.3766
+],
+[
+17.6989,
+48.3912
+],
+[
+17.7449,
+48.4234
+],
+[
+17.7539,
+48.4276
+],
+[
+17.7572,
+48.4323
+],
+[
+17.7676,
+48.4997
+],
+[
+17.7886,
+48.5218
+],
+[
+17.8104,
+48.59
+],
+[
+17.8189,
+48.6021
+],
+[
+17.8445,
+48.6743
+],
+[
+17.8456,
+48.6874
+],
+[
+17.8333,
+48.7447
+],
+[
+17.8426,
+48.7666
+],
+[
+17.8569,
+48.7796
+],
+[
+17.8634,
+48.7921
+],
+[
+17.8803,
+48.8069
+],
+[
+17.903,
+48.8226
+],
+[
+17.9141,
+48.8334
+],
+[
+17.9414,
+48.8507
+],
+[
+17.9508,
+48.8611
+],
+[
+17.9652,
+48.8686
+],
+[
+17.9872,
+48.8877
+],
+[
+18.0181,
+48.9005
+],
+[
+18.031,
+48.9004
+],
+[
+18.0425,
+48.8977
+],
+[
+18.065,
+48.8954
+],
+[
+18.082,
+48.8986
+],
+[
+18.0867,
+48.9027
+],
+[
+18.0889,
+48.9136
+],
+[
+18.0912,
+48.9174
+],
+[
+18.1279,
+48.9505
+],
+[
+18.1329,
+48.9535
+],
+[
+18.1347,
+48.9542
+],
+[
+18.1669,
+48.966
+],
+[
+18.164,
+48.9649
+],
+[
+18.1347,
+48.9542
+],
+[
+18.1329,
+48.9535
+],
+[
+18.1313,
+48.9528
+],
+[
+18.1279,
+48.9505
+],
+[
+18.12,
+48.9434
+],
+[
+18.1278,
+48.9505
+],
+[
+18.1295,
+48.9518
+],
+[
+18.1313,
+48.9528
+],
+[
+18.1329,
+48.9536
+],
+[
+18.182,
+48.9721
+],
+[
+18.1916,
+48.9789
+],
+[
+18.2314,
+48.9993
+],
+[
+18.2568,
+49.0142
+],
+[
+18.2793,
+49.0238
+],
+[
+18.3247,
+49.0686
+],
+[
+18.3259,
+49.0727
+],
+[
+18.3255,
+49.0837
+],
+[
+18.321,
+49.0936
+],
+[
+18.3207,
+49.0976
+],
+[
+18.3289,
+49.1169
+],
+[
+18.34,
+49.13
+],
+[
+18.3469,
+49.1326
+],
+[
+18.3667,
+49.1347
+],
+[
+18.384,
+49.1455
+],
+[
+18.3906,
+49.1476
+],
+[
+18.399,
+49.1481
+],
+[
+18.4065,
+49.1466
+],
+[
+18.4126,
+49.1431
+],
+[
+18.4157,
+49.1392
+],
+[
+18.4184,
+49.1298
+],
+[
+18.4231,
+49.126
+],
+[
+18.4382,
+49.1208
+],
+[
+18.4507,
+49.1205
+],
+[
+18.4588,
+49.1225
+],
+[
+18.4666,
+49.1276
+],
+[
+18.4699,
+49.1324
+],
+[
+18.4697,
+49.1369
+],
+[
+18.4654,
+49.1469
+],
+[
+18.4679,
+49.1547
+],
+[
+18.4939,
+49.1733
+],
+[
+18.5594,
+49.2112
+],
+[
+18.5855,
+49.2212
+],
+[
+18.6081,
+49.2244
+],
+[
+18.62,
+49.2284
+],
+[
+18.6284,
+49.2333
+],
+[
+18.6387,
+49.2365
+],
+[
+18.6539,
+49.2517
+],
+[
+18.6634,
+49.2562
+],
+[
+18.6704,
+49.2569
+],
+[
+18.6777,
+49.255
+],
+[
+18.6843,
+49.2511
+],
+[
+18.6899,
+49.2434
+],
+[
+18.7116,
+49.2328
+],
+[
+18.7182,
+49.2313
+],
+[
+18.7309,
+49.2312
+],
+[
+18.7484,
+49.2265
+]
+]
+],
+[
+"ジリナ〜ポプラト〜コシツェ線（コシツェ〜ボフミーン鉄道）",
+[
+[
+18.7484,
+49.2265
+],
+[
+18.8678,
+49.1963
+],
+[
+18.8716,
+49.1937
+],
+[
+18.8731,
+49.1906
+],
+[
+18.867,
+49.1782
+],
+[
+18.8672,
+49.1761
+],
+[
+18.8741,
+49.172
+],
+[
+18.8795,
+49.1635
+],
+[
+18.8849,
+49.1598
+],
+[
+18.8849,
+49.154
+],
+[
+18.8895,
+49.1491
+],
+[
+18.8901,
+49.1447
+],
+[
+18.8925,
+49.1411
+],
+[
+18.8927,
+49.136
+],
+[
+18.9088,
+49.126
+],
+[
+18.9124,
+49.12
+],
+[
+18.938,
+49.1099
+],
+[
+18.979,
+49.1055
+],
+[
+18.9918,
+49.1031
+],
+[
+19.0176,
+49.1026
+],
+[
+19.0816,
+49.1252
+],
+[
+19.088,
+49.1303
+],
+[
+19.0909,
+49.1431
+],
+[
+19.0941,
+49.1489
+],
+[
+19.0975,
+49.1509
+],
+[
+19.1049,
+49.1519
+],
+[
+19.1146,
+49.1559
+],
+[
+19.1272,
+49.1529
+],
+[
+19.1427,
+49.154
+],
+[
+19.1578,
+49.1513
+],
+[
+19.1719,
+49.1463
+],
+[
+19.1735,
+49.1347
+],
+[
+19.172,
+49.124
+],
+[
+19.1752,
+49.121
+],
+[
+19.1813,
+49.1195
+],
+[
+19.1914,
+49.1225
+],
+[
+19.2029,
+49.1227
+],
+[
+19.2121,
+49.1202
+],
+[
+19.2253,
+49.1199
+],
+[
+19.2276,
+49.1182
+],
+[
+19.2296,
+49.1116
+],
+[
+19.2403,
+49.1068
+],
+[
+19.2445,
+49.1011
+],
+[
+19.2601,
+49.0968
+],
+[
+19.2727,
+49.0894
+],
+[
+19.2824,
+49.0858
+],
+[
+19.2903,
+49.0856
+],
+[
+19.3008,
+49.0876
+],
+[
+19.3124,
+49.0817
+],
+[
+19.3161,
+49.081
+],
+[
+19.3295,
+49.0847
+],
+[
+19.3484,
+49.0861
+],
+[
+19.3885,
+49.0957
+],
+[
+19.4299,
+49.1016
+],
+[
+19.4422,
+49.1045
+],
+[
+19.4475,
+49.1026
+],
+[
+19.449,
+49.0995
+],
+[
+19.4468,
+49.0962
+],
+[
+19.4387,
+49.0938
+],
+[
+19.436,
+49.0913
+],
+[
+19.4365,
+49.0874
+],
+[
+19.4423,
+49.0849
+],
+[
+19.4466,
+49.0854
+],
+[
+19.4542,
+49.0887
+],
+[
+19.4654,
+49.0872
+],
+[
+19.4864,
+49.0899
+],
+[
+19.4998,
+49.0873
+],
+[
+19.517,
+49.0914
+],
+[
+19.529,
+49.0901
+],
+[
+19.5379,
+49.0869
+],
+[
+19.5717,
+49.0829
+],
+[
+19.5788,
+49.0847
+],
+[
+19.5886,
+49.0928
+],
+[
+19.5998,
+49.0934
+],
+[
+19.6227,
+49.0882
+],
+[
+19.6385,
+49.0795
+],
+[
+19.6757,
+49.0708
+],
+[
+19.6943,
+49.0602
+],
+[
+19.6972,
+49.0562
+],
+[
+19.7013,
+49.0456
+],
+[
+19.7083,
+49.0407
+],
+[
+19.7303,
+49.0366
+],
+[
+19.7762,
+49.0318
+],
+[
+19.7811,
+49.0298
+],
+[
+19.7902,
+49.0234
+],
+[
+19.808,
+49.0185
+],
+[
+19.8309,
+49.0206
+],
+[
+19.8362,
+49.0252
+],
+[
+19.8561,
+49.0374
+],
+[
+19.865,
+49.0404
+],
+[
+19.9087,
+49.0474
+],
+[
+19.9284,
+49.0551
+],
+[
+19.9399,
+49.0545
+],
+[
+19.9489,
+49.0585
+],
+[
+19.9552,
+49.0586
+],
+[
+19.9646,
+49.0612
+],
+[
+19.9768,
+49.0613
+],
+[
+19.9832,
+49.0632
+],
+[
+19.9921,
+49.0701
+],
+[
+20.0027,
+49.0703
+],
+[
+20.0167,
+49.0753
+],
+[
+20.0245,
+49.0744
+],
+[
+20.0377,
+49.0763
+],
+[
+20.0592,
+49.0854
+],
+[
+20.0671,
+49.0825
+],
+[
+20.0686,
+49.0797
+],
+[
+20.0671,
+49.0746
+],
+[
+20.0732,
+49.0675
+],
+[
+20.0855,
+49.0613
+],
+[
+20.096,
+49.0623
+],
+[
+20.1074,
+49.0577
+],
+[
+20.1337,
+49.0586
+],
+[
+20.1602,
+49.0572
+],
+[
+20.2349,
+49.0644
+],
+[
+20.3057,
+49.059
+],
+[
+20.3093,
+49.0577
+],
+[
+20.3113,
+49.0548
+],
+[
+20.3066,
+49.0472
+],
+[
+20.3017,
+49.0302
+],
+[
+20.3026,
+49.0271
+],
+[
+20.3056,
+49.0249
+],
+[
+20.3602,
+49.0147
+],
+[
+20.3703,
+49.0115
+],
+[
+20.3756,
+49.0088
+],
+[
+20.382,
+49.0028
+],
+[
+20.3921,
+49.0006
+],
+[
+20.4217,
+48.9887
+],
+[
+20.4305,
+48.9873
+],
+[
+20.4502,
+48.9762
+],
+[
+20.4601,
+48.974
+],
+[
+20.4688,
+48.9664
+],
+[
+20.4888,
+48.961
+],
+[
+20.4976,
+48.9557
+],
+[
+20.5091,
+48.9532
+],
+[
+20.5303,
+48.9532
+],
+[
+20.5717,
+48.9487
+],
+[
+20.5756,
+48.9463
+],
+[
+20.583,
+48.9376
+],
+[
+20.5823,
+48.9339
+],
+[
+20.5771,
+48.9269
+],
+[
+20.5772,
+48.9237
+],
+[
+20.5794,
+48.9211
+],
+[
+20.5868,
+48.9174
+],
+[
+20.6141,
+48.9124
+],
+[
+20.6262,
+48.9131
+],
+[
+20.6381,
+48.9091
+],
+[
+20.646,
+48.9088
+],
+[
+20.6674,
+48.9164
+],
+[
+20.6757,
+48.9207
+],
+[
+20.6868,
+48.9215
+],
+[
+20.7011,
+48.9258
+],
+[
+20.7209,
+48.9255
+],
+[
+20.7408,
+48.9221
+],
+[
+20.7539,
+48.9293
+],
+[
+20.7751,
+48.932
+],
+[
+20.7915,
+48.9305
+],
+[
+20.7996,
+48.9331
+],
+[
+20.8095,
+48.9382
+],
+[
+20.8151,
+48.9388
+],
+[
+20.8255,
+48.9341
+],
+[
+20.8338,
+48.9322
+],
+[
+20.8426,
+48.9261
+],
+[
+20.8568,
+48.9248
+],
+[
+20.8671,
+48.9214
+],
+[
+20.8844,
+48.9215
+],
+[
+20.8994,
+48.9234
+],
+[
+20.9089,
+48.926
+],
+[
+20.9289,
+48.9222
+],
+[
+20.9322,
+48.9204
+],
+[
+20.9354,
+48.9155
+],
+[
+20.9389,
+48.9134
+],
+[
+20.953,
+48.9137
+],
+[
+20.9619,
+48.9091
+],
+[
+20.9835,
+48.9051
+],
+[
+20.994,
+48.8987
+],
+[
+21.0201,
+48.8929
+],
+[
+21.032,
+48.8928
+],
+[
+21.0475,
+48.8866
+],
+[
+21.0947,
+48.8738
+],
+[
+21.1053,
+48.8737
+],
+[
+21.1172,
+48.8781
+],
+[
+21.1218,
+48.8781
+],
+[
+21.1486,
+48.8684
+],
+[
+21.1542,
+48.8632
+],
+[
+21.1548,
+48.8576
+],
+[
+21.1567,
+48.8553
+],
+[
+21.1714,
+48.8514
+],
+[
+21.1793,
+48.852
+],
+[
+21.1919,
+48.8574
+],
+[
+21.1975,
+48.8633
+],
+[
+21.2013,
+48.8649
+],
+[
+21.2199,
+48.8609
+],
+[
+21.2231,
+48.8577
+],
+[
+21.2244,
+48.8487
+],
+[
+21.2181,
+48.8327
+],
+[
+21.2333,
+48.8202
+],
+[
+21.2355,
+48.8062
+],
+[
+21.2432,
+48.7994
+],
+[
+21.2464,
+48.7949
+],
+[
+21.2468,
+48.7918
+],
+[
+21.2432,
+48.7781
+],
+[
+21.2448,
+48.772
+],
+[
+21.2436,
+48.766
+],
+[
+21.2558,
+48.753
+],
+[
+21.2614,
+48.7442
+],
+[
+21.2628,
+48.7347
+],
+[
+21.2691,
+48.7223
+]
+]
+],
+[
+"ジリナ〜チャドツァ線（チェコ・ポーランド方面）",
+[
+[
+18.7484,
+49.2265
+],
+[
+18.7361,
+49.2295
+],
+[
+18.7341,
+49.2324
+],
+[
+18.7363,
+49.2375
+],
+[
+18.7541,
+49.2576
+],
+[
+18.7547,
+49.2616
+],
+[
+18.7502,
+49.2707
+],
+[
+18.7502,
+49.273
+],
+[
+18.7955,
+49.3175
+],
+[
+18.8065,
+49.3459
+],
+[
+18.8069,
+49.3529
+],
+[
+18.8083,
+49.3555
+],
+[
+18.8115,
+49.3577
+],
+[
+18.8278,
+49.3631
+],
+[
+18.8335,
+49.3695
+],
+[
+18.8358,
+49.3747
+],
+[
+18.8345,
+49.3826
+],
+[
+18.8275,
+49.3919
+],
+[
+18.8274,
+49.4021
+],
+[
+18.837,
+49.4095
+],
+[
+18.8367,
+49.4115
+],
+[
+18.8321,
+49.4165
+],
+[
+18.8326,
+49.4218
+],
+[
+18.8294,
+49.4233
+],
+[
+18.8174,
+49.4224
+],
+[
+18.8111,
+49.4284
+],
+[
+18.8027,
+49.4267
+],
+[
+18.797,
+49.4273
+],
+[
+18.7954,
+49.4289
+],
+[
+18.7934,
+49.44
+],
+[
+18.7884,
+49.4431
+],
+[
+18.7844,
+49.4427
+],
+[
+18.7796,
+49.4391
+]
+]
+],
+[
+"ジリナ〜チャドツァ線（チェコ・ポーランド方面）",
+[
+[
+18.7869,
+49.4453
+],
+[
+18.7828,
+49.4484
+],
+[
+18.7813,
+49.4522
+],
+[
+18.7878,
+49.4773
+],
+[
+18.7991,
+49.4852
+],
+[
+18.8131,
+49.4907
+],
+[
+18.8213,
+49.4965
+],
+[
+18.8341,
+49.5022
+],
+[
+18.8461,
+49.5099
+],
+[
+18.8541,
+49.5115
+],
+[
+18.8636,
+49.5113
+],
+[
+18.8761,
+49.5026
+],
+[
+18.8884,
+49.4983
+],
+[
+18.898,
+49.4984
+],
+[
+18.9042,
+49.4935
+],
+[
+18.9115,
+49.4935
+],
+[
+18.9217,
+49.4984
+],
+[
+18.9308,
+49.4973
+],
+[
+18.95,
+49.5032
+],
+[
+18.9532,
+49.5029
+],
+[
+18.9576,
+49.5004
+],
+[
+18.9645,
+49.5016
+]
+]
+],
+[
+"ブラチスラヴァ〜ノヴェー・ザームキ〜シュトゥーロヴォ線（ハンガリー方面）",
+[
+[
+17.1065,
+48.159
+],
+[
+17.1116,
+48.1587
+],
+[
+17.1149,
+48.1601
+],
+[
+17.1231,
+48.1702
+],
+[
+17.1237,
+48.1793
+],
+[
+17.1252,
+48.1824
+],
+[
+17.1288,
+48.1852
+],
+[
+17.1341,
+48.1867
+],
+[
+17.2315,
+48.1976
+],
+[
+17.2423,
+48.1975
+],
+[
+17.2661,
+48.1937
+],
+[
+17.2765,
+48.1935
+],
+[
+17.4491,
+48.2187
+],
+[
+17.4621,
+48.2193
+],
+[
+17.6617,
+48.1909
+],
+[
+17.7352,
+48.1837
+],
+[
+17.8743,
+48.1438
+],
+[
+17.8863,
+48.144
+],
+[
+17.9207,
+48.1536
+],
+[
+17.9679,
+48.146
+],
+[
+17.978,
+48.1416
+],
+[
+18.1355,
+48.0181
+],
+[
+18.1902,
+47.986
+],
+[
+18.2378,
+47.9739
+],
+[
+18.4331,
+47.8846
+],
+[
+18.4599,
+47.8692
+],
+[
+18.4839,
+47.8608
+],
+[
+18.5704,
+47.8186
+],
+[
+18.666,
+47.7981
+],
+[
+18.6796,
+47.8002
+]
+]
+],
+[
+"ブラチスラヴァ〜クーティ線（チェコ方面）",
+[
+[
+17.1065,
+48.159
+],
+[
+17.1017,
+48.1619
+],
+[
+17.0847,
+48.1651
+],
+[
+17.0748,
+48.1735
+],
+[
+17.0516,
+48.1843
+],
+[
+17.0477,
+48.188
+],
+[
+17.044,
+48.1977
+],
+[
+17.038,
+48.2018
+],
+[
+17.0321,
+48.2031
+],
+[
+16.9938,
+48.2046
+],
+[
+16.9865,
+48.2068
+],
+[
+16.9829,
+48.2101
+],
+[
+16.9662,
+48.2331
+],
+[
+16.9614,
+48.2472
+],
+[
+16.9603,
+48.266
+],
+[
+16.9848,
+48.3068
+],
+[
+17.0175,
+48.4013
+],
+[
+17.0239,
+48.4373
+],
+[
+17.0224,
+48.4985
+],
+[
+17.0019,
+48.555
+],
+[
+17.0016,
+48.5586
+],
+[
+17.0091,
+48.5874
+],
+[
+17.0408,
+48.6522
+],
+[
+17.0475,
+48.6619
+]
+]
+],
+[
+"ブラチスラヴァ〜ルソウツェ線（ハンガリー方面）",
+[
+[
+17.1065,
+48.159
+],
+[
+17.111,
+48.1587
+],
+[
+17.1147,
+48.1601
+],
+[
+17.1229,
+48.1703
+],
+[
+17.1236,
+48.1793
+],
+[
+17.1251,
+48.1824
+],
+[
+17.1285,
+48.1852
+],
+[
+17.1367,
+48.1881
+],
+[
+17.132,
+48.1801
+],
+[
+17.1329,
+48.1776
+],
+[
+17.1618,
+48.1653
+],
+[
+17.171,
+48.1645
+],
+[
+17.1843,
+48.1581
+],
+[
+17.1862,
+48.1557
+],
+[
+17.1896,
+48.1465
+],
+[
+17.1878,
+48.1432
+],
+[
+17.1709,
+48.1415
+],
+[
+17.1577,
+48.1416
+],
+[
+17.1481,
+48.1399
+],
+[
+17.1351,
+48.1313
+],
+[
+17.1317,
+48.1302
+],
+[
+17.1086,
+48.1302
+],
+[
+17.1053,
+48.1281
+],
+[
+17.0905,
+48.11
+],
+[
+17.0909,
+48.1071
+],
+[
+17.0987,
+48.0992
+],
+[
+17.0999,
+48.0934
+],
+[
+17.1018,
+48.0912
+],
+[
+17.1163,
+48.0896
+],
+[
+17.1204,
+48.0878
+],
+[
+17.14,
+48.0543
+],
+[
+17.1511,
+48.0466
+]
+]
+],
+[
+"ブラチスラヴァ〜ドゥナイスカー・ストレダ〜コマールノ線",
+[
+[
+17.1466,
+48.1718
+],
+[
+17.1323,
+48.1784
+],
+[
+17.1335,
+48.183
+],
+[
+17.1371,
+48.1875
+],
+[
+17.1324,
+48.1784
+],
+[
+17.1607,
+48.1657
+],
+[
+17.1707,
+48.1647
+],
+[
+17.1799,
+48.1604
+],
+[
+17.1872,
+48.1595
+],
+[
+17.1946,
+48.1552
+],
+[
+17.2073,
+48.152
+],
+[
+17.2164,
+48.1404
+],
+[
+17.2265,
+48.1212
+],
+[
+17.2509,
+48.1097
+],
+[
+17.2871,
+48.0957
+],
+[
+17.3087,
+48.0806
+],
+[
+17.3226,
+48.0675
+],
+[
+17.3445,
+48.059
+],
+[
+17.3549,
+48.0574
+],
+[
+17.3841,
+48.0459
+],
+[
+17.3939,
+48.0406
+],
+[
+17.4059,
+48.038
+],
+[
+17.447,
+48.0332
+],
+[
+17.4743,
+48.0239
+],
+[
+17.488,
+48.0208
+],
+[
+17.5559,
+48.0108
+],
+[
+17.5842,
+48.0047
+],
+[
+17.5974,
+47.9972
+],
+[
+17.6112,
+47.9922
+],
+[
+17.6168,
+47.9877
+],
+[
+17.6398,
+47.9868
+],
+[
+17.66,
+47.9806
+],
+[
+17.6778,
+47.9708
+],
+[
+17.7074,
+47.9643
+],
+[
+17.7336,
+47.9553
+],
+[
+17.7594,
+47.9448
+],
+[
+17.7616,
+47.9428
+],
+[
+17.7737,
+47.9156
+],
+[
+17.7903,
+47.9056
+],
+[
+17.7966,
+47.8921
+],
+[
+17.7866,
+47.8697
+],
+[
+17.7811,
+47.865
+],
+[
+17.781,
+47.8625
+],
+[
+17.7877,
+47.8535
+],
+[
+17.8055,
+47.8487
+],
+[
+17.8483,
+47.8091
+],
+[
+17.9206,
+47.7868
+],
+[
+17.9712,
+47.7752
+],
+[
+17.9893,
+47.7749
+],
+[
+18.0521,
+47.7639
+],
+[
+18.0701,
+47.7703
+],
+[
+18.1099,
+47.7739
+],
+[
+18.1159,
+47.7722
+],
+[
+18.1193,
+47.7682
+],
+[
+18.1256,
+47.7692
+]
+]
+],
+[
+"コマールノ〜ノヴェー・ザームキ線",
+[
+[
+18.1256,
+47.7692
+],
+[
+18.166,
+47.7788
+],
+[
+18.1882,
+47.8009
+],
+[
+18.1954,
+47.8512
+],
+[
+18.202,
+47.8729
+],
+[
+18.2179,
+47.9093
+],
+[
+18.2174,
+47.9128
+],
+[
+18.185,
+47.9881
+],
+[
+18.1717,
+47.9965
+],
+[
+18.1735,
+47.9956
+]
+]
+],
+[
+"パラーリコヴォ〜レヴィツェ〜ズヴォレン線",
+[
+[
+18.0782,
+48.063
+],
+[
+18.0865,
+48.0565
+],
+[
+18.0858,
+48.057
+],
+[
+18.0879,
+48.0553
+],
+[
+18.0943,
+48.0504
+],
+[
+18.1356,
+48.0179
+],
+[
+18.1391,
+48.0156
+],
+[
+18.1571,
+48.0051
+],
+[
+18.1579,
+48.0046
+],
+[
+18.1717,
+47.9965
+],
+[
+18.1719,
+47.9966
+],
+[
+18.1584,
+48.0045
+],
+[
+18.1568,
+48.0076
+],
+[
+18.1573,
+48.0092
+],
+[
+18.1604,
+48.0119
+],
+[
+18.1615,
+48.0139
+],
+[
+18.1735,
+48.0779
+],
+[
+18.1736,
+48.0793
+],
+[
+18.1732,
+48.0818
+],
+[
+18.1731,
+48.0824
+],
+[
+18.1727,
+48.085
+],
+[
+18.1731,
+48.0824
+],
+[
+18.1732,
+48.0818
+],
+[
+18.1736,
+48.0793
+],
+[
+18.1736,
+48.0786
+],
+[
+18.1735,
+48.0779
+],
+[
+18.1631,
+48.0221
+],
+[
+18.1615,
+48.0139
+],
+[
+18.1573,
+48.0092
+],
+[
+18.157,
+48.0084
+],
+[
+18.1568,
+48.0076
+],
+[
+18.1572,
+48.0059
+],
+[
+18.1584,
+48.0045
+],
+[
+18.1595,
+48.0038
+],
+[
+18.1719,
+47.9966
+],
+[
+18.1391,
+48.0156
+],
+[
+18.1374,
+48.0167
+],
+[
+18.1356,
+48.0179
+],
+[
+18.1342,
+48.019
+],
+[
+18.0943,
+48.0504
+],
+[
+18.0858,
+48.057
+],
+[
+18.0876,
+48.0557
+],
+[
+18.0882,
+48.0553
+],
+[
+18.0914,
+48.0552
+],
+[
+18.1029,
+48.0601
+],
+[
+18.1132,
+48.0624
+],
+[
+18.1487,
+48.0766
+],
+[
+18.1713,
+48.0796
+],
+[
+18.1732,
+48.0817
+],
+[
+18.1715,
+48.0916
+],
+[
+18.1791,
+48.0946
+],
+[
+18.2006,
+48.0901
+],
+[
+18.2206,
+48.0926
+],
+[
+18.2391,
+48.1002
+],
+[
+18.2618,
+48.0963
+],
+[
+18.2716,
+48.1009
+],
+[
+18.2835,
+48.0983
+],
+[
+18.2983,
+48.0994
+],
+[
+18.3164,
+48.098
+],
+[
+18.3233,
+48.1002
+],
+[
+18.3313,
+48.0989
+],
+[
+18.3425,
+48.1025
+],
+[
+18.3501,
+48.1033
+],
+[
+18.3549,
+48.106
+],
+[
+18.356,
+48.1094
+],
+[
+18.3613,
+48.1154
+],
+[
+18.3761,
+48.1167
+],
+[
+18.387,
+48.1152
+],
+[
+18.3948,
+48.1188
+],
+[
+18.3989,
+48.1281
+],
+[
+18.3989,
+48.1342
+],
+[
+18.4067,
+48.1422
+],
+[
+18.4053,
+48.1489
+],
+[
+18.4121,
+48.1528
+],
+[
+18.4125,
+48.1594
+],
+[
+18.4162,
+48.1609
+],
+[
+18.4229,
+48.1604
+],
+[
+18.4288,
+48.1638
+],
+[
+18.4532,
+48.1587
+],
+[
+18.4564,
+48.1593
+],
+[
+18.4627,
+48.1634
+],
+[
+18.463,
+48.1693
+],
+[
+18.4715,
+48.1811
+],
+[
+18.474,
+48.1886
+],
+[
+18.5046,
+48.205
+],
+[
+18.5132,
+48.2047
+],
+[
+18.5397,
+48.199
+],
+[
+18.5498,
+48.1983
+],
+[
+18.58,
+48.2034
+],
+[
+18.5946,
+48.2038
+],
+[
+18.5953,
+48.2054
+],
+[
+18.5941,
+48.2093
+],
+[
+18.579,
+48.231
+],
+[
+18.5793,
+48.2362
+],
+[
+18.5822,
+48.2453
+],
+[
+18.5816,
+48.2482
+],
+[
+18.5748,
+48.2575
+],
+[
+18.5449,
+48.2846
+],
+[
+18.5362,
+48.2979
+],
+[
+18.5314,
+48.3009
+],
+[
+18.5312,
+48.3031
+],
+[
+18.5345,
+48.3071
+],
+[
+18.5407,
+48.3203
+],
+[
+18.5486,
+48.3278
+],
+[
+18.5561,
+48.3319
+],
+[
+18.5584,
+48.3362
+],
+[
+18.5584,
+48.3416
+],
+[
+18.566,
+48.3481
+],
+[
+18.5749,
+48.3602
+],
+[
+18.5938,
+48.373
+],
+[
+18.6018,
+48.3754
+],
+[
+18.6067,
+48.3861
+],
+[
+18.6062,
+48.3899
+],
+[
+18.6165,
+48.3967
+],
+[
+18.6204,
+48.4019
+],
+[
+18.6301,
+48.4082
+],
+[
+18.644,
+48.4105
+],
+[
+18.6521,
+48.4163
+],
+[
+18.6682,
+48.4246
+],
+[
+18.6764,
+48.4331
+],
+[
+18.6965,
+48.441
+],
+[
+18.6972,
+48.4444
+],
+[
+18.6908,
+48.4551
+],
+[
+18.6924,
+48.4638
+],
+[
+18.6941,
+48.4656
+],
+[
+18.7139,
+48.4739
+],
+[
+18.7254,
+48.477
+],
+[
+18.7343,
+48.5096
+],
+[
+18.7332,
+48.5151
+],
+[
+18.7374,
+48.5211
+],
+[
+18.7385,
+48.5305
+],
+[
+18.7411,
+48.5333
+],
+[
+18.754,
+48.5345
+],
+[
+18.7854,
+48.5441
+],
+[
+18.8157,
+48.5488
+],
+[
+18.8242,
+48.5551
+],
+[
+18.8744,
+48.5806
+],
+[
+18.8816,
+48.5871
+],
+[
+18.8911,
+48.5878
+],
+[
+18.8961,
+48.5856
+],
+[
+18.9015,
+48.585
+],
+[
+18.9095,
+48.5899
+],
+[
+18.9153,
+48.5917
+],
+[
+18.9393,
+48.5842
+],
+[
+18.9515,
+48.5883
+],
+[
+18.9637,
+48.5854
+],
+[
+18.9788,
+48.5839
+],
+[
+18.9872,
+48.58
+],
+[
+18.9937,
+48.5721
+],
+[
+19.0022,
+48.5704
+],
+[
+19.0194,
+48.5623
+],
+[
+19.0337,
+48.5631
+],
+[
+19.0591,
+48.5676
+],
+[
+19.081,
+48.5594
+],
+[
+19.0914,
+48.5576
+],
+[
+19.1009,
+48.5605
+],
+[
+19.1208,
+48.5695
+]
+]
+],
+[
+"ノヴェー・ザームキ〜シュラニ〜ニトラ〜プリエヴィザ線",
+[
+[
+18.1735,
+47.9956
+],
+[
+18.1584,
+48.0045
+],
+[
+18.1569,
+48.0067
+],
+[
+18.1573,
+48.0092
+],
+[
+18.1615,
+48.0139
+],
+[
+18.1736,
+48.0793
+],
+[
+18.1724,
+48.0872
+],
+[
+18.1678,
+48.0982
+],
+[
+18.1626,
+48.1426
+],
+[
+18.164,
+48.1552
+],
+[
+18.1537,
+48.1723
+],
+[
+18.1485,
+48.1919
+],
+[
+18.1119,
+48.2409
+],
+[
+18.0937,
+48.2703
+],
+[
+18.0884,
+48.281
+],
+[
+18.0833,
+48.2867
+],
+[
+18.0811,
+48.2908
+],
+[
+18.0783,
+48.3052
+],
+[
+18.0541,
+48.3133
+],
+[
+18.0351,
+48.3292
+],
+[
+18.0268,
+48.3435
+],
+[
+18.0233,
+48.3571
+],
+[
+18.0368,
+48.3731
+],
+[
+18.0497,
+48.3817
+],
+[
+18.043,
+48.3781
+],
+[
+18.013,
+48.3741
+],
+[
+18.0082,
+48.3755
+],
+[
+17.9999,
+48.3821
+],
+[
+18.0054,
+48.3777
+],
+[
+18.0082,
+48.3755
+],
+[
+18.0121,
+48.3742
+],
+[
+18.013,
+48.3741
+],
+[
+18.0144,
+48.3742
+],
+[
+18.0415,
+48.3778
+],
+[
+18.043,
+48.3781
+],
+[
+18.0454,
+48.379
+],
+[
+18.0497,
+48.3817
+],
+[
+18.0613,
+48.3892
+],
+[
+18.0628,
+48.3906
+],
+[
+18.0764,
+48.4074
+],
+[
+18.0896,
+48.4276
+],
+[
+18.0921,
+48.4355
+],
+[
+18.097,
+48.4763
+],
+[
+18.1153,
+48.4986
+],
+[
+18.1218,
+48.5091
+],
+[
+18.1283,
+48.5161
+],
+[
+18.1475,
+48.5312
+],
+[
+18.1655,
+48.5586
+],
+[
+18.1757,
+48.5677
+],
+[
+18.1888,
+48.5734
+],
+[
+18.1993,
+48.5823
+],
+[
+18.2224,
+48.5822
+],
+[
+18.2341,
+48.5894
+],
+[
+18.2689,
+48.6054
+],
+[
+18.305,
+48.6192
+],
+[
+18.3293,
+48.6238
+],
+[
+18.3591,
+48.6251
+],
+[
+18.3838,
+48.6291
+],
+[
+18.401,
+48.6254
+],
+[
+18.4192,
+48.6238
+],
+[
+18.4326,
+48.6279
+],
+[
+18.4589,
+48.6387
+],
+[
+18.4869,
+48.6561
+],
+[
+18.5021,
+48.6708
+],
+[
+18.5153,
+48.6766
+],
+[
+18.5215,
+48.6891
+],
+[
+18.5226,
+48.7058
+],
+[
+18.5512,
+48.7315
+],
+[
+18.5523,
+48.7336
+],
+[
+18.5524,
+48.7402
+],
+[
+18.5542,
+48.7428
+],
+[
+18.5588,
+48.7453
+],
+[
+18.5704,
+48.7463
+],
+[
+18.5777,
+48.7512
+],
+[
+18.6104,
+48.7681
+],
+[
+18.6169,
+48.775
+]
+]
+],
+[
+"レオポルドフ〜ニトラ〜コザーロウツェ線",
+[
+[
+17.7586,
+48.4417
+],
+[
+17.7596,
+48.4474
+],
+[
+17.762,
+48.4496
+],
+[
+17.7814,
+48.4477
+],
+[
+17.7935,
+48.4393
+],
+[
+17.8045,
+48.4349
+],
+[
+17.8162,
+48.4274
+],
+[
+17.8642,
+48.3895
+],
+[
+17.8813,
+48.3781
+],
+[
+17.8941,
+48.3714
+],
+[
+17.9025,
+48.3705
+],
+[
+17.9156,
+48.3662
+],
+[
+17.9377,
+48.3639
+],
+[
+17.9519,
+48.3639
+],
+[
+17.9557,
+48.3668
+],
+[
+17.9558,
+48.3723
+],
+[
+17.957,
+48.3742
+],
+[
+17.9664,
+48.3803
+],
+[
+17.9701,
+48.3843
+],
+[
+17.9735,
+48.3855
+],
+[
+17.9931,
+48.3867
+],
+[
+17.996,
+48.3852
+],
+[
+18.0082,
+48.3755
+],
+[
+18.013,
+48.3741
+],
+[
+18.043,
+48.3781
+],
+[
+18.0497,
+48.3817
+],
+[
+18.0361,
+48.3725
+],
+[
+18.0233,
+48.3571
+],
+[
+18.0239,
+48.3518
+],
+[
+18.0229,
+48.3556
+],
+[
+18.0233,
+48.3571
+],
+[
+18.0237,
+48.3577
+],
+[
+18.0361,
+48.3725
+],
+[
+18.039,
+48.3747
+],
+[
+18.0497,
+48.3817
+],
+[
+18.0454,
+48.379
+],
+[
+18.043,
+48.3781
+],
+[
+18.0141,
+48.3742
+],
+[
+18.013,
+48.3741
+],
+[
+18.0121,
+48.3742
+],
+[
+18.0101,
+48.3746
+],
+[
+18.0082,
+48.3755
+],
+[
+18.0054,
+48.3777
+],
+[
+18.0163,
+48.3628
+],
+[
+18.0222,
+48.3571
+],
+[
+18.0248,
+48.3479
+],
+[
+18.0269,
+48.3435
+],
+[
+18.0304,
+48.3422
+],
+[
+18.0341,
+48.3438
+],
+[
+18.0349,
+48.3509
+],
+[
+18.0391,
+48.3543
+],
+[
+18.0481,
+48.3533
+],
+[
+18.0617,
+48.3624
+],
+[
+18.0702,
+48.363
+],
+[
+18.0791,
+48.3687
+],
+[
+18.0894,
+48.3701
+],
+[
+18.0928,
+48.3722
+],
+[
+18.0958,
+48.377
+],
+[
+18.1007,
+48.3766
+],
+[
+18.1048,
+48.3702
+],
+[
+18.1091,
+48.3694
+],
+[
+18.1212,
+48.3737
+],
+[
+18.1271,
+48.3743
+],
+[
+18.1343,
+48.3829
+],
+[
+18.1444,
+48.3862
+],
+[
+18.1547,
+48.3858
+],
+[
+18.176,
+48.3814
+],
+[
+18.1912,
+48.3818
+],
+[
+18.2128,
+48.374
+],
+[
+18.2476,
+48.3739
+],
+[
+18.2624,
+48.3749
+],
+[
+18.2652,
+48.3772
+],
+[
+18.27,
+48.385
+],
+[
+18.2766,
+48.3867
+],
+[
+18.2976,
+48.38
+],
+[
+18.3276,
+48.3789
+],
+[
+18.331,
+48.3769
+],
+[
+18.3331,
+48.3689
+],
+[
+18.3353,
+48.3667
+],
+[
+18.3454,
+48.365
+],
+[
+18.351,
+48.3654
+],
+[
+18.3691,
+48.3738
+],
+[
+18.3787,
+48.3897
+],
+[
+18.3804,
+48.3952
+],
+[
+18.3808,
+48.3959
+],
+[
+18.3836,
+48.3973
+],
+[
+18.3941,
+48.3987
+],
+[
+18.3963,
+48.4012
+],
+[
+18.4083,
+48.4134
+],
+[
+18.3941,
+48.3987
+],
+[
+18.3917,
+48.3977
+],
+[
+18.3847,
+48.3973
+],
+[
+18.3836,
+48.3973
+],
+[
+18.3811,
+48.3962
+],
+[
+18.3808,
+48.3959
+],
+[
+18.3805,
+48.3956
+],
+[
+18.3804,
+48.3952
+],
+[
+18.3789,
+48.3904
+],
+[
+18.3787,
+48.3897
+],
+[
+18.3765,
+48.386
+],
+[
+18.3783,
+48.389
+],
+[
+18.3787,
+48.3897
+],
+[
+18.3789,
+48.3904
+],
+[
+18.3804,
+48.3952
+],
+[
+18.3805,
+48.3956
+],
+[
+18.3808,
+48.3959
+],
+[
+18.3811,
+48.3962
+],
+[
+18.3816,
+48.3966
+],
+[
+18.3836,
+48.3973
+],
+[
+18.3917,
+48.3977
+],
+[
+18.3968,
+48.3994
+],
+[
+18.3997,
+48.3987
+],
+[
+18.4055,
+48.3951
+],
+[
+18.4071,
+48.3904
+],
+[
+18.4121,
+48.3897
+],
+[
+18.422,
+48.3856
+],
+[
+18.4231,
+48.3652
+],
+[
+18.4272,
+48.3578
+],
+[
+18.4272,
+48.3542
+],
+[
+18.43,
+48.3504
+],
+[
+18.4426,
+48.3484
+],
+[
+18.4485,
+48.3462
+],
+[
+18.4571,
+48.3482
+],
+[
+18.4709,
+48.3456
+],
+[
+18.4719,
+48.3436
+],
+[
+18.4697,
+48.3383
+],
+[
+18.4658,
+48.3354
+],
+[
+18.4661,
+48.3332
+],
+[
+18.4735,
+48.3307
+],
+[
+18.4809,
+48.3302
+],
+[
+18.4947,
+48.324
+],
+[
+18.499,
+48.3194
+],
+[
+18.4958,
+48.3151
+],
+[
+18.4984,
+48.3125
+],
+[
+18.5152,
+48.3107
+],
+[
+18.5216,
+48.3143
+],
+[
+18.5271,
+48.3117
+],
+[
+18.5311,
+48.3081
+],
+[
+18.5343,
+48.3083
+],
+[
+18.5358,
+48.3099
+]
+]
+],
+[
+"トレンチーン〜ヒノラニ線",
+[
+[
+18.0474,
+48.8971
+],
+[
+18.04,
+48.8969
+],
+[
+18.0319,
+48.8922
+],
+[
+18.0287,
+48.8889
+],
+[
+18.0183,
+48.8635
+],
+[
+18.0184,
+48.8609
+],
+[
+18.0216,
+48.8548
+],
+[
+18.03,
+48.8539
+],
+[
+18.0371,
+48.8514
+],
+[
+18.0669,
+48.8538
+],
+[
+18.0771,
+48.8529
+],
+[
+18.0783,
+48.8504
+],
+[
+18.0728,
+48.8474
+],
+[
+18.0747,
+48.8426
+],
+[
+18.0699,
+48.8373
+],
+[
+18.0674,
+48.8308
+],
+[
+18.0707,
+48.8263
+],
+[
+18.0888,
+48.8117
+],
+[
+18.0887,
+48.8071
+],
+[
+18.095,
+48.8022
+],
+[
+18.0947,
+48.7993
+],
+[
+18.0959,
+48.7977
+],
+[
+18.0992,
+48.7973
+],
+[
+18.1014,
+48.7987
+],
+[
+18.1014,
+48.8012
+],
+[
+18.0989,
+48.8042
+],
+[
+18.1001,
+48.806
+],
+[
+18.1115,
+48.8055
+],
+[
+18.1362,
+48.7925
+],
+[
+18.1739,
+48.7803
+],
+[
+18.1761,
+48.7775
+],
+[
+18.175,
+48.7708
+],
+[
+18.1824,
+48.7575
+],
+[
+18.1871,
+48.7528
+],
+[
+18.1963,
+48.7484
+],
+[
+18.2227,
+48.7437
+],
+[
+18.2486,
+48.7262
+],
+[
+18.2548,
+48.711
+],
+[
+18.2459,
+48.6967
+],
+[
+18.2456,
+48.6942
+],
+[
+18.2577,
+48.6811
+],
+[
+18.2691,
+48.6517
+],
+[
+18.2796,
+48.6357
+],
+[
+18.2788,
+48.6294
+],
+[
+18.2739,
+48.6242
+],
+[
+18.2719,
+48.6188
+],
+[
+18.2789,
+48.6127
+],
+[
+18.2793,
+48.6104
+],
+[
+18.2683,
+48.6051
+],
+[
+18.2753,
+48.608
+]
+]
+],
+[
+"ブラチスラヴァ〜ガランタ〜レオポルドフ線（セレチ線）",
+[
+[
+17.7233,
+48.1849
+],
+[
+17.7151,
+48.1859
+],
+[
+17.7113,
+48.1898
+],
+[
+17.7189,
+48.2232
+],
+[
+17.723,
+48.2322
+],
+[
+17.7299,
+48.2731
+],
+[
+17.7239,
+48.314
+],
+[
+17.7206,
+48.3238
+],
+[
+17.7248,
+48.3327
+],
+[
+17.7269,
+48.3519
+],
+[
+17.7308,
+48.3622
+],
+[
+17.7432,
+48.3815
+],
+[
+17.7535,
+48.4124
+],
+[
+17.7603,
+48.4486
+],
+[
+17.7636,
+48.4499
+],
+[
+17.7803,
+48.4481
+],
+[
+17.7935,
+48.4393
+],
+[
+17.7963,
+48.4381
+],
+[
+17.7814,
+48.4477
+],
+[
+17.7803,
+48.4481
+],
+[
+17.7792,
+48.4483
+],
+[
+17.7649,
+48.4498
+],
+[
+17.7636,
+48.4499
+],
+[
+17.762,
+48.4496
+],
+[
+17.7603,
+48.4486
+],
+[
+17.7586,
+48.4417
+]
+]
+],
+[
+"ブラチスラヴァ〜ガランタ〜レオポルドフ線（セレチ線）",
+[
+[
+17.5851,
+48.3698
+],
+[
+17.5898,
+48.3702
+],
+[
+17.5986,
+48.3683
+],
+[
+17.629,
+48.3538
+],
+[
+17.6394,
+48.347
+],
+[
+17.6481,
+48.337
+],
+[
+17.7246,
+48.2972
+],
+[
+17.727,
+48.2901
+]
+]
+],
+[
+"トルナヴァ〜クーティ線",
+[
+[
+17.5851,
+48.3698
+],
+[
+17.586,
+48.37
+],
+[
+17.5879,
+48.3703
+],
+[
+17.5898,
+48.3702
+],
+[
+17.5919,
+48.3699
+],
+[
+17.5964,
+48.3689
+],
+[
+17.5871,
+48.3702
+],
+[
+17.568,
+48.3623
+],
+[
+17.5643,
+48.3623
+],
+[
+17.562,
+48.3638
+],
+[
+17.5617,
+48.3658
+],
+[
+17.5654,
+48.3702
+],
+[
+17.5666,
+48.3749
+],
+[
+17.5662,
+48.3924
+],
+[
+17.5545,
+48.4031
+],
+[
+17.5356,
+48.4309
+],
+[
+17.519,
+48.443
+],
+[
+17.5134,
+48.4493
+],
+[
+17.5101,
+48.4554
+],
+[
+17.4879,
+48.4841
+],
+[
+17.4803,
+48.4889
+],
+[
+17.4788,
+48.4957
+],
+[
+17.4738,
+48.4993
+],
+[
+17.4693,
+48.5072
+],
+[
+17.4587,
+48.5154
+],
+[
+17.4546,
+48.5217
+],
+[
+17.4477,
+48.5476
+],
+[
+17.4561,
+48.5594
+],
+[
+17.4656,
+48.5679
+],
+[
+17.4655,
+48.5702
+],
+[
+17.4575,
+48.5763
+],
+[
+17.4443,
+48.5804
+],
+[
+17.441,
+48.5856
+],
+[
+17.4344,
+48.5862
+],
+[
+17.4292,
+48.5897
+],
+[
+17.4215,
+48.5891
+],
+[
+17.4167,
+48.5925
+],
+[
+17.4043,
+48.5958
+],
+[
+17.4033,
+48.5975
+],
+[
+17.4043,
+48.5994
+],
+[
+17.4137,
+48.6013
+],
+[
+17.4149,
+48.6031
+],
+[
+17.4143,
+48.6047
+],
+[
+17.3969,
+48.609
+],
+[
+17.3805,
+48.619
+],
+[
+17.3745,
+48.6244
+],
+[
+17.3734,
+48.635
+],
+[
+17.367,
+48.6423
+],
+[
+17.3636,
+48.65
+],
+[
+17.3495,
+48.6582
+],
+[
+17.343,
+48.6605
+],
+[
+17.3313,
+48.6677
+],
+[
+17.3169,
+48.6695
+],
+[
+17.3032,
+48.6646
+],
+[
+17.2912,
+48.6622
+],
+[
+17.2569,
+48.6593
+],
+[
+17.1745,
+48.6378
+],
+[
+17.1568,
+48.631
+],
+[
+17.08,
+48.6459
+],
+[
+17.0562,
+48.6539
+],
+[
+17.0446,
+48.6521
+],
+[
+17.0425,
+48.6546
+],
+[
+17.0475,
+48.6619
+]
+]
+],
+[
+"クーティ〜スカリツァ線",
+[
+[
+17.0475,
+48.6619
+],
+[
+17.0866,
+48.7165
+],
+[
+17.1458,
+48.8105
+],
+[
+17.1463,
+48.8111
+],
+[
+17.147,
+48.812
+],
+[
+17.1499,
+48.8147
+],
+[
+17.1463,
+48.8111
+],
+[
+17.1613,
+48.8242
+],
+[
+17.2005,
+48.8341
+],
+[
+17.2184,
+48.85
+]
+]
+],
+[
+"ヤブロニツァ〜ブレゾヴァー・ポト・ブラドロム線",
+[
+[
+17.4085,
+48.6065
+],
+[
+17.4146,
+48.6058
+],
+[
+17.42,
+48.6098
+],
+[
+17.4277,
+48.6088
+],
+[
+17.437,
+48.6151
+],
+[
+17.4451,
+48.6171
+],
+[
+17.4515,
+48.6208
+],
+[
+17.479,
+48.6292
+],
+[
+17.484,
+48.63
+],
+[
+17.4796,
+48.6293
+],
+[
+17.479,
+48.6292
+],
+[
+17.4785,
+48.629
+],
+[
+17.4762,
+48.628
+],
+[
+17.4659,
+48.6246
+],
+[
+17.4608,
+48.6234
+],
+[
+17.4583,
+48.6224
+],
+[
+17.4556,
+48.6215
+],
+[
+17.4524,
+48.621
+],
+[
+17.4515,
+48.6208
+],
+[
+17.4494,
+48.6196
+],
+[
+17.4508,
+48.6205
+],
+[
+17.4515,
+48.6208
+],
+[
+17.4556,
+48.6215
+],
+[
+17.4608,
+48.6234
+],
+[
+17.4762,
+48.628
+],
+[
+17.479,
+48.6292
+],
+[
+17.4796,
+48.6293
+],
+[
+17.4853,
+48.6302
+],
+[
+17.4891,
+48.633
+],
+[
+17.496,
+48.6348
+],
+[
+17.4992,
+48.6375
+],
+[
+17.5048,
+48.6489
+],
+[
+17.514,
+48.6555
+],
+[
+17.5202,
+48.6554
+],
+[
+17.5255,
+48.6522
+],
+[
+17.5323,
+48.6517
+]
+]
+],
+[
+"ノヴェー・メスト〜ミヤヴァ〜ヴルボウツェ線（チェコ方面）",
+[
+[
+17.836,
+48.7515
+],
+[
+17.8319,
+48.7435
+],
+[
+17.8164,
+48.735
+],
+[
+17.8117,
+48.7278
+],
+[
+17.7947,
+48.7197
+],
+[
+17.784,
+48.7204
+],
+[
+17.781,
+48.7243
+],
+[
+17.7758,
+48.7277
+],
+[
+17.7743,
+48.7338
+],
+[
+17.7698,
+48.7376
+],
+[
+17.7654,
+48.738
+],
+[
+17.76,
+48.7361
+],
+[
+17.7549,
+48.7274
+],
+[
+17.7502,
+48.7236
+],
+[
+17.7403,
+48.7224
+],
+[
+17.7324,
+48.718
+],
+[
+17.7283,
+48.7178
+],
+[
+17.7232,
+48.7195
+],
+[
+17.7218,
+48.7223
+],
+[
+17.7261,
+48.7345
+],
+[
+17.7323,
+48.7415
+],
+[
+17.7325,
+48.7444
+],
+[
+17.7258,
+48.7485
+],
+[
+17.7154,
+48.7578
+],
+[
+17.71,
+48.7654
+],
+[
+17.7039,
+48.7683
+],
+[
+17.6969,
+48.7798
+],
+[
+17.6923,
+48.7838
+],
+[
+17.6882,
+48.7845
+],
+[
+17.6792,
+48.7825
+],
+[
+17.6772,
+48.7807
+],
+[
+17.6764,
+48.7756
+],
+[
+17.671,
+48.7739
+],
+[
+17.6583,
+48.7799
+],
+[
+17.6441,
+48.7805
+],
+[
+17.6374,
+48.7863
+],
+[
+17.6235,
+48.7889
+],
+[
+17.6189,
+48.7917
+],
+[
+17.6148,
+48.792
+],
+[
+17.6124,
+48.7898
+],
+[
+17.6131,
+48.7811
+],
+[
+17.6181,
+48.7722
+],
+[
+17.6176,
+48.7702
+],
+[
+17.6074,
+48.7684
+],
+[
+17.605,
+48.7602
+],
+[
+17.6016,
+48.7577
+],
+[
+17.5915,
+48.7585
+],
+[
+17.584,
+48.7561
+],
+[
+17.5768,
+48.7569
+],
+[
+17.5732,
+48.759
+],
+[
+17.5667,
+48.7725
+],
+[
+17.561,
+48.7769
+],
+[
+17.5588,
+48.785
+],
+[
+17.5506,
+48.7891
+],
+[
+17.53,
+48.803
+],
+[
+17.5271,
+48.8069
+],
+[
+17.521,
+48.8101
+],
+[
+17.5156,
+48.8183
+],
+[
+17.5164,
+48.8244
+]
+]
+],
+[
+"ゾホル〜マラツキ〜プラヴェツキー・ミクラーシュ線",
+[
+[
+16.9914,
+48.3257
+],
+[
+16.9895,
+48.319
+],
+[
+16.9917,
+48.3172
+],
+[
+16.995,
+48.3171
+],
+[
+17.009,
+48.3246
+],
+[
+17.0435,
+48.3377
+],
+[
+17.0547,
+48.3404
+],
+[
+17.0616,
+48.3406
+],
+[
+17.0728,
+48.3441
+],
+[
+17.0782,
+48.3495
+],
+[
+17.0841,
+48.3507
+],
+[
+17.0945,
+48.3555
+],
+[
+17.0979,
+48.3586
+],
+[
+17.109,
+48.3641
+],
+[
+17.1176,
+48.3766
+],
+[
+17.1383,
+48.3896
+],
+[
+17.1371,
+48.4186
+],
+[
+17.1436,
+48.4241
+],
+[
+17.1531,
+48.4433
+],
+[
+17.1612,
+48.4495
+],
+[
+17.1756,
+48.4539
+],
+[
+17.1823,
+48.4599
+],
+[
+17.2094,
+48.4654
+],
+[
+17.2414,
+48.4763
+],
+[
+17.249,
+48.4796
+],
+[
+17.2508,
+48.4829
+]
+]
+],
+[
+"トレンチアンスカ・テプラー〜チェコ国境線（ヴラーラ峠）",
+[
+[
+18.1129,
+48.9367
+],
+[
+18.1108,
+48.9351
+],
+[
+18.1265,
+48.9496
+],
+[
+18.1255,
+48.9636
+],
+[
+18.1228,
+48.9671
+],
+[
+18.1091,
+48.9757
+],
+[
+18.106,
+48.9812
+],
+[
+18.1048,
+48.9901
+],
+[
+18.1055,
+48.9935
+],
+[
+18.0994,
+48.9974
+]
+]
+],
+[
+"プーホフ〜ルーキ線（チェコ方面）",
+[
+[
+18.3273,
+49.1137
+],
+[
+18.3251,
+49.1086
+],
+[
+18.3215,
+49.1064
+],
+[
+18.3067,
+49.1122
+],
+[
+18.3055,
+49.1145
+],
+[
+18.3065,
+49.1198
+],
+[
+18.2975,
+49.1303
+],
+[
+18.291,
+49.1357
+],
+[
+18.289,
+49.1435
+],
+[
+18.2739,
+49.1613
+],
+[
+18.2704,
+49.1647
+],
+[
+18.2627,
+49.1681
+],
+[
+18.2542,
+49.1764
+],
+[
+18.2465,
+49.1794
+],
+[
+18.2384,
+49.1876
+],
+[
+18.2175,
+49.1954
+],
+[
+18.1987,
+49.1955
+]
+]
+],
+[
+"チャドツァ〜マコウ線",
+[
+[
+18.7869,
+49.4453
+],
+[
+18.7911,
+49.4424
+],
+[
+18.7931,
+49.4406
+],
+[
+18.7874,
+49.4432
+],
+[
+18.7832,
+49.4421
+],
+[
+18.7796,
+49.4391
+],
+[
+18.7678,
+49.44
+],
+[
+18.7553,
+49.4422
+],
+[
+18.7405,
+49.4472
+],
+[
+18.7343,
+49.4466
+],
+[
+18.7166,
+49.439
+],
+[
+18.6943,
+49.4247
+],
+[
+18.6809,
+49.4213
+],
+[
+18.6777,
+49.4166
+],
+[
+18.6573,
+49.4087
+],
+[
+18.6504,
+49.4044
+],
+[
+18.6425,
+49.4024
+],
+[
+18.6249,
+49.4032
+],
+[
+18.622,
+49.4011
+],
+[
+18.6188,
+49.3946
+],
+[
+18.6094,
+49.3886
+],
+[
+18.5945,
+49.3826
+],
+[
+18.5823,
+49.3801
+],
+[
+18.5656,
+49.3828
+],
+[
+18.5595,
+49.3818
+],
+[
+18.5541,
+49.3791
+],
+[
+18.5463,
+49.3799
+],
+[
+18.533,
+49.3778
+],
+[
+18.525,
+49.3785
+],
+[
+18.5087,
+49.3773
+],
+[
+18.5016,
+49.3749
+],
+[
+18.4845,
+49.3721
+]
+]
+],
+[
+"ジリナ〜ライェツ線",
+[
+[
+18.7484,
+49.2265
+],
+[
+18.7329,
+49.2297
+],
+[
+18.7288,
+49.2276
+],
+[
+18.731,
+49.2206
+],
+[
+18.7328,
+49.2065
+],
+[
+18.7336,
+49.1908
+],
+[
+18.7226,
+49.1831
+],
+[
+18.7193,
+49.1797
+],
+[
+18.7185,
+49.1766
+],
+[
+18.7204,
+49.1682
+],
+[
+18.7202,
+49.1585
+],
+[
+18.7228,
+49.1528
+],
+[
+18.7278,
+49.1504
+],
+[
+18.7299,
+49.1482
+],
+[
+18.7297,
+49.1465
+],
+[
+18.7184,
+49.1391
+],
+[
+18.7097,
+49.1378
+],
+[
+18.7036,
+49.1332
+],
+[
+18.6975,
+49.133
+],
+[
+18.6931,
+49.1314
+],
+[
+18.6836,
+49.1317
+],
+[
+18.652,
+49.115
+],
+[
+18.6443,
+49.108
+],
+[
+18.6465,
+49.0983
+],
+[
+18.6439,
+49.0904
+]
+]
+],
+[
+"クラリョヴァニ〜トルステナー線（オラヴァ川の線）",
+[
+[
+19.1302,
+49.153
+],
+[
+19.1366,
+49.1538
+],
+[
+19.1383,
+49.1554
+],
+[
+19.133,
+49.1625
+],
+[
+19.1338,
+49.1677
+],
+[
+19.1313,
+49.1745
+],
+[
+19.1328,
+49.1762
+],
+[
+19.1379,
+49.1749
+],
+[
+19.1426,
+49.1757
+],
+[
+19.1537,
+49.1828
+],
+[
+19.1694,
+49.1819
+],
+[
+19.1788,
+49.1864
+],
+[
+19.1903,
+49.1882
+],
+[
+19.2066,
+49.1995
+],
+[
+19.2132,
+49.2015
+],
+[
+19.2292,
+49.2014
+],
+[
+19.2334,
+49.2051
+],
+[
+19.2363,
+49.206
+],
+[
+19.2406,
+49.2054
+],
+[
+19.2448,
+49.2021
+],
+[
+19.2489,
+49.2016
+],
+[
+19.2591,
+49.2038
+],
+[
+19.2729,
+49.212
+],
+[
+19.2786,
+49.2116
+],
+[
+19.2956,
+49.2138
+],
+[
+19.2968,
+49.2151
+],
+[
+19.2977,
+49.2216
+],
+[
+19.3044,
+49.2241
+],
+[
+19.3082,
+49.2272
+],
+[
+19.3072,
+49.2337
+],
+[
+19.3087,
+49.2354
+],
+[
+19.3119,
+49.235
+],
+[
+19.3177,
+49.2298
+],
+[
+19.3387,
+49.2262
+],
+[
+19.3435,
+49.2279
+],
+[
+19.3471,
+49.2315
+],
+[
+19.3434,
+49.2378
+],
+[
+19.3484,
+49.2474
+],
+[
+19.3465,
+49.2533
+],
+[
+19.3611,
+49.2575
+],
+[
+19.3668,
+49.2641
+],
+[
+19.3764,
+49.2633
+],
+[
+19.3973,
+49.2525
+],
+[
+19.4071,
+49.2495
+],
+[
+19.4124,
+49.2508
+],
+[
+19.415,
+49.2574
+],
+[
+19.4174,
+49.259
+],
+[
+19.4336,
+49.2583
+],
+[
+19.4378,
+49.2619
+],
+[
+19.4426,
+49.2639
+],
+[
+19.4573,
+49.2661
+],
+[
+19.4599,
+49.27
+],
+[
+19.4592,
+49.2789
+],
+[
+19.4629,
+49.2816
+],
+[
+19.4678,
+49.2823
+],
+[
+19.4701,
+49.2864
+],
+[
+19.4873,
+49.2923
+],
+[
+19.4869,
+49.2944
+],
+[
+19.479,
+49.2997
+],
+[
+19.4783,
+49.3065
+],
+[
+19.4822,
+49.3118
+],
+[
+19.4881,
+49.3127
+],
+[
+19.4935,
+49.3107
+],
+[
+19.5128,
+49.3126
+],
+[
+19.5186,
+49.3101
+],
+[
+19.5255,
+49.3091
+],
+[
+19.5364,
+49.3135
+],
+[
+19.5369,
+49.3152
+],
+[
+19.5345,
+49.3185
+],
+[
+19.5357,
+49.3203
+],
+[
+19.5537,
+49.3229
+],
+[
+19.5536,
+49.3301
+],
+[
+19.5672,
+49.3396
+],
+[
+19.5688,
+49.343
+],
+[
+19.5785,
+49.3503
+],
+[
+19.5841,
+49.3524
+],
+[
+19.5937,
+49.3519
+],
+[
+19.6062,
+49.3543
+],
+[
+19.6094,
+49.3569
+],
+[
+19.6164,
+49.3588
+],
+[
+19.6194,
+49.3609
+]
+]
+],
+[
+"ヴルートキ〜マルティン〜バンスカー・ビストリツァ線",
+[
+[
+18.9245,
+49.115
+],
+[
+18.9358,
+49.1106
+],
+[
+18.9389,
+49.1086
+],
+[
+18.9397,
+49.1065
+],
+[
+18.9162,
+49.0681
+],
+[
+18.9051,
+49.0267
+],
+[
+18.8905,
+49.0033
+],
+[
+18.8759,
+48.9901
+],
+[
+18.8495,
+48.9519
+],
+[
+18.8352,
+48.9361
+],
+[
+18.8336,
+48.9323
+],
+[
+18.8425,
+48.9078
+],
+[
+18.8597,
+48.8358
+],
+[
+18.8603,
+48.8347
+],
+[
+18.8675,
+48.8245
+],
+[
+18.8682,
+48.8236
+],
+[
+18.8693,
+48.8229
+],
+[
+18.8742,
+48.82
+],
+[
+18.8749,
+48.8192
+],
+[
+18.8752,
+48.8168
+],
+[
+18.8754,
+48.8163
+],
+[
+18.8757,
+48.8159
+],
+[
+18.8762,
+48.8155
+],
+[
+18.8767,
+48.8151
+],
+[
+18.8797,
+48.8138
+],
+[
+18.8806,
+48.8127
+],
+[
+18.8813,
+48.8102
+],
+[
+18.8811,
+48.8083
+],
+[
+18.8815,
+48.8062
+],
+[
+18.8794,
+48.8035
+],
+[
+18.8792,
+48.8029
+],
+[
+18.8791,
+48.8023
+],
+[
+18.8792,
+48.8015
+],
+[
+18.8819,
+48.7919
+],
+[
+18.8821,
+48.7903
+],
+[
+18.882,
+48.7918
+],
+[
+18.8818,
+48.7928
+],
+[
+18.882,
+48.7918
+],
+[
+18.8821,
+48.7906
+],
+[
+18.8821,
+48.7903
+],
+[
+18.8819,
+48.7918
+],
+[
+18.8817,
+48.7928
+],
+[
+18.8791,
+48.8023
+],
+[
+18.8816,
+48.8062
+],
+[
+18.8814,
+48.8102
+],
+[
+18.8807,
+48.8127
+],
+[
+18.8798,
+48.8138
+],
+[
+18.8758,
+48.8159
+],
+[
+18.8753,
+48.8168
+],
+[
+18.8751,
+48.8186
+],
+[
+18.8749,
+48.8193
+],
+[
+18.8747,
+48.8196
+],
+[
+18.8739,
+48.8203
+],
+[
+18.8683,
+48.8237
+],
+[
+18.8648,
+48.8284
+],
+[
+18.8674,
+48.8261
+],
+[
+18.8715,
+48.826
+],
+[
+18.8826,
+48.8349
+],
+[
+18.9058,
+48.8375
+],
+[
+18.916,
+48.8347
+],
+[
+18.9227,
+48.8365
+],
+[
+18.9261,
+48.84
+],
+[
+18.9383,
+48.8442
+],
+[
+18.9509,
+48.84
+],
+[
+19.02,
+48.8317
+],
+[
+19.0268,
+48.8256
+],
+[
+19.0406,
+48.8207
+],
+[
+19.0596,
+48.8246
+],
+[
+19.0615,
+48.824
+],
+[
+19.0602,
+48.8213
+],
+[
+19.0534,
+48.8183
+],
+[
+19.0523,
+48.8161
+],
+[
+19.0617,
+48.7987
+],
+[
+19.0774,
+48.7972
+],
+[
+19.094,
+48.7911
+],
+[
+19.0966,
+48.7918
+],
+[
+19.1003,
+48.7955
+],
+[
+19.0996,
+48.8016
+],
+[
+19.1001,
+48.7963
+],
+[
+19.1003,
+48.7955
+],
+[
+19.1015,
+48.7932
+],
+[
+19.102,
+48.7925
+],
+[
+19.1147,
+48.7868
+],
+[
+19.1167,
+48.7807
+],
+[
+19.1283,
+48.7791
+],
+[
+19.1397,
+48.7681
+],
+[
+19.1432,
+48.7593
+],
+[
+19.1458,
+48.7564
+],
+[
+19.1474,
+48.7495
+],
+[
+19.1547,
+48.7466
+],
+[
+19.1595,
+48.7429
+],
+[
+19.1776,
+48.7429
+],
+[
+19.181,
+48.7405
+],
+[
+19.1789,
+48.7378
+],
+[
+19.1635,
+48.7349
+]
+]
+],
+[
+"ホルナー・シュトゥブニャ〜クレムニツァ〜フロンスカー・ドゥーブラヴァ線",
+[
+[
+18.8818,
+48.7928
+],
+[
+18.8806,
+48.7974
+],
+[
+18.8823,
+48.7994
+],
+[
+18.8769,
+48.7983
+],
+[
+18.8625,
+48.7821
+],
+[
+18.8595,
+48.7801
+],
+[
+18.855,
+48.7802
+],
+[
+18.8538,
+48.7807
+],
+[
+18.8512,
+48.7824
+],
+[
+18.8499,
+48.7827
+],
+[
+18.8389,
+48.7828
+],
+[
+18.8483,
+48.7828
+],
+[
+18.8499,
+48.7827
+],
+[
+18.8506,
+48.7826
+],
+[
+18.8512,
+48.7824
+],
+[
+18.852,
+48.782
+],
+[
+18.8538,
+48.7807
+],
+[
+18.8545,
+48.7804
+],
+[
+18.855,
+48.7802
+],
+[
+18.8557,
+48.78
+],
+[
+18.8579,
+48.7799
+],
+[
+18.8595,
+48.7801
+],
+[
+18.8602,
+48.7803
+],
+[
+18.8625,
+48.7821
+],
+[
+18.8764,
+48.7971
+],
+[
+18.8769,
+48.7983
+],
+[
+18.8823,
+48.7994
+],
+[
+18.8811,
+48.7985
+],
+[
+18.8806,
+48.7974
+],
+[
+18.8822,
+48.7875
+],
+[
+18.8783,
+48.7824
+],
+[
+18.8788,
+48.78
+],
+[
+18.898,
+48.7741
+],
+[
+18.9071,
+48.7664
+],
+[
+18.9094,
+48.7625
+],
+[
+18.9198,
+48.7586
+],
+[
+18.9261,
+48.7592
+],
+[
+18.9291,
+48.758
+],
+[
+18.9292,
+48.7556
+],
+[
+18.9258,
+48.7542
+],
+[
+18.9209,
+48.7558
+],
+[
+18.9156,
+48.7555
+],
+[
+18.907,
+48.7592
+],
+[
+18.9036,
+48.7586
+],
+[
+18.9015,
+48.7553
+],
+[
+18.9044,
+48.7514
+],
+[
+18.9022,
+48.7451
+],
+[
+18.9044,
+48.7389
+],
+[
+18.9126,
+48.7354
+],
+[
+18.9151,
+48.7314
+],
+[
+18.9146,
+48.7284
+],
+[
+18.9158,
+48.7266
+],
+[
+18.9227,
+48.7255
+],
+[
+18.9249,
+48.7239
+],
+[
+18.9224,
+48.7198
+],
+[
+18.9227,
+48.7134
+],
+[
+18.9307,
+48.7047
+],
+[
+18.9263,
+48.7019
+],
+[
+18.9242,
+48.6988
+],
+[
+18.9248,
+48.695
+],
+[
+18.9277,
+48.6924
+],
+[
+18.9259,
+48.6884
+],
+[
+18.9281,
+48.6836
+],
+[
+18.9274,
+48.68
+],
+[
+18.9289,
+48.6785
+],
+[
+18.9336,
+48.6774
+],
+[
+18.9351,
+48.6756
+],
+[
+18.9339,
+48.6737
+],
+[
+18.9307,
+48.6725
+],
+[
+18.922,
+48.6655
+],
+[
+18.9214,
+48.663
+],
+[
+18.9255,
+48.6596
+],
+[
+18.9259,
+48.6552
+],
+[
+18.9275,
+48.6536
+],
+[
+18.9302,
+48.6532
+],
+[
+18.9359,
+48.6548
+],
+[
+18.9388,
+48.6538
+],
+[
+18.9385,
+48.6494
+],
+[
+18.9408,
+48.6458
+],
+[
+18.9393,
+48.6437
+],
+[
+18.9364,
+48.6431
+],
+[
+18.9316,
+48.6444
+],
+[
+18.9252,
+48.6437
+],
+[
+18.92,
+48.6476
+],
+[
+18.9132,
+48.6458
+],
+[
+18.9101,
+48.6415
+],
+[
+18.912,
+48.6367
+],
+[
+18.9122,
+48.63
+],
+[
+18.9188,
+48.6258
+],
+[
+18.9195,
+48.624
+],
+[
+18.9162,
+48.6219
+],
+[
+18.9089,
+48.6228
+],
+[
+18.9022,
+48.6193
+],
+[
+18.8996,
+48.6151
+],
+[
+18.9013,
+48.6106
+],
+[
+18.8942,
+48.6032
+],
+[
+18.8939,
+48.6002
+],
+[
+18.8997,
+48.5969
+],
+[
+18.9015,
+48.5934
+],
+[
+18.9055,
+48.5909
+],
+[
+18.9086,
+48.5909
+],
+[
+18.9118,
+48.5936
+],
+[
+18.9209,
+48.5963
+],
+[
+18.931,
+48.5936
+],
+[
+18.9394,
+48.5879
+],
+[
+18.9425,
+48.5881
+],
+[
+18.9456,
+48.5912
+],
+[
+18.9486,
+48.5917
+],
+[
+18.9642,
+48.5858
+],
+[
+18.9836,
+48.5825
+],
+[
+18.9874,
+48.58
+],
+[
+18.9899,
+48.5763
+]
+]
+],
+[
+"ホルナー・シュトゥブニャ〜プリエヴィザ線",
+[
+[
+18.8818,
+48.7928
+],
+[
+18.8806,
+48.7974
+],
+[
+18.8823,
+48.7994
+],
+[
+18.8769,
+48.7983
+],
+[
+18.8617,
+48.7812
+],
+[
+18.8582,
+48.7799
+],
+[
+18.8499,
+48.7827
+],
+[
+18.8374,
+48.7828
+],
+[
+18.8313,
+48.7842
+],
+[
+18.8286,
+48.7833
+],
+[
+18.8049,
+48.7602
+],
+[
+18.804,
+48.7555
+],
+[
+18.808,
+48.7496
+],
+[
+18.8076,
+48.7474
+],
+[
+18.8008,
+48.7456
+],
+[
+18.7971,
+48.743
+],
+[
+18.7892,
+48.7423
+],
+[
+18.7821,
+48.7314
+],
+[
+18.7761,
+48.73
+],
+[
+18.7722,
+48.7264
+],
+[
+18.7648,
+48.7255
+],
+[
+18.7628,
+48.7206
+],
+[
+18.7579,
+48.7182
+],
+[
+18.754,
+48.7199
+],
+[
+18.7544,
+48.7296
+],
+[
+18.7553,
+48.7318
+],
+[
+18.7553,
+48.7326
+],
+[
+18.7544,
+48.734
+],
+[
+18.7521,
+48.7349
+],
+[
+18.751,
+48.7356
+],
+[
+18.7504,
+48.7375
+],
+[
+18.7542,
+48.7395
+],
+[
+18.7561,
+48.7391
+],
+[
+18.7608,
+48.7371
+],
+[
+18.7637,
+48.7374
+],
+[
+18.7669,
+48.7434
+],
+[
+18.7664,
+48.7479
+],
+[
+18.7654,
+48.7497
+],
+[
+18.7644,
+48.7509
+],
+[
+18.7641,
+48.7516
+],
+[
+18.7641,
+48.753
+],
+[
+18.7656,
+48.7578
+],
+[
+18.7654,
+48.7588
+],
+[
+18.7644,
+48.7608
+],
+[
+18.7645,
+48.7638
+],
+[
+18.7644,
+48.7649
+],
+[
+18.763,
+48.7676
+],
+[
+18.7638,
+48.7666
+],
+[
+18.7644,
+48.7649
+],
+[
+18.7645,
+48.7643
+],
+[
+18.7645,
+48.7638
+],
+[
+18.7643,
+48.7615
+],
+[
+18.7644,
+48.7608
+],
+[
+18.7646,
+48.7603
+],
+[
+18.7654,
+48.7588
+],
+[
+18.7655,
+48.7583
+],
+[
+18.7656,
+48.7578
+],
+[
+18.7655,
+48.7571
+],
+[
+18.7641,
+48.753
+],
+[
+18.764,
+48.7525
+],
+[
+18.7641,
+48.7516
+],
+[
+18.7642,
+48.7513
+],
+[
+18.7644,
+48.7509
+],
+[
+18.7651,
+48.7501
+],
+[
+18.7654,
+48.7497
+],
+[
+18.7661,
+48.7484
+],
+[
+18.7664,
+48.7479
+],
+[
+18.7669,
+48.7441
+],
+[
+18.7669,
+48.7434
+],
+[
+18.7668,
+48.743
+],
+[
+18.7666,
+48.7424
+],
+[
+18.7655,
+48.7406
+],
+[
+18.7649,
+48.7382
+],
+[
+18.7637,
+48.7374
+],
+[
+18.7629,
+48.7372
+],
+[
+18.7616,
+48.737
+],
+[
+18.7608,
+48.7371
+],
+[
+18.7602,
+48.7372
+],
+[
+18.7542,
+48.7395
+],
+[
+18.7505,
+48.7378
+],
+[
+18.7504,
+48.7375
+],
+[
+18.7503,
+48.7372
+],
+[
+18.7503,
+48.7368
+],
+[
+18.751,
+48.7356
+],
+[
+18.7516,
+48.7352
+],
+[
+18.7521,
+48.7349
+],
+[
+18.7537,
+48.7343
+],
+[
+18.7544,
+48.734
+],
+[
+18.755,
+48.7334
+],
+[
+18.7553,
+48.7326
+],
+[
+18.7554,
+48.7322
+],
+[
+18.7553,
+48.7318
+],
+[
+18.7552,
+48.7314
+],
+[
+18.7546,
+48.7304
+],
+[
+18.7545,
+48.7301
+],
+[
+18.7544,
+48.7296
+],
+[
+18.7544,
+48.7294
+],
+[
+18.7539,
+48.722
+],
+[
+18.7544,
+48.7294
+],
+[
+18.7544,
+48.7296
+],
+[
+18.7545,
+48.7301
+],
+[
+18.7546,
+48.7304
+],
+[
+18.7553,
+48.7318
+],
+[
+18.7554,
+48.7322
+],
+[
+18.7553,
+48.7326
+],
+[
+18.7552,
+48.733
+],
+[
+18.755,
+48.7334
+],
+[
+18.7544,
+48.734
+],
+[
+18.7537,
+48.7343
+],
+[
+18.7521,
+48.7349
+],
+[
+18.7516,
+48.7352
+],
+[
+18.751,
+48.7356
+],
+[
+18.7506,
+48.7361
+],
+[
+18.7503,
+48.7368
+],
+[
+18.7503,
+48.7372
+],
+[
+18.7504,
+48.7375
+],
+[
+18.7505,
+48.7378
+],
+[
+18.7516,
+48.7389
+],
+[
+18.7542,
+48.7395
+],
+[
+18.7608,
+48.7371
+],
+[
+18.7616,
+48.737
+],
+[
+18.7623,
+48.7371
+],
+[
+18.7629,
+48.7372
+],
+[
+18.7637,
+48.7374
+],
+[
+18.7644,
+48.7378
+],
+[
+18.7649,
+48.7382
+],
+[
+18.7653,
+48.7388
+],
+[
+18.7655,
+48.7406
+],
+[
+18.7669,
+48.7434
+],
+[
+18.7669,
+48.7441
+],
+[
+18.7668,
+48.745
+],
+[
+18.7664,
+48.7479
+],
+[
+18.7661,
+48.7484
+],
+[
+18.7655,
+48.7496
+],
+[
+18.7654,
+48.7497
+],
+[
+18.7651,
+48.7501
+],
+[
+18.7644,
+48.7509
+],
+[
+18.7642,
+48.7513
+],
+[
+18.7641,
+48.7516
+],
+[
+18.764,
+48.7525
+],
+[
+18.7641,
+48.753
+],
+[
+18.7655,
+48.7571
+],
+[
+18.7656,
+48.7578
+],
+[
+18.7655,
+48.7583
+],
+[
+18.7654,
+48.7588
+],
+[
+18.7646,
+48.7603
+],
+[
+18.7644,
+48.7608
+],
+[
+18.7643,
+48.7615
+],
+[
+18.7644,
+48.7624
+],
+[
+18.7645,
+48.7638
+],
+[
+18.7645,
+48.7643
+],
+[
+18.7644,
+48.7649
+],
+[
+18.7638,
+48.7666
+],
+[
+18.7634,
+48.7672
+],
+[
+18.763,
+48.7676
+],
+[
+18.7595,
+48.7702
+],
+[
+18.7407,
+48.7732
+],
+[
+18.7321,
+48.7771
+],
+[
+18.727,
+48.7778
+],
+[
+18.7212,
+48.7768
+],
+[
+18.6699,
+48.7857
+],
+[
+18.667,
+48.7848
+],
+[
+18.6646,
+48.782
+],
+[
+18.6555,
+48.7793
+],
+[
+18.6452,
+48.7708
+],
+[
+18.6383,
+48.7681
+],
+[
+18.6272,
+48.7662
+],
+[
+18.6185,
+48.7671
+],
+[
+18.6161,
+48.7685
+],
+[
+18.6146,
+48.7715
+],
+[
+18.6169,
+48.775
+]
+]
+],
+[
+"ズヴォレン〜バンスカー・ビストリツァ線",
+[
+[
+19.1208,
+48.5695
+],
+[
+19.1329,
+48.574
+],
+[
+19.1308,
+48.582
+],
+[
+19.1299,
+48.5964
+],
+[
+19.1458,
+48.6076
+],
+[
+19.1484,
+48.6108
+],
+[
+19.1598,
+48.6509
+],
+[
+19.1507,
+48.6661
+],
+[
+19.1472,
+48.6749
+],
+[
+19.1414,
+48.68
+],
+[
+19.1364,
+48.6883
+],
+[
+19.1363,
+48.6917
+],
+[
+19.1404,
+48.696
+],
+[
+19.1446,
+48.7074
+],
+[
+19.1441,
+48.7123
+],
+[
+19.1385,
+48.7209
+],
+[
+19.1383,
+48.7285
+],
+[
+19.1411,
+48.731
+],
+[
+19.1635,
+48.7349
+]
+]
+],
+[
+"バンスカー・ビストリツァ〜ブレズノ〜マルゲツァニ線（フロン谷の線）",
+[
+[
+19.1635,
+48.7349
+],
+[
+19.1972,
+48.7417
+],
+[
+19.2074,
+48.7403
+],
+[
+19.2215,
+48.7416
+],
+[
+19.2328,
+48.7468
+],
+[
+19.2501,
+48.747
+],
+[
+19.2586,
+48.755
+],
+[
+19.2798,
+48.7645
+],
+[
+19.2905,
+48.7721
+],
+[
+19.3032,
+48.7756
+],
+[
+19.307,
+48.7798
+],
+[
+19.3186,
+48.7828
+],
+[
+19.3304,
+48.7786
+],
+[
+19.334,
+48.779
+],
+[
+19.3407,
+48.7848
+],
+[
+19.3395,
+48.7909
+],
+[
+19.3449,
+48.794
+],
+[
+19.3527,
+48.7905
+],
+[
+19.3674,
+48.7928
+],
+[
+19.3756,
+48.7903
+],
+[
+19.3837,
+48.7896
+],
+[
+19.3862,
+48.7915
+],
+[
+19.3844,
+48.7955
+],
+[
+19.3856,
+48.7976
+],
+[
+19.4029,
+48.8069
+],
+[
+19.416,
+48.8104
+],
+[
+19.4207,
+48.8144
+],
+[
+19.4265,
+48.8139
+],
+[
+19.4322,
+48.8152
+],
+[
+19.4443,
+48.8124
+],
+[
+19.4514,
+48.8051
+],
+[
+19.4586,
+48.8032
+],
+[
+19.4628,
+48.8042
+],
+[
+19.4677,
+48.8084
+],
+[
+19.4883,
+48.8103
+],
+[
+19.4997,
+48.8157
+],
+[
+19.5108,
+48.8123
+],
+[
+19.5166,
+48.8088
+],
+[
+19.5258,
+48.8109
+],
+[
+19.535,
+48.81
+],
+[
+19.5459,
+48.8058
+],
+[
+19.5482,
+48.803
+],
+[
+19.5516,
+48.8018
+],
+[
+19.558,
+48.8028
+],
+[
+19.5698,
+48.8107
+],
+[
+19.5754,
+48.8122
+],
+[
+19.5795,
+48.8125
+],
+[
+19.5858,
+48.8103
+],
+[
+19.6017,
+48.8112
+],
+[
+19.6389,
+48.7985
+],
+[
+19.6465,
+48.8021
+],
+[
+19.6471,
+48.8087
+],
+[
+19.6499,
+48.8106
+],
+[
+19.6563,
+48.8121
+],
+[
+19.6579,
+48.8166
+],
+[
+19.6599,
+48.8179
+],
+[
+19.669,
+48.8176
+],
+[
+19.6876,
+48.8204
+],
+[
+19.6954,
+48.8232
+],
+[
+19.7103,
+48.8177
+],
+[
+19.7201,
+48.8222
+],
+[
+19.7331,
+48.8253
+],
+[
+19.741,
+48.8251
+],
+[
+19.7468,
+48.8273
+],
+[
+19.7593,
+48.8289
+],
+[
+19.7666,
+48.8272
+],
+[
+19.7885,
+48.8367
+],
+[
+19.7958,
+48.8421
+],
+[
+19.8165,
+48.8428
+],
+[
+19.8214,
+48.8465
+],
+[
+19.8243,
+48.8512
+],
+[
+19.8288,
+48.8524
+],
+[
+19.8344,
+48.851
+],
+[
+19.8381,
+48.8454
+],
+[
+19.8426,
+48.8441
+],
+[
+19.8573,
+48.847
+],
+[
+19.8641,
+48.852
+],
+[
+19.88,
+48.8486
+],
+[
+19.9096,
+48.8471
+],
+[
+19.9226,
+48.8516
+],
+[
+19.9781,
+48.8593
+],
+[
+19.9948,
+48.8537
+],
+[
+20.0175,
+48.8518
+],
+[
+20.0306,
+48.8481
+],
+[
+20.0407,
+48.8435
+],
+[
+20.0473,
+48.8373
+],
+[
+20.0624,
+48.8356
+],
+[
+20.0841,
+48.8292
+],
+[
+20.0989,
+48.8278
+],
+[
+20.1088,
+48.83
+],
+[
+20.1139,
+48.8289
+],
+[
+20.1201,
+48.8295
+],
+[
+20.1303,
+48.8248
+],
+[
+20.1349,
+48.8183
+],
+[
+20.1413,
+48.8177
+],
+[
+20.1447,
+48.8189
+],
+[
+20.1486,
+48.8229
+],
+[
+20.1635,
+48.8251
+],
+[
+20.1729,
+48.8285
+],
+[
+20.1795,
+48.8325
+],
+[
+20.1919,
+48.8464
+],
+[
+20.1983,
+48.8499
+],
+[
+20.1992,
+48.8528
+],
+[
+20.2039,
+48.8551
+],
+[
+20.2108,
+48.8561
+],
+[
+20.2289,
+48.868
+],
+[
+20.2323,
+48.8715
+],
+[
+20.2303,
+48.8757
+],
+[
+20.2311,
+48.8779
+],
+[
+20.2414,
+48.8844
+],
+[
+20.2458,
+48.8834
+],
+[
+20.2537,
+48.8788
+],
+[
+20.2596,
+48.8778
+],
+[
+20.2677,
+48.8717
+],
+[
+20.274,
+48.87
+],
+[
+20.283,
+48.8704
+],
+[
+20.2894,
+48.8757
+],
+[
+20.2965,
+48.8763
+],
+[
+20.3042,
+48.8752
+],
+[
+20.3118,
+48.8801
+],
+[
+20.3148,
+48.8806
+],
+[
+20.3181,
+48.8794
+],
+[
+20.3219,
+48.8742
+],
+[
+20.3344,
+48.8702
+],
+[
+20.3396,
+48.8701
+],
+[
+20.3462,
+48.868
+],
+[
+20.3632,
+48.8708
+],
+[
+20.3674,
+48.866
+],
+[
+20.3738,
+48.8638
+],
+[
+20.3758,
+48.8597
+],
+[
+20.3856,
+48.8523
+],
+[
+20.3889,
+48.8519
+],
+[
+20.396,
+48.8542
+],
+[
+20.4183,
+48.8552
+],
+[
+20.4258,
+48.8523
+],
+[
+20.4256,
+48.8463
+],
+[
+20.4331,
+48.8421
+],
+[
+20.449,
+48.8441
+],
+[
+20.4549,
+48.8474
+],
+[
+20.4613,
+48.8458
+],
+[
+20.4936,
+48.8449
+],
+[
+20.5001,
+48.8425
+],
+[
+20.502,
+48.8398
+],
+[
+20.5,
+48.8258
+],
+[
+20.4939,
+48.8207
+],
+[
+20.494,
+48.818
+],
+[
+20.4964,
+48.8168
+],
+[
+20.5066,
+48.8163
+],
+[
+20.5144,
+48.8177
+],
+[
+20.5168,
+48.8161
+],
+[
+20.5176,
+48.8122
+],
+[
+20.5207,
+48.8104
+],
+[
+20.5255,
+48.8104
+],
+[
+20.5363,
+48.815
+],
+[
+20.5472,
+48.8165
+],
+[
+20.5583,
+48.8122
+],
+[
+20.5631,
+48.8119
+],
+[
+20.5897,
+48.8184
+],
+[
+20.5999,
+48.8233
+],
+[
+20.6056,
+48.8316
+],
+[
+20.6085,
+48.8338
+],
+[
+20.616,
+48.8368
+],
+[
+20.63,
+48.8384
+],
+[
+20.6398,
+48.8372
+],
+[
+20.6446,
+48.8353
+],
+[
+20.661,
+48.8178
+],
+[
+20.6765,
+48.8085
+],
+[
+20.6804,
+48.8083
+],
+[
+20.6876,
+48.8105
+],
+[
+20.7065,
+48.8112
+],
+[
+20.7116,
+48.8091
+],
+[
+20.7181,
+48.8083
+],
+[
+20.7307,
+48.8025
+],
+[
+20.7494,
+48.7982
+],
+[
+20.7535,
+48.7942
+],
+[
+20.7688,
+48.7925
+],
+[
+20.7764,
+48.7961
+],
+[
+20.7835,
+48.7976
+],
+[
+20.7918,
+48.8019
+],
+[
+20.7988,
+48.8075
+],
+[
+20.8287,
+48.8155
+],
+[
+20.8388,
+48.8222
+],
+[
+20.8461,
+48.8246
+],
+[
+20.8523,
+48.8239
+],
+[
+20.8579,
+48.8267
+],
+[
+20.8687,
+48.8277
+],
+[
+20.8765,
+48.8308
+],
+[
+20.8812,
+48.8297
+],
+[
+20.8854,
+48.8207
+],
+[
+20.8925,
+48.8168
+],
+[
+20.9059,
+48.8179
+],
+[
+20.912,
+48.8158
+],
+[
+20.9153,
+48.816
+],
+[
+20.9195,
+48.8209
+],
+[
+20.9161,
+48.8254
+],
+[
+20.9161,
+48.8282
+],
+[
+20.9217,
+48.8347
+],
+[
+20.9179,
+48.8385
+],
+[
+20.9174,
+48.8406
+],
+[
+20.9184,
+48.842
+],
+[
+20.9285,
+48.8453
+],
+[
+20.9366,
+48.8519
+],
+[
+20.9462,
+48.8572
+],
+[
+20.9547,
+48.8649
+],
+[
+20.9619,
+48.8689
+],
+[
+20.9671,
+48.8697
+],
+[
+20.9735,
+48.8681
+],
+[
+20.9777,
+48.8732
+],
+[
+20.9905,
+48.8773
+],
+[
+20.9968,
+48.8778
+],
+[
+21.0071,
+48.8819
+],
+[
+21.0178,
+48.8914
+],
+[
+21.0168,
+48.8935
+],
+[
+21.0124,
+48.8949
+]
+]
+],
+[
+"フロンスカー・ドゥーブラヴァ〜バンスカー・シュチアウニツァ線（若者の線）",
+[
+[
+18.9899,
+48.5763
+],
+[
+18.9941,
+48.5717
+],
+[
+19.0041,
+48.5694
+],
+[
+19.0085,
+48.5641
+],
+[
+19.0022,
+48.5575
+],
+[
+19.005,
+48.5529
+],
+[
+19.0015,
+48.5472
+],
+[
+19.0069,
+48.5224
+],
+[
+19.0056,
+48.517
+],
+[
+18.9987,
+48.5108
+],
+[
+18.9933,
+48.5085
+],
+[
+18.9862,
+48.5092
+],
+[
+18.9762,
+48.5076
+],
+[
+18.9602,
+48.5003
+],
+[
+18.9587,
+48.4968
+],
+[
+18.9509,
+48.4905
+],
+[
+18.9472,
+48.4852
+],
+[
+18.9465,
+48.4782
+],
+[
+18.9483,
+48.4715
+],
+[
+18.9471,
+48.4672
+],
+[
+18.9385,
+48.4624
+],
+[
+18.9384,
+48.4588
+],
+[
+18.9361,
+48.4542
+],
+[
+18.917,
+48.4484
+],
+[
+18.9155,
+48.444
+]
+]
+],
+[
+"ズヴォレン〜クルピナ〜シャヒ線",
+[
+[
+19.1208,
+48.5695
+],
+[
+19.1285,
+48.5721
+],
+[
+19.1327,
+48.5711
+],
+[
+19.1313,
+48.5589
+],
+[
+19.1329,
+48.5548
+],
+[
+19.1315,
+48.5498
+],
+[
+19.1219,
+48.542
+],
+[
+19.117,
+48.5319
+],
+[
+19.1089,
+48.5225
+],
+[
+19.0987,
+48.5172
+],
+[
+19.0987,
+48.5068
+],
+[
+19.0972,
+48.5001
+],
+[
+19.1019,
+48.4847
+],
+[
+19.1015,
+48.4763
+],
+[
+19.1043,
+48.4726
+],
+[
+19.1016,
+48.4618
+],
+[
+19.1017,
+48.4562
+],
+[
+19.1074,
+48.4462
+],
+[
+19.1155,
+48.4427
+],
+[
+19.1199,
+48.4358
+],
+[
+19.128,
+48.4307
+],
+[
+19.1422,
+48.4255
+],
+[
+19.1437,
+48.4233
+],
+[
+19.1431,
+48.4211
+],
+[
+19.1375,
+48.4188
+],
+[
+19.1265,
+48.4205
+],
+[
+19.1147,
+48.4159
+],
+[
+19.1115,
+48.4164
+],
+[
+19.1079,
+48.4192
+],
+[
+19.1,
+48.4199
+],
+[
+19.0891,
+48.4169
+],
+[
+19.0861,
+48.4109
+],
+[
+19.0872,
+48.4051
+],
+[
+19.0853,
+48.4002
+],
+[
+19.0888,
+48.3949
+],
+[
+19.0869,
+48.3906
+],
+[
+19.0874,
+48.3868
+],
+[
+19.083,
+48.3837
+],
+[
+19.0808,
+48.3795
+],
+[
+19.0767,
+48.376
+],
+[
+19.0667,
+48.3716
+],
+[
+19.0673,
+48.3665
+],
+[
+19.066,
+48.3624
+],
+[
+19.0712,
+48.3547
+],
+[
+19.0715,
+48.3522
+],
+[
+19.0578,
+48.3226
+],
+[
+19.042,
+48.3128
+],
+[
+19.0327,
+48.3124
+],
+[
+19.0281,
+48.3061
+],
+[
+19.0288,
+48.2983
+],
+[
+19.0224,
+48.2946
+],
+[
+19.0207,
+48.2917
+],
+[
+18.9989,
+48.2881
+],
+[
+18.9948,
+48.2859
+],
+[
+18.9929,
+48.2822
+],
+[
+18.9936,
+48.265
+],
+[
+18.9904,
+48.2622
+],
+[
+18.98,
+48.2571
+],
+[
+18.9684,
+48.2453
+],
+[
+18.9523,
+48.2162
+],
+[
+18.9479,
+48.2131
+],
+[
+18.9359,
+48.2106
+],
+[
+18.9308,
+48.2061
+],
+[
+18.9279,
+48.2015
+],
+[
+18.9231,
+48.1984
+],
+[
+18.8873,
+48.1651
+],
+[
+18.8876,
+48.1606
+],
+[
+18.8861,
+48.1574
+],
+[
+18.8886,
+48.1527
+],
+[
+18.8921,
+48.1388
+],
+[
+18.8933,
+48.1132
+],
+[
+18.9007,
+48.0954
+],
+[
+18.9216,
+48.0768
+],
+[
+18.9267,
+48.0697
+],
+[
+18.9338,
+48.0631
+],
+[
+18.9567,
+48.0592
+]
+]
+],
+[
+"ズヴォレン〜ルチェネツ〜フィリャコヴォ線",
+[
+[
+19.1208,
+48.5695
+],
+[
+19.1331,
+48.5731
+],
+[
+19.1747,
+48.5719
+],
+[
+19.1878,
+48.5731
+],
+[
+19.2166,
+48.5663
+],
+[
+19.2276,
+48.5614
+],
+[
+19.2454,
+48.5604
+],
+[
+19.2564,
+48.5581
+],
+[
+19.2662,
+48.5601
+],
+[
+19.2777,
+48.5548
+],
+[
+19.2889,
+48.5536
+],
+[
+19.301,
+48.556
+],
+[
+19.3193,
+48.5516
+],
+[
+19.3563,
+48.5384
+],
+[
+19.3918,
+48.5381
+],
+[
+19.4183,
+48.5296
+],
+[
+19.4373,
+48.528
+],
+[
+19.4508,
+48.5288
+],
+[
+19.458,
+48.5271
+],
+[
+19.4618,
+48.5239
+],
+[
+19.4687,
+48.5144
+],
+[
+19.4949,
+48.5065
+],
+[
+19.5021,
+48.4993
+],
+[
+19.5028,
+48.4953
+],
+[
+19.5145,
+48.485
+],
+[
+19.5165,
+48.48
+],
+[
+19.5411,
+48.4693
+],
+[
+19.5451,
+48.4665
+],
+[
+19.5587,
+48.4629
+],
+[
+19.5639,
+48.46
+],
+[
+19.5736,
+48.4464
+],
+[
+19.5851,
+48.4346
+],
+[
+19.5909,
+48.4233
+],
+[
+19.5922,
+48.4148
+],
+[
+19.5993,
+48.4064
+],
+[
+19.6016,
+48.3963
+],
+[
+19.61,
+48.383
+],
+[
+19.6617,
+48.3398
+],
+[
+19.7091,
+48.3094
+],
+[
+19.8055,
+48.2949
+],
+[
+19.8175,
+48.2891
+],
+[
+19.837,
+48.2594
+],
+[
+19.8415,
+48.2437
+],
+[
+19.8312,
+48.2221
+],
+[
+19.8305,
+48.2081
+],
+[
+19.824,
+48.203
+],
+[
+19.8144,
+48.1903
+],
+[
+19.8146,
+48.1878
+],
+[
+19.8168,
+48.1856
+]
+]
+],
+[
+"フィリャコヴォ〜イェセンスケー〜プレシヴェツ〜コシツェ線（南の線）",
+[
+[
+19.8325,
+48.2663
+],
+[
+19.829,
+48.2715
+],
+[
+19.8313,
+48.2695
+],
+[
+19.8349,
+48.2692
+],
+[
+19.8402,
+48.2723
+],
+[
+19.8462,
+48.2736
+],
+[
+19.8716,
+48.27
+],
+[
+19.8812,
+48.2643
+],
+[
+19.882,
+48.258
+],
+[
+19.8863,
+48.2552
+],
+[
+19.8886,
+48.2509
+],
+[
+19.9206,
+48.247
+],
+[
+19.9237,
+48.2445
+],
+[
+19.9254,
+48.24
+],
+[
+19.9303,
+48.2361
+],
+[
+19.9398,
+48.2343
+],
+[
+19.9466,
+48.2392
+],
+[
+19.9484,
+48.2431
+],
+[
+19.9552,
+48.2455
+],
+[
+19.96,
+48.2517
+],
+[
+19.9596,
+48.2543
+],
+[
+19.9545,
+48.257
+],
+[
+19.9491,
+48.263
+],
+[
+19.9563,
+48.2733
+],
+[
+19.9543,
+48.2805
+],
+[
+19.9566,
+48.287
+],
+[
+19.9692,
+48.2944
+],
+[
+20.0061,
+48.3025
+],
+[
+20.0326,
+48.3003
+],
+[
+20.1155,
+48.2985
+],
+[
+20.1628,
+48.306
+],
+[
+20.1704,
+48.3063
+],
+[
+20.1796,
+48.3048
+],
+[
+20.2148,
+48.306
+],
+[
+20.2548,
+48.3092
+],
+[
+20.2673,
+48.3083
+],
+[
+20.294,
+48.3008
+],
+[
+20.3102,
+48.3041
+],
+[
+20.3314,
+48.3023
+],
+[
+20.3359,
+48.3033
+],
+[
+20.3378,
+48.3052
+],
+[
+20.3379,
+48.3077
+],
+[
+20.3296,
+48.3175
+],
+[
+20.335,
+48.332
+],
+[
+20.3345,
+48.3375
+],
+[
+20.3307,
+48.3437
+],
+[
+20.3274,
+48.3589
+],
+[
+20.3264,
+48.4119
+],
+[
+20.355,
+48.4752
+],
+[
+20.3681,
+48.4892
+],
+[
+20.3729,
+48.5019
+],
+[
+20.3798,
+48.5102
+],
+[
+20.3802,
+48.514
+],
+[
+20.3774,
+48.5194
+],
+[
+20.3801,
+48.5298
+],
+[
+20.3929,
+48.5451
+],
+[
+20.3995,
+48.5506
+],
+[
+20.4252,
+48.5555
+],
+[
+20.4449,
+48.5631
+],
+[
+20.461,
+48.5725
+],
+[
+20.4707,
+48.5868
+],
+[
+20.4718,
+48.5933
+],
+[
+20.4764,
+48.6049
+],
+[
+20.4914,
+48.6194
+],
+[
+20.5014,
+48.6245
+],
+[
+20.5074,
+48.6304
+],
+[
+20.5205,
+48.6395
+],
+[
+20.5265,
+48.6398
+],
+[
+20.5362,
+48.6359
+],
+[
+20.5557,
+48.6345
+],
+[
+20.5691,
+48.6368
+],
+[
+20.5791,
+48.636
+],
+[
+20.6124,
+48.6306
+],
+[
+20.6199,
+48.6265
+],
+[
+20.6399,
+48.603
+],
+[
+20.6501,
+48.5992
+],
+[
+20.6702,
+48.5984
+],
+[
+20.7081,
+48.5999
+],
+[
+20.7315,
+48.6029
+],
+[
+20.7385,
+48.6061
+],
+[
+20.7444,
+48.6105
+],
+[
+20.7492,
+48.6114
+],
+[
+20.7602,
+48.6076
+],
+[
+20.7913,
+48.6041
+],
+[
+20.8003,
+48.6045
+],
+[
+20.8106,
+48.6006
+],
+[
+20.8233,
+48.6024
+],
+[
+20.8439,
+48.5958
+],
+[
+20.8722,
+48.5931
+],
+[
+20.8824,
+48.5965
+],
+[
+20.9414,
+48.6074
+],
+[
+20.9579,
+48.6055
+],
+[
+20.9934,
+48.6065
+],
+[
+20.9989,
+48.6054
+],
+[
+21.0014,
+48.6032
+],
+[
+21.0008,
+48.6054
+],
+[
+21.0038,
+48.6088
+],
+[
+21.001,
+48.6058
+],
+[
+21.0008,
+48.6054
+],
+[
+21.0008,
+48.605
+],
+[
+21.0009,
+48.6042
+],
+[
+21.0014,
+48.6032
+],
+[
+21.0079,
+48.5944
+],
+[
+21.0127,
+48.5921
+],
+[
+21.0587,
+48.5865
+],
+[
+21.1616,
+48.5864
+],
+[
+21.2287,
+48.6211
+],
+[
+21.2492,
+48.6294
+],
+[
+21.2448,
+48.6278
+],
+[
+21.2442,
+48.6292
+],
+[
+21.2587,
+48.6375
+],
+[
+21.2608,
+48.6434
+],
+[
+21.2596,
+48.649
+],
+[
+21.2605,
+48.6551
+],
+[
+21.2682,
+48.6639
+],
+[
+21.2761,
+48.6699
+],
+[
+21.278,
+48.6731
+],
+[
+21.2659,
+48.7092
+],
+[
+21.2666,
+48.7129
+],
+[
+21.2702,
+48.7173
+],
+[
+21.2691,
+48.7223
+]
+]
+],
+[
+"イェセンスケー〜リマフスカー・ソボタ〜ブレズノ線",
+[
+[
+20.0621,
+48.2996
+],
+[
+20.0713,
+48.2995
+],
+[
+20.0751,
+48.3008
+],
+[
+20.0769,
+48.3031
+],
+[
+20.0769,
+48.3077
+],
+[
+20.0549,
+48.34
+],
+[
+20.0543,
+48.3443
+],
+[
+20.057,
+48.3504
+],
+[
+20.0506,
+48.3621
+],
+[
+20.0347,
+48.3805
+],
+[
+20.0245,
+48.388
+],
+[
+20.0144,
+48.3919
+],
+[
+19.9917,
+48.4089
+],
+[
+19.9851,
+48.422
+],
+[
+19.9812,
+48.4253
+],
+[
+19.9729,
+48.4381
+],
+[
+19.9678,
+48.4527
+],
+[
+19.9623,
+48.4606
+],
+[
+19.9512,
+48.4823
+],
+[
+19.9522,
+48.4869
+],
+[
+19.9501,
+48.4928
+],
+[
+19.9478,
+48.495
+],
+[
+19.9404,
+48.498
+],
+[
+19.9413,
+48.5056
+],
+[
+19.9471,
+48.5131
+],
+[
+19.9472,
+48.5196
+],
+[
+19.9522,
+48.528
+],
+[
+19.9586,
+48.5318
+],
+[
+19.9633,
+48.5362
+],
+[
+19.9685,
+48.553
+],
+[
+19.9678,
+48.5569
+],
+[
+19.962,
+48.5628
+],
+[
+19.9614,
+48.5705
+],
+[
+19.9561,
+48.5809
+],
+[
+19.9549,
+48.5942
+],
+[
+19.9591,
+48.601
+],
+[
+19.9592,
+48.6035
+],
+[
+19.9574,
+48.6064
+],
+[
+19.9591,
+48.6093
+],
+[
+19.9596,
+48.6165
+],
+[
+19.9554,
+48.6198
+],
+[
+19.9529,
+48.6272
+],
+[
+19.9537,
+48.631
+],
+[
+19.95,
+48.6339
+],
+[
+19.9481,
+48.6374
+],
+[
+19.9489,
+48.6463
+],
+[
+19.9474,
+48.651
+],
+[
+19.9435,
+48.6552
+],
+[
+19.9452,
+48.6594
+],
+[
+19.9427,
+48.6639
+],
+[
+19.9462,
+48.6699
+],
+[
+19.9467,
+48.6824
+],
+[
+19.9413,
+48.685
+],
+[
+19.9339,
+48.6924
+],
+[
+19.9285,
+48.6953
+],
+[
+19.9244,
+48.6945
+],
+[
+19.9198,
+48.6896
+],
+[
+19.9169,
+48.6883
+],
+[
+19.9061,
+48.6887
+],
+[
+19.8955,
+48.6912
+],
+[
+19.8822,
+48.6983
+],
+[
+19.8725,
+48.7069
+],
+[
+19.87,
+48.7142
+],
+[
+19.8581,
+48.7205
+],
+[
+19.8547,
+48.7264
+],
+[
+19.8582,
+48.7357
+],
+[
+19.8551,
+48.7387
+],
+[
+19.8536,
+48.7428
+],
+[
+19.8429,
+48.7457
+],
+[
+19.834,
+48.7508
+],
+[
+19.8292,
+48.751
+],
+[
+19.8213,
+48.7487
+],
+[
+19.8112,
+48.7491
+],
+[
+19.8072,
+48.7529
+],
+[
+19.8002,
+48.7565
+],
+[
+19.7959,
+48.7572
+],
+[
+19.7829,
+48.7649
+],
+[
+19.7733,
+48.766
+],
+[
+19.7698,
+48.7697
+],
+[
+19.7647,
+48.7702
+],
+[
+19.7528,
+48.7763
+],
+[
+19.7335,
+48.782
+],
+[
+19.7229,
+48.7906
+],
+[
+19.7034,
+48.7971
+],
+[
+19.6951,
+48.8046
+],
+[
+19.6871,
+48.8081
+],
+[
+19.6828,
+48.8115
+],
+[
+19.6742,
+48.8141
+],
+[
+19.6715,
+48.8175
+],
+[
+19.6589,
+48.8174
+],
+[
+19.6563,
+48.8121
+],
+[
+19.6475,
+48.8091
+],
+[
+19.6465,
+48.8074
+],
+[
+19.647,
+48.8028
+],
+[
+19.6406,
+48.7989
+],
+[
+19.6372,
+48.7987
+],
+[
+19.6289,
+48.8016
+]
+]
+],
+[
+"プレシヴェツ〜ムラーニ線",
+[
+[
+20.4128,
+48.5533
+],
+[
+20.4062,
+48.5525
+],
+[
+20.4036,
+48.5543
+],
+[
+20.3986,
+48.5643
+],
+[
+20.3994,
+48.5747
+],
+[
+20.3983,
+48.5785
+],
+[
+20.395,
+48.5846
+],
+[
+20.3864,
+48.5946
+],
+[
+20.3842,
+48.6136
+],
+[
+20.3731,
+48.647
+],
+[
+20.371,
+48.658
+]
+]
+],
+[
+"プレシヴェツ〜ムラーニ線",
+[
+[
+20.4128,
+48.5533
+],
+[
+20.3986,
+48.55
+],
+[
+20.3929,
+48.5451
+],
+[
+20.3801,
+48.5298
+],
+[
+20.3886,
+48.5402
+],
+[
+20.3867,
+48.5412
+],
+[
+20.3758,
+48.537
+],
+[
+20.3646,
+48.5364
+],
+[
+20.3566,
+48.5345
+],
+[
+20.3516,
+48.5362
+],
+[
+20.3478,
+48.5396
+],
+[
+20.3418,
+48.5409
+],
+[
+20.3398,
+48.5439
+],
+[
+20.3349,
+48.545
+],
+[
+20.3318,
+48.5474
+],
+[
+20.3312,
+48.5508
+],
+[
+20.3266,
+48.5525
+],
+[
+20.3184,
+48.5531
+],
+[
+20.3127,
+48.5562
+],
+[
+20.3105,
+48.5553
+],
+[
+20.3097,
+48.5528
+],
+[
+20.3072,
+48.5513
+],
+[
+20.3017,
+48.5507
+],
+[
+20.2992,
+48.5534
+],
+[
+20.2948,
+48.5663
+],
+[
+20.295,
+48.5717
+],
+[
+20.2918,
+48.5867
+],
+[
+20.2857,
+48.5919
+],
+[
+20.2835,
+48.5973
+],
+[
+20.2658,
+48.6016
+],
+[
+20.2599,
+48.6058
+],
+[
+20.2481,
+48.6214
+],
+[
+20.2339,
+48.6268
+],
+[
+20.225,
+48.6349
+],
+[
+20.2145,
+48.6406
+],
+[
+20.2062,
+48.6472
+],
+[
+20.1875,
+48.6561
+],
+[
+20.1841,
+48.661
+],
+[
+20.1625,
+48.669
+],
+[
+20.1113,
+48.6783
+],
+[
+20.1062,
+48.6926
+],
+[
+20.0941,
+48.7014
+],
+[
+20.0814,
+48.7217
+],
+[
+20.075,
+48.7279
+],
+[
+20.0633,
+48.7346
+],
+[
+20.0557,
+48.7373
+],
+[
+20.0509,
+48.7413
+]
+]
+],
+[
+"プレシヴェツ〜スラヴォショウツェ線",
+[
+[
+20.4128,
+48.5533
+],
+[
+20.405,
+48.553
+],
+[
+20.3988,
+48.5637
+],
+[
+20.3992,
+48.5756
+],
+[
+20.395,
+48.5846
+],
+[
+20.3864,
+48.5946
+],
+[
+20.3842,
+48.6136
+],
+[
+20.3731,
+48.647
+],
+[
+20.3712,
+48.6575
+],
+[
+20.3607,
+48.6714
+],
+[
+20.3596,
+48.6769
+],
+[
+20.3507,
+48.6792
+],
+[
+20.3439,
+48.6792
+],
+[
+20.3209,
+48.6904
+],
+[
+20.3151,
+48.6945
+],
+[
+20.2896,
+48.703
+],
+[
+20.2776,
+48.7136
+],
+[
+20.2773,
+48.7187
+],
+[
+20.2732,
+48.7205
+],
+[
+20.2694,
+48.719
+]
+]
+],
+[
+"ロジュニャヴァ〜ドプシナー線",
+[
+[
+20.5143,
+48.6355
+],
+[
+20.5233,
+48.6407
+],
+[
+20.5251,
+48.6433
+],
+[
+20.5226,
+48.6472
+],
+[
+20.5188,
+48.6639
+],
+[
+20.5222,
+48.6771
+],
+[
+20.5191,
+48.6861
+],
+[
+20.5088,
+48.695
+],
+[
+20.4895,
+48.7059
+],
+[
+20.4712,
+48.7094
+],
+[
+20.4614,
+48.7133
+],
+[
+20.4518,
+48.7125
+],
+[
+20.4336,
+48.7139
+],
+[
+20.427,
+48.7161
+],
+[
+20.4198,
+48.7214
+],
+[
+20.4161,
+48.7279
+],
+[
+20.4201,
+48.741
+],
+[
+20.4202,
+48.7467
+],
+[
+20.4195,
+48.7515
+],
+[
+20.4151,
+48.7582
+],
+[
+20.4161,
+48.7639
+],
+[
+20.4127,
+48.7694
+],
+[
+20.4082,
+48.7723
+],
+[
+20.4036,
+48.7776
+],
+[
+20.3976,
+48.7886
+],
+[
+20.3858,
+48.7995
+],
+[
+20.3851,
+48.8019
+],
+[
+20.3876,
+48.8068
+],
+[
+20.3868,
+48.8107
+],
+[
+20.3834,
+48.8141
+]
+]
+],
+[
+"ブレズノ〜チスツェ支線（ルチェネツ〜カリノヴォ〜ウテカーチ線）",
+[
+[
+19.6675,
+48.3361
+],
+[
+19.6727,
+48.3328
+],
+[
+19.6754,
+48.3325
+],
+[
+19.6821,
+48.3372
+],
+[
+19.6817,
+48.3407
+],
+[
+19.6837,
+48.3438
+],
+[
+19.6838,
+48.3495
+],
+[
+19.6868,
+48.3541
+],
+[
+19.6846,
+48.3585
+],
+[
+19.6843,
+48.3634
+],
+[
+19.6891,
+48.3683
+],
+[
+19.6869,
+48.373
+],
+[
+19.6859,
+48.3788
+],
+[
+19.6868,
+48.381
+],
+[
+19.6931,
+48.3838
+],
+[
+19.6945,
+48.3882
+],
+[
+19.6983,
+48.3901
+],
+[
+19.7013,
+48.3934
+],
+[
+19.7166,
+48.4007
+],
+[
+19.7295,
+48.4101
+],
+[
+19.7345,
+48.4197
+],
+[
+19.7435,
+48.425
+],
+[
+19.7513,
+48.4219
+],
+[
+19.7588,
+48.4267
+],
+[
+19.766,
+48.4276
+],
+[
+19.772,
+48.4301
+],
+[
+19.7793,
+48.4284
+],
+[
+19.7817,
+48.4245
+],
+[
+19.7848,
+48.423
+],
+[
+19.7921,
+48.423
+],
+[
+19.7947,
+48.4245
+],
+[
+19.7957,
+48.4315
+],
+[
+19.7925,
+48.4365
+],
+[
+19.791,
+48.4477
+],
+[
+19.8024,
+48.4786
+],
+[
+19.8019,
+48.4819
+],
+[
+19.8035,
+48.4841
+],
+[
+19.8062,
+48.4962
+],
+[
+19.8176,
+48.5146
+],
+[
+19.8182,
+48.5197
+],
+[
+19.8226,
+48.5236
+],
+[
+19.8245,
+48.5295
+],
+[
+19.8241,
+48.536
+],
+[
+19.8285,
+48.5419
+],
+[
+19.828,
+48.5456
+],
+[
+19.8355,
+48.5491
+],
+[
+19.8455,
+48.5501
+],
+[
+19.847,
+48.5519
+],
+[
+19.8431,
+48.564
+],
+[
+19.8405,
+48.569
+],
+[
+19.8373,
+48.5713
+],
+[
+19.8375,
+48.5769
+],
+[
+19.8247,
+48.5829
+],
+[
+19.8226,
+48.5855
+],
+[
+19.8239,
+48.5881
+],
+[
+19.823,
+48.5896
+],
+[
+19.8074,
+48.5959
+],
+[
+19.8058,
+48.5979
+],
+[
+19.8052,
+48.6035
+]
+]
+],
+[
+"ルチェネツ〜ヴェリキー・クルチーシュ線",
+[
+[
+19.6675,
+48.3361
+],
+[
+19.6752,
+48.3308
+],
+[
+19.6774,
+48.3265
+],
+[
+19.6792,
+48.2982
+],
+[
+19.6771,
+48.2894
+],
+[
+19.6782,
+48.2819
+],
+[
+19.676,
+48.2702
+],
+[
+19.6671,
+48.2648
+],
+[
+19.6588,
+48.2578
+]
+]
+],
+[
+"ルチェネツ〜ヴェリキー・クルチーシュ線",
+[
+[
+19.3991,
+48.2063
+],
+[
+19.3943,
+48.2082
+],
+[
+19.3873,
+48.2075
+],
+[
+19.3686,
+48.2105
+],
+[
+19.3649,
+48.2085
+],
+[
+19.3632,
+48.2019
+]
+]
+],
+[
+"ポプラト〜ケジュマロク〜プラヴェチ線",
+[
+[
+20.2949,
+49.06
+],
+[
+20.306,
+49.0591
+],
+[
+20.3124,
+49.0562
+],
+[
+20.3158,
+49.0568
+],
+[
+20.3264,
+49.0647
+],
+[
+20.332,
+49.072
+],
+[
+20.3348,
+49.0844
+],
+[
+20.3389,
+49.0908
+],
+[
+20.3459,
+49.0967
+],
+[
+20.3476,
+49.1054
+],
+[
+20.3637,
+49.1126
+],
+[
+20.3719,
+49.1199
+],
+[
+20.3805,
+49.1235
+],
+[
+20.4133,
+49.1323
+],
+[
+20.425,
+49.1405
+],
+[
+20.4276,
+49.1472
+],
+[
+20.4315,
+49.1523
+],
+[
+20.4385,
+49.1552
+],
+[
+20.4426,
+49.1599
+],
+[
+20.4469,
+49.1621
+],
+[
+20.4496,
+49.1686
+],
+[
+20.4579,
+49.1696
+],
+[
+20.4614,
+49.173
+],
+[
+20.4724,
+49.176
+],
+[
+20.4725,
+49.1776
+],
+[
+20.4687,
+49.1815
+],
+[
+20.467,
+49.1818
+],
+[
+20.4617,
+49.1817
+],
+[
+20.4488,
+49.188
+],
+[
+20.461,
+49.182
+],
+[
+20.4617,
+49.1817
+],
+[
+20.4638,
+49.1814
+],
+[
+20.467,
+49.1818
+],
+[
+20.4682,
+49.1816
+],
+[
+20.4687,
+49.1815
+],
+[
+20.4691,
+49.1813
+],
+[
+20.4722,
+49.178
+],
+[
+20.4725,
+49.1776
+],
+[
+20.4727,
+49.1771
+],
+[
+20.4727,
+49.1765
+],
+[
+20.4724,
+49.176
+],
+[
+20.4721,
+49.1756
+],
+[
+20.4701,
+49.1747
+],
+[
+20.4729,
+49.1755
+],
+[
+20.4741,
+49.1779
+],
+[
+20.4712,
+49.1829
+],
+[
+20.4766,
+49.1965
+],
+[
+20.4943,
+49.2102
+],
+[
+20.4936,
+49.2255
+],
+[
+20.491,
+49.2303
+],
+[
+20.4978,
+49.2396
+],
+[
+20.5127,
+49.2487
+],
+[
+20.523,
+49.2513
+],
+[
+20.5303,
+49.2591
+],
+[
+20.5568,
+49.2725
+],
+[
+20.5643,
+49.274
+],
+[
+20.5726,
+49.2734
+],
+[
+20.5768,
+49.2747
+],
+[
+20.5792,
+49.2772
+],
+[
+20.5789,
+49.2833
+],
+[
+20.5822,
+49.2858
+],
+[
+20.6101,
+49.2944
+],
+[
+20.6336,
+49.2972
+],
+[
+20.6661,
+49.3066
+],
+[
+20.6974,
+49.3093
+],
+[
+20.7078,
+49.3064
+],
+[
+20.716,
+49.3002
+],
+[
+20.7446,
+49.2844
+],
+[
+20.7526,
+49.2855
+],
+[
+20.76,
+49.2937
+],
+[
+20.765,
+49.2946
+],
+[
+20.7693,
+49.2936
+],
+[
+20.7918,
+49.2818
+],
+[
+20.8031,
+49.2672
+],
+[
+20.813,
+49.2605
+],
+[
+20.8264,
+49.2607
+],
+[
+20.8517,
+49.2696
+]
+]
+],
+[
+"ストゥデニー・ポトク〜タトランスカー・ロムニツァ線",
+[
+[
+20.3544,
+49.1088
+],
+[
+20.3538,
+49.1084
+],
+[
+20.3575,
+49.1103
+],
+[
+20.3585,
+49.1108
+],
+[
+20.3538,
+49.1084
+],
+[
+20.355,
+49.1101
+],
+[
+20.3521,
+49.1142
+],
+[
+20.3508,
+49.1206
+],
+[
+20.3347,
+49.1393
+],
+[
+20.3129,
+49.15
+],
+[
+20.2836,
+49.1593
+],
+[
+20.2792,
+49.1621
+],
+[
+20.2794,
+49.1647
+]
+]
+],
+[
+"タトラ電気鉄道（ポプラト〜スタリー・スモコヴェツ〜シュトルプスケー・プレソ）",
+[
+[
+20.2953,
+49.0609
+],
+[
+20.2949,
+49.06
+],
+[
+20.2349,
+49.0644
+],
+[
+20.1583,
+49.0571
+],
+[
+20.136,
+49.0585
+],
+[
+20.1086,
+49.0576
+],
+[
+20.096,
+49.0622
+],
+[
+20.0855,
+49.0613
+],
+[
+20.0715,
+49.0686
+],
+[
+20.0669,
+49.0751
+],
+[
+20.0683,
+49.0809
+],
+[
+20.0662,
+49.084
+],
+[
+20.0614,
+49.0864
+],
+[
+20.0628,
+49.09
+],
+[
+20.0677,
+49.0932
+],
+[
+20.0706,
+49.1009
+],
+[
+20.0652,
+49.1048
+],
+[
+20.0624,
+49.1102
+],
+[
+20.0636,
+49.1126
+],
+[
+20.0612,
+49.1165
+],
+[
+20.0636,
+49.1181
+]
+]
+],
+[
+"シュトルバ〜シュトルプスケー・プレソ歯車鉄道",
+[
+[
+20.0662,
+49.084
+],
+[
+20.0613,
+49.0868
+],
+[
+20.0632,
+49.0904
+],
+[
+20.0677,
+49.0932
+],
+[
+20.0706,
+49.1012
+],
+[
+20.0652,
+49.1048
+],
+[
+20.0624,
+49.1102
+],
+[
+20.0636,
+49.1126
+],
+[
+20.0612,
+49.1165
+],
+[
+20.0636,
+49.1181
+]
+]
+],
+[
+"スピシュスカー・ノヴァー・ヴェス〜レヴォチャ線",
+[
+[
+20.5615,
+48.9503
+],
+[
+20.5788,
+48.9474
+],
+[
+20.5866,
+48.9387
+],
+[
+20.5894,
+48.9383
+],
+[
+20.5912,
+48.9397
+],
+[
+20.5893,
+48.9462
+],
+[
+20.5763,
+48.967
+],
+[
+20.5817,
+48.9741
+],
+[
+20.5797,
+48.981
+],
+[
+20.5798,
+48.9867
+],
+[
+20.5836,
+48.993
+],
+[
+20.5877,
+48.996
+],
+[
+20.5879,
+48.9999
+],
+[
+20.5962,
+49.0053
+],
+[
+20.5946,
+49.012
+],
+[
+20.5907,
+49.0168
+]
+]
+],
+[
+"スピシュスケー・ヴラヒ〜スピシュスケー・ポドフラジエ線",
+[
+[
+20.8038,
+48.9356
+],
+[
+20.8052,
+48.9379
+],
+[
+20.8006,
+48.9406
+],
+[
+20.7712,
+48.9467
+],
+[
+20.7659,
+48.9511
+],
+[
+20.7612,
+48.9586
+],
+[
+20.752,
+48.9678
+],
+[
+20.7502,
+48.9752
+],
+[
+20.7468,
+48.9787
+],
+[
+20.7465,
+48.9813
+],
+[
+20.7494,
+48.9858
+],
+[
+20.7562,
+48.9909
+],
+[
+20.7562,
+48.9946
+]
+]
+],
+[
+"キサク〜プレショウ〜プラヴェチ線（ポーランド方面）",
+[
+[
+21.224,
+48.8513
+],
+[
+21.2237,
+48.8571
+],
+[
+21.2297,
+48.8599
+],
+[
+21.2323,
+48.8632
+],
+[
+21.2362,
+48.8637
+],
+[
+21.2425,
+48.8605
+],
+[
+21.2462,
+48.8627
+],
+[
+21.2457,
+48.8663
+],
+[
+21.2416,
+48.8715
+],
+[
+21.2408,
+48.8758
+],
+[
+21.2457,
+48.8826
+],
+[
+21.2434,
+48.8882
+],
+[
+21.2435,
+48.8957
+],
+[
+21.2459,
+48.9016
+],
+[
+21.2448,
+48.9169
+],
+[
+21.2475,
+48.9271
+],
+[
+21.2454,
+48.9457
+],
+[
+21.2409,
+48.9574
+],
+[
+21.2423,
+48.9613
+],
+[
+21.2508,
+48.9686
+],
+[
+21.2521,
+48.9715
+],
+[
+21.2476,
+48.9866
+],
+[
+21.2355,
+48.9925
+],
+[
+21.2302,
+49.0014
+],
+[
+21.2298,
+49.0077
+],
+[
+21.235,
+49.0185
+],
+[
+21.2342,
+49.0222
+],
+[
+21.2276,
+49.0273
+],
+[
+21.2174,
+49.0287
+],
+[
+21.2125,
+49.0317
+],
+[
+21.1938,
+49.0574
+],
+[
+21.1884,
+49.0616
+],
+[
+21.1811,
+49.0635
+],
+[
+21.1471,
+49.0655
+],
+[
+21.1329,
+49.065
+],
+[
+21.1252,
+49.0666
+],
+[
+21.1187,
+49.0716
+],
+[
+21.1033,
+49.0973
+],
+[
+21.0831,
+49.1056
+],
+[
+21.072,
+49.114
+],
+[
+21.0567,
+49.1189
+],
+[
+21.04,
+49.1208
+],
+[
+21.0208,
+49.1356
+],
+[
+21.016,
+49.1379
+],
+[
+20.9712,
+49.1482
+],
+[
+20.9493,
+49.1558
+],
+[
+20.9254,
+49.1713
+],
+[
+20.917,
+49.1749
+],
+[
+20.9167,
+49.178
+],
+[
+20.9209,
+49.1793
+],
+[
+20.9251,
+49.1782
+],
+[
+20.9282,
+49.1751
+],
+[
+20.9389,
+49.1737
+],
+[
+20.9448,
+49.1705
+],
+[
+20.95,
+49.1715
+],
+[
+20.9519,
+49.1736
+],
+[
+20.949,
+49.1779
+],
+[
+20.949,
+49.1814
+],
+[
+20.9454,
+49.1848
+],
+[
+20.9452,
+49.1891
+],
+[
+20.9352,
+49.1937
+],
+[
+20.9294,
+49.2
+],
+[
+20.9285,
+49.2031
+],
+[
+20.9255,
+49.2069
+],
+[
+20.9195,
+49.2118
+],
+[
+20.9006,
+49.2162
+],
+[
+20.8989,
+49.2273
+],
+[
+20.8946,
+49.2341
+],
+[
+20.885,
+49.242
+],
+[
+20.8788,
+49.2428
+],
+[
+20.8765,
+49.2443
+],
+[
+20.8757,
+49.2577
+],
+[
+20.8712,
+49.2651
+],
+[
+20.8709,
+49.2697
+],
+[
+20.8647,
+49.2735
+],
+[
+20.8517,
+49.2696
+],
+[
+20.8635,
+49.2741
+],
+[
+20.8753,
+49.2832
+],
+[
+20.8813,
+49.2841
+],
+[
+20.9014,
+49.2835
+],
+[
+20.9087,
+49.286
+],
+[
+20.9103,
+49.2896
+]
+]
+],
+[
+"プレショウ〜バルデヨウ線",
+[
+[
+21.2489,
+48.9834
+],
+[
+21.2478,
+48.9887
+],
+[
+21.2561,
+48.9929
+],
+[
+21.2609,
+48.9978
+],
+[
+21.2679,
+49.0195
+],
+[
+21.2719,
+49.0259
+],
+[
+21.2801,
+49.0342
+],
+[
+21.2914,
+49.0404
+],
+[
+21.3058,
+49.0447
+],
+[
+21.323,
+49.0445
+],
+[
+21.34,
+49.0555
+],
+[
+21.342,
+49.0591
+],
+[
+21.3401,
+49.0629
+],
+[
+21.3244,
+49.0745
+],
+[
+21.3153,
+49.0789
+],
+[
+21.3068,
+49.0881
+],
+[
+21.3095,
+49.0908
+],
+[
+21.3137,
+49.1022
+],
+[
+21.3123,
+49.1067
+],
+[
+21.3152,
+49.1121
+],
+[
+21.3112,
+49.1158
+],
+[
+21.3104,
+49.1272
+],
+[
+21.3165,
+49.1312
+],
+[
+21.3162,
+49.1376
+],
+[
+21.3236,
+49.1397
+],
+[
+21.3229,
+49.1424
+],
+[
+21.3199,
+49.146
+],
+[
+21.3041,
+49.1541
+],
+[
+21.2898,
+49.1655
+],
+[
+21.2864,
+49.1819
+],
+[
+21.2906,
+49.1859
+],
+[
+21.2891,
+49.1904
+],
+[
+21.2777,
+49.1976
+],
+[
+21.2767,
+49.1994
+],
+[
+21.2775,
+49.205
+],
+[
+21.2764,
+49.2072
+],
+[
+21.2639,
+49.2184
+],
+[
+21.2555,
+49.2233
+],
+[
+21.2525,
+49.2274
+],
+[
+21.2444,
+49.2312
+],
+[
+21.2414,
+49.2351
+],
+[
+21.2423,
+49.2399
+],
+[
+21.2469,
+49.2458
+],
+[
+21.2465,
+49.2546
+],
+[
+21.255,
+49.2684
+],
+[
+21.259,
+49.2701
+],
+[
+21.2612,
+49.2727
+],
+[
+21.27,
+49.2751
+],
+[
+21.2749,
+49.278
+],
+[
+21.283,
+49.2962
+]
+]
+],
+[
+"プレショウ〜ストラーシュスケ線",
+[
+[
+21.3204,
+49.0438
+],
+[
+21.3338,
+49.05
+],
+[
+21.3818,
+49.0455
+],
+[
+21.3982,
+49.0497
+],
+[
+21.4142,
+49.0482
+],
+[
+21.4281,
+49.0491
+],
+[
+21.4337,
+49.0474
+],
+[
+21.4421,
+49.0414
+],
+[
+21.4475,
+49.0391
+],
+[
+21.4512,
+49.0353
+],
+[
+21.4653,
+49.0322
+],
+[
+21.4729,
+49.0288
+],
+[
+21.483,
+49.0281
+],
+[
+21.4993,
+49.023
+],
+[
+21.5104,
+49.0259
+],
+[
+21.5146,
+49.0256
+],
+[
+21.5279,
+49.0087
+],
+[
+21.5662,
+48.9947
+],
+[
+21.5703,
+48.9887
+],
+[
+21.576,
+48.9848
+],
+[
+21.5766,
+48.9823
+],
+[
+21.574,
+48.9756
+],
+[
+21.582,
+48.968
+],
+[
+21.5821,
+48.9605
+],
+[
+21.5877,
+48.9406
+],
+[
+21.5903,
+48.9369
+],
+[
+21.6277,
+48.9199
+],
+[
+21.6804,
+48.8858
+],
+[
+21.6896,
+48.8813
+],
+[
+21.7204,
+48.859
+],
+[
+21.7369,
+48.8547
+],
+[
+21.7426,
+48.8548
+],
+[
+21.759,
+48.8588
+],
+[
+21.7796,
+48.8665
+],
+[
+21.7918,
+48.8745
+],
+[
+21.7955,
+48.8739
+],
+[
+21.8032,
+48.8678
+],
+[
+21.8188,
+48.8601
+],
+[
+21.8246,
+48.8613
+],
+[
+21.825,
+48.8674
+]
+]
+],
+[
+"トレビショウ〜ヴラノウ線",
+[
+[
+21.711,
+48.6326
+],
+[
+21.7166,
+48.6365
+],
+[
+21.7126,
+48.657
+],
+[
+21.7052,
+48.6648
+],
+[
+21.6955,
+48.6889
+],
+[
+21.6923,
+48.6915
+],
+[
+21.6683,
+48.6982
+],
+[
+21.6661,
+48.7001
+],
+[
+21.6661,
+48.7066
+],
+[
+21.6793,
+48.732
+],
+[
+21.6969,
+48.7438
+],
+[
+21.6979,
+48.7554
+],
+[
+21.6925,
+48.7884
+],
+[
+21.7042,
+48.8152
+],
+[
+21.7033,
+48.8237
+],
+[
+21.6987,
+48.8317
+],
+[
+21.6917,
+48.8355
+],
+[
+21.6766,
+48.8614
+],
+[
+21.6725,
+48.8764
+],
+[
+21.6736,
+48.88
+],
+[
+21.6791,
+48.8836
+],
+[
+21.6797,
+48.8853
+],
+[
+21.6741,
+48.89
+]
+]
+],
+[
+"コシツェ〜チエルナ・ナト・チソウ線（ウクライナ方面）",
+[
+[
+21.2691,
+48.7223
+],
+[
+21.2702,
+48.7173
+],
+[
+21.2666,
+48.7129
+],
+[
+21.2659,
+48.7092
+],
+[
+21.2743,
+48.6855
+],
+[
+21.2806,
+48.6785
+],
+[
+21.2929,
+48.6717
+],
+[
+21.2878,
+48.6737
+],
+[
+21.2828,
+48.6734
+],
+[
+21.2682,
+48.6639
+],
+[
+21.2601,
+48.6544
+],
+[
+21.2596,
+48.649
+],
+[
+21.2608,
+48.6434
+],
+[
+21.2587,
+48.6375
+],
+[
+21.2442,
+48.6292
+],
+[
+21.2448,
+48.6278
+],
+[
+21.2519,
+48.6305
+],
+[
+21.2602,
+48.6365
+],
+[
+21.3004,
+48.6502
+],
+[
+21.3497,
+48.6517
+],
+[
+21.3601,
+48.6483
+],
+[
+21.3653,
+48.6409
+],
+[
+21.37,
+48.6373
+],
+[
+21.3777,
+48.6362
+],
+[
+21.3821,
+48.6383
+],
+[
+21.394,
+48.6496
+],
+[
+21.4099,
+48.6548
+],
+[
+21.4197,
+48.6659
+],
+[
+21.4326,
+48.676
+],
+[
+21.452,
+48.6778
+],
+[
+21.4808,
+48.6638
+],
+[
+21.486,
+48.6544
+],
+[
+21.4861,
+48.6473
+],
+[
+21.4907,
+48.642
+],
+[
+21.4914,
+48.6407
+],
+[
+21.4912,
+48.6391
+],
+[
+21.4892,
+48.6343
+],
+[
+21.4907,
+48.6318
+],
+[
+21.4959,
+48.6302
+],
+[
+21.5012,
+48.6298
+],
+[
+21.5103,
+48.6288
+],
+[
+21.5119,
+48.6286
+],
+[
+21.5141,
+48.628
+],
+[
+21.5159,
+48.6272
+],
+[
+21.5174,
+48.6261
+],
+[
+21.5253,
+48.6189
+],
+[
+21.5668,
+48.6061
+],
+[
+21.5263,
+48.6184
+],
+[
+21.5249,
+48.619
+],
+[
+21.5237,
+48.6198
+],
+[
+21.5179,
+48.6255
+],
+[
+21.5169,
+48.6264
+],
+[
+21.5155,
+48.6272
+],
+[
+21.5137,
+48.628
+],
+[
+21.5122,
+48.6284
+],
+[
+21.5105,
+48.6287
+],
+[
+21.5006,
+48.6298
+],
+[
+21.496,
+48.6301
+],
+[
+21.491,
+48.6314
+],
+[
+21.4895,
+48.6328
+],
+[
+21.4891,
+48.6341
+],
+[
+21.4911,
+48.6392
+],
+[
+21.4912,
+48.6407
+],
+[
+21.4866,
+48.6462
+],
+[
+21.4908,
+48.6416
+],
+[
+21.4912,
+48.6407
+],
+[
+21.4891,
+48.6341
+],
+[
+21.4893,
+48.6332
+],
+[
+21.4895,
+48.6328
+],
+[
+21.4899,
+48.6322
+],
+[
+21.4905,
+48.6318
+],
+[
+21.491,
+48.6314
+],
+[
+21.4916,
+48.6311
+],
+[
+21.496,
+48.6301
+],
+[
+21.5006,
+48.6298
+],
+[
+21.5105,
+48.6287
+],
+[
+21.5122,
+48.6284
+],
+[
+21.5137,
+48.628
+],
+[
+21.5147,
+48.6276
+],
+[
+21.5155,
+48.6272
+],
+[
+21.5163,
+48.6268
+],
+[
+21.5169,
+48.6264
+],
+[
+21.5179,
+48.6255
+],
+[
+21.523,
+48.6204
+],
+[
+21.5237,
+48.6198
+],
+[
+21.5242,
+48.6194
+],
+[
+21.5249,
+48.619
+],
+[
+21.5263,
+48.6184
+],
+[
+21.5599,
+48.6075
+],
+[
+21.5668,
+48.6061
+],
+[
+21.5599,
+48.6075
+],
+[
+21.5255,
+48.6187
+],
+[
+21.5248,
+48.619
+],
+[
+21.5236,
+48.6198
+],
+[
+21.5179,
+48.6255
+],
+[
+21.5169,
+48.6264
+],
+[
+21.5136,
+48.628
+],
+[
+21.5006,
+48.6298
+],
+[
+21.5105,
+48.6287
+],
+[
+21.5136,
+48.628
+],
+[
+21.5153,
+48.6273
+],
+[
+21.5169,
+48.6264
+],
+[
+21.5236,
+48.6198
+],
+[
+21.5242,
+48.6194
+],
+[
+21.5248,
+48.619
+],
+[
+21.5255,
+48.6187
+],
+[
+21.5263,
+48.6184
+],
+[
+21.5599,
+48.6075
+],
+[
+21.5664,
+48.6062
+],
+[
+21.5697,
+48.6045
+],
+[
+21.5757,
+48.5961
+],
+[
+21.5788,
+48.5883
+],
+[
+21.5796,
+48.5838
+],
+[
+21.5784,
+48.5711
+],
+[
+21.5794,
+48.5681
+],
+[
+21.5837,
+48.5644
+],
+[
+21.5953,
+48.5604
+],
+[
+21.6006,
+48.5569
+],
+[
+21.6114,
+48.5403
+],
+[
+21.6293,
+48.5177
+],
+[
+21.6251,
+48.4873
+],
+[
+21.654,
+48.4479
+],
+[
+21.6654,
+48.4151
+],
+[
+21.6681,
+48.3984
+],
+[
+21.6708,
+48.3946
+],
+[
+21.6753,
+48.3921
+],
+[
+21.6838,
+48.3913
+],
+[
+21.7318,
+48.3964
+],
+[
+21.7477,
+48.3907
+],
+[
+21.7961,
+48.389
+],
+[
+21.8842,
+48.3937
+],
+[
+21.9403,
+48.387
+],
+[
+21.9556,
+48.3871
+],
+[
+21.9692,
+48.3897
+],
+[
+22.0186,
+48.4057
+],
+[
+22.0785,
+48.4181
+],
+[
+22.0192,
+48.4059
+],
+[
+22.0173,
+48.4055
+],
+[
+22.0038,
+48.401
+],
+[
+21.9953,
+48.3982
+],
+[
+22.0173,
+48.4055
+],
+[
+22.0192,
+48.4059
+],
+[
+22.0636,
+48.4151
+],
+[
+22.0785,
+48.4181
+],
+[
+22.0824,
+48.423
+]
+]
+],
+[
+"ミハリャニ〜フメンネー〜メドジラボルツェ線（ポーランド方面）",
+[
+[
+21.6265,
+48.5213
+],
+[
+21.6205,
+48.5294
+],
+[
+21.6203,
+48.5317
+],
+[
+21.6225,
+48.5334
+],
+[
+21.6261,
+48.5334
+],
+[
+21.6288,
+48.5318
+],
+[
+21.6373,
+48.5244
+],
+[
+21.6397,
+48.5204
+],
+[
+21.6431,
+48.5193
+],
+[
+21.6503,
+48.5212
+],
+[
+21.6537,
+48.5238
+],
+[
+21.6548,
+48.5268
+],
+[
+21.6524,
+48.5324
+],
+[
+21.6531,
+48.5342
+],
+[
+21.6616,
+48.5351
+],
+[
+21.6637,
+48.5365
+],
+[
+21.6615,
+48.547
+],
+[
+21.6588,
+48.5481
+],
+[
+21.6523,
+48.5473
+],
+[
+21.6499,
+48.5487
+],
+[
+21.6496,
+48.5506
+],
+[
+21.6515,
+48.5531
+],
+[
+21.6581,
+48.5573
+],
+[
+21.6567,
+48.5632
+],
+[
+21.6573,
+48.5648
+],
+[
+21.6699,
+48.5707
+],
+[
+21.6776,
+48.6001
+],
+[
+21.6913,
+48.6226
+],
+[
+21.7252,
+48.6396
+],
+[
+21.8179,
+48.6636
+],
+[
+21.8788,
+48.723
+],
+[
+21.9032,
+48.7435
+],
+[
+21.9027,
+48.7458
+],
+[
+21.8289,
+48.836
+],
+[
+21.8244,
+48.8732
+],
+[
+21.8412,
+48.9029
+],
+[
+21.8603,
+48.9172
+],
+[
+21.9241,
+48.9372
+],
+[
+21.941,
+48.9436
+],
+[
+21.9445,
+48.9475
+],
+[
+21.9471,
+48.9661
+],
+[
+21.9413,
+48.9748
+],
+[
+21.9415,
+48.9891
+],
+[
+21.9459,
+49.0147
+],
+[
+21.9488,
+49.0193
+],
+[
+21.9483,
+49.0377
+],
+[
+21.9559,
+49.0542
+],
+[
+21.9558,
+49.0577
+],
+[
+21.9599,
+49.0643
+],
+[
+21.9574,
+49.0674
+],
+[
+21.9566,
+49.0716
+],
+[
+21.9521,
+49.0747
+],
+[
+21.9409,
+49.0979
+],
+[
+21.9235,
+49.1215
+],
+[
+21.924,
+49.1296
+],
+[
+21.9152,
+49.1512
+],
+[
+21.8983,
+49.1769
+],
+[
+21.8967,
+49.1907
+],
+[
+21.8872,
+49.2051
+],
+[
+21.8874,
+49.2088
+],
+[
+21.8912,
+49.2121
+],
+[
+21.8905,
+49.2154
+],
+[
+21.8933,
+49.2257
+],
+[
+21.9013,
+49.2401
+],
+[
+21.9089,
+49.2446
+],
+[
+21.9125,
+49.2495
+],
+[
+21.9122,
+49.2518
+],
+[
+21.9054,
+49.2614
+]
+]
+],
+[
+"フメンネー〜スタクチーン線",
+[
+[
+21.9012,
+48.9301
+],
+[
+21.9196,
+48.9356
+],
+[
+21.9351,
+48.9307
+],
+[
+21.9842,
+48.9331
+],
+[
+21.9977,
+48.9349
+],
+[
+22.0024,
+48.9372
+],
+[
+22.0191,
+48.9397
+],
+[
+22.0376,
+48.9493
+],
+[
+22.0661,
+48.9585
+],
+[
+22.0778,
+48.9663
+],
+[
+22.1016,
+48.9763
+],
+[
+22.1059,
+48.9818
+],
+[
+22.1361,
+48.9908
+],
+[
+22.1512,
+48.9933
+],
+[
+22.1645,
+48.9843
+],
+[
+22.1881,
+48.9842
+],
+[
+22.1961,
+48.9829
+],
+[
+22.1985,
+48.9835
+],
+[
+22.202,
+48.9871
+],
+[
+22.2122,
+48.989
+],
+[
+22.2163,
+48.995
+]
+]
+],
+[
+"バーノウツェ〜ヴェリケー・カプシャニ線（マチョウツェ）",
+[
+[
+21.8346,
+48.6791
+],
+[
+21.8211,
+48.6658
+],
+[
+21.8147,
+48.6622
+],
+[
+21.7252,
+48.6396
+],
+[
+21.7244,
+48.6392
+],
+[
+21.7182,
+48.6362
+],
+[
+21.7161,
+48.6351
+],
+[
+21.711,
+48.6326
+],
+[
+21.7264,
+48.6398
+],
+[
+21.7786,
+48.6529
+],
+[
+21.7915,
+48.655
+],
+[
+21.8083,
+48.6573
+],
+[
+21.8486,
+48.6534
+],
+[
+21.86,
+48.6501
+],
+[
+21.8825,
+48.64
+],
+[
+21.9084,
+48.6407
+],
+[
+21.9142,
+48.6391
+],
+[
+21.9395,
+48.62
+],
+[
+21.9505,
+48.6069
+],
+[
+21.9651,
+48.6011
+],
+[
+21.9753,
+48.594
+],
+[
+21.987,
+48.5766
+],
+[
+21.9975,
+48.5675
+],
+[
+22.0043,
+48.5641
+],
+[
+22.043,
+48.5577
+],
+[
+22.0643,
+48.5629
+],
+[
+22.095,
+48.5546
+],
+[
+22.1205,
+48.5582
+],
+[
+22.1443,
+48.5606
+],
+[
+22.1446,
+48.5598
+],
+[
+22.0976,
+48.5527
+],
+[
+22.0856,
+48.5547
+]
+]
+],
+[
+"広い線路の線（ŠRT・マチョウツェ〜ハニスカ）",
+[
+[
+22.1289,
+48.5577
+],
+[
+22.1446,
+48.5598
+],
+[
+22.1443,
+48.5606
+],
+[
+22.1205,
+48.5582
+],
+[
+22.095,
+48.5546
+],
+[
+22.0643,
+48.5629
+],
+[
+22.043,
+48.5577
+],
+[
+22.0043,
+48.5641
+],
+[
+21.9975,
+48.5675
+],
+[
+21.987,
+48.5766
+],
+[
+21.9753,
+48.594
+],
+[
+21.9651,
+48.6011
+],
+[
+21.9505,
+48.6069
+],
+[
+21.9395,
+48.62
+],
+[
+21.9134,
+48.6395
+],
+[
+21.9075,
+48.6407
+],
+[
+21.8825,
+48.64
+],
+[
+21.8526,
+48.6526
+],
+[
+21.8101,
+48.6572
+],
+[
+21.7786,
+48.6529
+],
+[
+21.7253,
+48.6395
+],
+[
+21.6962,
+48.625
+],
+[
+21.6892,
+48.6172
+],
+[
+21.6568,
+48.6059
+],
+[
+21.6457,
+48.6064
+],
+[
+21.6152,
+48.6187
+],
+[
+21.5942,
+48.6209
+],
+[
+21.5908,
+48.6191
+],
+[
+21.5898,
+48.6161
+],
+[
+21.5971,
+48.6048
+],
+[
+21.597,
+48.6
+],
+[
+21.5928,
+48.596
+],
+[
+21.5832,
+48.5938
+],
+[
+21.5782,
+48.5952
+],
+[
+21.5689,
+48.6058
+],
+[
+21.5603,
+48.6075
+],
+[
+21.5253,
+48.6189
+],
+[
+21.5141,
+48.628
+],
+[
+21.4907,
+48.6318
+],
+[
+21.4892,
+48.6343
+],
+[
+21.4914,
+48.6407
+],
+[
+21.4861,
+48.6473
+],
+[
+21.486,
+48.6544
+],
+[
+21.4808,
+48.6638
+],
+[
+21.452,
+48.6778
+],
+[
+21.4326,
+48.676
+],
+[
+21.4197,
+48.6659
+],
+[
+21.4099,
+48.6548
+],
+[
+21.394,
+48.6496
+],
+[
+21.3821,
+48.6383
+],
+[
+21.3777,
+48.6362
+],
+[
+21.37,
+48.6373
+],
+[
+21.3653,
+48.6409
+],
+[
+21.3601,
+48.6483
+],
+[
+21.3497,
+48.6517
+],
+[
+21.302,
+48.6503
+],
+[
+21.2962,
+48.6494
+],
+[
+21.2602,
+48.6365
+],
+[
+21.2492,
+48.6294
+]
+]
+],
+[
+"コシツェ〜チャニャ線（ハンガリー方面）",
+[
+[
+21.2691,
+48.7223
+],
+[
+21.2702,
+48.7173
+],
+[
+21.2666,
+48.7129
+],
+[
+21.2659,
+48.7092
+],
+[
+21.2868,
+48.6489
+],
+[
+21.2968,
+48.6279
+],
+[
+21.3121,
+48.6062
+]
+]
+],
+[
+"モルダヴァ〜メゼウ線",
+[
+[
+21.0028,
+48.6013
+],
+[
+21.0008,
+48.6054
+],
+[
+21.0045,
+48.61
+],
+[
+21.0089,
+48.6258
+],
+[
+21.006,
+48.6497
+],
+[
+21.0001,
+48.659
+],
+[
+20.9817,
+48.6752
+],
+[
+20.9735,
+48.6796
+],
+[
+20.9605,
+48.6892
+],
+[
+20.9453,
+48.6934
+],
+[
+20.9056,
+48.6979
+]
+]
+],
+[
+"ズラテー・モラウツェ〜シュラニ線",
+[
+[
+18.2354,
+48.0989
+],
+[
+18.2476,
+48.1116
+],
+[
+18.2606,
+48.1419
+],
+[
+18.2687,
+48.1526
+],
+[
+18.2759,
+48.1652
+],
+[
+18.2821,
+48.1854
+],
+[
+18.279,
+48.2019
+],
+[
+18.287,
+48.2339
+],
+[
+18.2873,
+48.2421
+],
+[
+18.2927,
+48.2505
+],
+[
+18.3003,
+48.2526
+],
+[
+18.3009,
+48.2587
+],
+[
+18.3042,
+48.2669
+],
+[
+18.3108,
+48.2705
+],
+[
+18.3109,
+48.278
+],
+[
+18.3163,
+48.2831
+],
+[
+18.3197,
+48.291
+],
+[
+18.3287,
+48.3002
+],
+[
+18.3318,
+48.3051
+],
+[
+18.3333,
+48.3104
+],
+[
+18.3402,
+48.3143
+],
+[
+18.343,
+48.3188
+],
+[
+18.3456,
+48.3277
+],
+[
+18.3548,
+48.3391
+],
+[
+18.3588,
+48.3415
+],
+[
+18.3609,
+48.347
+],
+[
+18.3716,
+48.3646
+],
+[
+18.3716,
+48.3701
+],
+[
+18.3698,
+48.3742
+],
+[
+18.3787,
+48.3897
+],
+[
+18.3805,
+48.3956
+],
+[
+18.3825,
+48.397
+],
+[
+18.3941,
+48.3987
+],
+[
+18.4083,
+48.4134
+]
+]
+],
+[
+"チャタ〜レヴィツェ線・シャヒ線",
+[
+[
+18.6796,
+47.8002
+],
+[
+18.6883,
+47.8037
+],
+[
+18.6887,
+47.8063
+],
+[
+18.6816,
+47.8094
+],
+[
+18.6766,
+47.8229
+],
+[
+18.6583,
+47.8456
+],
+[
+18.6474,
+47.8551
+],
+[
+18.6381,
+47.8612
+],
+[
+18.6381,
+47.8725
+],
+[
+18.6431,
+47.8807
+],
+[
+18.6409,
+47.885
+],
+[
+18.6425,
+47.8902
+],
+[
+18.639,
+47.9007
+],
+[
+18.6334,
+47.9036
+],
+[
+18.631,
+47.9068
+],
+[
+18.6363,
+47.923
+],
+[
+18.6343,
+47.9299
+],
+[
+18.6436,
+47.934
+],
+[
+18.6454,
+47.9473
+],
+[
+18.6511,
+47.9632
+],
+[
+18.6507,
+47.9657
+],
+[
+18.6504,
+47.9665
+],
+[
+18.6484,
+47.9695
+],
+[
+18.6481,
+47.9703
+],
+[
+18.648,
+47.9709
+],
+[
+18.6483,
+47.9739
+],
+[
+18.6483,
+47.9731
+],
+[
+18.648,
+47.9709
+],
+[
+18.6481,
+47.9703
+],
+[
+18.6484,
+47.9695
+],
+[
+18.6489,
+47.9687
+],
+[
+18.6504,
+47.9665
+],
+[
+18.6507,
+47.9657
+],
+[
+18.6511,
+47.9639
+],
+[
+18.6511,
+47.9632
+],
+[
+18.6509,
+47.9624
+],
+[
+18.6495,
+47.9585
+],
+[
+18.6487,
+47.9562
+],
+[
+18.6509,
+47.9624
+],
+[
+18.6511,
+47.9632
+],
+[
+18.6511,
+47.9639
+],
+[
+18.651,
+47.9648
+],
+[
+18.6507,
+47.9657
+],
+[
+18.6504,
+47.9665
+],
+[
+18.6496,
+47.9677
+],
+[
+18.6489,
+47.9687
+],
+[
+18.6484,
+47.9695
+],
+[
+18.648,
+47.9709
+],
+[
+18.6508,
+47.9932
+],
+[
+18.6499,
+48.0099
+],
+[
+18.6523,
+48.0198
+],
+[
+18.6481,
+48.0419
+],
+[
+18.6385,
+48.0503
+],
+[
+18.5976,
+48.0724
+],
+[
+18.5639,
+48.0977
+],
+[
+18.5546,
+48.1625
+],
+[
+18.5881,
+48.1879
+],
+[
+18.5955,
+48.2042
+],
+[
+18.5928,
+48.2111
+]
+]
+],
+[
+"チャタ〜レヴィツェ線・シャヒ線",
+[
+[
+18.6487,
+47.9562
+],
+[
+18.6517,
+47.9634
+],
+[
+18.6661,
+47.9709
+],
+[
+18.707,
+47.9668
+],
+[
+18.7167,
+47.9635
+],
+[
+18.726,
+47.9637
+],
+[
+18.7336,
+47.961
+],
+[
+18.7407,
+47.9609
+],
+[
+18.7419,
+47.9623
+],
+[
+18.7422,
+47.9664
+],
+[
+18.7484,
+47.9702
+],
+[
+18.7511,
+47.9751
+],
+[
+18.757,
+47.9806
+],
+[
+18.7603,
+47.9899
+],
+[
+18.7712,
+47.9954
+],
+[
+18.7884,
+47.9997
+],
+[
+18.7949,
+48.004
+],
+[
+18.7971,
+48.0104
+],
+[
+18.8003,
+48.0143
+],
+[
+18.8052,
+48.0314
+],
+[
+18.8309,
+48.0493
+],
+[
+18.8444,
+48.0545
+],
+[
+18.8601,
+48.0544
+],
+[
+18.8699,
+48.0502
+],
+[
+18.8756,
+48.0499
+],
+[
+18.8823,
+48.0524
+],
+[
+18.8882,
+48.0636
+],
+[
+18.8917,
+48.0651
+],
+[
+18.9408,
+48.0615
+],
+[
+18.9567,
+48.0592
+]
+]
+],
+[
+"シャリャ〜ネデト線",
+[
+[
+17.8621,
+48.1469
+],
+[
+17.8743,
+48.1438
+],
+[
+17.8843,
+48.1437
+],
+[
+17.8886,
+48.1445
+],
+[
+17.9173,
+48.1529
+],
+[
+17.9191,
+48.1534
+],
+[
+17.9254,
+48.1532
+],
+[
+17.9223,
+48.1537
+],
+[
+17.9191,
+48.1534
+],
+[
+17.8886,
+48.1445
+],
+[
+17.8863,
+48.144
+],
+[
+17.8843,
+48.1437
+],
+[
+17.8805,
+48.1435
+],
+[
+17.8743,
+48.1438
+],
+[
+17.8705,
+48.1446
+],
+[
+17.8621,
+48.1469
+],
+[
+17.8665,
+48.1455
+],
+[
+17.8672,
+48.1431
+],
+[
+17.8515,
+48.1293
+],
+[
+17.8575,
+48.1163
+],
+[
+17.8537,
+48.1094
+],
+[
+17.8738,
+48.0858
+],
+[
+17.8765,
+48.0802
+],
+[
+17.8944,
+48.0776
+],
+[
+17.8955,
+48.0759
+],
+[
+17.8947,
+48.0719
+],
+[
+17.8997,
+48.0656
+],
+[
+17.9069,
+48.0602
+],
+[
+17.9194,
+48.0541
+],
+[
+17.933,
+48.0388
+],
+[
+17.9323,
+48.0348
+],
+[
+17.9332,
+48.033
+],
+[
+17.9462,
+48.0216
+],
+[
+17.9526,
+48.0207
+],
+[
+17.9611,
+48.0158
+]
+]
+],
+[
+"トヴルドショウツェ〜コズマーロウツェ周辺の線",
+[
+[
+18.5358,
+48.3099
+],
+[
+18.5311,
+48.3014
+],
+[
+18.5358,
+48.2983
+],
+[
+18.5444,
+48.2853
+],
+[
+18.5514,
+48.2784
+],
+[
+18.5449,
+48.2846
+],
+[
+18.5444,
+48.2853
+],
+[
+18.5381,
+48.2942
+]
+]
+],
+[
+"プリエヴィザ〜ニトリアンスケ・プラウノ線",
+[
+[
+18.6169,
+48.775
+],
+[
+18.6217,
+48.7801
+],
+[
+18.6278,
+48.7827
+],
+[
+18.6349,
+48.8019
+],
+[
+18.6454,
+48.8146
+],
+[
+18.6464,
+48.8209
+],
+[
+18.6441,
+48.8316
+],
+[
+18.6447,
+48.8499
+],
+[
+18.636,
+48.8567
+],
+[
+18.6344,
+48.8605
+],
+[
+18.6345,
+48.8656
+]
+]
+],
+[
+"トポリチャニ〜ズベヒ・ラドシナ線",
+[
+[
+17.9999,
+48.3821
+],
+[
+17.9948,
+48.3869
+],
+[
+17.9976,
+48.3915
+],
+[
+17.9954,
+48.3961
+],
+[
+17.9848,
+48.4064
+],
+[
+17.9793,
+48.4158
+],
+[
+17.9825,
+48.42
+],
+[
+17.9829,
+48.4257
+],
+[
+17.9879,
+48.4328
+],
+[
+17.985,
+48.4419
+],
+[
+17.982,
+48.445
+],
+[
+17.9798,
+48.4625
+],
+[
+17.9855,
+48.4733
+],
+[
+17.9843,
+48.4905
+],
+[
+17.9817,
+48.4971
+],
+[
+17.9819,
+48.503
+],
+[
+17.9839,
+48.5084
+],
+[
+17.9783,
+48.5162
+],
+[
+17.9617,
+48.5336
+],
+[
+17.9494,
+48.5395
+],
+[
+17.9405,
+48.5474
+]
+]
+]
+],
+"tol": 0.012,
+"skip": [
+"abolished",
+"planned",
+"construction"
+]
+}
+],
+"drop": [],
+"addRaw": []
+}

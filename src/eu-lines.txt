@@ -297,3 +297,64 @@ cz|チェスケー・ブジェヨヴィツェ〜ホルニー・ドヴォジシ�
 cz|ウースティー・ナド・ラベム〜モスト〜ホムトフ〜ヘプ線|Ústí nad Labem hlavní nádraží/Teplice v Čechách/Bílina/Most/Chomutov/Kadaň-Prunéřov/Klášterec nad Ohří/Karlovy Vary/Sokolov/Cheb|北の褐炭の炭田と、温泉の街カルロヴィ・ヴァリを通る線です。1858年から1871年にかけて開業しました。|
 cz|エルベ川右岸の線（ニンブルク〜ムニェルニーク〜ウースティー〜ジェチーン）|Lysá nad Labem/Všetaty/Mělník/Štětí/Litoměřice město/Ústí nad Labem-Střekov/Děčín východ;Kolín/Poděbrady/Nymburk hlavní nádraží/Lysá nad Labem;Praha hlavní nádraží/Praha-Vysočany/Čelákovice/Lysá nad Labem|エルベ川の右の岸を通る、1873〜74年に開業した線です。貨物列車がたくさん走ります。|
 cz|コリーン〜ハヴリーチクーフ・ブロト〜ブルノ線|Kolín/Kutná Hora hlavní nádraží/Čáslav/Havlíčkův Brod/Žďár nad Sázavou/Křižanov/Tišnov/Brno-Královo Pole/Brno-Židenice|1870年ごろに開業した線を、1953年に新しい2本の線路の線につなげました。貨物列車と、急ぐ列車のもう1つの道です。|
+sk|ブラチスラヴァ〜トルナヴァ〜トレンチーン〜ジリナ線（ヴァーフ川の線）|Bratislava hlavná stanica/Bratislava-Rača/Svätý Jur/Pezinok/Šenkvice/Cífer/Trnava/Leopoldov/Piešťany/Nové Mesto nad Váhom/Trenčín/Trenčianska Teplá/Dubnica nad Váhom/Ilava/Púchov/Považská Bystrica/Bytča/Žilina osobná stanica|国でいちばん大事な線です。ブラチスラヴァ〜スヴェティー・ユルは1840年9月に、馬が引く鉄道として開業しました。いまのスロバキアで最初の鉄道です。いまは時速160kmで走れるように造り直されています。|
+sk|ジリナ〜ポプラト〜コシツェ線（コシツェ〜ボフミーン鉄道）|Žilina osobná stanica/Vrútky/Kraľovany/Ružomberok/Liptovský Mikuláš/Štrba/Poprad-Tatry/Spišská Nová Ves/Margecany/Kysak/Košice|高タトラの山を見ながら走る、1870〜72年に開業した線です。いまのチェコのボフミーンとコシツェを結ぶ鉄道として造られ、国の東と西をつなぐ柱になっています。|リプトフスキー・ミクラーシュ〜ポプラトなどで、速く走れるように線路を造り直しています。
+sk|ジリナ〜チャドツァ線（チェコ・ポーランド方面）|Žilina osobná stanica/Krásno nad Kysucou/Čadca/Čadca zastávka;Čadca/Čierne pri Čadci/Skalité/Skalité-Serafínov|キスツァ川の谷をのぼって、チェコのオストラヴァとポーランドへ向かう線です。1871年に開業しました。|
+sk|ブラチスラヴァ〜ノヴェー・ザームキ〜シュトゥーロヴォ線（ハンガリー方面）|Bratislava hlavná stanica/Bratislava-Vajnory/Senec/Galanta/Šaľa/Palárikovo/Nové Zámky/Gbelce/Štúrovo|ブダペストへ向かう、1850年に開業した国際線です。プラハ〜ブダペストの特急が走ります。|
+sk|ブラチスラヴァ〜クーティ線（チェコ方面）|Bratislava hlavná stanica/Bratislava-Lamač/Devínska Nová Ves/Malacky/Závod/Kúty|チェコのブジェツラフ、プラハへ向かう国際線です。|
+sk|ブラチスラヴァ〜ルソウツェ線（ハンガリー方面）|Bratislava hlavná stanica/Bratislava-Nové Mesto/Bratislava-Petržalka/Rusovce|ドナウ川をわたって、ハンガリーのヘジェシュハロムへ向かう線です。|
+sk|ブラチスラヴァ〜ドゥナイスカー・ストレダ〜コマールノ線|Bratislava-Nové Mesto/Podunajské Biskupice/Kvetoslavov/Lehnice/Dunajská Streda/Veľký Meder/Zlatná na Ostrove/Komárno|ドナウ川にはさまれた、平らな畑の「ジトニー島」を走る線です。人がとても多いのに、線路が1本しかありません。|
+sk|コマールノ〜ノヴェー・ザームキ線|Komárno/Hurbanovo/Bajč/Nové Zámky|ドナウ川の港町コマールノへ行く線です。|
+sk|パラーリコヴォ〜レヴィツェ〜ズヴォレン線|Palárikovo/Šurany/Podhájska/Levice/Kozárovce/Hronský Beňadik/Žarnovica/Žiar nad Hronom/Hronská Dúbrava/Zvolen osobná stanica|フロン川の谷をのぼって、国の真ん中のズヴォレンへ行く線です。|
+sk|ノヴェー・ザームキ〜シュラニ〜ニトラ〜プリエヴィザ線|Nové Zámky/Šurany/Ivanka pri Nitre/Nitra/Lužianky/Zbehy/Jelšovce/Topoľčany/Chynorany/Partizánske/Nováky/Prievidza|古い都の街ニトラを通り、炭鉱の街プリエヴィザへ行く線です。|
+sk|レオポルドフ〜ニトラ〜コザーロウツェ線|Leopoldov/Rišňovce/Zbehy/Lužianky/Jelenec/Topoľčianky/Zlaté Moravce/Kozárovce|西の丘を横切る線です。|
+sk|トレンチーン〜ヒノラニ線|Trenčín/Trenčianska Turná/Mníchova Lehota/Svinná/Bánovce nad Bebravou/Rybany/Chynorany|1901年に開業した、丘をこえる線です。お客さんの列車がなくなったり、もどったりしてきました。|
+sk|ブラチスラヴァ〜ガランタ〜レオポルドフ線（セレチ線）|Galanta/Sereď/Hlohovec@17.79,48.42/Leopoldov;Trnava/Križovany nad Dudváhom/Sereď|ヴァーフ川の下流で、2つの大きな線をつなぐ線です。|
+sk|トルナヴァ〜クーティ線|Trnava/Boleráz/Smolenice/Jablonica/Senica/Šaštín-Stráže/Kúty|カルパチアの山のはしをこえて、チェコへぬける線です。貨物の近道になっています。|
+sk|クーティ〜スカリツァ線|Kúty/Holíč nad Moravou/Skalica na Slovensku|チェコの国境の町スカリツァへ行く線です。|
+sk|ヤブロニツァ〜ブレゾヴァー・ポト・ブラドロム線|Jablonica/Hradište pod Vrátnom/Osuské/Brezová pod Bradlom|山のふもとの町へ入る短い線です。|
+sk|ノヴェー・メスト〜ミヤヴァ〜ヴルボウツェ線（チェコ方面）|Nové Mesto nad Váhom/Čachtice/Stará Turá/Poriadie/Myjava/Vrbovce|白カルパチアの丘をこえて、チェコのヴェセリーへ行く線です。1929年に全部が開業しました。|
+sk|ゾホル〜マラツキ〜プラヴェツキー・ミクラーシュ線|Zohor/Lozorno/Pernek pri Zohore/Kuchyňa/Rohožník/Sološnica/Plavecké Podhradie|小カルパチアの山のふもとを走る線です。いまは、夏の週末などに列車が走ります。|
+sk|トレンチアンスカ・テプラー〜チェコ国境線（ヴラーラ峠）|Trenčianska Teplá/Nemšová/Horné Srnie|1888年に開業した、ヴラーラ峠をこえてチェコへ行く線です。|
+sk|プーホフ〜ルーキ線（チェコ方面）|Púchov/Dohňany/Lúky pod Makytou/Lysá pod Makytou@18.2,49.2|1937年に全部が開業した、チェコのモラヴィアへぬける線です。チェコとスロバキアが1つの国だった時代に、東西をつなぐために造られました。|
+sk|チャドツァ〜マコウ線|Čadca/Raková/Staškov/Turzovka/Vysoká nad Kysucou/Makov|キスツァ川の谷の奥へ入る線です。1914〜15年に開業しました。|
+sk|ジリナ〜ライェツ線|Žilina osobná stanica/Bytčica/Lietavská Lúčka/Rajecké Teplice/Rajec|温泉の町を通る、1899年に開業した短い線です。|
+sk|クラリョヴァニ〜トルステナー線（オラヴァ川の線）|Kraľovany/Párnica/Dolný Kubín/Oravský Podzámok/Podbiel/Tvrdošín/Trstená|がけの上のオラヴァ城の下を走る、1899年に開業した線です。昔はポーランドへ続いていました。|
+sk|ヴルートキ〜マルティン〜バンスカー・ビストリツァ線|Vrútky/Martin/Príbovce-Rakovo/Turčianske Teplice/Horná Štubňa/Čremošné/Dolný Harmanec/Uľanka/Banská Bystrica|山を22のトンネルでぬける、1940年に開業した「ハルマネツの線」です。チェレモシュネー・トンネルは長さ約4.7kmで、国でいちばん長いトンネルです。|
+sk|ホルナー・シュトゥブニャ〜クレムニツァ〜フロンスカー・ドゥーブラヴァ線|Horná Štubňa/Sklené pri Handlovej/Kremnické Bane/Kremnica/Stará Kremnička/Hronská Dúbrava|金貨づくりの町クレムニツァへ向かって、ぐるぐると曲がりながら山をくだる線です。1872年に開業しました。|
+sk|ホルナー・シュトゥブニャ〜プリエヴィザ線|Horná Štubňa/Sklené pri Handlovej/Ráztočno/Handlová/Prievidza|炭鉱の町ハンドロヴァーを通る、1931年に開業した山の線です。|
+sk|ズヴォレン〜バンスカー・ビストリツァ線|Zvolen osobná stanica/Sliač kúpele/Vlkanová/Radvaň/Banská Bystrica|国の真ん中の2つの街を結ぶ線です。1873年に開業しました。|
+sk|バンスカー・ビストリツァ〜ブレズノ〜マルゲツァニ線（フロン谷の線）|Banská Bystrica/Slovenská Ľupča/Brusno kúpele/Podbrezová/Brezno/Polomka/Heľpa/Červená Skala/Telgárt/Dobšinská Ľadová Jaskyňa/Dedinky/Mlynky/Nálepkovo/Gelnica/Margecany|山の景色が国でもとくに美しい線です。チェルヴェナー・スカラ〜マルゲツァニは1936年に開業し、テルガールトでは、線路がぐるりと1回りして高さをかせぐループがあります。|
+sk|フロンスカー・ドゥーブラヴァ〜バンスカー・シュチアウニツァ線（若者の線）|Hronská Dúbrava/Kozelník/Banský Studenec/Banská Štiavnica|世界遺産の銀の町へ登る線です。1949年に、たくさんの若者が働いて、せまい線路に代わる新しい線を造ったので「若者の線」と呼ばれます。|
+sk|ズヴォレン〜クルピナ〜シャヒ線|Zvolen osobná stanica/Dobrá Niva/Sása-Pliešovce/Krupina/Hontianske Tesáre/Šahy|南のハンガリーの国境へ行く線です。1925年に全部が開業しました。|
+sk|ズヴォレン〜ルチェネツ〜フィリャコヴォ線|Zvolen osobná stanica/Zvolenská Slatina/Detva/Kriváň/Podkriváň/Lovinobaňa/Tomášovce/Lučenec/Fiľakovo/Šiatorská Bukovinka|1871年に開業した、南へ向かう大事な線です。ハンガリーのハトヴァンへ続きます。|線路を付けかえて、まっすぐにする計画があります。
+sk|フィリャコヴォ〜イェセンスケー〜プレシヴェツ〜コシツェ線（南の線）|Fiľakovo/Jesenské/Lenartovce/Tornaľa@20.33,48.42/Plešivec/Rožňava/Jablonov nad Turňou/Turňa nad Bodvou/Moldava nad Bodvou mesto/Veľká Ida/Haniska pri Košiciach/Barca/Košice|国の南を、カルストの洞くつの多い地方を通って東西に走る線です。1955年に、ロジュニャヴァ〜トゥルニャの山をぬける区間ができて、つながりました。|
+sk|イェセンスケー〜リマフスカー・ソボタ〜ブレズノ線|Jesenské/Rimavská Sobota/Hnúšťa/Tisovec/Zbojská/Pohronská Polhora/Brezno|急な坂で、昔は歯車を使った区間のある山の線です。1896年に開業しました。|
+sk|プレシヴェツ〜ムラーニ線|Plešivec/Štítnik@20.37,48.66;Plešivec/Gemerská Hôrka@20.38,48.53/Jelšava/Lubeník/Revúca/Muráň|鉄やマグネサイトの鉱山の谷へ入る線です。|
+sk|プレシヴェツ〜スラヴォショウツェ線|Plešivec/Kunova Teplica/Štítnik/Roštár/Slavošovce|紙の工場の村へ行く谷の線です。|
+sk|ロジュニャヴァ〜ドプシナー線|Rožňava/Nadabula/Betliar/Gemerská Poloma/Nižná Slaná/Vlachovo/Dobšiná|美しい館のあるベトリアルを通って、昔の鉱山の町ドプシナーへ行く線です。1874年に開業しました。|
+sk|ブレズノ〜チスツェ支線（ルチェネツ〜カリノヴォ〜ウテカーチ線）|Lučenec/Kalinovo/Poltár/Kokava nad Rimavicou/Utekáč|ガラスの工場の村へ行く、山の谷の線です。|
+sk|ルチェネツ〜ヴェリキー・クルチーシュ線|Lučenec/Rapovce/Kalonda;Malé Straciny/Veľký Krtíš|ハンガリーの中を通って炭鉱の町へ行く、めずらしい線です。|
+sk|ポプラト〜ケジュマロク〜プラヴェチ線|Poprad-Tatry/Studený Potok/Kežmarok/Spišská Belá/Podolínec/Stará Ľubovňa/Plaveč|高タトラの東のふもとの、古い町をつなぐ線です。|
+sk|ストゥデニー・ポトク〜タトランスカー・ロムニツァ線|Studený Potok/Veľká Lomnica/Tatranská Lomnica|高タトラの山のふもとへ行く、1895年に開業した線です。|
+sk|タトラ電気鉄道（ポプラト〜スタリー・スモコヴェツ〜シュトルプスケー・プレソ）|Poprad-Tatry TEŽ/Veľký Slavkov/Starý Smokovec/Tatranská Polianka/Vyšné Hágy/Štrbské Pleso;Starý Smokovec/Tatranská Lesná/Tatranská Lomnica|高タトラの山のふもとを走る、線路の幅1000mmの電車です。1908年に開業し、山歩きの人やスキーの人を運びます。|
+sk|シュトルバ〜シュトルプスケー・プレソ歯車鉄道|Štrba OŽ/Tatranský Lieskovec/Štrbské Pleso OŽ|山の湖シュトルプスケー・プレソへ、歯車で登る鉄道です。1896年に開業し、1933年にやめたあと、1970年のスキーの世界大会に合わせてもどりました。|
+sk|スピシュスカー・ノヴァー・ヴェス〜レヴォチャ線|Spišská Nová Ves/Harichovce/Levočské Lúky@20.58,48.99/Levoča|世界遺産の町レヴォチャへ行く、1892年に開業した線です。|
+sk|スピシュスケー・ヴラヒ〜スピシュスケー・ポドフラジエ線|Spišské Vlachy/Bystrany na Spiši@20.79,48.97/Spišské Podhradie|世界遺産の大きな城スピシュ城のふもとへ行く線です。1895年に開業しました。|
+sk|キサク〜プレショウ〜プラヴェチ線（ポーランド方面）|Kysak/Ličartovce/Prešov/Veľký Šariš/Sabinov/Lipany/Plaveč/Orlov/Čirč|東の街プレショウを通って、ポーランドのクラクフへぬける線です。1876年に開業しました。|
+sk|プレショウ〜バルデヨウ線|Prešov/Kapušany pri Prešove/Raslavice/Bartošovce/Bardejov|世界遺産の古い町バルデヨウへ行く、1893年に開業した線です。|
+sk|プレショウ〜ストラーシュスケ線|Kapušany pri Prešove/Lipníky/Hanušovce nad Topľou/Vranov nad Topľou/Strážske|「ハヌショウツェの線」と呼ばれる、大きな橋のある線です。1943年に開業し、戦争でこわされて造り直されました。|
+sk|トレビショウ〜ヴラノウ線|Trebišov/Sečovce/Sečovská Polianka/Vranov nad Topľou|東の平野を走る線です。|
+sk|コシツェ〜チエルナ・ナト・チソウ線（ウクライナ方面）|Košice/Krásna nad Hornádom/Ruskov/Slanec/Kalša@21.5,48.6/Kuzmice/Michaľany/Slovenské Nové Mesto/Somotor/Pribeník/Čierna nad Tisou|ウクライナの国境へ行く線です。チエルナ・ナト・チソウには、線路の幅のちがうウクライナとの、大きな積みかえの駅があります。|ウクライナから、ヨーロッパと同じ幅の線路をのばす計画とつながっています。
+sk|ミハリャニ〜フメンネー〜メドジラボルツェ線（ポーランド方面）|Michaľany/Trebišov/Bánovce nad Ondavou/Michalovce/Strážske/Humenné/Udavské/Radvaň nad Laborcom/Medzilaborce|ウプクフ峠をこえてポーランドへ行く、1873年に開業した線です。メドジラボルツェは、画家アンディ・ウォーホルの両親のふるさとの近くです。|
+sk|フメンネー〜スタクチーン線|Humenné/Kamenica nad Cirochou/Dlhé nad Cirochou/Snina/Stakčín|国のいちばん東の山のふもとへ行く線です。1912年に開業しました。|
+sk|バーノウツェ〜ヴェリケー・カプシャニ線（マチョウツェ）|Bánovce nad Ondavou/Budkovce/Maťovce/Veľké Kapušany|ウクライナの国境のマチョウツェへ行く、貨物の線です。|
+sk|広い線路の線（ŠRT・マチョウツェ〜ハニスカ）|Maťovce ŠRT/Vojany ŠRT/Budkovce ŠRT/Trebišov ŠRT/Slančík ŠRT/Haniska pri Košiciach|ウクライナから、コシツェの製鉄所へ鉄の石を運ぶ、線路の幅1520mmの貨物線です。長さは約88kmで、1966年に開業しました。|この広い線路を、ブラチスラヴァやウィーンの方まで延ばす案がありました。
+sk|コシツェ〜チャニャ線（ハンガリー方面）|Košice/Barca/Čaňa|ハンガリーのミシュコルツ、ブダペストへ行く、1860年に開業した線です。|
+sk|モルダヴァ〜メゼウ線|Moldava nad Bodvou/Jasov/Medzev|鉄を打つ職人の町メゼウへ行く線です。1894年に開業しました。|
+sk|ズラテー・モラウツェ〜シュラニ線|Úľany nad Žitavou/Vráble/Zlaté Moravce/Topoľčianky|丘の畑の中を走る線です。|
+sk|チャタ〜レヴィツェ線・シャヒ線|Štúrovo/Bíňa/Pohronský Ruskov/Čata/Želiezovce/Levice;Čata/Zalaba/Pastovce/Šahy|フロン川とイペリ川のそばを走る、南の平野の線です。|
+sk|シャリャ〜ネデト線|Šaľa/Trnovec nad Váhom@17.93,48.15/Žihárec/Vlčany/Neded|平野の村へ行く短い線です。|
+sk|トヴルドショウツェ〜コズマーロウツェ周辺の線|Kozárovce/Veľké Kozmálovce/Tlmače|工場の町トルマチェへ行く短い線です。|
+sk|プリエヴィザ〜ニトリアンスケ・プラウノ線|Prievidza/Nedožery/Nitrianske Pravno|谷の奥の村へ行く短い線です。|
+sk|トポリチャニ〜ズベヒ・ラドシナ線|Zbehy/Malé Ripňany/Veľké Ripňany/Radošina|丘の村へ行く線です。|

@@ -435,6 +435,74 @@ def greek(q):
 def balkan(q,ll=(20,42)):
     """コソボ：アルバニア語とセルビア語の名前がまざっている"""
     return sloven(q) if re.search('[Ѐ-ӿčćšžđ]',q) else albanian(q)
+
+# ---- ハンガリー・スロバキア・ルーマニア・ブルガリア ----
+XM=_t("""Budapest=ブダペスト|Debrecen=デブレツェン|Szeged=セゲド|Pécs=ペーチ|Győr=ジェール|Miskolc=ミシュコルツ|Sopron=ショプロン|Eger=エゲル|Kecskemét=ケチケメート|Székesfehérvár=セーケシュフェヘールヴァール|Szombathely=ソンバトヘイ|Nyíregyháza=ニーレジハーザ|Keleti=東|Nyugati=西|Déli=南|Kelenföld=ケレンフェルド|pályaudvar=駅|pu=駅|Pályaudvar=駅|állomás=駅|vasútállomás=駅|vá=駅|megálló=停留所|mh=停留所|megállóhely=停留所|megállóhelye=停留所|alsó=下|felső=上|Alsó=下|Felső=上|külső=外|belső=内|város=市内|utca=通り|út=通り|útja=通り|u=通り|tér=広場|tere=広場|körút=環状通り|köz=小路|híd=橋|kórház=病院|Kórház=病院|egyetem=大学|Egyetem=大学|iskola=学校|temető=墓地|Temető=墓地|repülőtér=空港|Repülőtér=空港|kikötő=港|strand=海水浴場|Balaton=バラトン|Duna=ドゥナ|Tisza=ティサ|Lajos=ラヨシュ|Kossuth=コシュート|Széchenyi=セーチェーニ|Deák=デアーク|Ferenc=フェレンツ|Széll=セール|Kálmán=カールマーン|Vörösmarty=ヴェレシュマルティ|országhatár=国境|oh=国境|rendező=操車場|Rendező=操車場|Terminál=ターミナル|Gyártelep=工場|elágazás=分岐|kocsiszín=車庫|szent=セント|Wien=ウィーン|és=|M=M|H=H|HÉV=郊外電車|P+R=P+R""")
+_HU=[('dzs','J_'),('dz','z_'),('sz','$'),('zs','Z_'),('cs','C_'),('gy','Y_'),('ty','T_'),('ny','N_'),('ly','j'),('s','S_'),('cz','c_'),('ch','C_'),('th$','t'),('w','v'),('x','k$'),('q','k'),('ö|ő','e'),('ü|ű','i'),('y$','i'),('y','i')]
+def huk(w):
+    w=w.lower();long={'á':'a','é':'e','í':'i','ó':'o','ú':'u','ő':'E','ű':'U'}
+    for a,b in (('dzs','①'),('sz','②'),('zs','③'),('cs','④'),('ggy','⑤⑤'),('gy','⑤'),('tty','⑥⑥'),('ty','⑥'),('nny','⑦⑦'),('ny','⑦'),('ly','j'),('s','⑧'),('cz','c'),('ch','④'),('th$','t'),('w','v'),('x','k②'),('y$','i'),('y','i'),('q','k'),('ä','e')): w=re.sub(a,b,w)
+    M={'①':['Z'],'②':['s'],'③':['Z'],'④':['C'],'⑤':['Z'],'⑥':['C'],'⑦':['N'],'⑧':['S']};L=[]
+    for c in w:
+        if c in M: L+=M[c]
+        elif c in 'aeiou': L.append((c,0,0))
+        elif c in 'öő': L.append(('e',int(c=='ő'),0))
+        elif c in 'üű': L.append(('y',int(c=='ű'),0))
+        elif c in 'áéíóú': L.append((dict(zip('áéíóú','aeiou'))[c],1,0))
+        elif c in ROW: L.append(c)
+    return re.sub('ニュ$|ニュ(?=[カ-ヂツ-ドハ-ポマ-モラ-ロワ])','ニ',syl(L,'hu'))
+def hungarian(q):
+    q=re.sub(r'\(.*?\)|\[H\]','',q);q=re.sub(r'(?i)\b(pályaudvar|pu\.|vasútállomás)','pályaudvar',q)
+    q=re.sub(r'^Budapest[- ](Keleti|Nyugati|Déli) pályaudvar|^(Keleti|Nyugati|Déli) pályaudvar',lambda m:'Budapest'+{'Keleti':'東','Nyugati':'西','Déli':'南'}[m[1] or m[2]]+'駅',q)
+    if q.startswith('Budapest') and q[8:9] in '東西南' and len(q)>8: return 'ブダペスト'+q[8:].strip()
+    q=q.replace('–','-');o=[];W=[w for w in re.split(r'[\s\-/,;:]+',q) if w]
+    for w in W:
+        t='';b=w.strip('.')
+        if b in XM: o.append(XM[b]);continue
+        if re.fullmatch(r'[\dA-Z+]+|[IVX]+',b): o.append(b);continue
+        for a,k in (('felső','上'),('alsó','下'),('külső','外')):
+            if b.endswith(a) and len(b)>len(a)+2: t='・'+k;b=b[:-len(a)]
+        o.append((XM.get(b) or huk(b))+t if re.search('[A-Za-zÀ-ž]',b) else b)
+    TT='駅 停留所 通り 広場 環状通り 小路 橋 病院 大学 学校 墓地 空港 港 車庫 分岐 操車場 海水浴場'.split();s=''
+    for x in o:
+        if x: s+=('' if not s or x in TT else '・')+x
+    return s or None
+XK_=_t("""Bratislava=ブラチスラヴァ|Košice=コシツェ|Žilina=ジリナ|Zvolen=ズヴォレン|Prešov=プレショウ|Poprad=ポプラト|Nitra=ニトラ|Trnava=トルナヴァ|Trenčín=トレンチーン|Banská=バンスカー|Bystrica=ビストリツァ|Štiavnica=シュチアウニツァ|Tatry=タトリ|Vysoké=ヴィソケー|Starý=スタリー|Smokovec=スモコヴェツ|Štrbské=シュトルプスケー|Pleso=プレソ|Slovakia=スロバキア|obec=村|mesto=市内|predmestie=郊外|zastávka=停留所|stanica=駅|hlavná=中央|hlavné=中央|hl=中央|nám=広場|Námestie=広場|námestie=広場|most=橋|Železničná=ジェレズニチナー|nemocnica=病院|Nemocnica=病院|Letisko=空港|letisko=空港|cintorín=墓地|Cintorín=墓地|štátna=国|št=国|hranica=境|hr=境|odbočka=分岐|výhybňa=信号場|západ=西|východ=東|sever=北|juh=南|nad=ナト|pod=ポト|pri=プリ|na=ナ|v=フ|Čierna=チエルナ|Tisou=チソウ|Petržalka=ペトルジャルカ|kúpele=温泉|Kúpele=温泉|Wien=ウィーン|Váhom=ヴァーホム|Hronom=フロノム|jaskyňa=鍾乳洞""")
+def slovakk(w):
+    w=w.lower().replace('ľ','l').replace('ĺ','l').replace('ŕ','r').replace('ô','uo').replace('ä','e').replace('dz(?!i)','z')
+    w=re.sub('ia','ja',w);w=re.sub('ie','je',w);w=re.sub('iu','ju',w)
+    w=re.sub('de','dě',w);w=re.sub('te','tě',w);w=re.sub('ne','ně',w) if 0 else w
+    return czk(w.replace('ě','e') if 1 else w)
+def slovak(q):
+    q=re.sub(r'\bhl\.? ?st\.?|hlavná stanica|Hlavná stanica','中央駅',q);q=re.sub(r'\(.*?\)','',q)
+    m=re.match(r'(?:Námestie|Nám\.) (.+)$',q);q=m[1]+' námestie' if m else q
+    return simple(q,{**XK_,'中央駅':'中央駅'},slovakk,'[A-Za-zÁ-ž]')
+XR=_t("""București=ブカレスト|Bucuresti=ブカレスト|Cluj=クルージュ|Napoca=ナポカ|Timișoara=ティミショアラ|Iași=ヤシ|Constanța=コンスタンツァ|Craiova=クラヨーヴァ|Brașov=ブラショフ|Galați=ガラツィ|Ploiești=プロイェシュティ|Oradea=オラデア|Brăila=ブライラ|Arad=アラド|Sibiu=シビウ|Suceava=スチャヴァ|Sighișoara=シギショアラ|Sinaia=シナイア|Predeal=プレデアル|Mangalia=マンガリア|Gara=駅|Gară=駅|gara=駅|Gări=駅|Halta=停留所|Hm=停留所|Haltă=停留所|halta=停留所|h=停留所|hc=停留所|hm=停留所|de=デ|la=ラ|Nord=北|Sud=南|Est=東|Vest=西|Piața=広場|Piaţa=広場|Strada=通り|Str=通り|Bulevardul=大通り|Bd=大通り|Bd.=大通り|Calea=大通り|Șoseaua=街道|Spitalul=病院|Spital=病院|Universitatea=大学|Universitate=大学|Aeroport=空港|Aeroportul=空港|Port=港|Parc=公園|Parcul=公園|Stadion=スタジアム|Depou=車庫|Depoul=車庫|Cimitir=墓地|Triaj=操車場|Călători=旅客|Mărfuri=貨物|Oraș=市内|oraș=市内|Pod=橋|Podul=橋|Mare=マーレ|Mic=ミク|Mică=ミカ|Ramificație=分岐|Ramificația=分岐|Mureș=ムレシュ|Mocănița=モカニツァ|Budapest=ブダペスト|Nyírábrány=ニーラーブラーニ|Port=港|și=|Eroii=エロイイ""")
+_RO=[('ş','ș'),('ţ','ț'),('â|î','Y_'),('ă','a'),('ce(?=a)','C_'),('ci(?=[aou])','C_'),('c(?=[ei])','C_'),('ge(?=a)','J_'),('gi(?=[aou])','J_'),('g(?=[ei])','J_'),('ch(?=[ei])','k'),('gh(?=[ei])','g'),('ș','S_'),('ț','c_'),('x','ks'),('j','J_'),('w','v'),('y','i'),('q','k')]
+def rok(w):
+    w=w.lower();R=[('ş','ș'),('ţ','ț'),*_AC[:0],('ce(?=a)','①'),('ci(?=[aou])','①'),('c(?=[ei])','①'),('ge(?=a)','②'),('gi(?=[aou])','②'),('g(?=[ei])','②'),('ch(?=[ei])','k'),('gh(?=[ei])','G'),('ș','③'),('ț','④'),('x','ks'),('j','②'),('w','v'),('y','i'),('q','k'),('â|î','u'),('ă','a'),('c','k'),('é','e'),('á','a'),('ö','e'),('ü','u')]
+    for a,b in R: w=re.sub(a,b,w)
+    w=re.sub(r'([^aeiou])\1',r'\1',w)
+    w=w.replace('①','C').replace('②','Z').replace('③','S').replace('④','c').replace('G','g')
+    w=re.sub('(?<=[SC])t?i$',lambda m:m[0],w)
+    return syl([(c,0,0) if c in COL else c for c in w if c in COL or c in ROW],'ro')
+def romanian(q):
+    q=re.sub(r'\(.*?\)','',q).replace('ş','ș').replace('ţ','ț').replace('Ş','Ș').replace('Ţ','Ț');q=re.sub(r'(?i)\b(h\.?m\.?|h\.?c\.?|hmv|halta de mișcare|haltă|halta)\.?\s*$','',q)
+    q=re.sub(r'(?i)^gara de nord$','北駅 ',q)
+    if q.strip()=='北駅': return '北駅'
+    q=_pre(q,"Piața|Strada|Str|Bulevardul|Bd|Calea|Șoseaua|Spitalul|Parcul|Gara|Gară|Halta|Podul")
+    return simple(q,XR,rok,'[A-Za-zÀ-ž]')
+XBG=_t("""София=ソフィア|Пловдив=プロヴディフ|Варна=ヴァルナ|Бургас=ブルガス|Русе=ルセ|Плевен=プレヴェン|Видин=ヴィディン|Драгоман=ドラゴマン|Свиленград=スヴィレングラード|Централна=中央|централна=中央|гара=駅|Гара=駅|спирка=停留所|Спирка=停留所|север=北|Север=北|юг=南|Юг=南|изток=東|Изток=東|запад=西|Запад=西|разпределителна=操車場|Разпределителна=操車場|разделен=分岐|пост=|РП=信号場|бул=大通り|булевард=大通り|ул=通り|улица=通り|пл=広場|площад=広場|ж.к=団地|ж.к.=団地|жк=団地|Депо=車庫|депо=車庫|Летище=空港|болница=病院|Болница=病院|МБАЛ=病院|Университет=大学|Стадион=スタジアム|стадион=スタジアム|мост=橋|Мост=橋|парк=公園|Парк=公園|и=・|на=ナ|кв=|кв.=|бани=温泉|Св=聖|Св.=聖|Константинопол=コンスタンティノープル""")
+_BG=dict(zip('абвгдежзийклмнопрстуфхцчшщъьюя','a b v g d e Z z i j k l m n o p r s t u f h c C S St a _ ju ja'.split()))
+def bgk(w):
+    w=w.lower();w=re.sub('ия$','ия',w);z=''.join(_BG.get(c,'') for c in w);z=re.sub('_o','jo',z).replace('_','');z=re.sub('v(?=[ptksSCcfh])','f',z);z=re.sub('v$','f',z);z=re.sub('(?<=[aeiou])ja','ja',z)
+    return syl([(c,0,0) if c in COL else c for c in z if c in COL or c in ROW],'bg')
+def bulgarian(q):
+    q=re.sub(r'\(.*?\)|"|„|“','',re.split(r'\s+/\s+',q)[0]);q=re.sub(r'^(?:гара|Гара|спирка|Спирка|сп\.|РП|рп\.)\s+(?=\S)','',q)
+    if not re.search('[а-яА-Я]',q): return sloven(q)
+    m=re.match(r'(?:бул\.|ул\.|пл\.|ж\.к\.|жк|булевард|улица|площад|МБАЛ|Стадион)\s*(.+)$',q);q=m[1]+' '+re.match(r'\S+?(?=\s|$|(?<=\.))',q)[0].rstrip('.') if m else q
+    return simple(q,XBG,bgk,'[а-яА-Я]')
+TL+=['環状通り','海水浴場','街道','大通り'];
 if __name__=='__main__':
     import random,sys
     random.seed(int(sys.argv[2]) if len(sys.argv)>2 else 3);R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'

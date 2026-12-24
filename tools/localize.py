@@ -42,7 +42,7 @@ def apply(root,region,ls):
         old=v.get('old') if not v.get('on') or line in v['on'] else None;n=v.get('name') or own or han.get(k) or (jn(s['name']) if not HG.search(s['name']) else k)
         if HG.search(n): n=kana(re.sub(r'\(.*?\)|역$','',n).strip()) or n
         if O.get('script')=='zh': n=re.sub(r'\s*[/]?\s*[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff\ufb50-\ufdff\ufe70-\ufeff\u0f00-\u0fff\u1800-\u18af\u200b-\u200f].*$','',n) or n;n=re.sub(r'\s*(駅|站)?[（(](廃止|廃棄|在建|予留|預留|建設中|規劃中|規画中|計画中|预留|予留|封閉改造中|待建|暂定|暫定|建设中|未開通)[)）]$','',n)
-        r=dict(name=n,ll=s['ll'],status='abolished' if '폐지' in k else s['status'],rank=v.get('rank',s['rank']),_k=k)
+        r=dict(name=n,ll=s['ll'],status='abolished' if '폐지' in k else s['status'],rank=v.get('rank',s['rank']),_k=k,_x=(k,s.get('en')))
         y=kana(re.sub(r'\(.*?\)|역$','',k).strip())
         if y and HG.search(k) and y!=n and O.get('script')!='zh': r['kana']=y
         r['note']='、'.join(x for x in[f"旧名は{old}" if old and old!=n else '',f"{O['native']}：{k.replace('(폐지)','')}" if k!=n and k!=n+'駅' else ''] if x)
@@ -208,7 +208,7 @@ def apply(root,region,ls):
             u=unary_union([LineString(p['coords']) for p in e['paths'] if p['status']=='active']);u=linemerge(u) if u.geom_type=='MultiLineString' else u
             e['paths']=[dict(status='active',coords=[list(c) for c in g_.coords]) for g_ in(u.geoms if u.geom_type=='MultiLineString' else [u])]+[p for p in e['paths'] if p['status']!='active']
         elif O.get('script')=='zh' and e['status'] in('construction','planned'): ss=[s for s in ss]
-        nat=e.pop('_n');e['operator']=e['operator'] if any(LO.get(x,{}).get('operator') for x in nat) else '朝鮮鉄道省' if region=='kp' and not dead and not un and e['kind']=='rail' and '地下鉄' not in n and '路面電車' not in n and 'ケーブル' not in n and 'モノレール' not in n else '、'.join(dict.fromkeys(x for x in(O.get('ops',{}).get(x,x) for y in e['_o'] for x in y.split(';')) if not HG.search(x)));e.pop('_o')
+        nat=e.pop('_n');e['_x']=nat[:5];e['operator']=e['operator'] if any(LO.get(x,{}).get('operator') for x in nat) else '朝鮮鉄道省' if region=='kp' and not dead and not un and e['kind']=='rail' and '地下鉄' not in n and '路面電車' not in n and 'ケーブル' not in n and 'モノレール' not in n else '、'.join(dict.fromkeys(x for x in(O.get('ops',{}).get(x,x) for y in e['_o'] for x in y.split(';')) if not HG.search(x)));e.pop('_o')
         t=e.pop('text','');w=e.pop('wiki',[]) or [];src=e.pop('src',[]) or []
         if un: t={'廃線':'OpenStreetMapに名前なしで登録されている廃線をまとめたものです。','狭軌':'OpenStreetMapに名前なしで登録されている狭軌の線をまとめたものです。鉱山などの専用線が多く含まれます。'}.get('廃線' if '廃線' in n else '狭軌' if '狭軌' in n else '','OpenStreetMapに名前なしで登録されている線をまとめたものです。工場や鉱山への専用線、駅の側線などを含みます。')
         elif dead and alive: t=f'{n}のうち、いまは使われていない区間です。'+t

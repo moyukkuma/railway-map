@@ -222,3 +222,12 @@ OSMに名前なしで登録されている廃線は、`tools/unnamed_1〜4` で�
 - `tools/add_missing.py` … 前に取り込んだ地域（中国・韓国・北朝鮮・アイルランド）で漏れていた、建物の形で登録された駅と、韓国・北朝鮮の引込線・専用線を足しました。
 - `tools/make_jp_shinkansen.py` … リニア中央新幹線と北海道新幹線（札幌延伸）の線を、OpenStreetMapの建設中の線路から作ります。
 - `tools/make_world_concepts.py` … 海外の海峡トンネルなどの構想線（位置はおおよそ）。
+
+## 英語・ローマ字での検索
+
+`tools/search_names.py <日本の抜き出し> <台湾の抜き出し>` が `src/search-names.json` を作り、`tools/build.py` が `docs/data/names/` に書き出します。日本の駅の英語名は OpenStreetMap の `name:en`・`name:ja-Hira` から取り、登録がない駅は機械で付けた読みを検索だけに使います（画面には出しません）。
+
+## ハンガリー・スロバキア・ルーマニア・ブルガリア・南極
+
+- `hu`・`ro`・`bg` は線の番号がそろっているので `src/eu-named.txt`、`sk` は名前のない線が多いので `src/eu-lines.txt` の駅の並びで分けています。
+- 南極（`src/regions/aq.own.json`）は OpenStreetMap に線路の登録がないので、記録のある場所を手で書いたものです。

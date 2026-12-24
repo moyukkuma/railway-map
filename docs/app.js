@@ -156,21 +156,33 @@ async function pList(){
 /* ---- 検索 ---- */
 /* 路線の一覧は地図が出てから読む。検索や路線の詳細など、必要になったら先に読む */
 let catP;const cat=()=>catP||=getJSON('data/cat.json?v='+I.catv).then(C=>{C.forEach((a,n)=>{const c=I.catalogs[n];for(const [id,name,status,color,shard,parent,hsr] of a){const l={id,name,status,color,shard,parent,hsr:!!hsr,region:c.region,key:c.key,v:c.v,k:norm(name)};lines.push(l);byId.set(id,l)}})}).catch(e=>{catP=null;toast('路線の一覧を読み込めませんでした');throw e});
-const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[\s　]/g,'').replace(/[ケヶヵ]/g,'が').replace(/駅$/,'');
-let stP,sts=[],qn=0;
+const norm=s=>latin(s.normalize('NFKC')).replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[\s　]/g,'').replace(/[ケヶヵ]/g,'が').replace(/駅$/,'');
+/* つづり字の印（ō é ł など）を外し、小文字にそろえる。かなの濁点はそのまま */
+const latin=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').normalize('NFC').toLowerCase().replace(/[łøđßæœıðþ]/g,c=>({ł:'l',ø:'o',đ:'d',ß:'ss',æ:'ae',œ:'oe',ı:'i',ð:'d',þ:'th'})[c]);
+/* 英語・ローマ字・現地名の比べ方。Tokyo と toukyou、Shimbashi と shinbashi を同じに見る */
+const abc=s=>latin(s.normalize('NFKC')).replace(/[\s\-‐-―'’ʼ`".,・/()]/g,'').replace(/(.)(station|sta)$/,'$1').replace(/ou|oo|oh(?=[^aeiou]|$)/g,'o').replace(/uu/g,'u').replace(/i[iy]+/g,'i').replace(/m(?=[bmp])/g,'n');
+const KR=(()=>{const m={};'あa いi うu えe おo かka きki くku けke こko さsa しshi すsu せse そso たta ちchi つtsu てte とto なna にni ぬnu ねne のno はha ひhi ふfu へhe ほho まma みmi むmu めme もmo やya ゆyu よyo らra りri るru れre ろro わwa をo んn がga ぎgi ぐgu げge ごgo ざza じji ずzu ぜze ぞzo だda ぢji づzu でde どdo ばba びbi ぶbu べbe ぼbo ぱpa ぴpi ぷpu ぺpe ぽpo ゔvu ぁa ぃi ぅu ぇe ぉo ーー'.split(' ').forEach(x=>m[x[0]]=x.slice(1));return m})();
+const roma=s=>{let o='',t=0;for(const c of s){if(c==='っ'){t=1;continue}let r='ゃゅょ'.includes(c)&&/i$/.test(o)?(o=o.slice(0,-1),(/(sh|ch|j)$/.test(o)?'':'y')+'auo'['ゃゅょ'.indexOf(c)]):KR[c]||c;if(r==='ー')r='';if(t&&r)o+=r[0]==='c'?'t':r[0];t=0;o+=r}return o};
+let stP,nmP,sts=[],qn=0;const SK=[];
+const again=()=>{if($('q').value.trim()&&(panel==='search'||document.activeElement===$('q')))search(true)};
 /* 駅の一覧は大きいので、地域のまとまりごとに読み、届いた分から結果に足す（日本が先） */
-const loadSt=()=>stP||=cat().then(()=>Promise.all(I.stfiles.map(([k,v])=>getJSON(`data/stations/${k}.json?v=${v}`).then(d=>{for(const n in d){const r=I.catalogs[n].region;for(const s of d[n])sts.push({s,k:norm(s[0]),y:norm(s[3]),r})}if($('q').value.trim()&&(panel==='search'||document.activeElement===$('q')))search(true)})))).catch(e=>{stP=null;sts=[];throw e});
+const loadSt=()=>stP||=cat().then(()=>Promise.all(I.stfiles.map(([k,v])=>getJSON(`data/stations/${k}.json?v=${v}`).then(d=>{for(const n in d){const r=I.catalogs[n].region;SK[n]=d[n].map(s=>({s,k:norm(s[0]),y:norm(s[3]),r}));for(const x of SK[n])sts.push(x)}again()})))).catch(e=>{stP=null;sts=[];throw e});
+/* 英語・ローマ字・現地名。日本語の検索を待たせないよう、漢字のない言葉をさがすときだけ読む */
+const setN=(x,t)=>{if(!t)return;const [a,b]=t.split('\t');x.t=a;x.e=[...a.split(' / '),...(b||'').split(' ')].map(abc).filter(Boolean);if(b)x.e.push(abc(b))};
+const loadNm=()=>nmP||=loadSt().then(()=>Promise.all([getJSON('data/names/lines.json?v='+I.nmv).then(d=>{let i=0;for(const c of d)for(const t of c)setN(lines[i++],t);again()}),...I.stfiles.map(([k])=>getJSON(`data/names/${k}.json?v=${I.nmv}`).then(d=>{for(const n in d)d[n].forEach((t,i)=>setN(SK[n][i],t));again()}))])).catch(e=>{nmP=null;throw e});
+const best=(x,e)=>{let m=9;if(e&&x.e)for(const k of x.e){const s=score(k,e);if(s<m)m=s}return m};
 const score=(k,q)=>k===q?0:k.startsWith(q)?1:k.includes(q)?2:9;
 async function search(more){
  const raw=$('q').value.trim(),q=norm(raw),n=++qn;if(!q){if(panel==='search')close();return}
- let wait=true;loadSt().then(()=>{wait=false},()=>toast('駅の一覧を読み込めませんでした'));try{await cat()}catch(_){return}await 0;
+ const ka=/^[ぁ-ゖー]+$/.test(q),en=!/[ぁ-ゖ一-鿿]/.test(q),e=ka?abc(roma(q)):abc(raw);
+ let wait=true;(/^[一-鿿ぁ-ゖー々が]+$/.test(q)&&!ka?loadSt().then(()=>n===qn&&!$('body').querySelector('[data-st]')&&loadNm()):loadNm()).then(()=>{wait=false},()=>toast('駅の一覧を読み込めませんでした'));try{await cat()}catch(_){return}await 0;
  if(n!==qn)return;
- const l=lines.map(l=>[score(l.k,q),l]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1].k.length-b[1].k.length);
- const s=sts.map(x=>[Math.min(score(x.k,q),x.y?score(x.y,q):9),x]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1].s[4]-b[1].s[4]||a[1].k.length-b[1].k.length),top=more===true&&panel==='search'?$('body').scrollTop:0;
- const st=s.slice(0,40).map(([,x])=>`<button class="row" type="button" data-st="${esc(JSON.stringify([...x.s.slice(0,5),x.s[5].map(i=>lines[i].id).join(',')]))}"><span>${esc(x.s[0])}</span><small>${x.s[4]?'廃止・':''}${esc(REG(x.r).name)}</small></button>`).join('');
+ const l=lines.map(l=>[Math.min(score(l.k,q),best(l,e)),l]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1].k.length-b[1].k.length);
+ const s=sts.map(x=>[Math.min(score(x.k,q),x.y?score(x.y,q):9,best(x,e)),x]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1].s[4]-b[1].s[4]||(en?b[1].s[5].length-a[1].s[5].length:0)||a[1].k.length-b[1].k.length),top=more===true&&panel==='search'?$('body').scrollTop:0;
+ const st=s.slice(0,40).map(([,x])=>`<button class="row" type="button" data-st="${esc(JSON.stringify([...x.s.slice(0,5),x.s[5].map(i=>lines[i].id).join(',')]))}"><span>${esc(x.s[0])}${x.t?`<i>${esc(x.t)}</i>`:''}</span><small>${x.s[4]?'廃止・':''}${esc(REG(x.r).name)}</small></button>`).join('');
  const ln=l.slice(0,30).map(x=>lineRow(x[1])).join('');
  const lsH=`<h3>路線${l.length>30?`（${l.length}件のうち30件）`:''}</h3>${ln}`,stH=`<h3>駅${s.length>40?`（${s.length}件のうち40件）`:''}</h3>${st}`;
- open(`<h2>「${esc(raw)}」</h2>${!l.length&&!s.length?wait?'<p>さがしています…</p>':'<p>見つかりませんでした。別の書き方でも試してみてください。</p>':(s[0]?.[0]===0?[st&&stH,ln&&lsH]:[ln&&lsH,st&&stH]).join('')}`,'search',true);$('body').scrollTop=top;
+ open(`<h2>「${esc(raw)}」</h2>${!l.length&&!s.length?wait?'<p>さがしています…</p>':'<p>見つかりませんでした。別の書き方でも試してみてください。</p>':(s[0]?.[0]===0||en?[st&&stH,ln&&lsH]:[ln&&lsH,st&&stH]).join('')}`,'search',true);$('body').scrollTop=top;
 }
 
 /* ---- 路線の詳細 ---- */
