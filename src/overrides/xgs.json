@@ -1,0 +1,24 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がない廃線（サウスジョージア島）": {
+"name": "プリンス・オラフ・ハーバー捕鯨基地の鉄道",
+"color": "#6a7a8a",
+"text": "南極に近いサウスジョージア島の、クジラをとる基地の中を走っていた短い線の跡です。水やあぶら、荷物を運びました。",
+"src": [
+[
+"Prince Olav Harbour - Wikipedia",
+"https://en.wikipedia.org/wiki/Prince_Olav_Harbour"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

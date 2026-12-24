@@ -1,0 +1,298 @@
+{
+ "script": "en",
+ "native": "現地の表記",
+ "clipShrink": 0,
+ "lines": {
+  "Corbière Station": {
+   "name": "ジャージー島の鉄道の駅とトンネルの跡",
+   "color": "#7a7a7a",
+   "text": "なくなったジャージー島の2つの鉄道の、駅やトンネルの跡です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "Gorey Pier Station": {
+   "name": "ジャージー島の鉄道の駅とトンネルの跡",
+   "color": "#7a7a7a",
+   "text": "なくなったジャージー島の2つの鉄道の、駅やトンネルの跡です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "Green Street Spur": {
+   "name": "ジャージー島の鉄道の駅とトンネルの跡",
+   "color": "#7a7a7a",
+   "text": "なくなったジャージー島の2つの鉄道の、駅やトンネルの跡です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "Jersey Eastern Railway": {
+   "name": "ジャージー東部鉄道（スノー・ヒル〜ゴーリー桟橋）",
+   "color": "#8a3a3a",
+   "text": "1873年に開業した、セント・ヘリアから東のゴーリーの港へ走る鉄道です。バスに客をとられて、1929年に廃止になりました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "Jersey Railway": {
+   "name": "ジャージー鉄道（セント・ヘリア〜サン・オーバン〜コルビエール）",
+   "color": "#2a6a4a",
+   "text": "1870年に開業した、ジャージー島の南の海岸を走る鉄道です。1899年までに、島の西の端のコルビエールまでのびました。1936年にサン・オーバンの車庫と駅が燃えて、そのまま廃止になりました。跡は人気のある散歩道です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "La Moye Quarry branch": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "Millbrook Station": {
+   "name": "ジャージー島の鉄道の駅とトンネルの跡",
+   "color": "#7a7a7a",
+   "text": "なくなったジャージー島の2つの鉄道の、駅やトンネルの跡です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "Mineral Railway": {
+   "name": "オルダニー鉄道",
+   "color": "#3a5a9a",
+   "text": "1847年に、港の防波堤を造る石を運ぶために開業した、オルダニー島の鉄道です。チャンネル諸島でただ1つ残る本物の鉄道で、いまは夏の週末に、ロンドンの地下鉄だった客車などが走ります。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "Narrow Gauge Demonstration Railway": {
+   "name": "パラード公園の保存鉄道（ジャージー島）",
+   "color": "#8a6a3a",
+   "text": "蒸気機関の博物館の中を走る、短い保存鉄道です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "OT Albert Pier branch": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "OT Eastern Harbour extention": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "OT La Pulente Quarry branch": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "OT La Thiébault Quarry branch": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "OT Millbrook branch": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "OT New North Quay branch": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "OT Ronez Quarry branch": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "OT Tesson Power Station branch": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "OT Val de la Mare branch": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "OT Western Harbour extention": {
+   "name": "ドイツ占領時代の軍用鉄道（ジャージー島）",
+   "color": "#6a6a4a",
+   "text": "第二次世界大戦で島を占領したドイツ軍が、トート機関に造らせた鉄道です。石切り場から、海岸のとりでを造るための石を運びました。戦争のあと、すべて取りはらわれました。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "Snow Hill Station": {
+   "name": "ジャージー島の鉄道の駅とトンネルの跡",
+   "color": "#7a7a7a",
+   "text": "なくなったジャージー島の2つの鉄道の、駅やトンネルの跡です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "St. Aubin station": {
+   "name": "ジャージー島の鉄道の駅とトンネルの跡",
+   "color": "#7a7a7a",
+   "text": "なくなったジャージー島の2つの鉄道の、駅やトンネルの跡です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "St.Aubin to Corbière extension": {
+   "name": "ジャージー鉄道（セント・ヘリア〜サン・オーバン〜コルビエール）",
+   "color": "#2a6a4a",
+   "text": "1870年に開業した、ジャージー島の南の海岸を走る鉄道です。1899年までに、島の西の端のコルビエールまでのびました。1936年にサン・オーバンの車庫と駅が燃えて、そのまま廃止になりました。跡は人気のある散歩道です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "St.Helier (Weighbridge) Station": {
+   "name": "ジャージー島の鉄道の駅とトンネルの跡",
+   "color": "#7a7a7a",
+   "text": "なくなったジャージー島の2つの鉄道の、駅やトンネルの跡です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "Standard Gauge Demonstration Railway": {
+   "name": "パラード公園の保存鉄道（ジャージー島）",
+   "color": "#8a6a3a",
+   "text": "蒸気機関の博物館の中を走る、短い保存鉄道です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  },
+  "The Railway Tunnel": {
+   "name": "ジャージー島の鉄道の駅とトンネルの跡",
+   "color": "#7a7a7a",
+   "text": "なくなったジャージー島の2つの鉄道の、駅やトンネルの跡です。",
+   "src": [
+    [
+     "Transport in Jersey - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Jersey"
+    ]
+   ]
+  }
+ },
+ "stations": {
+  "Braye Road": {
+   "name": "ブレイ・ロード"
+  },
+  "Eclipse Halt": {
+   "name": "エクリプス停留所"
+  },
+  "Mannez Quarry": {
+   "name": "マネズ石切り場"
+  }
+ },
+ "dropStations": [],
+ "assign": [],
+ "drop": [],
+ "addRaw": [],
+ "near": []
+}

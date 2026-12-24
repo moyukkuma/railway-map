@@ -1,0 +1,24 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がないモノレール（ジブラルタル）": {
+"name": "ジブラルタルの岩山のモノレール（登録による）",
+"color": "#8a8a8a",
+"text": "ジブラルタルの岩山にあるとOpenStreetMapに登録されている線です。人を運ぶ鉄道ではありません。",
+"src": [
+[
+"Transport in Gibraltar - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_Gibraltar"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

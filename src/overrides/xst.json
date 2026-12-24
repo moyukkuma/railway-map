@@ -1,0 +1,24 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がない廃線（サントメ・プリンシペ）": {
+"name": "サントメ島の農園の鉄道の跡",
+"color": "#7a5a3a",
+"text": "カカオなどの大きな農園の中を走っていた、線路の幅の狭い鉄道の跡です。島じゅうの農園の線をあわせると、とても長くなりました。",
+"src": [
+[
+"Transport in São Tomé and Príncipe - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_São_Tomé_and_Príncipe"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

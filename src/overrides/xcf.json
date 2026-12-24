@@ -1,0 +1,31 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がない廃線（中央アフリカ）": {
+"name": "ザンガ〜モンゴ線の跡",
+"color": "#8a6a4a",
+"text": "ウバンギ川の急な流れをよけて、船の荷物をのせかえるための、短い鉄道の跡です。中央アフリカで鉄道が走ったのは、ここだけです。",
+"src": [
+[
+"Transport in the Central African Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_the_Central_African_Republic"
+]
+]
+}
+},
+"stations": {
+"Mongo": {
+"name": "モンゴ"
+},
+"Zinga": {
+"name": "ジンガ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

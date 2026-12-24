@@ -2322,6 +2322,17 @@
 "https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
 ]
 ]
+},
+"Carretera Central Vallarta - Leona Vicario": {
+"name": "セントラル・バジャルタ〜レオナ・ビカリオの森林鉄道",
+"color": "#7a6a5a",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+],
+"text": "ユカタン半島の東の森から、木材やチューインガムのもとになるチクレを運んだ、線路の幅の狭い鉄道の跡です。いまは道路になっています。"
 }
 },
 "stations": {

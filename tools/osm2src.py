@@ -37,7 +37,7 @@ def inside(x,y): return CLIP is None or CLIP.contains(Point(x,y))
 RAIL={'rail':'鉄道','light_rail':'ライトレール','subway':'地下鉄','tram':'路面電車','narrow_gauge':'狭軌の鉄道','monorail':'モノレール','funicular':'ケーブルカー'}
 SPUR='引込線・専用線'
 COL={'rail':'#4a5a68','light_rail':'#1d8a7a','subway':'#2f6fc0','tram':'#b0591d','narrow_gauge':'#7a5a3a','monorail':'#7a4fb0','funicular':'#8a6d1f'}
-LIFE=[('construction','construction'),('proposed','planned'),('planned','planned'),('disused','abolished'),('abandoned','abolished'),('razed','abolished'),('demolished','abolished'),('historic','abolished')]
+LIFE=[('construction','construction'),('proposed','planned'),('planned','planned'),('disused','abolished'),('abandoned','abolished'),('razed','abolished'),('dismantled','abolished'),('removed','abolished'),('demolished','abolished'),('historic','abolished')]
 HAN=('name:ko-Hani','name:hanja','name:ko_Hani','name:zh-Hant','name:zh')
 def alt(t):
     """現地名・漢字・英語名を控えておく（あとで日本語名を付けるときの手がかり）"""
@@ -99,7 +99,7 @@ for o in osmium.FileProcessor(A.pbf,osmium.osm.NODE|osmium.osm.WAY).with_locatio
             q=[(n.lon,n.lat) for n in o.nodes if n.location.valid()]
             if not q: continue
             X,Y=(min(a for a,_ in q)+max(a for a,_ in q))/2,(min(b for _,b in q)+max(b for _,b in q))/2
-        r=t.get('railway');dead=next((t.get(k+':railway') for k in('disused','abandoned','razed','demolished','historic') if t.get(k+':railway') in('station','halt','tram_stop')),None)
+        r=t.get('railway');dead=next((t.get(k+':railway') for k in('disused','abandoned','razed','dismantled','demolished','historic') if t.get(k+':railway') in('station','halt','tram_stop')),None)
         fut=None if r in('station','halt','tram_stop') or dead else next((z for k,z in(('construction','construction'),('proposed','planned'),('planned','planned')) if t.get(k+':railway') in('station','halt','tram_stop') or r==k and t.get(k) in('station','halt','tram_stop')),None)   # 建設中・計画の駅
         if (r in('station','halt','tram_stop') or dead or fut) and nm(t) and t.get('station')!='miniature' and inside(X,Y):
             ST.append((X,Y,nm(t),fut or ('abolished' if dead and r not in('station','halt','tram_stop') else 'active'),3 if (r or dead)=='tram_stop' else 2,t.get('train')=='yes' or bool(t.get('uic_ref')),dict(alt(t),**({} if o.is_node() else dict(_w=1)))))

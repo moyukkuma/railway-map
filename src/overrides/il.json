@@ -649,6 +649,17 @@
 "https://en.wikipedia.org/wiki/Rail_transport_in_Israel"
 ]
 ]
+},
+"מנהרה 1": {
+"name": "テルアビブ〜ベングリオン空港〜エルサレム高速線・モディイン線",
+"color": "#d0302a",
+"text": "2018年9月に開業した、深いトンネルと高い橋で山のエルサレムへ登る、国で最初の電気の線です。",
+"src": [
+[
+"Rail transport in Israel - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Israel"
+]
+]
 }
 },
 "stations": {

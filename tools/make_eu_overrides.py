@@ -8,7 +8,7 @@ from make_in_overrides import col
 from make_sea_overrides import WP
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'
 import nb_kana
-from regions_ja import Z,AF,WE,LA,NB
+from regions_ja import Z,AF,WE,LA,NB,IS
 GEN=('cz','it','es','esc','pt','si','hr','ba','me','al','gr','xk','mk','rs','gl','hu','sk','ro','bg','ar','cl','br','uy','py','bo','pe','ec','co','ve','gy','sr','gf')
 GEN+=tuple(AF)+LA+tuple(NB)+('md',)
 DE=('dn','dw','dm','ds','do')
@@ -19,6 +19,7 @@ for _k,_e in dict(es='Spain',esc='Spain',pt='Portugal',si='Slovenia',hr='Croatia
 for _k,_e in dict(hu='Hungary',sk='Slovakia',ro='Romania',bg='Bulgaria').items(): SRC[_k]=[WP('Rail transport in '+_e,'Rail_transport_in_'+_e)]
 for _k,_e in dict(ar='Argentina',cl='Chile',br='Brazil',uy='Uruguay',py='Paraguay',bo='Bolivia',pe='Peru',ec='Ecuador',co='Colombia',ve='Venezuela',gy='Guyana',sr='Suriname',gf='French_Guiana').items(): SRC[_k]=[WP('Rail transport in '+_e,'Rail_transport_in_'+_e)]
 for _k,_e in WE.items(): SRC[_k]=[WP('Rail transport in '+_e.replace('_',' '),'Rail_transport_in_'+_e)]
+for _k,_v in IS.items(): SRC[_k]=[WP(_v[2].replace('_',' '),_v[2])]
 SRC['gl']=[WP('Transport in Greenland','Transport_in_Greenland')]
 for _ in DE: SRC[_]=[WP('Rail transport in Germany','Rail_transport_in_Germany')]
 MD=dict(subway='地下鉄',tram='路面電車',light_rail='ライトレール',monorail='モノレール')
@@ -483,7 +484,7 @@ def main(rs):
         for x in localize.apply(R+'..',r,json.load(open(R+f'regions/{r}.osm.json'))): Q[x['name'].replace('（廃止区間）','')]=Q.get(x['name'].replace('（廃止区間）',''),0)+sum(map(km,x['paths']))
         kp=[]
         for k,n in auto:
-            if n!='短' and Q.get(n,0)<(3 if r in GEN else 12 if T else 6): L[k]=dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='短い区間や、駅を通らない近道をまとめたものです。') if L[k].get('text','')[-9:]!='なくなった線です。' else dict(name=f'そのほかの廃線（{Z[r]}）',color='#8a8078',text='短い廃線をまとめたものです。')
+            if n!='短' and Q.get(n,0)<(0 if r in IS else 3 if r in GEN else 12 if T else 6): L[k]=dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='短い区間や、駅を通らない近道をまとめたものです。') if L[k].get('text','')[-9:]!='なくなった線です。' else dict(name=f'そのほかの廃線（{Z[r]}）',color='#8a8078',text='短い廃線をまとめたものです。')
             elif n!='短': kp.append((k,n,round(Q.get(n,0))))
         wr();print('##',r,'駅',len(S),'読めない',sorted(ng)[:400],'\n 自動',len(kp),kp[:200],'\n 短い',[f"{n}:{z}" for z,n in sorted(((round(sum(km(p) for p in l['paths'])),l.get('native') or l['name']) for l in X if (l.get('native') or l['name']) in dict(auto) and L[l.get('native') or l['name']]['name'][:3] in('短い線','そのほ')),reverse=True)[:90]] if r in DE or r in('pl',)+GEN else [k for k,n in auto if n=='短'][:80])
 if __name__=='__main__': main(sys.argv[1:] or list(Z))

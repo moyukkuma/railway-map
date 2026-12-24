@@ -1,0 +1,34 @@
+{
+ "script": "en",
+ "native": "現地の表記",
+ "clipShrink": 0,
+ "lines": {
+  "名前の登録がない廃線（クリスマス島）": {
+   "name": "クリスマス島 燐鉱石鉄道（フライング・フィッシュ・コーブ〜ドラムサイト〜サウス・ポイント）",
+   "color": "#b05a2a",
+   "text": "肥料のもとになる燐鉱石を、島の南から港へ運んだ、線路の幅1435mmの鉄道です。1914年から1920年にかけて造られ、鉱山が閉じた1987年に使われなくなりました。山を登るための、歯車で動くシェイ式の蒸気機関車も走りました。",
+   "src": [
+    [
+     "Christmas Island Phosphate Co.'s Railway - Wikipedia",
+     "https://en.wikipedia.org/wiki/Christmas_Island_Phosphate_Co.'s_Railway"
+    ]
+   ]
+  }
+ },
+ "stations": {
+  "Flying Fish Cove": {
+   "name": "フライング・フィッシュ・コーブ"
+  },
+  "Phosphate Mining Company Dump": {
+   "name": "燐鉱石の置き場"
+  },
+  "Phosphate Mining Company Abandoned Railway": {
+   "name": "燐鉱石鉄道の跡"
+  }
+ },
+ "dropStations": [],
+ "assign": [],
+ "drop": [],
+ "addRaw": [],
+ "near": []
+}

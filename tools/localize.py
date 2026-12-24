@@ -162,8 +162,8 @@ def apply(root,region,ls):
         e['paths']+=L['paths'];un or k.split('|')[-1] in e['_n'] or e['_n'].append(k.split('|')[-1])
         for x in L['operator'].split('、'): x and x not in e['_o'] and e['_o'].append(x)
         e.setdefault('_st',[]).append(L['status'])
-        for t in('trunk','hsr'):
-            if L.get(t): e[t]=True
+        if L.get('trunk'): e['trunk']=True
+        km=sum(LineString(p['coords']).length for p in L['paths']);e['_hs']=e.get('_hs',0)+km*(1 if L.get('hsr') else -1)   # 長さの半分より多くが高速の線なら、高速鉄道とする
         if v.get('color'): e.update(color=v['color'],colorSource='custom')
         for a in('text','nickname','wiki','src','future','operator','more'):
             if v.get(a): e[a]=[dict(when='予定',text=v[a])] if a=='future' and isinstance(v[a],str) else v[a]
@@ -222,6 +222,9 @@ def apply(root,region,ls):
         e['sources']=[['OpenStreetMap（ODbL）','https://www.openstreetmap.org/copyright']]+[[u.rsplit('/',1)[1].replace('_',' ')+' - Wikipedia',u] for u in w]+src
         if region=='kp' and n=='金剛山電気鉄道': e['sources'].append(['金剛山電気鉄道 - Wikipedia','https://ja.wikipedia.org/wiki/%E9%87%91%E5%89%9B%E5%B1%B1%E9%9B%BB%E6%B0%97%E9%89%84%E9%81%93'])
         e['id']=f"{region}-{hashlib.sha1((n+str(dead)).encode()).hexdigest()[:8]}"
+        hs=e.pop('_hs',0)>0 and not re.search('短い線|近道|引込線|車庫|時刻表の番号|貨物|ハウトレイン|エアポート|BTS|試験線|登録がない',n) or bool(re.search('高速(?:新)?線|LGV|HSL',n)) and not re.search('バス|連結線|計画中',n)
+        e.pop('hsr',None)
+        if hs and e['status'] in('active','construction','planned'): e['hsr']=True
         for k in('native','han','en','route'): e.pop(k,None)
         out.append(e)
     raw={s.get('native') or s['name']:s for L in ls for b in L['branches'] for s in b['stations']}

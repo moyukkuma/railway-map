@@ -11743,6 +11743,25 @@
 "https://en.wikipedia.org/wiki/Metro-North_Railroad"
 ]
 ]
+},
+"CPKC Canadian Subdivision": {
+"name": "CPKC カナディアン線",
+"color": "#4a6a9a",
+"src": [
+[
+"New York City Subway - Wikipedia",
+"https://en.wikipedia.org/wiki/New_York_City_Subway"
+],
+[
+"Long Island Rail Road - Wikipedia",
+"https://en.wikipedia.org/wiki/Long_Island_Rail_Road"
+],
+[
+"Metro-North Railroad - Wikipedia",
+"https://en.wikipedia.org/wiki/Metro-North_Railroad"
+]
+],
+"text": "ニューヨーク州からカナダのモントリオールの方へ、国境をこえて走る貨物の幹線です。モントリオール行きの列車も、一部の区間を通ります。"
 }
 },
 "stations": {

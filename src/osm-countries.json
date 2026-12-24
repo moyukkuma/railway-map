@@ -1553,5 +1553,117 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "xfj": {
+  "name": "フィジー",
+  "url": "https://download.geofabrik.de/australia-oceania/fiji-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xnr": {
+  "name": "ナウル",
+  "url": "https://download.geofabrik.de/australia-oceania/nauru-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xnc": {
+  "name": "ニューカレドニア",
+  "url": "https://download.geofabrik.de/australia-oceania/new-caledonia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xcx": {
+  "name": "クリスマス島",
+  "url": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xmp": {
+  "name": "北マリアナ諸島",
+  "url": "https://download.geofabrik.de/australia-oceania/american-oceania-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xch": {
+  "name": "チャンネル諸島",
+  "url": "https://download.geofabrik.de/europe/guernsey-jersey-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xfo": {
+  "name": "フェロー諸島",
+  "url": "https://download.geofabrik.de/europe/faroe-islands-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xgi": {
+  "name": "ジブラルタル",
+  "url": "https://download.geofabrik.de/europe/spain-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xag": {
+  "name": "アンティグア・バーブーダ",
+  "url": "https://download.geofabrik.de/central-america-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xgp": {
+  "name": "グアドループ",
+  "url": "https://download.geofabrik.de/central-america-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xmq": {
+  "name": "マルティニーク",
+  "url": "https://download.geofabrik.de/central-america-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xaw": {
+  "name": "アルバ",
+  "url": "https://download.geofabrik.de/central-america-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xgs": {
+  "name": "サウスジョージア島",
+  "url": "https://download.geofabrik.de/south-america-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xst": {
+  "name": "サントメ・プリンシペ",
+  "url": "https://download.geofabrik.de/africa/sao-tome-and-principe-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xcf": {
+  "name": "中央アフリカ",
+  "url": "https://download.geofabrik.de/africa/central-african-republic-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "xtd": {
+  "name": "チャド",
+  "url": "https://download.geofabrik.de/africa/chad-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
  }
 }

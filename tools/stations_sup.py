@@ -36,7 +36,7 @@ def merge(ls,P):
                 for k in {(int((a[0]+(b[0]-a[0])*j/n)//C),int((a[1]+(b[1]-a[1])*j/n)//C)) for j in range(n+1)}: g[k].append((a,b,i))
     add=0
     for q in P:
-        x,y=q['ll'];st=q['status'];ok=OLD if st=='abolished' else NEW;lim=q.get('r',300);near={};nn=norm(q['native'])
+        x,y=q['ll'];st=q['status'];ok=OLD if st in('abolished','unbuilt') else NEW;lim=q.get('r',300);near={};nn=norm(q['native'])
         for dx in(-1,0,1):
             for dy in(-1,0,1):
                 for a,b,i in g.get((int(x//C)+dx,int(y//C)+dy),()):
@@ -82,13 +82,14 @@ if __name__=='__main__' and sys.argv[1]=='collect':
     grid=collections.defaultdict(list)
     for p in P: grid[int(p['ll'][0]//.01),int(p['ll'][1]//.01)].append(p)
     BW={p['wd']:p for p in P if p['wd']};PW=[]
-    DEAD={'Q11639308','Q56556915','Q19860854','Q30108381','Q63065035','Q109550760','Q55570340','Q109551035','Q56651571'};FUT={'Q12377751':'construction','Q64728694':'planned','Q811683':'planned','Q58778':'planned'}
+    DEAD={'Q11639308','Q56556915','Q19860854','Q30108381','Q63065035','Q55570340','Q56651571'}   # 廃止・取り壊し・放棄・閉鎖・休止;FUT={'Q12377751':'construction','Q64728694':'planned','Q811683':'planned'}
     print(collections.Counter(v for e in D.values() for v in(e.get('P5817'),e.get('P5816')) if v).most_common(25))
     for k,e in D.items():
         l=e.get('l') or {};S={e.get('P5817'),e.get('P5816')}
         fu=next((FUT[s] for s in S if s in FUT),None) or ('planned' if e.get('P1619','')[:4]>'2026' else None)
         cl=e.get('P3999') or e.get('P576');fut_close=cl and cl[:10]>'2026-12-24'
         st=fu if fu and not cl else 'abolished' if S&DEAD or cl and not fut_close and 'Q55654238' not in S else None
+        if st=='abolished' and not cl and 'Q30108381' in S: st='unbuilt'   # 取りやめになった計画の駅
         if not st: C['WD 使わない']+=1;continue
         ja=l.get('ja');ja=ja and re.sub(r'\s*[(（].*','',ja);ja=ja and re.sub('(?:停留[所場]|駅|停車場)$','',ja) or None
         if ja and not JP.search(ja): ja=None

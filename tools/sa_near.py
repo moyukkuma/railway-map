@@ -78,14 +78,14 @@ W['bo']=[('名前の登録がない廃線（ボリビア）','名前の登録が
  ('オルロ〜コチャバンバ線（廃止）','','','',[(-66.6,-17.85),(-66.4,-17.5)]),
  ('スクレ〜タラブコ〜ボユイベ線（途中まで・廃止）','','','',[(-64.5,-19.2)]),
  ('マデイラ・マモレ鉄道のボリビア側の線','#6a3a3a','アマゾンの川の町グアヤラメリン、リベラルタの方の、ゴムを運ぶための線です。','',[(-65.4,-10.8),(-66,-11)])])]
-# src/near.txt: 地域~D(廃線) A(鉄道) P(計画)~半径~線の名前~色~説明~予定~経度,緯度 経度,緯度 …（色が空なら eu-named.txt の同じ名前の色と説明を使う）
+# src/near.txt: 地域~D(廃線) A(鉄道) N(狭軌の鉄道) F(引込線) P(計画)~半径~線の名前~色~説明~予定~経度,緯度 経度,緯度 …（色が空なら eu-named.txt の同じ名前の色と説明を使う）
 def _load():
     import os
     from regions_ja import Z
     G={}
     for l in open(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/near.txt'):
         if l[0]=='#' or not l.strip(): continue
-        r,k,rad,n,c,t,f,P=l.rstrip('\n').split('~');m='名前の登録がない'+dict(D='廃線',A='鉄道',P='計画・建設中の線',F='引込線・専用線')[k]+f'（{Z[r]}）'
+        r,k,rad,n,c,t,f,P=l.rstrip('\n').split('~');m='名前の登録がない'+dict(D='廃線',A='鉄道',N='狭軌の鉄道',P='計画・建設中の線',F='引込線・専用線')[k]+f'（{Z[r]}）'
         G.setdefault((r,m),[float(rad),[]])[1].append((n,c,t,f,[tuple(map(float,x.split(','))) for x in P.split()]))
     for (r,m),(rad,T) in G.items(): W.setdefault(r,[]).append((m,m,rad,T))
 if os.path.exists(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/near.txt'): _load()

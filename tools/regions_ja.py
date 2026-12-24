@@ -14,3 +14,10 @@ SM='af pk np ir iq sy lb jo il ps sa ae qa kw bh om'.split()          # 英語�
 Z.update(dk='デンマーク',no='ノルウェー',se='スウェーデン',fi='フィンランド',ee='エストニア',lv='ラトビア',lt='リトアニア',md='モルドバ',cy='キプロス',im='マン島',ge='ジョージア',am='アルメニア',az='アゼルバイジャン',kz='カザフスタン',uz='ウズベキスタン',tm='トルクメニスタン',kg='キルギス',tjk='タジキスタン',mn='モンゴル国',af='アフガニスタン',pk='パキスタン',np='ネパール',ir='イラン',iq='イラク',sy='シリア',lb='レバノン',jo='ヨルダン',il='イスラエル',ps='パレスチナ',sa='サウジアラビア',ae='アラブ首長国連邦',qa='カタール',kw='クウェート',bh='バーレーン',om='オマーン');Z['is']='アイスランド'
 WE.update(dk='Denmark',no='Norway',se='Sweden',fi='Finland',ee='Estonia',lv='Latvia',lt='Lithuania',md='Moldova',cy='Cyprus',im='the_Isle_of_Man',ge='Georgia_(country)',am='Armenia',az='Azerbaijan',kz='Kazakhstan',uz='Uzbekistan',tm='Turkmenistan',kg='Kyrgyzstan',tjk='Tajikistan',mn='Mongolia',af='Afghanistan',pk='Pakistan',np='Nepal',ir='Iran',iq='Iraq',sy='Syria',lb='Lebanon',jo='Jordan',il='Israel',ps='Palestine',sa='Saudi_Arabia',ae='the_United_Arab_Emirates',qa='Qatar',kw='Kuwait',bh='Bahrain',om='Oman');WE['is']='Iceland'
 AF.update(im='en',cy='en',**{k:'sm' for k in SM},**{});AF.update(ir='fa',pk='fa',af='fa',il='fa',np='en')
+
+# 島と小さな国・地域（記号は x で始める）
+IS=dict(xfj=('フィジー','en','Rail_transport_in_Fiji'),xnr=('ナウル','en','Rail_transport_in_Nauru'),xcx=('クリスマス島','en',"Christmas_Island_Phosphate_Co.'s_Railway"),xmp=('北マリアナ諸島','en','Rail_transport_on_the_Mariana_Islands'),
+ xnc=('ニューカレドニア','fr','Transport_in_New_Caledonia'),xch=('チャンネル諸島','en','Transport_in_Jersey'),xfo=('フェロー諸島','en','Transport_in_the_Faroe_Islands'),xgi=('ジブラルタル','en','Transport_in_Gibraltar'),
+ xag=('アンティグア・バーブーダ','en','Transport_in_Antigua_and_Barbuda'),xgp=('グアドループ','fr','Guadeloupe'),xmq=('マルティニーク','fr','Martinique'),xaw=('アルバ','en','Transport_in_Aruba'),xgs=('サウスジョージア島','en','Prince_Olav_Harbour'),
+ xst=('サントメ・プリンシペ','pt','Transport_in_São_Tomé_and_Príncipe'),xcf=('中央アフリカ','fr','Transport_in_the_Central_African_Republic'),xtd=('チャド','fr','Rail_transport_in_Chad'))
+Z.update({k:v[0] for k,v in IS.items()});AF.update({k:v[1] for k,v in IS.items()});WE.update({k:'' for k in IS})

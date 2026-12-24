@@ -6983,6 +6983,17 @@
 "name": "短い線・近道の線（インド中部）",
 "color": "#8a96a0",
 "text": "駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。"
+},
+"Ujjain - Agar NG Line": {
+"name": "ウッジャイン〜アガル線",
+"color": "#7a6a5a",
+"src": [
+[
+"Indian Railways - Wikipedia",
+"https://en.wikipedia.org/wiki/Indian_Railways"
+]
+],
+"text": "ウッジャインから北のアガルへ走っていた、線路の幅の狭い鉄道の跡です。"
 }
 },
 "stations": {

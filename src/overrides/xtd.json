@@ -1,0 +1,24 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がない鉄道（チャド）": {
+"name": "名前の登録がない短い線（チャド）",
+"color": "#8a8a8a",
+"text": "チャドの南に登録されている約1kmの短い線です。人を運ぶ鉄道ではありません。国の鉄道は、まだ開業していません。",
+"src": [
+[
+"Rail transport in Chad - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Chad"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

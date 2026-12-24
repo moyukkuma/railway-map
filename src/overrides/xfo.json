@@ -1,0 +1,24 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Tráðbanin": {
+"name": "トロースバニン（スーズロイ島の短い線の跡）",
+"color": "#6a7a8a",
+"text": "フェロー諸島の南のスーズロイ島にある、短い線の跡です。",
+"src": [
+[
+"Transport in the Faroe Islands - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_the_Faroe_Islands"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

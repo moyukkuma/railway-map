@@ -1,0 +1,24 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がない廃線（アンティグア・バーブーダ）": {
+"name": "アンティグアの製糖鉄道",
+"color": "#a0703a",
+"text": "島じゅうの畑から、サトウキビを製糖工場へ運んだ、線路の幅762mmの鉄道です。最も長いときは約80kmありました。砂糖づくりが終わって、廃止になりました。",
+"src": [
+[
+"Transport in Antigua and Barbuda - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_Antigua_and_Barbuda"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

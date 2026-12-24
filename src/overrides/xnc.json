@@ -1,0 +1,57 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Chargement en Mer": {
+"name": "ニッケル鉱石を積みこむ線（ニューカレドニア）",
+"color": "#5a6a5a",
+"text": "山で掘ったニッケルの鉱石を、ふもとや船へ下ろすための短い線です。",
+"src": [
+[
+"Transport in New Caledonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_New_Caledonia"
+]
+]
+},
+"Rail plan incliné decente minerai": {
+"name": "ニッケル鉱石を積みこむ線（ニューカレドニア）",
+"color": "#5a6a5a",
+"text": "山で掘ったニッケルの鉱石を、ふもとや船へ下ろすための短い線です。",
+"src": [
+[
+"Transport in New Caledonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_New_Caledonia"
+]
+]
+},
+"Tunnel de Tonghoué": {
+"name": "ヌメア〜パイタ線の跡（トンネルなど）",
+"color": "#8a4a2a",
+"text": "1904年から1940年まで走っていた、ヌメアとパイタを結ぶ線路の幅1000mmの鉄道の跡です。",
+"src": [
+[
+"Transport in New Caledonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_New_Caledonia"
+]
+]
+},
+"名前の登録がない廃線（ニューカレドニア）": {
+"name": "ヌメア〜パイタ線の跡（トンネルなど）",
+"color": "#8a4a2a",
+"text": "1904年から1940年まで走っていた、ヌメアとパイタを結ぶ線路の幅1000mmの鉄道の跡です。",
+"src": [
+[
+"Transport in New Caledonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_New_Caledonia"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

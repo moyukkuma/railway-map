@@ -47,13 +47,14 @@ def stations(lines):
                 m['sx']+=x;m['sy']+=y;m['n']+=1;m['x'],m['y']=m['sx']/m['n'],m['sy']/m['n'];m['rank']=min(m['rank'],s.get('rank',2));m['kana']=m['kana'] or s.get('kana')
                 for k,v in zip(('native','en'),NE.get(id(s),())): m[k]=m[k] or v
                 if L['id'] not in m['ids']: m['ids'].append(L['id'])
+                if s['status']=='active': m.setdefault('hs',set()).add('h' if L.get('hsr') and L['status']=='active' else 'a')   # 高速鉄道の駅か、在来線の駅か（両方もある）
                 if m['st'] is None or pr.get(s['status'],0)>pr.get(m['st'],0): m['st']=s['status'];m['label']=s.get('label') or m['label'];m['c']=L['color']
     return out
 _h=SRC+'osm-countries.json';HOLD={k for k,v in json.load(open(_h)).items() if v.get('hold')} if os.path.exists(_h) else set()   # 準備中の国は公開しない
 cfg['regions']=[r for r in cfg['regions'] if r['id'] not in HOLD];cfg['viewGroups']=[g for g in cfg['viewGroups'] if not set(g[1])&HOLD]
 _m=SRC+'freight/moved.json';MOVED=set(json.load(open(_m))) if os.path.exists(_m) else set()   # 位置をOSMのものに置き換えた路線
 # OSMのタイルは大きいので、地域のまとまりごとに分ける（1ファイル100MBまで。変わらないファイルは履歴も増えない）
-PART={**{r:'osm_as' for r in 'ge am az kz uz tm kg tjk mn af pk np ir iq sy lb jo il ps sa ae qa kw bh om'.split()},**{r:'osm_nb' for r in 'dk no se fi ee lv lt md is cy im'.split()},**{r:'osm_la' for r in 'hon'.split()},**{r:'osm_la' for r in 'mx gt bz sv hon ni cr pa cu dr jm tt bb kn pr'.split()},**{r:'osm_af' for r in 'eg sdn ly tn dz ma za et er dj ke ug tz mw zm zw bw na ao mz cd cg ga cm ng ne ben tg gh ci bf ml sen gn sl lr mr mg mu re swz ls so ss'.split()},**{r:'osm_in' for r in 'inn inc ine ini ins inw'.split()},**{r:'osm_ru' for r in 'rfe rsi rur rvo rnw rkg rce rso rnc'.split()},**{r:'osm_eu' for r in 'eng sct wls nir irl lu fr ch ua tr'.split()},**{r:'osm_ce' for r in 'be nl dn dw dm ds do pl by'.split()},**{r:'osm_al' for r in 'at cz it si hr ba me al'.split()},**{r:'osm_dn' for r in 'hu sk ro bg'.split()},**{r:'osm_sa' for r in 'ar cl br uy py bo pe ec co ve gy sr gf'.split()},**{r:'osm_ib' for r in 'es pt'.split()},**{r:'osm_ca' for r in 'gl sj'.split()},**{r:'osm_am' for r in 'ny sf'.split()},**{r:'osm_us' for r in 'une ugl upl use usc umt upc uak'.split()},**{r:'osm_ca' for r in 'cae caw'.split()},**{r:'osm_oc' for r in 'nz syd aue aun auw'.split()}}
+PART={**{r:'osm_oc' for r in 'xfj xnr xnc xcx xmp'.split()},**{r:'osm_nb' for r in 'xch xfo xgi'.split()},**{r:'osm_la' for r in 'xag xgp xmq xaw'.split()},'xgs':'osm_sa',**{r:'osm_af' for r in 'xst xcf xtd'.split()},**{r:'osm_as' for r in 'ge am az kz uz tm kg tjk mn af pk np ir iq sy lb jo il ps sa ae qa kw bh om'.split()},**{r:'osm_nb' for r in 'dk no se fi ee lv lt md is cy im'.split()},**{r:'osm_la' for r in 'hon'.split()},**{r:'osm_la' for r in 'mx gt bz sv hon ni cr pa cu dr jm tt bb kn pr'.split()},**{r:'osm_af' for r in 'eg sdn ly tn dz ma za et er dj ke ug tz mw zm zw bw na ao mz cd cg ga cm ng ne ben tg gh ci bf ml sen gn sl lr mr mg mu re swz ls so ss'.split()},**{r:'osm_in' for r in 'inn inc ine ini ins inw'.split()},**{r:'osm_ru' for r in 'rfe rsi rur rvo rnw rkg rce rso rnc'.split()},**{r:'osm_eu' for r in 'eng sct wls nir irl lu fr ch ua tr'.split()},**{r:'osm_ce' for r in 'be nl dn dw dm ds do pl by'.split()},**{r:'osm_al' for r in 'at cz it si hr ba me al'.split()},**{r:'osm_dn' for r in 'hu sk ro bg'.split()},**{r:'osm_sa' for r in 'ar cl br uy py bo pe ec co ve gy sr gf'.split()},**{r:'osm_ib' for r in 'es pt'.split()},**{r:'osm_ca' for r in 'gl sj'.split()},**{r:'osm_am' for r in 'ny sf'.split()},**{r:'osm_us' for r in 'une ugl upl use usc umt upc uak'.split()},**{r:'osm_ca' for r in 'cae caw'.split()},**{r:'osm_oc' for r in 'nz syd aue aun auw'.split()}}
 tk=lambda ts,region:PART.get(region,ts) if ts=='osm' else ts
 CAT=[];LNM=[];feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set();allst=[];tot=collections.Counter()
 for d in('data','tiles'): shutil.rmtree(OUT+d,ignore_errors=True);os.makedirs(OUT+d)
@@ -81,7 +82,7 @@ for f in files:
         ids.add(L['id']);bb=[180,90,-180,-90];tr=1 if L.get('trunk') else 0;brt=L['kind']=='brt'
         for s,a,cs in merged(L['paths']):
             for x,y in cs: bb=[min(bb[0],x),min(bb[1],y),max(bb[2],x),max(bb[3],y)]
-            g='b' if brt else GROUP[s]
+            g='b' if brt else 'h' if L.get('hsr') and s=='active' else GROUP[s]
             pr=dict(id=L['id'],n=L['name'].replace('（廃止区間）',''),s='hsr' if L.get('hsr') and s=='active' else s,c=L['color'],g=g,t=tr)
             if a: pr['a']=1
             if '登録がない' in L['name']: pr['u']=1
@@ -101,9 +102,9 @@ PR=dict(active=0,freight=1,suspended=2,brt=3,abolished=4);SG=dict(brt='b',freigh
 by=collections.defaultdict(list);keep=[]
 for m in sorted(allst,key=lambda m:(PR.get(m['st'],5),m['rank'])):
     c=math.cos(math.radians(m['y']));o=next((o for o in by[m['name']] if math.hypot((o['x']-m['x'])*c,o['y']-m['y'])<.0045),None)
-    g=SG.get(m['st'],'a')
-    if o: o['ids']+=[i for i in m['ids'] if i not in o['ids']];o['g'].add(g);o['rank']=min(o['rank'],m['rank']);continue
-    m['g']={g};by[m['name']].append(m);keep.append(m)
+    g=m.get('hs') or {SG.get(m['st'],'a')}
+    if o: o['ids']+=[i for i in m['ids'] if i not in o['ids']];o['g']|=g;o['rank']=min(o['rank'],m['rank']);continue
+    m['g']=set(g);by[m['name']].append(m);keep.append(m)
 _n=SRC+'search-names.json';SNM=json.load(open(_n)) if os.path.exists(_n) else dict(jp={},guess={},lines={})   # 英語・ローマ字・現地名でも探せるように（tools/search_names.py）
 def extra(name,native,en,hid=()):   # 「画面に出す名前<TAB>検索だけに使う綴り」
     v=[x for x in dict.fromkeys([en,native]) if x and x!=name and '|' not in x];h=[x for x in dict.fromkeys(hid) if x and x not in v]

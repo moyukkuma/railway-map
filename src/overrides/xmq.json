@@ -1,0 +1,28 @@
+{
+ "script": "en",
+ "native": "現地の表記",
+ "clipShrink": 0,
+ "lines": {
+  "Le Train des Plantations": {
+   "name": "プランテーション鉄道（サント・マリー）",
+   "color": "#8a5a2a",
+   "text": "サトウキビ畑とバナナ畑の中を、ラム酒の蒸留所からバナナ博物館まで走る観光列車です。昔のサトウキビを運ぶ鉄道の線を使っています。",
+   "src": [
+    [
+     "Martinique - Wikipedia",
+     "https://en.wikipedia.org/wiki/Martinique"
+    ]
+   ]
+  }
+ },
+ "stations": {
+  "Le Train des Plantations": {
+   "name": "プランテーション鉄道の駅"
+  }
+ },
+ "dropStations": [],
+ "assign": [],
+ "drop": [],
+ "addRaw": [],
+ "near": []
+}

@@ -46,7 +46,7 @@ MapLibre GL JS と PMTiles で作っていて、サーバーのプログラム�
 路線1本の主な項目：`id`・`name`・`operator`・`color`・`status`・`summary`・`paths`（`status` と `coords`［経度, 緯度］）・`branches`（駅の列）・`notes`・`future`・`sources`。
 `trunk: true` の路線は、広い範囲を見ているときにも描かれます。
 
-`status`：active 現役／hsr 新幹線／freight 貨物線／suspended 運休中／abolished 廃線／former 旧日本領の路線／construction 建設中／planned 計画中／unbuilt 未成線／dedicated BRT専用道／road BRT一般道
+`status`：active 現役／hsr 高速鉄道／freight 貨物線／suspended 運休中／abolished 廃線／former 昔は日本の路線だった現役の線／construction 建設中／planned 計画中／unbuilt 未成線／dedicated BRT専用道／road BRT一般道
 
 ## 国を足す
 
@@ -245,3 +245,10 @@ OpenStreetMap の別の書き方の廃駅（`historic=railway_station`、古い�
     python3 tools/stations_sup.py merge                                 # src/regions に割り当てる
 
 `osm2src.py` で取り込みなおしたときも自動で割り当てます。Wikidata に日本語名がある駅は、その名前を使います。
+
+## 島と小さな国
+- 記号は `x` で始めます（`xfj` フィジー、`xnr` ナウル など）。OpenStreetMap に線がある所は、ほかの国と同じように取り込んでいます。
+- 線の登録がない島と国の廃線・計画線は `tools/make_island_lines.py` の表から `src/regions/<記号>.own.json` に書き出します。資料にある駅や町を結んだ、おおよその位置です。
+- サンマリノ・バチカン・モナコ・リヒテンシュタインの線は、まわりの国（イタリア・フランス・スイス・オーストリア）のデータに入っています。
+- `tools/add_gaps.py` は、取り込みのときに落ちた線（埋め立て地、国境ぎわ、`dismantled` と登録された廃線など）を探して書き足します。
+- 線の登録も、道すじの分かる資料も見つかっていない国：アンドラ、カーボベルデ、ガンビア、ギニアビサウ、クック諸島、グレナダ、コモロ、サモア、セーシェル、セントビンセント及びグレナディーン諸島、セントルシア、ソロモン諸島、ツバル、ドミニカ国、トンガ、ニウエ、バヌアツ、バハマ、パプアニューギニア、東ティモール、マーシャル諸島、ミクロネシア、モルディブ。このうちいくつかには、昔、農園や鉱山の短い軌道がありました。

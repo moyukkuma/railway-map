@@ -1,0 +1,45 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がない廃線（グアドループ）": {
+"name": "グアドループの製糖鉄道",
+"color": "#a0703a",
+"text": "サトウキビを、畑から工場や港へ運んだ鉄道の跡です。",
+"src": [
+[
+"Guadeloupe - Wikipedia",
+"https://en.wikipedia.org/wiki/Guadeloupe"
+]
+]
+},
+"名前の登録がない鉄道（グアドループ）": {
+"name": "ボーポールの観光列車（グアドループ）",
+"color": "#4a8a4a",
+"text": "昔の製糖工場のまわりのサトウキビ畑を走る、観光用の列車です。",
+"src": [
+[
+"Guadeloupe - Wikipedia",
+"https://en.wikipedia.org/wiki/Guadeloupe"
+]
+]
+}
+},
+"stations": {
+"Cluny": {
+"name": "クルニ"
+},
+"Halte ferroviaire": {
+"name": "鉄道停留所"
+},
+"Poyen": {
+"name": "ポイェン"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

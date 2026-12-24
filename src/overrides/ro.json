@@ -4510,6 +4510,28 @@
 "https://en.wikipedia.org/wiki/Rail_transport_in_Romania"
 ]
 ]
+},
+"CFI Găvojdia-Nădrag": {
+"name": "ガヴォジュディア〜ナドラグ線",
+"color": "#7a6a5a",
+"src": [
+[
+"Rail transport in Romania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Romania"
+]
+],
+"text": "線路の幅の狭い、工場と森のための鉄道の跡です。"
+},
+"303": {
+"name": "303号線の旧線",
+"color": "#7a6a5a",
+"src": [
+[
+"Rail transport in Romania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Romania"
+]
+],
+"text": "線路のつけかえで使われなくなった区間です。"
 }
 },
 "stations": {

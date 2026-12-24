@@ -504,6 +504,17 @@
 "https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
 ]
 ]
+},
+"Bijeljina - Bosanska Mezgraja": {
+"name": "ビイェリナ〜ボサンスカ・メズグラヤ線",
+"color": "#7a6a5a",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+],
+"text": "セルビアとの国境に近い、ビイェリナのまわりを走っていた、短い線の跡です。"
 }
 },
 "stations": {

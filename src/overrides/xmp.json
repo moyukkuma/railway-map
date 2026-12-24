@@ -1,0 +1,24 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Old Japanese Railroad Line": {
+"name": "ロタ島の製糖鉄道の跡",
+"color": "#a0703a",
+"text": "日本の統治時代に、南洋興発がサトウキビを運ぶために造った鉄道の跡です。機関車が島に残されています。",
+"src": [
+[
+"Rail transport on the Mariana Islands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_on_the_Mariana_Islands"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

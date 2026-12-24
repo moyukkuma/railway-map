@@ -1167,6 +1167,17 @@
 "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City_Metro_Line_1"
 ]
 ]
+},
+"Tuyến số 7 (Tân Kiên - Vinhomes Grand Park)": {
+"name": "ホーチミン地下鉄 7号線（タンキエン〜ビンホームズ・グランドパーク・計画）",
+"color": "#4a6a9a",
+"src": [
+[
+"Railways of Vietnam - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Vietnam"
+]
+],
+"text": "ホーチミン市の西と東を結ぶ、地下鉄の計画です。"
 }
 },
 "stations": {

@@ -1,0 +1,24 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"名前の登録がない廃線（ナウル）": {
+"name": "ナウルの燐鉱石鉄道",
+"color": "#a08030",
+"text": "島の真ん中で掘った燐鉱石を、西の海岸の桟橋へ運んだ、長さ約4kmの鉄道です。1907年に線路の幅610mmで造られ、のちに914mmに広げられました。2011年よりあとに使われなくなったとみられます。",
+"src": [
+[
+"Rail transport in Nauru - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nauru"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

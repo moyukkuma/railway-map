@@ -1,0 +1,55 @@
+{
+ "script": "en",
+ "native": "現地の表記",
+ "clipShrink": 0,
+ "lines": {
+  "Downtown Trolley": {
+   "name": "オラニエスタッドの路面電車",
+   "color": "#1a8a8a",
+   "text": "2013年に開業した、アルバの町の中心を走る路面電車です。電池と水素で走り、だれでも無料で乗れます。",
+   "src": [
+    [
+     "Transport in Aruba - Wikipedia",
+     "https://en.wikipedia.org/wiki/Transport_in_Aruba"
+    ]
+   ]
+  }
+ },
+ "stations": {
+  "Port of Call": {
+   "name": "ポート・オブ・コール"
+  },
+  "Rancho": {
+   "name": "ランチョ"
+  },
+  "Welcome Plaza": {
+   "name": "ウェルカム・プラザ"
+  },
+  "Royal Plaza": {
+   "name": "ロイヤル・プラザ"
+  },
+  "Renaissance Mall": {
+   "name": "ルネサンス・モール"
+  },
+  "Bon Bini Plaza": {
+   "name": "ボン・ビニ・プラザ"
+  },
+  "Plaza Chipi Chipi": {
+   "name": "プラザ・チピ・チピ"
+  },
+  "Plaza Nicky": {
+   "name": "プラザ・ニッキー"
+  },
+  "Watertoren/Caya Betico Croes": {
+   "name": "ワーテルトレン（カヤ・ベティコ・クルス）"
+  },
+  "Plaza di Museo": {
+   "name": "プラザ・ディ・ムセオ"
+  }
+ },
+ "dropStations": [],
+ "assign": [],
+ "drop": [],
+ "addRaw": [],
+ "near": []
+}
