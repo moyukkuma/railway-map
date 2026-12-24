@@ -782,8 +782,7 @@
   "url": "https://download.geofabrik.de/europe/slovakia-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "areaStations": true,
-  "hold": true
+  "areaStations": true
  },
  "ro": {
   "name": "ルーマニア",
