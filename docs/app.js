@@ -128,6 +128,8 @@ function open(html,p,tall){panel=p||'';$('body').innerHTML=html;$('body').scroll
 function size(t){$('sheet').classList.toggle('tall',t);document.body.classList.toggle('tall',t)}
 function close(){$('sheet').hidden=true;panel='';document.body.classList.remove('open','tall');$('menu').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',false));setLine('');setSel(null)}
 const pad=()=>innerWidth>860?{top:70,bottom:40,left:$('sheet').hidden?40:440,right:70}:{top:130,bottom:($('sheet').hidden?.04:.46)*innerHeight+20,left:30,right:60};
+/* easeTo の padding は地図に残り、引いたときに地球の中心がずれる。その場かぎりの offset でパネルをよける */
+const goTo=ll=>{const p=pad(),n=v=>typeof p==='number'?p:p[v]||0;map.easeTo({center:ll,zoom:Math.max(map.getZoom(),13),offset:[(n('left')-n('right'))/2,(n('top')-n('bottom'))/2]})};
 const fit=bb=>(ensure(bb,9),map).fitBounds([[bb[0],bb[1]],[bb[2],bb[3]]],{padding:pad(),maxZoom:15,duration:matchMedia('(prefers-reduced-motion:reduce)').matches?0:900});
 function setLine(id){curLine=id;for(const t of I.tilesets)if(map.getLayer('hi-'+t.id))map.setFilter('hi-'+t.id,['==',['get','id'],id]);
  const h=new URLSearchParams(location.hash.slice(1));id?h.set('line',id):h.delete('line');history.replaceState(null,'','#'+h.toString().replace(/%2F/g,'/'))}
@@ -255,8 +257,8 @@ $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
  else if(D.over){over.has(D.over)?over.delete(D.over):over.add(D.over);store.set('over3',[...over].join(''));D.over==='k'?count():restyle();b.setAttribute('aria-pressed',over.has(D.over))}
  else if(D.on){on.has(D.on)?on.delete(D.on):on.add(D.on);store.set('on3',[...on].join(''));restyle();b.setAttribute('aria-pressed',on.has(D.on))}
  else if(D.view){size(false);fit(I.views.find(v=>v[0]===D.view)[2])}
- else if(D.st){const s=JSON.parse(D.st);station(s[0],[s[1],s[2]],s[5].split(',')).then(()=>map.easeTo({center:[s[1],s[2]],zoom:Math.max(map.getZoom(),13),padding:pad()}))}
- else if(D.ll){const ll=D.ll.split(',').map(Number);setSel(ll);size(false);map.easeTo({center:ll,zoom:Math.max(map.getZoom(),13),padding:pad()})}});
+ else if(D.st){const s=JSON.parse(D.st);station(s[0],[s[1],s[2]],s[5].split(',')).then(()=>goTo([s[1],s[2]]))}
+ else if(D.ll){const ll=D.ll.split(',').map(Number);setSel(ll);size(false);goTo(ll)}});
 $('menu').addEventListener('click',e=>{const p=e.target.dataset.p;if(!p||!I||!map)return;if(p===panel)return close();setLine('');({list:pList,views:pViews,layers:pLayers})[p]()});
 $('close').onclick=close;addEventListener('keydown',e=>{if(e.key==='Escape'&&map)close()});
 let qt;$('q').oninput=()=>{clearTimeout(qt);qt=setTimeout(search,180)};$('q').onfocus=()=>{if(I)loadSt().catch(()=>{});if($('q').value)search()};

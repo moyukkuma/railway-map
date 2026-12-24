@@ -50,7 +50,8 @@ tk=lambda ts,region:PART.get(region,ts) if ts=='osm' else ts
 CAT=[];LNM=[];feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set();allst=[];tot=collections.Counter()
 for d in('data','tiles'): shutil.rmtree(OUT+d,ignore_errors=True);os.makedirs(OUT+d)
 TS={t['id'] for t in cfg['tilesets']};RG=[r['id'] for r in cfg['regions']]
-files=sorted([f for f in glob.glob(SRC+'regions/*.json') if os.path.basename(f).split('.')[0] not in HOLD],key=lambda f:RG.index(os.path.basename(f).split('.')[0]) if os.path.basename(f).split('.')[0] in RG else sys.exit(f'config.json の regions に無い地域です: {f}'))
+# 同じ地域の中もファイル名の順にそろえる（置き場所によって順番が変わると、一覧と目次の番号がずれる）
+files=sorted([f for f in sorted(glob.glob(SRC+'regions/*.json')) if os.path.basename(f).split('.')[0] not in HOLD],key=lambda f:RG.index(os.path.basename(f).split('.')[0]) if os.path.basename(f).split('.')[0] in RG else sys.exit(f'config.json の regions に無い地域です: {f}'))
 JT=dict(l.rstrip('\n').split('|',1) for l in open(SRC+'jp-text.txt') if l.strip() and l[0]!='#') if os.path.exists(SRC+'jp-text.txt') else {}   # 日本の路線の説明の書き足し
 for f in files:
     region,ts=os.path.basename(f)[:-5].split('.')
