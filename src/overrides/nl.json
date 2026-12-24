@@ -1,0 +1,9876 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"アムステルダム〜ユトレヒト線（ライン鉄道）": {
+"name": "アムステルダム〜ユトレヒト線（ライン鉄道）",
+"color": "#2c7476",
+"text": "1843年に開業した、国でいちばん列車の多い線の1つです。10分おきに特急が走ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ユトレヒト〜アーネム〜ドイツ線": {
+"name": "ユトレヒト〜アーネム〜ドイツ線",
+"color": "#358c84",
+"text": "1845年に開業し、ドイツへの高速列車ICEも走る線です。アーネムは、第二次世界大戦の映画「遠すぎた橋」の街です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム〜アルクマール〜デン・ヘルダー線": {
+"name": "アムステルダム〜アルクマール〜デン・ヘルダー線",
+"color": "#803285",
+"text": "チーズ市の町アルクマールを通って、海軍の港デン・ヘルダーへ向かう線です。1865〜78年に開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ザーンダム〜エンクハイゼン線": {
+"name": "ザーンダム〜エンクハイゼン線",
+"color": "#995832",
+"text": "昔の海の貿易でさかえたホールンとエンクハイゼンへ向かう線です。1884〜85年に開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ホールン〜ヘールフーホワールト線": {
+"name": "ホールン〜ヘールフーホワールト線",
+"color": "#8f6b1e",
+"text": "北ホラントの平らな干拓地を横切る線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ハールレム〜アイトヘースト線・ザントフォールト線": {
+"name": "ハールレム〜アイトヘースト線・ザントフォールト線",
+"color": "#822b3b",
+"text": "海の砂丘と製鉄所のそばを通る線と、海水浴と自動車レースの町ザントフォールトへの線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ライデン〜ユトレヒト線": {
+"name": "ライデン〜ユトレヒト線",
+"color": "#623091",
+"text": "日本の研究で知られるシーボルトの街ライデンから、緑の田園を走る線です。1878年に開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アルフェン〜ゴーダ線": {
+"name": "アルフェン〜ゴーダ線",
+"color": "#76432c",
+"text": "植木と花の町ボスコープを通る、1934年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アメルスフォールト〜ズヴォレ線": {
+"name": "アメルスフォールト〜ズヴォレ線",
+"color": "#1c4e86",
+"text": "フェルウェの森と湖の間を走る、1863〜64年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アメルスフォールト〜アペルドールン〜デーフェンテル線": {
+"name": "アメルスフォールト〜アペルドールン〜デーフェンテル線",
+"color": "#865627",
+"text": "王の宮殿のある街アペルドールンを通る、1876年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アルメロ〜ヘンゲロ〜エンスヘデ・ドイツ線": {
+"name": "アルメロ〜ヘンゲロ〜エンスヘデ・ドイツ線",
+"color": "#587e24",
+"text": "織物の街をつないで、ドイツのベルリンの方へ向かう線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ズヴォレ〜メッペル〜フローニンゲン線": {
+"name": "ズヴォレ〜メッペル〜フローニンゲン線",
+"color": "#1a7e3d",
+"text": "北の大学の街フローニンゲンへ向かう、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"メッペル〜レーワルデン線": {
+"name": "メッペル〜レーワルデン線",
+"color": "#2341a8",
+"text": "フリースラントの中心レーワルデンへ向かう、1868年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"レーワルデン〜ハルリンゲン・スタフォーレン線": {
+"name": "レーワルデン〜ハルリンゲン・スタフォーレン線",
+"color": "#9e2d9c",
+"text": "ワッデン海の港ハルリンゲンと、湖の町スネーク、スタフォーレンへ向かう線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"レーワルデン〜フローニンゲン〜ニーウェスハンス線": {
+"name": "レーワルデン〜フローニンゲン〜ニーウェスハンス線",
+"color": "#28a388",
+"text": "北の端を東西に走る、1866〜68年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "2015年に船がぶつかって橋が壊れたドイツのレーアまでの線を、直して列車を通す工事が進められてきました。"
+},
+"フローニンゲン〜デルフザイル・ロードスホール線": {
+"name": "フローニンゲン〜デルフザイル・ロードスホール線",
+"color": "#752d9e",
+"text": "北海の港へ向かう、国でいちばん北の線です。2018年に、船の着くエームスハーフェンまで延びました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ズヴォレ〜エメン線": {
+"name": "ズヴォレ〜エメン線",
+"color": "#188a71",
+"text": "泥炭の土地に開かれた町エメンへ向かう、1903〜05年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "ここから北のフローニンゲンの方へつなぐ「ネーデルザクセン線」の計画が進んでいます。"
+},
+"ズヴォレ〜アルメロ線・カンペン線": {
+"name": "ズヴォレ〜アルメロ線・カンペン線",
+"color": "#6b2f7d",
+"text": "オーファーアイセル州の町を結ぶ線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ズトフェン〜ヘンゲロ・ウィンタースワイク・アペルドールン線": {
+"name": "ズトフェン〜ヘンゲロ・ウィンタースワイク・アペルドールン線",
+"color": "#1a627e",
+"text": "古いハンザの町ズトフェンから、東の田園を走る線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アーネム〜ウィンタースワイク線": {
+"name": "アーネム〜ウィンタースワイク線",
+"color": "#269c1b",
+"text": "東の「後ろの角（アハターフック）」と呼ばれる地方の、1880年代に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アーネム〜ナイメーヘン線": {
+"name": "アーネム〜ナイメーヘン線",
+"color": "#2f2d89",
+"text": "1879年に開業し、ワール川を長い鉄橋で渡る線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ナイメーヘン〜スヘルトーヘンボス〜ティルブルフ線": {
+"name": "ナイメーヘン〜スヘルトーヘンボス〜ティルブルフ線",
+"color": "#30918e",
+"text": "画家ヒエロニムス・ボスの街スヘルトーヘンボスを通る、1881年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ユトレヒト〜スヘルトーヘンボス〜アイントホーフェン線": {
+"name": "ユトレヒト〜スヘルトーヘンボス〜アイントホーフェン線",
+"color": "#562a6e",
+"text": "3つの大きな川を渡って南へ向かう、1866〜70年に開業した幹線です。アイントホーフェンは、電機の会社フィリップスの街です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アイントホーフェン〜ウェールト〜ルールモント〜マーストリヒト線": {
+"name": "アイントホーフェン〜ウェールト〜ルールモント〜マーストリヒト線",
+"color": "#309b26",
+"text": "国のいちばん南の、丘のあるリンブルフ地方へ向かう線です。1865〜1913年に開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アイントホーフェン〜フェンロ線": {
+"name": "アイントホーフェン〜フェンロ線",
+"color": "#31247e",
+"text": "ドイツのデュッセルドルフの方へ向かう、1866年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"シッタルト〜ヘールレン線・マーストリヒト〜ヘールレン線": {
+"name": "シッタルト〜ヘールレン線・マーストリヒト〜ヘールレン線",
+"color": "#8c5b35",
+"text": "昔の炭鉱の地方と、国でいちばん古い駅舎の残るファルケンブルフを通る線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ブレダ〜ティルブルフ〜ボクステル線": {
+"name": "ブレダ〜ティルブルフ〜ボクステル線",
+"color": "#a4a31d",
+"text": "南のブラバント地方の街をつなぐ線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ドルドレヒト〜ブレダ・ローゼンダール線": {
+"name": "ドルドレヒト〜ブレダ・ローゼンダール線",
+"color": "#62962b",
+"text": "広い川ホランス・ディープを、長さ約1.4kmのムールダイク橋（1872年）で渡る線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ホーク・ファン・ホラント線（いまは地下鉄B線）": {
+"name": "ホーク・ファン・ホラント線（いまは地下鉄B線）",
+"color": "#237ba8",
+"text": "イギリスへの船の着く港へ向かった、1891〜93年に開業した線です。2019年に、ロッテルダムの地下鉄になりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ヒルフェルスム〜ユトレヒト線・ユトレヒト〜アメルスフォールト線": {
+"name": "ヒルフェルスム〜ユトレヒト線・ユトレヒト〜アメルスフォールト線",
+"color": "#8c358b",
+"text": "ユトレヒトの東の森と、王家の館の町を通る線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ドルドレヒト〜ヘルデルマルセン線（メルウェーデ・リンゲ線）": {
+"name": "ドルドレヒト〜ヘルデルマルセン線（メルウェーデ・リンゲ線）",
+"color": "#762260",
+"text": "川と川の間の、くだもの畑の土地を走る線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"HSL Zevenbergsche hoek aansluiting": {
+"name": "高速線 HSL南線（スキポール〜ロッテルダム〜ベルギー）",
+"color": "#c0232c",
+"text": "2009年9月に開業した、オランダのただ1つの高速線です。牧場の景色を守るため、長さ約7kmのトンネルで田園の下をくぐります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "橋などに弱い所が見つかり、直す工事が続きます。"
+},
+"HSL-Zuid": {
+"name": "高速線 HSL南線（スキポール〜ロッテルダム〜ベルギー）",
+"color": "#c0232c",
+"text": "2009年9月に開業した、オランダのただ1つの高速線です。牧場の景色を守るため、長さ約7kmのトンネルで田園の下をくぐります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "橋などに弱い所が見つかり、直す工事が続きます。"
+},
+"'s-Hertogenbosch Oost": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"4": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"5": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Aanloop Botlekbrug": {
+"name": "港の貨物線（オランダ）",
+"color": "#5a5a6a",
+"text": "ロッテルダムやフリシンゲンなどの港へ向かう貨物の線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Betuweroute": {
+"name": "ベトゥーヴェ線（ロッテルダム港〜ドイツ・貨物専用）",
+"color": "#5a4a2a",
+"text": "ヨーロッパでいちばん大きな港ロッテルダムからドイツへ、貨物列車だけが走る約160kmの線です。2007年6月に開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Botlekbrug": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"C-boog": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"D-boog": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Door de strandwal": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"E-boog": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Eggelspoel": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"F-boog": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Flevolijn": {
+"name": "フレヴォ線（アムステルダム〜アルメレ〜レリスタット）",
+"color": "#2a7a9a",
+"text": "20世紀に海を干して造った土地を走る、1987〜88年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Gooiboog": {
+"name": "ホーイ線（アムステルダム〜ヒルフェルスム〜アメルスフォールト）",
+"color": "#6a8a2a",
+"text": "放送局の町ヒルフェルスムを通る、1874年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Gooilijn": {
+"name": "ホーイ線（アムステルダム〜ヒルフェルスム〜アメルスフォールト）",
+"color": "#6a8a2a",
+"text": "放送局の町ヒルフェルスムを通る、1874年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Goudse lijn": {
+"name": "ゴーダ線（ユトレヒト〜ゴーダ〜ロッテルダム・デン・ハーグ）",
+"color": "#c0702a",
+"text": "チーズの町ゴーダを通る、1855〜70年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"HSL Breda aansluiting": {
+"name": "高速線 HSL南線（スキポール〜ロッテルダム〜ベルギー）",
+"color": "#c0232c",
+"text": "2009年9月に開業した、オランダのただ1つの高速線です。牧場の景色を守るため、長さ約7kmのトンネルで田園の下をくぐります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "橋などに弱い所が見つかり、直す工事が続きます。"
+},
+"Hanzelijn": {
+"name": "ハンザ線（レリスタット〜ズヴォレ）",
+"color": "#3a5a9a",
+"text": "2012年12月に開業した、約50kmの新しい線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Havenspoorlijn Rotterdam": {
+"name": "港の貨物線（オランダ）",
+"color": "#5a5a6a",
+"text": "ロッテルダムやフリシンゲンなどの港へ向かう貨物の線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Hemboog": {
+"name": "スキポール線（アムステルダム〜スキポール空港〜ライデン）",
+"color": "#e0a000",
+"text": "空港の地下の駅を通る、1978〜86年に開業した線です。国でいちばん混む線の1つです。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "地下鉄をスキポール空港まで延ばす計画があります。"
+},
+"IJssellijn": {
+"name": "アイセル線（アーネム〜ズトフェン〜デーフェンテル〜ズヴォレ）",
+"color": "#4a8a8a",
+"text": "アイセル川にそって、古いハンザの町をつなぐ、1865〜66年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"IJzeren Rijn": {
+"name": "鉄のライン（アントウェルペン〜ルールモント〜ルール地方）",
+"color": "#7a4a3a",
+"text": "ベルギーの港とドイツのルール地方を結んだ、1879年に開業した線です。国境の区間は1991年から使われていません。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Nieuwe Lijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Noord-Hollandskanaalspoorbrug": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Oosterspoorbaan": {
+"name": "東の鉄道（ヒルフェルスム〜ユトレヒト）",
+"color": "#7a7a3a",
+"text": "1874年に開業した線です。ユトレヒトのマリーバーン駅は、いま鉄道博物館になっています。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Oude IJsselbrug": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Oude Lijn": {
+"name": "古い線（アムステルダム〜ハールレム〜ライデン〜デン・ハーグ〜ロッテルダム）",
+"color": "#d09a1a",
+"text": "1839年9月20日にアムステルダム〜ハールレムで開業した、オランダで最初の鉄道です。1847年にロッテルダムまでつながりました。はじめの線路の幅は1,945mmと、とても広いものでした。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Schipholboog": {
+"name": "スキポール線（アムステルダム〜スキポール空港〜ライデン）",
+"color": "#e0a000",
+"text": "空港の地下の駅を通る、1978〜86年に開業した線です。国でいちばん混む線の1つです。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "地下鉄をスキポール空港まで延ばす計画があります。"
+},
+"Schiphollijn": {
+"name": "スキポール線（アムステルダム〜スキポール空港〜ライデン）",
+"color": "#e0a000",
+"text": "空港の地下の駅を通る、1978〜86年に開業した線です。国でいちばん混む線の1つです。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "地下鉄をスキポール空港まで延ばす計画があります。"
+},
+"Schiphollijn innen": {
+"name": "スキポール線（アムステルダム〜スキポール空港〜ライデン）",
+"color": "#e0a000",
+"text": "空港の地下の駅を通る、1978〜86年に開業した線です。国でいちばん混む線の1つです。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "地下鉄をスキポール空港まで延ばす計画があります。"
+},
+"Spoor 1": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 10": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 11": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 12": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 13": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 14": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 15": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 16": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 2": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 3": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 4": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 5": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 5a": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 5b": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 6": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 6a": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 6b": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 7": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 8": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 9": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Staatslijn G": {
+"name": "国が造った鉄道（国営線A〜K）",
+"color": "#3a6a9a",
+"text": "民間の会社が造らなかった北や南の地方に、1860年の法律で国が造った線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Staatslijn I": {
+"name": "国が造った鉄道（国営線A〜K）",
+"color": "#3a6a9a",
+"text": "民間の会社が造らなかった北や南の地方に、1860年の法律で国が造った線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Utrechtboog": {
+"name": "スキポール線（アムステルダム〜スキポール空港〜ライデン）",
+"color": "#e0a000",
+"text": "空港の地下の駅を通る、1978〜86年に開業した線です。国でいちばん混む線の1つです。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "地下鉄をスキポール空港まで延ばす計画があります。"
+},
+"Veluwelijn": {
+"name": "アメルスフォールト〜ズヴォレ線",
+"color": "#1c4e86",
+"text": "フェルウェの森と湖の間を走る、1863〜64年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Westelijke Ringspoorbaan": {
+"name": "スキポール線（アムステルダム〜スキポール空港〜ライデン）",
+"color": "#e0a000",
+"text": "空港の地下の駅を通る、1978〜86年に開業した線です。国でいちばん混む線の1つです。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "地下鉄をスキポール空港まで延ばす計画があります。"
+},
+"Wherebrug": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Zaanlijn": {
+"name": "アムステルダム〜アルクマール〜デン・ヘルダー線",
+"color": "#803285",
+"text": "チーズ市の町アルクマールを通って、海軍の港デン・ヘルダーへ向かう線です。1865〜78年に開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Zeeuwse lijn": {
+"name": "ゼーラント線（ローゼンダール〜ミデルブルフ〜フリシンゲン）",
+"color": "#1a7ab0",
+"text": "島と堤防の地方ゼーラントを通って、海の港フリシンゲンへ向かう、1863〜73年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Zuidelijke Ringspoorbaan": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"spoor 4a": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"spoor 4b": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"spoor 5a": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"spoor 5b": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"spoor 7": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"1": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"2": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"2014 Nevinghof/Münster Zentrum Nord - Gronau Grenze": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"2543 Herzogenrath Grenze - Herzogenrath": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"3": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"8": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoordijk": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Aansluiting De Halm kartonfabriek": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Aansluiting Goor-Zuid": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Alstätte - Enschede": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Amsteltrein": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Amsterdam-Monnickendam": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Amsterdam-Monnickendam/Purmerend": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Amsterdam-Purmerend": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Bahnstrecke Aachen–Maastricht": {
+"name": "アーヘン〜マーストリヒト線",
+"color": "#21469f",
+"text": "アーヘンとマーストリヒトを結ぶ線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Ballonvaart": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Beneluxlijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bentheimer Eisenbahn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Berkheijbrug": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Brug over de Oude Maas": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Calandlijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Celebesstraat": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Oude Spoorbaan": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"De Buitencontour": {
+"name": "港の貨物線（オランダ）",
+"color": "#5a5a6a",
+"text": "ロッテルダムやフリシンゲンなどの港へ向かう貨物の線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"De zes Zwanen": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Deel traject voormalige tramlijn Breskens - Sluis (1925 - 1949)": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Deel traject voormalige tramlijn Breskens-Sluis (1925 - 1949)": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Deeltraject voormalige tramlijn Hoofdplaat - Pyramide (1918 - 1949)": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Deeltraject voormalige tramlijn IJzendijke - Drieschouwen (1916 - 1949)": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Drehbrücke Bentheimer Eisenbahn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Duits Lijntje": {
+"name": "国境をこえた昔の線など（廃線・オランダ）",
+"color": "#8a7a6a",
+"text": "ボクステルからドイツのゲルデルンへの「ドイツ線」は、昔ロンドンからベルリンやサンクトペテルブルクへの特急が走りました。くつの町をつないだ「半分の靴底線」などもあります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Ecopassage Nijverdal": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Edam-Kwadijk": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Efteling Stoomtrein": {
+"name": "保存鉄道（オランダ）",
+"color": "#a03a3a",
+"text": "ホールン〜メーデンブリックの蒸気軌道や、南の丘の「百万線」など、蒸気機関車の走る保存鉄道です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Efteling Stoomtrein Maatschappij": {
+"name": "保存鉄道（オランダ）",
+"color": "#a03a3a",
+"text": "ホールン〜メーデンブリックの蒸気軌道や、南の丘の「百万線」など、蒸気機関車の走る保存鉄道です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Enschede-Oldenzaal": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Erasmuslijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Garden Tour": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Grenzland-Draisine": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Haarlemmermeercircuit": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Haarlemmermeerplantsoen": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Halvezolenlijntje": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Hamstergat": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Havenlijn": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Havenspoorlijn Moerdijk": {
+"name": "港の貨物線（オランダ）",
+"color": "#5a5a6a",
+"text": "ロッテルダムやフリシンゲンなどの港へ向かう貨物の線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Herinnering kleispoor van Rientjes": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Het Duits Lijntje": {
+"name": "国境をこえた昔の線など（廃線・オランダ）",
+"color": "#8a7a6a",
+"text": "ボクステルからドイツのゲルデルンへの「ドイツ線」は、昔ロンドンからベルリンやサンクトペテルブルクへの特急が走りました。くつの町をつないだ「半分の靴底線」などもあります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Heuzelspad": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Hoekse Lijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hofpleinlijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Industriespoor Excluton": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"It Dockummer Lokaeltsje": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Jul's Helikopterbaan": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Jumbo Express": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kaboutertrein": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kamperlijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Koningshavenbrug": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kruispunt Beugen": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Langstaatspoorlijn/Halve Zolenlijn": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Langstraatspoorlijn": {
+"name": "国境をこえた昔の線など（廃線・オランダ）",
+"color": "#8a7a6a",
+"text": "ボクステルからドイツのゲルデルンへの「ドイツ線」は、昔ロンドンからベルリンやサンクトペテルブルクへの特急が走りました。くつの町をつないだ「半分の靴底線」などもあります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Le Tour des Jardins": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Louweshoek": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Maaslijn": {
+"name": "マース線（ナイメーヘン〜フェンロ〜ルールモント）",
+"color": "#8a5a7a",
+"text": "マース川にそって走る、1883年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+],
+"future": "電車を走らせる工事が進められています。"
+},
+"Marnelijn": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Mechelen-Terneuzen": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"MerwedeLingelijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Merwedelingelijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Mijnspoor Wilhelmina": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Miljoenenlijntje": {
+"name": "保存鉄道（オランダ）",
+"color": "#a03a3a",
+"text": "ホールン〜メーデンブリックの蒸気軌道や、南の丘の「百万線」など、蒸気機関車の走る保存鉄道です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Modelspoorbaan Schutterspark": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Monorail": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Monument": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Museumspoorlijn Buurtspoorweg": {
+"name": "保存鉄道（オランダ）",
+"color": "#a03a3a",
+"text": "ホールン〜メーデンブリックの蒸気軌道や、南の丘の「百万線」など、蒸気機関車の走る保存鉄道です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Nedersaksenlijn": {
+"name": "ネーデルザクセン線（エメン〜フェーンダム〜フローニンゲン・計画）",
+"color": "#6a5a9a",
+"text": "北東の地方を南北につなぐ計画の線です。国がお金を用意し、くわしい調べに進むことになっています。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Nesselandelijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Nieuwe Sloelijn": {
+"name": "港の貨物線（オランダ）",
+"color": "#5a5a6a",
+"text": "ロッテルダムやフリシンゲンなどの港へ向かう貨物の線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Noord/Zuidlijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Nootdorpboog": {
+"name": "港の貨物線（オランダ）",
+"color": "#5a5a6a",
+"text": "ロッテルダムやフリシンゲンなどの港へ向かう貨物の線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"OLDO": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Olielijntje": {
+"name": "港の貨物線（オランダ）",
+"color": "#5a5a6a",
+"text": "ロッテルダムやフリシンゲンなどの港へ向かう貨物の線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Oostelijke Betuwelijn": {
+"name": "ドルドレヒト〜ヘルデルマルセン線（メルウェーデ・リンゲ線）",
+"color": "#762260",
+"text": "川と川の間の、くだもの畑の土地を走る線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Oosterheemlijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bels Lijntje": {
+"name": "国境をこえた昔の線など（廃線・オランダ）",
+"color": "#8a7a6a",
+"text": "ボクステルからドイツのゲルデルンへの「ドイツ線」は、昔ロンドンからベルリンやサンクトペテルブルクへの特急が走りました。くつの町をつないだ「半分の靴底線」などもあります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"OverijsselSpoorweg Deventer-Ommen": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Overijsselsche Lokaalspoorweg Deventer-Ommen": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Overijsselse Lokaalspoorweg Deventer-Ommen (OLDO)": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Park Oosterspoorbaan": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Park Oosterspoorbaan Zuid": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Philipslijn": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ponlijn": {
+"name": "港の貨物線（オランダ）",
+"color": "#5a5a6a",
+"text": "ロッテルダムやフリシンゲンなどの港へ向かう貨物の線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Purmerend-Alkmaar": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"RR 3,4 & Metrolijn E": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"RTM": {
+"name": "保存鉄道（オランダ）",
+"color": "#a03a3a",
+"text": "ホールン〜メーデンブリックの蒸気軌道や、南の丘の「百万線」など、蒸気機関車の走る保存鉄道です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"RTM-trambaan": {
+"name": "保存鉄道（オランダ）",
+"color": "#a03a3a",
+"text": "ホールン〜メーデンブリックの蒸気軌道や、南の丘の「百万線」など、蒸気機関車の走る保存鉄道です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Reconstructie Spoorlijn naar Kamp Vught": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Remise Frans Halsstraat": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Remise Walibi Express": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Rijssens Leemspoor": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ripsaw Falls": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Rondrit": {
+"name": "保存鉄道（オランダ）",
+"color": "#a03a3a",
+"text": "ホールン〜メーデンブリックの蒸気軌道や、南の丘の「百万線」など、蒸気機関車の走る保存鉄道です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Santpoord Noord-IJmuiden": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sleepbootjes": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Smalspoormonument": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor 4a": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoor Apeldoorn-Dieren": {
+"name": "保存鉄道（オランダ）",
+"color": "#a03a3a",
+"text": "ホールン〜メーデンブリックの蒸気軌道や、南の丘の「百万線」など、蒸気機関車の走る保存鉄道です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Spoorfietsen": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spoorlijn Aalsmeer - Amsterdam Willemspark": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Spoorlijn Aalsmeer - Haarlem": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Spoorlijn Amstelveen - Uithoorn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Spoorlijn Deventer-Ommen": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Spoorlijn Groningen - Delfzijl": {
+"name": "フローニンゲン〜デルフザイル・ロードスホール線",
+"color": "#752d9e",
+"text": "北海の港へ向かう、国でいちばん北の線です。2018年に、船の着くエームスハーフェンまで延びました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Spoorlijn Leeuwarden - Stavoren": {
+"name": "レーワルデン〜ハルリンゲン・スタフォーレン線",
+"color": "#9e2d9c",
+"text": "ワッデン海の港ハルリンゲンと、湖の町スネーク、スタフォーレンへ向かう線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Spoorlijn Sauwerd - Roodeschool": {
+"name": "フローニンゲン〜デルフザイル・ロードスホール線",
+"color": "#752d9e",
+"text": "北海の港へ向かう、国でいちばん北の線です。2018年に、船の着くエームスハーフェンまで延びました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Spoorlijn Stadskanaal - Veendam - Zuidbroek": {
+"name": "保存鉄道（オランダ）",
+"color": "#a03a3a",
+"text": "ホールン〜メーデンブリックの蒸気軌道や、南の丘の「百万線」など、蒸気機関車の走る保存鉄道です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Spoorweg Apeldoorn-Dieren": {
+"name": "保存鉄道（オランダ）",
+"color": "#a03a3a",
+"text": "ホールン〜メーデンブリックの蒸気軌道や、南の丘の「百万線」など、蒸気機関車の走る保存鉄道です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Spoorweg Deventer-Ommen": {
+"name": "国境をこえた昔の線など（廃線・オランダ）",
+"color": "#8a7a6a",
+"text": "ボクステルからドイツのゲルデルンへの「ドイツ線」は、昔ロンドンからベルリンやサンクトペテルブルクへの特急が走りました。くつの町をつないだ「半分の靴底線」などもあります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Staatslijn B": {
+"name": "国が造った鉄道（国営線A〜K）",
+"color": "#3a6a9a",
+"text": "民間の会社が造らなかった北や南の地方に、1860年の法律で国が造った線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Statenwegtracé": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Station Huis ter Heide": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Stichting Rijssens Leemspoor": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Stichtse Lijn": {
+"name": "東の鉄道（ヒルフェルスム〜ユトレヒト）",
+"color": "#7a7a3a",
+"text": "1874年に開業した線です。ユトレヒトのマリーバーン駅は、いま鉄道博物館になっています。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Stoomtram Egmond -Alkmaar": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Stoomtramlijl Wamel-Nijmegen": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Stoomtramlijn Alkmaar - Bergen - Bergen aan Zee": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Meester Ponsteenlaan": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Touwslagerij": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tramlijn Alkmaar - Schagen": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Tramlijn Barendrecht-Zwijndrecht": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Tramlijn Drachten - Groningen": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Trampad": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Tramlijn Gulpen - Wijlre": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Tramlijn Lievelde - Zeddam": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Tramlijn Maastricht - Vaals": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Tramlijn Philippine-Terneuzen-Zaamslag van de ZVTM": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Tramlijn Schagen - Wognum/Van Ewijcksluis": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Tramlijn Van Ewijcksluis - Schagen": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Tramlijn Wognum - Schagen": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Tramlijn Zutphen-Emmerik": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Twentekanaallijn": {
+"name": "トゥウェンテ運河線（ズトフェン〜ヘンゲロ）",
+"color": "#5a7a5a",
+"text": "1865年に開業した線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Uithoflijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Uithoornlijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Veenendaallijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Venlo-Wesel": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Voormalig tracé Dinxperlo-Varsseveld": {
+"name": "国境をこえた昔の線など（廃線・オランダ）",
+"color": "#8a7a6a",
+"text": "ボクステルからドイツのゲルデルンへの「ドイツ線」は、昔ロンドンからベルリンやサンクトペテルブルクへの特急が走りました。くつの町をつないだ「半分の靴底線」などもあります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Voormalige treinverbinding Venlo-Wesel": {
+"name": "国境をこえた昔の線など（廃線・オランダ）",
+"color": "#8a7a6a",
+"text": "ボクステルからドイツのゲルデルンへの「ドイツ線」は、昔ロンドンからベルリンやサンクトペテルブルクへの特急が走りました。くつの町をつないだ「半分の靴底線」などもあります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"W.A.B. World Tour": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Walibi Express": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Westelijke Betuwelijn": {
+"name": "ドルドレヒト〜ヘルデルマルセン線（メルウェーデ・リンゲ線）",
+"color": "#762260",
+"text": "川と川の間の、くだもの畑の土地を走る線です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Willem Buytewechstraat": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Woldjerspoorweg": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Zelfbedieningsovertoom Spakenburg": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Zoetermeer Stadslijn": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Zuiderkogge": {
+"name": "田舎の蒸気軌道（廃線・オランダ）",
+"color": "#a07a4a",
+"text": "1880年代から、町と村をつないだ蒸気や電気の軌道の跡です。1930〜50年代に、バスに代わってなくなりました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"Zuidwestboog Meteren": {
+"name": "ベトゥーヴェ線（ロッテルダム港〜ドイツ・貨物専用）",
+"color": "#5a4a2a",
+"text": "ヨーロッパでいちばん大きな港ロッテルダムからドイツへ、貨物列車だけが走る約160kmの線です。2007年6月に開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"deel traject voormalige tramlijn Turkijensedijk - Stroopuit (1926 - 1949)": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"helling": {
+"name": "そのほかの廃線（オランダ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"monorail": {
+"name": "短い線・近道の線（オランダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"|tram|SHM": {
+"name": "オランダ 路面電車 SHM線",
+"color": "#86291c",
+"text": "メーデンブリク〜ホールンを走ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|subway|50": {
+"name": "アムステルダム 地下鉄 50号線",
+"color": "#29AB4D",
+"text": "ヘイン〜イゾーラートルウェフを走ります。1977年10月に開業した地下鉄です。2018年7月に、運河の下をぬける南北線（52番）が開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|subway|51": {
+"name": "アムステルダム 地下鉄 51号線",
+"color": "#F69931",
+"text": "中央駅〜イゾーラートルウェフを走ります。1977年10月に開業した地下鉄です。2018年7月に、運河の下をぬける南北線（52番）が開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|subway|52": {
+"name": "アムステルダム 地下鉄 52号線",
+"color": "#00ADEF",
+"text": "北〜南を走ります。1977年10月に開業した地下鉄です。2018年7月に、運河の下をぬける南北線（52番）が開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|subway|53": {
+"name": "アムステルダム 地下鉄 53号線",
+"color": "#FF0000",
+"text": "中央駅〜ハースペルプラスを走ります。1977年10月に開業した地下鉄です。2018年7月に、運河の下をぬける南北線（52番）が開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|subway|54": {
+"name": "アムステルダム 地下鉄 54号線",
+"color": "#FCFB05",
+"text": "中央駅〜ヘインを走ります。1977年10月に開業した地下鉄です。2018年7月に、運河の下をぬける南北線（52番）が開業しました。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|1": {
+"name": "アムステルダム 路面電車 1号線",
+"color": "#ff7f00",
+"text": "マッテルホルン〜アーザルトプレインを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|12": {
+"name": "アムステルダム 路面電車 12号線",
+"color": "#ff7f00",
+"text": "アムステルスターション〜ザウトケーツフラフトを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|13": {
+"name": "アムステルダム 路面電車 13号線",
+"color": "#007fff",
+"text": "ゼイルストラート〜ランベルトゥス・ゼイルプレインを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|14": {
+"name": "アムステルダム 路面電車 14号線",
+"color": "#ff7f00",
+"text": "マイデルポールツターション〜中央駅を走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|17": {
+"name": "アムステルダム 路面電車 17号線",
+"color": "#007fff",
+"text": "中央駅〜デイクフラーフプレインを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|19": {
+"name": "アムステルダム 路面電車 19号線",
+"color": "#ff7f00",
+"text": "マイデルポールツターション〜スローテルダイク駅を走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|2": {
+"name": "アムステルダム 路面電車 2号線",
+"color": "#ffbf00",
+"text": "中央駅〜アウデナールデプランツンを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|20": {
+"name": "アムステルダム 路面電車 20号線",
+"color": "#e0f005",
+"text": "1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|24": {
+"name": "アムステルダム 路面電車 24号線",
+"color": "#a41d3e",
+"text": "中央駅〜デ・ブレラーン・VUを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|25": {
+"name": "アムステルダム 路面電車 25号線",
+"color": "#207382",
+"text": "マイデルポールツターション〜アイトホールン・中心を走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|26": {
+"name": "アムステルダム 路面電車 26号線",
+"color": "#d59758",
+"text": "中央駅〜フランス・カフカーストラートを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|27": {
+"name": "アムステルダム 路面電車 27号線",
+"color": "#8f1e78",
+"text": "デイクフラーフプレイン〜シュリナーメプレインを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|29": {
+"name": "アムステルダム 路面電車 29号線",
+"color": "#242276",
+"text": "オーストポールト〜スニプを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|30": {
+"name": "アムステルダム 路面電車 30号線",
+"color": "#ad271e",
+"text": "パルクラーン〜ハールレンメルミールスターションを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|4": {
+"name": "アムステルダム 路面電車 4号線",
+"color": "#ff0000",
+"text": "中央駅〜ドレンテパルクを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|5": {
+"name": "アムステルダム 路面電車 5号線",
+"color": "#ff7f00",
+"text": "アムステルフェーン・スタツハルト〜ファン・ハルストラートを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|6": {
+"name": "アムステルダム 路面電車 6号線",
+"color": "#861c57",
+"text": "西ワイク〜南駅を走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"アムステルダム|tram|7": {
+"name": "アムステルダム 路面電車 7号線",
+"color": "#ff7f00",
+"text": "フレーフォーパルク〜スローテルパルクを走ります。1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|subway|E": {
+"name": "デン・ハーグ 地下鉄 E線",
+"color": "#1A389A",
+"text": "スリンゲ〜デン・ハーグ中央駅を走ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|1": {
+"name": "デン・ハーグ 路面電車 1号線",
+"color": "#c01115",
+"text": "ズワルテ・パト〜アブツワウドセパルクを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|10": {
+"name": "デン・ハーグ 路面電車 10号線",
+"color": "#4e1682",
+"text": "ズワルテ・パト〜デ・ドレーフを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|11": {
+"name": "デン・ハーグ 路面電車 11号線",
+"color": "#bf8e71",
+"text": "レイスウェイクセプレイン〜ストラントウェフを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|12": {
+"name": "デン・ハーグ 路面電車 12号線",
+"color": "#f1bfda",
+"text": "レイスウェイクセプレイン〜ザイテルストラントを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|15": {
+"name": "デン・ハーグ 路面電車 15号線",
+"color": "#8884bf",
+"text": "中央駅〜ノートドルプ・中心を走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|16": {
+"name": "デン・ハーグ 路面電車 16号線",
+"color": "#fa7222",
+"text": "中央駅〜ドルプスカーデを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|17": {
+"name": "デン・ハーグ 路面電車 17号線",
+"color": "#004b93",
+"text": "スターテングクワルティル〜ドルプスカーデを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|19": {
+"name": "デン・ハーグ 路面電車 19号線",
+"color": "#009984",
+"text": "HMC・アントーニウスホーフェ〜スフマーケルストラートを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|2": {
+"name": "デン・ハーグ 路面電車 2号線",
+"color": "#fdc600",
+"text": "クラーイエンステインラーン〜HMC・アントーニウスホーフェを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|3": {
+"name": "デン・ハーグ 路面電車 3号線",
+"color": "#ad1380",
+"text": "アルノルト・スプルプレイン〜ドルプを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|34": {
+"name": "デン・ハーグ 路面電車 34号線",
+"color": "#ec608a",
+"text": "デ・サーフォルニン・ロッホマンプレイン〜ランシンゲルラント・ズテルミルを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|4": {
+"name": "デン・ハーグ 路面電車 4号線",
+"color": "#f18f00",
+"text": "デ・アイトホフ〜ランシンゲルラント・ズテルミルを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|6": {
+"name": "デン・ハーグ 路面電車 6号線",
+"color": "#009fe3",
+"text": "レーイエンブルフ〜ディレンブルフシンゲルを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|9": {
+"name": "デン・ハーグ 路面電車 9号線",
+"color": "#95c11f",
+"text": "ズワルテ・パト〜デ・ドレーフを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|9S": {
+"name": "デン・ハーグ 路面電車 9S号線",
+"color": "#1a2b7e",
+"text": "ホランツ・スポール駅〜ズワルテ・パトを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"デン・ハーグ|tram|Tourist Tram": {
+"name": "デン・ハーグ 路面電車 トゥーリスト・トラム",
+"color": "#2b1c86",
+"text": "フラーフェンストラート〜クネーテルダイクを走ります。1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ユトレヒト|light_rail|20": {
+"name": "ユトレヒト ライトレール 20号線",
+"color": "#ff0010",
+"text": "P+R・サイエンス・パルク〜ニウェヘイン・南を走ります。1983年に郊外へ向かって開業し、2019年に大学へ延びた、新しい路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ユトレヒト|light_rail|21": {
+"name": "ユトレヒト ライトレール 21号線",
+"color": "#ff0010",
+"text": "P+R・サイエンス・パルク〜エイセルステイン・南を走ります。1983年に郊外へ向かって開業し、2019年に大学へ延びた、新しい路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ユトレヒト|light_rail|22": {
+"name": "ユトレヒト ライトレール 22号線",
+"color": "#ff0010",
+"text": "P+R・サイエンス・パルク〜CS・中心ゼイデを走ります。1983年に郊外へ向かって開業し、2019年に大学へ延びた、新しい路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|subway|A": {
+"name": "ロッテルダム 地下鉄 A線",
+"color": "#00AA50",
+"text": "ビンネンホフ〜スヒダム・中心を走ります。1968年2月に開業した、オランダで最初の地下鉄です。E線はデン・ハーグへ、B線は海辺の駅まで走ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|subway|B": {
+"name": "ロッテルダム 地下鉄 B線",
+"color": "#FFD301",
+"text": "ネセランデ〜フク・ファン・ホラント・ストラントを走ります。1968年2月に開業した、オランダで最初の地下鉄です。E線はデン・ハーグへ、B線は海辺の駅まで走ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|subway|C": {
+"name": "ロッテルダム 地下鉄 C線",
+"color": "#EF1F1F",
+"text": "デ・アッケルス〜デ・テルプを走ります。1968年2月に開業した、オランダで最初の地下鉄です。E線はデン・ハーグへ、B線は海辺の駅まで走ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|subway|D": {
+"name": "ロッテルダム 地下鉄 D線",
+"color": "#1BC5E9",
+"text": "デ・アッケルス〜ロッテルダム中央駅を走ります。1968年2月に開業した、オランダで最初の地下鉄です。E線はデン・ハーグへ、B線は海辺の駅まで走ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|subway|E": {
+"name": "ロッテルダム 地下鉄 E線",
+"color": "#1A389A",
+"text": "デン・ハーグ中央駅〜スリンゲを走ります。1968年2月に開業した、オランダで最初の地下鉄です。E線はデン・ハーグへ、B線は海辺の駅まで走ります。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|1": {
+"name": "ロッテルダム 路面電車 1号線",
+"color": "#6e472a",
+"text": "オプステルスポール・デ・エス〜ホーリシンゲルを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|10": {
+"name": "ロッテルダム 路面電車 10号線",
+"color": "#168250",
+"text": "ウィレムスプレイン〜ウィレムスカーデを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|11": {
+"name": "ロッテルダム 路面電車 11号線",
+"color": "#7e2451",
+"text": "オプステルスポール・デ・エス〜ハレウェフを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|12": {
+"name": "ロッテルダム 路面電車 12号線",
+"color": "#3c2c76",
+"text": "ロッテルダム中央駅〜フェーイエーノールトスタジアムを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|2": {
+"name": "ロッテルダム 路面電車 2号線",
+"color": "#29788e",
+"text": "ケイゼルスワールト〜クロンメ・ザントウェフを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|3": {
+"name": "ロッテルダム 路面電車 3号線",
+"color": "#2d6a89",
+"text": "リンブリフトゥク〜ロッテルダム中央駅を走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|34": {
+"name": "ロッテルダム 路面電車 34号線",
+"color": "#ec608a",
+"text": "ランシンゲルラント・ズテルミル〜デ・サーフォルニン・ロッホマンプレインを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|4": {
+"name": "ロッテルダム 路面電車 4号線",
+"color": "#f18f00",
+"text": "ランシンゲルラント・ズテルミル〜デ・アイトホフを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|5": {
+"name": "ロッテルダム 路面電車 5号線",
+"color": "#6d822b",
+"text": "ロッテルダム中央駅〜オプステルスポール・カルニセーランデを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|6": {
+"name": "ロッテルダム 路面電車 6号線",
+"color": "#62287a",
+"text": "クレイウェフ〜ヘームラーツプレインを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|7": {
+"name": "ロッテルダム 路面電車 7号線",
+"color": "#7e6c24",
+"text": "マルコーニプレイン〜ブルヘメーステル・アウトラーンを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+},
+"ロッテルダム|tram|8": {
+"name": "ロッテルダム 路面電車 8号線",
+"color": "#933838",
+"text": "スパルターストラート〜ウィルヘンプラスラーンを走ります。1879年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in the Netherlands - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Netherlands"
+]
+]
+}
+},
+"stations": {
+"Breda-Prinsenbeek": {
+"name": "ブレダ・プリンセンベーク"
+},
+"Lage Zwaluwe": {
+"name": "ラーヘ・ズワーリュウェ"
+},
+"Barendrecht": {
+"name": "バーレンドレフト"
+},
+"Nieuw Vennep": {
+"name": "ニュー・フェンネプ"
+},
+"Rotterdam Lombardijen": {
+"name": "ロッテルダム・ロンバルデイエン"
+},
+"'s-Hertogenbosch Oost": {
+"name": "スヘルトーヘンボス・東"
+},
+"Leeuwarden": {
+"name": "レーワルデン"
+},
+"Zevenaar": {
+"name": "ゼーフェナール"
+},
+"Sliedrecht": {
+"name": "スリドレフト"
+},
+"Almere Buiten": {
+"name": "アルメレ・バイテン"
+},
+"Almere Centrum": {
+"name": "アルメレ・中心"
+},
+"Almere Muziekwijk": {
+"name": "アルメレ・ミュジクワイク"
+},
+"Almere Oostvaarders": {
+"name": "アルメレ・オーストファールデルス"
+},
+"Almere Parkwijk": {
+"name": "アルメレ・パルクワイク"
+},
+"Almere Poort": {
+"name": "アルメレ・ポールト"
+},
+"Lelystad Centrum": {
+"name": "レリスタット・中心"
+},
+"Baarn": {
+"name": "バールン"
+},
+"Hilversum": {
+"name": "ヒルフェルスム"
+},
+"Hilversum Media Park": {
+"name": "ヒルフェルスム・メーディアー・パルク"
+},
+"Bussum Zuid": {
+"name": "ブスム・南"
+},
+"Naarden-Bussum": {
+"name": "ナールデン・ブスム"
+},
+"Amsterdam Muiderpoort": {
+"name": "アムステルダム・マイデルポールト"
+},
+"Amsterdam Science Park": {
+"name": "アムステルダム・サイエンス・パルク"
+},
+"Diemen": {
+"name": "ディメン"
+},
+"Muiderpoortstation": {
+"name": "マイデルポールツターション"
+},
+"Muziekgebouw": {
+"name": "ミュジクヘバウ"
+},
+"Weesp": {
+"name": "ウェースプ"
+},
+"Gouda Goverwelle": {
+"name": "ゴーダ・ホーフェルウェレ"
+},
+"Utrecht Leidsche Rijn": {
+"name": "ユトレヒト・レイドセ・レイン"
+},
+"Utrecht Terwijde": {
+"name": "ユトレヒト・テルウェイデ"
+},
+"Vleuten": {
+"name": "フレーテン"
+},
+"Woerden": {
+"name": "ウルデン"
+},
+"Gouda": {
+"name": "ゴーダ"
+},
+"Nieuwerkerk aan den IJssel": {
+"name": "ニューウェルケルク・アーン・デン・エイセル"
+},
+"Capelle Schollevaar": {
+"name": "カーペレ・スホレファール"
+},
+"Rotterdam Alexander": {
+"name": "ロッテルダム・アーレクサンデル"
+},
+"Alexander": {
+"name": "アーレクサンデル"
+},
+"Lansingerland-Zoetermeer": {
+"name": "ランシンゲルラント・ズテルミル"
+},
+"Zoetermeer Oost": {
+"name": "ズテルミル・東"
+},
+"Zoetermeer": {
+"name": "ズテルミル"
+},
+"Rotterdam Noord": {
+"name": "ロッテルダム・北"
+},
+"Station Noord": {
+"name": "北駅"
+},
+"Den Haag Ypenburg": {
+"name": "デン・ハーグ・イペンブルフ"
+},
+"Voorburg": {
+"name": "フォールブルフ"
+},
+"Dronten": {
+"name": "ドロンテン"
+},
+"Kampen Zuid": {
+"name": "カンペン・南"
+},
+"De Vlugtlaan": {
+"name": "デ・フルフトラーン"
+},
+"Burgemeester de Vlugtlaan": {
+"name": "ブルヘメーステル・デ・フルフトラーン"
+},
+"Wijhe": {
+"name": "ウェイヘ"
+},
+"Olst": {
+"name": "オルスト"
+},
+"Brummen": {
+"name": "ブルンメン"
+},
+"Dieren": {
+"name": "ディレン"
+},
+"Rheden": {
+"name": "ルヘーデン"
+},
+"Velp": {
+"name": "フェルプ"
+},
+"Arnhem Presikhaaf": {
+"name": "アーネム・プレージクハーフ"
+},
+"Weert": {
+"name": "ウェールト"
+},
+"Utrecht Maliebaan": {
+"name": "ユトレヒト・マーリバーン"
+},
+"Hollandsche Rading": {
+"name": "ホランドセ・ラーディング"
+},
+"Hilversum Sportpark": {
+"name": "ヒルフェルスム・スポルトパルク"
+},
+"Amsterdam Sloterdijk": {
+"name": "アムステルダム・スローテルダイク"
+},
+"Haarlem": {
+"name": "ハールレム"
+},
+"Haarlem Spaarnwoude": {
+"name": "ハールレム・スパールノワウデ"
+},
+"Halfweg-Zwanenburg": {
+"name": "ハルフウェフ・ズワーネンブルフ"
+},
+"Station Sloterdijk": {
+"name": "スローテルダイク駅"
+},
+"Heemstede-Aerdenhout": {
+"name": "ヘームステーデ・アールデンハウト"
+},
+"Hillegom": {
+"name": "ヒレホム"
+},
+"Voorhout": {
+"name": "フォールハウト"
+},
+"Leiden Centraal": {
+"name": "ライデン中央駅"
+},
+"De Vink": {
+"name": "デ・フィングク"
+},
+"Voorschoten": {
+"name": "フォールスホーテン"
+},
+"Den Haag Mariahoeve": {
+"name": "デン・ハーグ・マーリアーフフェ"
+},
+"AEGONplein": {
+"name": "アーホンプレイン"
+},
+"Delft": {
+"name": "デルフト"
+},
+"Delft Campus": {
+"name": "デルフト・カンプス"
+},
+"Den Haag HS": {
+"name": "デン・ハーグ・HS"
+},
+"Den Haag Laan van NOI": {
+"name": "デン・ハーグ・ラーン・ファン・NOI"
+},
+"Den Haag Moerwijk": {
+"name": "デン・ハーグ・ムルワイク"
+},
+"Jacob Catsstraat": {
+"name": "ヤーコプ・カツストラート"
+},
+"Prinsenhof": {
+"name": "プリンセンホフ"
+},
+"Rijswijk": {
+"name": "レイスワイク"
+},
+"Schiedam Centrum": {
+"name": "スヒダム・中心"
+},
+"Station Delft": {
+"name": "デルフト駅"
+},
+"Station Hollands Spoor": {
+"name": "ホランツ・スポール駅"
+},
+"Station Laan van N.O.I.": {
+"name": "ラーン・ファン・N・O・I駅"
+},
+"Station Moerwijk": {
+"name": "ムルワイク駅"
+},
+"Station Rijswijk": {
+"name": "レイスワイク駅"
+},
+"Waldorpstraat / Station HS": {
+"name": "ワルドルプストラート・駅・HS"
+},
+"Hoofddorp": {
+"name": "ホーフトドルプ"
+},
+"Sassenheim": {
+"name": "サセンヘイム"
+},
+"Schiphol Airport": {
+"name": "スキポール空港"
+},
+"Amstelveenseweg": {
+"name": "アムステルフェーンセウェフ"
+},
+"Amsterdam Zuid": {
+"name": "アムステルダム・南"
+},
+"Zuid": {
+"name": "南"
+},
+"Station RAI": {
+"name": "RAI駅"
+},
+"Amsterdam RAI": {
+"name": "アムステルダム・RAI"
+},
+"Duivendrecht": {
+"name": "ダイフェンドレフト"
+},
+"Venserpolder": {
+"name": "フェンセルポルデル"
+},
+"Diemen Zuid": {
+"name": "ディメン・南"
+},
+"Station Diemen Zuid": {
+"name": "ディメン・南駅"
+},
+"Sniep": {
+"name": "スニプ"
+},
+"Amersfoort Centraal": {
+"name": "アメルスフォールト中央駅"
+},
+"Deventer": {
+"name": "デーフェンテル"
+},
+"Eindhoven Centraal": {
+"name": "アイントホーフェン中央駅"
+},
+"Maastricht": {
+"name": "マーストリヒト"
+},
+"Dordrecht": {
+"name": "ドルドレヒト"
+},
+"Alkmaar": {
+"name": "アルクマール"
+},
+"Amsterdam Centraal": {
+"name": "アムステルダム中央駅"
+},
+"Centraal Station": {
+"name": "中央駅"
+},
+"Den Haag Centraal": {
+"name": "デン・ハーグ中央駅"
+},
+"Rotterdam Centraal": {
+"name": "ロッテルダム中央駅"
+},
+"Rotterdam Centraal Blijdorpzijde": {
+"name": "ロッテルダム・中央駅・ブレイドルプゼイデ"
+},
+"Den Helder": {
+"name": "デン・ヘルデル"
+},
+"Deurne": {
+"name": "デールネ"
+},
+"Tilburg Universiteit": {
+"name": "ティルブルフ大学"
+},
+"Venlo": {
+"name": "フェンロ"
+},
+"'s-Hertogenbosch": {
+"name": "スヘルトーヘンボス"
+},
+"Dordrecht Zuid": {
+"name": "ドルドレヒト・南"
+},
+"Rotterdam Stadion": {
+"name": "ロッテルダムスタジアム"
+},
+"Rotterdam Zuid": {
+"name": "ロッテルダム・南"
+},
+"Zwijndrecht": {
+"name": "ズウェインドレフト"
+},
+"Strandvliet": {
+"name": "ストランドフリト"
+},
+"Amsterdam ArenA": {
+"name": "アムステルダム・アーレナー"
+},
+"Amsterdam Bijlmer ArenA": {
+"name": "アムステルダム・ベイルメル・アーレナー"
+},
+"Bullewijk": {
+"name": "ブレワイク"
+},
+"Wezep": {
+"name": "ウェーゼプ"
+},
+"'t Harde": {
+"name": "エト・ハルデ"
+},
+"Nunspeet": {
+"name": "ヌンスペート"
+},
+"Harderwijk": {
+"name": "ハルデルワイク"
+},
+"Ermelo": {
+"name": "エルメーロー"
+},
+"Putten": {
+"name": "プッテン"
+},
+"Nijkerk": {
+"name": "ネイケルク"
+},
+"Amersfoort Vathorst": {
+"name": "アメルスフォールト・ファトルスト"
+},
+"Amersfoort Schothorst": {
+"name": "アメルスフォールト・スホトルスト"
+},
+"Henk Sneevlietweg": {
+"name": "ヘングク・スネーフリトウェフ"
+},
+"Heemstedestraat": {
+"name": "ヘームステーデストラート"
+},
+"Lelylaan": {
+"name": "レーリラーン"
+},
+"Amsterdam Lelylaan": {
+"name": "アムステルダム・レーリラーン"
+},
+"Station Lelylaan": {
+"name": "レーリラーン駅"
+},
+"Postjesweg": {
+"name": "ポステスウェフ"
+},
+"Jan van Galenstraat": {
+"name": "ヤン・ファン・ハーレンストラート"
+},
+"Isolatorweg": {
+"name": "イゾーラートルウェフ"
+},
+"Zaandam": {
+"name": "ザーンダム"
+},
+"Koog aan de Zaan": {
+"name": "コーフ・アーン・デ・ザーン"
+},
+"Zaandijk Zaanse Schans": {
+"name": "ザーンダイク・ザーンセ・スハンス"
+},
+"Wormerveer": {
+"name": "ウォルメルフィル"
+},
+"Krommenie-Assendelft": {
+"name": "クロンメニ・アセンデルフト"
+},
+"Uitgeest": {
+"name": "アイトヘースト"
+},
+"Bergen op Zoom": {
+"name": "ベルヘン・オプ・ゾーム"
+},
+"Rilland-Bath": {
+"name": "リラント・バト"
+},
+"Krabbendijke": {
+"name": "クラベンデイケ"
+},
+"Kruiningen-Yerseke": {
+"name": "クライニンゲン・イェルセーケ"
+},
+"Kapelle-Biezelinge": {
+"name": "カーペレ・ビゼリンゲ"
+},
+"Goes": {
+"name": "フス"
+},
+"Arnemuiden": {
+"name": "アルネマイデン"
+},
+"Middelburg": {
+"name": "ミデルブルフ"
+},
+"Vlissingen Souburg": {
+"name": "フリシンゲン・サウブルフ"
+},
+"Vlissingen": {
+"name": "フリシンゲン"
+},
+"Amsteltrein": {
+"name": "アムステルトレイン"
+},
+"Maastricht Noord": {
+"name": "マーストリヒト・北"
+},
+"Meerssen": {
+"name": "ミールセン"
+},
+"Houthem-Sint Gerlach": {
+"name": "ハウトヘム・シント・ヘルラフ"
+},
+"Valkenburg": {
+"name": "ファルケンブルフ"
+},
+"Schin op Geul": {
+"name": "スヒン・オプ・ヘール"
+},
+"Wijlre-Gulpen": {
+"name": "ウェイルレ・フルペン"
+},
+"Eys-Wittem": {
+"name": "エーイス・ウィッテム"
+},
+"Bocholtz": {
+"name": "ボホルツ"
+},
+"Simpelveld": {
+"name": "シンペルフェルト"
+},
+"Binnenhof": {
+"name": "ビンネンホフ"
+},
+"Kralingse Zoom": {
+"name": "クラーリングセ・ゾーム"
+},
+"Station De Oost": {
+"name": "デ・東駅"
+},
+"Marerijk": {
+"name": "マーリーレイク"
+},
+"De Akkers": {
+"name": "デ・アッケルス"
+},
+"Grenzland-Draisine": {
+"name": "フレンズラント・ドライジネ"
+},
+"Haarlemmermeerstation": {
+"name": "ハールレンメルミールスターション"
+},
+"Hoek van Holland Strand": {
+"name": "フク・ファン・ホラント・ストラント"
+},
+"Vlaardingen West": {
+"name": "フラールディンゲン・西"
+},
+"Zwolle Stadshagen": {
+"name": "ズヴォレ・スタツハーヘン"
+},
+"Kampen": {
+"name": "カンペン"
+},
+"Walibi Express Station 1": {
+"name": "ワーリビ・エクスプレッス・駅・1"
+},
+"Louwesweg": {
+"name": "ラウエスウェフ"
+},
+"Boxmeer": {
+"name": "ボクスミル"
+},
+"Cuijk": {
+"name": "カイイク"
+},
+"Reuver": {
+"name": "レーフェル"
+},
+"Swalmen": {
+"name": "スワルメン"
+},
+"Tegelen": {
+"name": "テーヘレン"
+},
+"Venray": {
+"name": "フェンラーイ"
+},
+"Vierlingsbeek": {
+"name": "フィルリングズベーク"
+},
+"Geldermalsen": {
+"name": "ヘルデルマルセン"
+},
+"Kerkrade ZLSM": {
+"name": "ケルクラーデ・ZLSM"
+},
+"Boekelo": {
+"name": "ブケーロー"
+},
+"Zoutindustrie": {
+"name": "ザウティンドゥストリ"
+},
+"Nesselande": {
+"name": "ネセランデ"
+},
+"Noord": {
+"name": "北"
+},
+"Vijzelgracht": {
+"name": "フェイゼルフラフト"
+},
+"Forepark": {
+"name": "フォーレパルク"
+},
+"Leidschenveen": {
+"name": "レイドスヘンフェーン"
+},
+"Leidschenveen Centrum": {
+"name": "レイドスヘンフェーン・中心"
+},
+"Tiel Passewaaij": {
+"name": "ティル・パセワーッイ"
+},
+"Tiel": {
+"name": "ティル"
+},
+"Elst": {
+"name": "エルスト"
+},
+"Hemmen-Dodewaard": {
+"name": "ヘンメン・ドーデワールト"
+},
+"Kesteren": {
+"name": "ケスティーレン"
+},
+"Opheusden": {
+"name": "オプヘーズデン"
+},
+"Zetten-Andelst": {
+"name": "ゼッテン・アンデルスト"
+},
+"Middelplaat Haven (RTM)": {
+"name": "ミデルプラート・港・RTM"
+},
+"Scharendijke (RTM)": {
+"name": "スハーレンデイケ・RTM"
+},
+"Wouwermanstraat": {
+"name": "ワウエルマンストラート"
+},
+"Pioneer Express 63": {
+"name": "ピオーニル・エクスプレッス・63"
+},
+"Trammuseum (RTM)": {
+"name": "トランミュゼーウム・RTM"
+},
+"De Punt (RTM)": {
+"name": "デ・プント・RTM"
+},
+"Port Zélande (RTM)": {
+"name": "ポルト・ゼーランデ・RTM"
+},
+"Eerbeek": {
+"name": "イールベーク"
+},
+"Parklaan": {
+"name": "パルクラーン"
+},
+"Remise Karperweg": {
+"name": "車庫・カルペルウェフ"
+},
+"Kalfjeslaan": {
+"name": "カルフィエスラーン"
+},
+"Noorddammerlaan": {
+"name": "ノールッダンメルラーン"
+},
+"Station Amstelveen": {
+"name": "アムステルフェーン駅"
+},
+"Van Nijenrodeweg": {
+"name": "ファン・ネイエンローデウェフ"
+},
+"Bovenkerk": {
+"name": "ボーフェンケルク"
+},
+"Handweg": {
+"name": "ハントウェフ"
+},
+"Appingedam": {
+"name": "アッピンゲダム"
+},
+"Delfzijl": {
+"name": "デルフゼイル"
+},
+"Delfzijl West": {
+"name": "デルフゼイル・西"
+},
+"Groningen": {
+"name": "フローニンゲン"
+},
+"Bedum": {
+"name": "ベドゥム"
+},
+"Groningen Noord": {
+"name": "フローニンゲン・北"
+},
+"Loppersum": {
+"name": "ロッペルスム"
+},
+"Sauwerd": {
+"name": "サウエルト"
+},
+"Stedum": {
+"name": "ステードゥム"
+},
+"Stavoren": {
+"name": "スターフォーレン"
+},
+"Koudum-Molkwerum": {
+"name": "カウドゥム・モルクイールム"
+},
+"Hindeloopen": {
+"name": "ヒンデローペン"
+},
+"IJlst": {
+"name": "エイルスト"
+},
+"Mantgum": {
+"name": "マントフム"
+},
+"Sneek": {
+"name": "スネーク"
+},
+"Sneek Noord": {
+"name": "スネーク・北"
+},
+"Workum": {
+"name": "ウォルクム"
+},
+"Baflo": {
+"name": "バフロー"
+},
+"Usquert": {
+"name": "ウスクフェルト"
+},
+"Warffum": {
+"name": "ワルフム"
+},
+"Winsum": {
+"name": "ウィンスム"
+},
+"Uithuizen": {
+"name": "アイトハイゼン"
+},
+"Eemshaven": {
+"name": "エームスハーフェン"
+},
+"Roodeschool": {
+"name": "ローデスホール"
+},
+"Uithuizermeeden": {
+"name": "アイトハイゼルメーデン"
+},
+"Nieuw Buinen": {
+"name": "ニュー・バイネン"
+},
+"Stadskanaal": {
+"name": "スタツカーナール"
+},
+"Bareveld": {
+"name": "バーレフェルト"
+},
+"Wildervank": {
+"name": "ウィルデルファングク"
+},
+"Veendam": {
+"name": "フェーンダム"
+},
+"Zuidbroek": {
+"name": "ザイトブルク"
+},
+"Loenen": {
+"name": "ルネン"
+},
+"Immenbergweg": {
+"name": "インメンベルフウェフ"
+},
+"Beekbergen": {
+"name": "ベークベルヘン"
+},
+"Buitenpost": {
+"name": "バイテンポスト"
+},
+"De Westereen": {
+"name": "デ・ウェステレーン"
+},
+"Deinum": {
+"name": "デイヌム"
+},
+"Dronryp": {
+"name": "ドロンリプ"
+},
+"Feanwâlden": {
+"name": "フェーアノワルデン"
+},
+"Franeker": {
+"name": "フラーネケル"
+},
+"Grijpskerk": {
+"name": "フレイプスケルク"
+},
+"Harlingen": {
+"name": "ハルリンゲン"
+},
+"Harlingen Haven": {
+"name": "ハルリンゲン港"
+},
+"Hurdegaryp": {
+"name": "フルデハーリプ"
+},
+"Leeuwarden Camminghaburen": {
+"name": "レーワルデン・カンミングハービュレン"
+},
+"Zuidhorn": {
+"name": "ザイトホルン"
+},
+"Groningen Europapark": {
+"name": "フローニンゲン・エーローパーパルク"
+},
+"Kropswolde": {
+"name": "クロプスウォルデ"
+},
+"Martenshoek": {
+"name": "マルテンスフク"
+},
+"Hoogezand-Sappemeer": {
+"name": "ホーヘザント・サッペミル"
+},
+"Sappemeer Oost": {
+"name": "サッペミル・東"
+},
+"Bad Nieuweschans": {
+"name": "バト・ニウェスハンス"
+},
+"Scheemda": {
+"name": "スヘームダー"
+},
+"Winschoten": {
+"name": "ウィンスホーテン"
+},
+"Soest": {
+"name": "ススト"
+},
+"Soest Zuid": {
+"name": "ススト・南"
+},
+"Soestdijk": {
+"name": "スストダイク"
+},
+"Egmondermeer": {
+"name": "エフモンデルミル"
+},
+"Koedijk": {
+"name": "クダイク"
+},
+"Lochem": {
+"name": "ロクヘム"
+},
+"Delden": {
+"name": "デルデン"
+},
+"Goor": {
+"name": "ホール"
+},
+"Hengelo Gezondheidspark": {
+"name": "ヘンゲロ・ヘゾンドヘイツパルク"
+},
+"P+R Science Park": {
+"name": "P+R・サイエンス・パルク"
+},
+"Uithoorn Centrum": {
+"name": "アイトホールン・中心"
+},
+"Rhenen": {
+"name": "ルヘーネン"
+},
+"Veenendaal Centrum": {
+"name": "フェーネンダール・中心"
+},
+"Veenendaal West": {
+"name": "フェーネンダール・西"
+},
+"Walibi Express Station 2": {
+"name": "ワーリビ・エクスプレッス・駅・2"
+},
+"Dordrecht Stadspolders": {
+"name": "ドルドレヒト・スタツポルデルス"
+},
+"Sliedrecht Baanhoek": {
+"name": "スリドレフト・バーンフク"
+},
+"Hardinxveld Blauwe Zoom": {
+"name": "ハルディンクスフェルト・ブラウエ・ゾーム"
+},
+"Arkel": {
+"name": "アルケル"
+},
+"Beesd": {
+"name": "ベースト"
+},
+"Boven Hardinxveld": {
+"name": "ボーフェン・ハルディンクスフェルト"
+},
+"Gorinchem": {
+"name": "ホーリンクヘム"
+},
+"Hardinxveld-Giessendam": {
+"name": "ハルディンクスフェルト・ヒセンダム"
+},
+"Leerdam": {
+"name": "リールダム"
+},
+"Centrum-West": {
+"name": "中心・西"
+},
+"Medemblik": {
+"name": "メーデンブリク"
+},
+"Opperdoes": {
+"name": "オッペルドゥス"
+},
+"Twisk": {
+"name": "トゥイスク"
+},
+"Wognum-Nibbixwoud": {
+"name": "ウォフヌム・ニビクスワウト"
+},
+"Hoorn": {
+"name": "ホールン"
+},
+"Gein": {
+"name": "ヘイン"
+},
+"Reigersbos": {
+"name": "レイヘルズボス"
+},
+"Holendrecht": {
+"name": "ホーレンドレフト"
+},
+"Bijlmer ArenA": {
+"name": "ベイルメル・アーレナー"
+},
+"Van der Madeweg": {
+"name": "ファン・デル・マーデウェフ"
+},
+"Overamstel": {
+"name": "オーフェラムステル"
+},
+"Nieuwmarkt": {
+"name": "ニウマルクト"
+},
+"Waterlooplein": {
+"name": "ワーテルロープレイン"
+},
+"Weesperplein": {
+"name": "ウェースペルプレイン"
+},
+"Wibautstraat": {
+"name": "ウィバウトストラート"
+},
+"Amstelstation": {
+"name": "アムステルスターション"
+},
+"Spaklerweg": {
+"name": "スパクレルウェフ"
+},
+"Noorderpark": {
+"name": "ノールデルパルク"
+},
+"Rokin": {
+"name": "ローキン"
+},
+"De Pijp": {
+"name": "デ・ペイプ"
+},
+"Europaplein": {
+"name": "エーローパープレイン"
+},
+"Verrijn Stuartweg": {
+"name": "フェレイン・ステュアルトウェフ"
+},
+"Ganzenhoef": {
+"name": "ハンゼンフフ"
+},
+"Kraaiennest": {
+"name": "クラーイェンネスト"
+},
+"Gaasperplas": {
+"name": "ハースペルプラス"
+},
+"Matterhorn": {
+"name": "マッテルホルン"
+},
+"Pilatus": {
+"name": "ピラートゥス"
+},
+"Inaristraat": {
+"name": "イナーリストラート"
+},
+"Ecuplein": {
+"name": "エーキュプレイン"
+},
+"Baden Powellweg": {
+"name": "バーデン・ポーウェルウェフ"
+},
+"Hoekenes": {
+"name": "フケーネス"
+},
+"Louis Davidsstraat": {
+"name": "ラウイス・ダーフィツストラート"
+},
+"Meer en Vaart": {
+"name": "ミール・ファールト"
+},
+"Johan Huizingalaan": {
+"name": "ヨーハン・ハイジンガーラーン"
+},
+"Derkinderenstraat": {
+"name": "デルキンディーレンストラート"
+},
+"Surinameplein": {
+"name": "シュリナーメプレイン"
+},
+"Corantijnstraat": {
+"name": "コーランテインストラート"
+},
+"Hoofdweg": {
+"name": "ホーフトウェフ"
+},
+"Witte de Withstraat": {
+"name": "ウィッテ・デ・ウィトストラート"
+},
+"Nicolaas Beetsstraat": {
+"name": "ニコーラース・ベーツストラート"
+},
+"Kinkerstraat": {
+"name": "キングケルストラート"
+},
+"Bilderdijkstraat": {
+"name": "ビルデルデイクストラート"
+},
+"Overtoom": {
+"name": "オーフェルトーム"
+},
+"Leidseplein": {
+"name": "レイドセプレイン"
+},
+"Rijksmuseum": {
+"name": "レイクスミュゼーウム"
+},
+"Frederiksplein": {
+"name": "フレーディーリクスプレイン"
+},
+"Korte 's-Gravesandestraat": {
+"name": "コルテ・ス・フラーフェザンデストラート"
+},
+"Alexanderplein": {
+"name": "アーレクサンデルプレイン"
+},
+"Hoogte Kadijk": {
+"name": "ホーフテ・カーデイク"
+},
+"Czaar Peterstraat": {
+"name": "クザール・ペーテルストラート"
+},
+"Rietlandpark": {
+"name": "リトラントパルク"
+},
+"C. van Eesterenlaan": {
+"name": "C・ファン・エースティーレンラーン"
+},
+"Azartplein": {
+"name": "アーザルトプレイン"
+},
+"Amsteldijk": {
+"name": "アムステルダイク"
+},
+"Victorieplein": {
+"name": "フィクトーリプレイン"
+},
+"Waalstraat": {
+"name": "ワールストラート"
+},
+"Maasstraat": {
+"name": "マースストラート"
+},
+"v. Hilligaertstraat": {
+"name": "フェー・ヒリハールトストラート"
+},
+"Roelof Hartplein": {
+"name": "ルロフ・ハルトプレイン"
+},
+"Concertgebouw": {
+"name": "コンセルトヘバウ"
+},
+"Van Baerlestraat": {
+"name": "ファン・バールレストラート"
+},
+"De Clercqstraat": {
+"name": "デ・クレルックストラート"
+},
+"Hugo de Grootplein": {
+"name": "ヒュホー・デ・フロートプレイン"
+},
+"Frederik Hendrikplantsoen": {
+"name": "フレーディーリク・ヘンドリクプランツン"
+},
+"Marnixplein": {
+"name": "マルニクスプレイン"
+},
+"Nieuwe Willemsstraat": {
+"name": "ニーウェ・ウィレムスストラート"
+},
+"Haarlemmerplein": {
+"name": "ハールレンメルプレイン"
+},
+"Zoutkeetsgracht": {
+"name": "ザウトケーツフラフト"
+},
+"Zeilstraat": {
+"name": "ゼイルストラート"
+},
+"Oranje Nassaulaan": {
+"name": "オーラニェ・ナサウラーン"
+},
+"Calamiteitenhalte Overtoomsesluis": {
+"name": "カーラーミテイテンハルテ・オーフェルトームセスライス"
+},
+"Rhijnvis Feithstraat": {
+"name": "ルヘインフィス・フェイトストラート"
+},
+"Jan Pieter Heijestraat": {
+"name": "ヤン・ピテル・ヘイイェストラート"
+},
+"1e C. Huygensstraat": {
+"name": "イールステエー・C・ヒュイヘンスストラート"
+},
+"Elandsgracht": {
+"name": "エーランツフラフト"
+},
+"Willem de Zwijgerlaan": {
+"name": "ウィレム・デ・ズウェイヘルラーン"
+},
+"Admiraal De Ruijterweg": {
+"name": "アドミラール・デ・ライイテルウェフ"
+},
+"Marco Polostraat": {
+"name": "マルコー・ポーローストラート"
+},
+"Mercatorplein": {
+"name": "メルカートルプレイン"
+},
+"Admiraal Helfrichstraat": {
+"name": "アドミラール・ヘルフリフストラート"
+},
+"Jan Voermanstraat": {
+"name": "ヤン・フルマンストラート"
+},
+"Jan Tooropstraat": {
+"name": "ヤン・トーロプストラート"
+},
+"Burgemeester Rendorpstraat": {
+"name": "ブルヘメーステル・レンドルプストラート"
+},
+"Slotermeerlaan": {
+"name": "スローテルミルラーン"
+},
+"Burgemeester Van Leeuwenlaan": {
+"name": "ブルヘメーステル・ファン・レウエンラーン"
+},
+"Doctor H. Colijnstraat": {
+"name": "ドクトル・H・コーレインストラート"
+},
+"Lambertus Zijlplein": {
+"name": "ランベルトゥス・ゼイルプレイン"
+},
+"Dapperstraat": {
+"name": "ダッペルストラート"
+},
+"Linnaeusstraat": {
+"name": "リンナーウスストラート"
+},
+"Eerste Van Swindenstraat": {
+"name": "イールステ・ファン・スインデンストラート"
+},
+"Mauritskade": {
+"name": "マウリツカーデ"
+},
+"Plantage Lepellaan": {
+"name": "プランタージェ・レーペルラーン"
+},
+"Artis": {
+"name": "アルティス"
+},
+"Meester Visserplein": {
+"name": "メーステル・フィセルプレイン"
+},
+"Rembrandtplein": {
+"name": "レンブラントプレイン"
+},
+"Dam": {
+"name": "ダム"
+},
+"Pontanusstraat": {
+"name": "ポンターヌスストラート"
+},
+"Zeeburgerdijk": {
+"name": "ゼーブルヘルダイク"
+},
+"Javaplein": {
+"name": "ヤーファープレイン"
+},
+"Molukkenstraat": {
+"name": "モールッケンストラート"
+},
+"Nieuwezijds Kolk": {
+"name": "ニウェゼイツ・コルク"
+},
+"Paleisstraat": {
+"name": "パーレイスストラート"
+},
+"Koningsplein": {
+"name": "コーニングスプレイン"
+},
+"Keizersgracht": {
+"name": "ケイゼルスフラフト"
+},
+"Prinsengracht": {
+"name": "プリンセンフラフト"
+},
+"Osdorpplein Oost": {
+"name": "オズドルププレイン・東"
+},
+"Osdorpplein West": {
+"name": "オズドルププレイン・西"
+},
+"Dijkgraafplein": {
+"name": "デイクフラーフプレイン"
+},
+"De Rijpstraat": {
+"name": "デ・レイプストラート"
+},
+"Karel Doormanstraat": {
+"name": "カーレル・ドールマンストラート"
+},
+"Bos en Lommerweg": {
+"name": "ボス・ロンメルウェフ"
+},
+"Wiltzanghlaan": {
+"name": "ウィルトザングラーン"
+},
+"Molenwerf": {
+"name": "モーレヌウェルフ"
+},
+"Museumplein": {
+"name": "博物館プレイン"
+},
+"Cornelis Schuytstraat": {
+"name": "コルネリス・スヒュイトストラート"
+},
+"Valeriusplein": {
+"name": "ファーリーリウスプレイン"
+},
+"Hoofddorpplein": {
+"name": "ホーフドルププレイン"
+},
+"Westlandgracht": {
+"name": "ウェストラントフラフト"
+},
+"Delflandlaan": {
+"name": "デルフラントラーン"
+},
+"Laan van Vlaanderen": {
+"name": "ラーン・ファン・フラーンデレン"
+},
+"Centrum Nieuw Sloten": {
+"name": "中心・ニュー・スローテン"
+},
+"Oudenaardeplantsoen": {
+"name": "アウデナールデプランツン"
+},
+"Gerrit van der Veenstraat": {
+"name": "ヘリト・ファン・デル・フェーンストラート"
+},
+"Beethovenstraat": {
+"name": "ベートーフェンストラート"
+},
+"Stadionweg": {
+"name": "スタジアムウェフ"
+},
+"Minervaplein": {
+"name": "ミネルファープレイン"
+},
+"Olympiaplein": {
+"name": "オーリンピアープレイン"
+},
+"Olympiaweg": {
+"name": "オーリンピアーウェフ"
+},
+"Olympisch Stadion": {
+"name": "オーリンピススタジアム"
+},
+"IJsbaanpad": {
+"name": "エイズバーンパト"
+},
+"VUmc Hoofdingang": {
+"name": "フェーウムク・ホーフディンガング"
+},
+"De Boelelaan/VU": {
+"name": "デ・ブレラーン・VU"
+},
+"Beukenweg": {
+"name": "ベーケンウェフ"
+},
+"Camperstraat": {
+"name": "カンペルストラート"
+},
+"Van Woustraat": {
+"name": "ファン・ワウストラート"
+},
+"Tweede Van der Helststraat": {
+"name": "トゥウェーデ・ファン・デル・ヘルストストラート"
+},
+"Prinses Irenestraat": {
+"name": "プリンセス・イレーネストラート"
+},
+"Station Zuid WTC-zijde": {
+"name": "南・WTC・ゼイデ駅"
+},
+"Station Zuid": {
+"name": "南駅"
+},
+"A. J. Ernststraat": {
+"name": "A・J・エルンストストラート"
+},
+"Van Boshuizenstraat": {
+"name": "ファン・ボスハイゼンストラート"
+},
+"Uilenstede": {
+"name": "アイレンステーデ"
+},
+"Kronenburg": {
+"name": "クロネンブルフ"
+},
+"Zonnestein": {
+"name": "ゾンネステイン"
+},
+"Onderuit": {
+"name": "オンデライト"
+},
+"Oranjebaan": {
+"name": "オーラニェーバーン"
+},
+"Ouderkerkerlaan": {
+"name": "アウデルケルケルラーン"
+},
+"Sportlaan": {
+"name": "スポルトラーン"
+},
+"Meent": {
+"name": "メーント"
+},
+"Brink": {
+"name": "ブリングク"
+},
+"Poortwachter": {
+"name": "ポールトワフテル"
+},
+"Sacharovlaan": {
+"name": "サハーロフラーン"
+},
+"Westwijk": {
+"name": "西ワイク"
+},
+"Aan de Zoom": {
+"name": "アーン・デ・ゾーム"
+},
+"Uithoorn Station": {
+"name": "アイトホールン駅"
+},
+"Kattenburgerstraat": {
+"name": "カッテンブルヘルストラート"
+},
+"Zuiderzeeweg": {
+"name": "ザイテルゼーウェフ"
+},
+"Bob Haarmslaan": {
+"name": "ボプ・ハールムスラーン"
+},
+"Steigereiland": {
+"name": "ステイヒーレイラント"
+},
+"Vennepluimstraat": {
+"name": "フェンネプライムストラート"
+},
+"Diemerparklaan": {
+"name": "ディメルパルクラーン"
+},
+"Lumièrestraat": {
+"name": "リュミエレストラート"
+},
+"Theo van Goghpark": {
+"name": "テーオー・ファン・ホフパルク"
+},
+"Centrumeiland": {
+"name": "セントリュメイラント"
+},
+"Buiteneilandlaan": {
+"name": "バイテネイラントラーン"
+},
+"Franz Kafkastraat": {
+"name": "フランス・カフカーストラート"
+},
+"Oostpoort": {
+"name": "オーストポールト"
+},
+"Hogeweg": {
+"name": "ホーヘウェフ"
+},
+"Hugo de Vrieslaan": {
+"name": "ヒュホー・デ・フリスラーン"
+},
+"Kruislaan": {
+"name": "クライスラーン"
+},
+"Brinkstraat": {
+"name": "ブリングクストラート"
+},
+"Arent Krijtsstraat": {
+"name": "アーレント・クレイツストラート"
+},
+"Diemerbrug": {
+"name": "ディメルブルフ"
+},
+"Molenweg": {
+"name": "モーレンウェフ"
+},
+"Karselaan": {
+"name": "カルセラーン"
+},
+"Amsterdamseweg": {
+"name": "アムステルダムセウェフ"
+},
+"Koenenkade": {
+"name": "クネンカーデ"
+},
+"Jollenpad": {
+"name": "ヨレンパト"
+},
+"Jan Wilsbrug": {
+"name": "ヤン・ウィルスブルフ"
+},
+"Albert Cuypstraat": {
+"name": "アルベルト・キュイプストラート"
+},
+"Ceintuurbaan": {
+"name": "セインテュルバーン"
+},
+"Lutmastraat": {
+"name": "ルトマーストラート"
+},
+"Amstelkade": {
+"name": "アムステルカーデ"
+},
+"Dintelstraat": {
+"name": "ディンテルストラート"
+},
+"Drentepark": {
+"name": "ドレンテパルク"
+},
+"Amstelveen Stadshart": {
+"name": "アムステルフェーン・スタツハルト"
+},
+"Rozengracht": {
+"name": "ローゼンフラフト"
+},
+"Bloemgracht": {
+"name": "ブルムフラフト"
+},
+"Nassaukade": {
+"name": "ナサウカーデ"
+},
+"De Wittenkade": {
+"name": "デ・ウィッテンカーデ"
+},
+"Van Limburg Stirumplein": {
+"name": "ファン・リムブルフ・スティルムプレイン"
+},
+"Van Hallstraat": {
+"name": "ファン・ハルストラート"
+},
+"Flevopark": {
+"name": "フレーフォーパルク"
+},
+"Insulindeweg": {
+"name": "インシュリンデウェフ"
+},
+"Soembawastraat": {
+"name": "スンバーワーストラート"
+},
+"W. Schoutenstraat": {
+"name": "W・スハウテンストラート"
+},
+"Erasmusgracht": {
+"name": "エラスムスフラフト"
+},
+"Bos en Lommerplein": {
+"name": "ボス・ロンメルプレイン"
+},
+"Burgemeester Fockstraat": {
+"name": "ブルヘメーステル・フォクストラート"
+},
+"Burgemeester Eliasstraat": {
+"name": "ブルヘメーステル・エーリアスストラート"
+},
+"Plein '40-'45": {
+"name": "プレイン・フィールテフ・フェイフェンフィールテフ"
+},
+"Burgemeester Roëllstraat": {
+"name": "ブルヘメーステル・ローエルストラート"
+},
+"Sloterpark": {
+"name": "スローテルパルク"
+},
+"Slinge": {
+"name": "スリンゲ"
+},
+"Zuidplein": {
+"name": "南プレイン"
+},
+"Maashaven": {
+"name": "マースハーフェン"
+},
+"Rijnhaven": {
+"name": "レインハーフェン"
+},
+"Wilhelminaplein": {
+"name": "ウィルヘルミナープレイン"
+},
+"Leuvehaven": {
+"name": "レーフェハーフェン"
+},
+"Beurs": {
+"name": "ベールス"
+},
+"Stadhuis": {
+"name": "スタドハイス"
+},
+"Blijdorp": {
+"name": "ブレイドルプ"
+},
+"Melanchthonweg": {
+"name": "メーランフトンウェフ"
+},
+"Meijersplein / Airport": {
+"name": "メイイェルスプレイン空港"
+},
+"Rodenrijs": {
+"name": "ローデンレイス"
+},
+"Berkel Westpolder": {
+"name": "ベルケル・ウェストポルデル"
+},
+"Pijnacker Zuid": {
+"name": "ペイナッケル・南"
+},
+"Pijnacker Centrum": {
+"name": "ペイナッケル・中心"
+},
+"Nootdorp": {
+"name": "ノートドルプ"
+},
+"Leidschendam-Voorburg": {
+"name": "レイドスヘンダム・フォールブルフ"
+},
+"Voorburg 't Loo": {
+"name": "フォールブルフ・エト・ロー"
+},
+"Zwarte Pad": {
+"name": "ズワルテ・パト"
+},
+"Kurhaus": {
+"name": "クルハウス"
+},
+"Scheveningseslag/Beelden aan Zee": {
+"name": "スヘーフェニングセスラフ・ベールデン・アーン・ゼー"
+},
+"Badhuiskade": {
+"name": "バドハイスカーデ"
+},
+"Keizerstraat": {
+"name": "ケイゼルストラート"
+},
+"Duinstraat": {
+"name": "ダインストラート"
+},
+"Frankenslag": {
+"name": "フラングケンスラフ"
+},
+"World Forum": {
+"name": "ウォルルト・フォールム"
+},
+"Adriaan Goekooplaan": {
+"name": "アドリアーン・フコープラーン"
+},
+"Vredespaleis": {
+"name": "フレーデスパーレイス"
+},
+"Javastraat": {
+"name": "ヤーファーストラート"
+},
+"Kneuterdijk": {
+"name": "クネーテルダイク"
+},
+"Centrum": {
+"name": "中心"
+},
+"Bierkade": {
+"name": "ビルカーデ"
+},
+"Leeghwaterplein": {
+"name": "レーフォワーテルプレイン"
+},
+"Oudemansstraat": {
+"name": "アウデマンスストラート"
+},
+"Lorentzplein": {
+"name": "ローレンツプレイン"
+},
+"Broeksloot": {
+"name": "ブルクスロート"
+},
+"Herenstraat": {
+"name": "ヒーレンストラート"
+},
+"Hoornbrug": {
+"name": "ホールンブルフ"
+},
+"Broekpolder": {
+"name": "ブルクポルデル"
+},
+"'s-Gravenmade": {
+"name": "ス・フラーフェンマーデ"
+},
+"Verffabriek": {
+"name": "フェルファブリク"
+},
+"Brasserskade": {
+"name": "ブラセルスカーデ"
+},
+"Noordeinde": {
+"name": "ノールデインデ"
+},
+"Krakeelpolderweg": {
+"name": "クラーケールポルデルウェフ"
+},
+"Hovenpassage": {
+"name": "ホーフェンパサージェ"
+},
+"Martinus Nijhofflaan": {
+"name": "マルティヌス・ネイホフラーン"
+},
+"Diepenbrockstraat": {
+"name": "ディペンブロクストラート"
+},
+"Van der Slootsingel": {
+"name": "ファン・デル・スロートシンゲル"
+},
+"Sadatweg": {
+"name": "サーダトウェフ"
+},
+"Bikolaan": {
+"name": "ビコーラーン"
+},
+"Abtswoudsepark": {
+"name": "アブツワウドセパルク"
+},
+"Jonckbloetplein": {
+"name": "ヨンクブルトプレイン"
+},
+"Van Zeggelenlaan": {
+"name": "ファン・ゼヘーレンラーン"
+},
+"Heeswijkplein": {
+"name": "ヘースウェイクプレイン"
+},
+"Erasmusplein": {
+"name": "エラスムスプレイン"
+},
+"Betje Wolffstraat": {
+"name": "ベテ・ウォルフストラート"
+},
+"Hardenbroekstraat": {
+"name": "ハルデンブルクストラート"
+},
+"Loevesteinlaan": {
+"name": "ルフェステインラーン"
+},
+"Leyweg": {
+"name": "レーイウェフ"
+},
+"Leggelostraat": {
+"name": "レヘーローストラート"
+},
+"Wolweversgaarde": {
+"name": "ウォルウェフェルスハールデ"
+},
+"Revalidatiecentrum": {
+"name": "レーファーリダーティセントルム"
+},
+"Beresteinlaan": {
+"name": "ベレステインラーン"
+},
+"De Dreef": {
+"name": "デ・ドレーフ"
+},
+"Rijswijkseplein": {
+"name": "レイスウェイクセプレイン"
+},
+"Hoefkade": {
+"name": "フフカーデ"
+},
+"Haagse Markt": {
+"name": "ハーグ・マルクト"
+},
+"Delftselaan": {
+"name": "デルフツェラーン"
+},
+"Loosduinseweg": {
+"name": "ローズダインセウェフ"
+},
+"Weimarstraat": {
+"name": "ウェイマルストラート"
+},
+"Laan van Meerdervoort": {
+"name": "ラーン・ファン・ミールデルフォールト"
+},
+"Houtrust": {
+"name": "ハウトルスト"
+},
+"Statenlaan": {
+"name": "スターテンラーン"
+},
+"Doornstraat": {
+"name": "ドールンストラート"
+},
+"Vuurbaakstraat": {
+"name": "フュルバークストラート"
+},
+"Strandweg": {
+"name": "ストラントウェフ"
+},
+"Paul Krugerplein": {
+"name": "パウル・クリュヘルプレイン"
+},
+"Cartesiusstraat": {
+"name": "カルテジウスストラート"
+},
+"Copernicusplein": {
+"name": "コーペルニクスプレイン"
+},
+"Fahrenheitstraat": {
+"name": "ファッハレンヘイトストラート"
+},
+"Goudenregenstraat": {
+"name": "ハウデンレーヘンストラート"
+},
+"Goudenregenplein": {
+"name": "ハウデンレーヘンプレイン"
+},
+"Doctor van Welylaan": {
+"name": "ドクトル・ファン・ウェーリラーン"
+},
+"Tholensestraat": {
+"name": "トーレンセストラート"
+},
+"Zuiderstrand": {
+"name": "ザイテルストラント"
+},
+"Korte Voorhout": {
+"name": "コルテ・フォールハウト"
+},
+"Buitenhof": {
+"name": "バイテンホフ"
+},
+"Goudriaankade": {
+"name": "ハウドリアーンカーデ"
+},
+"Van Musschenbroekstraat": {
+"name": "ファン・ムスヘンブルクストラート"
+},
+"Wenckebachstraat": {
+"name": "ウェンケバフストラート"
+},
+"Laan van 's-Gravenmade": {
+"name": "ラーン・ファン・ス・フラーフェンマーデ"
+},
+"Laan van Ypenburg": {
+"name": "ラーン・ファン・イペンブルフ"
+},
+"Plesmanlaan": {
+"name": "プレスマンラーン"
+},
+"Scholekstersingel": {
+"name": "スホーレクステルシンゲル"
+},
+"Gruttosingel": {
+"name": "フルットーシンゲル"
+},
+"Nootdorp Centrum": {
+"name": "ノートドルプ・中心"
+},
+"Kalvermarkt-Stadhuis": {
+"name": "カルフェルマルクト・スタドハイス"
+},
+"Steenwijklaan": {
+"name": "ステーヌウェイクラーン"
+},
+"Hoge Veld": {
+"name": "ホーヘ・フェルト"
+},
+"Oosteinde": {
+"name": "オーステインデ"
+},
+"Lage Veld": {
+"name": "ラーヘ・フェルト"
+},
+"Parijsplein": {
+"name": "パーレイスプレイン"
+},
+"Dorpskade": {
+"name": "ドルプスカーデ"
+},
+"Statenkwartier": {
+"name": "スターテングクワルティル"
+},
+"Frederik Hendriklaan": {
+"name": "フレーディーリク・ヘンドリクラーン"
+},
+"Kunstmuseum": {
+"name": "クンストミュゼーウム"
+},
+"Groot Hertoginnelaan": {
+"name": "フロート・ヘルトーヒンネラーン"
+},
+"Obrechtstraat": {
+"name": "オブレフトストラート"
+},
+"Zoutmanstraat": {
+"name": "ザウトマンストラート"
+},
+"Elandstraat (Oost)": {
+"name": "エーラントストラート・東"
+},
+"Torenstraat": {
+"name": "トーレンストラート"
+},
+"Gravenstraat": {
+"name": "フラーフェンストラート"
+},
+"Weteringplein": {
+"name": "ウェーティーリングプレイン"
+},
+"Van Vredenburchweg": {
+"name": "ファン・フレーデンブルフウェフ"
+},
+"Generaal Spoorlaan": {
+"name": "ヘーネラール・スポールラーン"
+},
+"Handelskade": {
+"name": "ハンデルスカーデ"
+},
+"Patentlaan": {
+"name": "パーテントラーン"
+},
+"Volmerlaan": {
+"name": "フォルメルラーン"
+},
+"Treubstraat": {
+"name": "トレープストラート"
+},
+"Bogaard stadscentrum": {
+"name": "ボハールト・スタツセントルム"
+},
+"Admiraal Helfrichsingel": {
+"name": "アドミラール・ヘルフリフシンゲル"
+},
+"Weidedreef": {
+"name": "ウェイデドレーフ"
+},
+"Aletta Jacobsstraat": {
+"name": "アーレッター・ヤーコプスストラート"
+},
+"Eikelenburg": {
+"name": "エイケレンブルフ"
+},
+"HMC Antoniushove": {
+"name": "HMC・アントーニウスホーフェ"
+},
+"Mall of The Netherlands": {
+"name": "マル・オフ・エ・ネテルランツ"
+},
+"Weigelia": {
+"name": "ウェイヘリアー"
+},
+"Oude Middenweg": {
+"name": "アウデ・ミデンウェフ"
+},
+"Klaverveld": {
+"name": "クラーフェルフェルト"
+},
+"Lanen": {
+"name": "ラーネン"
+},
+"Station Ypenburg": {
+"name": "イペンブルフ駅"
+},
+"Weidevogellaan": {
+"name": "ウェイデフォーヘルラーン"
+},
+"Ypenburg Centrum": {
+"name": "イペンブルフ・中心"
+},
+"Anthony Fokkersingel": {
+"name": "アントーニ・フォッケルシンゲル"
+},
+"Zuidpoort": {
+"name": "ザイトポールト"
+},
+"Julianalaan": {
+"name": "ユリアーナーラーン"
+},
+"Aula": {
+"name": "アウラー"
+},
+"Mekelpark": {
+"name": "メーケルパルク"
+},
+"Berlageweg": {
+"name": "ベルラージェウェフ"
+},
+"Schoemakerstraat": {
+"name": "スフマーケルストラート"
+},
+"Kraayensteinlaan": {
+"name": "クラーイエンステインラーン"
+},
+"Kapelaan Meereboerweg": {
+"name": "カーペラーン・メーレーブルウェフ"
+},
+"Loosduinse Hoofdstraat": {
+"name": "ローズダインセ・ホーフトストラート"
+},
+"Burgemeester Hovylaan": {
+"name": "ブルヘメーステル・ホーフィラーン"
+},
+"Buitentuinen": {
+"name": "バイテンタイネン"
+},
+"Walnootstraat": {
+"name": "ワルノートストラート"
+},
+"Thorbeckelaan": {
+"name": "トルベッケラーン"
+},
+"Laan van Eik en Duinen": {
+"name": "ラーン・ファン・エイク・ダイネン"
+},
+"Kamperfoeliestraat": {
+"name": "カンペルフリストラート"
+},
+"Valkenboslaan": {
+"name": "ファルケンボスラーン"
+},
+"De la Reyweg": {
+"name": "デ・ラー・レーイウェフ"
+},
+"Monstersestraat": {
+"name": "モンステルセストラート"
+},
+"HMC Westeinde": {
+"name": "HMC・ウェステインデ"
+},
+"Brouwersgracht": {
+"name": "ブラウエルスフラフト"
+},
+"Grote Markt": {
+"name": "フローテ・マルクト"
+},
+"Spui": {
+"name": "スパイ"
+},
+"Ternoot": {
+"name": "テルノート"
+},
+"Oostinje": {
+"name": "オースティニエ"
+},
+"Bruijnings Ingenhoeslaan": {
+"name": "ブライイニングス・インヘンフスラーン"
+},
+"Monseigneur van Steelaan": {
+"name": "モンセイフネール・ファン・ステーラーン"
+},
+"Prinses Beatrixlaan": {
+"name": "プリンセス・ベアトリクスラーン"
+},
+"Elzendreef": {
+"name": "エルゼンドレーフ"
+},
+"Essesteijn": {
+"name": "エセステイイン"
+},
+"Arnold Spoelplein": {
+"name": "アルノルト・スプルプレイン"
+},
+"Pisuissestraat": {
+"name": "ピザイセストラート"
+},
+"Mozartlaan": {
+"name": "モーザルトラーン"
+},
+"Heliotrooplaan": {
+"name": "ヘーリオトロープラーン"
+},
+"Muurbloemweg": {
+"name": "ミュルブルムウェフ"
+},
+"Hoefbladlaan": {
+"name": "フフブラトラーン"
+},
+"De Savornin Lohmanplein": {
+"name": "デ・サーフォルニン・ロッホマンプレイン"
+},
+"Appelstraat": {
+"name": "アッペルストラート"
+},
+"Zonnebloemstraat": {
+"name": "ゾンネブルムストラート"
+},
+"Azaleaplein": {
+"name": "アーザーレーアープレイン"
+},
+"Valkenbosplein": {
+"name": "ファルケンボスプレイン"
+},
+"Conradkade": {
+"name": "コンラトカーデ"
+},
+"Van Speijkstraat": {
+"name": "ファン・スペイイクストラート"
+},
+"Elandstraat (West)": {
+"name": "エーラントストラート・西"
+},
+"Beatrixkwartier": {
+"name": "ベアトリクスクワルティル"
+},
+"Voorweg Laag": {
+"name": "フォールウェフ・ラーフ"
+},
+"Palenstein": {
+"name": "パーレンステイン"
+},
+"Seghwaert": {
+"name": "セフォワールト"
+},
+"Leidsewallen": {
+"name": "レイドセワレン"
+},
+"De Leyens": {
+"name": "デ・レーイエンス"
+},
+"Buytenwegh": {
+"name": "ビュイテヌウェフ"
+},
+"Voorweg Hoog": {
+"name": "フォールウェフ・ホーフ"
+},
+"Meerzicht": {
+"name": "ミールジフト"
+},
+"Driemanspolder": {
+"name": "ドリマンスポルデル"
+},
+"Delftsewallen": {
+"name": "デルフツェワレン"
+},
+"Dorp": {
+"name": "ドルプ"
+},
+"Willem Dreeslaan": {
+"name": "ウィレム・ドレースラーン"
+},
+"Oosterheem": {
+"name": "オーステルヘーム"
+},
+"Javalaan": {
+"name": "ヤーファーラーン"
+},
+"Van Tuyllpark": {
+"name": "ファン・テュイルパルク"
+},
+"De Uithof": {
+"name": "デ・アイトホフ"
+},
+"Bouwlustlaan": {
+"name": "バウルストラーン"
+},
+"De Rade": {
+"name": "デ・ラーデ"
+},
+"Dedemsvaartweg": {
+"name": "デーデムスファールトウェフ"
+},
+"Zuidwoldepad": {
+"name": "ザイトゥウォルデパト"
+},
+"Leyenburg": {
+"name": "レーイエンブルフ"
+},
+"Monnickendamplein": {
+"name": "モンニッケンダムプレイン"
+},
+"Tienhovenselaan": {
+"name": "ティンホーフェンセラーン"
+},
+"Dierenselaan": {
+"name": "ディレンセラーン"
+},
+"Nunspeetlaan": {
+"name": "ヌンスペートラーン"
+},
+"Vaillantlaan": {
+"name": "ファイラントラーン"
+},
+"Om en Bij": {
+"name": "オム・ベイ"
+},
+"Stuyvesantplein": {
+"name": "ステュイフェザントプレイン"
+},
+"Carel Reinierszkade": {
+"name": "カーレル・レイニルスカーデ"
+},
+"Reigersbergenweg": {
+"name": "レイヘルズベルヘンウェフ"
+},
+"Vlamenburg": {
+"name": "フラーメンブルフ"
+},
+"Hofzichtlaan": {
+"name": "ホフジフトラーン"
+},
+"Margarethaland": {
+"name": "マルハーレターラント"
+},
+"Station Mariahoeve": {
+"name": "マーリアーフフェ駅"
+},
+"Burgemeester Kolfschotenlaan": {
+"name": "ブルヘメーステル・コルフスホーテンラーン"
+},
+"Kastelenring": {
+"name": "カステレンリング"
+},
+"Dillenburgsingel": {
+"name": "ディレンブルフシンゲル"
+},
+"Circustheater": {
+"name": "シルクステーアーテル"
+},
+"Nieuwe Duinweg": {
+"name": "ニーウェ・ダインウェフ"
+},
+"Wagenaarweg": {
+"name": "ワーヘナールウェフ"
+},
+"Madurodam": {
+"name": "マーデュローダム"
+},
+"Riouwstraat": {
+"name": "リアウストラート"
+},
+"Laan Copes van Cattenburch": {
+"name": "ラーン・コーペス・ファン・カッテンブルフ"
+},
+"Javabrug": {
+"name": "ヤーファーブルフ"
+},
+"Doctor Kuyperstraat": {
+"name": "ドクトル・キュイペルストラート"
+},
+"Malieveld": {
+"name": "マーリフェルト"
+},
+"Dynamostraat": {
+"name": "ディナーモーストラート"
+},
+"Anna Bijnslaan": {
+"name": "アンナー・ベインスラーン"
+},
+"Zuiderpark": {
+"name": "ザイテルパルク"
+},
+"World Forum/Johan De Wittlaan": {
+"name": "ウォルルト・フォールム・ヨーハン・デ・ウィトラーン"
+},
+"WKZ/PMC": {
+"name": "WKZ・PMC"
+},
+"UMC Utrecht": {
+"name": "UMC・ユトレヒト"
+},
+"Heidelberglaan": {
+"name": "ヘイデルベルフラーン"
+},
+"Padualaan": {
+"name": "パーデュアーラーン"
+},
+"De Kromme Rijn": {
+"name": "デ・クロンメ・レイン"
+},
+"Stadion Galgenwaard": {
+"name": "ハルヘノワールトスタジアム"
+},
+"Station Vaartsche Rijn": {
+"name": "ファールツェ・レイン駅"
+},
+"CS Centrumzijde": {
+"name": "CS・中心ゼイデ"
+},
+"CS Jaarbeursplein": {
+"name": "CS・ヤールベールスプレイン"
+},
+"Graadt van Roggenweg": {
+"name": "フラート・ファン・ロヘンウェフ"
+},
+"24 Oktoberplein-Zuid": {
+"name": "24・オクトーベルプレイン・南"
+},
+"Winkelcentrum Kanaleneiland": {
+"name": "ウィングケルセントルム・カーナーレーネイラント"
+},
+"Vasco da Gamalaan": {
+"name": "ファスコー・ダー・ハーマーラーン"
+},
+"Kanaleneiland-Zuid": {
+"name": "カーナーレーネイラント・南"
+},
+"P+R Westraven": {
+"name": "P+R・ウェストラーフェン"
+},
+"Zuilenstein": {
+"name": "ザイレンステイン"
+},
+"Batau Noord": {
+"name": "バータウ・北"
+},
+"Wijkersloot": {
+"name": "ウェイケルスロート"
+},
+"Nieuwegein City": {
+"name": "ニウェヘイン・シティ"
+},
+"Merwestein": {
+"name": "メルウェステイン"
+},
+"Fokkesteeg": {
+"name": "フォッケステーフ"
+},
+"Wiersdijk": {
+"name": "ウィルスダイク"
+},
+"Nieuwegein-Zuid": {
+"name": "ニウェヘイン・南"
+},
+"Sint Antonius Ziekenhuis": {
+"name": "シント・アントーニウス病院"
+},
+"Doorslag": {
+"name": "ドールスラフ"
+},
+"Hooghe Waerd": {
+"name": "ホーフヘ・ワールト"
+},
+"Clinckhoeff": {
+"name": "クリンクフフ"
+},
+"Eiteren": {
+"name": "エイティーレン"
+},
+"Achterveld": {
+"name": "アフテルフェルト"
+},
+"Binnenstad": {
+"name": "ビンネンスタト"
+},
+"IJsselstein-Zuid": {
+"name": "エイセルステイン・南"
+},
+"Romeynshof": {
+"name": "ローメインスホフ"
+},
+"Graskruid": {
+"name": "フラスクライト"
+},
+"Oosterflank": {
+"name": "オーステルフラングク"
+},
+"Prinsenlaan": {
+"name": "プリンセンラーン"
+},
+"Schenkel": {
+"name": "スヘングケル"
+},
+"Capelsebrug": {
+"name": "カーペルセブルフ"
+},
+"Voorschoterlaan": {
+"name": "フォールスホーテルラーン"
+},
+"Gerdesiaweg": {
+"name": "ヘルデジアーウェフ"
+},
+"Oostplein": {
+"name": "東プレイン"
+},
+"Blaak": {
+"name": "ブラーク"
+},
+"Eendrachtsplein": {
+"name": "エーンドラフツプレイン"
+},
+"Dijkzigt": {
+"name": "デイクジフト"
+},
+"Coolhaven": {
+"name": "コールハーフェン"
+},
+"Delfshaven": {
+"name": "デルフスハーフェン"
+},
+"Marconiplein": {
+"name": "マルコーニプレイン"
+},
+"De Tochten": {
+"name": "デ・トフテン"
+},
+"Ambachtsland": {
+"name": "アンバフツラント"
+},
+"Nieuw Verlaat": {
+"name": "ニュー・フェルラート"
+},
+"Hesseplaats": {
+"name": "ヘセプラーツ"
+},
+"Schiedam Nieuwland": {
+"name": "スヒダム・ニウラント"
+},
+"Vlaardingen Oost": {
+"name": "フラールディンゲン・東"
+},
+"Vlaardingen Centrum": {
+"name": "フラールディンゲン・中心"
+},
+"Maassluis Centrum": {
+"name": "マースライス・中心"
+},
+"Maassluis West": {
+"name": "マースライス・西"
+},
+"Steendijkpolder": {
+"name": "ステーンデイクポルデル"
+},
+"Hoek van Holland Haven": {
+"name": "フク・ファン・ホラント港"
+},
+"Heemraadlaan": {
+"name": "ヘームラートラーン"
+},
+"Spijkenisse Centrum": {
+"name": "スペイケニセ・中心"
+},
+"Zalmplaat": {
+"name": "ザルンプラート"
+},
+"Hoogvliet": {
+"name": "ホーッフリト"
+},
+"Tussenwater": {
+"name": "トゥセノワーテル"
+},
+"Pernis": {
+"name": "ペルニス"
+},
+"Vijfsluizen": {
+"name": "フェイフスライゼン"
+},
+"Troelstralaan": {
+"name": "トルルストラーラーン"
+},
+"Parkweg": {
+"name": "パルクウェフ"
+},
+"Slotlaan": {
+"name": "スロトラーン"
+},
+"Capelle Centrum": {
+"name": "カーペレ・中心"
+},
+"De Terp": {
+"name": "デ・テルプ"
+},
+"Poortugaal": {
+"name": "ポールテュハール"
+},
+"Rhoon": {
+"name": "ルホーン"
+},
+"Opstelspoor De Esch": {
+"name": "オプステルスポール・デ・エス"
+},
+"Nesserdijk": {
+"name": "ネセルダイク"
+},
+"Lage Filterweg": {
+"name": "ラーヘ・フィルテルウェフ"
+},
+"Oude Plantage": {
+"name": "アウデ・プランタージェ"
+},
+"Woudestein": {
+"name": "ワウデステイン"
+},
+"Avenue Concordia": {
+"name": "アーフェニュエ・コンコルディアー"
+},
+"Willem Ruyslaan": {
+"name": "ウィレム・リュイスラーン"
+},
+"Burgemeester van Walsumweg": {
+"name": "ブルヘメーステル・ファン・ワルスムウェフ"
+},
+"Station Blaak": {
+"name": "ブラーク駅"
+},
+"Weena": {
+"name": "ウェーナー"
+},
+"Kruisplein": {
+"name": "クライスプレイン"
+},
+"Tiendplein": {
+"name": "ティントプレイン"
+},
+"1e Middellandstraat": {
+"name": "イールステエー・ミデラントストラート"
+},
+"Vierambachtsstraat": {
+"name": "フィランバフツストラート"
+},
+"Mathenesserplein": {
+"name": "マテネセルプレイン"
+},
+"Mathenesserbrug": {
+"name": "マテネセルブルフ"
+},
+"P.C. Hooftplein": {
+"name": "P・C・ホーフトプレイン"
+},
+"Het Witte Dorp": {
+"name": "ヘット・ウィッテ・ドルプ"
+},
+"Hogenbanweg": {
+"name": "ホーヘンバンウェフ"
+},
+"Rotterdamsedijk": {
+"name": "ロッテルダムセダイク"
+},
+"Koemarkt": {
+"name": "クマルクト"
+},
+"Broersvest": {
+"name": "ブルルスフェスト"
+},
+"Station Schiedam Centrum": {
+"name": "スヒダム・中心駅"
+},
+"'s-Gravelandseweg": {
+"name": "ス・フラーフェランドセウェフ"
+},
+"Piersonstraat": {
+"name": "ピルソンストラート"
+},
+"Station Nieuwland": {
+"name": "ニウラント駅"
+},
+"Hof van Spaland": {
+"name": "ホフ・ファン・スパーラント"
+},
+"Bachplein": {
+"name": "バフプレイン"
+},
+"Schubertplein": {
+"name": "スヒュベルトプレイン"
+},
+"Parijslaan": {
+"name": "パーレイスラーン"
+},
+"Over de Dammen": {
+"name": "オーフェル・デ・ダンメン"
+},
+"De Loper": {
+"name": "デ・ローペル"
+},
+"Holysingel": {
+"name": "ホーリシンゲル"
+},
+"Willemsplein": {
+"name": "ウィレムスプレイン"
+},
+"Westplein": {
+"name": "西プレイン"
+},
+"Vasteland": {
+"name": "ファステラント"
+},
+"Lijnbaan": {
+"name": "レインバーン"
+},
+"Bloemkwekersstraat": {
+"name": "ブルムクウェケルスストラート"
+},
+"Mathenesserlaan": {
+"name": "マテネセルラーン"
+},
+"'s-Gravendijkwal": {
+"name": "ス・フラーフェンデイクワル"
+},
+"Claes de Vrieselaan": {
+"name": "クラース・デ・フリゼラーン"
+},
+"Heemraadsplein": {
+"name": "ヘームラーツプレイン"
+},
+"Spanjaardstraat": {
+"name": "スパニャールトストラート"
+},
+"Schiemond": {
+"name": "スヒモント"
+},
+"Oostkousdijk": {
+"name": "オーストカウスダイク"
+},
+"Pieter de Hoochweg": {
+"name": "ピテル・デ・ホーフウェフ"
+},
+"Euromast": {
+"name": "エーローマスト"
+},
+"Kievitslaan": {
+"name": "キフィツラーン"
+},
+"Museumpark": {
+"name": "博物館パルク"
+},
+"Schiekade": {
+"name": "スヒカーデ"
+},
+"Walenburgerweg": {
+"name": "ワーレンブルヘルウェフ"
+},
+"Van den Hoonaardstraat": {
+"name": "ファン・デン・ホーナールトストラート"
+},
+"Zwaanshals": {
+"name": "ズワーンスハルス"
+},
+"Zaagmolenbrug": {
+"name": "ザーフモーレンブルフ"
+},
+"Noorderbrug": {
+"name": "ノールデルブルフ"
+},
+"Kipstraat": {
+"name": "キプストラート"
+},
+"Willemskade": {
+"name": "ウィレムスカーデ"
+},
+"Boeier": {
+"name": "ブイェル"
+},
+"Harreweg": {
+"name": "ハレウェフ"
+},
+"Lodewijk Pincoffsweg": {
+"name": "ローデワイク・ピンコフスウェフ"
+},
+"Vuurplaat": {
+"name": "フュルプラート"
+},
+"Varkenoordseviaduct": {
+"name": "ファルケノールドセフィアードゥクト"
+},
+"Stadion Feyenoord": {
+"name": "フェーイエーノールトスタジアム"
+},
+"Noorderhelling": {
+"name": "ノールデルヘリング"
+},
+"Dwarsdijk": {
+"name": "ドワルスダイク"
+},
+"Adriaan Volkerlaan": {
+"name": "アドリアーン・フォルケルラーン"
+},
+"Prinsenplein": {
+"name": "プリンセンプレイン"
+},
+"Keizerswaard": {
+"name": "ケイゼルスワールト"
+},
+"Akkeroord": {
+"name": "アッキーロールト"
+},
+"P+R Beverwaard": {
+"name": "P+R・ベーフェロワールト"
+},
+"Grote Hagen": {
+"name": "フローテ・ハーヘン"
+},
+"Bredenoord": {
+"name": "ブレーデノールト"
+},
+"Kerstendijk": {
+"name": "ケルステンダイク"
+},
+"Kreekhuizenlaan": {
+"name": "クレークハイゼンラーン"
+},
+"Station Lombardijen": {
+"name": "ロンバルデイエン駅"
+},
+"Molenvliet": {
+"name": "モーレンフリト"
+},
+"Smeetslandsedijk": {
+"name": "スメーツランドセダイク"
+},
+"Beukendaal": {
+"name": "ベーケンダール"
+},
+"Breeplein": {
+"name": "ブレープレイン"
+},
+"Randweg": {
+"name": "ラントウェフ"
+},
+"Hillevliet": {
+"name": "ヒレフリト"
+},
+"Putsebocht": {
+"name": "プツェボフト"
+},
+"Brielselaan": {
+"name": "ブリルセラーン"
+},
+"Pleinweg": {
+"name": "プレインウェフ"
+},
+"Dorpsweg": {
+"name": "ドルプスウェフ"
+},
+"Frans Bekkerstraat": {
+"name": "フランス・ベッケルストラート"
+},
+"Van Blommesteynweg": {
+"name": "ファン・ブロンメステーインウェフ"
+},
+"Kromme Zandweg": {
+"name": "クロンメ・ザントウェフ"
+},
+"Limbrichthoek": {
+"name": "リンブリフトゥク"
+},
+"Beverwaardseweg": {
+"name": "ベーフェロワールドセウェフ"
+},
+"Schinnenbaan": {
+"name": "スヒンネンバーン"
+},
+"Oude Watering": {
+"name": "アウデ・ワーテリング"
+},
+"Croystraat": {
+"name": "クローイストラート"
+},
+"Burgemeester Van Kempensingel": {
+"name": "ブルヘメーステル・ファン・ケンペンシンゲル"
+},
+"De Montignyplein": {
+"name": "デ・モンティフニプレイン"
+},
+"Liduinaplein": {
+"name": "リダイナープレイン"
+},
+"Bergse Dorpsstraat": {
+"name": "ベルフセー・ドルプスストラート"
+},
+"C.N.A. Looslaan": {
+"name": "C・N・A・ロースラーン"
+},
+"Bergse Plaslaan": {
+"name": "ベルフセー・プラスラーン"
+},
+"Lommerrijk": {
+"name": "ロンメレイク"
+},
+"Kootsekade": {
+"name": "コーツェカーデ"
+},
+"Soetendaalseweg": {
+"name": "ステンダールセウェフ"
+},
+"Eudokiaplein": {
+"name": "エードーキアープレイン"
+},
+"Noordsingel": {
+"name": "北シンゲル"
+},
+"Heer Bokelweg": {
+"name": "ヒール・ボーケルウェフ"
+},
+"Beijerlandselaan": {
+"name": "ベエイエルランドセラーン"
+},
+"Sandelingplein": {
+"name": "サンデリングプレイン"
+},
+"Groene Hilledijk": {
+"name": "フルネ・ヒレダイク"
+},
+"Paasweide": {
+"name": "パースウェイデ"
+},
+"Langenhorst": {
+"name": "ランゲンホルスト"
+},
+"Vrijenburgerbos": {
+"name": "フレイエンブルヘルボス"
+},
+"Vrijenburg": {
+"name": "フレイエンブルフ"
+},
+"Meerwede": {
+"name": "ミールウェーデ"
+},
+"Middeldijkerplein": {
+"name": "ミデルデイケルプレイン"
+},
+"Waterkant": {
+"name": "ワーテルカント"
+},
+"Opstelspoor Carnisselande": {
+"name": "オプステルスポール・カルニセーランデ"
+},
+"Kleiweg": {
+"name": "クレイウェフ"
+},
+"Bergpolderplein": {
+"name": "ベルフポルデルプレイン"
+},
+"Crooswijksestraat": {
+"name": "クロースウェイクセストラート"
+},
+"Boezemstraat": {
+"name": "ブゼムストラート"
+},
+"Boezemsingel": {
+"name": "ブゼムシンゲル"
+},
+"Vlietlaan": {
+"name": "フリトラーン"
+},
+"Jericholaan": {
+"name": "イーリホーラーン"
+},
+"Mecklenburglaan": {
+"name": "メクレンブルフラーン"
+},
+"Essenlaan": {
+"name": "エセンラーン"
+},
+"'s-Gravenwetering": {
+"name": "ス・フラーフェヌウェティーリング"
+},
+"Erasmus Universiteit": {
+"name": "エラスムス大学"
+},
+"Burgemeester Oudlaan": {
+"name": "ブルヘメーステル・アウトラーン"
+},
+"Spartastraat": {
+"name": "スパルターストラート"
+},
+"Huygensstraat": {
+"name": "ヒュイヘンスストラート"
+},
+"Zeilmakersstraat": {
+"name": "ゼイルマーケルスストラート"
+},
+"Van Duylstraat": {
+"name": "ファン・デュイルストラート"
+},
+"Schieweg": {
+"name": "スヒウェフ"
+},
+"Franciscus Gasthuis": {
+"name": "フランシスクス・ハストハイス"
+},
+"Teldersweg": {
+"name": "テルデルスウェフ"
+},
+"Wilgenlei": {
+"name": "ウィルヘンレイ"
+},
+"Meidoornweide": {
+"name": "メイドールヌウェイデ"
+},
+"Larikslaan": {
+"name": "ラーリクスラーン"
+},
+"Peppelweg": {
+"name": "ペッペルウェフ"
+},
+"Wilgenplaslaan": {
+"name": "ウィルヘンプラスラーン"
+},
+"Monorail": {
+"name": "モーノーライル"
+},
+"Rotterdam Blaak": {
+"name": "ロッテルダム・ブラーク"
+},
+"IJmuiden Casembrootstraat": {
+"name": "エイマイデン・カーゼンブロートストラート"
+},
+"Noorddijk": {
+"name": "北ダイク"
+},
+"Rijswijkseplein - Station HS": {
+"name": "レイスウェイクセプレイン・駅・HS"
+},
+"Station Exloo": {
+"name": "エクスロー駅"
+},
+"Ter Apel Rijksgrens": {
+"name": "テル・アーペル・レイクスフレンス"
+},
+"tramhalte": {
+"name": "トラムハルテ"
+},
+"Haaksbergen": {
+"name": "ハークズベルヘン"
+},
+"Halte Wolfersveen": {
+"name": "ハルテ・ウォルフェルスフェーン"
+},
+"Oudelande": {
+"name": "アウデランデ"
+},
+"Station Baarle-Nassau-Grens": {
+"name": "バールレ・ナサウ・フレンス駅"
+},
+"Broek in Waterland": {
+"name": "ブルク・イン・ワーテルラント"
+},
+"Purmerend Tramplein": {
+"name": "プルミーレント・トラムプレイン"
+},
+"Vm. Station Roodeschool": {
+"name": "フェーエム・駅・ローデスホール"
+},
+"Barneveld Centrum": {
+"name": "バルネフェルト・中心"
+},
+"Eindhoven Stadion": {
+"name": "アイントホーフェンスタジアム"
+},
+"Geleen-Lutterade": {
+"name": "ヘレーン・ルッティーラーデ"
+},
+"S1 Berkenrode": {
+"name": "S1・ベルケンローデ"
+},
+"S2 Aole Compas": {
+"name": "S2・アーオーレ・コンパス"
+},
+"S2' Aole Compas": {
+"name": "ストゥウェー・アーオーレ・コンパス"
+},
+"S3 Bargermond": {
+"name": "S3・バルヘルモント"
+},
+"S4 Twee Provinciën": {
+"name": "S4・トゥウェー・プローフィンシェン"
+},
+"S5 Hoogveengebied": {
+"name": "S5・ホーッフェーンゲビト"
+},
+"Platteland": {
+"name": "プラテラント"
+},
+"Depot": {
+"name": "車庫"
+},
+"Museum": {
+"name": "博物館"
+},
+"Valkenburg ZH": {
+"name": "ファルケンブルフ・ZH"
+},
+"Wassenaarse Wetering/Zandwinning": {
+"name": "ワセナールセ・ウェーティーリング・ザンドゥインニング"
+},
+"Nijmegen": {
+"name": "ナイメーヘン"
+},
+"Vught": {
+"name": "フフト"
+},
+"Marnixstraat": {
+"name": "マルニクスストラート"
+},
+"Wijttenbachstraat": {
+"name": "ウェイッテンバフストラート"
+},
+"Delflandseweg": {
+"name": "デルフランドセウェフ"
+},
+"Benthuizerstraat": {
+"name": "ベンタイゼルストラート"
+},
+"Bentinckplein": {
+"name": "ベンティンクプレイン"
+},
+"Blijdorp Metro": {
+"name": "ブレイドルプ・地下鉄"
+},
+"Boezemweg": {
+"name": "ブゼムウェフ"
+},
+"Diergaarde Blijdorp": {
+"name": "ディルハールデ・ブレイドルプ"
+},
+"Hooidrift": {
+"name": "ホーイドリフト"
+},
+"Nieuwe Binnenweg": {
+"name": "ニーウェ・ビンネンウェフ"
+},
+"Ruilstraat": {
+"name": "ライルストラート"
+},
+"Vroesenpark": {
+"name": "フルゼンパルク"
+},
+"Westerstraat": {
+"name": "ウェステルストラート"
+},
+"Artis/Holocaustmuseum": {
+"name": "アルティス・ホーローカウストミュゼーウム"
+},
+"Curaçaostraat": {
+"name": "キュラーカウストラート"
+},
+"Diensthalte Vaessen": {
+"name": "ディンスタルテ・ファーセン"
+},
+"Emmastraat": {
+"name": "エンマーストラート"
+},
+"Entree": {
+"name": "エントレー"
+},
+"Erven": {
+"name": "エルフェン"
+},
+"Landgoed": {
+"name": "ランドフト"
+},
+"Lint - Tuinen": {
+"name": "リント・タイネン"
+},
+"Marie Heinekenplein": {
+"name": "マーリ・ヘイネーケンプレイン"
+},
+"Muntplein": {
+"name": "ムントプレイン"
+},
+"Plantage Parklaan": {
+"name": "プランタージェ・パルクラーン"
+},
+"Roetersstraat": {
+"name": "ルテルスストラート"
+},
+"Westermarkt": {
+"name": "ウェステルマルクト"
+},
+"Centraal Station/Schedeldoekshaven": {
+"name": "スヘーデルドゥクスハーフェン中央駅"
+},
+"Johan De Wittlaan": {
+"name": "ヨーハン・デ・ウィトラーン"
+},
+"Prinsegracht": {
+"name": "プリンセフラフト"
+},
+"Den Helder Zuid": {
+"name": "デン・ヘルデル・南"
+},
+"Anna Paulowna": {
+"name": "アンナー・パウロウナー"
+},
+"Schagen": {
+"name": "スハーヘン"
+},
+"Alkmaar Noord": {
+"name": "アルクマール・北"
+},
+"Heerhugowaard": {
+"name": "ヒールヒュホワールト"
+},
+"Heiloo": {
+"name": "ヘイロー"
+},
+"Onze Lieve Vrouwe ter Nood": {
+"name": "オンゼ・リフェ・フラウエ・テル・ノート"
+},
+"Obdam": {
+"name": "オブダム"
+},
+"Castricum": {
+"name": "カストリクム"
+},
+"Grou-Jirnsum": {
+"name": "フラウ・イルンスム"
+},
+"Heemskerk": {
+"name": "ヘームスケルク"
+},
+"Beverwijk": {
+"name": "ベーフェルワイク"
+},
+"Akkrum": {
+"name": "アクルム"
+},
+"Driehuis": {
+"name": "ドリハイス"
+},
+"Santpoort Noord": {
+"name": "サントポールト・北"
+},
+"Hoorn Kersenboogerd": {
+"name": "ホールン・ケルセンボーヘルト"
+},
+"Zandvoort aan Zee": {
+"name": "ザンドフォールト・アーン・ゼー"
+},
+"Santpoort Zuid": {
+"name": "サントポールト・南"
+},
+"Hoogkarspel": {
+"name": "ホーフカルスペル"
+},
+"Bloemendaal": {
+"name": "ブルメンダール"
+},
+"Overveen": {
+"name": "オーフェルフェーン"
+},
+"Bovenkarspel-Grootebroek": {
+"name": "ボーフェンカルスペル・フローテブルク"
+},
+"Bovenkarspel Flora": {
+"name": "ボーフェンカルスペル・フローラー"
+},
+"Enkhuizen": {
+"name": "エンクハイゼン"
+},
+"Purmerend": {
+"name": "プルミーレント"
+},
+"Purmerend Overwhere": {
+"name": "プルミーレント・オーフェルウヒーレ"
+},
+"Purmerend Weidevenne": {
+"name": "プルミーレント・ウェイデフェンネ"
+},
+"Zaandam Kogerveld": {
+"name": "ザーンダム・コーヘルフェルト"
+},
+"Leiden Lammenschans": {
+"name": "ライデン・ランメンスハンス"
+},
+"Alphen aan den Rijn": {
+"name": "アルプヘン・アーン・デン・レイン"
+},
+"Amsterdam Amstel": {
+"name": "アムステルダム・アムステル"
+},
+"'s-Gravenpolder-'s-Heer Abtskerke": {
+"name": "ス・フラーフェンポルデル・ス・ヒール・アプツケルケ"
+},
+"Abcoude": {
+"name": "アブカウデ"
+},
+"Amsterdam Holendrecht": {
+"name": "アムステルダム・ホーレンドレフト"
+},
+"Baarland": {
+"name": "バールラント"
+},
+"Bodegraven": {
+"name": "ボーデフラーフェン"
+},
+"Boskoop": {
+"name": "ボスコープ"
+},
+"Boskoop Snijdelwijk": {
+"name": "ボスコープ・スネイデルワイク"
+},
+"Goes (SGB)": {
+"name": "フス・SGB"
+},
+"Hoedekenskerke": {
+"name": "フデケンスケルケ"
+},
+"Kwadendamme": {
+"name": "クワーデンダンメ"
+},
+"Nisse": {
+"name": "ニセ"
+},
+"Pluimweide": {
+"name": "プライムウェイデ"
+},
+"Waddinxveen": {
+"name": "ワディンクスフェーン"
+},
+"Waddinxveen Noord": {
+"name": "ワディンクスフェーン・北"
+},
+"Waddinxveen Triangel": {
+"name": "ワディンクスフェーン・トリアンゲル"
+},
+"Breukelen": {
+"name": "ブレーケーレン"
+},
+"Etten-Leur": {
+"name": "エッテン・レール"
+},
+"Maarssen": {
+"name": "マールセン"
+},
+"Oudenbosch": {
+"name": "アウデンボス"
+},
+"Roosendaal": {
+"name": "ローゼンダール"
+},
+"Treinstation Ossendrecht": {
+"name": "トレインスターション・オセンドレフト"
+},
+"Utrecht Zuilen": {
+"name": "ユトレヒト・ザイレン"
+},
+"Zevenbergen": {
+"name": "ゼーフェンベルヘン"
+},
+"Bilthoven": {
+"name": "ビルトーフェン"
+},
+"Utrecht Centraal": {
+"name": "ユトレヒト中央駅"
+},
+"Utrecht Lunetten": {
+"name": "ユトレヒト・リュネッテン"
+},
+"Utrecht Overvecht": {
+"name": "ユトレヒト・オーフェルフェフト"
+},
+"Utrecht Vaartsche Rijn": {
+"name": "ユトレヒト・ファールツェ・レイン"
+},
+"Heerenveen": {
+"name": "ヒーレンフェーン"
+},
+"Heerenveen IJsstadion": {
+"name": "ヒーレンフェーン・エイスターディオン"
+},
+"Den Dolder": {
+"name": "デン・ドルデル"
+},
+"Breda": {
+"name": "ブレダ"
+},
+"Bunnik": {
+"name": "ブンニク"
+},
+"Houten": {
+"name": "ハウテン"
+},
+"Houten Castellum": {
+"name": "ハウテン・カステルム"
+},
+"Driebergen-Zeist": {
+"name": "ドリベルヘン・ゼイスト"
+},
+"Culemborg": {
+"name": "キュレンボルフ"
+},
+"Wolvega": {
+"name": "ウォルフェーハー"
+},
+"Hoevelaken": {
+"name": "フフェラーケン"
+},
+"Gilze-Rijen": {
+"name": "ヒルゼ・レイエン"
+},
+"Maarn": {
+"name": "マールン"
+},
+"Steenwijk": {
+"name": "ステーンワイク"
+},
+"Haren": {
+"name": "ハーレン"
+},
+"Assen": {
+"name": "アセン"
+},
+"Beilen": {
+"name": "ベイレン"
+},
+"Musselkanaal": {
+"name": "ムセルカーナール"
+},
+"Emmen": {
+"name": "エンメン"
+},
+"Emmen Zuid": {
+"name": "エンメン・南"
+},
+"Hoogeveen": {
+"name": "ホーヘフェーン"
+},
+"Nieuw Amsterdam": {
+"name": "ニュー・アムステルダム"
+},
+"Coevorden": {
+"name": "クフォルデン"
+},
+"Dalen": {
+"name": "ダーレン"
+},
+"Gramsbergen": {
+"name": "フラムズベルヘン"
+},
+"Hardenberg": {
+"name": "ハルデンベルフ"
+},
+"Aalten": {
+"name": "アールテン"
+},
+"Almelo": {
+"name": "アルメロ"
+},
+"Almelo de Riet": {
+"name": "アルメロ・デ・リト"
+},
+"Apeldoorn": {
+"name": "アペルドールン"
+},
+"Apeldoorn De Maten": {
+"name": "アペルドールン・デ・マーテン"
+},
+"Apeldoorn Osseveld": {
+"name": "アペルドールン・オセフェルト"
+},
+"Arnhem Centraal": {
+"name": "アーネム中央駅"
+},
+"Arnhem Velperpoort": {
+"name": "アーネム・フェルペルポールト"
+},
+"Arnhem Zuid": {
+"name": "アーネム・南"
+},
+"Barneveld Noord": {
+"name": "バルネフェルト・北"
+},
+"Barneveld Zuid": {
+"name": "バルネフェルト・南"
+},
+"Beek-Elsloo": {
+"name": "ベーク・エルスロー"
+},
+"Best": {
+"name": "ベスト"
+},
+"Blerick": {
+"name": "ブリーリク"
+},
+"Borne": {
+"name": "ボルネ"
+},
+"Boxtel": {
+"name": "ボクステル"
+},
+"Bunde": {
+"name": "ブンデ"
+},
+"Chevremont": {
+"name": "シェフレモント"
+},
+"Daarlerveen": {
+"name": "ダールレルフェーン"
+},
+"Dalfsen": {
+"name": "ダルフセン"
+},
+"Deventer Colmschate": {
+"name": "デーフェンテル・コルムスハーテ"
+},
+"Didam": {
+"name": "ディダム"
+},
+"Doetinchem": {
+"name": "ドゥティンクヘム"
+},
+"Doetinchem De Huet": {
+"name": "ドゥティンクヘム・デ・ヒュエト"
+},
+"Duiven": {
+"name": "ダイフェン"
+},
+"Echt": {
+"name": "エフト"
+},
+"Ede Centrum": {
+"name": "エーデ・中心"
+},
+"Ede-Wageningen": {
+"name": "エーデ・ワーヘニンゲン"
+},
+"Eijsden": {
+"name": "エイイズデン"
+},
+"Eindhoven Strijp-S": {
+"name": "アイントホーフェン・ストレイプ・S"
+},
+"Enschede": {
+"name": "エンスヘデ"
+},
+"Enschede De Eschmarke": {
+"name": "エンスヘデ・デ・エスフマルケ"
+},
+"Enschede Kennispark": {
+"name": "エンスヘデ・ケンニスパルク"
+},
+"Eygelshoven": {
+"name": "エーイヘルスホーフェン"
+},
+"Eygelshoven Markt": {
+"name": "エーイヘルスホーフェン・マルクト"
+},
+"Gaanderen": {
+"name": "ハーンディーレン"
+},
+"Geldrop": {
+"name": "ヘルドロプ"
+},
+"Geleen Oost": {
+"name": "ヘレーン・東"
+},
+"Glanerbrug": {
+"name": "フラーネルブルフ"
+},
+"Heerlen": {
+"name": "ヒールレン"
+},
+"Heerlen Woonboulevard": {
+"name": "ヒールレン・ウォーンバウレファルト"
+},
+"Heeze": {
+"name": "ヘーゼ"
+},
+"Heino": {
+"name": "ヘイノー"
+},
+"Helmond": {
+"name": "ヘルモント"
+},
+"Helmond 't Hout": {
+"name": "ヘルモント・エト・ハウト"
+},
+"Helmond Brandevoort": {
+"name": "ヘルモント・ブランデフォールト"
+},
+"Helmond Brouwhuis": {
+"name": "ヘルモント・ブラウハイス"
+},
+"Hengelo": {
+"name": "ヘンゲロ"
+},
+"Hengelo Oost": {
+"name": "ヘンゲロ・東"
+},
+"Hoensbroek": {
+"name": "フンズブルク"
+},
+"Holten": {
+"name": "ホルテン"
+},
+"Horst-Sevenum": {
+"name": "ホルスト・セーフェヌム"
+},
+"Kerkrade Centrum": {
+"name": "ケルクラーデ・中心"
+},
+"Klarenbeek": {
+"name": "クラーレンベーク"
+},
+"Klimmen-Ransdaal": {
+"name": "クリンメン・ランズダール"
+},
+"Landgraaf": {
+"name": "ランドフラーフ"
+},
+"Lichtenvoorde-Groenlo": {
+"name": "リフテンフォールデ・フルンロー"
+},
+"Lunteren": {
+"name": "ルンティーレン"
+},
+"Maarheeze": {
+"name": "マールヘーゼ"
+},
+"Maastricht Brightlands": {
+"name": "マーストリヒト・ブリフトランツ"
+},
+"Mariënberg": {
+"name": "マーリエンベルフ"
+},
+"Meppel": {
+"name": "メッペル"
+},
+"Mook-Molenhoek": {
+"name": "モーク・モーレンフク"
+},
+"Nijmegen Dukenburg": {
+"name": "ナイメーヘン・デュケンブルフ"
+},
+"Nijmegen Goffert": {
+"name": "ナイメーヘン・ホフェルト"
+},
+"Nijmegen Heyendaal": {
+"name": "ナイメーヘン・ヘーイエンダール"
+},
+"Nijmegen Lent": {
+"name": "ナイメーヘン・レント"
+},
+"Nijverdal": {
+"name": "ネイフェルダル"
+},
+"Nuth": {
+"name": "ヌト"
+},
+"Oisterwijk": {
+"name": "オーイステルワイク"
+},
+"Oldenzaal": {
+"name": "オルデンザール"
+},
+"Ommen": {
+"name": "オンメン"
+},
+"Oosterbeek": {
+"name": "オーステルベーク"
+},
+"Oss": {
+"name": "オッス"
+},
+"Oss West": {
+"name": "オッス・西"
+},
+"Raalte": {
+"name": "ラールテ"
+},
+"Ravenstein": {
+"name": "ラーフェンステイン"
+},
+"Rijssen": {
+"name": "レイセン"
+},
+"Roermond": {
+"name": "ルールモント"
+},
+"Rosmalen": {
+"name": "ロスマーレン"
+},
+"Ruurlo": {
+"name": "リュルロー"
+},
+"Schinnen": {
+"name": "スヒンネン"
+},
+"Sittard": {
+"name": "シタルト"
+},
+"Spaubeek": {
+"name": "スパウベーク"
+},
+"Susteren": {
+"name": "ススティーレン"
+},
+"Terborg": {
+"name": "テルボルフ"
+},
+"Tilburg": {
+"name": "ティルブルフ"
+},
+"Tilburg Reeshof": {
+"name": "ティルブルフ・レースホフ"
+},
+"Twello": {
+"name": "トゥウェロー"
+},
+"Varsseveld": {
+"name": "ファルセフェルト"
+},
+"Veenendaal-De Klomp": {
+"name": "フェーネンダール・デ・クロンプ"
+},
+"Voerendaal": {
+"name": "フレンダール"
+},
+"Voorst-Empe": {
+"name": "フォールスト・エンペ"
+},
+"Vorden": {
+"name": "フォルデン"
+},
+"Vriezenveen": {
+"name": "フリゼンフェーン"
+},
+"Vroomshoop": {
+"name": "フロームスホープ"
+},
+"Wehl": {
+"name": "ウェッヘル"
+},
+"Westervoort": {
+"name": "ウェステルフォールト"
+},
+"Wierden": {
+"name": "ウィルデン"
+},
+"Wijchen": {
+"name": "ウェイヘン"
+},
+"Winterswijk": {
+"name": "ウィンテルスワイク"
+},
+"Winterswijk West": {
+"name": "ウィンテルスワイク・西"
+},
+"Wolfheze": {
+"name": "ウォルフヘーゼ"
+},
+"Zaltbommel": {
+"name": "ザルトボンメル"
+},
+"Zutphen": {
+"name": "ズトフェン"
+},
+"Zwolle": {
+"name": "ズヴォレ"
+}
+},
+"dropStations": [],
+"assign": [
+{
+"match": "(?!(?:Aanloop\\ Botlekbrug|Aansluiting\\ De\\ Halm\\ kartonfabriek|Aansluiting\\ Goor\\-Zuid|Alstätte\\ \\-\\ Enschede|Amsterdam\\-Monnickendam|Amsterdam\\-Monnickendam/Purmerend|Amsterdam\\-Purmerend|Bels\\ Lijntje|Betuweroute|Botlekbrug|Brug\\ over\\ de\\ Oude\\ Maas|De\\ Buitencontour|Deel\\ traject\\ voormalige\\ tramlijn\\ Breskens\\ \\-\\ Sluis\\ \\(1925\\ \\-\\ 1949\\)|Deel\\ traject\\ voormalige\\ tramlijn\\ Breskens\\-Sluis\\ \\(1925\\ \\-\\ 1949\\)|Deeltraject\\ voormalige\\ tramlijn\\ Hoofdplaat\\ \\-\\ Pyramide\\ \\(1918\\ \\-\\ 1949\\)|Deeltraject\\ voormalige\\ tramlijn\\ IJzendijke\\ \\-\\ Drieschouwen\\ \\(1916\\ \\-\\ 1949\\)|Duits\\ Lijntje|Edam\\-Kwadijk|Efteling\\ Stoomtrein|Efteling\\ Stoomtrein\\ Maatschappij|Enschede\\-Oldenzaal|Flevolijn|Gooiboog|Gooilijn|Goudse\\ lijn|Grenzland\\-Draisine|HSL\\ Breda\\ aansluiting|HSL\\ Zevenbergsche\\ hoek\\ aansluiting|HSL\\-Zuid|Halvezolenlijntje|Hanzelijn|Havenlijn|Havenspoorlijn\\ Moerdijk|Havenspoorlijn\\ Rotterdam|Hemboog|Het\\ Duits\\ Lijntje|Heuzelspad|Hoekse\\ Lijn|IJssellijn|IJzeren\\ Rijn|Industriespoor\\ Excluton|It\\ Dockummer\\ Lokaeltsje|Jumbo\\ Express|Koningshavenbrug|Langstaatspoorlijn/Halve\\ Zolenlijn|Langstraatspoorlijn|Maaslijn|Marnelijn|Mechelen\\-Terneuzen|Meester\\ Ponsteenlaan|Mijnspoor\\ Wilhelmina|Miljoenenlijntje|Modelspoorbaan\\ Schutterspark|Museumspoorlijn\\ Buurtspoorweg|Nedersaksenlijn|Nieuwe\\ Sloelijn|Nootdorpboog|OLDO|Olielijntje|Oostelijke\\ Betuwelijn|Oosterspoorbaan|Oude\\ Lijn|Oude\\ Spoorbaan|OverijsselSpoorweg\\ Deventer\\-Ommen|Overijsselsche\\ Lokaalspoorweg\\ Deventer\\-Ommen|Overijsselse\\ Lokaalspoorweg\\ Deventer\\-Ommen\\ \\(OLDO\\)|Park\\ Oosterspoorbaan|Park\\ Oosterspoorbaan\\ Zuid|Philipslijn|Ponlijn|Purmerend\\-Alkmaar|RTM|RTM\\-trambaan|Rondrit|Santpoord\\ Noord\\-IJmuiden|Schipholboog|Schiphollijn|Schiphollijn\\ innen|Spoor\\ 11|Spoor\\ 13|Spoor\\ 2|Spoor\\ Apeldoorn\\-Dieren|Spoordijk|Spoorlijn\\ Aalsmeer\\ \\-\\ Haarlem|Spoorlijn\\ Deventer\\-Ommen|Spoorlijn\\ Groningen\\ \\-\\ Delfzijl|Spoorlijn\\ Leeuwarden\\ \\-\\ Stavoren|Spoorlijn\\ Sauwerd\\ \\-\\ Roodeschool|Spoorlijn\\ Stadskanaal\\ \\-\\ Veendam\\ \\-\\ Zuidbroek|Spoorweg\\ Apeldoorn\\-Dieren|Spoorweg\\ Deventer\\-Ommen|Staatslijn\\ B|Staatslijn\\ G|Staatslijn\\ I|Station\\ Huis\\ ter\\ Heide|Stichtse\\ Lijn|Stoomtram\\ Egmond\\ \\-Alkmaar|Stoomtramlijl\\ Wamel\\-Nijmegen|Stoomtramlijn\\ Alkmaar\\ \\-\\ Bergen\\ \\-\\ Bergen\\ aan\\ Zee|Tramlijn\\ Alkmaar\\ \\-\\ Schagen|Tramlijn\\ Barendrecht\\-Zwijndrecht|Tramlijn\\ Drachten\\ \\-\\ Groningen|Tramlijn\\ Gulpen\\ \\-\\ Wijlre|Tramlijn\\ Lievelde\\ \\-\\ Zeddam|Tramlijn\\ Maastricht\\ \\-\\ Vaals|Tramlijn\\ Philippine\\-Terneuzen\\-Zaamslag\\ van\\ de\\ ZVTM|Tramlijn\\ Schagen\\ \\-\\ Wognum/Van\\ Ewijcksluis|Tramlijn\\ Van\\ Ewijcksluis\\ \\-\\ Schagen|Tramlijn\\ Wognum\\ \\-\\ Schagen|Tramlijn\\ Zutphen\\-Emmerik|Trampad|Twentekanaallijn|Utrechtboog|Veluwelijn|Venlo\\-Wesel|Voormalig\\ tracé\\ Dinxperlo\\-Varsseveld|Voormalige\\ treinverbinding\\ Venlo\\-Wesel|Westelijke\\ Betuwelijn|Westelijke\\ Ringspoorbaan|Woldjerspoorweg|Zaanlijn|Zeeuwse\\ lijn|Zuiderkogge|Zuidwestboog\\ Meteren|deel\\ traject\\ voormalige\\ tramlijn\\ Turkijensedijk\\ \\-\\ Stroopuit\\ \\(1926\\ \\-\\ 1949\\)|helling|\\|tram\\|SHM|アムステルダム\\|subway\\|50|アムステルダム\\|subway\\|51|アムステルダム\\|subway\\|52|アムステルダム\\|subway\\|53|アムステルダム\\|subway\\|54|アムステルダム\\|tram\\|1|アムステルダム\\|tram\\|12|アムステルダム\\|tram\\|13|アムステルダム\\|tram\\|14|アムステルダム\\|tram\\|17|アムステルダム\\|tram\\|19|アムステルダム\\|tram\\|2|アムステルダム\\|tram\\|20|アムステルダム\\|tram\\|24|アムステルダム\\|tram\\|25|アムステルダム\\|tram\\|26|アムステルダム\\|tram\\|27|アムステルダム\\|tram\\|29|アムステルダム\\|tram\\|30|アムステルダム\\|tram\\|4|アムステルダム\\|tram\\|5|アムステルダム\\|tram\\|6|アムステルダム\\|tram\\|7|デン・ハーグ\\|subway\\|E|デン・ハーグ\\|tram\\|1|デン・ハーグ\\|tram\\|10|デン・ハーグ\\|tram\\|11|デン・ハーグ\\|tram\\|12|デン・ハーグ\\|tram\\|15|デン・ハーグ\\|tram\\|16|デン・ハーグ\\|tram\\|17|デン・ハーグ\\|tram\\|19|デン・ハーグ\\|tram\\|2|デン・ハーグ\\|tram\\|3|デン・ハーグ\\|tram\\|34|デン・ハーグ\\|tram\\|4|デン・ハーグ\\|tram\\|6|デン・ハーグ\\|tram\\|9|デン・ハーグ\\|tram\\|9S|デン・ハーグ\\|tram\\|Tourist\\ Tram|ユトレヒト\\|light_rail\\|20|ユトレヒト\\|light_rail\\|21|ユトレヒト\\|light_rail\\|22|ロッテルダム\\|subway\\|A|ロッテルダム\\|subway\\|B|ロッテルダム\\|subway\\|C|ロッテルダム\\|subway\\|D|ロッテルダム\\|subway\\|E|ロッテルダム\\|tram\\|1|ロッテルダム\\|tram\\|10|ロッテルダム\\|tram\\|11|ロッテルダム\\|tram\\|12|ロッテルダム\\|tram\\|2|ロッテルダム\\|tram\\|3|ロッテルダム\\|tram\\|34|ロッテルダム\\|tram\\|4|ロッテルダム\\|tram\\|5|ロッテルダム\\|tram\\|6|ロッテルダム\\|tram\\|7|ロッテルダム\\|tram\\|8|名前の登録がないモノレール（オランダ）|名前の登録がないライトレール（オランダ）|名前の登録がない地下鉄（オランダ）|名前の登録がない廃線（オランダ）|名前の登録がない引込線・専用線（オランダ）|名前の登録がない計画・建設中の線（オランダ）|名前の登録がない路面電車（オランダ）)$).*",
+"lines": [
+[
+"アムステルダム〜ユトレヒト線（ライン鉄道）",
+[
+[
+4.9003,
+52.3791
+],
+[
+4.9069,
+52.3768
+],
+[
+4.9232,
+52.3753
+],
+[
+4.9324,
+52.3718
+],
+[
+4.9331,
+52.3694
+],
+[
+4.9298,
+52.3597
+],
+[
+4.9154,
+52.3542
+],
+[
+4.9145,
+52.3505
+],
+[
+4.9221,
+52.3382
+],
+[
+4.9721,
+52.2845
+],
+[
+5.004,
+52.2484
+],
+[
+5.0069,
+52.2434
+],
+[
+5.0074,
+52.2342
+],
+[
+4.9907,
+52.1733
+],
+[
+4.991,
+52.1655
+],
+[
+4.9933,
+52.1605
+],
+[
+5.0011,
+52.1537
+],
+[
+5.105,
+52.0946
+],
+[
+5.1098,
+52.0898
+]
+]
+],
+[
+"ユトレヒト〜アーネム〜ドイツ線",
+[
+[
+5.1098,
+52.0898
+],
+[
+5.1208,
+52.0793
+],
+[
+5.1341,
+52.0744
+],
+[
+5.1424,
+52.0697
+],
+[
+5.167,
+52.0631
+],
+[
+5.3569,
+52.0661
+],
+[
+5.3673,
+52.0649
+],
+[
+5.4202,
+52.053
+],
+[
+5.5544,
+52.0493
+],
+[
+5.8262,
+51.9993
+],
+[
+5.859,
+51.9883
+],
+[
+5.8999,
+51.9849
+]
+]
+],
+[
+"アムステルダム〜アルクマール〜デン・ヘルダー線",
+[
+[
+4.9003,
+52.3791
+],
+[
+4.8753,
+52.388
+],
+[
+4.864,
+52.3892
+],
+[
+4.8222,
+52.3893
+],
+[
+4.8132,
+52.3909
+],
+[
+4.8078,
+52.3934
+],
+[
+4.8032,
+52.3993
+],
+[
+4.8036,
+52.4086
+],
+[
+4.806,
+52.4148
+],
+[
+4.8148,
+52.4277
+],
+[
+4.8158,
+52.4318
+],
+[
+4.8143,
+52.4377
+],
+[
+4.806,
+52.453
+],
+[
+4.8046,
+52.4795
+],
+[
+4.8023,
+52.4844
+],
+[
+4.7937,
+52.4891
+],
+[
+4.7763,
+52.4928
+],
+[
+4.7503,
+52.4963
+],
+[
+4.6617,
+52.5434
+],
+[
+4.6576,
+52.5481
+],
+[
+4.6589,
+52.5539
+],
+[
+4.7342,
+52.6361
+],
+[
+4.738,
+52.6377
+],
+[
+4.7571,
+52.6407
+],
+[
+4.8306,
+52.6734
+],
+[
+4.835,
+52.6766
+],
+[
+4.8381,
+52.6814
+],
+[
+4.8407,
+52.7084
+],
+[
+4.8435,
+52.7168
+],
+[
+4.8435,
+52.7269
+],
+[
+4.8346,
+52.7425
+],
+[
+4.81,
+52.7648
+],
+[
+4.8065,
+52.7719
+],
+[
+4.8012,
+52.8287
+],
+[
+4.8157,
+52.8844
+],
+[
+4.8156,
+52.8884
+],
+[
+4.8128,
+52.893
+],
+[
+4.808,
+52.8965
+],
+[
+4.7838,
+52.9034
+],
+[
+4.7776,
+52.9071
+],
+[
+4.7607,
+52.9393
+],
+[
+4.7626,
+52.9488
+],
+[
+4.7607,
+52.9567
+]
+]
+],
+[
+"ザーンダム〜エンクハイゼン線",
+[
+[
+4.8138,
+52.4387
+],
+[
+4.8068,
+52.4505
+],
+[
+4.8137,
+52.4556
+],
+[
+4.867,
+52.4623
+],
+[
+4.8738,
+52.464
+],
+[
+4.9057,
+52.4788
+],
+[
+4.928,
+52.4937
+],
+[
+4.9394,
+52.4979
+],
+[
+4.9505,
+52.5003
+],
+[
+4.9592,
+52.5089
+],
+[
+4.9852,
+52.516
+],
+[
+4.9954,
+52.5225
+],
+[
+4.9977,
+52.5282
+],
+[
+5.0043,
+52.585
+],
+[
+5.0145,
+52.6337
+],
+[
+5.0191,
+52.6385
+],
+[
+5.048,
+52.6454
+],
+[
+5.0599,
+52.6446
+],
+[
+5.0744,
+52.6479
+],
+[
+5.111,
+52.6678
+],
+[
+5.1629,
+52.6867
+],
+[
+5.2078,
+52.695
+],
+[
+5.2445,
+52.6952
+],
+[
+5.2885,
+52.6997
+]
+]
+],
+[
+"ホールン〜ヘールフーホワールト線",
+[
+[
+4.8212,
+52.6692
+],
+[
+4.8406,
+52.6778
+],
+[
+4.8469,
+52.6793
+],
+[
+4.9064,
+52.6783
+],
+[
+4.9574,
+52.6646
+],
+[
+4.9978,
+52.6559
+],
+[
+5.0371,
+52.645
+],
+[
+5.0543,
+52.6452
+]
+]
+],
+[
+"ハールレム〜アイトヘースト線・ザントフォールト線",
+[
+[
+4.6385,
+52.3882
+],
+[
+4.6274,
+52.3889
+],
+[
+4.6247,
+52.3905
+],
+[
+4.6231,
+52.3934
+],
+[
+4.6239,
+52.3971
+],
+[
+4.632,
+52.4129
+],
+[
+4.6316,
+52.4281
+],
+[
+4.6341,
+52.4381
+],
+[
+4.6383,
+52.4424
+],
+[
+4.6505,
+52.4475
+],
+[
+4.6553,
+52.4524
+],
+[
+4.6558,
+52.4558
+],
+[
+4.6509,
+52.4703
+],
+[
+4.6531,
+52.4756
+],
+[
+4.6578,
+52.4793
+],
+[
+4.6742,
+52.4853
+],
+[
+4.708,
+52.5121
+],
+[
+4.7091,
+52.5148
+],
+[
+4.7086,
+52.5172
+],
+[
+4.7029,
+52.5215
+]
+]
+],
+[
+"ハールレム〜アイトヘースト線・ザントフォールト線",
+[
+[
+4.6385,
+52.3882
+],
+[
+4.6227,
+52.388
+],
+[
+4.6066,
+52.3911
+],
+[
+4.5935,
+52.3919
+],
+[
+4.591,
+52.3907
+],
+[
+4.5852,
+52.3841
+],
+[
+4.581,
+52.3819
+],
+[
+4.5464,
+52.3748
+],
+[
+4.5372,
+52.3744
+],
+[
+4.5315,
+52.3757
+]
+]
+],
+[
+"ライデン〜ユトレヒト線",
+[
+[
+4.4822,
+52.1664
+],
+[
+4.477,
+52.1617
+],
+[
+4.4801,
+52.153
+],
+[
+4.4824,
+52.1504
+],
+[
+4.5477,
+52.1284
+],
+[
+4.5603,
+52.1255
+],
+[
+4.5808,
+52.1234
+],
+[
+4.6413,
+52.1303
+],
+[
+4.6485,
+52.1299
+],
+[
+4.6541,
+52.1276
+],
+[
+4.6642,
+52.118
+],
+[
+4.669,
+52.1154
+],
+[
+4.7193,
+52.1031
+],
+[
+4.7241,
+52.0999
+],
+[
+4.7371,
+52.0856
+],
+[
+4.7412,
+52.0829
+],
+[
+4.7691,
+52.077
+],
+[
+4.8696,
+52.071
+],
+[
+4.877,
+52.0735
+],
+[
+4.8846,
+52.0806
+],
+[
+4.8928,
+52.0851
+],
+[
+4.9505,
+52.104
+],
+[
+4.9637,
+52.1061
+],
+[
+5.1002,
+52.0965
+],
+[
+5.1051,
+52.0948
+],
+[
+5.1098,
+52.0898
+]
+]
+],
+[
+"アルフェン〜ゴーダ線",
+[
+[
+4.6571,
+52.1247
+],
+[
+4.666,
+52.1156
+],
+[
+4.6668,
+52.1131
+],
+[
+4.651,
+52.0964
+],
+[
+4.6491,
+52.0928
+],
+[
+4.6458,
+52.0718
+],
+[
+4.6498,
+52.047
+],
+[
+4.6489,
+52.012
+],
+[
+4.653,
+52.0093
+],
+[
+4.6579,
+52.0091
+],
+[
+4.6768,
+52.0177
+],
+[
+4.6853,
+52.0194
+],
+[
+4.706,
+52.0175
+]
+]
+],
+[
+"アメルスフォールト〜ズヴォレ線",
+[
+[
+5.3741,
+52.1539
+],
+[
+5.3802,
+52.1561
+],
+[
+5.4015,
+52.1733
+],
+[
+5.4514,
+52.2029
+],
+[
+5.4831,
+52.2149
+],
+[
+5.508,
+52.2317
+],
+[
+5.5527,
+52.249
+],
+[
+5.5907,
+52.2762
+],
+[
+5.601,
+52.2856
+],
+[
+5.6161,
+52.3042
+],
+[
+5.6165,
+52.3109
+],
+[
+5.6106,
+52.332
+],
+[
+5.6139,
+52.3361
+],
+[
+5.6457,
+52.3417
+],
+[
+5.6963,
+52.3432
+],
+[
+5.7072,
+52.3446
+],
+[
+5.7442,
+52.3558
+],
+[
+5.7758,
+52.3687
+],
+[
+5.8363,
+52.3826
+],
+[
+5.9239,
+52.4242
+],
+[
+5.9987,
+52.4521
+],
+[
+6.0055,
+52.4562
+],
+[
+6.0194,
+52.4704
+],
+[
+6.0458,
+52.4859
+],
+[
+6.0655,
+52.4908
+],
+[
+6.0719,
+52.4937
+],
+[
+6.0804,
+52.5062
+],
+[
+6.0849,
+52.507
+],
+[
+6.0912,
+52.5047
+]
+]
+],
+[
+"アメルスフォールト〜アペルドールン〜デーフェンテル線",
+[
+[
+5.3741,
+52.1539
+],
+[
+5.3788,
+52.1552
+],
+[
+5.3984,
+52.1703
+],
+[
+5.4075,
+52.1725
+],
+[
+5.4414,
+52.1677
+],
+[
+5.5128,
+52.1624
+],
+[
+5.5909,
+52.1622
+],
+[
+5.5986,
+52.161
+],
+[
+5.5928,
+52.1621
+],
+[
+5.6067,
+52.1627
+],
+[
+5.6715,
+52.1837
+],
+[
+5.7029,
+52.1903
+],
+[
+5.8479,
+52.2013
+],
+[
+5.8591,
+52.2004
+],
+[
+5.8779,
+52.1938
+],
+[
+5.9068,
+52.1894
+],
+[
+5.9159,
+52.1894
+],
+[
+5.9234,
+52.1913
+],
+[
+5.9604,
+52.2087
+],
+[
+5.9858,
+52.2094
+],
+[
+6.0186,
+52.2197
+],
+[
+6.0483,
+52.2308
+],
+[
+6.0965,
+52.2372
+],
+[
+6.1128,
+52.2421
+],
+[
+6.1285,
+52.2448
+],
+[
+6.1495,
+52.2578
+],
+[
+6.1536,
+52.2592
+],
+[
+6.1681,
+52.2557
+],
+[
+6.1848,
+52.2577
+],
+[
+6.1909,
+52.2558
+],
+[
+6.198,
+52.251
+],
+[
+6.2061,
+52.2502
+],
+[
+6.3032,
+52.2536
+],
+[
+6.327,
+52.2593
+],
+[
+6.3631,
+52.2738
+],
+[
+6.4549,
+52.2902
+],
+[
+6.5201,
+52.3122
+],
+[
+6.533,
+52.3199
+],
+[
+6.5761,
+52.3578
+],
+[
+6.5817,
+52.3606
+],
+[
+6.6384,
+52.3642
+],
+[
+6.6474,
+52.3619
+],
+[
+6.6545,
+52.3578
+]
+]
+],
+[
+"アルメロ〜ヘンゲロ〜エンスヘデ・ドイツ線",
+[
+[
+6.6545,
+52.3578
+],
+[
+6.6585,
+52.3543
+],
+[
+6.6603,
+52.3466
+],
+[
+6.6621,
+52.3446
+],
+[
+6.7445,
+52.3022
+],
+[
+6.7832,
+52.2641
+],
+[
+6.8041,
+52.2594
+],
+[
+6.8628,
+52.2227
+],
+[
+6.8726,
+52.2209
+],
+[
+6.8897,
+52.2223
+]
+]
+],
+[
+"アルメロ〜ヘンゲロ〜エンスヘデ・ドイツ線",
+[
+[
+6.795,
+52.2618
+],
+[
+6.8009,
+52.2618
+],
+[
+6.9095,
+52.3008
+],
+[
+6.9338,
+52.3063
+]
+]
+],
+[
+"ズヴォレ〜メッペル〜フローニンゲン線",
+[
+[
+6.0912,
+52.5047
+],
+[
+6.11,
+52.4983
+],
+[
+6.1229,
+52.4987
+],
+[
+6.1822,
+52.5271
+],
+[
+6.2414,
+52.6136
+],
+[
+6.242,
+52.617
+],
+[
+6.2396,
+52.6275
+],
+[
+6.2313,
+52.6341
+],
+[
+6.2204,
+52.6453
+],
+[
+6.2053,
+52.6561
+],
+[
+6.2023,
+52.6599
+],
+[
+6.1957,
+52.6839
+],
+[
+6.1994,
+52.6966
+],
+[
+6.202,
+52.6992
+],
+[
+6.2131,
+52.7016
+],
+[
+6.345,
+52.7054
+],
+[
+6.4644,
+52.7295
+],
+[
+6.4695,
+52.7316
+],
+[
+6.4787,
+52.7383
+],
+[
+6.5725,
+52.9956
+],
+[
+6.5754,
+52.9985
+],
+[
+6.5965,
+53.0061
+],
+[
+6.6013,
+53.0094
+],
+[
+6.6281,
+53.0658
+],
+[
+6.6256,
+53.1184
+],
+[
+6.6325,
+53.1339
+],
+[
+6.6315,
+53.1529
+],
+[
+6.6043,
+53.1955
+],
+[
+6.5744,
+53.21
+],
+[
+6.5642,
+53.2105
+]
+]
+],
+[
+"メッペル〜レーワルデン線",
+[
+[
+6.1981,
+52.6919
+],
+[
+6.1991,
+52.6957
+],
+[
+6.2001,
+52.6991
+],
+[
+6.2002,
+52.6993
+],
+[
+6.2007,
+52.7005
+],
+[
+6.2042,
+52.7083
+],
+[
+6.2045,
+52.7092
+],
+[
+6.2044,
+52.7123
+],
+[
+6.162,
+52.7806
+],
+[
+6.1541,
+52.785
+],
+[
+6.1523,
+52.7853
+],
+[
+6.122,
+52.7902
+],
+[
+6.1186,
+52.7908
+],
+[
+6.1166,
+52.7911
+],
+[
+6.1186,
+52.7908
+],
+[
+6.1523,
+52.7853
+],
+[
+6.1541,
+52.785
+],
+[
+6.1589,
+52.7831
+],
+[
+6.162,
+52.7806
+],
+[
+6.2029,
+52.715
+],
+[
+6.2044,
+52.7123
+],
+[
+6.2047,
+52.7111
+],
+[
+6.2045,
+52.7092
+],
+[
+6.2007,
+52.7004
+],
+[
+6.2002,
+52.6993
+],
+[
+6.2001,
+52.6991
+],
+[
+6.1998,
+52.6979
+],
+[
+6.1991,
+52.6957
+],
+[
+6.2046,
+52.7091
+],
+[
+6.2047,
+52.7112
+],
+[
+6.2045,
+52.7123
+],
+[
+6.204,
+52.7133
+],
+[
+6.1628,
+52.7795
+],
+[
+6.162,
+52.7807
+],
+[
+6.1611,
+52.7816
+],
+[
+6.1597,
+52.7827
+],
+[
+6.1579,
+52.7837
+],
+[
+6.154,
+52.785
+],
+[
+6.152,
+52.7854
+],
+[
+6.1106,
+52.7922
+],
+[
+6.1023,
+52.7963
+],
+[
+6.075,
+52.817
+],
+[
+6.0478,
+52.8444
+],
+[
+5.9866,
+52.8952
+],
+[
+5.9585,
+52.9226
+],
+[
+5.9011,
+52.9734
+],
+[
+5.8669,
+53.0
+],
+[
+5.7799,
+53.1756
+],
+[
+5.7722,
+53.1882
+],
+[
+5.7724,
+53.1912
+],
+[
+5.7749,
+53.1934
+],
+[
+5.7926,
+53.1962
+]
+]
+],
+[
+"レーワルデン〜ハルリンゲン・スタフォーレン線",
+[
+[
+5.7926,
+53.1962
+],
+[
+5.7552,
+53.1908
+],
+[
+5.7439,
+53.1906
+],
+[
+5.5989,
+53.1736
+],
+[
+5.5514,
+53.1824
+],
+[
+5.5412,
+53.1812
+],
+[
+5.5262,
+53.1758
+],
+[
+5.5189,
+53.1745
+],
+[
+5.4221,
+53.1703
+],
+[
+5.4136,
+53.1714
+],
+[
+5.4114,
+53.1748
+]
+]
+],
+[
+"レーワルデン〜ハルリンゲン・スタフォーレン線",
+[
+[
+5.7926,
+53.1962
+],
+[
+5.7571,
+53.191
+],
+[
+5.7491,
+53.1877
+],
+[
+5.7436,
+53.1829
+],
+[
+5.663,
+53.0406
+],
+[
+5.66,
+53.037
+],
+[
+5.5888,
+53.0017
+],
+[
+5.5805,
+53.0005
+],
+[
+5.5062,
+52.9995
+],
+[
+5.4964,
+52.998
+],
+[
+5.4879,
+52.995
+],
+[
+5.4815,
+52.9912
+],
+[
+5.4174,
+52.9417
+],
+[
+5.4158,
+52.9385
+],
+[
+5.4107,
+52.9016
+],
+[
+5.4064,
+52.8952
+],
+[
+5.3945,
+52.8903
+],
+[
+5.3594,
+52.8866
+]
+]
+],
+[
+"レーワルデン〜フローニンゲン〜ニーウェスハンス線",
+[
+[
+5.7926,
+53.1962
+],
+[
+5.9001,
+53.2089
+],
+[
+6.037,
+53.2485
+],
+[
+6.1318,
+53.2564
+],
+[
+6.3719,
+53.2555
+],
+[
+6.3876,
+53.254
+],
+[
+6.4238,
+53.2427
+],
+[
+6.4845,
+53.2137
+],
+[
+6.5306,
+53.2098
+],
+[
+6.5732,
+53.2104
+],
+[
+6.6014,
+53.1978
+],
+[
+6.7256,
+53.1613
+],
+[
+6.8451,
+53.1573
+],
+[
+6.8934,
+53.1609
+],
+[
+6.911,
+53.1637
+],
+[
+6.968,
+53.1691
+],
+[
+6.9747,
+53.1672
+],
+[
+7.023,
+53.1415
+],
+[
+7.0472,
+53.1382
+],
+[
+7.0544,
+53.1395
+],
+[
+7.2004,
+53.1847
+]
+]
+],
+[
+"フローニンゲン〜デルフザイル・ロードスホール線",
+[
+[
+6.5642,
+53.2105
+],
+[
+6.5464,
+53.2107
+],
+[
+6.5432,
+53.2124
+],
+[
+6.5399,
+53.2168
+],
+[
+6.5412,
+53.2201
+],
+[
+6.5567,
+53.2303
+],
+[
+6.5594,
+53.2358
+],
+[
+6.5399,
+53.2777
+],
+[
+6.5406,
+53.2932
+],
+[
+6.544,
+53.2968
+],
+[
+6.7328,
+53.3353
+],
+[
+6.8654,
+53.3259
+],
+[
+6.9235,
+53.3338
+]
+]
+],
+[
+"フローニンゲン〜デルフザイル・ロードスホール線",
+[
+[
+6.5404,
+53.2919
+],
+[
+6.5404,
+53.2997
+],
+[
+6.5212,
+53.327
+],
+[
+6.5197,
+53.3328
+],
+[
+6.5168,
+53.3501
+],
+[
+6.5199,
+53.3666
+],
+[
+6.5256,
+53.3717
+],
+[
+6.5486,
+53.3798
+],
+[
+6.5748,
+53.3946
+],
+[
+6.5974,
+53.4008
+],
+[
+6.6216,
+53.4009
+],
+[
+6.6373,
+53.4061
+],
+[
+6.6554,
+53.406
+],
+[
+6.6657,
+53.4098
+],
+[
+6.6821,
+53.4096
+],
+[
+6.6907,
+53.4128
+],
+[
+6.7192,
+53.414
+],
+[
+6.7425,
+53.411
+],
+[
+6.7475,
+53.4116
+],
+[
+6.7989,
+53.4545
+],
+[
+6.8042,
+53.4576
+],
+[
+6.8145,
+53.4625
+],
+[
+6.8308,
+53.4586
+]
+]
+],
+[
+"ズヴォレ〜エメン線",
+[
+[
+6.0912,
+52.5047
+],
+[
+6.1098,
+52.4985
+],
+[
+6.1199,
+52.4984
+],
+[
+6.1253,
+52.4996
+],
+[
+6.1429,
+52.5074
+],
+[
+6.1501,
+52.5082
+],
+[
+6.2368,
+52.5031
+],
+[
+6.2786,
+52.4945
+],
+[
+6.3237,
+52.5018
+],
+[
+6.423,
+52.5104
+],
+[
+6.4635,
+52.5097
+],
+[
+6.5095,
+52.505
+],
+[
+6.5646,
+52.5061
+],
+[
+6.5711,
+52.5074
+],
+[
+6.6158,
+52.5307
+],
+[
+6.6182,
+52.5346
+],
+[
+6.6271,
+52.5715
+],
+[
+6.6668,
+52.5924
+],
+[
+6.6781,
+52.6118
+],
+[
+6.6893,
+52.6182
+],
+[
+6.7017,
+52.6232
+],
+[
+6.7332,
+52.6523
+],
+[
+6.7362,
+52.6566
+],
+[
+6.7364,
+52.667
+],
+[
+6.7486,
+52.6776
+],
+[
+6.7605,
+52.6969
+],
+[
+6.774,
+52.7016
+],
+[
+6.841,
+52.7119
+],
+[
+6.8463,
+52.7144
+],
+[
+6.857,
+52.7349
+],
+[
+6.8613,
+52.7403
+],
+[
+6.8955,
+52.7621
+],
+[
+6.9012,
+52.7798
+],
+[
+6.8997,
+52.7906
+]
+]
+],
+[
+"ズヴォレ〜アルメロ線・カンペン線",
+[
+[
+6.0912,
+52.5047
+],
+[
+6.1092,
+52.4979
+],
+[
+6.2876,
+52.3854
+],
+[
+6.2944,
+52.3825
+],
+[
+6.3994,
+52.3706
+],
+[
+6.5278,
+52.3617
+],
+[
+6.5925,
+52.3616
+]
+]
+],
+[
+"ズヴォレ〜アルメロ線・カンペン線",
+[
+[
+6.0912,
+52.5047
+],
+[
+6.0834,
+52.5077
+],
+[
+6.0454,
+52.5312
+],
+[
+6.0244,
+52.5404
+],
+[
+6.0034,
+52.546
+],
+[
+5.9216,
+52.5597
+]
+]
+],
+[
+"ズヴォレ〜アルメロ線・カンペン線",
+[
+[
+6.5742,
+52.5088
+],
+[
+6.5675,
+52.5034
+],
+[
+6.5652,
+52.4881
+],
+[
+6.5709,
+52.4499
+],
+[
+6.6067,
+52.3926
+],
+[
+6.638,
+52.3666
+],
+[
+6.6545,
+52.3578
+]
+]
+],
+[
+"ズトフェン〜ヘンゲロ・ウィンタースワイク・アペルドールン線",
+[
+[
+6.1946,
+52.1449
+],
+[
+6.2175,
+52.1622
+],
+[
+6.2458,
+52.1666
+],
+[
+6.297,
+52.1713
+],
+[
+6.4047,
+52.1692
+],
+[
+6.4267,
+52.1668
+],
+[
+6.4407,
+52.1678
+],
+[
+6.4537,
+52.172
+],
+[
+6.57,
+52.2292
+],
+[
+6.6024,
+52.2309
+],
+[
+6.667,
+52.2457
+],
+[
+6.7069,
+52.2596
+],
+[
+6.795,
+52.2618
+]
+]
+],
+[
+"ズトフェン〜ヘンゲロ・ウィンタースワイク・アペルドールン線",
+[
+[
+6.1946,
+52.1449
+],
+[
+6.2127,
+52.1571
+],
+[
+6.232,
+52.1585
+],
+[
+6.248,
+52.156
+],
+[
+6.2715,
+52.1449
+],
+[
+6.307,
+52.1116
+],
+[
+6.3111,
+52.1091
+],
+[
+6.3623,
+52.0962
+],
+[
+6.4299,
+52.0863
+],
+[
+6.4605,
+52.0777
+],
+[
+6.5567,
+52.0257
+],
+[
+6.698,
+51.9768
+],
+[
+6.7066,
+51.9735
+],
+[
+6.715,
+51.9679
+]
+]
+],
+[
+"ズトフェン〜ヘンゲロ・ウィンタースワイク・アペルドールン線",
+[
+[
+6.1946,
+52.1449
+],
+[
+6.1792,
+52.1414
+],
+[
+6.172,
+52.1419
+],
+[
+6.1436,
+52.1577
+],
+[
+6.1199,
+52.1665
+],
+[
+5.9943,
+52.2073
+],
+[
+5.97,
+52.2093
+]
+]
+],
+[
+"アーネム〜ウィンタースワイク線",
+[
+[
+5.8999,
+51.9849
+],
+[
+5.9175,
+51.9856
+],
+[
+5.9434,
+51.9791
+],
+[
+5.9693,
+51.9629
+],
+[
+5.9821,
+51.9565
+],
+[
+6.0533,
+51.928
+],
+[
+6.0838,
+51.9206
+],
+[
+6.1268,
+51.9317
+],
+[
+6.2163,
+51.9578
+],
+[
+6.2655,
+51.9592
+],
+[
+6.299,
+51.9583
+],
+[
+6.3044,
+51.9572
+],
+[
+6.3346,
+51.9372
+],
+[
+6.3577,
+51.9267
+],
+[
+6.3698,
+51.9198
+],
+[
+6.4625,
+51.9378
+],
+[
+6.5365,
+51.9275
+],
+[
+6.5709,
+51.9213
+],
+[
+6.5903,
+51.9216
+],
+[
+6.6383,
+51.9325
+],
+[
+6.6871,
+51.9398
+],
+[
+6.7114,
+51.9561
+],
+[
+6.7229,
+51.9595
+],
+[
+6.7228,
+51.962
+],
+[
+6.715,
+51.9679
+]
+]
+],
+[
+"アーネム〜ナイメーヘン線",
+[
+[
+5.8999,
+51.9849
+],
+[
+5.8786,
+51.9868
+],
+[
+5.8673,
+51.9855
+],
+[
+5.8618,
+51.9818
+],
+[
+5.8517,
+51.9648
+],
+[
+5.8598,
+51.86
+],
+[
+5.8528,
+51.8436
+]
+]
+],
+[
+"ナイメーヘン〜スヘルトーヘンボス〜ティルブルフ線",
+[
+[
+5.8528,
+51.8436
+],
+[
+5.8456,
+51.8352
+],
+[
+5.8242,
+51.8276
+],
+[
+5.7919,
+51.8237
+],
+[
+5.7245,
+51.8104
+],
+[
+5.6632,
+51.8045
+],
+[
+5.6215,
+51.7887
+],
+[
+5.6009,
+51.7762
+],
+[
+5.563,
+51.7669
+],
+[
+5.5336,
+51.7659
+],
+[
+5.4799,
+51.751
+],
+[
+5.4501,
+51.7394
+],
+[
+5.3228,
+51.7011
+],
+[
+5.3005,
+51.7013
+],
+[
+5.2961,
+51.6972
+],
+[
+5.2908,
+51.6837
+],
+[
+5.2919,
+51.6746
+],
+[
+5.2901,
+51.6683
+],
+[
+5.2906,
+51.661
+],
+[
+5.289,
+51.6591
+],
+[
+5.2509,
+51.6453
+],
+[
+5.228,
+51.6345
+],
+[
+5.1738,
+51.6129
+],
+[
+5.1509,
+51.6063
+],
+[
+5.139,
+51.5951
+],
+[
+5.1123,
+51.5636
+],
+[
+5.0968,
+51.56
+],
+[
+5.0834,
+51.5608
+]
+]
+],
+[
+"ユトレヒト〜スヘルトーヘンボス〜アイントホーフェン線",
+[
+[
+5.1098,
+52.0898
+],
+[
+5.1197,
+52.0799
+],
+[
+5.1372,
+52.0726
+],
+[
+5.1527,
+52.0569
+],
+[
+5.1796,
+52.0169
+],
+[
+5.1893,
+51.998
+],
+[
+5.1968,
+51.9784
+],
+[
+5.2351,
+51.9381
+],
+[
+5.2643,
+51.8991
+],
+[
+5.272,
+51.8817
+],
+[
+5.2732,
+51.8734
+],
+[
+5.2584,
+51.8524
+],
+[
+5.2567,
+51.8457
+],
+[
+5.2717,
+51.7625
+],
+[
+5.2747,
+51.7374
+],
+[
+5.297,
+51.7087
+],
+[
+5.2988,
+51.7046
+],
+[
+5.2987,
+51.701
+],
+[
+5.2908,
+51.6837
+],
+[
+5.2919,
+51.6747
+],
+[
+5.29,
+51.667
+],
+[
+5.2961,
+51.6307
+],
+[
+5.3075,
+51.593
+],
+[
+5.3247,
+51.5805
+],
+[
+5.3369,
+51.568
+],
+[
+5.4128,
+51.484
+],
+[
+5.4662,
+51.4438
+],
+[
+5.4714,
+51.4423
+],
+[
+5.4795,
+51.4429
+]
+]
+],
+[
+"アイントホーフェン〜ウェールト〜ルールモント〜マーストリヒト線",
+[
+[
+5.4795,
+51.4429
+],
+[
+5.4987,
+51.4452
+],
+[
+5.5176,
+51.4427
+],
+[
+5.5256,
+51.4388
+],
+[
+5.554,
+51.4173
+],
+[
+5.5559,
+51.4146
+],
+[
+5.5604,
+51.3991
+],
+[
+5.5807,
+51.3685
+],
+[
+5.6681,
+51.2554
+],
+[
+5.6735,
+51.2517
+],
+[
+5.6802,
+51.2502
+],
+[
+5.7712,
+51.2443
+],
+[
+5.843,
+51.2381
+],
+[
+5.893,
+51.2313
+],
+[
+5.9528,
+51.2274
+],
+[
+5.9721,
+51.2289
+],
+[
+5.9791,
+51.2268
+],
+[
+6.0013,
+51.2131
+],
+[
+6.0043,
+51.2094
+],
+[
+6.0039,
+51.2044
+],
+[
+5.9959,
+51.1957
+],
+[
+5.9871,
+51.1789
+],
+[
+5.8901,
+51.1187
+],
+[
+5.8856,
+51.1149
+],
+[
+5.883,
+51.1109
+],
+[
+5.8555,
+51.0423
+],
+[
+5.8603,
+51.0065
+],
+[
+5.8579,
+51.0006
+],
+[
+5.7873,
+50.9478
+],
+[
+5.7801,
+50.9452
+],
+[
+5.7618,
+50.9436
+],
+[
+5.7566,
+50.9411
+],
+[
+5.7508,
+50.9311
+],
+[
+5.7515,
+50.9207
+],
+[
+5.7367,
+50.9016
+],
+[
+5.7364,
+50.8979
+],
+[
+5.7387,
+50.8885
+],
+[
+5.7378,
+50.8849
+],
+[
+5.7335,
+50.8803
+],
+[
+5.7187,
+50.8718
+],
+[
+5.7041,
+50.857
+],
+[
+5.7033,
+50.8553
+],
+[
+5.7051,
+50.8505
+]
+]
+],
+[
+"アイントホーフェン〜フェンロ線",
+[
+[
+5.4795,
+51.4429
+],
+[
+5.4947,
+51.4453
+],
+[
+5.5059,
+51.4452
+],
+[
+5.5747,
+51.4541
+],
+[
+5.6608,
+51.4753
+],
+[
+5.6706,
+51.4759
+],
+[
+5.8045,
+51.4534
+],
+[
+6.0339,
+51.4299
+],
+[
+6.1712,
+51.365
+]
+]
+],
+[
+"シッタルト〜ヘールレン線・マーストリヒト〜ヘールレン線",
+[
+[
+5.8589,
+51.0022
+],
+[
+5.8522,
+50.994
+],
+[
+5.852,
+50.9807
+],
+[
+5.8505,
+50.9764
+],
+[
+5.841,
+50.9644
+],
+[
+5.8362,
+50.9555
+],
+[
+5.836,
+50.9527
+],
+[
+5.8376,
+50.9499
+],
+[
+5.8486,
+50.9436
+],
+[
+5.8794,
+50.9382
+],
+[
+5.8852,
+50.9359
+],
+[
+5.8887,
+50.932
+],
+[
+5.8923,
+50.9202
+],
+[
+5.8956,
+50.9176
+],
+[
+5.9685,
+50.892
+],
+[
+5.975,
+50.891
+]
+]
+],
+[
+"シッタルト〜ヘールレン線・マーストリヒト〜ヘールレン線",
+[
+[
+5.7051,
+50.8505
+],
+[
+5.7037,
+50.8564
+],
+[
+5.7205,
+50.873
+],
+[
+5.7284,
+50.8768
+],
+[
+5.7497,
+50.8826
+],
+[
+5.773,
+50.8789
+],
+[
+5.7925,
+50.8738
+],
+[
+5.8248,
+50.8722
+],
+[
+5.8319,
+50.8698
+],
+[
+5.8484,
+50.8602
+],
+[
+5.8732,
+50.8565
+],
+[
+5.8947,
+50.8685
+],
+[
+5.9052,
+50.8777
+],
+[
+5.9551,
+50.8964
+],
+[
+5.9702,
+50.8916
+],
+[
+5.9824,
+50.8898
+],
+[
+5.9959,
+50.8906
+],
+[
+6.0127,
+50.8957
+],
+[
+6.0196,
+50.8966
+],
+[
+6.0261,
+50.8968
+],
+[
+6.0346,
+50.895
+],
+[
+6.0559,
+50.8843
+],
+[
+6.0596,
+50.8757
+],
+[
+6.0577,
+50.8697
+],
+[
+6.0573,
+50.8612
+]
+]
+],
+[
+"シッタルト〜ヘールレン線・マーストリヒト〜ヘールレン線",
+[
+[
+5.975,
+50.891
+],
+[
+5.9807,
+50.8898
+],
+[
+5.9937,
+50.8902
+],
+[
+6.0196,
+50.8966
+]
+]
+],
+[
+"ブレダ〜ティルブルフ〜ボクステル線",
+[
+[
+4.78,
+51.5954
+],
+[
+4.8335,
+51.5974
+],
+[
+5.0747,
+51.5615
+],
+[
+5.0929,
+51.5599
+],
+[
+5.1081,
+51.562
+],
+[
+5.2019,
+51.584
+],
+[
+5.212,
+51.5854
+],
+[
+5.3077,
+51.5894
+],
+[
+5.3138,
+51.5877
+],
+[
+5.3205,
+51.5834
+],
+[
+5.3317,
+51.5729
+],
+[
+5.3202,
+51.584
+]
+]
+],
+[
+"ドルドレヒト〜ブレダ・ローゼンダール線",
+[
+[
+4.4698,
+51.9239
+],
+[
+4.4691,
+51.9246
+],
+[
+4.4746,
+51.9259
+],
+[
+4.4808,
+51.9256
+],
+[
+4.5062,
+51.9083
+],
+[
+4.5513,
+51.8565
+],
+[
+4.5604,
+51.8494
+],
+[
+4.6565,
+51.8089
+],
+[
+4.6776,
+51.8052
+],
+[
+4.6786,
+51.8019
+],
+[
+4.6746,
+51.7937
+],
+[
+4.6493,
+51.7644
+],
+[
+4.6364,
+51.7395
+],
+[
+4.6358,
+51.7351
+],
+[
+4.6373,
+51.7302
+],
+[
+4.6775,
+51.6689
+],
+[
+4.7245,
+51.6019
+],
+[
+4.7351,
+51.5959
+],
+[
+4.7503,
+51.5928
+],
+[
+4.7617,
+51.5923
+],
+[
+4.78,
+51.5954
+]
+]
+],
+[
+"ドルドレヒト〜ブレダ・ローゼンダール線",
+[
+[
+4.6639,
+51.69
+],
+[
+4.6691,
+51.6814
+],
+[
+4.6698,
+51.677
+],
+[
+4.6676,
+51.6712
+],
+[
+4.6636,
+51.6675
+],
+[
+4.6179,
+51.6486
+],
+[
+4.5894,
+51.6209
+],
+[
+4.4745,
+51.5532
+],
+[
+4.468,
+51.5464
+],
+[
+4.4583,
+51.5403
+]
+]
+],
+[
+"ドルドレヒト〜ブレダ・ローゼンダール線",
+[
+[
+4.4583,
+51.5403
+],
+[
+4.4697,
+51.5464
+],
+[
+4.4792,
+51.5467
+],
+[
+4.62,
+51.5712
+],
+[
+4.6913,
+51.5888
+],
+[
+4.7212,
+51.5913
+],
+[
+4.7343,
+51.594
+],
+[
+4.7593,
+51.5923
+],
+[
+4.78,
+51.5954
+]
+]
+],
+[
+"ホーク・ファン・ホラント線（いまは地下鉄B線）",
+[
+[
+4.4087,
+51.922
+],
+[
+4.4177,
+51.9206
+],
+[
+4.4631,
+51.9238
+],
+[
+4.476,
+51.9261
+],
+[
+4.4807,
+51.9255
+],
+[
+4.4983,
+51.9142
+],
+[
+4.5084,
+51.9061
+],
+[
+4.5315,
+51.8793
+],
+[
+4.5369,
+51.8723
+],
+[
+4.5378,
+51.869
+],
+[
+4.5353,
+51.8669
+],
+[
+4.529,
+51.8657
+],
+[
+4.5073,
+51.8666
+],
+[
+4.4688,
+51.8625
+],
+[
+4.4605,
+51.8636
+],
+[
+4.4308,
+51.8715
+],
+[
+4.3927,
+51.8783
+],
+[
+4.3608,
+51.8771
+],
+[
+4.3453,
+51.8754
+],
+[
+4.3195,
+51.8703
+],
+[
+4.2786,
+51.8681
+],
+[
+4.2659,
+51.8715
+],
+[
+4.2583,
+51.8826
+],
+[
+4.235,
+51.8876
+],
+[
+4.2285,
+51.8926
+],
+[
+4.2261,
+51.8978
+]
+]
+],
+[
+"ヒルフェルスム〜ユトレヒト線・ユトレヒト〜アメルスフォールト線",
+[
+[
+5.1815,
+52.2272
+],
+[
+5.1874,
+52.2179
+],
+[
+5.1834,
+52.1848
+],
+[
+5.1575,
+52.1424
+],
+[
+5.1425,
+52.1202
+],
+[
+5.1415,
+52.115
+],
+[
+5.138,
+52.1128
+],
+[
+5.1162,
+52.1077
+],
+[
+5.1058,
+52.1017
+],
+[
+5.1042,
+52.0966
+],
+[
+5.1098,
+52.0898
+]
+]
+],
+[
+"ヒルフェルスム〜ユトレヒト線・ユトレヒト〜アメルスフォールト線",
+[
+[
+5.1098,
+52.0898
+],
+[
+5.104,
+52.0963
+],
+[
+5.1044,
+52.0999
+],
+[
+5.1077,
+52.1035
+],
+[
+5.1161,
+52.1078
+],
+[
+5.1618,
+52.1185
+],
+[
+5.2617,
+52.1454
+],
+[
+5.2702,
+52.1462
+],
+[
+5.3207,
+52.1445
+],
+[
+5.3415,
+52.1466
+],
+[
+5.361,
+52.1531
+],
+[
+5.3741,
+52.1539
+]
+]
+],
+[
+"ヒルフェルスム〜ユトレヒト線・ユトレヒト〜アメルスフォールト線",
+[
+[
+5.2403,
+52.1397
+],
+[
+5.2728,
+52.1496
+],
+[
+5.2988,
+52.1626
+],
+[
+5.31,
+52.1707
+],
+[
+5.309,
+52.1751
+],
+[
+5.3002,
+52.183
+],
+[
+5.3017,
+52.1884
+],
+[
+5.2974,
+52.1972
+],
+[
+5.2817,
+52.2081
+]
+]
+],
+[
+"ドルドレヒト〜ヘルデルマルセン線（メルウェーデ・リンゲ線）",
+[
+[
+4.6677,
+51.8073
+],
+[
+4.7215,
+51.8014
+],
+[
+4.7293,
+51.8022
+],
+[
+4.7348,
+51.805
+],
+[
+4.7413,
+51.8119
+],
+[
+4.7416,
+51.826
+],
+[
+4.7429,
+51.8292
+],
+[
+4.7474,
+51.8323
+],
+[
+4.7528,
+51.8336
+],
+[
+4.7904,
+51.8286
+],
+[
+4.8768,
+51.8322
+],
+[
+4.9062,
+51.8382
+],
+[
+4.9246,
+51.8396
+],
+[
+4.945,
+51.8376
+],
+[
+4.9591,
+51.833
+],
+[
+4.9662,
+51.8334
+],
+[
+4.9713,
+51.8353
+],
+[
+4.9751,
+51.8389
+],
+[
+4.9864,
+51.867
+],
+[
+4.9904,
+51.871
+],
+[
+5.0707,
+51.8934
+],
+[
+5.2496,
+51.9018
+],
+[
+5.2581,
+51.9002
+],
+[
+5.2645,
+51.8965
+],
+[
+5.2716,
+51.8827
+]
+]
+],
+[
+"ドルドレヒト〜ヘルデルマルセン線（メルウェーデ・リンゲ線）",
+[
+[
+5.2716,
+51.8827
+],
+[
+5.2749,
+51.8763
+],
+[
+5.2833,
+51.8728
+],
+[
+5.3696,
+51.8682
+],
+[
+5.3872,
+51.8716
+],
+[
+5.4232,
+51.8898
+]
+]
+],
+[
+"ドルドレヒト〜ヘルデルマルセン線（メルウェーデ・リンゲ線）",
+[
+[
+5.8549,
+51.9171
+],
+[
+5.8551,
+51.9051
+],
+[
+5.8509,
+51.9021
+],
+[
+5.8456,
+51.9014
+],
+[
+5.7923,
+51.916
+],
+[
+5.6715,
+51.9224
+],
+[
+5.5806,
+51.9315
+],
+[
+5.5349,
+51.9204
+],
+[
+5.4477,
+51.9017
+],
+[
+5.4397,
+51.8987
+],
+[
+5.4232,
+51.8898
+]
+]
+]
+],
+"tol": 0.012
+}
+],
+"drop": [],
+"addRaw": []
+}

@@ -494,5 +494,68 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "be": {
+  "name": "ベルギー",
+  "url": "https://download.geofabrik.de/europe/belgium-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "nl": {
+  "name": "オランダ",
+  "url": "https://download.geofabrik.de/europe/netherlands-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "pl": {
+  "name": "ポーランド",
+  "url": "https://download.geofabrik.de/europe/poland-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "by": {
+  "name": "ベラルーシ",
+  "url": "https://download.geofabrik.de/europe/belarus-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "dn": {
+  "name": "ドイツ北部",
+  "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "dw": {
+  "name": "ドイツ西部",
+  "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "dm": {
+  "name": "ドイツ中部",
+  "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ds": {
+  "name": "ドイツ南部",
+  "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "do": {
+  "name": "ドイツ東部",
+  "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
  }
 }

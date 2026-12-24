@@ -7,8 +7,11 @@ from in_ways import d
 from make_in_overrides import col
 from make_sea_overrides import WP
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'
-Z=dict(fr='フランス',ch='スイス',ua='ウクライナ',tr='トルコ')
+Z=dict(fr='フランス',ch='スイス',ua='ウクライナ',tr='トルコ',be='ベルギー',nl='オランダ',pl='ポーランド',by='ベラルーシ',dn='ドイツ北部',dw='ドイツ西部',dm='ドイツ中部',ds='ドイツ南部',do='ドイツ東部')
+DE=('dn','dw','dm','ds','do')
 SRC=dict(fr=[WP('Rail transport in France','Rail_transport_in_France')],ch=[WP('Rail transport in Switzerland','Rail_transport_in_Switzerland')],ua=[WP('Ukrainian Railways','Ukrainian_Railways')],tr=[WP('Rail transport in Turkey','Rail_transport_in_Turkey')])
+SRC.update(be=[WP('Rail transport in Belgium','Rail_transport_in_Belgium')],nl=[WP('Rail transport in the Netherlands','Rail_transport_in_the_Netherlands')],pl=[WP('Rail transport in Poland','Rail_transport_in_Poland')],by=[WP('Rail transport in Belarus','Rail_transport_in_Belarus')])
+for _ in DE: SRC[_]=[WP('Rail transport in Germany','Rail_transport_in_Germany')]
 MD=dict(subway='地下鉄',tram='路面電車',light_rail='ライトレール',monorail='モノレール')
 WAR='戦争のため、いまは走っていない区間や、地図と実際がちがう所があります。'
 CITY={x.split('=')[0]:x.split('=')[1].split('/') for x in '''パリ=1900年7月19日に開業した、駅の入口のアール・ヌーヴォーのかざりで知られる地下鉄です。駅と駅の間が短く、街のどこからでも歩いて行けます。/パリの路面電車は1938年に街からなくなりましたが、1992年に郊外で復活しました。
@@ -74,7 +77,89 @@ CITY={x.split('=')[0]:x.split('=')[1].split('/') for x in '''パリ=1900年7月1
 エナキエヴェ=/1932年に開業した路面電車です。
 ホルリウカ=/1932年に開業した路面電車です。
 コノトプ=/1949年に開業した、小さな街の路面電車です。
-エウパトリヤ=/1914年に開業した、クリミアの海辺の街の狭い線路の路面電車です。'''.split('\n')}
+エウパトリヤ=/1914年に開業した、クリミアの海辺の街の狭い線路の路面電車です。
+ブリュッセル=1976年9月に開業した地下鉄です。はじめは1969年から、路面電車が地下を走っていました。2・6号線は街を回る形、1・5号線は東西に走ります。北の地区へ延ばす「3号線」は、2026年に計画が小さくされました。/1869年に馬が引く軌道で始まった、いまも140km以上ある大きな路面電車の網です。
+アントウェルペン=/1873年に始まった路面電車です。街の中心では地下のトンネルを走ります。
+ヘント=/1874年に始まった路面電車です。中世の塔のならぶ旧市街を通ります。
+シャルルロワ=/街を回る地下の線と、昔の田舎の軌道をあわせた軽い電車です。1970年代に大きな網が計画されましたが、できあがったのに長く使われない駅がありました。
+リエージュ=/1967年に一度なくなり、2025年4月に、新しい路面電車が開業しました。
+海岸トラム=/クノッケからデ・パンネまで、北海の海岸ぞいに約67km走る、世界でいちばん長い路面電車の線の1つです。1885年に始まりました。
+アムステルダム=1977年10月に開業した地下鉄です。2018年7月に、運河の下をぬける南北線（52番）が開業しました。/1875年に馬が引く軌道で始まった、運河の街を走る青と白の路面電車です。
+ロッテルダム=1968年2月に開業した、オランダで最初の地下鉄です。E線はデン・ハーグへ、B線は海辺の駅まで走ります。/1879年に始まった路面電車です。
+デン・ハーグ=/1864年に始まった、オランダでいちばん古い路面電車です。街の中心では、駐車場と一体になった地下の駅を通ります。
+ユトレヒト=/1983年に郊外へ向かって開業し、2019年に大学へ延びた、新しい路面電車です。
+ハンブルク=1912年に開業した地下鉄（Uバーン）です。U3線は、港のそばの高架を走ります。/
+ハノーファー=/1975年から地下を走るようになった、路面電車と地下鉄の間の電車「シュタットバーン」です。
+ブレーメン=/1876年に始まった、赤い路面電車です。
+ブラウンシュヴァイク=/1879年に始まった路面電車です。線路の幅が1,100mmと、めずらしい幅です。
+ケルン=/1968年から地下を走る電車です。大聖堂のそばを通り、ボンまで走ります。2009年3月には、地下鉄の工事のために、市の歴史文書館がくずれる事故がありました。
+ボン=/1975年に開業した、昔の西ドイツの首都を走る電車です。
+デュッセルドルフ=/1981年から地下を走る電車です。2016年に、芸術家の作った駅の続く「ヴェーアハーン線」が開業しました。
+クレーフェルト=/1883年に始まった路面電車です。
+デュースブルク=/1881年に始まった路面電車です。1992年から街の下を走ります。
+ミュールハイム・エッセン=/炭鉱と鉄の街だったルール地方の路面電車と地下の電車です。
+ボーフム・ゲルゼンキルヒェン=/ルール地方の街と街をつなぐ路面電車です。1894年に始まりました。
+ドルトムント=/1984年から地下を走る電車です。サッカーの大きなスタジアムへも行けます。
+ヴッパータール=/
+ビーレフェルト=/1991年から街の中心の地下を走る電車です。
+フランクフルト=1968年に開業した、街の中心では地下を走る電車（Uバーン）です。/1872年に始まった路面電車です。郊外のオッフェンバッハへの線は、1884年に、ドイツでも早い電気の軌道として開業しました。
+ダルムシュタット=/1886年に蒸気の軌道で始まった路面電車です。
+マインツ=/1883年に始まった路面電車です。2016年に、大学とテレビ局への線ができました。
+カッセル=/1877年に始まった路面電車です。町の外の鉄道にも入る「レギオトラム」が走ります。
+マンハイム・ルートヴィヒスハーフェン=/3つの街を結ぶ路面電車の網です。1913年に始まった郊外の鉄道もつながっています。
+マンハイム・ハイデルベルク=/3つの街を結ぶ路面電車の網です。ハイデルベルクでは、1885年に始まりました。
+ザールブリュッケン=/1997年に開業した「ザールバーン」です。街では路面電車、外では鉄道の線路を走り、国境をこえてフランスのサルグミーヌまで行きます。
+シュトゥットガルト=/1985年から、昔の狭い線路の路面電車を造り直した黄色い電車「シュタットバーン」です。歯車で坂を登る「ツァッケ」もあります。
+カールスルーエ=/街の路面電車が、そのまま遠くの鉄道の線路を走る「カールスルーエ方式」が、1992年にここで始まりました。世界の街のお手本です。2021年12月に、中心の通りの地下のトンネルが開業しました。
+ハイルブロン=/2001年に開業した、カールスルーエから続く電車です。
+ウルム=/1897年に始まった路面電車です。2018年に2号線が開業しました。世界でいちばん高い教会の塔の街です。
+フライブルク=/1901年に始まった、環境の街の路面電車です。旧市街の門の下をくぐります。
+ミュンヘン=1971年10月、翌年のオリンピックの前に開業した地下鉄（Uバーン）です。/1876年に始まった、青と白の路面電車です。
+ニュルンベルク=1972年3月に開業した地下鉄です。U3線は2008年に、ドイツで最初の運転士のいない地下鉄として開業しました。/1881年に始まった路面電車です。
+アウクスブルク=/1881年に始まった路面電車です。
+ヴュルツブルク=/1892年に始まった路面電車です。急な坂を登る線があります。
+ベルリン=1902年2月に開業した、ドイツで最初の地下鉄（Uバーン）です。東西に分かれた時代は、西の列車が、閉じた東の「幽霊の駅」を止まらずに通りました。/1865年に馬が引く軌道で始まり、1881年には郊外で、世界で最初の電気の路面電車が走りました。西ベルリンでは1967年になくなったので、いまもおもに東側を走ります。
+ポツダム=/1880年に始まった、宮殿の街の路面電車です。
+フランクフルト（オーダー）=/1898年に始まった、ポーランドとの国境の街の路面電車です。
+コトブス=/1903年に始まった、狭い線路の路面電車です。
+ブランデンブルク=/1897年に始まった、狭い線路の路面電車です。
+ロストック=/1881年に始まった、バルト海の港町の路面電車です。
+シュヴェリーン=/1881年に始まった、湖と城の街の路面電車です。
+ドレスデン=/1872年に始まった、黄色い路面電車です。線路の幅が1,450mmと、めずらしい幅です。
+ライプツィヒ=/1872年に始まった、ドイツでも大きな路面電車の網です。線路の幅が1,458mmと、めずらしい幅です。
+ケムニッツ=/1880年に始まった路面電車です。町の外の鉄道にも直通します。
+ツヴィッカウ=/1894年に始まった路面電車です。街の線路に、鉄道のディーゼルカーも入ってきます。
+プラウエン=/1894年に始まった、坂の街の路面電車です。
+ゲルリッツ=/1882年に始まった、いちばん東の街の路面電車です。
+マクデブルク=/1877年に始まった路面電車です。
+ハレ=/1882年に始まり、1891年にはヨーロッパで早く、街じゅうが電気になった路面電車です。
+デッサウ=/1894年に、ガスのエンジンの電車で始まりました。バウハウスの街です。
+ハルバーシュタット=/1887年に始まった、小さな街の路面電車です。
+ナウムブルク=/1892年に始まった、ドイツでいちばん小さな路面電車の1つです。昔の電車がいつも走ります。
+エアフルト=/1883年に始まった路面電車です。
+ゴータ=/1894年に始まった路面電車です。「テューリンゲンの森鉄道」が、山のふもとの町まで走ります。
+イェーナ=/1901年に始まった、レンズの街の路面電車です。
+ゲーラ=/1892年に始まった、ドイツで2番目に古い電気の路面電車です。
+ノルトハウゼン=/1900年に始まった路面電車です。ディーゼルの発電機もつんで、ハルツの狭軌鉄道へ乗り入れます。
+ワルシャワ=1995年4月に開業した地下鉄です。M2線は、2015年に、ヴィスワ川の下をくぐって開業しました。西の終点カロリンへの区間が、2027年に開業する予定です。/1866年に馬が引く軌道で始まりました。1944年に街がこわされたあと、作り直されました。
+カトヴィツェ（シロンスク）=/1894年に蒸気の軌道で始まった、炭鉱の10以上の街をつなぐ、ヨーロッパでとくに長い路面電車の網です。
+クラクフ=/1882年に始まった、古い都の路面電車です。街の中心では地下を走る線があります。
+ウッチ=/1898年に、当時ロシアの支配したポーランドで最初の電気の路面電車として開業しました。となりの町へ向かう長い線がありました。
+ヴロツワフ=/1877年に始まった路面電車です。
+ポズナン=/1880年に始まった路面電車です。1997年に、道路と交わらない速い線「ペストカ」ができました。
+グダニスク=/1873年に始まった路面電車です。
+シュチェチン=/1879年に始まった路面電車です。
+ビドゴシュチュ=/1888年に始まった、狭い線路の路面電車です。
+トルン=/1891年に始まった、狭い線路の路面電車です。コペルニクスの街です。
+エルブロンク=/1895年に始まった、狭い線路の路面電車です。
+グルジョンツ=/1896年に始まった、ポーランドで小さな路面電車の1つです。
+オルシュティン=/1965年に一度なくなり、2015年12月に、新しい路面電車が開業しました。
+チェンストホヴァ=/1959年に開業した路面電車です。
+ゴジュフ・ヴィエルコポルスキ=/1899年に始まった、狭い線路の路面電車です。
+ミンスク=1984年6月に開業した、ベラルーシでただ1つの地下鉄です。3号線は2020年11月に開業し、2024年12月に3つの駅が増えました。南北へ延ばす工事が続き、街を回る4号線の計画もあります。/1892年に馬が引く軌道で始まりました。
+ヴィーツェプスク=/1898年に、いまのベラルーシで最初の電気の路面電車として開業しました。画家シャガールの街です。
+マズィル=/1988年に開業した、街と石油の工場を結ぶ速い路面電車です。
+ノヴァポーラツク=/1974年に開業した、街と石油の工場を結ぶ速い路面電車です。'''.split('\n')}
 PM={k:v for k,v in (x.split('=') for x in '''1=1900年に開業した、パリで最初の地下鉄です。凱旋門、ルーヴル美術館、バスティーユを通ります。いまは運転士がいません。|2=北側の高架を走り、モンマルトルのふもとを通ります。|3=オペラ座の前を通ります。|3bis=1971年に3号線から分かれた、4駅だけの短い線です。|4=街の真ん中を南北に走り、シテ島の下をくぐります。|5=オステルリッツ駅では、駅の建物の中をつらぬいて、セーヌ川を渡ります。|6=南側の高架を走り、ビル・アケム橋からエッフェル塔が見えます。|7=ルーヴル美術館とオペラ座を通ります。|7bis=1967年に7号線から分かれた短い線です。|8=バスティーユを通り、パリの外のクレテイユへ延びています。|9=シャンゼリゼの近くを通って、東のモントルイユへ走ります。|10=大学の街カルチェ・ラタンを通ります。|11=2024年6月に、東のロニーまで延びました。工芸の駅は、潜水艦のような銅の壁です。|12=モンマルトルの丘の下の、深い所を通ります。|13=南北に走る、とても混む線です。|14=1998年に開業した、はじめから運転士のいない線です。2024年6月に、北のサン・ドニから南のオルリー空港まで延びました。'''.split('|'))}
 norm=lambda s:re.sub(r'\s+',' ',re.sub(r'\(.*?\)|«|»|"','',s).lower().replace('’',"'").replace('–','-')).strip()
 SUF=dict(ua=['-пасажирський','-пасажирська','-головний','-головна',' i',' 1','-1','-і',' і','-центральний'],ch=['',' (bahnhof)',' sob',' sbb',' cff',', bahnhof',' stadt'],fr=[],tr=[])
@@ -130,10 +215,14 @@ def xy(k):
     return a.strip(),b.strip()
 def main(rs):
     for r in rs:
-        X=json.load(open(R+f'regions/{r}.osm.json'));L={};S={};ng=set();K={'fr':lambda s:eu_kana.fr(s['q']),'ch':lambda s:eu_kana.swiss(s['q'],s['ll']),'tr':lambda s:eu_kana.turkish(s['q']),'ua':lambda s:eu_kana.ukr(s['q'])}[r];kn=lambda q,ll=(7.6,46.9):K(dict(q=q,ll=ll))
+        X=json.load(open(R+f'regions/{r}.osm.json'));L={};S={};ng=set();PL=lambda q:eu_kana.polish(re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|[Rr]\d+|R\.?\d+|za T\d+)$','',re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|R\d+)$','',q)));K={'be':lambda s:eu_kana.belgian(s['q'],s['ll']),'nl':lambda s:eu_kana.nl(s['q']),'pl':lambda s:eu_kana.polish(s['q']),'by':lambda s:eu_kana.belarus(s['q']) if re.search('[А-я]',s['q']) else eu_kana.polish(s['q']),**{x:lambda s:eu_kana.german(s['q']) for x in DE},'fr':lambda s:eu_kana.fr(s['q']),'ch':lambda s:eu_kana.swiss(s['q'],s['ll']),'tr':lambda s:eu_kana.turkish(s['q']),'ua':lambda s:eu_kana.ukr(s['q'])}[r];kn=lambda q,ll=(7.6,46.9):K(dict(q=q,ll=ll))
         if r in('fr','ch'):
             w={y for l in X for b in l['branches'] for s in b['stations'] for y in re.split(r"[\s\-–—/_,.:;()\[\]]+",(s.get('native') or s['name']).replace('’',"'")) if y}|({y for l in X for y in re.split(r"[\s\-–—/_,.:;()\[\]]+",fkey(l.get('native') or l['name'])) if y} if r=='fr' else set());w={x.capitalize() if x.isupper() else x for x in w}
             eu_kana.preload(w,'fr');r=='ch' and eu_kana.preload(w,'de')
+        if r in DE or r in('nl','be'):
+            w={y for l in X for q in [l.get('native') or l['name']]+[s.get('native') or s['name'] for b in l['branches'] for s in b['stations']] for y in re.split(r"[\s\-–—/_,.:;()\[\]=>&+]+",q.replace('’',"'")) if y}
+            for g in dict(nl=['nl'],be=['nl','fr']).get(r,['de']): eu_kana.preload({x.capitalize() if x.isupper() else x for x in w} if g!='nl' else w,g)
+        SUF.setdefault(r,[])
         for l in X:
             for b in l['branches']:
                 for s in b['stations']:
@@ -144,15 +233,16 @@ def main(rs):
         for l in open(R+'eu-named.txt'):
             if l[0]=='#' or not l.strip(): continue
             a=[x.strip() for x in l.rstrip('\n').split('~')];a+=['']*(7-len(a))
-            if a[0]==r: NT.append(a)
-        T=lines(X,r);sp=set();auto=[]
+            if a[0]==r or a[0]=='de' and r in DE: NT.append(a)
+        HD={a[2]:{k:v for k,v in dict(name=a[2],color=a[3],text=a[4],src=SRC[r],future=a[5]).items() if v} for a in NT[::-1] if a[3]}
+        T=lines(X,r);PA={};sp=set();auto=[]
         for n,_,t,f in T: L[n]=dict(name=n,color=col(n),text=t,src=SRC[r],**(dict(future=f) if f else {}))
         for l in X:
             k=l.get('native') or l['name'];q=fkey(k) if r=='fr' else k
             for _,m,n,c,t,f,s in NT:
                 if '|' in k: continue
                 if re.fullmatch(m,k) or re.fullmatch(m,q):
-                    L[k]=dict(L[n],name=n) if not c else {a:b for a,b in dict(name=n,color=c,text=t,src=SRC[r],future=f,status=s if l['status'] in('active','freight') or s=='dead' else '').items() if b};sp.add(k);break
+                    L[k]=dict(L.get(n) or HD.get(n) or print('!! 行き先なし',n) or {},name=n) if not c else {a:b for a,b in dict(name=n,color=c,text=t,src=SRC[r],future=f,status=s if l['status'] in('active','freight') or s=='dead' else '').items() if b};sp.add(k);break
             else:
                 if '|' in k:
                     c,m,ref=k.split('|');v=CITY.get(c,['','']);t=v[0] if m=='subway' else v[1] or v[0]
@@ -162,15 +252,42 @@ def main(rs):
                     y=ref.replace('Тр','').replace('М','M').replace('Т','T').replace('Tram ','').replace('Tramway ','').replace('bis','bis');y=re.sub('(Холодногірсько-Заводська|Салтівська|Олексіївська)',lambda z:eu_kana.ukr(z[1])+'線',y)
                     nn=y+('号線' if re.fullmatch(r'\d+\w{0,3}',y) else '' if y.endswith('線') else '線')
                     if re.search('[ぁ-ん一-龥]',y) or re.search(r'[A-Za-zА-я]{4}',y): nn=eu_kana.fr(y) if r=='fr' else kn(y) or y
+                    if r in DE and re.match(r'S\d',ref) and m!='tram': m='S'
                     if c=='ブルサ' or c in('アダナ',): mm='地下鉄'
-                    mm=MD[m];mm='地下鉄' if r=='tr' and ref=='A' else 'メトロトラム' if c=='クリヴィー・リフ' and m=='light_rail' else '快速路面電車' if c=='キーウ' and m=='light_rail' else mm
+                    mm='Sバーン' if m=='S' else 'シュタットバーン' if r in DE and m=='light_rail' else MD[m];mm='地下鉄' if r=='tr' and ref=='A' else 'メトロトラム' if c=='クリヴィー・リフ' and m=='light_rail' else '快速路面電車' if c=='キーウ' and m=='light_rail' else mm
                     nn={'S18線':'S18線（フォルヒ鉄道）','CDGVAL線':'シャルル・ド・ゴール空港のシャトル（CDGVAL）','Orlyval線':'オルリーヴァル（空港の無人電車）','スカイメテウ':'空港のスカイメトロ','Rhônexpress':'ローヌエクスプレス（空港線）'}.get(nn,nn)
+                    if m=='S': t='街と郊外を結ぶ近郊電車「Sバーン」の線です。'
+                    if c=='フランクフルト' and ref[0]=='U': t=v[0]
+                    if c=='ヴッパータール': t='1901年3月に開業した、ヴッパー川の上にぶら下がって走る「空中鉄道（シュヴェーベバーン）」です。約13.3kmの線を、毎日たくさんの人が使います。';mm='空中鉄道';nn=''
                     L[k]=dict(name=f"{c or Z[r]} {mm} {nn}",color=l['color'] if l['colorSource']=='osm' and l['color'].upper()!='#FFFFFF' else col(c+ref),text=e+t+(WAR if r=='ua' else ''),src=SRC[r]);sp.add(k);continue
                 if l.get('route'):
                     n=re.sub(r'^(FUN(?: [A-Z]+|:? ?[\d.]*):?|Funiculaire( de)?( :)?|Funicolare)\s*','',k);n=n.split(':')[0] if re.match('^[^:→]*bahn:',n) else n
                     z=[kn(re.sub(r'\(.*?\)','',x),l['branches'][0]['stations'][0]['ll'] if l['branches'] else (7.6,46.9)) for x in re.split(r'\s*(?:→|=>|⇒)\s*',n)][:2]
                     L[k]=dict(name='〜'.join(x for x in z if x)+'のケーブルカー' if len(z)>1 else (z[0] or k)+('（ケーブルカー）'),color=l['color'],text='坂を、つなで引かれて登るケーブルカーです。',src=SRC[r]);sp.add(k);continue
                 if '登録がない' in l['name'] or k in L: continue
+                if r in('pl','do','by'):
+                    m=re.match(r'\D*?(?:nr|Nr|NR) ?(\d+)\S*(?:[: ,–-]+(.*))?$',k)
+                    if m:
+                        z=[PL(re.sub(r'\(.*?\)','',x).strip()) for x in re.split(r'\s+[-–—]\s+|[–—]',m[2] or '') if x.strip()];z=[x for x in z if x];z=z[:1]+z[-1:] if len(z)>1 else []
+                        PA.setdefault(m[1],'〜'.join(z));e=PA[m[1]] or '〜'.join(z)
+                        L[k]=dict(name=f'{m[1]}号線'+(f'（{e}）' if e else ''),color=col('PL'+m[1]),text=(f"{e.replace('〜','と')}を結ぶ線です。" if e else '')+f'ポーランドの鉄道には、1本ごとに番号があります。ここは{m[1]}番です。'+('いまは列車の走らない区間です。' if l['status']=='abolished' else ''),src=SRC[r]);continue
+                if r in DE or r in('pl','be','nl','by'):
+                    q=re.sub(r'\(.*?\)|\[.*?\]|(?i:railway line|railway|Streckenwechsel|Strw\b)[\d/ ]*|,? W ?\d+\b|,? Strw\.? ?[\d/]*|\bAbzw(?:eig(?:ung)?)?\.? | \d{4}(?:/\d{4})+|(?<=\w) (?:Rbf|Gbf|Hgbf|Pbf|Hp|Flm|HBF)\b','',k);q=re.sub(r'^(?:ehem\w*\.?|Ehem\w*\.?|alte|Alte|stillgelegte|Bahnstrecke|Eisenbahnstrecke|Strecke|Bahnlinie|Nebenbahn|KBS|VzG|NBS|ABS|Linia kolejowa|Dawna|dawna|Linia|Spoorlijn|spoorlijn|Spoorweg|Voormalige|Tracé|Ligne|ligne|Лінія|Чыгунка|[RSU]\w{0,4}\d+|\d{2,4}\w?(?:[.,/]\d+)*)(?:[: ]+|$)','',re.sub(r'^\s+','',q))
+                    for _ in range(4): q=re.sub(r'^(?:Dawna|dawna|Dawny|Linia|linia|Tor|Bocznica|railway|ehem\w*\.?|Ehem\w*\.?|Bahnstrecke|Eisenbahnstrecke|Strecke|Bahnlinie|kolejowa|KBS|van|\d{2,4}\w?(?:[.,/]\d+)*)(?:[:, ]+|$)','',q)
+                    p=[x.strip(' .,:') for x in re.split(r'\s*(?:=>|<=>|⇔|↔|→|<->|->|–|—)\s*|\s+-+\s*|\s*-+\s+',q) if x.strip(' .,:>')]
+                    if len(p)==1 and re.fullmatch(r"[A-ZÄÖÜŁŚŻ][^-\s]+-[A-ZÄÖÜŁŚŻ][^-\s]+",q.strip()): p=q.strip().split('-')
+                    if len(p)>1 and all(re.match(r"[A-ZÄÖÜŁŚŻĆА-ЯЎІ'’]",x) and len(x)<36 for x in p):
+                        z=[kn(x) for x in (p[0],p[-1])]
+                        if all(z) and z[0]!=z[1]:
+                            z=[re.sub(r'・?(中央駅|旅客駅|貨物駅|駅|分岐|国境)$','',x) or x for x in z];z=PA.setdefault(tuple(sorted(z)),z);w='OpenStreetMapに登録されている線です。'
+                            t=dict(active=f'{z[0]}と{z[1]}を結ぶ線です。',freight=f'{z[0]}と{z[1]}を結ぶ貨物の線です。',abolished=f'{z[0]}と{z[1]}を結んでいた、いまはなくなった線です。').get(l['status'],f'{z[0]}と{z[1]}を結ぶ計画の線です。')
+                            L[k]=dict(name=f'{z[0]}〜{z[1]}線',color=col(z[0]+z[1]),text=t,src=SRC[r]);auto.append((k,L[k]['name']));continue
+                    m=re.fullmatch(r"([A-ZÄÖÜ][\w\- ]+?)[- ]?(bahn|Bahn|strecke|Strecke|Eisenbahn|eisenbahn|Kleinbahn|kleinbahn|Kreisbahn|kreisbahn|Lokalbahn|lokalbahn|Industriebahn|Waldbahn|Hafenbahn|kurve|Kurve)",q.strip()) if r in DE else None
+                    if m and not re.match('(Alte|Ehem|Die|Museum|Anschl|Klein|Park|Gruben|Feld|Güter|Industrie|Verbindung|Eisen|Straßen|S-|U-)',m[1]) and kn(m[1]):
+                        t={'bahn':'鉄道','strecke':'線','kurve':'曲線'}.get(m[2].lower(),'')or{'eisenbahn':'鉄道','kleinbahn':'軽便鉄道','kreisbahn':'郡鉄道','lokalbahn':'地方鉄道','industriebahn':'工業鉄道','waldbahn':'森の鉄道','hafenbahn':'港の鉄道'}[m[2].lower()]
+                        n=kn(m[1])+t;L[k]=dict(name=n,color=col(n),text=f'「{m[0]}」と呼ばれる'+('、いまはなくなった線です。' if l['status']=='abolished' else '線です。'),src=SRC[r]);auto.append((k,n));continue
+                    L[k]=dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。') if l['status']!='abolished' else dict(name=f'そのほかの廃線（{Z[r]}）',color='#8a8078',text='短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。')
+                    auto.append((k,'短'));continue
                 if r=='fr':
                     p=xy(q)
                     if p:
@@ -188,7 +305,8 @@ def main(rs):
             if k not in L and '登録がない' not in l['name']: L[k]=dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。')
         O=dict(script='en',native='現地の表記',clipShrink=0,lines=L,stations=S,dropStations=sorted(ng),assign=[],drop=[],addRaw=[])
         if T:
-            G=in_ways.graph(r,'路面電車|地下鉄|モノレール|ケーブルカー|引込線|[Вв]узькокол|дитяча',.012,lambda l:not l.get('route'))
+            SK='狭軌の|' if r in('by',) else ''
+            G=in_ways.graph(r,SK+'路面電車|地下鉄|モノレール|ケーブルカー|引込線|[Вв]узькокол|дитяча',.012,lambda l:not l.get('route'))
             q=sorted(sp|{l['name'] for l in X if '登録がない' in l['name'] and not re.search('登録がない(鉄道|狭軌の鉄道)',l['name'])}|{l.get('native') or l['name'] for l in X if l['status'] in('abolished','planned')})
             O['assign']=[dict(match='(?!(?:'+'|'.join(map(re.escape,q))+')$).*',lines=in_ways.ways(T,*G)[1],tol=.012)]
         wr=lambda:json.dump(O,open(R+f'overrides/{r}.json','w'),ensure_ascii=False,indent=0)
@@ -197,7 +315,7 @@ def main(rs):
         for x in localize.apply(R+'..',r,json.load(open(R+f'regions/{r}.osm.json'))): Q[x['name'].replace('（廃止区間）','')]=Q.get(x['name'].replace('（廃止区間）',''),0)+sum(map(km,x['paths']))
         kp=[]
         for k,n in auto:
-            if n!='短' and Q.get(n,0)<(12 if T else 6): L[k]=dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='短い区間や、駅を通らない近道をまとめたものです。')
+            if n!='短' and Q.get(n,0)<(12 if T else 6): L[k]=dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='短い区間や、駅を通らない近道をまとめたものです。') if L[k].get('text','')[-9:]!='なくなった線です。' else dict(name=f'そのほかの廃線（{Z[r]}）',color='#8a8078',text='短い廃線をまとめたものです。')
             elif n!='短': kp.append((k,n,round(Q.get(n,0))))
-        wr();print('##',r,'駅',len(S),'読めない',sorted(ng)[:20],'\n 自動',len(kp),kp[:60],'\n 短い',[k for k,n in auto if n=='短'][:80])
+        wr();print('##',r,'駅',len(S),'読めない',sorted(ng)[:20],'\n 自動',len(kp),kp[:60],'\n 短い',[f"{n}:{z}" for z,n in sorted(((round(sum(km(p) for p in l['paths'])),l.get('native') or l['name']) for l in X if (l.get('native') or l['name']) in dict(auto) and L[l.get('native') or l['name']]['name'][:3] in('短い線','そのほ')),reverse=True)[:90]] if r in DE or r=='pl' else [k for k,n in auto if n=='短'][:80])
 if __name__=='__main__': main(sys.argv[1:] or list(Z))

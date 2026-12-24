@@ -42,7 +42,7 @@ _h=SRC+'osm-countries.json';HOLD={k for k,v in json.load(open(_h)).items() if v.
 cfg['regions']=[r for r in cfg['regions'] if r['id'] not in HOLD];cfg['viewGroups']=[g for g in cfg['viewGroups'] if not set(g[1])&HOLD]
 _m=SRC+'freight/moved.json';MOVED=set(json.load(open(_m))) if os.path.exists(_m) else set()   # 位置をOSMのものに置き換えた路線
 # OSMのタイルは大きいので、地域のまとまりごとに分ける（1ファイル100MBまで。変わらないファイルは履歴も増えない）
-PART={**{r:'osm_in' for r in 'inn inc ine ini ins inw'.split()},**{r:'osm_ru' for r in 'rfe rsi rur rvo rnw rkg rce rso rnc'.split()},**{r:'osm_eu' for r in 'eng sct wls nir irl lu fr ch ua tr'.split()},**{r:'osm_am' for r in 'ny sf'.split()},**{r:'osm_oc' for r in 'nz syd'.split()}}
+PART={**{r:'osm_in' for r in 'inn inc ine ini ins inw'.split()},**{r:'osm_ru' for r in 'rfe rsi rur rvo rnw rkg rce rso rnc'.split()},**{r:'osm_eu' for r in 'eng sct wls nir irl lu fr ch ua tr'.split()},**{r:'osm_ce' for r in 'be nl dn dw dm ds do pl by'.split()},**{r:'osm_am' for r in 'ny sf'.split()},**{r:'osm_oc' for r in 'nz syd'.split()}}
 tk=lambda ts,region:PART.get(region,ts) if ts=='osm' else ts
 feats=collections.defaultdict(lambda:dict(lines=[],stations=[]));cats=[];ids=set();allst=[];tot=collections.Counter()
 for d in('data','tiles'): shutil.rmtree(OUT+d,ignore_errors=True);os.makedirs(OUT+d)

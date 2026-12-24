@@ -1,0 +1,9639 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ブレスト〜ミンスク〜オルシャ線（ワルシャワ〜モスクワの幹線）": {
+"name": "ブレスト〜ミンスク〜オルシャ線（ワルシャワ〜モスクワの幹線）",
+"color": "#1e298f",
+"text": "ワルシャワとモスクワを結ぶ幹線です。1871年に全線が開業しました。ブレストでは、ヨーロッパの幅（1,435mm）と、ロシアの幅（1,520mm）の線路が出会い、列車の台車を取りかえてきました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク〜マラジェチナ〜グダガイ線（リトアニア方面）": {
+"name": "ミンスク〜マラジェチナ〜グダガイ線（リトアニア方面）",
+"color": "#4f2492",
+"text": "リトアニアの首都ヴィリニュスへ向かう、1873年に開業した線です。いまは、国境の先への旅客列車はほとんどありません。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク〜アシポヴィチ〜バブルイスク〜ホメリ線": {
+"name": "ミンスク〜アシポヴィチ〜バブルイスク〜ホメリ線",
+"color": "#67a328",
+"text": "国の第2の街ホメリへ向かう、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"オルシャ〜マヒリョウ〜ジュロビン線": {
+"name": "オルシャ〜マヒリョウ〜ジュロビン線",
+"color": "#8c7635",
+"text": "ドニプロ川の谷を南へ走る、1902年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ヴィーツェプスク〜オルシャ線": {
+"name": "ヴィーツェプスク〜オルシャ線",
+"color": "#7c8216",
+"text": "画家シャガールの生まれた街ヴィーツェプスクへ向かう線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ジャビンカ〜ピンスク〜ルニネツ〜カリンカヴィチ〜ホメリ線（ポリーシャの線）": {
+"name": "ジャビンカ〜ピンスク〜ルニネツ〜カリンカヴィチ〜ホメリ線（ポリーシャの線）",
+"color": "#5f1ead",
+"text": "ヨーロッパで最大級の湿原「ポリーシャ」を横切る線です。1880年代に、兵隊がぬまの上に線路をしいて造りました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"バラーナヴィチ〜ルニネツ線": {
+"name": "バラーナヴィチ〜ルニネツ線",
+"color": "#2d8689",
+"text": "1885年に開業した、湿原を南北に走る線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"アシポヴィチ〜スルツク〜サリホルスク・バラーナヴィチ線": {
+"name": "アシポヴィチ〜スルツク〜サリホルスク・バラーナヴィチ線",
+"color": "#767522",
+"text": "肥料になるカリ塩の世界的な産地サリホルスクへ向かう線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"アシポヴィチ〜マヒリョウ〜クルィチャウ線": {
+"name": "アシポヴィチ〜マヒリョウ〜クルィチャウ線",
+"color": "#287a6d",
+"text": "国の東を横切る線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ポラツク〜マラジェチナ〜リダ線": {
+"name": "ポラツク〜マラジェチナ〜リダ線",
+"color": "#3a2672",
+"text": "国でいちばん古い町ポラツクと西を結ぶ、1906年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ポラツク〜ヴィーツェプスク〜スモレンスク線": {
+"name": "ポラツク〜ヴィーツェプスク〜スモレンスク線",
+"color": "#ad1e4a",
+"text": "ラトビアのダウガフピルスから、ロシアのスモレンスクへ向かう、1866年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"マズィル〜カリンカヴィチ〜ジュロビン線": {
+"name": "マズィル〜カリンカヴィチ〜ジュロビン線",
+"color": "#922468",
+"text": "南のウクライナと、北のロシアをつなぐ線の一部です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"リダ〜フロドナ・ヴァウカヴィスク線": {
+"name": "リダ〜フロドナ・ヴァウカヴィスク線",
+"color": "#7e4024",
+"text": "古い城の街フロドナへ向かう線です。フロドナを通るサンクトペテルブルク〜ワルシャワの線は、1862年に開業した、国で最初の鉄道です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"10 пуць": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"11": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"2": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"3 пуць": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"3-і Варшаўскі бок": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"3-і пуць Варшаўскі бок": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"3-і пуць Маскоўскі бок": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"4-ы пуць Варшаўскі бок": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Daugavpils - Indra": {
+"name": "ポラツク〜ヴィーツェプスク〜スモレンスク線",
+"color": "#ad1e4a",
+"text": "ラトビアのダウガフピルスから、ロシアのスモレンスクへ向かう、1866年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Kena - Маладзечна": {
+"name": "ミンスク〜マラジェチナ〜グダガイ線（リトアニア方面）",
+"color": "#4f2492",
+"text": "リトアニアの首都ヴィリニュスへ向かう、1873年に開業した線です。いまは、国境の先への旅客列車はほとんどありません。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Linia Kolejowa nr 594: Brest Sieviernyj - Granica Państwa (Terespol SZ)": {
+"name": "ポーランドとの国境の線",
+"color": "#6a7a9a",
+"text": "ポーランドへ向かう線です。ヨーロッパの幅とロシアの幅の、2種類の線路がならぶ所があります。いまは閉じられている国境もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Linia kolejowa nr 453 Terespol - Granica Państwa (Brest) T3": {
+"name": "ポーランドとの国境の線",
+"color": "#6a7a9a",
+"text": "ポーランドへ向かう線です。ヨーロッパの幅とロシアの幅の、2種類の線路がならぶ所があります。いまは閉じられている国境もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Linia kolejowa nr 459: Brest - Granica Państwa (Terespol)": {
+"name": "ポーランドとの国境の線",
+"color": "#6a7a9a",
+"text": "ポーランドへ向かう線です。ヨーロッパの幅とロシアの幅の、2種類の線路がならぶ所があります。いまは閉じられている国境もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Linia kolejowa nr 460: Grodno - Kuźnica Białostocka": {
+"name": "ポーランドとの国境の線",
+"color": "#6a7a9a",
+"text": "ポーランドへ向かう線です。ヨーロッパの幅とロシアの幅の、2種類の線路がならぶ所があります。いまは閉じられている国境もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Linia kolejowa nr 463: VYSOKO LITOVSK - GRANICA PAŃSTWA (CZEREMCHA)": {
+"name": "ポーランドとの国境の線",
+"color": "#6a7a9a",
+"text": "ポーランドへ向かう線です。ヨーロッパの幅とロシアの幅の、2種類の線路がならぶ所があります。いまは閉じられている国境もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Linia kolejowa nr 466: Svislač - Granica Państwa (Siemianówka) (SZ)": {
+"name": "ポーランドとの国境の線",
+"color": "#6a7a9a",
+"text": "ポーランドへ向かう線です。ヨーロッパの幅とロシアの幅の、2種類の線路がならぶ所があります。いまは閉じられている国境もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Linia kolejowa nr 467: Brest - Granica Państwa (Terespol) (SZ)": {
+"name": "ポーランドとの国境の線",
+"color": "#6a7a9a",
+"text": "ポーランドへ向かう線です。ヨーロッパの幅とロシアの幅の、2種類の線路がならぶ所があります。いまは閉じられている国境もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Warsaw-Moscow railway line": {
+"name": "ブレスト〜ミンスク〜オルシャ線（ワルシャワ〜モスクワの幹線）",
+"color": "#1e298f",
+"text": "ワルシャワとモスクワを結ぶ幹線です。1871年に全線が開業しました。ブレストでは、ヨーロッパの幅（1,435mm）と、ロシアの幅（1,520mm）の線路が出会い、列車の台車を取りかえてきました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"«Салдацкі мост»": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Андрэевічы-Качкі": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Асіповічы - Магілёў": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Баранавічы-Ваўкавыск": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Баранавічы-Дамашэвічы": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Баранавічы-Ліда": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Брэст – Ковель": {
+"name": "ブレスト〜コーヴェリ線",
+"color": "#91305a",
+"text": "ブレストとコーヴェリを結ぶ線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Ваўкавыск абыход": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ворша-Заходняя → Крычаў-1": {
+"name": "オルシャ・西〜クリチャウ・1線",
+"color": "#866227",
+"text": "オルシャ・西とクリチャウ・1を結ぶ線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вярэмʼінскі мост": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Віцебск – Полацк": {
+"name": "ポラツク〜ヴィーツェプスク〜スモレンスク線",
+"color": "#ad1e4a",
+"text": "ラトビアのダウガフピルスから、ロシアのスモレンスクへ向かう、1866年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Віцебск – Смоленск": {
+"name": "ポラツク〜ヴィーツェプスク〜スモレンスク線",
+"color": "#ad1e4a",
+"text": "ラトビアのダウガフピルスから、ロシアのスモレンスクへ向かう、1866年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Гомель - Чернігів": {
+"name": "ホメリ〜チェルニヒウ線",
+"color": "#6d7622",
+"text": "ホメリとチェルニヒウを結ぶ線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Гомель – Бахмач": {
+"name": "ホメリ〜バフマチ線",
+"color": "#21ad1e",
+"text": "ホメリとバフマチを結ぶ線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Гомель – Брянск": {
+"name": "ホメリ〜ブリャンスク線",
+"color": "#5d2b82",
+"text": "ホメリとブリャンスクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Гомель — Бабруйск": {
+"name": "ミンスク〜アシポヴィチ〜バブルイスク〜ホメリ線",
+"color": "#67a328",
+"text": "国の第2の街ホメリへ向かう、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Гродна-Брузгі": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Жабінка - Гомель Пасажырскі": {
+"name": "ジャビンカ〜ピンスク〜ルニネツ〜カリンカヴィチ〜ホメリ線（ポリーシャの線）",
+"color": "#5f1ead",
+"text": "ヨーロッパで最大級の湿原「ポリーシャ」を横切る線です。1880年代に、兵隊がぬまの上に線路をしいて造りました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Жлобінскі мост": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ковель - Хаціслаў": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Круляўшчызна – Невель-1": {
+"name": "ポラツク〜マラジェチナ〜リダ線",
+"color": "#3a2672",
+"text": "国でいちばん古い町ポラツクと西を結ぶ、1906年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Ліда — Беняконі": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ліда-Беняконі": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ліда-Ваўкавыск": {
+"name": "リダ〜フロドナ・ヴァウカヴィスク線",
+"color": "#7e4024",
+"text": "古い城の街フロドナへ向かう線です。フロドナを通るサンクトペテルブルク〜ワルシャワの線は、1862年に開業した、国で最初の鉄道です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Ліда-Гродна": {
+"name": "リダ〜フロドナ・ヴァウカヴィスク線",
+"color": "#7e4024",
+"text": "古い城の街フロドナへ向かう線です。フロドナを通るサンクトペテルブルク〜ワルシャワの線は、1862年に開業した、国で最初の鉄道です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Маладзечна-Ліда": {
+"name": "ポラツク〜マラジェチナ〜リダ線",
+"color": "#3a2672",
+"text": "国でいちばん古い町ポラツクと西を結ぶ、1906年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Масты абыход": {
+"name": "リダ〜フロドナ・ヴァウカヴィスク線",
+"color": "#7e4024",
+"text": "古い城の街フロドナへ向かう線です。フロドナを通るサンクトペテルブルク〜ワルシャワの線は、1862年に開業した、国で最初の鉄道です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Масты-Гродна": {
+"name": "リダ〜フロドナ・ヴァウカヴィスク線",
+"color": "#7e4024",
+"text": "古い城の街フロドナへ向かう線です。フロドナを通るサンクトペテルブルク〜ワルシャワの線は、1862年に開業した、国で最初の鉄道です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Мінск - Маладзечна - Гудагай - Вільня": {
+"name": "ミンスク〜マラジェチナ〜グダガイ線（リトアニア方面）",
+"color": "#4f2492",
+"text": "リトアニアの首都ヴィリニュスへ向かう、1873年に開業した線です。いまは、国境の先への旅客列車はほとんどありません。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Мінск — Бабруйск": {
+"name": "ミンスク〜アシポヴィチ〜バブルイスク〜ホメリ線",
+"color": "#67a328",
+"text": "国の第2の街ホメリへ向かう、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Мінск-Баранавічы": {
+"name": "ブレスト〜ミンスク〜オルシャ線（ワルシャワ〜モスクワの幹線）",
+"color": "#1e298f",
+"text": "ワルシャワとモスクワを結ぶ幹線です。1871年に全線が開業しました。ブレストでは、ヨーロッパの幅（1,435mm）と、ロシアの幅（1,520mm）の線路が出会い、列車の台車を取りかえてきました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Чернігів - Овруч": {
+"name": "チェルニヒウ〜オヴルチ線",
+"color": "#3e7622",
+"text": "チェルニヒウとオヴルチを結ぶ線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"пуць № 5": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Saint Petersburg – Warsaw Railway": {
+"name": "サンクトペテルブルク〜ワルシャワ鉄道（フロドナの区間）",
+"color": "#7a3a5a",
+"text": "1862年に開業した、いまのベラルーシで最初の鉄道です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"15": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"16": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"200": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"5": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Linia kolejowa nr 461: Svislač - Granica Państwa (Siemianówka)": {
+"name": "ポーランドとの国境の線",
+"color": "#6a7a9a",
+"text": "ポーランドへ向かう線です。ヨーロッパの幅とロシアの幅の、2種類の線路がならぶ所があります。いまは閉じられている国境もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Przeprawa wojskowa": {
+"name": "そのほかの廃線（ベラルーシ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ашмяны - Баброўнікі": {
+"name": "ポーランドとの国境の線",
+"color": "#6a7a9a",
+"text": "ポーランドへ向かう線です。ヨーロッパの幅とロシアの幅の、2種類の線路がならぶ所があります。いまは閉じられている国境もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Аўтазаводская лінія": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Брэст – Уладава": {
+"name": "ブレスト〜ウラダヴァ線",
+"color": "#1a7e5c",
+"text": "ブレストとウラダヴァを結ぶ線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Былая вузкакалейка торфапрадпрыемства Ўсяж": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ВЧ Гатча-Асоўскага торфапрадпрыемства": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ВЧ Ляхавіцкага торфабрыкетнага завода": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Ваўкавыск-Бераставіца": {
+"name": "ポーランドとの国境の線",
+"color": "#6a7a9a",
+"text": "ポーランドへ向かう線です。ヨーロッパの幅とロシアの幅の、2種類の線路がならぶ所があります。いまは閉じられている国境もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка Ашмянскага торфапрадпрыемства": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка Ганчанскага торфапрадпрыемства": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка Дняпроўскага торфапрадпрыемства": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка Ляхавіцкага торфабрыкетнага завода": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка Магілёўскага заапарка": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка Слуцкага торфапрадпрыемства": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка Старобінскага торфабрыкетнага завода": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка Сяргеевіцкага торфапрадпрыемства": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка Хойнікі": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка на ўчастку «Зубкова» торфапрадпрыемства «Глінка»": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка торфапрадпрыемства «Калпеніца»": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка торфапрадпрыемства «Татарка»": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка торфапрадпрыемства Ўсяж": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка торфапрадпрыемства Трушоўка": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка торфапрадпрыемства Усяж": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка торфапрадпрыемства імя XXIII зʼезда КПСС": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Вузкакалейка участку «Тарболава» торфапрадпрыемства «Каўпеніца»": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Віцебск – Руба": {
+"name": "ヴィーツェプスク〜ルバ線",
+"color": "#522786",
+"text": "ヴィーツェプスクとルバを結ぶ貨物の線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Грузавы комплекс": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Друя-Варапаева": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Дрэзіна": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Жытомля-Азёры": {
+"name": "そのほかの廃線（ベラルーシ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Зеленалужская лінія": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Конная чыгунка": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Лынтупы-Кабыльнік-Нарач": {
+"name": "戦争の前の線・廃線（ベラルーシ）",
+"color": "#8a8078",
+"text": "第二次世界大戦のころまで走り、なくなった線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Маскоўская лінія": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Падʼязны пуць Экарэс": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Парэчча-Настаўнік": {
+"name": "戦争の前の線・廃線（ベラルーシ）",
+"color": "#8a8078",
+"text": "第二次世界大戦のころまで走り、なくなった線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Подъездной путь \"Гортопсбыт\"": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Пуці 21, 22. Былы разʼезд Пугачова": {
+"name": "そのほかの廃線（ベラルーシ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Разабраная вузкакалейка Вялікія Чучавічы - Гоцк": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Разабраная чугуначная лінія Брэст - Хелм": {
+"name": "戦争の前の線・廃線（ベラルーシ）",
+"color": "#8a8078",
+"text": "第二次世界大戦のころまで走り、なくなった線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Руіны маста": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Смалявічы-Нац.аэрапорт Мінск": {
+"name": "スマリャヴィチ〜ミンスク国際空港線",
+"color": "#2a8a8a",
+"text": "ミンスクの空港の近くへ向かう線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Суперлёгкая падвесная пуцявая структура": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Турыстычная вузкакалейная чыгунка": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"УЖД Ашмянскага торфапрадпрыемства": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"УЖД Браслаўскага торфабрыкетнага завода": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"УЖД Гатча-Асоўскага торфапрадпрыемства": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"УЖД Нёманскага торфапрадпрыемства": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"УЖД торфапрадпрыемства «Чырвоная Зорка»": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Урэчча – Любань": {
+"name": "ウレッチャ〜リュバニ線",
+"color": "#821680",
+"text": "ウレッチャとリュバニを結ぶ線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"Чыгуначны перагон Хаціслаў - Забалоцце": {
+"name": "そのほかの廃線（ベラルーシ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"былая вузкакалейка Швянчоніс - Лынтупы": {
+"name": "泥炭を運ぶ狭軌の鉄道（ベラルーシ）",
+"color": "#7a6a3a",
+"text": "燃料になる泥炭（ピート）を、湿原から工場へ運ぶ、幅75cmの線路の鉄道です。ベラルーシには、いまも世界でとくに多く残っています。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"галіна СРБК-3": {
+"name": "短い線・近道の線（ベラルーシ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"даваенная чыгуначная лінія СТАРУШКІ – БАБРУЙСК": {
+"name": "戦争の前の線・廃線（ベラルーシ）",
+"color": "#8a8078",
+"text": "第二次世界大戦のころまで走り、なくなった線です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"к-р Мінкавічы - Гара Таварная": {
+"name": "そのほかの廃線（ベラルーシ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"к-р Мінкавічы - к-р Кашчэнікі": {
+"name": "そのほかの廃線（ベラルーシ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"ノヴァポーラツク|tram|1": {
+"name": "ノヴァポーラツク 路面電車 1号線",
+"color": "#7a401e",
+"text": "ニトロン〜ヴィミャラリニクを走ります。1974年に開業した、街と石油の工場を結ぶ速い路面電車です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"マズィル|tram|1": {
+"name": "マズィル 路面電車 1号線",
+"color": "#a88623",
+"text": "トラムヴァイナヤ・ウプラヴァ〜ムンプズを走ります。1988年に開業した、街と石油の工場を結ぶ速い路面電車です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"マズィル|tram|Э": {
+"name": "マズィル 路面電車 Э線",
+"color": "#287a2c",
+"text": "トラムヴァイナヤ・ウプラヴァ〜ムンプズを走ります。1988年に開業した、街と石油の工場を結ぶ速い路面電車です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク|subway|1": {
+"name": "ミンスク 地下鉄 1号線",
+"color": "#933892",
+"text": "マリナウカ〜ウルッチャを走ります。1984年6月に開業した、ベラルーシでただ1つの地下鉄です。3号線は2020年11月に開業し、2024年12月に3つの駅が増えました。南北へ延ばす工事が続き、街を回る4号線の計画もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク|subway|2": {
+"name": "ミンスク 地下鉄 2号線",
+"color": "#4e8216",
+"text": "マヒリョウスカヤ〜カメンナヤ・ホルカを走ります。1984年6月に開業した、ベラルーシでただ1つの地下鉄です。3号線は2020年11月に開業し、2024年12月に3つの駅が増えました。南北へ延ばす工事が続き、街を回る4号線の計画もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク|subway|3": {
+"name": "ミンスク 地下鉄 3号線",
+"color": "#26659b",
+"text": "ユビレイナヤ広場〜スルツキ・ハスチネツを走ります。1984年6月に開業した、ベラルーシでただ1つの地下鉄です。3号線は2020年11月に開業し、2024年12月に3つの駅が増えました。南北へ延ばす工事が続き、街を回る4号線の計画もあります。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク|tram|1": {
+"name": "ミンスク 路面電車 1号線",
+"color": "#933892",
+"text": "ドス・ジャリョニ・ルフ〜ミャスニコヴァ広場を走ります。1892年に馬が引く軌道で始まりました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク|tram|11": {
+"name": "ミンスク 路面電車 11号線",
+"color": "#7a2856",
+"text": "ドス・ジャリョニ・ルフ〜ルク・ズミトラカ・ビャドゥリを走ります。1892年に馬が引く軌道で始まりました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク|tram|3": {
+"name": "ミンスク 路面電車 3号線",
+"color": "#26659b",
+"text": "ドス・セラブランカ〜ピャレスパを走ります。1892年に馬が引く軌道で始まりました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク|tram|5": {
+"name": "ミンスク 路面電車 5号線",
+"color": "#766b22",
+"text": "ドス・ジャリョニ・ルフ〜ピャレスパを走ります。1892年に馬が引く軌道で始まりました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク|tram|6": {
+"name": "ミンスク 路面電車 6号線",
+"color": "#202a82",
+"text": "ドス・ジャリョニ・ルフ〜ドス・セラブランカを走ります。1892年に馬が引く軌道で始まりました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク|tram|7": {
+"name": "ミンスク 路面電車 7号線",
+"color": "#2f7d4f",
+"text": "ドス・セラブランカ〜ミャスニコヴァ広場を走ります。1892年に馬が引く軌道で始まりました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ミンスク|tram|9": {
+"name": "ミンスク 路面電車 9号線",
+"color": "#188a71",
+"text": "ドス・セラブランカ〜ルク・トラクタルニ工場を走ります。1892年に馬が引く軌道で始まりました。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ヴィーツェプスク|tram|1": {
+"name": "ヴィーツェプスク 路面電車 1号線",
+"color": "#285ba3",
+"text": "スマレンスカヤ広場〜マクシマ・ホルカハ通りを走ります。1898年に、いまのベラルーシで最初の電気の路面電車として開業しました。画家シャガールの街です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ヴィーツェプスク|tram|2": {
+"name": "ヴィーツェプスク 路面電車 2号線",
+"color": "#962b60",
+"text": "団地・ニクラポレ〜マクシマ・ホルカハ通りを走ります。1898年に、いまのベラルーシで最初の電気の路面電車として開業しました。画家シャガールの街です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ヴィーツェプスク|tram|3": {
+"name": "ヴィーツェプスク 路面電車 3号線",
+"color": "#208242",
+"text": "団地・ニクラポレ〜スマレンスカヤ広場を走ります。1898年に、いまのベラルーシで最初の電気の路面電車として開業しました。画家シャガールの街です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ヴィーツェプスク|tram|6": {
+"name": "ヴィーツェプスク 路面電車 6号線",
+"color": "#623091",
+"text": "マクシマ・ホルカハ通り〜メマリヤリニ・コンプレクス・5・イ・ポルクを走ります。1898年に、いまのベラルーシで最初の電気の路面電車として開業しました。画家シャガールの街です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ヴィーツェプスク|tram|7": {
+"name": "ヴィーツェプスク 路面電車 7号線",
+"color": "#726d26",
+"text": "メディツィンスキ・ツェントル・ビナ〜マクシマ・ホルカハ通りを走ります。1898年に、いまのベラルーシで最初の電気の路面電車として開業しました。画家シャガールの街です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ヴィーツェプスク|tram|8": {
+"name": "ヴィーツェプスク 路面電車 8号線",
+"color": "#3e3091",
+"text": "団地・ニクラポレ〜メマリヤリニ・コンプレクス・5・イ・ポルクを走ります。1898年に、いまのベラルーシで最初の電気の路面電車として開業しました。画家シャガールの街です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+},
+"ヴィーツェプスク|tram|9": {
+"name": "ヴィーツェプスク 路面電車 9号線",
+"color": "#8a2276",
+"text": "マクシマ・ホルカハ通り〜メマリヤリニ・コンプレクス・5・イ・ポルクを走ります。1898年に、いまのベラルーシで最初の電気の路面電車として開業しました。画家シャガールの街です。",
+"src": [
+[
+"Rail transport in Belarus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belarus"
+]
+]
+}
+},
+"stations": {
+"Лісічкі": {
+"name": "リシチキ"
+},
+"Масюкоўшчына": {
+"name": "マシュコウシュチナ"
+},
+"Брэст-Цэнтральны": {
+"name": "ブレスト・中央"
+},
+"Рапнянская": {
+"name": "ラプニャンスカヤ"
+},
+"Баравуха": {
+"name": "バラヴハ"
+},
+"Адамова": {
+"name": "アダモヴァ"
+},
+"Падазерцы": {
+"name": "パダゼルツィ"
+},
+"Боркавічы": {
+"name": "ボルカヴィチ"
+},
+"Беніслаўскага": {
+"name": "ベニスラウスカハ"
+},
+"Свольна": {
+"name": "スヴォリナ"
+},
+"Верхнядзвінск": {
+"name": "ヴェルフニャズヴィンスク"
+},
+"Сарʼянка": {
+"name": "サリャンカ"
+},
+"Гудагай": {
+"name": "フダハイ"
+},
+"Каменка": {
+"name": "カメンカ"
+},
+"Скірсціны": {
+"name": "スキルスチニ"
+},
+"Ашмяны": {
+"name": "アシュミャニ"
+},
+"Солы": {
+"name": "ソリ"
+},
+"Асанаўскі": {
+"name": "アサナウスキ"
+},
+"Беласельскі": {
+"name": "ベラセリスキ"
+},
+"Гавуці": {
+"name": "ハヴチ"
+},
+"Залессе": {
+"name": "ザレッセ"
+},
+"Заскавічы": {
+"name": "ザスカヴィチ"
+},
+"Маладзёжны": {
+"name": "マラジョジュニ"
+},
+"Мароські": {
+"name": "マロシキ"
+},
+"Насілава": {
+"name": "ナシラヴァ"
+},
+"Пруды": {
+"name": "プルディ"
+},
+"Смаргонь": {
+"name": "スマルホニ"
+},
+"Брэст-Паўночны": {
+"name": "ブレスト・北"
+},
+"Прыгарадны": {
+"name": "プリハラドニ"
+},
+"Гібулічы": {
+"name": "ヒブリチ"
+},
+"Каробчыцы": {
+"name": "カロブチツィ"
+},
+"Немяйшчына": {
+"name": "ネミャイシュチナ"
+},
+"Бакуны": {
+"name": "バクニ"
+},
+"Клачкі": {
+"name": "クラチキ"
+},
+"Брузгі": {
+"name": "ブルズヒ"
+},
+"Высока-Літоўск": {
+"name": "ヴィソカ・リトウスク"
+},
+"Свіслач": {
+"name": "スヴィスラチ"
+},
+"Івацэвічы": {
+"name": "イヴァツェヴィチ"
+},
+"Альсевічы": {
+"name": "アリセヴィチ"
+},
+"Аранчыцы": {
+"name": "アランチツィ"
+},
+"Асіна": {
+"name": "アシナ"
+},
+"Асіпаўшчына": {
+"name": "アシパウシュチナ"
+},
+"Атцэда": {
+"name": "アトツェダ"
+},
+"Баранавічы Цэнтральныя": {
+"name": "バラーナヴィチ・ツェントラリニヤ"
+},
+"Баранавічы-Усходнія": {
+"name": "バラーナヴィチ・ウスホドニヤ"
+},
+"Боркі": {
+"name": "ボルキ"
+},
+"Бронная Гара": {
+"name": "ブロンナヤ・ハラ"
+},
+"Брэст-Усходні": {
+"name": "ブレスト・東"
+},
+"Быцень": {
+"name": "ビチェニ"
+},
+"Бяроза-Горад": {
+"name": "ビャロザ・ホラド"
+},
+"Бяроза-Картузская": {
+"name": "ビャロザ・カルトゥズスカヤ"
+},
+"Бярэжа": {
+"name": "ビャレジャ"
+},
+"Варацішча": {
+"name": "ヴァラチシュチャ"
+},
+"Воўчкавічы": {
+"name": "ヴォウチカヴィチ"
+},
+"Гай": {
+"name": "ハイ"
+},
+"Гарадзея": {
+"name": "ハラジェヤ"
+},
+"Грыцавец": {
+"name": "フリツァヴェツ"
+},
+"Даманава": {
+"name": "ダマナヴァ"
+},
+"Дзяржынск": {
+"name": "ジャルジンスク"
+},
+"Жабінка": {
+"name": "ジャビンカ"
+},
+"Кабакі": {
+"name": "カバキ"
+},
+"Клыпаўшчына": {
+"name": "クリパウシュチナ"
+},
+"Койданава": {
+"name": "コイダナヴァ"
+},
+"Коласава": {
+"name": "コラサヴァ"
+},
+"Косава Палескае": {
+"name": "コサヴァ・パレスカイェ"
+},
+"Кошалева": {
+"name": "コシャレヴァ"
+},
+"Крошын": {
+"name": "クロシン"
+},
+"Курасоўшчына": {
+"name": "クラソウシュチナ"
+},
+"Кучкуны": {
+"name": "クチクニ"
+},
+"Лакаматыўнае Дэпо": {
+"name": "ラカマティウナイェ・車庫"
+},
+"Лясная": {
+"name": "リャスナヤ"
+},
+"Лясы": {
+"name": "リャシ"
+},
+"Ліпа": {
+"name": "リパ"
+},
+"Мацеевічы": {
+"name": "マチェイェヴィチ"
+},
+"Мезінаўка": {
+"name": "メジナウカ"
+},
+"Нагараны": {
+"name": "ナハラニ"
+},
+"Негарэлае": {
+"name": "ネハレライェ"
+},
+"Пагарэльцы": {
+"name": "パハレリツィ"
+},
+"Памыслішча": {
+"name": "パミスリシュチャ"
+},
+"Паўлавічы": {
+"name": "パウラヴィチ"
+},
+"Прылуччына": {
+"name": "プリルッチナ"
+},
+"Пціч": {
+"name": "プチチ"
+},
+"Пяцігорʼе": {
+"name": "ピャチホレ"
+},
+"Сталічны": {
+"name": "スタリチニ"
+},
+"Станькава": {
+"name": "スタンカヴァ"
+},
+"Стаўпы": {
+"name": "スタウピ"
+},
+"Стоўбцы": {
+"name": "ストウブツィ"
+},
+"Сінява": {
+"name": "シニャヴァ"
+},
+"Ткачы": {
+"name": "トカチ"
+},
+"Тэўлі": {
+"name": "テウリ"
+},
+"Фаніпаль": {
+"name": "ファニパリ"
+},
+"Харытоны": {
+"name": "ハリトニ"
+},
+"Хвоева": {
+"name": "フヴォイェヴァ"
+},
+"Цукровы завод": {
+"name": "ツクロヴィ工場"
+},
+"Цёмныя Ляды": {
+"name": "チョムニヤ・リャディ"
+},
+"Энергетык": {
+"name": "エネルヘティク"
+},
+"Юшкавічы": {
+"name": "ユシュカヴィチ"
+},
+"Якаўчыцы": {
+"name": "ヤカウチツィ"
+},
+"Інстытут Культуры": {
+"name": "研究所・クリトゥリ"
+},
+"Мінск-Пасажырскі": {
+"name": "ミンスク・旅客駅"
+},
+"Мінск-Усходні": {
+"name": "ミンスク・東"
+},
+"Трактарны": {
+"name": "トラクタルニ"
+},
+"Гарадская чыгуначная таварна-грузавая станцыя Сцяпянка": {
+"name": "ハラドスカヤ・チフナチナヤ・タヴァルナ・フルザヴァヤ・スチャピャンカ"
+},
+"Сцяпянка": {
+"name": "スチャピャンカ"
+},
+"Азярышча": {
+"name": "アジャリシュチャ"
+},
+"Калодзішчы": {
+"name": "カロジシュチ"
+},
+"Садовы": {
+"name": "サドヴィ"
+},
+"Гарадзішча": {
+"name": "ハラジシュチャ"
+},
+"Слабада": {
+"name": "スラバダ"
+},
+"Дамашаны": {
+"name": "ダマシャニ"
+},
+"Загорʼе": {
+"name": "ザホレ"
+},
+"Смалявічы": {
+"name": "スマリャヴィチ"
+},
+"Зарэчнае": {
+"name": "ザレチナイェ"
+},
+"Чырвоны Сцяг": {
+"name": "チルヴォニ・スチャフ"
+},
+"Барсукі": {
+"name": "バルスキ"
+},
+"Жодзіна Паўднёвае": {
+"name": "ジョジナ・パウドニョヴァイェ"
+},
+"Жодзіна": {
+"name": "ジョジナ"
+},
+"Пралетарская Пабеда": {
+"name": "プラレタルスカヤ・パベダ"
+},
+"Пячынскі": {
+"name": "ピャチンスキ"
+},
+"Барысаў": {
+"name": "バリーサウ"
+},
+"Бярэзіна": {
+"name": "ビャレジナ"
+},
+"Неманіца": {
+"name": "ネマニツァ"
+},
+"Навасады": {
+"name": "ナヴァサディ"
+},
+"Замужанне": {
+"name": "ザムジャンネ"
+},
+"Прыяміна": {
+"name": "プリヤミナ"
+},
+"Беражок": {
+"name": "ベラジョク"
+},
+"Крупкі": {
+"name": "クルプキ"
+},
+"Новае Жыццё": {
+"name": "ノヴァイェ・ジツチョ"
+},
+"Бобр": {
+"name": "ボブル"
+},
+"Краснаўка": {
+"name": "クラスナウカ"
+},
+"Слаўнае": {
+"name": "スラウナイェ"
+},
+"Нарцызава": {
+"name": "ナルツィザヴァ"
+},
+"Трацылава": {
+"name": "トラツィラヴァ"
+},
+"Красная Горка": {
+"name": "クラスナヤ・ホルカ"
+},
+"Талачын": {
+"name": "タラチン"
+},
+"Відэршчына": {
+"name": "ヴィデルシュチナ"
+},
+"Перавалачны": {
+"name": "ペラヴァラチニ"
+},
+"Марцюхова": {
+"name": "マルチュホヴァ"
+},
+"Коханава": {
+"name": "コハナヴァ"
+},
+"Галошаўка": {
+"name": "ハロシャウカ"
+},
+"Дзятлава": {
+"name": "ジャトラヴァ"
+},
+"Сонечны": {
+"name": "ソネチニ"
+},
+"Ламачына": {
+"name": "ラマチナ"
+},
+"Веравойша": {
+"name": "ヴェラヴォイシャ"
+},
+"Хорабрава": {
+"name": "ホラブラヴァ"
+},
+"Орша-Цэнтральная": {
+"name": "オルシャ・中央"
+},
+"Гараднянскі": {
+"name": "ハラドニャンスキ"
+},
+"Хлусава": {
+"name": "フルサヴァ"
+},
+"Хлюсціна": {
+"name": "フリュスチナ"
+},
+"Асінаўка": {
+"name": "アシナウカ"
+},
+"Кіраёва": {
+"name": "キラヨヴァ"
+},
+"Шухаўцы": {
+"name": "シュハウツィ"
+},
+"Андрэевічы": {
+"name": "アンドレイェヴィチ"
+},
+"Монтаўты": {
+"name": "モンタウティ"
+},
+"Несцеравічы": {
+"name": "ネスチェラヴィチ"
+},
+"Сакі": {
+"name": "サキ"
+},
+"Свіслач-Пасёлак": {
+"name": "スヴィスラチ・パショラク"
+},
+"Асіповічы 1": {
+"name": "アシポヴィチ・1"
+},
+"Асіповічы 2": {
+"name": "アシポヴィチ・2"
+},
+"Гарожа": {
+"name": "ハロジャ"
+},
+"Брыцалавічы": {
+"name": "ブリツァラヴィチ"
+},
+"Ялізава": {
+"name": "ヤリザヴァ"
+},
+"Тачанка": {
+"name": "タチャンカ"
+},
+"Альхоўка": {
+"name": "アリホウカ"
+},
+"Нясята": {
+"name": "ニャシャタ"
+},
+"Стаялава": {
+"name": "スタヤラヴァ"
+},
+"Суша": {
+"name": "スシャ"
+},
+"Вонічы": {
+"name": "ヴォニチ"
+},
+"Развадава": {
+"name": "ラズヴァダヴァ"
+},
+"Залічынка": {
+"name": "ザリチンカ"
+},
+"Мілое": {
+"name": "ミロイェ"
+},
+"Друць": {
+"name": "ドルチ"
+},
+"Сінюга": {
+"name": "シニュハ"
+},
+"Семуковічы": {
+"name": "セムコヴィチ"
+},
+"Новая Ніва": {
+"name": "ノヴァヤ・ニヴァ"
+},
+"Хонава": {
+"name": "ホナヴァ"
+},
+"Вендрыж": {
+"name": "ヴェンドリジュ"
+},
+"Панізоў": {
+"name": "パニゾウ"
+},
+"Галынец": {
+"name": "ハリネツ"
+},
+"Цішоўка": {
+"name": "チショウカ"
+},
+"Гарадшчына": {
+"name": "ハラドシュチナ"
+},
+"Магілёў 2": {
+"name": "マヒリョウ・2"
+},
+"Бараўцы": {
+"name": "バラウツィ"
+},
+"Прыазёрны": {
+"name": "プリアジョルニ"
+},
+"Сеўрукі": {
+"name": "セウルキ"
+},
+"Палонка": {
+"name": "パロンカ"
+},
+"Дзеткавічы": {
+"name": "ジェトカヴィチ"
+},
+"Іўная": {
+"name": "イウナヤ"
+},
+"Іса": {
+"name": "イサ"
+},
+"Фабрычны": {
+"name": "ファブリチニ"
+},
+"Слонім": {
+"name": "スロニム"
+},
+"Азярніца": {
+"name": "アジャルニツァ"
+},
+"Ваўкавыск-Горад": {
+"name": "ヴァウカヴィスク・ホラド"
+},
+"Войткавічы": {
+"name": "ヴォイトカヴィチ"
+},
+"Грынкі": {
+"name": "フリンキ"
+},
+"Зэльва": {
+"name": "ゼリヴァ"
+},
+"Касцяні": {
+"name": "カスチャニ"
+},
+"Лябяды": {
+"name": "リャビャディ"
+},
+"Плецянічы": {
+"name": "プレチャニチ"
+},
+"Савічы": {
+"name": "サヴィチ"
+},
+"Старая Весь": {
+"name": "スタラヤ・ヴェス"
+},
+"Дамашэвічы": {
+"name": "ダマシェヴィチ"
+},
+"Казлякевічы": {
+"name": "カズリャケヴィチ"
+},
+"Ганчары": {
+"name": "ハンチャリ"
+},
+"Дзітва": {
+"name": "ジトヴァ"
+},
+"Дзітрыкі": {
+"name": "ジトリキ"
+},
+"Ліда": {
+"name": "リダ"
+},
+"Мінойты": {
+"name": "ミノイティ"
+},
+"Нёман": {
+"name": "ニョマン"
+},
+"Яцукі": {
+"name": "ヤツキ"
+},
+"Клішавічы": {
+"name": "クリシャヴィチ"
+},
+"Наваельня": {
+"name": "ナヴァイェリニャ"
+},
+"Дварэц": {
+"name": "ドヴァレツ"
+},
+"Выгада": {
+"name": "ヴィハダ"
+},
+"Харашкі": {
+"name": "ハラシュキ"
+},
+"Баранавічы Паўночныя": {
+"name": "バラーナヴィチ・パウノチニヤ"
+},
+"Жалезніца": {
+"name": "ジャレズニツァ"
+},
+"Замошша": {
+"name": "ザモッシャ"
+},
+"Мордзічы": {
+"name": "モルジチ"
+},
+"Моўчадзь": {
+"name": "モウチャジュ"
+},
+"Міцкевічы": {
+"name": "ミツケヴィチ"
+},
+"Паўднёвы-Захад": {
+"name": "南・ザハド"
+},
+"Брэст-Паўднёвы": {
+"name": "ブレスト・南"
+},
+"Бярозавы Гай": {
+"name": "ビャロザヴィ・ハイ"
+},
+"Пасёлак Мухавец": {
+"name": "パショラク・ムハヴェツ"
+},
+"Каменная": {
+"name": "カメンナヤ"
+},
+"Жамчужына": {
+"name": "ジャムチュジナ"
+},
+"Дубок": {
+"name": "ドゥボク"
+},
+"Баравая": {
+"name": "バラヴァヤ"
+},
+"Закруцін": {
+"name": "ザクルチン"
+},
+"Раматова": {
+"name": "ラマトヴァ"
+},
+"Пажэжын": {
+"name": "パジェジン"
+},
+"Маларыта": {
+"name": "マラリタ"
+},
+"Мельнікі": {
+"name": "メリニキ"
+},
+"Хаціслаў": {
+"name": "ハチスラウ"
+},
+"Орша-Заходняя": {
+"name": "オルシャ・西"
+},
+"Руміна": {
+"name": "ルミナ"
+},
+"Сідараўка": {
+"name": "シダラウカ"
+},
+"Ермалоўка": {
+"name": "イェルマロウカ"
+},
+"Зубры": {
+"name": "ズブリ"
+},
+"Рэкта": {
+"name": "レクタ"
+},
+"Пагодзіна": {
+"name": "パホジナ"
+},
+"Паршына": {
+"name": "パルシナ"
+},
+"Кледнявічы": {
+"name": "クレドニャヴィチ"
+},
+"Мікольск": {
+"name": "ミコリスク"
+},
+"Пічаўка": {
+"name": "ピチャウカ"
+},
+"Цёмны Лес": {
+"name": "チョムニ・レス"
+},
+"Рэместава": {
+"name": "レメスタヴァ"
+},
+"Краснаручча": {
+"name": "クラスナルッチャ"
+},
+"Кош": {
+"name": "コシュ"
+},
+"Пячкавічы": {
+"name": "ピャチカヴィチ"
+},
+"Ходасы": {
+"name": "ホダシ"
+},
+"Валоўнікі": {
+"name": "ヴァロウニキ"
+},
+"Чорная Натапа": {
+"name": "チョルナヤ・ナタパ"
+},
+"Маляцічы": {
+"name": "マリャチチ"
+},
+"Бель": {
+"name": "ベリ"
+},
+"Дэпо": {
+"name": "車庫"
+},
+"Полацк": {
+"name": "ポラツク"
+},
+"Сосніца": {
+"name": "ソスニツァ"
+},
+"Фаміно": {
+"name": "ファミノ"
+},
+"Гараны": {
+"name": "ハラニ"
+},
+"Глушаніна": {
+"name": "フルシャニナ"
+},
+"Обаль": {
+"name": "オバリ"
+},
+"Пушча": {
+"name": "プシュチャ"
+},
+"Лоўша": {
+"name": "ロウシャ"
+},
+"Добрына": {
+"name": "ドブリナ"
+},
+"Шуміліна": {
+"name": "シュミリナ"
+},
+"Язвіна": {
+"name": "ヤズヴィナ"
+},
+"Ужляціна": {
+"name": "ウジュリャチナ"
+},
+"Краева": {
+"name": "クライェヴァ"
+},
+"Старое Сяло": {
+"name": "スタロイェ・シャロ"
+},
+"Лётцы": {
+"name": "リョトツィ"
+},
+"Віцебск": {
+"name": "ヴィーツェプスク"
+},
+"Грышаны": {
+"name": "フリシャニ"
+},
+"Княжыца": {
+"name": "クニャジツァ"
+},
+"Завольша": {
+"name": "ザヴォリシャ"
+},
+"Чарніцы": {
+"name": "チャルニツィ"
+},
+"Лёзна": {
+"name": "リョズナ"
+},
+"Шахі": {
+"name": "シャヒ"
+},
+"Выдрэя": {
+"name": "ヴィドレヤ"
+},
+"Крынкі": {
+"name": "クリンキ"
+},
+"Копці": {
+"name": "コプチ"
+},
+"Забалоцінка": {
+"name": "ザバロチンカ"
+},
+"Лучоса": {
+"name": "ルチョサ"
+},
+"Дачны": {
+"name": "ダチニ"
+},
+"Уць": {
+"name": "ウチ"
+},
+"Каравышань": {
+"name": "カラヴィシャニ"
+},
+"15 км": {
+"name": "15km地点"
+},
+"Церуха": {
+"name": "チェルハ"
+},
+"Журавінка": {
+"name": "ジュラヴィンカ"
+},
+"Грабаўка": {
+"name": "フラバウカ"
+},
+"Радуга": {
+"name": "ラドゥハ"
+},
+"Дзікалаўка": {
+"name": "ジカラウカ"
+},
+"Краўцоўка": {
+"name": "クラウツォウカ"
+},
+"Церахоўка": {
+"name": "チェラホウカ"
+},
+"Прудоўка": {
+"name": "プルドウカ"
+},
+"Івакі": {
+"name": "イヴァキ"
+},
+"Барок": {
+"name": "バロク"
+},
+"Насовічы": {
+"name": "ナソヴィチ"
+},
+"Зябраўка": {
+"name": "ジャブラウカ"
+},
+"Саколка": {
+"name": "サコルカ"
+},
+"Каранёўка": {
+"name": "カラニョウカ"
+},
+"Навабеліцкая": {
+"name": "ナヴァベリツカヤ"
+},
+"Гомель Пасажырскі": {
+"name": "ホメリ・旅客駅"
+},
+"Бярозкі": {
+"name": "ビャロズキ"
+},
+"Добруш": {
+"name": "ドブルシュ"
+},
+"Дударава": {
+"name": "ドゥダラヴァ"
+},
+"Закапыцце": {
+"name": "ザカピツチェ"
+},
+"Ларышчава": {
+"name": "ラリシュチャヴァ"
+},
+"Буда-Кашалёўская": {
+"name": "ブダ・カシャリョウスカヤ"
+},
+"Буслы": {
+"name": "ブスリ"
+},
+"Бушаўка": {
+"name": "ブシャウカ"
+},
+"Гомель Няцотны": {
+"name": "ホメリ・ニャツォトニ"
+},
+"Забабʼе": {
+"name": "ザバベ"
+},
+"Зялёны Востраў": {
+"name": "ジャリョニ・ヴォストラウ"
+},
+"Калыбаўка": {
+"name": "カリバウカ"
+},
+"Калінінскі": {
+"name": "カリニンスキ"
+},
+"Касцюкоўка": {
+"name": "カスチュコウカ"
+},
+"Качанова": {
+"name": "カチャノヴァ"
+},
+"Лазурная": {
+"name": "ラズルナヤ"
+},
+"Патапаўка": {
+"name": "パタパウカ"
+},
+"Радзеева": {
+"name": "ラジェイェヴァ"
+},
+"Салтанаўка": {
+"name": "サルタナウカ"
+},
+"Светач": {
+"name": "スヴェタチ"
+},
+"Старая Рудня": {
+"name": "スタラヤ・ルドニャ"
+},
+"Уза": {
+"name": "ウザ"
+},
+"Хальч": {
+"name": "ハリチ"
+},
+"Ціхінічы": {
+"name": "チヒニチ"
+},
+"Чараток": {
+"name": "チャラトク"
+},
+"Шарыбаўка": {
+"name": "シャリバウカ"
+},
+"Яроміна": {
+"name": "ヤロミナ"
+},
+"Металург": {
+"name": "メタルルフ"
+},
+"Вірскі": {
+"name": "ヴィルスキ"
+},
+"Жлобiн": {
+"name": "ジュロブン"
+},
+"Дэпоўскі": {
+"name": "デポウスキ"
+},
+"Жлобін Заходні": {
+"name": "ジュロビン・西"
+},
+"Малевічы": {
+"name": "マレヴィチ"
+},
+"Казімірава": {
+"name": "カジミラヴァ"
+},
+"Красны Бераг": {
+"name": "クラスニ・ベラフ"
+},
+"Данілаў Мост": {
+"name": "ダニラウ橋"
+},
+"Амяльня": {
+"name": "アミャリニャ"
+},
+"Мікулічы": {
+"name": "ミクリチ"
+},
+"Цялуша": {
+"name": "チャルシャ"
+},
+"Маліннікі": {
+"name": "マリンニキ"
+},
+"331 км": {
+"name": "331km地点"
+},
+"Бабіна": {
+"name": "バビナ"
+},
+"Бабруйск": {
+"name": "バブルイスク"
+},
+"Гродна": {
+"name": "フロドナ"
+},
+"Агдэмер": {
+"name": "アフデメル"
+},
+"Азёрная": {
+"name": "アジョルナヤ"
+},
+"Алёнушка": {
+"name": "アリョヌシュカ"
+},
+"Антопаль": {
+"name": "アントパリ"
+},
+"Бабры": {
+"name": "バブリ"
+},
+"Батча": {
+"name": "バトチャ"
+},
+"Бродніца": {
+"name": "ブロドニツァ"
+},
+"Вулька Антопальская": {
+"name": "ヴリカ・アントパリスカヤ"
+},
+"Вулька Лунінецкая": {
+"name": "ヴリカ・ルニネツカヤ"
+},
+"Вылазы": {
+"name": "ヴィラジ"
+},
+"Гарадзец": {
+"name": "ハラジェツ"
+},
+"Драгічын": {
+"name": "ドラヒチン"
+},
+"Драгічын-Горад": {
+"name": "ドラヒチン・ホラド"
+},
+"Дрэбск": {
+"name": "ドレブスク"
+},
+"Дубнавічы": {
+"name": "ドゥブナヴィチ"
+},
+"Камень": {
+"name": "カメニ"
+},
+"Лахва": {
+"name": "ラフヴァ"
+},
+"Лобча": {
+"name": "ロブチャ"
+},
+"Лоўча": {
+"name": "ロウチャ"
+},
+"Лунінец": {
+"name": "ルニネツ"
+},
+"Любажэрдзе": {
+"name": "リュバジェルジェ"
+},
+"Ліпава": {
+"name": "リパヴァ"
+},
+"Ліпнікі": {
+"name": "リプニキ"
+},
+"Малоткавічы": {
+"name": "マロトカヴィチ"
+},
+"Орлавічы": {
+"name": "オルラヴィチ"
+},
+"Паняцічы": {
+"name": "パニャチチ"
+},
+"Парахонск": {
+"name": "パラホンスク"
+},
+"Пігановічы": {
+"name": "ピハノヴィチ"
+},
+"Пінск": {
+"name": "ピンスク"
+},
+"Ракітна": {
+"name": "ラキトナ"
+},
+"Снітава": {
+"name": "スニタヴァ"
+},
+"Трудавая": {
+"name": "トルダヴァヤ"
+},
+"Хваецкае": {
+"name": "フヴァイェツカイェ"
+},
+"Чаравачыцы": {
+"name": "チャラヴァチツィ"
+},
+"Юхнавічы": {
+"name": "ユフナヴィチ"
+},
+"Яжаўкі": {
+"name": "ヤジャウキ"
+},
+"Янаў Палескі": {
+"name": "ヤナウ・パレスキ"
+},
+"Ясельда": {
+"name": "ヤセリダ"
+},
+"Любань": {
+"name": "リュバニ"
+},
+"Сінкевічы": {
+"name": "シンケヴィチ"
+},
+"Сітніца-Пасёлак": {
+"name": "シトニツァ・パショラク"
+},
+"Сітніца": {
+"name": "シトニツァ"
+},
+"Мікашэвічы": {
+"name": "ミカシェヴィチ"
+},
+"Браніслаў": {
+"name": "ブラニスラウ"
+},
+"Дзедаўка": {
+"name": "ジェダウカ"
+},
+"Загорбашша": {
+"name": "ザホルバッシャ"
+},
+"Людзяневічы": {
+"name": "リュジャネヴィチ"
+},
+"Жыткавічы": {
+"name": "ジトカヴィチ"
+},
+"Брынёва": {
+"name": "ブリニョヴァ"
+},
+"Старушкі": {
+"name": "スタルシュキ"
+},
+"Капцэвічы": {
+"name": "カプツェヴィチ"
+},
+"Аголічы": {
+"name": "アホリチ"
+},
+"Бобрыч": {
+"name": "ボブリチ"
+},
+"Муляраўка": {
+"name": "ムリャラウカ"
+},
+"Коржаўка": {
+"name": "コルジャウカ"
+},
+"Барэчча": {
+"name": "バレッチャ"
+},
+"Мышанка": {
+"name": "ミシャンカ"
+},
+"Кацуры": {
+"name": "カツリ"
+},
+"Садкі": {
+"name": "サドキ"
+},
+"Клінск": {
+"name": "クリンスク"
+},
+"Руднянскі": {
+"name": "ルドニャンスキ"
+},
+"Калінкавічы Заходнія": {
+"name": "カリンカヴィチ・ザホドニヤ"
+},
+"Калінкавічы": {
+"name": "カリンカヴィチ"
+},
+"Калінкавічы Усходнія": {
+"name": "カリンカヴィチ・ウスホドニヤ"
+},
+"Галявіцы": {
+"name": "ハリャヴィツィ"
+},
+"Лозкі": {
+"name": "ロズキ"
+},
+"Нахаў": {
+"name": "ナハウ"
+},
+"Кастрычнік": {
+"name": "カストリチニク"
+},
+"Васілевічы": {
+"name": "ヴァシレヴィチ"
+},
+"Ведрыч": {
+"name": "ヴェドリチ"
+},
+"Бабічы": {
+"name": "バビチ"
+},
+"Ліскі": {
+"name": "リスキ"
+},
+"Геолаг": {
+"name": "ヘオラフ"
+},
+"Рытм": {
+"name": "リトム"
+},
+"Дземяхі": {
+"name": "ジェミャヒ"
+},
+"Гомель Цотны": {
+"name": "ホメリ・ツォトニ"
+},
+"Капань": {
+"name": "カパニ"
+},
+"Мікольскі Пераезд": {
+"name": "ミコリスキ・ペライェズド"
+},
+"Прыбар": {
+"name": "プリバル"
+},
+"Рабуса": {
+"name": "ラブサ"
+},
+"Рандоўскі": {
+"name": "ランドウスキ"
+},
+"Рэчыца": {
+"name": "レチツァ"
+},
+"Сады": {
+"name": "サディ"
+},
+"Сеназавод": {
+"name": "セナザヴォド"
+},
+"Цэнтраліт": {
+"name": "ツェントラリト"
+},
+"Чыжоўка": {
+"name": "チジョウカ"
+},
+"Шчэрбаўка": {
+"name": "シュチェルバウカ"
+},
+"Якімаўка": {
+"name": "ヤキマウカ"
+},
+"Круляўшчызна": {
+"name": "クルリャウシュチズナ"
+},
+"Шыпы": {
+"name": "シピ"
+},
+"Падсвілле": {
+"name": "パドスヴィレ"
+},
+"Баравое": {
+"name": "バラヴォイェ"
+},
+"Зябкі": {
+"name": "ジャブキ"
+},
+"Палевачы": {
+"name": "パレヴァチ"
+},
+"Кульгаі": {
+"name": "クリハイ"
+},
+"Загацце": {
+"name": "ザハツチェ"
+},
+"Ветрына": {
+"name": "ヴェトリナ"
+},
+"Фарынава": {
+"name": "ファリナヴァ"
+},
+"Ксты": {
+"name": "クスティ"
+},
+"Марыненка": {
+"name": "マリネンカ"
+},
+"Грамы": {
+"name": "フラミ"
+},
+"Сякераўшчына": {
+"name": "シャケラウシュチナ"
+},
+"Пазнякова": {
+"name": "パズニャコヴァ"
+},
+"Юравічы": {
+"name": "ユラヴィチ"
+},
+"Палата": {
+"name": "パラタ"
+},
+"Дрэтунь": {
+"name": "ドレトゥニ"
+},
+"Алёшча": {
+"name": "アリョシュチャ"
+},
+"Гуды": {
+"name": "フディ"
+},
+"Пецюны": {
+"name": "ペチュニ"
+},
+"Бастуны": {
+"name": "バストゥニ"
+},
+"Ёткішкі": {
+"name": "ヨトキシュキ"
+},
+"Беняконі": {
+"name": "ベニャコニ"
+},
+"Воранава": {
+"name": "ヴォラナヴァ"
+},
+"Масты": {
+"name": "マスティ"
+},
+"Кульшычы": {
+"name": "クリシチ"
+},
+"Старына": {
+"name": "スタリナ"
+},
+"Данілаўцы": {
+"name": "ダニラウツィ"
+},
+"Рось": {
+"name": "ロス"
+},
+"Падстанцыя": {
+"name": "パドスタンツィヤ"
+},
+"Ваўкавыск-Цэнтральны": {
+"name": "ヴァウカヴィスク・中央"
+},
+"Белагруда": {
+"name": "ベラフルダ"
+},
+"Далёкія": {
+"name": "ダリョキヤ"
+},
+"Курган": {
+"name": "クルハン"
+},
+"Парачаны": {
+"name": "パラチャニ"
+},
+"Раклёўцы": {
+"name": "ラクリョウツィ"
+},
+"Семашкі": {
+"name": "セマシュキ"
+},
+"Скрыбаўцы": {
+"name": "スクリバウツィ"
+},
+"Халечына": {
+"name": "ハレチナ"
+},
+"Жалудок": {
+"name": "ジャルドク"
+},
+"Логвіны": {
+"name": "ロフヴィニ"
+},
+"Мікелеўшчына": {
+"name": "ミケレウシュチナ"
+},
+"Ражанка": {
+"name": "ラジャンカ"
+},
+"Турʼя": {
+"name": "トゥリャ"
+},
+"Гутна": {
+"name": "フトナ"
+},
+"Князікоўцы": {
+"name": "クニャジコウツィ"
+},
+"Кірʼянаўцы": {
+"name": "キリャナウツィ"
+},
+"Цверма": {
+"name": "ツヴェルマ"
+},
+"Гаўя": {
+"name": "ハウヤ"
+},
+"Бярэзаўцы": {
+"name": "ビャレザウツィ"
+},
+"Лабачы": {
+"name": "ラバチ"
+},
+"Юрацішкі": {
+"name": "ユラチシュキ"
+},
+"Даўгердзішкі": {
+"name": "ダウヘルジシュキ"
+},
+"Яхімаўшчына": {
+"name": "ヤヒマウシュチナ"
+},
+"Вайганы": {
+"name": "ヴァイハニ"
+},
+"Багданаў": {
+"name": "バフダナウ"
+},
+"Мількаўшчына": {
+"name": "ミリカウシュチナ"
+},
+"Ластаянцы": {
+"name": "ラスタヤンツィ"
+},
+"Лістапады": {
+"name": "リスタパディ"
+},
+"Валожын": {
+"name": "ヴァロジン"
+},
+"Шыпулічы": {
+"name": "シプリチ"
+},
+"Беразінскае": {
+"name": "ベラジンスカイェ"
+},
+"Літва": {
+"name": "リトヴァ"
+},
+"Палачаны": {
+"name": "パラチャニ"
+},
+"Сечкі": {
+"name": "セチキ"
+},
+"Каледзіно": {
+"name": "カレジノ"
+},
+"Маладзечна": {
+"name": "マラジェチナ"
+},
+"Заполле": {
+"name": "ザポレ"
+},
+"Дубна": {
+"name": "ドゥブナ"
+},
+"Чарлёна": {
+"name": "チャルリョナ"
+},
+"Хвайняны": {
+"name": "フヴァイニャニ"
+},
+"Скідзель": {
+"name": "スキジェリ"
+},
+"Бірулічы": {
+"name": "ビルリチ"
+},
+"Жытомля": {
+"name": "ジトムリャ"
+},
+"Завадзічы": {
+"name": "ザヴァジチ"
+},
+"Мураванка": {
+"name": "ムラヴァンカ"
+},
+"Аульс": {
+"name": "アウリス"
+},
+"Палескі Парк": {
+"name": "パレスキ公園"
+},
+"Плошча Мяснікова": {
+"name": "ミャスニコヴァ広場"
+},
+"Мінск Паўночны": {
+"name": "ミンスク・北"
+},
+"Лебядзіны": {
+"name": "レビャジニ"
+},
+"Ждановічы": {
+"name": "ジュダノヴィチ"
+},
+"Мінскае Мора": {
+"name": "ミンスカイェ・モラ"
+},
+"Ратамка": {
+"name": "ラタムカ"
+},
+"Крыжоўка": {
+"name": "クリジョウカ"
+},
+"Зялёнае": {
+"name": "ジャリョナイェ"
+},
+"Беларусь": {
+"name": "ベラルス"
+},
+"Хмелеўка": {
+"name": "フメレウカ"
+},
+"Анусіна": {
+"name": "アヌシナ"
+},
+"Радашковічы": {
+"name": "ラダシュコヴィチ"
+},
+"Вязынка": {
+"name": "ヴィアジンカ"
+},
+"Пралескі": {
+"name": "プラレスキ"
+},
+"Дубравы": {
+"name": "ドゥブラヴィ"
+},
+"Раманы": {
+"name": "ラマニ"
+},
+"Аляхновічы": {
+"name": "アリャフノヴィチ"
+},
+"Баяры": {
+"name": "バヤリ"
+},
+"Ласі": {
+"name": "ラシ"
+},
+"Уша": {
+"name": "ウシャ"
+},
+"Мясата": {
+"name": "ミャサタ"
+},
+"Татаршчына": {
+"name": "タタルシュチナ"
+},
+"Крыніца": {
+"name": "クリニツァ"
+},
+"Селівонаўка": {
+"name": "セリヴォナウカ"
+},
+"Фестывальны": {
+"name": "フェスティヴァリニ"
+},
+"Мінск-Паўднёвы": {
+"name": "ミンスク・南"
+},
+"Лошыца": {
+"name": "ロシツァ"
+},
+"Чыгуначны": {
+"name": "鉄道"
+},
+"Калядзічы": {
+"name": "カリャジチ"
+},
+"Мачулішчы": {
+"name": "マチュリシュチ"
+},
+"Асееўка": {
+"name": "アセイェウカ"
+},
+"Міханавічы": {
+"name": "ミハナヴィチ"
+},
+"Седча": {
+"name": "セドチャ"
+},
+"Зазерка": {
+"name": "ザゼルカ"
+},
+"Рыбцы": {
+"name": "リブツィ"
+},
+"Раўнаполле": {
+"name": "ラウナポレ"
+},
+"Рудзенск": {
+"name": "ルジェンスク"
+},
+"Новае Сяло": {
+"name": "ノヴァイェ・シャロ"
+},
+"Дрычын": {
+"name": "ドリチン"
+},
+"Вяндзеж": {
+"name": "ヴィアンジェジュ"
+},
+"Тэхнікум": {
+"name": "テフニクム"
+},
+"Пухавічы": {
+"name": "プハヴィチ"
+},
+"Вяленскі": {
+"name": "ヴィアレンスキ"
+},
+"Блужа": {
+"name": "ブルジャ"
+},
+"Майскі": {
+"name": "マイスキ"
+},
+"Весялоўскі": {
+"name": "ヴェシャロウスキ"
+},
+"Талька": {
+"name": "タリカ"
+},
+"Вярхі": {
+"name": "ヴィアルヒ"
+},
+"Верайцы": {
+"name": "ヴェライツィ"
+},
+"Савецкі": {
+"name": "サヴェツキ"
+},
+"Юбілейны": {
+"name": "ユビレイニ"
+},
+"Асіповічы 3": {
+"name": "アシポヴィチ・3"
+},
+"Брадзішча": {
+"name": "ブラジシュチャ"
+},
+"Татарка": {
+"name": "タタルカ"
+},
+"Дачная": {
+"name": "ダチナヤ"
+},
+"Ясень": {
+"name": "ヤセニ"
+},
+"Такары": {
+"name": "タカリ"
+},
+"Кветка": {
+"name": "クヴェトカ"
+},
+"Бібкаўшчына": {
+"name": "ビブカウシュチナ"
+},
+"Мірадзіна": {
+"name": "ミラジナ"
+},
+"Кісялевічы": {
+"name": "キシャレヴィチ"
+},
+"Пасудава": {
+"name": "パスダヴァ"
+},
+"Колибань": {
+"name": "コルバニ"
+},
+"Капоранка": {
+"name": "カポランカ"
+},
+"Пересадочна": {
+"name": "ペレサドチナ"
+},
+"Йолча": {
+"name": "ヨルチャ"
+},
+"Узбераж": {
+"name": "ウズベラジュ"
+},
+"Ліхачы": {
+"name": "リハチ"
+},
+"Салацце": {
+"name": "サラツチェ"
+},
+"Парэчча": {
+"name": "パレッチャ"
+},
+"Лосева": {
+"name": "ロセヴァ"
+},
+"Перасельцы": {
+"name": "ペラセリツィ"
+},
+"Рыбніца": {
+"name": "リブニツァ"
+},
+"Багушоўка": {
+"name": "バフショウカ"
+},
+"Капліца": {
+"name": "カプリツァ"
+},
+"Магілёўская": {
+"name": "マヒリョウスカヤ"
+},
+"Аўтазаводская": {
+"name": "アウタザヴォドスカヤ"
+},
+"Партызанская": {
+"name": "パルティザンスカヤ"
+},
+"Парк 50 год Кастрычніка": {
+"name": "公園・50・ホド・カストリチニカ"
+},
+"Ванеева": {
+"name": "ヴァネイェヴァ"
+},
+"Будзёнага": {
+"name": "ブジョナハ"
+},
+"РК Трактарны завод": {
+"name": "ルク・トラクタルニ工場"
+},
+"Трактарны завод": {
+"name": "トラクタルニ工場"
+},
+"Пралетарская": {
+"name": "プラレタルスカヤ"
+},
+"Першамайская": {
+"name": "ペルシャマイスカヤ"
+},
+"Ліцэй БДУ": {
+"name": "リツェイ・ブドゥ"
+},
+"Купалаўская": {
+"name": "クパラウスカヤ"
+},
+"Няміга": {
+"name": "ニャミハ"
+},
+"Юбілейная плошча": {
+"name": "ユビレイナヤ広場"
+},
+"Фрунзенская": {
+"name": "フルンゼンスカヤ"
+},
+"Маладзёжная": {
+"name": "マラジョジュナヤ"
+},
+"Пушкінская": {
+"name": "プシュキンスカヤ"
+},
+"Спартыўная": {
+"name": "スパルティウナヤ"
+},
+"Кунцаўшчына": {
+"name": "クンツァウシュチナ"
+},
+"Каменная Горка": {
+"name": "カメンナヤ・ホルカ"
+},
+"Міцькі": {
+"name": "ミツィキ"
+},
+"Верасы": {
+"name": "ヴェラシ"
+},
+"Прылукі": {
+"name": "プリルキ"
+},
+"Заказанка": {
+"name": "ザカザンカ"
+},
+"Страдзеч": {
+"name": "ストラジェチ"
+},
+"Кодзень": {
+"name": "コジェニ"
+},
+"Знаменка": {
+"name": "ズナメンカ"
+},
+"Збунін": {
+"name": "ズブニン"
+},
+"Дубіца": {
+"name": "ドゥビツァ"
+},
+"Ляплёўка": {
+"name": "リャプリョウカ"
+},
+"Кабёлка": {
+"name": "カビョルカ"
+},
+"Дамачава Горад": {
+"name": "ダマチャヴァ・ホラド"
+},
+"Ліпінкі": {
+"name": "リピンキ"
+},
+"Харсы": {
+"name": "ハルシ"
+},
+"Прыбарава": {
+"name": "プリバラヴァ"
+},
+"Селяхі": {
+"name": "セリャヒ"
+},
+"Камароўка": {
+"name": "カマロウカ"
+},
+"Уладава": {
+"name": "ウラダヴァ"
+},
+"Галынка": {
+"name": "ハリンカ"
+},
+"Мсцібава": {
+"name": "ムスチバヴァ"
+},
+"Леснікі": {
+"name": "レスニキ"
+},
+"Рудаўка": {
+"name": "ルダウカ"
+},
+"Жылічы": {
+"name": "ジリチ"
+},
+"Бераставіца": {
+"name": "ベラスタヴィツァ"
+},
+"Заасад": {
+"name": "ザアサド"
+},
+"Журжава": {
+"name": "ジュルジャヴァ"
+},
+"Віцьба": {
+"name": "ヴィツィバ"
+},
+"Шаркаўшчына": {
+"name": "シャルカウシュチナ"
+},
+"Ідолта": {
+"name": "イドルタ"
+},
+"Друя": {
+"name": "ドルヤ"
+},
+"Мёры": {
+"name": "ミョリ"
+},
+"Сула": {
+"name": "スラ"
+},
+"Канстанцінава": {
+"name": "カンスタンチナヴァ"
+},
+"Малінаўка": {
+"name": "マリナウカ"
+},
+"Уручча": {
+"name": "ウルッチャ"
+},
+"Настаўнік": {
+"name": "ナスタウニク"
+},
+"Чарнуха": {
+"name": "チャルヌハ"
+},
+"Вялікі камень": {
+"name": "ヴィアリキ・カメニ"
+},
+"Урэчча": {
+"name": "ウレッチャ"
+},
+"Нітрон": {
+"name": "ニトロン"
+},
+"Палімір": {
+"name": "パリミル"
+},
+"Заводакіраўніцтва": {
+"name": "ザヴォダキラウニツトヴァ"
+},
+"Завод КПД": {
+"name": "クプド工場"
+},
+"ЖБВ": {
+"name": "ジュブヴ"
+},
+"Спецаўтабаза": {
+"name": "スペツァウタバザ"
+},
+"Трамвайны парк": {
+"name": "トラムヴァイニ公園"
+},
+"Аўтавакзал": {
+"name": "バスターミナル"
+},
+"Універсітэт": {
+"name": "大学"
+},
+"Камсамольская": {
+"name": "カムサモリスカヤ"
+},
+"Школа №7": {
+"name": "学校・7"
+},
+"Вымяральнік": {
+"name": "ヴィミャラリニク"
+},
+"Трамвайная ўправа": {
+"name": "トラムヴァイナヤ・ウプラヴァ"
+},
+"Пажарнае дэпо": {
+"name": "パジャルナイェ・車庫"
+},
+"Мікрараён Маладзёжны": {
+"name": "団地・マラジョジュニ"
+},
+"Гандлёвы цэнтр": {
+"name": "ハンドリョヴィ・ツェントル"
+},
+"Школа №11": {
+"name": "学校・11"
+},
+"Школа": {
+"name": "学校"
+},
+"Басэйн": {
+"name": "バセイン"
+},
+"Бальніца": {
+"name": "病院"
+},
+"вуліца Інтэрнацыянальная": {
+"name": "インテルナツィヤナリナヤ通り"
+},
+"пасёлак Крынічны": {
+"name": "団地・クリニチニ"
+},
+"Расолапромысел": {
+"name": "ラソラプロミセル"
+},
+"вёска Раеўскія": {
+"name": "村・ライェウスキヤ"
+},
+"вёска Бібікі": {
+"name": "村・ビビキ"
+},
+"вёска Пянькі": {
+"name": "村・ピャンキ"
+},
+"Дружба": {
+"name": "ドルジュバ"
+},
+"вёска Міхалкі": {
+"name": "村・ミハルキ"
+},
+"Спіртагарэлачны завод": {
+"name": "スピルタハレラチニ工場"
+},
+"Нафтазаводмантаж": {
+"name": "ナフタザヴォドマンタジュ"
+},
+"Спецмантажбуд-180": {
+"name": "スペツマンタジュブド・180"
+},
+"Мазырская ЦЭЦ": {
+"name": "マジルスカヤ・ツェツ"
+},
+"МНПЗ": {
+"name": "ムンプズ"
+},
+"Пятроўшчына": {
+"name": "ピャトロウシュチナ"
+},
+"Міхалова": {
+"name": "ミハロヴァ"
+},
+"Грушаўка": {
+"name": "フルシャウカ"
+},
+"Плошча Леніна": {
+"name": "レニナ広場"
+},
+"Кастрычніцкая": {
+"name": "カストリチニツカヤ"
+},
+"Плошча Перамогі": {
+"name": "ペラモヒ広場"
+},
+"Плошча Якуба Коласа": {
+"name": "ヤクバ・コラサ広場"
+},
+"Акадэмія навук": {
+"name": "アカデミヤ・ナヴク"
+},
+"Парк Чалюскінцаў": {
+"name": "チャリュスキンツァウ公園"
+},
+"Маскоўская": {
+"name": "マスコウスカヤ"
+},
+"Усход": {
+"name": "ウスホド"
+},
+"Барысаўскі тракт": {
+"name": "バリサウスキ・トラクト"
+},
+"Плошча Францішка Багушэвіча": {
+"name": "フランチシュカ・バフシェヴィチャ広場"
+},
+"Вакзальная": {
+"name": "ヴァクザリナヤ"
+},
+"Кавальская Слабада": {
+"name": "カヴァリスカヤ・スラバダ"
+},
+"Аэрадромная": {
+"name": "アエラドロムナヤ"
+},
+"Немаршанскі Сад": {
+"name": "ネマルシャンスキ・サド"
+},
+"Слуцкі Гасцінец": {
+"name": "スルツキ・ハスチネツ"
+},
+"ДС «Зялёны Луг»": {
+"name": "ドス・ジャリョニ・ルフ"
+},
+"Сядых": {
+"name": "シャディフ"
+},
+"Кальцова": {
+"name": "カリツォヴァ"
+},
+"Каліноўскага": {
+"name": "カリノウスカハ"
+},
+"Паліграфічная": {
+"name": "パリフラフィチナヤ"
+},
+"Алешава": {
+"name": "アレシャヴァ"
+},
+"Севастопальская": {
+"name": "セヴァストパリスカヤ"
+},
+"Валгаградская": {
+"name": "ヴァルハフラドスカヤ"
+},
+"Бялінскага": {
+"name": "ビャリンスカハ"
+},
+"Ламаносава": {
+"name": "ラマノサヴァ"
+},
+"Чарнышэўскага": {
+"name": "チャルニシェウスカハ"
+},
+"Хмяльніцкага": {
+"name": "フミャリニツカハ"
+},
+"БНТУ": {
+"name": "ブントゥ"
+},
+"Дарашэвіча": {
+"name": "ダラシェヴィチャ"
+},
+"Пугачоўская": {
+"name": "プハチョウスカヤ"
+},
+"Чырвоная": {
+"name": "チルヴォナヤ"
+},
+"Праспект Незалежнасці": {
+"name": "プラスペクト・ネザレジュナスチ"
+},
+"Змітрака Бядулі": {
+"name": "ズミトラカ・ビャドゥリ"
+},
+"Захарава": {
+"name": "ザハラヴァ"
+},
+"Парк Горкага": {
+"name": "ホルカハ公園"
+},
+"Стадыён «Дынама»": {
+"name": "ディナマスタジアム"
+},
+"Свярдлова": {
+"name": "スヴィアルドロヴァ"
+},
+"Вакзал": {
+"name": "駅"
+},
+"Ленінградская": {
+"name": "レニンフラドスカヤ"
+},
+"РК \"Змітрака Бядулі\" (пасадкі-высадкі няма)": {
+"name": "ルク・ズミトラカ・ビャドゥリ"
+},
+"ДС Серабранка": {
+"name": "ドス・セラブランカ"
+},
+"Серабранка-3": {
+"name": "セラブランカ・3"
+},
+"Якубава": {
+"name": "ヤクバヴァ"
+},
+"Паліклініка № 18": {
+"name": "診療所・18"
+},
+"Праспект Ракасоўскага": {
+"name": "プラスペクト・ラカソウスカハ"
+},
+"Гараўца": {
+"name": "ハラウツァ"
+},
+"Васняцова": {
+"name": "ヴァスニャツォヴァ"
+},
+"Народная": {
+"name": "ナロドナヤ"
+},
+"Станцыя метро «Партызанская»": {
+"name": "パルティザンスカヤ地下鉄駅"
+},
+"Станцыя метро «Трактарны завод»": {
+"name": "トラクタルニ・工場地下鉄駅"
+},
+"Уральская": {
+"name": "ウラリスカヤ"
+},
+"завулак Казлова": {
+"name": "ザヴラク・カズロヴァ"
+},
+"Батанічная": {
+"name": "バタニチナヤ"
+},
+"Платонава": {
+"name": "プラトナヴァ"
+},
+"Берасцянская": {
+"name": "ベラスチャンスカヤ"
+},
+"Куйбышава": {
+"name": "クイビシャヴァ"
+},
+"Максіма Багдановіча": {
+"name": "マクシマ・バフダノヴィチャ"
+},
+"Тэатральны": {
+"name": "テアトラリニ"
+},
+"Пярэспа": {
+"name": "ピャレスパ"
+},
+"Чапаева": {
+"name": "チャパイェヴァ"
+},
+"Смаленская плошча": {
+"name": "スマレンスカヤ広場"
+},
+"ААТ «Чырвоны Кастрычнік»": {
+"name": "アアト・チルヴォニ・カストリチニク"
+},
+"Цэнтральны спартыўны комплес": {
+"name": "中央・スパルティウニ・コンプレス"
+},
+"Вуліца Чапаева": {
+"name": "チャパイェヴァ通り"
+},
+"Вуліца Смаленская": {
+"name": "スマレンスカヤ通り"
+},
+"Авіяцыйная": {
+"name": "アヴィヤツィイナヤ"
+},
+"Вуліца Праўды": {
+"name": "プラウディ通り"
+},
+"Універсітэт імя Машэрава": {
+"name": "イミャ・マシェラヴァ大学"
+},
+"11-я школа": {
+"name": "11・ヤ学校"
+},
+"31-я школа": {
+"name": "31・ヤ学校"
+},
+"Магазін Юбілейны": {
+"name": "マハジン・ユビレイニ"
+},
+"Каледж электратэхнікі": {
+"name": "カレドジュ・エレクトラテフニキ"
+},
+"Гасцініца «Лучоса»": {
+"name": "ハスチニツァ・ルチョサ"
+},
+"Праспект Чарняхоўскага": {
+"name": "プラスペクト・チャルニャホウスカハ"
+},
+"Мост імя Шмырова": {
+"name": "イミャ・シュミロヴァ橋"
+},
+"Бібліятэка імя Лынькова": {
+"name": "ビブリヤテカ・イミャ・リンコヴァ"
+},
+"Вуліца Новаастровенская": {
+"name": "ノヴァアストロヴェンスカヤ通り"
+},
+"ГЦ «Карона»": {
+"name": "フツ・カロナ"
+},
+"Жлобінскія Масты": {
+"name": "ジュロビンスキヤ・マスティ"
+},
+"Вуліца Жлобінская": {
+"name": "ジュロビンスカヤ通り"
+},
+"Пралетарская плошча": {
+"name": "プラレタルスカヤ広場"
+},
+"Цэнтральная клінічная бальніца": {
+"name": "中央・クリニチナヤ病院"
+},
+"ЦЭЦ": {
+"name": "ツェツ"
+},
+"Вуліца 39-й Арміі": {
+"name": "通り・39・イ・アルミイ"
+},
+"Вуліца Максіма Горкага": {
+"name": "マクシマ・ホルカハ通り"
+},
+"Мікрараён «Нікраполле»": {
+"name": "団地・ニクラポレ"
+},
+"Аварыйна-выратавальны атрад «Віцязь»": {
+"name": "アヴァリイナ・ヴィラタヴァリニ・アトラド・ヴィチャズ"
+},
+"Вытворчае прадпрыемства «Віцязь»": {
+"name": "ヴィトヴォルチャイェ・プラドプリイェムストヴァ・ヴィチャズ"
+},
+"Магазін «Вулкан»": {
+"name": "マハジン・ヴルカン"
+},
+"Маскоўскі праспект": {
+"name": "マスコウスキ大通り"
+},
+"Тэхналагічны універсітэт": {
+"name": "テフナラヒチニ大学"
+},
+"Вуліца Дзімітрава": {
+"name": "ジミトラヴァ通り"
+},
+"Вуліца Герцэна": {
+"name": "ヘルツェナ通り"
+},
+"Вуліца Акадэміка Паўлава": {
+"name": "アカデミカ・パウラヴァ通り"
+},
+"Спарткомплекс «Камсамолец»": {
+"name": "スパルトコンプレクス・カムサモレツ"
+},
+"Алейнаэкстракцыйны завод": {
+"name": "アレイナエクストラクツィイニ工場"
+},
+"Завод трактарных запчастак": {
+"name": "トラクタルニフ・ザプチャスタク工場"
+},
+"Сквер Касманаўтаў": {
+"name": "スクヴェル・カスマナウタウ"
+},
+"Чыгуначны вакзал": {
+"name": "鉄道駅"
+},
+"Полацкі рынак": {
+"name": "ポラツキ市場"
+},
+"Гімназія № 4": {
+"name": "ヒムナジヤ・4"
+},
+"Вуліца 19-я Гарадоцкая": {
+"name": "通り・19・ヤ・ハラドツカヤ"
+},
+"Вуліца Заслонава": {
+"name": "ザスロナヴァ通り"
+},
+"Вуліца 14-я Полацкая": {
+"name": "通り・14・ヤ・ポラツカヤ"
+},
+"Мемарыяльны комплекс «5-ы полк»": {
+"name": "メマリヤリニ・コンプレクス・5・イ・ポルク"
+},
+"Медыцынскі цэнтр «БІНА»": {
+"name": "メディツィンスキ・ツェントル・ビナ"
+},
+"Завод Эвістар": {
+"name": "エヴィスタル工場"
+},
+"Прадпрыемства «Белвітуніфарм»": {
+"name": "プラドプリイェムストヴァ・ベルヴィトゥニファルム"
+},
+"Абласная інфекцыйная бальніца": {
+"name": "アブラスナヤ・インフェクツィイナヤ病院"
+},
+"Бальніца хуткай медыцынскай дапамогі": {
+"name": "フトカイ・メディツィンスカイ・ダパモヒ病院"
+},
+"Куток": {
+"name": "クトク"
+},
+"Пост 151 км": {
+"name": "151km地点"
+},
+"Бухлічы": {
+"name": "ブフリチ"
+},
+"Рудня": {
+"name": "ルドニャ"
+},
+"Веры Слуцкай": {
+"name": "ヴェリ・スルツカイ"
+},
+"Палац дзяцей і моладзі": {
+"name": "パラツ・ジャチェイ・・モラジ"
+},
+"Іпуць": {
+"name": "イプチ"
+},
+"Барбароў": {
+"name": "バルバロウ"
+},
+"Будаўнік": {
+"name": "ブダウニク"
+},
+"Буйнічы": {
+"name": "ブイニチ"
+},
+"Дзеднава": {
+"name": "ジェドナヴァ"
+},
+"Дзераўцы": {
+"name": "ジェラウツィ"
+},
+"Калій 1": {
+"name": "カリイ・1"
+},
+"Калій 3": {
+"name": "カリイ・3"
+},
+"Калій 4": {
+"name": "カリイ・4"
+},
+"Камунары": {
+"name": "カムナリ"
+},
+"Клецк": {
+"name": "クレツク"
+},
+"Клімавічы": {
+"name": "クリマヴィチ"
+},
+"Малькавічы": {
+"name": "マリカヴィチ"
+},
+"Мелькамбінат": {
+"name": "メリカンビナト"
+},
+"Мільча": {
+"name": "ミリチャ"
+},
+"Навадворцы": {
+"name": "ナヴァドヴォルツィ"
+},
+"Прудок": {
+"name": "プルドク"
+},
+"Пхоў": {
+"name": "プホウ"
+},
+"Рагачоў": {
+"name": "ラハチョウ"
+},
+"Саланое": {
+"name": "サラノイェ"
+},
+"Цэль": {
+"name": "ツェリ"
+},
+"Цімкавічы": {
+"name": "チムカヴィチ"
+},
+"Белаазёрск": {
+"name": "ベラアジョルスク"
+},
+"Кандзібор": {
+"name": "カンジボル"
+},
+"Матыкалы": {
+"name": "マティカリ"
+},
+"Лынтупы": {
+"name": "リントゥピ"
+},
+"Багушэўская": {
+"name": "バフシェウスカヤ"
+},
+"Будслаў": {
+"name": "ブドスラウ"
+},
+"Варапаева": {
+"name": "ヴァラパイェヴァ"
+},
+"Верамейкі": {
+"name": "ヴェラメイキ"
+},
+"Глыбокае": {
+"name": "フリボカイェ"
+},
+"Крычаў-1": {
+"name": "クリチャウ・1"
+},
+"Лепель": {
+"name": "レペリ"
+},
+"Лужасна": {
+"name": "ルジャスナ"
+},
+"Лупалава": {
+"name": "ルパラヴァ"
+},
+"Магілёў 1": {
+"name": "マヒリョウ・1"
+},
+"Мядзвёдка": {
+"name": "ミャズヴィオドカ"
+},
+"Новалукомль": {
+"name": "ノヴァルコムリ"
+},
+"Орша-Паўночная": {
+"name": "オルシャ・パウノチナヤ"
+},
+"Орша-Усходняя": {
+"name": "オルシャ・東"
+},
+"Прыдзвінская": {
+"name": "プリズヴィンスカヤ"
+},
+"Чэпіна": {
+"name": "チェピナ"
+},
+"Заслонава": {
+"name": "ザスロナヴァ"
+},
+"Піянерская": {
+"name": "ピヤネルスカヤ"
+},
+"Сасновы Бор": {
+"name": "サスノヴィ・ボル"
+},
+"Матыкалы Вялікія": {
+"name": "マティカリ・ヴィアリキヤ"
+},
+"Ізбынь": {
+"name": "イズビニ"
+},
+"Істобкі": {
+"name": "イストブキ"
+},
+"Александрыя": {
+"name": "アレクサンドリヤ"
+},
+"Антонаўка": {
+"name": "アントナウカ"
+},
+"Апалонаўка": {
+"name": "アパロナウカ"
+},
+"Асавец": {
+"name": "アサヴェツ"
+},
+"Аўраамаўская": {
+"name": "アウラアマウスカヤ"
+},
+"Баркалабава": {
+"name": "バルカラバヴァ"
+},
+"Бароўка": {
+"name": "バロウカ"
+},
+"Благавічы": {
+"name": "ブラハヴィチ"
+},
+"Боні": {
+"name": "ボニ"
+},
+"Будацін": {
+"name": "ブダチン"
+},
+"Быхаў": {
+"name": "ビハウ"
+},
+"Бялынкавічы": {
+"name": "ビャリンカヴィチ"
+},
+"Валаскоўня": {
+"name": "ヴァラスコウニャ"
+},
+"Валатава": {
+"name": "ヴァラタヴァ"
+},
+"Валокі": {
+"name": "ヴァロキ"
+},
+"Восаў": {
+"name": "ヴォサウ"
+},
+"Гомель-Паўночны": {
+"name": "ホメリ・北"
+},
+"Дары": {
+"name": "ダリ"
+},
+"Дашкаўка": {
+"name": "ダシュカウカ"
+},
+"Дрануха": {
+"name": "ドラヌハ"
+},
+"Жлобін Падольскі": {
+"name": "ジュロビン・パドリスキ"
+},
+"Жлобін Паўночны": {
+"name": "ジュロビン・北"
+},
+"Журбін": {
+"name": "ジュルビン"
+},
+"Жэрдзь": {
+"name": "ジェルジュ"
+},
+"Задруцце": {
+"name": "ザドルツチェ"
+},
+"Залеская Слабада": {
+"name": "ザレスカヤ・スラバダ"
+},
+"Зашчобʼе": {
+"name": "ザシュチョベ"
+},
+"Зорны": {
+"name": "ゾルニ"
+},
+"Клёнкі": {
+"name": "クリョンキ"
+},
+"Копысь": {
+"name": "コピス"
+},
+"Красная Буда": {
+"name": "クラスナヤ・ブダ"
+},
+"Кругавец": {
+"name": "クルハヴェツ"
+},
+"Латва": {
+"name": "ラトヴァ"
+},
+"Леніндар": {
+"name": "レニンダル"
+},
+"Лудчыцы": {
+"name": "ルドチツィ"
+},
+"Лукʼянаўка": {
+"name": "ルキャナウカ"
+},
+"Лукскае": {
+"name": "ルクスカイェ"
+},
+"Магілёў 3": {
+"name": "マヒリョウ・3"
+},
+"Маканавічы": {
+"name": "マカナヴィチ"
+},
+"Машок": {
+"name": "マショク"
+},
+"Мокрае": {
+"name": "モクライェ"
+},
+"Мормаль": {
+"name": "モルマリ"
+},
+"Наваліпаўскі": {
+"name": "ナヴァリパウスキ"
+},
+"Новыя Лукі": {
+"name": "ノヴィヤ・ルキ"
+},
+"Нівы": {
+"name": "ニヴィ"
+},
+"Нізаўцы": {
+"name": "ニザウツィ"
+},
+"Палыкавіцкія Хутары": {
+"name": "パリカヴィツキヤ・フタリ"
+},
+"Пераможнік": {
+"name": "ペラモジュニク"
+},
+"Плёсы": {
+"name": "プリョシ"
+},
+"Прокшына": {
+"name": "プロクシナ"
+},
+"Раманавічы": {
+"name": "ラマナヴィチ"
+},
+"Рудзея": {
+"name": "ルジェヤ"
+},
+"Рыжкавічы": {
+"name": "リジュカヴィチ"
+},
+"Рэста": {
+"name": "レスタ"
+},
+"Сабалёўка": {
+"name": "サバリョウカ"
+},
+"Савеленкі": {
+"name": "サヴェレンキ"
+},
+"Самулкі": {
+"name": "サムルキ"
+},
+"Сверкава": {
+"name": "スヴェルカヴァ"
+},
+"Светлагорск-на-Бярэзіне": {
+"name": "スヴェトラホルスク・ナ・ビャレジネ"
+},
+"Сельнае": {
+"name": "セリナイェ"
+},
+"Слабодка": {
+"name": "スラボドカ"
+},
+"Сож": {
+"name": "ソジュ"
+},
+"Старасельскі": {
+"name": "スタラセリスキ"
+},
+"Тошчыца": {
+"name": "トシュチツァ"
+},
+"Тэкстыльшчык": {
+"name": "テクスティリシュチク"
+},
+"Хойнікі": {
+"name": "ホイニキ"
+},
+"Чавусы": {
+"name": "チャヴシ"
+},
+"Чарназёмаўка": {
+"name": "チャルナジョマウカ"
+},
+"Чэрвіна": {
+"name": "チェルヴィナ"
+},
+"Шклоў": {
+"name": "シュクロウ"
+},
+"Шчэжар": {
+"name": "シュチェジャル"
+},
+"Юркаўка": {
+"name": "ユルカウカ"
+},
+"Яшчыцы": {
+"name": "ヤシュチツィ"
+},
+"Васькаўшчына": {
+"name": "ヴァシカウシュチナ"
+},
+"Асмолавічы": {
+"name": "アスモラヴィチ"
+},
+"Дарлівае": {
+"name": "ダルリヴァイェ"
+},
+"Крычаў 2": {
+"name": "クリチャウ・2"
+},
+"Міхеевічы": {
+"name": "ミヘイェヴィチ"
+},
+"Шасцёраўка": {
+"name": "シャスチョラウカ"
+},
+"Мажэеўка": {
+"name": "マジェイェウカ"
+},
+"Юрцава": {
+"name": "ユルツァヴァ"
+},
+"Слабодскі": {
+"name": "スラボドスキ"
+},
+"Машкова": {
+"name": "マシュコヴァ"
+},
+"11 км": {
+"name": "11km地点"
+},
+"Крынічына": {
+"name": "クリニチナ"
+},
+"Стайкі": {
+"name": "スタイキ"
+},
+"Лужкі": {
+"name": "ルジュキ"
+},
+"Грэбянёва": {
+"name": "フレビャニョヴァ"
+},
+"Смальяны": {
+"name": "スマリヤニ"
+},
+"Лычкоўскага": {
+"name": "リチコウスカハ"
+},
+"Саўчанкі": {
+"name": "サウチャンキ"
+},
+"Замасточча": {
+"name": "ザマストッチャ"
+},
+"Красцьянка": {
+"name": "クラスツィヤンカ"
+},
+"Сасноўка": {
+"name": "サスノウカ"
+},
+"Скрэбні": {
+"name": "スクレブニ"
+},
+"Адроўка": {
+"name": "アドロウカ"
+},
+"Доўжа": {
+"name": "ドウジャ"
+},
+"Лосвіда": {
+"name": "ロスヴィダ"
+},
+"Баталі": {
+"name": "バタリ"
+},
+"Міхнава": {
+"name": "ミフナヴァ"
+},
+"Шыбекі": {
+"name": "シベキ"
+},
+"Лемніца": {
+"name": "レムニツァ"
+},
+"Астанкавічы": {
+"name": "アスタンカヴィチ"
+},
+"Плудзім": {
+"name": "プルジム"
+},
+"Убалаць": {
+"name": "ウバラチ"
+},
+"Узнаж": {
+"name": "ウズナジュ"
+},
+"Халоднікі": {
+"name": "ハロドニキ"
+},
+"Гарочычы": {
+"name": "ハロチチ"
+},
+"Дубровічы": {
+"name": "ドゥブロヴィチ"
+},
+"Дудзічы": {
+"name": "ドゥジチ"
+},
+"Юшкі": {
+"name": "ユシュキ"
+},
+"Багуцічы": {
+"name": "バフチチ"
+},
+"Ельск": {
+"name": "イェリスク"
+},
+"Забоззе": {
+"name": "ザボッゼ"
+},
+"Калінкавічы Паўднёвыя": {
+"name": "カリンカヴィチ・パウドニョヴィヤ"
+},
+"Мазыр": {
+"name": "マズィル"
+},
+"Мазыр-Паўночны": {
+"name": "マズィル・北"
+},
+"Мытва": {
+"name": "ミトヴァ"
+},
+"Міхалкі": {
+"name": "ミハルキ"
+},
+"Новая Рудня": {
+"name": "ノヴァヤ・ルドニャ"
+},
+"Славечна": {
+"name": "スラヴェチナ"
+},
+"Камарова": {
+"name": "カマロヴァ"
+},
+"Залучча": {
+"name": "ザルッチャ"
+},
+"Гарадок": {
+"name": "ハラドク"
+},
+"Бычыха": {
+"name": "ビチハ"
+},
+"Грыбачы": {
+"name": "フリバチ"
+},
+"Езярышча": {
+"name": "イェジャリシュチャ"
+},
+"Мехавое": {
+"name": "メハヴォイェ"
+},
+"Раслякі": {
+"name": "ラスリャキ"
+},
+"Ціміразева": {
+"name": "チミラゼヴァ"
+},
+"Бурбін": {
+"name": "ブルビン"
+},
+"Шынная": {
+"name": "シンナヤ"
+},
+"Менюцёва": {
+"name": "メニュチョヴァ"
+},
+"Уздорнікі": {
+"name": "ウズドルニキ"
+},
+"Блажэўшчына": {
+"name": "ブラジェウシュチナ"
+},
+"Глебава Рудня": {
+"name": "フレバヴァ・ルドニャ"
+},
+"Красны Брод": {
+"name": "クラスニ・ブロド"
+},
+"Туголіца": {
+"name": "トゥホリツァ"
+},
+"Брожа": {
+"name": "ブロジャ"
+},
+"Заазершчына": {
+"name": "ザアゼルシュチナ"
+},
+"Мошны": {
+"name": "モシュニ"
+},
+"Орсічы": {
+"name": "オルシチ"
+},
+"Ратміравічы": {
+"name": "ラトミラヴィチ"
+},
+"Чорныя Брады": {
+"name": "チョルニヤ・ブラディ"
+},
+"Акцябрскі": {
+"name": "アクチャブルスキ"
+},
+"Бумажкава": {
+"name": "ブマジュカヴァ"
+},
+"Воземля": {
+"name": "ヴォゼムリャ"
+},
+"Новая Дуброва": {
+"name": "ノヴァヤ・ドゥブロヴァ"
+},
+"Рабкор": {
+"name": "ラブコル"
+},
+"Вятны": {
+"name": "ヴィアトニ"
+},
+"Кругліца": {
+"name": "クルフリツァ"
+},
+"Зябы": {
+"name": "ジャビ"
+},
+"Чашнікі": {
+"name": "チャシュニキ"
+},
+"Жасцянка": {
+"name": "ジャスチャンカ"
+},
+"Лазовікі": {
+"name": "ラゾヴィキ"
+},
+"Градзянка": {
+"name": "フラジャンカ"
+},
+"Ілава": {
+"name": "イラヴァ"
+},
+"Аляксандраўка": {
+"name": "アリャクサンドラウカ"
+},
+"Аточка": {
+"name": "アトチカ"
+},
+"Баранавічы Палескія": {
+"name": "バラーナヴィチ・パレスキヤ"
+},
+"Бастынь": {
+"name": "バスティニ"
+},
+"Брэст-Палескі": {
+"name": "ブレスト・パレスキ"
+},
+"Буды": {
+"name": "ブディ"
+},
+"Бязверхавічы": {
+"name": "ビャズヴェルハヴィチ"
+},
+"Бігосава": {
+"name": "ビホサヴァ"
+},
+"Вайцяшын": {
+"name": "ヴァイチャシン"
+},
+"Валодзькі": {
+"name": "ヴァロジュキ"
+},
+"Ванелевічы": {
+"name": "ヴァネレヴィチ"
+},
+"Верацеі": {
+"name": "ヴェラチェイ"
+},
+"Восава": {
+"name": "ヴォサヴァ"
+},
+"Высокае-Горад": {
+"name": "ヴィソカイェ・ホラド"
+},
+"Вярба": {
+"name": "ヴィアルバ"
+},
+"Вярхуціна": {
+"name": "ヴィアルフチナ"
+},
+"Вярэнькі": {
+"name": "ヴィアレンキ"
+},
+"Відзібор": {
+"name": "ヴィジボル"
+},
+"Вілейка": {
+"name": "ヴィレイカ"
+},
+"Ганцавічы": {
+"name": "ハンツァヴィチ"
+},
+"Гарынь": {
+"name": "ハリニ"
+},
+"Глядкі": {
+"name": "フリャドキ"
+},
+"Гоманаўка": {
+"name": "ホマナウカ"
+},
+"Града": {
+"name": "フラダ"
+},
+"Гута": {
+"name": "フタ"
+},
+"Даманаўскі": {
+"name": "ダマナウスキ"
+},
+"Дараганава": {
+"name": "ダラハナヴァ"
+},
+"Дачнае": {
+"name": "ダチナイェ"
+},
+"Дзегцяроўка": {
+"name": "ジェフチャロウカ"
+},
+"Дзягцяны": {
+"name": "ジャフチャニ"
+},
+"Дзятлавічы": {
+"name": "ジャトラヴィチ"
+},
+"Жарабковічы": {
+"name": "ジャラブコヴィチ"
+},
+"Жафарава": {
+"name": "ジャファラヴァ"
+},
+"Заграддзе": {
+"name": "ザフラドジェ"
+},
+"Заходняе": {
+"name": "ザホドニャイェ"
+},
+"Зеніт": {
+"name": "ゼニト"
+},
+"Зубкі": {
+"name": "ズブキ"
+},
+"Кавалі": {
+"name": "カヴァリ"
+},
+"Казловічы": {
+"name": "カズロヴィチ"
+},
+"Камайка": {
+"name": "カマイカ"
+},
+"Канстанцінаў Двор": {
+"name": "カンスタンチナウ・ドヴォル"
+},
+"Княгінін": {
+"name": "クニャヒニン"
+},
+"Кобрын": {
+"name": "コブリン"
+},
+"Красны Беражок": {
+"name": "クラスニ・ベラジョク"
+},
+"Крывічы": {
+"name": "クリヴィチ"
+},
+"Куляні": {
+"name": "クリャニ"
+},
+"Куранец": {
+"name": "クラネツ"
+},
+"Лапічы": {
+"name": "ラピチ"
+},
+"Лышчыцы": {
+"name": "リシュチツィ"
+},
+"Любашава": {
+"name": "リュバシャヴァ"
+},
+"Люсіна": {
+"name": "リュシナ"
+},
+"Люта": {
+"name": "リュタ"
+},
+"Люшча": {
+"name": "リュシュチャ"
+},
+"Ляхавічы": {
+"name": "リャハヴィチ"
+},
+"Ляхаўшчына": {
+"name": "リャハウシュチナ"
+},
+"Навагоркі": {
+"name": "ナヴァホルキ"
+},
+"Навадруцк": {
+"name": "ナヴァドルツク"
+},
+"Навасёлкі": {
+"name": "ナヴァショルキ"
+},
+"Некрашы": {
+"name": "ネクラシ"
+},
+"Ніўкі": {
+"name": "ニウキ"
+},
+"Пагарэлае": {
+"name": "パハレライェ"
+},
+"Падлессе": {
+"name": "パドレッセ"
+},
+"Парафʼянаў": {
+"name": "パラフィアナウ"
+},
+"Пасека": {
+"name": "パセカ"
+},
+"Паставы": {
+"name": "パスタヴィ"
+},
+"Паўстынь": {
+"name": "パウスティニ"
+},
+"Петухоўшчына": {
+"name": "ペトゥホウシュチナ"
+},
+"Порплішча": {
+"name": "ポルプリシュチャ"
+},
+"Пост №1": {
+"name": "信号所・1"
+},
+"Прыбужжа": {
+"name": "プリブッジャ"
+},
+"Прыпяць": {
+"name": "プリピャチ"
+},
+"Разлогі": {
+"name": "ラズロヒ"
+},
+"Райтанаў": {
+"name": "ライタナウ"
+},
+"Раманоўшчына": {
+"name": "ラマノウシュチナ"
+},
+"Рассвет": {
+"name": "ラッスヴェト"
+},
+"Рачыца": {
+"name": "ラチツァ"
+},
+"Русіно": {
+"name": "ルシノ"
+},
+"Сад": {
+"name": "サド"
+},
+"Салігорск": {
+"name": "サリホルスク"
+},
+"Сераднякі": {
+"name": "セラドニャキ"
+},
+"Скокі": {
+"name": "スコキ"
+},
+"Службовы прыпыначны пункт": {
+"name": "スルジュボヴィ・プリピナチニ・プンクト"
+},
+"Слуцк": {
+"name": "スルツク"
+},
+"Старыя Дарогі": {
+"name": "スタリヤ・ダロヒ"
+},
+"Страж": {
+"name": "ストラジュ"
+},
+"Труд": {
+"name": "トルド"
+},
+"Тышкевічы": {
+"name": "ティシュケヴィチ"
+},
+"Уборак": {
+"name": "ウボラク"
+},
+"Ульянаўка": {
+"name": "ウリヤナウカ"
+},
+"Фалічы": {
+"name": "ファリチ"
+},
+"Федзюкі": {
+"name": "フェジュキ"
+},
+"Чорнае": {
+"name": "チョルナイェ"
+},
+"Шалавічы": {
+"name": "シャラヴィチ"
+},
+"Шарабаі": {
+"name": "シャラバイ"
+},
+"Шахцёрскі": {
+"name": "シャフチョルスキ"
+},
+"Шчара": {
+"name": "シュチャラ"
+},
+"Шчытнікі": {
+"name": "シュチトニキ"
+},
+"Шчэпічы": {
+"name": "シュチェピチ"
+},
+"Якуба Коласа": {
+"name": "ヤクバ・コラサ"
+},
+"Ярэва": {
+"name": "ヤレヴァ"
+}
+},
+"dropStations": [],
+"assign": [
+{
+"match": "(?!(?:Daugavpils\\ \\-\\ Indra|Kena\\ \\-\\ Маладзечна|Linia\\ Kolejowa\\ nr\\ 594:\\ Brest\\ Sieviernyj\\ \\-\\ Granica\\ Państwa\\ \\(Terespol\\ SZ\\)|Linia\\ kolejowa\\ nr\\ 453\\ Terespol\\ \\-\\ Granica\\ Państwa\\ \\(Brest\\)\\ T3|Linia\\ kolejowa\\ nr\\ 459:\\ Brest\\ \\-\\ Granica\\ Państwa\\ \\(Terespol\\)|Linia\\ kolejowa\\ nr\\ 460:\\ Grodno\\ \\-\\ Kuźnica\\ Białostocka|Linia\\ kolejowa\\ nr\\ 461:\\ Svislač\\ \\-\\ Granica\\ Państwa\\ \\(Siemianówka\\)|Linia\\ kolejowa\\ nr\\ 463:\\ VYSOKO\\ LITOVSK\\ \\-\\ GRANICA\\ PAŃSTWA\\ \\(CZEREMCHA\\)|Linia\\ kolejowa\\ nr\\ 466:\\ Svislač\\ \\-\\ Granica\\ Państwa\\ \\(Siemianówka\\)\\ \\(SZ\\)|Linia\\ kolejowa\\ nr\\ 467:\\ Brest\\ \\-\\ Granica\\ Państwa\\ \\(Terespol\\)\\ \\(SZ\\)|Przeprawa\\ wojskowa|Saint\\ Petersburg\\ –\\ Warsaw\\ Railway|Warsaw\\-Moscow\\ railway\\ line|Ашмяны\\ \\-\\ Баброўнікі|Былая\\ вузкакалейка\\ торфапрадпрыемства\\ Ўсяж|ВЧ\\ Гатча\\-Асоўскага\\ торфапрадпрыемства|ВЧ\\ Ляхавіцкага\\ торфабрыкетнага\\ завода|Ваўкавыск\\-Бераставіца|Вузкакалейка\\ Ашмянскага\\ торфапрадпрыемства|Вузкакалейка\\ Ганчанскага\\ торфапрадпрыемства|Вузкакалейка\\ Дняпроўскага\\ торфапрадпрыемства|Вузкакалейка\\ Ляхавіцкага\\ торфабрыкетнага\\ завода|Вузкакалейка\\ Магілёўскага\\ заапарка|Вузкакалейка\\ Слуцкага\\ торфапрадпрыемства|Вузкакалейка\\ Старобінскага\\ торфабрыкетнага\\ завода|Вузкакалейка\\ Сяргеевіцкага\\ торфапрадпрыемства|Вузкакалейка\\ Хойнікі|Вузкакалейка\\ на\\ ўчастку\\ «Зубкова»\\ торфапрадпрыемства\\ «Глінка»|Вузкакалейка\\ торфапрадпрыемства\\ «Калпеніца»|Вузкакалейка\\ торфапрадпрыемства\\ «Татарка»|Вузкакалейка\\ торфапрадпрыемства\\ Ўсяж|Вузкакалейка\\ торфапрадпрыемства\\ Трушоўка|Вузкакалейка\\ торфапрадпрыемства\\ Усяж|Вузкакалейка\\ торфапрадпрыемства\\ імя\\ XXIII\\ зʼезда\\ КПСС|Вузкакалейка\\ участку\\ «Тарболава»\\ торфапрадпрыемства\\ «Каўпеніца»|Віцебск\\ –\\ Полацк|Віцебск\\ –\\ Смоленск|Гомель\\ —\\ Бабруйск|Жабінка\\ \\-\\ Гомель\\ Пасажырскі|Жлобінскі\\ мост|Жытомля\\-Азёры|Круляўшчызна\\ –\\ Невель\\-1|Лынтупы\\-Кабыльнік\\-Нарач|Ліда\\-Ваўкавыск|Ліда\\-Гродна|Маладзечна\\-Ліда|Масты\\ абыход|Масты\\-Гродна|Мінск\\ \\-\\ Маладзечна\\ \\-\\ Гудагай\\ \\-\\ Вільня|Мінск\\ —\\ Бабруйск|Мінск\\-Баранавічы|Парэчча\\-Настаўнік|Пуці\\ 21,\\ 22\\.\\ Былы\\ разʼезд\\ Пугачова|Разабраная\\ вузкакалейка\\ Вялікія\\ Чучавічы\\ \\-\\ Гоцк|Разабраная\\ чугуначная\\ лінія\\ Брэст\\ \\-\\ Хелм|Смалявічы\\-Нац\\.аэрапорт\\ Мінск|Турыстычная\\ вузкакалейная\\ чыгунка|УЖД\\ Ашмянскага\\ торфапрадпрыемства|УЖД\\ Браслаўскага\\ торфабрыкетнага\\ завода|УЖД\\ Гатча\\-Асоўскага\\ торфапрадпрыемства|УЖД\\ Нёманскага\\ торфапрадпрыемства|УЖД\\ торфапрадпрыемства\\ «Чырвоная\\ Зорка»|Чыгуначны\\ перагон\\ Хаціслаў\\ \\-\\ Забалоцце|былая\\ вузкакалейка\\ Швянчоніс\\ \\-\\ Лынтупы|даваенная\\ чыгуначная\\ лінія\\ СТАРУШКІ\\ –\\ БАБРУЙСК|к\\-р\\ Мінкавічы\\ \\-\\ Гара\\ Таварная|к\\-р\\ Мінкавічы\\ \\-\\ к\\-р\\ Кашчэнікі|ノヴァポーラツク\\|tram\\|1|マズィル\\|tram\\|1|マズィル\\|tram\\|Э|ミンスク\\|subway\\|1|ミンスク\\|subway\\|2|ミンスク\\|subway\\|3|ミンスク\\|tram\\|1|ミンスク\\|tram\\|11|ミンスク\\|tram\\|3|ミンスク\\|tram\\|5|ミンスク\\|tram\\|6|ミンスク\\|tram\\|7|ミンスク\\|tram\\|9|ヴィーツェプスク\\|tram\\|1|ヴィーツェプスク\\|tram\\|2|ヴィーツェプスク\\|tram\\|3|ヴィーツェプスク\\|tram\\|6|ヴィーツェプスク\\|tram\\|7|ヴィーツェプスク\\|tram\\|8|ヴィーツェプスク\\|tram\\|9|名前の登録がないモノレール（ベラルーシ）|名前の登録がない廃線（ベラルーシ）|名前の登録がない引込線・専用線（ベラルーシ）|名前の登録がない計画・建設中の線（ベラルーシ）|名前の登録がない路面電車（ベラルーシ）)$).*",
+"lines": [
+[
+"ブレスト〜ミンスク〜オルシャ線（ワルシャワ〜モスクワの幹線）",
+[
+[
+23.6807,
+52.1001
+],
+[
+23.6946,
+52.1056
+],
+[
+23.7478,
+52.1134
+],
+[
+23.7788,
+52.1213
+],
+[
+23.9207,
+52.1638
+],
+[
+24.052,
+52.215
+],
+[
+24.1606,
+52.2743
+],
+[
+24.3054,
+52.3999
+],
+[
+24.3153,
+52.4054
+],
+[
+24.6249,
+52.502
+],
+[
+24.8334,
+52.5198
+],
+[
+25.0065,
+52.5546
+],
+[
+25.0156,
+52.5581
+],
+[
+25.0722,
+52.5915
+],
+[
+25.0826,
+52.602
+],
+[
+25.0877,
+52.6053
+],
+[
+25.1463,
+52.6194
+],
+[
+25.1529,
+52.6228
+],
+[
+25.1665,
+52.6337
+],
+[
+25.1731,
+52.6368
+],
+[
+25.1937,
+52.6387
+],
+[
+25.1991,
+52.6402
+],
+[
+25.3042,
+52.6922
+],
+[
+25.3545,
+52.7138
+],
+[
+25.3577,
+52.7179
+],
+[
+25.3586,
+52.7261
+],
+[
+25.3602,
+52.7293
+],
+[
+25.3975,
+52.7614
+],
+[
+25.4227,
+52.7935
+],
+[
+25.4472,
+52.8177
+],
+[
+25.4788,
+52.8304
+],
+[
+25.5484,
+52.8418
+],
+[
+25.5586,
+52.8446
+],
+[
+25.7145,
+52.9305
+],
+[
+25.7835,
+52.995
+],
+[
+25.8922,
+53.0564
+],
+[
+25.9525,
+53.1032
+],
+[
+25.9582,
+53.1094
+],
+[
+25.9814,
+53.1275
+],
+[
+26.0078,
+53.1378
+],
+[
+26.0183,
+53.1403
+],
+[
+26.0249,
+53.1398
+],
+[
+26.0318,
+53.1377
+],
+[
+26.0423,
+53.1292
+],
+[
+26.0335,
+53.1368
+],
+[
+26.0323,
+53.1375
+],
+[
+26.0303,
+53.1384
+],
+[
+26.0238,
+53.1407
+],
+[
+26.0233,
+53.1436
+],
+[
+26.1622,
+53.1981
+],
+[
+26.1879,
+53.2019
+],
+[
+26.2012,
+53.2025
+],
+[
+26.2245,
+53.2066
+],
+[
+26.3055,
+53.2039
+],
+[
+26.3179,
+53.2063
+],
+[
+26.4128,
+53.2493
+],
+[
+26.4318,
+53.254
+],
+[
+26.4457,
+53.2624
+],
+[
+26.4652,
+53.272
+],
+[
+26.4836,
+53.2764
+],
+[
+26.495,
+53.2835
+],
+[
+26.5059,
+53.2872
+],
+[
+26.5243,
+53.2974
+],
+[
+26.5325,
+53.3103
+],
+[
+26.5422,
+53.3185
+],
+[
+26.5437,
+53.3262
+],
+[
+26.5522,
+53.3322
+],
+[
+26.5944,
+53.3833
+],
+[
+26.7005,
+53.4464
+],
+[
+26.7404,
+53.4741
+],
+[
+26.7583,
+53.4834
+],
+[
+26.7809,
+53.4989
+],
+[
+26.7844,
+53.5002
+],
+[
+26.8097,
+53.5024
+],
+[
+26.8498,
+53.5091
+],
+[
+26.9368,
+53.5314
+],
+[
+27.0202,
+53.5698
+],
+[
+27.0429,
+53.5844
+],
+[
+27.0491,
+53.5912
+],
+[
+27.063,
+53.5977
+],
+[
+27.0688,
+53.6051
+],
+[
+27.0866,
+53.6144
+],
+[
+27.09,
+53.6269
+],
+[
+27.0938,
+53.6329
+],
+[
+27.0942,
+53.6401
+],
+[
+27.1014,
+53.6483
+],
+[
+27.1008,
+53.6613
+],
+[
+27.1042,
+53.6653
+],
+[
+27.1312,
+53.6714
+],
+[
+27.1489,
+53.6795
+],
+[
+27.1632,
+53.6835
+],
+[
+27.174,
+53.6838
+],
+[
+27.186,
+53.6866
+],
+[
+27.1924,
+53.6853
+],
+[
+27.2027,
+53.6808
+],
+[
+27.2108,
+53.6816
+],
+[
+27.2344,
+53.6916
+],
+[
+27.2408,
+53.7028
+],
+[
+27.259,
+53.7126
+],
+[
+27.2892,
+53.7213
+],
+[
+27.2981,
+53.7292
+],
+[
+27.3139,
+53.7336
+],
+[
+27.3278,
+53.7423
+],
+[
+27.3481,
+53.7492
+],
+[
+27.3607,
+53.7569
+],
+[
+27.377,
+53.7733
+],
+[
+27.3962,
+53.7802
+],
+[
+27.398,
+53.7833
+],
+[
+27.3964,
+53.7915
+],
+[
+27.3988,
+53.7964
+],
+[
+27.4027,
+53.7996
+],
+[
+27.4109,
+53.8027
+],
+[
+27.4261,
+53.8056
+],
+[
+27.4431,
+53.8061
+],
+[
+27.4486,
+53.8087
+],
+[
+27.4523,
+53.8145
+],
+[
+27.4761,
+53.8335
+],
+[
+27.4828,
+53.8413
+],
+[
+27.4933,
+53.8462
+],
+[
+27.498,
+53.8509
+],
+[
+27.5058,
+53.8558
+],
+[
+27.5202,
+53.8712
+],
+[
+27.522,
+53.8757
+],
+[
+27.5293,
+53.8819
+],
+[
+27.5321,
+53.89
+],
+[
+27.5351,
+53.8921
+],
+[
+27.5388,
+53.8926
+],
+[
+27.5619,
+53.8882
+],
+[
+27.5761,
+53.888
+],
+[
+27.582,
+53.8888
+],
+[
+27.5927,
+53.8935
+],
+[
+27.6104,
+53.8933
+],
+[
+27.6209,
+53.8983
+],
+[
+27.6589,
+53.9121
+],
+[
+27.6751,
+53.9211
+],
+[
+27.6999,
+53.9232
+],
+[
+27.7107,
+53.931
+],
+[
+27.7671,
+53.943
+],
+[
+27.7932,
+53.9534
+],
+[
+27.8031,
+53.9558
+],
+[
+27.808,
+53.9589
+],
+[
+27.8123,
+53.964
+],
+[
+27.8231,
+53.9679
+],
+[
+27.8281,
+53.9746
+],
+[
+27.844,
+53.9855
+],
+[
+27.8489,
+53.9873
+],
+[
+27.9019,
+53.9946
+],
+[
+27.9401,
+53.9907
+],
+[
+27.9604,
+53.9947
+],
+[
+27.9746,
+53.9991
+],
+[
+27.9876,
+54.0051
+],
+[
+28.0024,
+54.0094
+],
+[
+28.0331,
+54.0119
+],
+[
+28.0706,
+54.0232
+],
+[
+28.0975,
+54.0249
+],
+[
+28.1336,
+54.0204
+],
+[
+28.1442,
+54.0204
+],
+[
+28.1604,
+54.0248
+],
+[
+28.1781,
+54.0322
+],
+[
+28.2245,
+54.0433
+],
+[
+28.2632,
+54.0565
+],
+[
+28.3965,
+54.1359
+],
+[
+28.3995,
+54.1386
+],
+[
+28.4056,
+54.1479
+],
+[
+28.4285,
+54.1604
+],
+[
+28.4486,
+54.1771
+],
+[
+28.4741,
+54.1887
+],
+[
+28.4993,
+54.1897
+],
+[
+28.5196,
+54.1994
+],
+[
+28.5236,
+54.2036
+],
+[
+28.526,
+54.2131
+],
+[
+28.5401,
+54.2347
+],
+[
+28.5768,
+54.2521
+],
+[
+28.7415,
+54.2501
+],
+[
+28.7629,
+54.2538
+],
+[
+28.7762,
+54.2505
+],
+[
+28.7812,
+54.2504
+],
+[
+28.8151,
+54.2627
+],
+[
+28.8301,
+54.2741
+],
+[
+28.8816,
+54.2899
+],
+[
+28.9104,
+54.2965
+],
+[
+28.9815,
+54.2982
+],
+[
+28.9972,
+54.2996
+],
+[
+29.0191,
+54.2918
+],
+[
+29.0305,
+54.2912
+],
+[
+29.0757,
+54.3003
+],
+[
+29.0901,
+54.3084
+],
+[
+29.0974,
+54.3101
+],
+[
+29.1167,
+54.3066
+],
+[
+29.1437,
+54.3062
+],
+[
+29.1521,
+54.3033
+],
+[
+29.1588,
+54.3027
+],
+[
+29.2311,
+54.3123
+],
+[
+29.2538,
+54.3205
+],
+[
+29.3547,
+54.3059
+],
+[
+29.4755,
+54.3099
+],
+[
+29.5064,
+54.3155
+],
+[
+29.5223,
+54.3207
+],
+[
+29.5264,
+54.3236
+],
+[
+29.5377,
+54.3369
+],
+[
+29.542,
+54.3393
+],
+[
+29.619,
+54.3525
+],
+[
+29.6384,
+54.3607
+],
+[
+29.6503,
+54.3682
+],
+[
+29.6888,
+54.3778
+],
+[
+29.6996,
+54.3905
+],
+[
+29.7031,
+54.3929
+],
+[
+29.7167,
+54.3945
+],
+[
+29.7386,
+54.4021
+],
+[
+29.761,
+54.4032
+],
+[
+29.7791,
+54.4139
+],
+[
+29.8213,
+54.428
+],
+[
+29.8405,
+54.4396
+],
+[
+29.8599,
+54.4473
+],
+[
+29.8792,
+54.4534
+],
+[
+29.8956,
+54.4556
+],
+[
+29.9155,
+54.4605
+],
+[
+29.9345,
+54.4675
+],
+[
+29.9746,
+54.4659
+],
+[
+30.0393,
+54.4705
+],
+[
+30.0631,
+54.4751
+],
+[
+30.0917,
+54.4747
+],
+[
+30.1609,
+54.481
+],
+[
+30.1851,
+54.4877
+],
+[
+30.1948,
+54.4942
+],
+[
+30.2204,
+54.5016
+],
+[
+30.2334,
+54.5068
+],
+[
+30.2738,
+54.5155
+],
+[
+30.2983,
+54.5171
+],
+[
+30.341,
+54.5131
+],
+[
+30.3766,
+54.5213
+]
+]
+],
+[
+"ミンスク〜マラジェチナ〜グダガイ線（リトアニア方面）",
+[
+[
+27.5491,
+53.8907
+],
+[
+27.5375,
+53.8931
+],
+[
+27.532,
+53.8957
+],
+[
+27.5205,
+53.9141
+],
+[
+27.5039,
+53.9267
+],
+[
+27.4973,
+53.9283
+],
+[
+27.4613,
+53.9314
+],
+[
+27.4484,
+53.934
+],
+[
+27.4311,
+53.9453
+],
+[
+27.4141,
+53.9511
+],
+[
+27.4016,
+53.9518
+],
+[
+27.3723,
+53.9473
+],
+[
+27.3405,
+53.9393
+],
+[
+27.3306,
+53.9416
+],
+[
+27.3212,
+53.9476
+],
+[
+27.3134,
+53.9537
+],
+[
+27.3091,
+53.9592
+],
+[
+27.301,
+53.9633
+],
+[
+27.2952,
+53.9693
+],
+[
+27.2938,
+53.9727
+],
+[
+27.2941,
+53.9802
+],
+[
+27.283,
+53.9981
+],
+[
+27.2839,
+54.0088
+],
+[
+27.2738,
+54.0209
+],
+[
+27.2467,
+54.0346
+],
+[
+27.227,
+54.0466
+],
+[
+27.2189,
+54.0576
+],
+[
+27.2093,
+54.0763
+],
+[
+27.1968,
+54.0837
+],
+[
+27.1928,
+54.0887
+],
+[
+27.1897,
+54.0964
+],
+[
+27.1759,
+54.1005
+],
+[
+27.1621,
+54.1002
+],
+[
+27.1317,
+54.1102
+],
+[
+27.1182,
+54.1176
+],
+[
+27.1091,
+54.1276
+],
+[
+27.1057,
+54.1371
+],
+[
+27.0991,
+54.1442
+],
+[
+27.1035,
+54.1735
+],
+[
+27.1002,
+54.1782
+],
+[
+27.0971,
+54.1857
+],
+[
+27.0867,
+54.1897
+],
+[
+27.0831,
+54.1923
+],
+[
+27.0821,
+54.1947
+],
+[
+27.0836,
+54.1985
+],
+[
+27.0935,
+54.2072
+],
+[
+27.0951,
+54.2193
+],
+[
+27.093,
+54.2218
+],
+[
+27.0741,
+54.2334
+],
+[
+27.07,
+54.2398
+],
+[
+27.071,
+54.2458
+],
+[
+27.0701,
+54.2491
+],
+[
+27.0611,
+54.2585
+],
+[
+27.0567,
+54.2611
+],
+[
+27.0393,
+54.2681
+],
+[
+27.0179,
+54.2735
+],
+[
+26.9481,
+54.2848
+],
+[
+26.8889,
+54.2992
+],
+[
+26.8481,
+54.3161
+],
+[
+26.8163,
+54.3168
+],
+[
+26.8063,
+54.3147
+],
+[
+26.7962,
+54.3148
+],
+[
+26.7276,
+54.3325
+],
+[
+26.6546,
+54.3695
+],
+[
+26.6149,
+54.3797
+],
+[
+26.5127,
+54.437
+],
+[
+26.4971,
+54.4434
+],
+[
+26.4149,
+54.4705
+],
+[
+26.3608,
+54.4765
+],
+[
+26.2661,
+54.4969
+],
+[
+26.1938,
+54.5096
+],
+[
+26.1565,
+54.5134
+],
+[
+26.1412,
+54.5114
+],
+[
+26.1329,
+54.512
+],
+[
+26.0704,
+54.5354
+],
+[
+26.0628,
+54.5367
+],
+[
+26.0445,
+54.5365
+],
+[
+26.0375,
+54.5377
+],
+[
+26.0048,
+54.5521
+],
+[
+25.9877,
+54.5647
+],
+[
+25.9768,
+54.5681
+],
+[
+25.9623,
+54.5688
+],
+[
+25.9538,
+54.5705
+],
+[
+25.8897,
+54.5979
+]
+]
+],
+[
+"ミンスク〜アシポヴィチ〜バブルイスク〜ホメリ線",
+[
+[
+27.5491,
+53.8907
+],
+[
+27.56,
+53.8882
+],
+[
+27.5628,
+53.8861
+],
+[
+27.5635,
+53.8837
+],
+[
+27.5608,
+53.8669
+],
+[
+27.5557,
+53.8485
+],
+[
+27.5562,
+53.845
+],
+[
+27.59,
+53.7922
+],
+[
+27.5996,
+53.7862
+],
+[
+27.6197,
+53.7814
+],
+[
+27.6521,
+53.7692
+],
+[
+27.6712,
+53.7557
+],
+[
+27.6849,
+53.751
+],
+[
+27.6893,
+53.7425
+],
+[
+27.6889,
+53.7315
+],
+[
+27.6901,
+53.7278
+],
+[
+27.7065,
+53.7148
+],
+[
+27.7202,
+53.6997
+],
+[
+27.7446,
+53.6801
+],
+[
+27.7543,
+53.6656
+],
+[
+27.7952,
+53.6381
+],
+[
+27.8064,
+53.6333
+],
+[
+27.8334,
+53.6176
+],
+[
+27.8364,
+53.6146
+],
+[
+27.8406,
+53.6047
+],
+[
+27.8434,
+53.6018
+],
+[
+27.8834,
+53.59
+],
+[
+27.9043,
+53.581
+],
+[
+27.9211,
+53.5761
+],
+[
+28.02,
+53.5593
+],
+[
+28.0505,
+53.5505
+],
+[
+28.0878,
+53.5431
+],
+[
+28.1299,
+53.5282
+],
+[
+28.1352,
+53.5241
+],
+[
+28.1462,
+53.5036
+],
+[
+28.1612,
+53.4855
+],
+[
+28.1899,
+53.4566
+],
+[
+28.2345,
+53.4337
+],
+[
+28.2511,
+53.4224
+],
+[
+28.2686,
+53.4069
+],
+[
+28.3228,
+53.3845
+],
+[
+28.35,
+53.3692
+],
+[
+28.3617,
+53.367
+],
+[
+28.4058,
+53.3697
+],
+[
+28.4352,
+53.3628
+],
+[
+28.453,
+53.3618
+],
+[
+28.4759,
+53.3663
+],
+[
+28.4857,
+53.3656
+],
+[
+28.4967,
+53.3605
+],
+[
+28.5173,
+53.3402
+],
+[
+28.5248,
+53.3355
+],
+[
+28.6498,
+53.2984
+],
+[
+28.6652,
+53.2964
+],
+[
+28.6832,
+53.2921
+],
+[
+28.7396,
+53.2743
+],
+[
+28.7707,
+53.2702
+],
+[
+28.837,
+53.2544
+],
+[
+28.8611,
+53.2538
+],
+[
+28.8815,
+53.2508
+],
+[
+28.887,
+53.2478
+],
+[
+28.9081,
+53.2288
+],
+[
+28.9758,
+53.1961
+],
+[
+29.1334,
+53.1626
+],
+[
+29.1597,
+53.1541
+],
+[
+29.2202,
+53.1267
+],
+[
+29.2307,
+53.1273
+],
+[
+29.2426,
+53.1313
+],
+[
+29.2585,
+53.1297
+],
+[
+29.2751,
+53.1309
+],
+[
+29.3188,
+53.1184
+],
+[
+29.3761,
+53.083
+],
+[
+29.3828,
+53.0764
+],
+[
+29.3868,
+53.0743
+],
+[
+29.4651,
+53.0523
+],
+[
+29.4967,
+53.0475
+],
+[
+29.5903,
+53.0224
+],
+[
+29.6348,
+53.0199
+],
+[
+29.7617,
+52.9633
+],
+[
+29.776,
+52.9543
+],
+[
+29.8066,
+52.9455
+],
+[
+29.8262,
+52.9462
+],
+[
+29.8328,
+52.9448
+],
+[
+29.8844,
+52.9236
+],
+[
+29.9122,
+52.9184
+],
+[
+29.924,
+52.911
+],
+[
+29.9398,
+52.9045
+],
+[
+29.9505,
+52.8982
+],
+[
+29.9722,
+52.8923
+],
+[
+29.9796,
+52.8884
+],
+[
+29.9854,
+52.8879
+],
+[
+30.0017,
+52.8899
+],
+[
+30.0547,
+52.8902
+],
+[
+30.1193,
+52.8746
+],
+[
+30.1459,
+52.8615
+],
+[
+30.1544,
+52.8586
+],
+[
+30.283,
+52.8393
+],
+[
+30.4804,
+52.7525
+],
+[
+30.8432,
+52.5856
+],
+[
+30.8959,
+52.5651
+],
+[
+30.9157,
+52.5495
+],
+[
+30.962,
+52.5018
+],
+[
+30.9853,
+52.4537
+],
+[
+30.9907,
+52.4307
+]
+]
+],
+[
+"オルシャ〜マヒリョウ〜ジュロビン線",
+[
+[
+30.3766,
+54.5213
+],
+[
+30.3672,
+54.5181
+],
+[
+30.3656,
+54.5156
+],
+[
+30.3693,
+54.5082
+],
+[
+30.3833,
+54.4987
+],
+[
+30.3838,
+54.4945
+],
+[
+30.3793,
+54.4913
+],
+[
+30.3636,
+54.4868
+],
+[
+30.3586,
+54.4792
+],
+[
+30.3574,
+54.4737
+],
+[
+30.346,
+54.4636
+],
+[
+30.332,
+54.4576
+],
+[
+30.3126,
+54.4334
+],
+[
+30.2812,
+54.3543
+],
+[
+30.2759,
+54.3363
+],
+[
+30.2778,
+54.3295
+],
+[
+30.277,
+54.3247
+],
+[
+30.2661,
+54.3104
+],
+[
+30.249,
+54.2835
+],
+[
+30.2521,
+54.2749
+],
+[
+30.2532,
+54.2537
+],
+[
+30.2631,
+54.2469
+],
+[
+30.2746,
+54.2275
+],
+[
+30.2785,
+54.2151
+],
+[
+30.2746,
+54.2054
+],
+[
+30.2767,
+54.2025
+],
+[
+30.2887,
+54.1942
+],
+[
+30.2928,
+54.1789
+],
+[
+30.2897,
+54.1699
+],
+[
+30.2922,
+54.1617
+],
+[
+30.2918,
+54.1567
+],
+[
+30.2887,
+54.1526
+],
+[
+30.2742,
+54.1425
+],
+[
+30.2718,
+54.1394
+],
+[
+30.272,
+54.135
+],
+[
+30.278,
+54.1276
+],
+[
+30.2794,
+54.124
+],
+[
+30.2688,
+54.1043
+],
+[
+30.2703,
+54.0865
+],
+[
+30.281,
+54.06
+],
+[
+30.2893,
+54.0223
+],
+[
+30.3053,
+54.0
+],
+[
+30.3268,
+53.9779
+],
+[
+30.3258,
+53.9384
+],
+[
+30.3411,
+53.9234
+],
+[
+30.3419,
+53.92
+],
+[
+30.3398,
+53.9172
+],
+[
+30.3346,
+53.915
+],
+[
+30.3118,
+53.9132
+],
+[
+30.2897,
+53.9081
+],
+[
+30.2715,
+53.8955
+],
+[
+30.242,
+53.8599
+],
+[
+30.2127,
+53.803
+],
+[
+30.2126,
+53.797
+],
+[
+30.2205,
+53.7716
+],
+[
+30.2353,
+53.7573
+],
+[
+30.2434,
+53.7419
+],
+[
+30.2463,
+53.7193
+],
+[
+30.2534,
+53.706
+],
+[
+30.2532,
+53.6919
+],
+[
+30.2651,
+53.6461
+],
+[
+30.2645,
+53.6379
+],
+[
+30.2542,
+53.6171
+],
+[
+30.2398,
+53.5971
+],
+[
+30.2371,
+53.5903
+],
+[
+30.2359,
+53.5812
+],
+[
+30.2212,
+53.5532
+],
+[
+30.2217,
+53.5503
+],
+[
+30.2277,
+53.5419
+],
+[
+30.2296,
+53.5341
+],
+[
+30.2326,
+53.5293
+],
+[
+30.23,
+53.5096
+],
+[
+30.2091,
+53.4929
+],
+[
+30.1935,
+53.4717
+],
+[
+30.1786,
+53.4423
+],
+[
+30.1754,
+53.4295
+],
+[
+30.1489,
+53.3756
+],
+[
+30.1403,
+53.3421
+],
+[
+30.1261,
+53.2976
+],
+[
+30.1209,
+53.2741
+],
+[
+30.1209,
+53.263
+],
+[
+30.1044,
+53.2064
+],
+[
+30.0994,
+53.202
+],
+[
+30.0557,
+53.1814
+],
+[
+30.0546,
+53.1773
+],
+[
+30.0586,
+53.1067
+],
+[
+30.047,
+53.0881
+],
+[
+30.0362,
+53.0826
+],
+[
+30.0138,
+53.0776
+],
+[
+30.0095,
+53.0736
+],
+[
+30.0032,
+52.998
+],
+[
+30.0073,
+52.9773
+],
+[
+30.0074,
+52.9498
+],
+[
+30.0057,
+52.9222
+],
+[
+30.0018,
+52.8953
+],
+[
+30.0038,
+52.8924
+],
+[
+30.0086,
+52.8905
+],
+[
+30.0364,
+52.8895
+]
+]
+],
+[
+"ヴィーツェプスク〜オルシャ線",
+[
+[
+30.1852,
+55.195
+],
+[
+30.1819,
+55.1898
+],
+[
+30.1687,
+55.1836
+],
+[
+30.1626,
+55.1741
+],
+[
+30.1624,
+55.1647
+],
+[
+30.1594,
+55.1622
+],
+[
+30.1513,
+55.159
+],
+[
+30.1493,
+55.1552
+],
+[
+30.1563,
+55.1461
+],
+[
+30.1597,
+55.1383
+],
+[
+30.159,
+55.1327
+],
+[
+30.1615,
+55.1264
+],
+[
+30.1637,
+55.097
+],
+[
+30.1701,
+55.0888
+],
+[
+30.1687,
+55.0834
+],
+[
+30.1612,
+55.0725
+],
+[
+30.1626,
+55.0639
+],
+[
+30.1616,
+55.057
+],
+[
+30.1678,
+55.0479
+],
+[
+30.169,
+55.0343
+],
+[
+30.1758,
+55.02
+],
+[
+30.1769,
+55.0092
+],
+[
+30.1794,
+55.001
+],
+[
+30.1763,
+54.9781
+],
+[
+30.1766,
+54.965
+],
+[
+30.1803,
+54.9551
+],
+[
+30.1836,
+54.9359
+],
+[
+30.1936,
+54.927
+],
+[
+30.2006,
+54.9169
+],
+[
+30.198,
+54.8883
+],
+[
+30.1938,
+54.8771
+],
+[
+30.1972,
+54.8681
+],
+[
+30.1983,
+54.8606
+],
+[
+30.2013,
+54.8525
+],
+[
+30.2039,
+54.8495
+],
+[
+30.2185,
+54.8189
+],
+[
+30.2318,
+54.8124
+],
+[
+30.2333,
+54.8098
+],
+[
+30.2327,
+54.8037
+],
+[
+30.2339,
+54.8015
+],
+[
+30.265,
+54.7794
+],
+[
+30.2694,
+54.7741
+],
+[
+30.2767,
+54.7615
+],
+[
+30.2794,
+54.7367
+],
+[
+30.281,
+54.7322
+],
+[
+30.2808,
+54.7242
+],
+[
+30.2841,
+54.7208
+],
+[
+30.2924,
+54.7166
+],
+[
+30.2991,
+54.7101
+],
+[
+30.3172,
+54.6995
+],
+[
+30.318,
+54.6968
+],
+[
+30.316,
+54.6792
+],
+[
+30.3176,
+54.6755
+],
+[
+30.3234,
+54.6694
+],
+[
+30.3489,
+54.6567
+],
+[
+30.377,
+54.6326
+],
+[
+30.4112,
+54.5876
+],
+[
+30.4116,
+54.5847
+],
+[
+30.4052,
+54.5726
+],
+[
+30.4157,
+54.5598
+],
+[
+30.4156,
+54.5564
+],
+[
+30.4132,
+54.5513
+],
+[
+30.4007,
+54.5419
+],
+[
+30.3928,
+54.5284
+],
+[
+30.3838,
+54.5233
+],
+[
+30.3766,
+54.5213
+]
+]
+],
+[
+"ジャビンカ〜ピンスク〜ルニネツ〜カリンカヴィチ〜ホメリ線（ポリーシャの線）",
+[
+[
+24.0144,
+52.1999
+],
+[
+24.048,
+52.2126
+],
+[
+24.0753,
+52.2169
+],
+[
+24.1347,
+52.2189
+],
+[
+24.1925,
+52.2176
+],
+[
+24.3517,
+52.2238
+],
+[
+24.3856,
+52.2161
+],
+[
+24.6236,
+52.1906
+],
+[
+24.6771,
+52.1971
+],
+[
+24.9672,
+52.1763
+],
+[
+25.1042,
+52.1851
+],
+[
+25.1389,
+52.1801
+],
+[
+25.164,
+52.1786
+],
+[
+25.352,
+52.1506
+],
+[
+25.5455,
+52.1296
+],
+[
+25.6401,
+52.1263
+],
+[
+25.7076,
+52.1221
+],
+[
+25.9483,
+52.1173
+],
+[
+26.0987,
+52.1226
+],
+[
+26.1079,
+52.1244
+],
+[
+26.1933,
+52.1567
+],
+[
+26.2781,
+52.1839
+],
+[
+26.3854,
+52.2347
+],
+[
+26.4823,
+52.2878
+],
+[
+26.4929,
+52.2904
+],
+[
+26.569,
+52.2994
+],
+[
+26.5897,
+52.3001
+],
+[
+26.7321,
+52.2793
+],
+[
+26.788,
+52.2627
+],
+[
+26.7933,
+52.2627
+],
+[
+26.8007,
+52.265
+],
+[
+26.807,
+52.2644
+],
+[
+26.8106,
+52.2623
+],
+[
+26.8122,
+52.2591
+],
+[
+26.8083,
+52.2519
+],
+[
+26.8059,
+52.2372
+],
+[
+26.8082,
+52.2345
+],
+[
+26.8134,
+52.2328
+],
+[
+26.8194,
+52.2333
+],
+[
+26.838,
+52.2406
+],
+[
+26.8554,
+52.2424
+],
+[
+26.9205,
+52.2343
+],
+[
+27.0021,
+52.2272
+],
+[
+27.023,
+52.229
+],
+[
+27.0889,
+52.2222
+],
+[
+27.1431,
+52.2233
+],
+[
+27.1771,
+52.2168
+],
+[
+27.2246,
+52.2133
+],
+[
+27.2841,
+52.2057
+],
+[
+27.3517,
+52.2037
+],
+[
+27.3941,
+52.2068
+],
+[
+27.521,
+52.2195
+],
+[
+27.543,
+52.2187
+],
+[
+27.5755,
+52.2256
+],
+[
+27.6534,
+52.2315
+],
+[
+27.671,
+52.2302
+],
+[
+27.6959,
+52.2317
+],
+[
+27.8044,
+52.2148
+],
+[
+27.8132,
+52.2147
+],
+[
+27.8716,
+52.2205
+],
+[
+28.0045,
+52.2534
+],
+[
+28.0931,
+52.2515
+],
+[
+28.1923,
+52.2562
+],
+[
+28.2129,
+52.2525
+],
+[
+28.3477,
+52.2207
+],
+[
+28.4042,
+52.2114
+],
+[
+28.4319,
+52.2095
+],
+[
+28.4497,
+52.2052
+],
+[
+28.4929,
+52.208
+],
+[
+28.6314,
+52.2078
+],
+[
+28.7403,
+52.1887
+],
+[
+28.803,
+52.1828
+],
+[
+28.8458,
+52.1917
+],
+[
+28.8559,
+52.1925
+],
+[
+28.9067,
+52.1813
+],
+[
+29.0148,
+52.1659
+],
+[
+29.0889,
+52.1619
+],
+[
+29.1292,
+52.1537
+],
+[
+29.164,
+52.1399
+],
+[
+29.2004,
+52.1339
+],
+[
+29.2752,
+52.1373
+],
+[
+29.2907,
+52.1402
+],
+[
+29.3002,
+52.1393
+],
+[
+29.3101,
+52.1407
+],
+[
+29.3195,
+52.1392
+],
+[
+29.3626,
+52.1411
+],
+[
+29.553,
+52.1704
+],
+[
+29.56,
+52.1723
+],
+[
+29.7432,
+52.254
+],
+[
+29.7509,
+52.2565
+],
+[
+29.8023,
+52.2586
+],
+[
+29.8415,
+52.2534
+],
+[
+29.8837,
+52.2545
+],
+[
+29.9068,
+52.2503
+],
+[
+29.9433,
+52.2528
+],
+[
+29.9495,
+52.255
+],
+[
+29.9622,
+52.2637
+],
+[
+29.9921,
+52.2842
+],
+[
+30.0141,
+52.3012
+],
+[
+30.1159,
+52.3322
+],
+[
+30.1562,
+52.331
+],
+[
+30.4252,
+52.3518
+],
+[
+30.4348,
+52.354
+],
+[
+30.4903,
+52.3779
+],
+[
+30.498,
+52.3796
+],
+[
+30.5697,
+52.3677
+],
+[
+30.5976,
+52.3695
+],
+[
+30.7556,
+52.3995
+],
+[
+30.7752,
+52.4062
+],
+[
+30.809,
+52.4123
+],
+[
+30.8426,
+52.4201
+],
+[
+30.9788,
+52.4429
+],
+[
+30.9844,
+52.4421
+],
+[
+30.9879,
+52.44
+],
+[
+30.9907,
+52.4307
+]
+]
+],
+[
+"バラーナヴィチ〜ルニネツ線",
+[
+[
+26.0423,
+53.1292
+],
+[
+26.0788,
+53.0957
+],
+[
+26.0876,
+53.0896
+],
+[
+26.1512,
+53.0631
+],
+[
+26.1753,
+53.0453
+],
+[
+26.2017,
+53.0353
+],
+[
+26.2358,
+53.0265
+],
+[
+26.2423,
+53.0228
+],
+[
+26.2693,
+53.001
+],
+[
+26.297,
+52.9892
+],
+[
+26.3046,
+52.9833
+],
+[
+26.3169,
+52.9664
+],
+[
+26.3415,
+52.9378
+],
+[
+26.3618,
+52.8688
+],
+[
+26.3757,
+52.8509
+],
+[
+26.4084,
+52.7877
+],
+[
+26.4635,
+52.727
+],
+[
+26.4807,
+52.6847
+],
+[
+26.492,
+52.6516
+],
+[
+26.5468,
+52.5635
+],
+[
+26.5554,
+52.5552
+],
+[
+26.587,
+52.5346
+],
+[
+26.6209,
+52.5065
+],
+[
+26.6613,
+52.4827
+],
+[
+26.7225,
+52.4404
+],
+[
+26.7693,
+52.384
+],
+[
+26.8219,
+52.3317
+],
+[
+26.8256,
+52.3245
+],
+[
+26.8267,
+52.3192
+],
+[
+26.8264,
+52.2824
+],
+[
+26.8231,
+52.2736
+],
+[
+26.8085,
+52.2524
+],
+[
+26.8066,
+52.244
+]
+]
+],
+[
+"アシポヴィチ〜スルツク〜サリホルスク・バラーナヴィチ線",
+[
+[
+28.646,
+53.2995
+],
+[
+28.6248,
+53.3058
+],
+[
+28.6165,
+53.3056
+],
+[
+28.5823,
+53.2803
+],
+[
+28.5698,
+53.2739
+],
+[
+28.5566,
+53.2402
+],
+[
+28.5271,
+53.1962
+],
+[
+28.4938,
+53.1801
+],
+[
+28.4767,
+53.1595
+],
+[
+28.4267,
+53.1461
+],
+[
+28.4081,
+53.1461
+],
+[
+28.3688,
+53.1343
+],
+[
+28.3429,
+53.1314
+],
+[
+28.3386,
+53.1299
+],
+[
+28.2975,
+53.0984
+],
+[
+28.2847,
+53.0578
+],
+[
+28.27,
+53.0471
+],
+[
+28.2696,
+53.0352
+],
+[
+28.2679,
+53.0312
+],
+[
+28.2652,
+53.029
+],
+[
+28.2526,
+53.0259
+],
+[
+28.2411,
+53.0209
+],
+[
+28.2089,
+53.0174
+],
+[
+28.1777,
+53.0177
+],
+[
+28.1678,
+53.0148
+],
+[
+28.1548,
+53.0022
+],
+[
+28.1552,
+52.9924
+],
+[
+28.1542,
+52.9903
+],
+[
+28.1313,
+52.9729
+],
+[
+28.1217,
+52.9693
+],
+[
+28.0215,
+52.9664
+],
+[
+27.9218,
+52.9525
+],
+[
+27.8921,
+52.952
+],
+[
+27.8762,
+52.9543
+],
+[
+27.8623,
+52.9539
+],
+[
+27.8496,
+52.9554
+],
+[
+27.7605,
+52.9802
+],
+[
+27.7167,
+52.9786
+],
+[
+27.6863,
+52.9858
+],
+[
+27.6448,
+52.9895
+],
+[
+27.6244,
+52.9928
+],
+[
+27.6057,
+52.9935
+],
+[
+27.5563,
+53.0044
+],
+[
+27.5452,
+53.0117
+],
+[
+27.5371,
+53.0153
+],
+[
+27.493,
+53.0101
+],
+[
+27.4712,
+53.0183
+],
+[
+27.4323,
+53.0297
+],
+[
+27.4108,
+53.0347
+],
+[
+27.3674,
+53.0347
+],
+[
+27.3584,
+53.0357
+],
+[
+27.2403,
+53.0689
+],
+[
+27.2163,
+53.0769
+],
+[
+27.0697,
+53.0908
+],
+[
+27.0592,
+53.0907
+],
+[
+26.9885,
+53.0797
+],
+[
+26.933,
+53.0691
+],
+[
+26.7452,
+53.0642
+],
+[
+26.7206,
+53.0651
+],
+[
+26.6613,
+53.0763
+],
+[
+26.6386,
+53.085
+],
+[
+26.6263,
+53.0872
+],
+[
+26.4385,
+53.0781
+],
+[
+26.3596,
+53.0695
+],
+[
+26.133,
+53.0728
+],
+[
+26.1271,
+53.0737
+],
+[
+26.106,
+53.0814
+],
+[
+26.085,
+53.0912
+],
+[
+26.0423,
+53.1292
+]
+]
+],
+[
+"アシポヴィチ〜スルツク〜サリホルスク・バラーナヴィチ線",
+[
+[
+27.5245,
+53.0142
+],
+[
+27.4962,
+53.0098
+],
+[
+27.4933,
+53.008
+],
+[
+27.4928,
+53.0059
+],
+[
+27.4945,
+53.0039
+],
+[
+27.5079,
+52.9968
+],
+[
+27.5187,
+52.965
+],
+[
+27.5663,
+52.8794
+],
+[
+27.6036,
+52.8359
+],
+[
+27.6009,
+52.8318
+],
+[
+27.5762,
+52.8217
+],
+[
+27.5751,
+52.8199
+],
+[
+27.5764,
+52.8138
+],
+[
+27.5758,
+52.8118
+],
+[
+27.5621,
+52.7991
+],
+[
+27.5449,
+52.7931
+]
+]
+],
+[
+"アシポヴィチ〜マヒリョウ〜クルィチャウ線",
+[
+[
+28.646,
+53.2995
+],
+[
+28.6562,
+53.2972
+],
+[
+28.675,
+53.2971
+],
+[
+28.7256,
+53.306
+],
+[
+28.7608,
+53.3244
+],
+[
+28.9584,
+53.393
+],
+[
+28.9803,
+53.3952
+],
+[
+29.002,
+53.4056
+],
+[
+29.0139,
+53.4134
+],
+[
+29.0939,
+53.4571
+],
+[
+29.5422,
+53.6142
+],
+[
+29.6656,
+53.6664
+],
+[
+29.7264,
+53.6874
+],
+[
+29.7835,
+53.7069
+],
+[
+29.7897,
+53.7077
+],
+[
+29.806,
+53.706
+],
+[
+29.8321,
+53.7123
+],
+[
+29.8696,
+53.7304
+],
+[
+29.9288,
+53.7528
+],
+[
+29.9385,
+53.7614
+],
+[
+29.9433,
+53.771
+],
+[
+29.9464,
+53.7741
+],
+[
+29.9871,
+53.793
+],
+[
+30.0698,
+53.8103
+],
+[
+30.0976,
+53.824
+],
+[
+30.1151,
+53.8291
+],
+[
+30.1594,
+53.8475
+],
+[
+30.2154,
+53.8809
+],
+[
+30.2655,
+53.9027
+],
+[
+30.3118,
+53.9131
+],
+[
+30.3329,
+53.9146
+],
+[
+30.3377,
+53.9161
+],
+[
+30.341,
+53.9183
+],
+[
+30.342,
+53.9207
+],
+[
+30.3414,
+53.923
+],
+[
+30.3379,
+53.9262
+],
+[
+30.3427,
+53.9222
+],
+[
+30.3561,
+53.9195
+],
+[
+30.3724,
+53.9106
+],
+[
+30.3762,
+53.9064
+],
+[
+30.3864,
+53.8841
+],
+[
+30.3898,
+53.8809
+],
+[
+30.3957,
+53.8786
+],
+[
+30.4234,
+53.8734
+],
+[
+30.4513,
+53.8651
+],
+[
+30.4977,
+53.8541
+],
+[
+30.5485,
+53.8459
+],
+[
+30.615,
+53.8396
+],
+[
+30.6312,
+53.837
+],
+[
+30.6674,
+53.8263
+],
+[
+30.71,
+53.8223
+],
+[
+30.7251,
+53.8197
+],
+[
+30.7659,
+53.8068
+],
+[
+30.7854,
+53.8043
+],
+[
+30.8161,
+53.7963
+],
+[
+30.8869,
+53.7918
+],
+[
+30.9572,
+53.7734
+],
+[
+30.9664,
+53.7699
+],
+[
+30.9955,
+53.7714
+],
+[
+31.002,
+53.7696
+],
+[
+31.0114,
+53.7648
+],
+[
+31.0224,
+53.7619
+],
+[
+31.0497,
+53.7596
+],
+[
+31.0535,
+53.7607
+],
+[
+31.0639,
+53.7678
+],
+[
+31.0694,
+53.7689
+],
+[
+31.0745,
+53.7681
+],
+[
+31.1024,
+53.7571
+],
+[
+31.1574,
+53.7593
+],
+[
+31.1932,
+53.7637
+],
+[
+31.2211,
+53.765
+],
+[
+31.2989,
+53.7614
+],
+[
+31.3244,
+53.7619
+],
+[
+31.342,
+53.7593
+],
+[
+31.4353,
+53.7564
+],
+[
+31.4495,
+53.7542
+],
+[
+31.6745,
+53.7628
+],
+[
+31.6898,
+53.7614
+],
+[
+31.6966,
+53.7586
+],
+[
+31.7011,
+53.7539
+],
+[
+31.7109,
+53.7391
+]
+]
+],
+[
+"ポラツク〜マラジェチナ〜リダ線",
+[
+[
+28.7793,
+55.4936
+],
+[
+28.8001,
+55.4836
+],
+[
+28.7995,
+55.4765
+],
+[
+28.7973,
+55.4733
+],
+[
+28.7911,
+55.4704
+],
+[
+28.7731,
+55.468
+],
+[
+28.6156,
+55.4256
+],
+[
+28.5962,
+55.4264
+],
+[
+28.5581,
+55.4201
+],
+[
+28.4841,
+55.4114
+],
+[
+28.4614,
+55.4018
+],
+[
+28.4546,
+55.3955
+],
+[
+28.4375,
+55.3902
+],
+[
+28.4291,
+55.3835
+],
+[
+28.419,
+55.3818
+],
+[
+28.3908,
+55.3706
+],
+[
+28.3717,
+55.3663
+],
+[
+28.3593,
+55.3599
+],
+[
+28.3503,
+55.3483
+],
+[
+28.306,
+55.3223
+],
+[
+28.305,
+55.3197
+],
+[
+28.3058,
+55.3174
+],
+[
+28.3161,
+55.31
+],
+[
+28.3163,
+55.3068
+],
+[
+28.3133,
+55.304
+],
+[
+28.3037,
+55.3028
+],
+[
+28.2867,
+55.3087
+],
+[
+28.2788,
+55.309
+],
+[
+28.2727,
+55.3057
+],
+[
+28.272,
+55.3034
+],
+[
+28.2731,
+55.2991
+],
+[
+28.272,
+55.2967
+],
+[
+28.2613,
+55.2882
+],
+[
+28.2518,
+55.2866
+],
+[
+28.2354,
+55.2899
+],
+[
+28.2283,
+55.289
+],
+[
+28.2058,
+55.277
+],
+[
+28.1895,
+55.2728
+],
+[
+28.1868,
+55.2706
+],
+[
+28.185,
+55.2654
+],
+[
+28.1795,
+55.2601
+],
+[
+28.1656,
+55.2526
+],
+[
+28.1331,
+55.2443
+],
+[
+28.1111,
+55.2266
+],
+[
+28.1073,
+55.2218
+],
+[
+28.096,
+55.218
+],
+[
+28.076,
+55.2138
+],
+[
+28.047,
+55.2043
+],
+[
+28.038,
+55.2027
+],
+[
+28.0161,
+55.1919
+],
+[
+28.0016,
+55.1876
+],
+[
+27.9903,
+55.1806
+],
+[
+27.9813,
+55.1666
+],
+[
+27.973,
+55.1595
+],
+[
+27.9554,
+55.1522
+],
+[
+27.934,
+55.1498
+],
+[
+27.8952,
+55.131
+],
+[
+27.8805,
+55.1132
+],
+[
+27.8625,
+55.104
+],
+[
+27.8515,
+55.09
+],
+[
+27.8098,
+55.0632
+],
+[
+27.8061,
+55.0592
+],
+[
+27.8034,
+55.0522
+],
+[
+27.7729,
+55.0185
+],
+[
+27.7627,
+55.013
+],
+[
+27.7471,
+55.0111
+],
+[
+27.6967,
+54.9854
+],
+[
+27.6858,
+54.972
+],
+[
+27.6691,
+54.9575
+],
+[
+27.661,
+54.9411
+],
+[
+27.6276,
+54.9074
+],
+[
+27.6206,
+54.8949
+],
+[
+27.6181,
+54.8865
+],
+[
+27.6139,
+54.8826
+],
+[
+27.5742,
+54.8692
+],
+[
+27.5411,
+54.8511
+],
+[
+27.5074,
+54.8387
+],
+[
+27.4866,
+54.8292
+],
+[
+27.4572,
+54.8189
+],
+[
+27.3962,
+54.7853
+],
+[
+27.3331,
+54.7617
+],
+[
+27.2341,
+54.6988
+],
+[
+27.1617,
+54.6647
+],
+[
+27.1263,
+54.6388
+],
+[
+27.1065,
+54.6326
+],
+[
+27.0821,
+54.616
+],
+[
+27.0494,
+54.602
+],
+[
+27.0464,
+54.5995
+],
+[
+27.0417,
+54.5918
+],
+[
+27.019,
+54.569
+],
+[
+26.9761,
+54.5542
+],
+[
+26.9736,
+54.5511
+],
+[
+26.9751,
+54.5461
+],
+[
+26.9742,
+54.5434
+],
+[
+26.9651,
+54.5383
+],
+[
+26.9582,
+54.5316
+],
+[
+26.9543,
+54.5217
+],
+[
+26.9535,
+54.5115
+],
+[
+26.95,
+54.5076
+],
+[
+26.9366,
+54.5034
+],
+[
+26.9034,
+54.4991
+],
+[
+26.8893,
+54.4894
+],
+[
+26.8859,
+54.484
+],
+[
+26.8883,
+54.461
+],
+[
+26.8848,
+54.4483
+],
+[
+26.8867,
+54.4372
+],
+[
+26.8814,
+54.4234
+],
+[
+26.8574,
+54.3808
+],
+[
+26.8604,
+54.3435
+],
+[
+26.8566,
+54.334
+],
+[
+26.8567,
+54.3207
+],
+[
+26.8541,
+54.3181
+],
+[
+26.8487,
+54.3164
+],
+[
+26.8035,
+54.3177
+],
+[
+26.7974,
+54.3149
+],
+[
+26.789,
+54.3074
+],
+[
+26.7898,
+54.3038
+],
+[
+26.7933,
+54.3015
+],
+[
+26.8212,
+54.2971
+],
+[
+26.8261,
+54.2946
+],
+[
+26.8296,
+54.282
+],
+[
+26.8282,
+54.2789
+],
+[
+26.8239,
+54.2756
+],
+[
+26.7852,
+54.2666
+],
+[
+26.7471,
+54.2558
+],
+[
+26.7395,
+54.2504
+],
+[
+26.7343,
+54.2372
+],
+[
+26.732,
+54.235
+],
+[
+26.7199,
+54.2327
+],
+[
+26.7123,
+54.229
+],
+[
+26.7009,
+54.2267
+],
+[
+26.6489,
+54.2235
+],
+[
+26.6115,
+54.2176
+],
+[
+26.5836,
+54.2197
+],
+[
+26.5599,
+54.216
+],
+[
+26.5417,
+54.2184
+],
+[
+26.5146,
+54.2182
+],
+[
+26.5037,
+54.2167
+],
+[
+26.4785,
+54.2199
+],
+[
+26.4343,
+54.2205
+],
+[
+26.4097,
+54.2189
+],
+[
+26.3575,
+54.218
+],
+[
+26.3458,
+54.2187
+],
+[
+26.3213,
+54.2171
+],
+[
+26.3113,
+54.2132
+],
+[
+26.2975,
+54.2023
+],
+[
+26.2941,
+54.1983
+],
+[
+26.2875,
+54.1847
+],
+[
+26.2836,
+54.1818
+],
+[
+26.2774,
+54.1797
+],
+[
+26.2605,
+54.1815
+],
+[
+26.2444,
+54.1798
+],
+[
+26.2191,
+54.1831
+],
+[
+26.1894,
+54.1808
+],
+[
+26.1806,
+54.1774
+],
+[
+26.1749,
+54.1727
+],
+[
+26.1691,
+54.171
+],
+[
+26.1448,
+54.1714
+],
+[
+26.1251,
+54.1744
+],
+[
+26.1195,
+54.1742
+],
+[
+25.8858,
+54.0478
+],
+[
+25.7357,
+54.0051
+],
+[
+25.7053,
+53.9987
+],
+[
+25.6676,
+53.982
+],
+[
+25.6132,
+53.968
+],
+[
+25.6034,
+53.9679
+],
+[
+25.5789,
+53.9725
+],
+[
+25.5729,
+53.9724
+],
+[
+25.5627,
+53.9689
+],
+[
+25.5527,
+53.9638
+],
+[
+25.5203,
+53.9586
+],
+[
+25.3971,
+53.9214
+],
+[
+25.3074,
+53.9104
+],
+[
+25.2844,
+53.8985
+],
+[
+25.2803,
+53.8935
+],
+[
+25.2817,
+53.8894
+],
+[
+25.2883,
+53.8865
+],
+[
+25.2951,
+53.8811
+]
+]
+],
+[
+"ポラツク〜ヴィーツェプスク〜スモレンスク線",
+[
+[
+28.7793,
+55.4936
+],
+[
+28.7963,
+55.4856
+],
+[
+28.8708,
+55.4743
+],
+[
+28.8826,
+55.4686
+],
+[
+28.9082,
+55.4627
+],
+[
+28.9563,
+55.4453
+],
+[
+28.9825,
+55.443
+],
+[
+29.0785,
+55.4093
+],
+[
+29.1055,
+55.4053
+],
+[
+29.119,
+55.4012
+],
+[
+29.1326,
+55.3999
+],
+[
+29.1556,
+55.3905
+],
+[
+29.1682,
+55.3823
+],
+[
+29.2439,
+55.3698
+],
+[
+29.2654,
+55.364
+],
+[
+29.2934,
+55.3632
+],
+[
+29.3101,
+55.3585
+],
+[
+29.3276,
+55.3561
+],
+[
+29.3758,
+55.3423
+],
+[
+29.4026,
+55.337
+],
+[
+29.436,
+55.3209
+],
+[
+29.446,
+55.3177
+],
+[
+29.4689,
+55.3156
+],
+[
+29.4829,
+55.3169
+],
+[
+29.5602,
+55.3126
+],
+[
+29.584,
+55.3088
+],
+[
+29.606,
+55.3071
+],
+[
+29.6419,
+55.2967
+],
+[
+29.6997,
+55.2907
+],
+[
+29.7489,
+55.2665
+],
+[
+29.8253,
+55.2503
+],
+[
+29.9172,
+55.2156
+],
+[
+29.9216,
+55.2135
+],
+[
+29.9411,
+55.1979
+],
+[
+29.9474,
+55.1954
+],
+[
+30.0145,
+55.1831
+],
+[
+30.0875,
+55.1771
+],
+[
+30.1076,
+55.18
+],
+[
+30.1368,
+55.1977
+],
+[
+30.1393,
+55.2005
+],
+[
+30.1408,
+55.205
+],
+[
+30.1446,
+55.2071
+],
+[
+30.1555,
+55.2079
+],
+[
+30.1668,
+55.2051
+],
+[
+30.1806,
+55.2051
+],
+[
+30.1841,
+55.2037
+],
+[
+30.1862,
+55.2013
+],
+[
+30.1852,
+55.195
+]
+]
+],
+[
+"マズィル〜カリンカヴィチ〜ジュロビン線",
+[
+[
+29.3143,
+52.1402
+],
+[
+29.3371,
+52.1414
+],
+[
+29.345,
+52.1467
+],
+[
+29.3919,
+52.2255
+],
+[
+29.4345,
+52.2922
+],
+[
+29.4536,
+52.3287
+],
+[
+29.4618,
+52.3482
+],
+[
+29.5753,
+52.5195
+],
+[
+29.5829,
+52.5251
+],
+[
+29.5929,
+52.5293
+],
+[
+29.6268,
+52.5473
+],
+[
+29.6428,
+52.5583
+],
+[
+29.6581,
+52.5639
+],
+[
+29.6672,
+52.5709
+],
+[
+29.6858,
+52.598
+],
+[
+29.723,
+52.64
+],
+[
+29.7262,
+52.6555
+],
+[
+29.7537,
+52.6858
+],
+[
+29.8279,
+52.7289
+],
+[
+29.9226,
+52.7963
+],
+[
+29.9615,
+52.8254
+],
+[
+30.0378,
+52.8724
+],
+[
+30.0483,
+52.8815
+],
+[
+30.0498,
+52.8847
+],
+[
+30.048,
+52.8877
+],
+[
+30.0446,
+52.8895
+],
+[
+30.0364,
+52.8895
+]
+]
+],
+[
+"リダ〜フロドナ・ヴァウカヴィスク線",
+[
+[
+25.2951,
+53.8811
+],
+[
+25.3013,
+53.8725
+],
+[
+25.3015,
+53.8698
+],
+[
+25.2998,
+53.8676
+],
+[
+25.2954,
+53.8657
+],
+[
+25.2838,
+53.864
+],
+[
+25.2416,
+53.8454
+],
+[
+25.2089,
+53.8179
+],
+[
+25.1822,
+53.7882
+],
+[
+25.1341,
+53.7692
+],
+[
+25.1144,
+53.7519
+],
+[
+25.0546,
+53.731
+],
+[
+25.0221,
+53.7108
+],
+[
+24.9994,
+53.7001
+],
+[
+24.9728,
+53.6784
+],
+[
+24.9489,
+53.6622
+],
+[
+24.9177,
+53.6481
+],
+[
+24.8755,
+53.6063
+],
+[
+24.8321,
+53.5822
+],
+[
+24.8105,
+53.5737
+],
+[
+24.7853,
+53.5552
+],
+[
+24.7492,
+53.5412
+],
+[
+24.7451,
+53.5373
+],
+[
+24.7354,
+53.5165
+],
+[
+24.7113,
+53.4991
+],
+[
+24.7049,
+53.4881
+],
+[
+24.7016,
+53.4851
+],
+[
+24.5692,
+53.4362
+],
+[
+24.5208,
+53.4233
+],
+[
+24.506,
+53.424
+],
+[
+24.4564,
+53.4302
+],
+[
+24.3238,
+53.488
+],
+[
+24.3177,
+53.4924
+],
+[
+24.2979,
+53.5132
+],
+[
+24.241,
+53.5661
+],
+[
+24.197,
+53.5803
+],
+[
+24.1778,
+53.5808
+],
+[
+24.1528,
+53.5912
+],
+[
+24.1433,
+53.6005
+],
+[
+24.0592,
+53.6436
+],
+[
+24.0266,
+53.6551
+],
+[
+23.9881,
+53.6628
+],
+[
+23.9755,
+53.6689
+],
+[
+23.9609,
+53.6739
+],
+[
+23.9455,
+53.6761
+],
+[
+23.9323,
+53.6819
+],
+[
+23.9197,
+53.6826
+],
+[
+23.9093,
+53.6899
+],
+[
+23.8638,
+53.6925
+],
+[
+23.8548,
+53.6903
+],
+[
+23.849,
+53.6863
+]
+]
+],
+[
+"リダ〜フロドナ・ヴァウカヴィスク線",
+[
+[
+24.5421,
+53.4288
+],
+[
+24.55,
+53.4309
+],
+[
+24.5194,
+53.4224
+],
+[
+24.5087,
+53.4147
+],
+[
+24.5047,
+53.4111
+],
+[
+24.5012,
+53.4041
+],
+[
+24.4451,
+53.351
+],
+[
+24.4337,
+53.3362
+],
+[
+24.4286,
+53.3227
+],
+[
+24.4275,
+53.3109
+],
+[
+24.4222,
+53.3017
+],
+[
+24.4218,
+53.299
+],
+[
+24.426,
+53.2892
+],
+[
+24.4484,
+53.2556
+],
+[
+24.4494,
+53.2457
+],
+[
+24.4533,
+53.2386
+],
+[
+24.4447,
+53.2162
+],
+[
+24.429,
+53.1924
+],
+[
+24.4267,
+53.1535
+],
+[
+24.4249,
+53.1501
+],
+[
+24.4139,
+53.1385
+]
+]
+]
+],
+"tol": 0.012
+}
+],
+"drop": [],
+"addRaw": []
+}

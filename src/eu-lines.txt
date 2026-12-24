@@ -138,3 +138,89 @@ ua|エウパトリヤ線（クリミア）|Остряково/Саки/Євпа�
 ua|ハルキウ〜コザーチャ・ロパーニ線|Харків-Пасажирський/Дергачі/Козача Лопань|ロシアのビルホロドの方へ向かった、1869年に開業した線です。国境の先へは、列車は走っていません。|
 ua|ヴァプニャルカ〜クリスティニウカ〜タリネ線|Вапнярка/Зятківці/Христинівка/Умань;Христинівка/Тальне/Звенигородка/Багачеве|美しい庭園ソフィーイウカのあるウーマニの近くを通る線です。|
 ua|コジャティン〜フリスティニウカ線|Козятин/Погребище 1/Христинівка|てんさい（砂糖の原料）の畑の中を走る線です。|
+be|0・25・27号線（ブリュッセル〜メヘレン〜アントウェルペン）|Bruxelles-Midi - Brussel-Zuid/Bruxelles-Nord - Brussel-Noord/Mechelen/Antwerpen-Berchem/Antwerpen-Centraal|ブリュッセル〜メヘレンは、1835年5月5日に開業した、ヨーロッパの大陸で最初のころの、国が造った鉄道です。終点のアントウェルペン中央駅は、「鉄道の大聖堂」と呼ばれる美しい駅です。|
+be|36号線（ブリュッセル〜ルーヴェン〜リエージュ〜ドイツ国境）|Bruxelles-Nord - Brussel-Noord/Leuven/Tienen/Landen/Ans/Liège-Guillemins/Verviers-Central/Welkenraedt|古い大学の街ルーヴェンを通って、リエージュへ向かう幹線です。1838〜43年に開業し、ドイツのケルンと、世界でも早い国際線でつながりました。リエージュ・ギユマン駅は、2009年にできた白いガラスの大屋根で知られます。|
+be|50A号線（ブリュッセル〜ヘント〜ブルッヘ〜オーステンデ）|Bruxelles-Midi - Brussel-Zuid/Gent-Sint-Pieters/Brugge/Oostende|水の都ブルッヘ（ブルージュ）を通って、北海の港オーステンデへ向かう幹線です。昔は、イギリスへの船に乗りつぐ国際列車が走りました。|
+be|50号線（ブリュッセル〜アールスト〜ヘント）|Bruxelles-Midi - Brussel-Zuid/Denderleeuw/Aalst/Gent-Sint-Pieters|50A号線ができる前からの、町をつなぐ道です。1856年に開業しました。|
+be|96号線（ブリュッセル〜モンス〜フランス国境）|Bruxelles-Midi - Brussel-Zuid/Halle/Braine-le-Comte/Mons/Quévy|フランスのパリへ向かう、1840年代からの幹線です。|
+be|97号線（モンス〜キエヴラン）|Mons/Saint-Ghislain/Quiévrain|フランスのヴァランシエンヌへ向かった、1842年に開業した線です。|
+be|124号線（ブリュッセル〜ワーテルロー〜シャルルロワ）|Bruxelles-Midi - Brussel-Zuid/Waterloo/Braine-l'Alleud/Nivelles/Charleroi-Central|1815年にナポレオンが負けた古戦場ワーテルローのそばを通る線です。1874年に全線が開業しました。|
+be|161・162号線（ブリュッセル〜ナミュール〜アルロン〜ルクセンブルク）|Bruxelles-Luxembourg - Brussel-Luxemburg/Ottignies/Gembloux/Namur/Ciney/Marloie/Libramont/Arlon|アルデンヌの森をぬけて、ルクセンブルクへ向かう幹線です。1850年代に開業しました。|
+be|130・118号線（ナミュール〜シャルルロワ〜モンス）|Namur/Tamines/Charleroi-Central/La Louvière-Sud/Mons|炭鉱と製鉄でさかえた「黒い国」を東西につなぐ線です。昔の炭鉱は世界遺産になりました。|
+be|125号線（ナミュール〜リエージュ・マース川の線）|Namur/Andenne/Huy/Liège-Guillemins|マース川の谷を、城のある町ウイを通って走る線です。1850年に開業しました。|
+be|154・166号線（ナミュール〜ディナン〜ベルトリ）|Namur/Dinant/Houyet/Gedinne/Bertrix|サクソフォンを作ったアドルフ・サックスの町ディナンを通る、川と森の景色のよい線です。|
+be|43号線（リエージュ〜マルロワ・ウルト川の線）|Liège-Guillemins/Angleur/Rivage/Barvaux/Marloie|アルデンヌのウルト川の、曲がりくねった谷を走る線です。1866年に開業しました。|
+be|42号線（リヴァージュ〜グーヴィ〜ルクセンブルク方面）|Rivage/Aywaille/Trois-Ponts/Vielsalm/Gouvy|高い橋とトンネルでアルデンヌの山を越え、ルクセンブルクへ向かう線です。|
+be|40号線（リエージュ〜ヴィゼ〜マーストリヒト）|Liège-Guillemins/Bressoux/Visé|マース川にそって、オランダのマーストリヒトへ向かう、1861年に開業した線です。|
+be|34号線（リエージュ〜トンゲレン〜ハッセルト）|Liège-Guillemins/Tongeren/Hasselt|ローマ時代からの、ベルギーでいちばん古い町トンゲレンを通る線です。|
+be|44号線（ペパンステール〜スパ）|Pepinster/Theux/Spa-Géronstère|「スパ（温泉）」という言葉のもとになった温泉の町へ向かう線です。1855年に開業しました。|
+be|21号線（ランデン〜ハッセルト〜ヘンク）|Landen/Sint-Truiden/Hasselt/Genk|くだもの畑のハスペンハウ地方と、昔の炭鉱の町ヘンクを結ぶ線です。|
+be|35号線（ルーヴェン〜アールスコート〜ハッセルト）|Leuven/Aarschot/Diest/Hasselt|フランデレンの東を走る、1860年代に開業した線です。|
+be|15・16号線（アントウェルペン〜リール〜ヘーレンタルス〜モル〜ハッセルト）|Antwerpen-Berchem/Lier/Herentals/Geel/Mol/Leopoldsburg/Hasselt;Lier/Aarschot|アントウェルペンから、東のケンペン地方の林と砂の土地を通る線です。1855年ごろから開業しました。|
+be|29号線（ヘーレンタルス〜トゥルンハウト）|Herentals/Turnhout|トランプのカードを作る町トゥルンハウトへ向かう線です。1855年に開業しました。|
+be|12号線（アントウェルペン〜エッセン〜オランダ方面）|Antwerpen-Centraal/Antwerpen-Luchtbal/Kapellen/Essen|オランダのローゼンダールへ向かう、1854年に開業した国際線です。|
+be|59号線（アントウェルペン〜シント・ニクラース〜ヘント）|Antwerpen-Berchem/Sint-Niklaas/Lokeren/Gent-Dampoort/Gent-Sint-Pieters|1844年に、狭い線路の鉄道として始まった線です。1970年に、スヘルデ川の下のトンネルができました。|
+be|75号線（ヘント〜コルトレイク〜ムスクロン〜リール方面）|Gent-Sint-Pieters/De Pinte/Deinze/Waregem/Kortrijk/Mouscron - Moeskroen|フランスのリールへ向かう、1839〜42年に開業した国際線です。|
+be|66・62号線（ブルッヘ〜コルトレイク）|Brugge/Torhout/Roeselare/Izegem/Kortrijk|西フランデレンの町をつなぐ、1840年代に開業した線です。|
+be|51A号線ほか（ブルッヘ〜ゼーブルッヘ・ブランケンベルヘ・クノッケ）|Brugge/Blankenberge;Brugge/Zeebrugge-Dorp;Brugge/Lissewege/Heist/Knokke|北海の海水浴の町と、自動車を積み出す大きな港ゼーブルッヘへ向かう線です。|
+be|73号線（デインゼ〜リヒテルフェルデ〜デ・パンネ）|Deinze/Tielt/Lichtervelde/Diksmuide/Veurne/De Panne|第一次世界大戦の激しい戦いの場所ディクスモイデを通って、フランスの近くの海辺へ向かう線です。|
+be|69号線（コルトレイク〜イーペル〜ポペリンゲ）|Kortrijk/Menen/Ieper/Poperinge|第一次世界大戦で大きく壊され、建て直された町イーペルを通る線です。|
+be|94号線（ハレ〜アト〜トゥルネー〜リール方面）|Halle/Enghien - Edingen/Ath/Leuze/Tournai|大聖堂の街トゥルネーを通って、フランスのリールへ向かう線です。|
+be|75A・78号線（ムスクロン〜トゥルネー〜サン・ギラン）|Mouscron - Moeskroen/Tournai/Saint-Ghislain|フランスとの国境の近くを走る線です。|
+be|90号線（デンデルレーウ〜ヘラールツベルヘン〜アト〜モンス）|Denderleeuw/Geraardsbergen/Lessines/Ath/Jurbise/Mons|自転車レースの急な坂で知られるヘラールツベルヘンを通る線です。1855年ごろに開業しました。|
+be|89号線（デンデルレーウ〜ザウデヘム〜コルトレイク）|Denderleeuw/Zottegem/Oudenaarde/Kortrijk|自転車レース「ツール・デ・フランドル」の丘の町アウデナールデを通る線です。|
+be|86・122号線（ヘント〜アウデナールデ・ヘラールツベルヘン）|De Pinte/Oudenaarde/Ronse - Renaix;Gent-Sint-Pieters/Zottegem/Geraardsbergen|フランデレンの丘の地方へ向かう線です。|
+be|60・52・54号線（デンデルモンデ・ピュールス・シント・ニクラース）|Lokeren/Dendermonde/Aalst;Dendermonde/Bruxelles-Nord - Brussel-Noord;Dendermonde/Mechelen;Mechelen/Sint-Niklaas;Antwerpen-Zuid/Boom/Puurs|ブリュッセルとアントウェルペンの間の町を細かくつなぐ線です。ピュールス〜バースローデには、週末に保存鉄道の蒸気列車が走ります。|
+be|53号線（メヘレン〜ルーヴェン）|Mechelen/Leuven|1837年に開業した線です。|
+be|139・140号線（ルーヴェン〜オッティニー〜フルーリュス）|Leuven/Wavre/Ottignies/Fleurus/Charleroi-Central|フランス語の大学の街ルーヴァン・ラ・ヌーヴの近くを通る線です。|
+be|26・28号線（ブリュッセルの環状の線）|Halle/Etterbeek/Vilvoorde;Bruxelles-Midi - Brussel-Zuid/Jette|ブリュッセルの中心を通らずに回る線で、「S」のつく近郊電車が走ります。|
+be|165・167号線（リブラモン〜ベルトリ〜アテュス〜アルロン）|Libramont/Bertrix/Virton/Athus/Arlon|国の南の端の森を走る線です。アテュスから、フランスやルクセンブルクへ貨物列車が通ります。|
+be|132・134号線（シャルルロワ〜クヴァン）|Charleroi-Central/Walcourt/Philippeville/Mariembourg/Couvin|南の森の町クヴァンへ向かう線です。マリアンブールからは、保存鉄道「三つの谷の蒸気鉄道」が走ります。|
+be|130A号線（シャルルロワ〜エルクリンヌ・フランス方面）|Charleroi-Central/Thuin/Lobbes/Erquelinnes|サンブル川の谷を通る、1852年に開業した線です。|
+be|37・49号線（ヴェルヴィエ〜ヴェルケンレート〜オイペン）|Welkenraedt/Eupen|ドイツ語を話す人の町オイペンへ向かう線です。|
+be|19号線（モル〜ハモント）|Mol/Neerpelt/Hamont|昔の「鉄のライン」の一部を使って、オランダとの国境のハモントへ向かう線です。|オランダのウェールトまで、旅客列車をもう一度通す計画があります。
+be|ブリュッセルの南北接続線|Bruxelles-Midi - Brussel-Zuid/Bruxelles-Central - Brussel-Centraal/Bruxelles-Nord - Brussel-Noord|街の真ん中を約2kmのトンネルでつなぐ、6本の線路の線です。1911年に工事が始まり、2つの世界大戦をはさんで、1952年に開業しました。世界でもとくに列車の多い鉄道トンネルです。|
+nl|アムステルダム〜ユトレヒト線（ライン鉄道）|Amsterdam Centraal/Amsterdam Bijlmer ArenA/Breukelen/Utrecht Centraal|1843年に開業した、国でいちばん列車の多い線の1つです。10分おきに特急が走ります。|
+nl|ユトレヒト〜アーネム〜ドイツ線|Utrecht Centraal/Driebergen-Zeist/Ede-Wageningen/Arnhem Centraal|1845年に開業し、ドイツへの高速列車ICEも走る線です。アーネムは、第二次世界大戦の映画「遠すぎた橋」の街です。|
+nl|アムステルダム〜アルクマール〜デン・ヘルダー線|Amsterdam Centraal/Amsterdam Sloterdijk/Zaandam/Uitgeest/Alkmaar/Den Helder|チーズ市の町アルクマールを通って、海軍の港デン・ヘルダーへ向かう線です。1865〜78年に開業しました。|
+nl|ザーンダム〜エンクハイゼン線|Zaandam/Purmerend/Hoorn/Enkhuizen|昔の海の貿易でさかえたホールンとエンクハイゼンへ向かう線です。1884〜85年に開業しました。|
+nl|ホールン〜ヘールフーホワールト線|Heerhugowaard/Hoorn|北ホラントの平らな干拓地を横切る線です。|
+nl|ハールレム〜アイトヘースト線・ザントフォールト線|Haarlem/Beverwijk/Uitgeest;Haarlem/Zandvoort aan Zee|海の砂丘と製鉄所のそばを通る線と、海水浴と自動車レースの町ザントフォールトへの線です。|
+nl|ライデン〜ユトレヒト線|Leiden Centraal/Alphen aan den Rijn/Woerden/Utrecht Centraal|日本の研究で知られるシーボルトの街ライデンから、緑の田園を走る線です。1878年に開業しました。|
+nl|アルフェン〜ゴーダ線|Alphen aan den Rijn/Boskoop/Gouda|植木と花の町ボスコープを通る、1934年に開業した線です。|
+nl|アメルスフォールト〜ズヴォレ線|Amersfoort Centraal/Harderwijk/Zwolle|フェルウェの森と湖の間を走る、1863〜64年に開業した線です。|
+nl|アメルスフォールト〜アペルドールン〜デーフェンテル線|Amersfoort Centraal/Barneveld Noord/Apeldoorn/Deventer/Almelo|王の宮殿のある街アペルドールンを通る、1876年に開業した線です。|
+nl|アルメロ〜ヘンゲロ〜エンスヘデ・ドイツ線|Almelo/Hengelo/Enschede;Hengelo/Oldenzaal|織物の街をつないで、ドイツのベルリンの方へ向かう線です。|
+nl|ズヴォレ〜メッペル〜フローニンゲン線|Zwolle/Meppel/Assen/Groningen|北の大学の街フローニンゲンへ向かう、1870年に開業した線です。|
+nl|メッペル〜レーワルデン線|Meppel/Steenwijk/Heerenveen/Leeuwarden|フリースラントの中心レーワルデンへ向かう、1868年に開業した線です。|
+nl|レーワルデン〜ハルリンゲン・スタフォーレン線|Leeuwarden/Harlingen Haven;Leeuwarden/Sneek/Stavoren|ワッデン海の港ハルリンゲンと、湖の町スネーク、スタフォーレンへ向かう線です。|
+nl|レーワルデン〜フローニンゲン〜ニーウェスハンス線|Leeuwarden/Buitenpost/Groningen/Zuidbroek/Bad Nieuweschans|北の端を東西に走る、1866〜68年に開業した線です。|2015年に船がぶつかって橋が壊れたドイツのレーアまでの線を、直して列車を通す工事が進められてきました。
+nl|フローニンゲン〜デルフザイル・ロードスホール線|Groningen/Sauwerd/Delfzijl;Sauwerd/Roodeschool/Eemshaven|北海の港へ向かう、国でいちばん北の線です。2018年に、船の着くエームスハーフェンまで延びました。|
+nl|ズヴォレ〜エメン線|Zwolle/Ommen/Coevorden/Emmen|泥炭の土地に開かれた町エメンへ向かう、1903〜05年に開業した線です。|ここから北のフローニンゲンの方へつなぐ「ネーデルザクセン線」の計画が進んでいます。
+nl|ズヴォレ〜アルメロ線・カンペン線|Zwolle/Raalte/Wierden;Zwolle/Kampen;Mariënberg/Almelo|オーファーアイセル州の町を結ぶ線です。|
+nl|ズトフェン〜ヘンゲロ・ウィンタースワイク・アペルドールン線|Zutphen/Goor/Hengelo;Zutphen/Winterswijk;Zutphen/Apeldoorn|古いハンザの町ズトフェンから、東の田園を走る線です。|
+nl|アーネム〜ウィンタースワイク線|Arnhem Centraal/Zevenaar/Doetinchem/Winterswijk|東の「後ろの角（アハターフック）」と呼ばれる地方の、1880年代に開業した線です。|
+nl|アーネム〜ナイメーヘン線|Arnhem Centraal/Elst/Nijmegen|1879年に開業し、ワール川を長い鉄橋で渡る線です。|
+nl|ナイメーヘン〜スヘルトーヘンボス〜ティルブルフ線|Nijmegen/Oss/'s-Hertogenbosch/Tilburg|画家ヒエロニムス・ボスの街スヘルトーヘンボスを通る、1881年に開業した線です。|
+nl|ユトレヒト〜スヘルトーヘンボス〜アイントホーフェン線|Utrecht Centraal/Geldermalsen/'s-Hertogenbosch/Boxtel/Eindhoven Centraal|3つの大きな川を渡って南へ向かう、1866〜70年に開業した幹線です。アイントホーフェンは、電機の会社フィリップスの街です。|
+nl|アイントホーフェン〜ウェールト〜ルールモント〜マーストリヒト線|Eindhoven Centraal/Weert/Roermond/Sittard/Maastricht|国のいちばん南の、丘のあるリンブルフ地方へ向かう線です。1865〜1913年に開業しました。|
+nl|アイントホーフェン〜フェンロ線|Eindhoven Centraal/Helmond/Venlo|ドイツのデュッセルドルフの方へ向かう、1866年に開業した線です。|
+nl|シッタルト〜ヘールレン線・マーストリヒト〜ヘールレン線|Sittard/Heerlen;Maastricht/Valkenburg/Heerlen/Kerkrade Centrum;Heerlen/Landgraaf|昔の炭鉱の地方と、国でいちばん古い駅舎の残るファルケンブルフを通る線です。|
+nl|ブレダ〜ティルブルフ〜ボクステル線|Breda/Tilburg/Boxtel|南のブラバント地方の街をつなぐ線です。|
+nl|ドルドレヒト〜ブレダ・ローゼンダール線|Rotterdam Centraal/Dordrecht/Lage Zwaluwe/Breda;Lage Zwaluwe/Roosendaal;Roosendaal/Breda|広い川ホランス・ディープを、長さ約1.4kmのムールダイク橋（1872年）で渡る線です。|
+nl|ホーク・ファン・ホラント線（いまは地下鉄B線）|Schiedam Centrum/Maassluis@4.2527,51.9172/Hoek van Holland Strand|イギリスへの船の着く港へ向かった、1891〜93年に開業した線です。2019年に、ロッテルダムの地下鉄になりました。|
+nl|ヒルフェルスム〜ユトレヒト線・ユトレヒト〜アメルスフォールト線|Hilversum/Utrecht Centraal;Utrecht Centraal/Den Dolder/Amersfoort Centraal;Den Dolder/Baarn|ユトレヒトの東の森と、王家の館の町を通る線です。|
+nl|ドルドレヒト〜ヘルデルマルセン線（メルウェーデ・リンゲ線）|Dordrecht/Gorinchem/Geldermalsen;Geldermalsen/Tiel;Elst/Tiel|川と川の間の、くだもの畑の土地を走る線です。|
+by|ブレスト〜ミンスク〜オルシャ線（ワルシャワ〜モスクワの幹線）|Брэст-Цэнтральны/Баранавічы Палескія/Мінск-Пасажырскі/Барысаў/Орша-Цэнтральная|ワルシャワとモスクワを結ぶ幹線です。1871年に全線が開業しました。ブレストでは、ヨーロッパの幅（1,435mm）と、ロシアの幅（1,520mm）の線路が出会い、列車の台車を取りかえてきました。|
+by|ミンスク〜マラジェチナ〜グダガイ線（リトアニア方面）|Мінск-Пасажырскі/Маладзечна/Смаргонь/Гудагай|リトアニアの首都ヴィリニュスへ向かう、1873年に開業した線です。いまは、国境の先への旅客列車はほとんどありません。|
+by|ミンスク〜アシポヴィチ〜バブルイスク〜ホメリ線|Мінск-Пасажырскі/Асіповічы 1/Бабруйск/Жлобiн/Гомель Пасажырскі|国の第2の街ホメリへ向かう、1873年に開業した線です。|
+by|オルシャ〜マヒリョウ〜ジュロビン線|Орша-Цэнтральная/Магілёў 1/Жлобiн|ドニプロ川の谷を南へ走る、1902年に開業した線です。|
+by|ヴィーツェプスク〜オルシャ線|Віцебск/Орша-Цэнтральная|画家シャガールの生まれた街ヴィーツェプスクへ向かう線です。|
+by|ジャビンカ〜ピンスク〜ルニネツ〜カリンカヴィチ〜ホメリ線（ポリーシャの線）|Жабінка/Пінск/Лунінец/Калінкавічы/Гомель Пасажырскі|ヨーロッパで最大級の湿原「ポリーシャ」を横切る線です。1880年代に、兵隊がぬまの上に線路をしいて造りました。|
+by|バラーナヴィチ〜ルニネツ線|Баранавічы Палескія/Лунінец|1885年に開業した、湿原を南北に走る線です。|
+by|アシポヴィチ〜スルツク〜サリホルスク・バラーナヴィチ線|Асіповічы 1/Слуцк/Баранавічы Палескія;Слуцк/Салігорск|肥料になるカリ塩の世界的な産地サリホルスクへ向かう線です。|
+by|アシポヴィチ〜マヒリョウ〜クルィチャウ線|Асіповічы 1/Магілёў 1/Крычаў-1|国の東を横切る線です。|
+by|ポラツク〜マラジェチナ〜リダ線|Полацк/Круляўшчызна/Маладзечна/Ліда|国でいちばん古い町ポラツクと西を結ぶ、1906年に開業した線です。|
+by|ポラツク〜ヴィーツェプスク〜スモレンスク線|Полацк/Віцебск|ラトビアのダウガフピルスから、ロシアのスモレンスクへ向かう、1866年に開業した線です。|
+by|マズィル〜カリンカヴィチ〜ジュロビン線|Калінкавічы/Жлобiн|南のウクライナと、北のロシアをつなぐ線の一部です。|
+by|リダ〜フロドナ・ヴァウカヴィスク線|Ліда/Масты/Гродна;Масты/Ваўкавыск-Цэнтральны|古い城の街フロドナへ向かう線です。フロドナを通るサンクトペテルブルク〜ワルシャワの線は、1862年に開業した、国で最初の鉄道です。|

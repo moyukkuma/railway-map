@@ -181,6 +181,11 @@ OSMに名前なしで登録されている廃線は、`tools/unnamed_1〜4` で�
 - 駅名の読みは `tools/eu_kana.py`。フランス語・ドイツ語は espeak-ng の発音記号から作るので、`pip install espeakng-loader phonemizer` が要ります。
 - クリミアはウクライナに入れています。戦争で止まった線は、OSM の登録のままです。
 
+## ベルギー・オランダ・ドイツ・ポーランド・ベラルーシ
+
+- 書き出しは `python3 tools/make_eu_overrides.py be nl by pl dn dw dm ds do`。ドイツは5つの地域に分け、名前の表は `src/eu-named.txt` の `de` をいっしょに使います。ポーランドの「Linia kolejowa nr N」は「N号線（A〜B）」になります。
+- 駅名の読みは `tools/eu_kana.py`（オランダ語は espeak-ng、ポーランド語とベラルーシ語はつづりの決まり）。機械で作った読みなので、地元の呼び方と少しちがうことがあります。
+
 ## 日本の構想線
 
 - 東京湾横断モノレール、日韓トンネル、第二青函トンネルのような「構想だけの線」は `tools/make_jp_concepts.py` の表から書き出しています。位置はおおよそです。
