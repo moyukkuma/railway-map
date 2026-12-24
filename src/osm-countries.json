@@ -866,8 +866,7 @@
   "url": "https://download.geofabrik.de/south-america/venezuela-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "areaStations": true,
-  "hold": true
+  "areaStations": true
  },
  "gy": {
   "name": "ガイアナ",
