@@ -2,7 +2,7 @@
 """src/ のデータから、公開用の docs/tiles/*.pmtiles と docs/data/*.json を作る。
 使い方: python3 tools/build.py
 必要なもの: pip install tippecanoe shapely"""
-import hashlib,json,os,glob,subprocess,tempfile,collections,math,datetime,shutil,sys
+import hashlib,pickle,json,os,glob,subprocess,tempfile,collections,math,datetime,shutil,sys
 from shapely.geometry import LineString,MultiLineString
 from shapely.ops import linemerge
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
@@ -26,6 +26,14 @@ def merged(paths):
         m=linemerge(MultiLineString(ls)) if len(ls)>1 else ls[0]
         for q in (m.geoms if m.geom_type=='MultiLineString' else [m]): yield s,a,[rd(c) for c in q.coords]
 NE={}
+def local(region,f,ls):
+    """日本語名を付ける処理は長いので、元のデータと表が同じなら前の結果を使う"""
+    ps=[f,ROOT+'/tools/localize.py',*[x for x in(SRC+f'overrides/{region}.json',SRC+f'clip/{region}.geojson') if os.path.exists(x)]]
+    c=f'/tmp/railmap-tilecache/l-{region}-{HS(*ps)}-{len(ls)}';os.makedirs('/tmp/railmap-tilecache',exist_ok=True)
+    if not os.path.exists(c):
+        with open(c+'.tmp','wb') as h: pickle.dump(localize.apply(ROOT,region,ls),h,4)
+        os.replace(c+'.tmp',c)
+    return pickle.load(open(c,'rb'))
 def stations(lines):
     """同じ名前でほぼ同じ場所（約500m以内）の駅を1つにまとめる"""
     by=collections.defaultdict(list);out=[];pr=dict(active=4,freight=3,suspended=2.5,abolished=2,brt=1)
@@ -57,7 +65,7 @@ for f in files:
     region,ts=os.path.basename(f)[:-5].split('.')
     if ts not in TS: sys.exit(f'config.json の tilesets に無い種類です: {f}')
     ls=[L for L in json.load(open(f)) if ts=='osm' or L['id'] not in MOVED];cat=[];ln=[]
-    if ts=='osm': ls=localize.apply(ROOT,region,ls)
+    if ts=='osm': ls=local(region,f,ls)
     NE.clear()   # 現地名と英語名は検索の一覧だけに入れ、路線の詳細には入れない
     for L in ls:
         for b in L.get('branches',[]):

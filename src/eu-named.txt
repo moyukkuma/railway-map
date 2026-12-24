@@ -1117,7 +1117,7 @@ uy~Tren a la Barra~ラ・バーラへの列車（サンティアゴ・バスケ�
 uy~Ramal El Puma~そのほかの廃線（ウルグアイ）~#8a8078~短い廃線です。
 # py
 py~Ferrocarril Central del Paraguay|Vías del Tren|Antigua Vía del Ferrocarril~パラグアイ中央鉄道（アスンシオン〜ビリャリカ〜エンカルナシオン）
-py~Red Ferroviaria de Encarnación~エンカルナシオン〜ポサダス国際線（パラグアイ側）~#3a7ab0~パラナ川の橋をわたって、アルゼンチンのポサダスへ行く短い国際列車の線です。2014年の終わりに、お客さんの列車がもどりました。
+py~Red Ferroviaria de Encarnación~エンカルナシオン〜ポサダス国際線（パラグアイ側）~#3a7ab0~パラナ川の橋をわたって、アルゼンチンのポサダスへ行く短い国際列車の線です。2014年の終わりに、お客さんの列車がもどりました。OpenStreetMapでは、造り直す区間として登録されています。
 py~名前の登録がない鉄道（パラグアイ）~エンカルナシオン〜ポサダス国際線（パラグアイ側）
 # bo
 bo~Ferrocarril de Antofagasta a Bolivia|Uyuni-Avaroa|FFCC Oruro-Uyuni~オルロ〜ウユニ〜アバロア線（アントファガスタ・ボリビア鉄道）~#d0502a~塩の湖で有名なウユニを通って、チリのアントファガスタへ行く線です。1889年にウユニ、1892年にオルロまで開業しました。ウユニの町はずれには、古い機関車が並ぶ「列車の墓場」があります。
