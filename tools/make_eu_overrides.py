@@ -2,19 +2,20 @@
  駅の並びから線を切り分けるもの（スイス・ウクライナ）は src/eu-lines.txt、OSMの名前で決まるものは src/eu-named.txt、街の地下鉄・路面電車は下の CITY（路線の名前は osm2src.py が「街|種類|番号」にしている）。
  フランスの線は「Ligne de X à Y」という名前がそろっているので、「X〜Y線」と自動で付ける。駅名の読みは tools/eu_kana.py。"""
 import json,math,os,re,sys
-import in_ways,localize,eu_kana
+import in_ways,localize,eu_kana,sa_near
 from in_ways import d
 from make_in_overrides import col
 from make_sea_overrides import WP
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'
-Z=dict(fr='フランス',ch='スイス',ua='ウクライナ',tr='トルコ',be='ベルギー',nl='オランダ',pl='ポーランド',by='ベラルーシ',dn='ドイツ北部',dw='ドイツ西部',dm='ドイツ中部',ds='ドイツ南部',do='ドイツ東部',at='オーストリア',cz='チェコ',it='イタリア',es='スペイン',esc='カナリア諸島',pt='ポルトガル',si='スロベニア',hr='クロアチア',ba='ボスニア・ヘルツェゴビナ',me='モンテネグロ',al='アルバニア',gr='ギリシャ',xk='コソボ',mk='北マケドニア',rs='セルビア',gl='グリーンランド',hu='ハンガリー',sk='スロバキア',ro='ルーマニア',bg='ブルガリア')
-GEN=('cz','it','es','esc','pt','si','hr','ba','me','al','gr','xk','mk','rs','gl','hu','sk','ro','bg')
+Z=dict(fr='フランス',ch='スイス',ua='ウクライナ',tr='トルコ',be='ベルギー',nl='オランダ',pl='ポーランド',by='ベラルーシ',dn='ドイツ北部',dw='ドイツ西部',dm='ドイツ中部',ds='ドイツ南部',do='ドイツ東部',at='オーストリア',cz='チェコ',it='イタリア',es='スペイン',esc='カナリア諸島',pt='ポルトガル',si='スロベニア',hr='クロアチア',ba='ボスニア・ヘルツェゴビナ',me='モンテネグロ',al='アルバニア',gr='ギリシャ',xk='コソボ',mk='北マケドニア',rs='セルビア',gl='グリーンランド',hu='ハンガリー',sk='スロバキア',ro='ルーマニア',bg='ブルガリア',ar='アルゼンチン',cl='チリ',br='ブラジル')
+GEN=('cz','it','es','esc','pt','si','hr','ba','me','al','gr','xk','mk','rs','gl','hu','sk','ro','bg','ar','cl','br')
 DE=('dn','dw','dm','ds','do')
 SRC=dict(fr=[WP('Rail transport in France','Rail_transport_in_France')],ch=[WP('Rail transport in Switzerland','Rail_transport_in_Switzerland')],ua=[WP('Ukrainian Railways','Ukrainian_Railways')],tr=[WP('Rail transport in Turkey','Rail_transport_in_Turkey')])
 SRC.update(be=[WP('Rail transport in Belgium','Rail_transport_in_Belgium')],nl=[WP('Rail transport in the Netherlands','Rail_transport_in_the_Netherlands')],pl=[WP('Rail transport in Poland','Rail_transport_in_Poland')],by=[WP('Rail transport in Belarus','Rail_transport_in_Belarus')])
 SRC.update(at=[WP('Rail transport in Austria','Rail_transport_in_Austria')],cz=[WP('Rail transport in the Czech Republic','Rail_transport_in_the_Czech_Republic')],it=[WP('Rail transport in Italy','Rail_transport_in_Italy')])
 for _k,_e in dict(es='Spain',esc='Spain',pt='Portugal',si='Slovenia',hr='Croatia',ba='Bosnia_and_Herzegovina',me='Montenegro',al='Albania',gr='Greece',xk='Kosovo',mk='North_Macedonia',rs='Serbia').items(): SRC[_k]=[WP('Rail transport in '+_e.replace('_',' '),'Rail_transport_in_'+_e)]
 for _k,_e in dict(hu='Hungary',sk='Slovakia',ro='Romania',bg='Bulgaria').items(): SRC[_k]=[WP('Rail transport in '+_e,'Rail_transport_in_'+_e)]
+for _k,_e in dict(ar='Argentina',cl='Chile',br='Brazil').items(): SRC[_k]=[WP('Rail transport in '+_e,'Rail_transport_in_'+_e)]
 SRC['gl']=[WP('Transport in Greenland','Transport_in_Greenland')]
 for _ in DE: SRC[_]=[WP('Rail transport in Germany','Rail_transport_in_Germany')]
 MD=dict(subway='地下鉄',tram='路面電車',light_rail='ライトレール',monorail='モノレール')
@@ -191,6 +192,20 @@ CITY={x.split('=')[0]:x.split('=')[1].split('/') for x in '''パリ=1900年7月1
 レシツァ=/1988年に開業し、2011年にいったんやめたあと、造り直された路面電車です。
 シビウ=/シビウと村を結んだ路面電車です。
 ソフィア=1998年1月28日に開業した地下鉄です。M3線は2020年8月に開業し、2026年8月14日に東のレフスキ団地の方へ3駅延びました。/1901年1月に開業した路面電車です。線路の幅は1009mmですが、東の20・22・23番は1435mmです。
+ブエノスアイレス=1913年12月1日に開業した、南アメリカで最初の地下鉄「スブテ」です。/1863年ごろに馬が引く軌道で始まり、世界でもとくに大きな路面電車の街でしたが、1960年代になくなりました。いまは短い線だけが走ります。
+メンドーサ=/2012年に開業した「メトロトランビア」です。昔の鉄道の線路を使って走ります。
+サンティアゴ=1975年9月に開業した、南アメリカでとくに長い地下鉄です。/
+バルパライソ=/太平洋の港町バルパライソとビニャ・デル・マルを走る電車です。
+コンセプシオン=/コンセプシオンのまわりを走る電車です。
+サンパウロ=1974年9月に開業した、ブラジルで最初の地下鉄です。世界でもとくに混む地下鉄の1つです。/
+リオデジャネイロ=1979年3月に開業した地下鉄です。/2016年のオリンピックに合わせて開業した「VLTカリオカ」や、1896年から電車が走る、丘のサンタ・テレーザの路面電車です。
+ブラジリア=2001年に開業した地下鉄です。/
+ベロオリゾンテ=1986年に開業した、地上を走る地下鉄です。/
+レシフェ=1985年に開業した、地上を走る地下鉄です。/気動車で走る、近郊の線です。
+フォルタレザ=2012年に開業した地下鉄です。/気動車で走る、近郊の線です。
+サルヴァドール=2014年に開業した地下鉄です。/
+ポルトアレグレ=1985年に開業した「トレンスルブ」です。/
+サントス=/2016年に開業した、海のそばを走る新しい路面電車です。
 プラハ=1974年5月に開業した地下鉄です。A・B・C線があり、B線が国でいちばん長い線です。4本目のD線を造っています。/1875年に馬が引く軌道で始まり、1891年に電気の電車が走りました。世界でもとくに大きな路面電車の網です。
 ブルノ=/1869年に、いまのチェコで最初の、馬が引く路面の軌道が走った街です。地元の人は電車を「シャリナ」と呼びます。
 オストラヴァ=/1894年に蒸気の軌道で始まった、炭鉱と製鉄の街の路面電車です。森を通ってジェルホフやキヨヴィツェへ行く線もあります。
@@ -294,7 +309,7 @@ def xy(k):
     return a.strip(),b.strip()
 def main(rs):
     for r in rs:
-        X=json.load(open(R+f'regions/{r}.osm.json'));L={};S={};ng=set();PL=lambda q:eu_kana.polish(re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|[Rr]\d+|R\.?\d+|za T\d+)$','',re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|R\d+)$','',q)));K={**{x:lambda s:eu_kana.spanish(s['q'],s['ll']) for x in('es','esc')},'pt':lambda s:eu_kana.portug(s['q']),**{x:lambda s:eu_kana.sloven(s['q']) for x in('si','hr','ba','me','mk','rs')},'al':lambda s:eu_kana.albanian(s['q']),'xk':lambda s:eu_kana.balkan(s['q']),'gr':lambda s:eu_kana.greek(s['q']),'gl':lambda s:s['q'],'hu':lambda s:eu_kana.hungarian(s['q']),'sk':lambda s:eu_kana.slovak(s['q']),'ro':lambda s:eu_kana.romanian(s['q']),'bg':lambda s:eu_kana.bulgarian(s['q']),'cz':lambda s:eu_kana.czech(s['q']),'it':lambda s:eu_kana.italian(s['q'],s['ll']),'at':lambda s:eu_kana.austrian(s['q']),'be':lambda s:eu_kana.belgian(s['q'],s['ll']),'nl':lambda s:eu_kana.nl(s['q']),'pl':lambda s:eu_kana.polish(s['q']),'by':lambda s:eu_kana.belarus(s['q']) if re.search('[А-я]',s['q']) else eu_kana.polish(s['q']),**{x:lambda s:eu_kana.german(s['q']) for x in DE},'fr':lambda s:eu_kana.fr(s['q']),'ch':lambda s:eu_kana.swiss(s['q'],s['ll']),'tr':lambda s:eu_kana.turkish(s['q']),'ua':lambda s:eu_kana.ukr(s['q'])}[r];kn=lambda q,ll=(7.6,46.9):K(dict(q=q,ll=ll))
+        X=json.load(open(R+f'regions/{r}.osm.json'));L={};S={};ng=set();PL=lambda q:eu_kana.polish(re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|[Rr]\d+|R\.?\d+|za T\d+)$','',re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|R\d+)$','',q)));K={**{x:lambda s:eu_kana.spanish(s['q'],s['ll']) for x in('es','esc')},'pt':lambda s:eu_kana.portug(s['q']),**{x:lambda s:eu_kana.sloven(s['q']) for x in('si','hr','ba','me','mk','rs')},'al':lambda s:eu_kana.albanian(s['q']),'xk':lambda s:eu_kana.balkan(s['q']),'gr':lambda s:eu_kana.greek(s['q']),'gl':lambda s:s['q'],**{x:lambda s:eu_kana.spanish(s['q'],s['ll']) for x in('ar','cl')},'br':lambda s:eu_kana.portug(s['q']),'hu':lambda s:eu_kana.hungarian(s['q']),'sk':lambda s:eu_kana.slovak(s['q']),'ro':lambda s:eu_kana.romanian(s['q']),'bg':lambda s:eu_kana.bulgarian(s['q']),'cz':lambda s:eu_kana.czech(s['q']),'it':lambda s:eu_kana.italian(s['q'],s['ll']),'at':lambda s:eu_kana.austrian(s['q']),'be':lambda s:eu_kana.belgian(s['q'],s['ll']),'nl':lambda s:eu_kana.nl(s['q']),'pl':lambda s:eu_kana.polish(s['q']),'by':lambda s:eu_kana.belarus(s['q']) if re.search('[А-я]',s['q']) else eu_kana.polish(s['q']),**{x:lambda s:eu_kana.german(s['q']) for x in DE},'fr':lambda s:eu_kana.fr(s['q']),'ch':lambda s:eu_kana.swiss(s['q'],s['ll']),'tr':lambda s:eu_kana.turkish(s['q']),'ua':lambda s:eu_kana.ukr(s['q'])}[r];kn=lambda q,ll=(7.6,46.9):K(dict(q=q,ll=ll))
         if r in('fr','ch'):
             w={y for l in X for b in l['branches'] for s in b['stations'] for y in re.split(r"[\s\-–—/_,.:;()\[\]]+",(s.get('native') or s['name']).replace('’',"'")) if y}|({y for l in X for y in re.split(r"[\s\-–—/_,.:;()\[\]]+",fkey(l.get('native') or l['name'])) if y} if r=='fr' else set());w={x.capitalize() if x.isupper() else x for x in w}
             eu_kana.preload(w,'fr');r=='ch' and eu_kana.preload(w,'de')
@@ -359,6 +374,10 @@ def main(rs):
                     elif r=='ro':
                         m=re.match(r'\s*(?:Secția|Linia|CFR line)\s*c?(\d+\w*):?\s*(?:-\s*)?(.*)$',q);no=m and m[1];q=m[2] if m else q
                         q=re.sub(r'(?i)^(?:fosta )?(?:cale[a]? ferat[aă]|mocănița|cf[rfi]|cf|narrow-gauge railway|terasamentul|îngustă|minieră|reabilitare|lot \d|[ ])+|forestry(?:/military)? railway|\.$|/\w+(?= -|$)','',q)
+                    elif r in('ar','cl'):
+                        no=None;q=re.sub(r'(?i)^(?:División \d+: |(?:ex|antiguo|trazado|original|del?|subramal|exramal|ramal|ferroviari[oa]|ferrocarril|fc|línea|san martín:|sarmiento:|división \d+:|gm-\d+|servicio|a oficina)\b[ .:-]*)+','',q);q=re.sub(r'^(?:[A-Z]{1,2}\d*(?= - | [A-Z])[ -]*)','',q);q=re.sub(r'(?i)\(suspendido\)|railway','',q)
+                    elif r=='br':
+                        no=None;q=re.sub(r'(?i)^(?:(?:antig[oa]|leito|d[aoe]s?|estrada|ferro|ferrovia|linha|ramal|tronco|e\. f\.|ligação|variante|trecho|vlt|suposto trajeto|efcb:|-)\b[ .:-]*)+','',q)
                     elif r=='bg':
                         m=re.match(r'\s*Железопътна линия (\d+(?:\.\d)?):?\s*(.*)$',q);no=m and m[1];q=re.sub('(?i)теснолинейка|разпределителна|фериботна|-запад| запад|мина |Дунав мост 2','',m[2] if m else q)
                     elif r=='sk':
@@ -426,7 +445,7 @@ def main(rs):
         for l in X:
             k=l.get('native') or l['name']
             if k not in L and '登録がない' not in l['name']: L[k]=dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='駅を通らない近道や、列車が行きちがうための線など、短い区間をまとめたものです。')
-        O=dict(script='en',native='現地の表記',clipShrink=0,lines=L,stations=S,dropStations=sorted(ng),assign=[],drop=[],addRaw=[])
+        O=dict(script='en',native='現地の表記',clipShrink=0,lines=L,stations=S,dropStations=sorted(ng),assign=[],drop=[],addRaw=[],near=sa_near.NEAR.get(r,[]));L.update({k:dict(v,src=SRC[r]) for k,v in sa_near.extra(r).items()})
         if T:
             SK='狭軌の|' if r in('by',) else ''
             G=in_ways.graph(r,SK+'路面電車|地下鉄|モノレール|ケーブルカー|引込線|[Вв]узькокол|дитяча',.012,lambda l:not l.get('route'))

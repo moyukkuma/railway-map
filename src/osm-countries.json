@@ -797,5 +797,28 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "ar": {
+  "name": "アルゼンチン",
+  "url": "https://download.geofabrik.de/south-america/argentina-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "cl": {
+  "name": "チリ",
+  "url": "https://download.geofabrik.de/south-america/chile-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "br": {
+  "name": "ブラジル",
+  "url": "https://download.geofabrik.de/south-america/brazil-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
  }
 }

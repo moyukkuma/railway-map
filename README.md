@@ -231,3 +231,7 @@ OSMに名前なしで登録されている廃線は、`tools/unnamed_1〜4` で�
 
 - `hu`・`ro`・`bg` は線の番号がそろっているので `src/eu-named.txt`、`sk` は名前のない線が多いので `src/eu-lines.txt` の駅の並びで分けています。
 - 南極（`src/regions/aq.own.json`）は OpenStreetMap に線路の登録がないので、記録のある場所を手で書いたものです。
+
+## 南アメリカ
+
+`ar`・`cl`・`br`。会社の名前だけの線や名前のない線は `tools/sa_near.py` の表で地方ごとに分け、番号だけの線は `tools/ends.py` で両端の町の名前を付けています。公開の前に `tools/check_docs.py` で目次と一覧の番号がそろっているか確かめます。
