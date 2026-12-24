@@ -1,0 +1,428 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Douglas Head Funicular Railway": {
+"name": "そのほかの廃線（マン島）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Douglas Horse Tramway: Sea Terminal → Derby Castle": {
+"name": "ダグラス馬車軌道",
+"color": "#a0702a",
+"text": "1876年に開業した、いまも馬が引く路面電車です。",
+"src": [
+[
+"Rail transport in the Isle of Man - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Isle_of_Man"
+]
+]
+},
+"Falcon Cliff Lift": {
+"name": "そのほかの廃線（マン島）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Great Laxey Mine Railway": {
+"name": "短い線・近道の線（マン島）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Great Laxey Steam Railway": {
+"name": "短い線・近道の線（マン島）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Groudle Glen Railway": {
+"name": "短い線・近道の線（マン島）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Isle of Man Railway": {
+"name": "マン島蒸気鉄道（ダグラス〜ポート・エリン）",
+"color": "#2a7a4a",
+"text": "1873年に開業した、線路の幅914mmの蒸気の鉄道です。",
+"src": [
+[
+"Rail transport in the Isle of Man - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Isle_of_Man"
+]
+]
+},
+"Isle of Man Steam Railway": {
+"name": "マン島蒸気鉄道（ダグラス〜ポート・エリン）",
+"color": "#2a7a4a",
+"text": "1873年に開業した、線路の幅914mmの蒸気の鉄道です。",
+"src": [
+[
+"Rail transport in the Isle of Man - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Isle_of_Man"
+]
+]
+},
+"Knockaloe Camp Railway": {
+"name": "そのほかの廃線（マン島）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Laxey Car Shed Siding": {
+"name": "短い線・近道の線（マン島）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Manx Electric Railway: Ramsey → Douglas, Derby Castle": {
+"name": "マンクス電気鉄道（ダグラス〜ラクシー〜ラムジー）",
+"color": "#c0302a",
+"text": "1893年に開業した、いまも造られたころの車両が走る、海岸の電気の鉄道です。",
+"src": [
+[
+"Rail transport in the Isle of Man - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Isle_of_Man"
+]
+]
+},
+"Manx Northern Railway": {
+"name": "マンクス北部鉄道（セント・ジョンズ〜ラムジー・廃止）",
+"color": "#8a7a6a",
+"text": "1879年に開業し、1968年になくなった線です。",
+"src": [
+[
+"Rail transport in the Isle of Man - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Isle_of_Man"
+]
+]
+},
+"Peel line": {
+"name": "短い線・近道の線（マン島）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Queen's Pier": {
+"name": "短い線・近道の線（マン島）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Queen's Pier Railway": {
+"name": "短い線・近道の線（マン島）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramsey Terminus shunt crossover": {
+"name": "短い線・近道の線（マン島）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Snaefell Mountain Railway: Laxey → Snaefell Summit": {
+"name": "スネーフェル登山鉄道",
+"color": "#6a5a9a",
+"text": "島でいちばん高い山スネーフェル（621m）へ登る、1895年に開業した電車です。",
+"src": [
+[
+"Rail transport in the Isle of Man - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Isle_of_Man"
+]
+]
+},
+"Upper Douglas Cable Tramway": {
+"name": "そのほかの廃線（マン島）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+}
+},
+"stations": {
+"The Esplanade": {
+"name": "ザ・エスプラネード"
+},
+"Central Promenade / Castle Terrace": {
+"name": "中央・プロムナード"
+},
+"Queens Promenade / Palace Terrace": {
+"name": "クイーンズ・プロムナード"
+},
+"Queens Promenade / Switzerland Road": {
+"name": "クイーンズ・プロムナード"
+},
+"The Stables": {
+"name": "ザ・ステーブルス"
+},
+"Derby Castle Horse Tram Terminus": {
+"name": "ダービー・カースル・ホース・路面電車・ターミナル"
+},
+"Queens Promenade / Regency Hotel": {
+"name": "クイーンズ・プロムナード"
+},
+"Mines Yard": {
+"name": "操車場鉱山"
+},
+"Valley Gardens": {
+"name": "バレー・ガーデンズ"
+},
+"Sea Lion Rocks": {
+"name": "シー・ライオン・ロックス"
+},
+"Lime Kiln Halt": {
+"name": "ライム・キルン停留所"
+},
+"Lhen Coan": {
+"name": "ルヘン・コーン"
+},
+"Castletown": {
+"name": "キャストルタウン"
+},
+"Ronaldsway Halt": {
+"name": "ロナルドスワイ停留所"
+},
+"Ballasalla": {
+"name": "バラサラ"
+},
+"Ballabeg": {
+"name": "バラベグ"
+},
+"Colby": {
+"name": "コルビー"
+},
+"Port Erin Railway Station": {
+"name": "エリン・鉄道・駅港"
+},
+"Port Soderick": {
+"name": "ソデリク港"
+},
+"Port St Mary Railway Station": {
+"name": "セント・マリー・鉄道・駅港"
+},
+"Santon": {
+"name": "サントン"
+},
+"The Level": {
+"name": "ザ・レベル"
+},
+"Douglas Railway Station": {
+"name": "ダグラス・鉄道駅"
+},
+"Laxey Car Sheds": {
+"name": "ラクシー・カー・シェッズ"
+},
+"Ramsey, Plaza": {
+"name": "ラムジー・プラザ"
+},
+"Ballastowell Halt": {
+"name": "バラストウェル停留所"
+},
+"Queen's Drive Halt": {
+"name": "クイーンズ・ドライブ停留所"
+},
+"Walpole Drive Halt": {
+"name": "ワルポール・ドライブ停留所"
+},
+"Ballure Halt": {
+"name": "バルレ停留所"
+},
+"Belle Vue Halt": {
+"name": "ベル・ビュー停留所"
+},
+"Lewaigue Halt": {
+"name": "レワイグエ停留所"
+},
+"Bellevue Halt": {
+"name": "ベレビュー停留所"
+},
+"Lewaigue": {
+"name": "レワイグエ"
+},
+"Dreemskerry": {
+"name": "ドリームスケリ"
+},
+"Ballajora Halt": {
+"name": "バラジョラ停留所"
+},
+"Rome's Crossing": {
+"name": "ロームズ・クロッシング"
+},
+"Ballacannell Halt": {
+"name": "バラカネル停留所"
+},
+"Ballaskeig Halt": {
+"name": "バラスケイグ停留所"
+},
+"Murray's Road Halt": {
+"name": "ムライス・通り停留所"
+},
+"Cornaa Halt": {
+"name": "コルナア停留所"
+},
+"Ballaglass Halt": {
+"name": "バラグラス停留所"
+},
+"Ballaglass Glen": {
+"name": "バラグラス・グレン"
+},
+"Dolland Halt": {
+"name": "ドランド停留所"
+},
+"Watson's Crossing": {
+"name": "ワツォンス・クロッシング"
+},
+"Ballagorry Halt": {
+"name": "バラゴリ停留所"
+},
+"The Garey": {
+"name": "ザ・ガリー"
+},
+"Ballagorry": {
+"name": "バラゴリ"
+},
+"The Garey Halt": {
+"name": "ザ・ガリー停留所"
+},
+"Glen Mona Halt": {
+"name": "グレン・モナ停留所"
+},
+"Corkhill's Crossing Halt": {
+"name": "コルキルス・クロッシング停留所"
+},
+"Ballasholague Halt": {
+"name": "バラショラグエ停留所"
+},
+"Ballig Halt": {
+"name": "バリグ停留所"
+},
+"Ballellin Halt": {
+"name": "バレリン停留所"
+},
+"Brown's Crossing": {
+"name": "ブラウンズ・クロッシング"
+},
+"Thalloo Mitchell": {
+"name": "タルー・ミッチェル"
+},
+"Thalloo Mitchell Halt": {
+"name": "タルー・ミッチェル停留所"
+},
+"Dhoon Quarry Halt": {
+"name": "ドゥーン・クワリー停留所"
+},
+"Dhoon Farm Halt": {
+"name": "ドゥーン・ファーム停留所"
+},
+"Burn's Crossing Halt": {
+"name": "バーンズ・クロッシング停留所"
+},
+"Burn's Crossing": {
+"name": "バーンズ・クロッシング"
+},
+"Dhoon Glen Halt": {
+"name": "ドゥーン・グレン停留所"
+},
+"Ballaragh Halt": {
+"name": "バララグ停留所"
+},
+"Ballamoar Top Halt": {
+"name": "バラモアル・トップ停留所"
+},
+"Ballamoar Bottom Halt": {
+"name": "バラモアル・ボトム停留所"
+},
+"Skinscoe Halt": {
+"name": "スキンスコエ停留所"
+},
+"Minorca Halt": {
+"name": "ミノルカ停留所"
+},
+"Laxey": {
+"name": "ラクシー"
+},
+"Southcape Halt": {
+"name": "ストカペ停留所"
+},
+"Fairy Cottage": {
+"name": "フェアリー・コッテージ"
+},
+"Ballabeg Station": {
+"name": "バラベグ駅"
+},
+"Ballagawne Halt": {
+"name": "バラガウネ停留所"
+},
+"Garwick Glen Halt": {
+"name": "ガルイク・グレン停留所"
+},
+"Garwick Glen": {
+"name": "ガルイク・グレン"
+},
+"Sunnycott Halt": {
+"name": "スニコト停留所"
+},
+"Baldrine Station": {
+"name": "バルドリネ駅"
+},
+"Ballamenagh Halt": {
+"name": "バラメナグ停留所"
+},
+"Scarffe's Crossing Halt": {
+"name": "スカルフェス・クロッシング停留所"
+},
+"Scarffe's Crossing": {
+"name": "スカルフェス・クロッシング"
+},
+"Balladromma Beg Halt": {
+"name": "バラドロマ・ベッグ停留所"
+},
+"Eskadale Halt": {
+"name": "エスカデール停留所"
+},
+"Groudle Glen": {
+"name": "グルドレ・グレン"
+},
+"Groudle Old Road Halt": {
+"name": "グルドレ・旧・通り停留所"
+},
+"Howstrake Camp Halt": {
+"name": "ホウストラケ・キャンプ停留所"
+},
+"Far End Halt": {
+"name": "ファー・エンド停留所"
+},
+"Braeside Halt": {
+"name": "ブレーサイド停留所"
+},
+"Braeside": {
+"name": "ブレーサイド"
+},
+"Majestic Halt": {
+"name": "マジェスティック停留所"
+},
+"Boncompte's": {
+"name": "ボンコンプテス"
+},
+"Onchan Head": {
+"name": "オンチャン・ヘッド"
+},
+"Port Jack": {
+"name": "ジャック港"
+},
+"Port Jack Halt": {
+"name": "ジャック・停留所港"
+},
+"Derby Castle MER Station": {
+"name": "ダービー・カースル・MER駅"
+},
+"Bungalow Station": {
+"name": "バンガロー駅"
+},
+"Bungalow": {
+"name": "バンガロー"
+},
+"Snaefell Summit": {
+"name": "スナエフェル・サミット"
+},
+"Villa Marina Horse Tram Terminus": {
+"name": "ヴィラ・マリナ・ホース・路面電車・ターミナル"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

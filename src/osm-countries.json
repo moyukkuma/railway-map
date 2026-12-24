@@ -1301,5 +1301,282 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "dk": {
+  "name": "デンマーク",
+  "url": "https://download.geofabrik.de/europe/denmark-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "no": {
+  "name": "ノルウェー",
+  "url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "se": {
+  "name": "スウェーデン",
+  "url": "https://download.geofabrik.de/europe/sweden-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "fi": {
+  "name": "フィンランド",
+  "url": "https://download.geofabrik.de/europe/finland-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ee": {
+  "name": "エストニア",
+  "url": "https://download.geofabrik.de/europe/estonia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "lv": {
+  "name": "ラトビア",
+  "url": "https://download.geofabrik.de/europe/latvia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "lt": {
+  "name": "リトアニア",
+  "url": "https://download.geofabrik.de/europe/lithuania-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "md": {
+  "name": "モルドバ",
+  "url": "https://download.geofabrik.de/europe/moldova-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "is": {
+  "name": "アイスランド",
+  "url": "https://download.geofabrik.de/europe/iceland-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "cy": {
+  "name": "キプロス",
+  "url": "https://download.geofabrik.de/europe/cyprus-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "im": {
+  "name": "マン島",
+  "url": "https://download.geofabrik.de/europe/isle-of-man-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ge": {
+  "name": "ジョージア",
+  "url": "https://download.geofabrik.de/europe/georgia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "am": {
+  "name": "アルメニア",
+  "url": "https://download.geofabrik.de/asia/armenia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "az": {
+  "name": "アゼルバイジャン",
+  "url": "https://download.geofabrik.de/asia/azerbaijan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "kz": {
+  "name": "カザフスタン",
+  "url": "https://download.geofabrik.de/asia/kazakhstan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "uz": {
+  "name": "ウズベキスタン",
+  "url": "https://download.geofabrik.de/asia/uzbekistan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "tm": {
+  "name": "トルクメニスタン",
+  "url": "https://download.geofabrik.de/asia/turkmenistan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "kg": {
+  "name": "キルギス",
+  "url": "https://download.geofabrik.de/asia/kyrgyzstan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "tjk": {
+  "name": "タジキスタン",
+  "url": "https://download.geofabrik.de/asia/tajikistan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "mn": {
+  "name": "モンゴル国",
+  "url": "https://download.geofabrik.de/asia/mongolia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "af": {
+  "name": "アフガニスタン",
+  "url": "https://download.geofabrik.de/asia/afghanistan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "pk": {
+  "name": "パキスタン",
+  "url": "https://download.geofabrik.de/asia/pakistan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "np": {
+  "name": "ネパール",
+  "url": "https://download.geofabrik.de/asia/nepal-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "ir": {
+  "name": "イラン",
+  "url": "https://download.geofabrik.de/asia/iran-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "iq": {
+  "name": "イラク",
+  "url": "https://download.geofabrik.de/asia/iraq-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "sy": {
+  "name": "シリア",
+  "url": "https://download.geofabrik.de/asia/syria-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "lb": {
+  "name": "レバノン",
+  "url": "https://download.geofabrik.de/asia/lebanon-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "jo": {
+  "name": "ヨルダン",
+  "url": "https://download.geofabrik.de/asia/jordan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "il": {
+  "name": "イスラエル",
+  "url": "https://download.geofabrik.de/asia/israel-and-palestine-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "ps": {
+  "name": "パレスチナ",
+  "url": "https://download.geofabrik.de/asia/israel-and-palestine-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "sa": {
+  "name": "サウジアラビア",
+  "url": "https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "ae": {
+  "name": "アラブ首長国連邦",
+  "url": "https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "qa": {
+  "name": "カタール",
+  "url": "https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "kw": {
+  "name": "クウェート",
+  "url": "https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "bh": {
+  "name": "バーレーン",
+  "url": "https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
+ },
+ "om": {
+  "name": "オマーン",
+  "url": "https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true,
+  "hold": true
  }
 }

@@ -1,0 +1,7672 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Botniabanan": {
+"name": "ボトニア線（クラムフォシュ方面〜ウメオ）",
+"color": "#2a9a8a",
+"text": "2010年8月に開業した、北の海岸の、速い列車のための線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Norrbotniabanan": {
+"name": "ノールボトニア線（ウメオ〜ルレオ・工事中）",
+"color": "#d07a2a",
+"text": "北の海岸の街をつなぐ、約270kmの新しい線です。南の区間から工事が進んでいます。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Arlandabanan": {
+"name": "アーランダ空港線（ストックホルム）",
+"color": "#d0b02a",
+"text": "1999年11月に開業した、国でいちばん大きな空港へ行く線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Bergslagsbanan": {
+"name": "ベリスラーゲン線（イェヴレ〜ファールン〜シル）",
+"color": "#8a6a3a",
+"text": "昔の鉱山の地方を走る線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Bergsåker triangelspår": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Blekinge kustbana": {
+"name": "ブレキンゲ・クスト線",
+"color": "#389352",
+"text": "「Blekinge kustbana」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Citybanan": {
+"name": "シティ線（ストックホルムの地下）",
+"color": "#8a4a9a",
+"text": "2017年7月に開業した、近郊の電車のための、街の地下のトンネルです。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Citytunneln": {
+"name": "シティトンネル（マルメ）",
+"color": "#7a5ab0",
+"text": "2010年12月に開業した、マルメの街の地下を通って、デンマークへの橋につながる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Dalabanan": {
+"name": "ダーラ線（ウプサラ〜ファールン〜ムーラ）",
+"color": "#c04a4a",
+"text": "赤い木の馬で知られるダーラナ地方へ行く線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Godsstråket genom Bergslagen": {
+"name": "ベリスラーゲンの貨物の道（ストルヴィーク〜ミェルビュー）",
+"color": "#8a6a3a",
+"text": "昔の鉱山の地方を南北に走る、貨物のたいせつな線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Godsstråket genom Skåne": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Godstågsviadukten": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hallsberg–Stenkumla": {
+"name": "ハルスベリ〜ステンクムラ線",
+"color": "#273086",
+"text": "ハルスベリとステンクムラを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Haparandabanan": {
+"name": "ハパランダ線（ボーデン〜ハパランダ・フィンランド方面）",
+"color": "#4a7a9a",
+"text": "フィンランドとの国境の町へ行く線です。線路の幅がちがうので、国境には2つの幅の線路が並びます。2021年にお客さんの列車がもどりました。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Jönköpingsbanan": {
+"name": "ヨンショーピング線",
+"color": "#822b7b",
+"text": "「Jönköpingsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Kontinentalbanan": {
+"name": "コンティネンタル線",
+"color": "#a89623",
+"text": "「Kontinentalbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Kust till kust-banan": {
+"name": "海から海への線（ヨーテボリ〜ヴェクショー〜カルマル）",
+"color": "#2a8a8a",
+"text": "西の海から東の海まで、南の森を横切る線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Laurila–Tornio-raja": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Lommabanan": {
+"name": "ロマ線",
+"color": "#a41d60",
+"text": "「Lommabanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Malmbanan": {
+"name": "鉱石線（ルレオ〜キルナ〜ナルヴィク方面）",
+"color": "#7a4a2a",
+"text": "世界でいちばん大きな地下の鉄の鉱山キルナの石を、海の港へ運ぶ、北極圏の線です。1903年に全部がつながりました。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Malmryggen": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Malmö närområde": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Malmö närområde / Citytunneln": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Mittbanan": {
+"name": "中部線（スンツヴァル〜エステルスンド〜ストールリエン）",
+"color": "#5a8a4a",
+"text": "国の真ん中を東西に横切って、ノルウェーのトロンハイムの方へ行く線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Mälarbanan": {
+"name": "メーラル線（ストックホルム〜ヴェステロース〜エレブルー）",
+"color": "#3a8ac0",
+"text": "メーラル湖の北を走る線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Norge/Vänerbanan": {
+"name": "ノルウェー・ヴェーネル線（ヨーテボリ〜トロルヘッタン〜ノルウェー国境）",
+"color": "#a06a2a",
+"text": "大きなヴェーネル湖のそばを通って、オスロの方へ行く線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Norra stambanan": {
+"name": "北本線（イェヴレ〜オンゲ）",
+"color": "#8a7a5a",
+"text": "1881年に全部が開業した、北へ行く線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Nyköpingsbanan": {
+"name": "ニュシェーピング線",
+"color": "#8f1e64",
+"text": "「Nyköpingsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Nynäsbanan": {
+"name": "ニュネ線",
+"color": "#1c864e",
+"text": "「Nynäsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ostkustbanan": {
+"name": "東海岸線（ストックホルム〜イェヴレ〜スンツヴァル）",
+"color": "#2a9ab0",
+"text": "バルト海の海岸の街をつなぐ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+],
+"future": "北の区間を、複線の速い線にする計画があります。"
+},
+"Ovansjö-Ångebyn-Moradal": {
+"name": "オヴァンショー〜オーンゲビュン〜モラダール線",
+"color": "#861c5e",
+"text": "オヴァンショーとモラダールを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Pendeltåg": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Skånebanan": {
+"name": "スコーネ線",
+"color": "#312f7d",
+"text": "「Skånebanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Stambanan genom övre Norrland": {
+"name": "北ノルランド本線（ブレッケ〜ボーデン）",
+"color": "#6a5a9a",
+"text": "北の森の内陸を走る、1894年に開業した長い線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Svealandsbanan": {
+"name": "スヴェアランド線（ストックホルム方面〜エスキルストゥーナ）",
+"color": "#7a5ab0",
+"text": "メーラル湖の南を走る、1997年に開業した新しい線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Söderhamn-Kilafors": {
+"name": "セデルハムン〜シラフォルス線",
+"color": "#312672",
+"text": "セデルハムンとシラフォルスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Söderåsbanan": {
+"name": "セデルオ線",
+"color": "#7e701a",
+"text": "「Söderåsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Södra stambanan": {
+"name": "南本線（ストックホルム方面〜カトリーネホルム〜マルメ）",
+"color": "#c0302a",
+"text": "首都と、南の街マルメを結ぶ、1874年に全部がつながった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Torneå–Haparanda-banan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Vännäs-Holmsund": {
+"name": "ヴェンネース〜ホルムスンド線",
+"color": "#8f1e64",
+"text": "ヴェンネースとホルムスンドを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Värmlandsbanan": {
+"name": "ヴェルムランド線（ラクソー〜カールスタード〜オスロ方面）",
+"color": "#6a7ab0",
+"text": "ストックホルムとオスロを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Västkustbanan": {
+"name": "西海岸線（ヨーテボリ〜マルメ）",
+"color": "#3a7aa0",
+"text": "西の海岸を走る線です。2015年に、ハランドの山のトンネルが、いくつもの大きな事故のあと、23年かかって開業しました。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Västlänken": {
+"name": "ヴェストレンケン（ヨーテボリの地下・工事中）",
+"color": "#c06a9a",
+"text": "ヨーテボリの街の地下に、近郊の電車のトンネルを造っています。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+],
+"future": "最初の駅は開業しました。残りは2030年ごろの見こみです。"
+},
+"Västra Stambanan (gamla sträckan)": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Västra stambanan": {
+"name": "西本線（ストックホルム〜ヨーテボリ）",
+"color": "#1a5ab0",
+"text": "国の2つの大きな街を結ぶ、1862年に全部が開業した線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ystadbanan": {
+"name": "ユスタード線",
+"color": "#2f7b7d",
+"text": "「Ystadbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ådalsbanan": {
+"name": "オーダル線",
+"color": "#384793",
+"text": "「Ådalsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Öresundsbanan": {
+"name": "エーレスンド線（マルメ〜コペンハーゲン）",
+"color": "#d0a01a",
+"text": "2000年7月に開業した、エーレスンド橋で、デンマークへ行く線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"1": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"2": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"2n": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"2s": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"88": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"90": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Adjustaget": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Alvhem-Lilla Edet": {
+"name": "アルヴヘム〜リッラ・エデト線",
+"color": "#8a2263",
+"text": "アルヴヘムとリッラ・エデトを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Anten-Gräfsnäs Järnväg": {
+"name": "保存鉄道（スウェーデン）",
+"color": "#a0602a",
+"text": "昔の機関車や客車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Backaspåret": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Barkarby": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Barkarbystaden": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Barkarbystaden östra": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Behandlingsspår CAS 1": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Behandlingsspår CAS 2": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Berga-Oskarshamn": {
+"name": "ベルガ〜オスカルスハムン線",
+"color": "#647a1e",
+"text": "ベルガとオスカルスハムンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Bergbanan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Bergsjöbanan": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Bergsjöbanan 1896-1928": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bergsjöbanan 1896-1962": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bergsjöbanan 1927-1962": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bergslagspendeln": {
+"name": "ベリスラーゲン線（イェヴレ〜ファールン〜シル）",
+"color": "#8a6a3a",
+"text": "昔の鉱山の地方を走る線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Bjälbo järnväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Bjärred–Lund–Harlösa järnväg": {
+"name": "ビエレド〜ルンド〜ハルレサ線",
+"color": "#3c1e8f",
+"text": "ビエレドとハルレサを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Björkborn": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Blomstermåla-Mönsterås bruk": {
+"name": "ブロムステルモーラ〜メンステルオース・ブルク線",
+"color": "#2b7f96",
+"text": "ブロムステルモーラとメンステルオース・ブルクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Bläse Museum Stentåget": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Blå linjen": {
+"name": "ブルオ線",
+"color": "#8a182d",
+"text": "「Blå linjen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Bockabanan (Nässjö-Hultsfred)": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bohusbanan": {
+"name": "ボフ線",
+"color": "#278665",
+"text": "「Bohusbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Bollnäs-Orsa": {
+"name": "ボルネース〜オルサ線",
+"color": "#2f7d46",
+"text": "ボルネースとオルサを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Borgholm-Böda järnväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Bornholmer tunnel": {
+"name": "ボーンホルム島への海底トンネル（構想）",
+"color": "#9a9ac0",
+"text": "デンマークのボーンホルム島や、その先へ行く海底トンネルの構想です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Brandbo-banan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Brandförsvaret övningsspår": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bravikenspåret": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Brottets Bana": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bruksbanan Latorpsbruk-Garphyttans bruk": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Byvalla-Långshyttans-Järnväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Böda skogsjärnväg": {
+"name": "ベダ・スコグ線",
+"color": "#385d93",
+"text": "「Böda skogsjärnväg」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Börringe–Östratorps Järnväg": {
+"name": "ベリンゲ〜エストラトルプス線",
+"color": "#5c3091",
+"text": "ベリンゲとエストラトルプスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Dal-Västra Värmlands Järnväg": {
+"name": "保存鉄道（スウェーデン）",
+"color": "#a0602a",
+"text": "昔の機関車や客車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Dellenbanan": {
+"name": "デレン線",
+"color": "#1c4e86",
+"text": "「Dellenbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Djursholmsbanan": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Dressincykling": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Eksjö–Österbymo": {
+"name": "エクショー〜エステルビュモ線",
+"color": "#188a39",
+"text": "エクショーとエステルビュモを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Emådalsbanan": {
+"name": "エモーダール線",
+"color": "#309b26",
+"text": "「Emådalsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Engelbrektslänken": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Erikslund linjerätning": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Eslöv–Hörby Järnväg": {
+"name": "エスレヴ〜ヘルビュー線",
+"color": "#936c1a",
+"text": "エスレヴとヘルビューを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"F.d. järnväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Faringe-Gimo Järnväg": {
+"name": "ファリンゲ〜イモ線",
+"color": "#8e7a29",
+"text": "ファリンゲとイモを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Forsmo-Hoting": {
+"name": "フォルスモ〜ホティング線",
+"color": "#30918e",
+"text": "フォルスモとホティングを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Fryksdalsbanan": {
+"name": "フリュクスダール線",
+"color": "#2623a8",
+"text": "「Fryksdalsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Frövi Museijärnväg": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Furudals grusgrop": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Furudals tegelfabrik": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Fördelningsspår": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Föreningen Veteranjärnvägen": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Galten": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Gamla Haparandabanan": {
+"name": "昔のハパランダ線",
+"color": "#8a8078",
+"text": "新しい線ができて、使われなくなった区間です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Gamla Haparandabanan via Räktjärv": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gamla Ådalsbanan": {
+"name": "オーダル線（昔の線）",
+"color": "#8a1882",
+"text": "「Gamla Ådalsbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Gammelstad Karlsvikshyttans Järnväg (GKJ)": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Gatuspår teststräcka": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Gjutlådevagn": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Grundbro-Åkers styckebruk": {
+"name": "グルンドブロ〜オーケルス・ステュッケブルク線",
+"color": "#2b824f",
+"text": "グルンドブロとオーケルス・ステュッケブルクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Gruvbanan": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Grycksbobanan": {
+"name": "グリュックスボ線",
+"color": "#8a962b",
+"text": "「Grycksbobanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Gröna linjen": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Gröna linjen mot Arenastaden": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Gubbo torvströfabriks f.d. industrispår": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gula linjen": {
+"name": "ストックホルム地下鉄 黄色の線（工事中）",
+"color": "#e0c02a",
+"text": "地下鉄を新しく延ばす工事です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Gula vagnen": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Gärsnäs–S:t Olofs Järnväg": {
+"name": "イェルスネース〜スト・オロフス線",
+"color": "#378e29",
+"text": "イェルスネースとスト・オロフスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Gävle godsbangård-Fliskär": {
+"name": "イェヴレ・ゴドスバンゴールド〜フリシェル線",
+"color": "#82402b",
+"text": "イェヴレ・ゴドスバンゴールドとフリシェルを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Hallsberg–Stenkumla: Tripphultstunneln": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Halmstad-Nässjö": {
+"name": "ハルムスタード〜ネスショー線",
+"color": "#7e2a24",
+"text": "ハルムスタードとネスショーを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Hammarby kanal": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Hammaren": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hammarkindsbanan": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Hamnbanan": {
+"name": "港線",
+"color": "#209749",
+"text": "「Hamnbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Hamngatan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hjo-Stenstorp järnväg": {
+"name": "ヨ〜ステンストルプ線",
+"color": "#1ea0ad",
+"text": "ヨとステンストルプを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Holmstorp-Klaragruvan": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Hällefors-Fredriksbergs järnvägar (HFJ)": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Hällnäs-Storuman": {
+"name": "ヘルネース〜ストルマン線",
+"color": "#8e8729",
+"text": "ヘルネースとストルマンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Händelöspåret": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hästholmenbanan": {
+"name": "ヘストルメン線（昔の線）",
+"color": "#727126",
+"text": "「Hästholmenbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Hästveda–Karpalunds Järnväg": {
+"name": "ヘストヴェダ〜カルパルンドス線",
+"color": "#5b762c",
+"text": "ヘストヴェダとカルパルンドスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Inlandsbanan": {
+"name": "内陸線（クリスティーネハムン〜エステルスンド〜イェリヴァレ）",
+"color": "#2a8a4a",
+"text": "森と湖の中を、北極圏まで行く、約1,300kmの長い線です。1908年から1937年に造られました。夏に観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Inlandsbanan - Dresin": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Inlandsbanan - nya banan": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Jädraås-Tallås Järnväg": {
+"name": "イェドラオース〜タルオース線",
+"color": "#8d9932",
+"text": "イェドラオースとタルオースを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Järla": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Järnväg Dalby–Bjärsjölagaard": {
+"name": "ダルビュー〜ビエルシェラガアルド線",
+"color": "#398532",
+"text": "ダルビューとビエルシェラガアルドを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Järnvägen": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Järnvägslinjen Lidköping–Stenstorp": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Järnvägslinjen Växjö-Hultsfred-Västervik": {
+"name": "イェルンヴェグスリニエン・ヴェクショー〜フルトスフレド〜ヴェステルヴィーク線",
+"color": "#7e6724",
+"text": "イェルンヴェグスリニエン・ヴェクショーとヴェステルヴィークを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Järnvägstunneln": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Jästbolaget": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Jönköping-Gripenbergs Järnväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Jörn-Arvidsjaur": {
+"name": "イェルン〜アルヴィドシャウル線",
+"color": "#3e3285",
+"text": "イェルンとアルヴィドシャウルを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Kalix kommuns industrispår": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kardonbanan": {
+"name": "カルドン線",
+"color": "#168256",
+"text": "「Kardonbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Karlsborgsbanan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Kilstaspåret": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kimstad-Finspång": {
+"name": "シムスタード〜フィンスポーング線",
+"color": "#1c8627",
+"text": "シムスタードとフィンスポーングを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Kinnekullebanan": {
+"name": "シンネクレ線",
+"color": "#7d5f2f",
+"text": "「Kinnekullebanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Klippan-Röstånga Järnväg": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Kol-uddsbanan": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Koskullskullebanan": {
+"name": "コスクルスクレ線",
+"color": "#331682",
+"text": "「Koskullskullebanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Kumla-Närkes Kvarntorp": {
+"name": "クムラ〜ネルケス・クヴァルントルプ線",
+"color": "#922446",
+"text": "クムラとネルケス・クヴァルントルプを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Kunskapsspåret": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Kävlinge–Barsebäcks Järnväg": {
+"name": "シェヴリンゲ〜バルセベックス線",
+"color": "#7e1a45",
+"text": "シェヴリンゲとバルセベックスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Kujbanan-Krampen": {
+"name": "クイバナン〜クランペン線",
+"color": "#7a291e",
+"text": "クイバナンとクランペンを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"LD1 spår": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"LD2 spår": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Landabanan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Landskrona–Kävlinge–Sjöbo Järnväg": {
+"name": "ランドスクロナ〜シェヴリンゲ〜シェボ線",
+"color": "#4e762c",
+"text": "ランドスクロナとシェボを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Lelångenbanan": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Lidingöbanan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Linjen Sankt Olof - Östra Vemmerlöv": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Linjen Östra Vemmerlöv - Gärsnäs": {
+"name": "リニエン・東・ヴェメルレヴ〜イェルスネース線",
+"color": "#1c1a93",
+"text": "リニエン・東・ヴェメルレヴとイェルスネースを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ljusne-Stugsund": {
+"name": "ユスネ〜ストゥグスンド線",
+"color": "#2b5e96",
+"text": "ユスネとストゥグスンドを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Lokräls": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lokspår S4": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lokspår S5": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lugnets Bergbana": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Lund-Trelleborgs Järnväg": {
+"name": "ルンド〜トレレボリス線",
+"color": "#a43e1d",
+"text": "ルンドとトレレボリスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Lund–Trelleborgs Järnväg": {
+"name": "ルンド〜トレレボリス線",
+"color": "#a43e1d",
+"text": "ルンドとトレレボリスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Lysekilsbanan": {
+"name": "リュセキル線（昔の線）",
+"color": "#2b827f",
+"text": "「Lysekilsbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Länna - Norrtälje Järnväg": {
+"name": "レンナ〜ノルテリエ線",
+"color": "#76223c",
+"text": "レンナとノルテリエを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Länna–Norrtälje Järnväg": {
+"name": "レンナ〜ノルテリエ線",
+"color": "#76223c",
+"text": "レンナとノルテリエを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"M1": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"MaSJ, Marma - Sandarne Järnväg": {
+"name": "マシュ・マルマ〜サンダルネ線",
+"color": "#9dad1e",
+"text": "マシュ・マルマとサンダルネを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Malmköpings Museispårväg": {
+"name": "マルムケピングス・ムセイスポールヴェグ（ケーブルカー）",
+"color": "#b0591d",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Malmö–Genarps Järnväg": {
+"name": "マルメ〜イェナルプス線",
+"color": "#2d897b",
+"text": "マルメとイェナルプスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Malmö–Simrishamns Järnvägar": {
+"name": "マルメ〜シムリスハムンス線",
+"color": "#6e7e24",
+"text": "マルメとシムリスハムンスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Malmö–Trelleborgs Järnväg": {
+"name": "マルメ〜トレレボリス線",
+"color": "#325485",
+"text": "マルメとトレレボリスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Markarydsbanan": {
+"name": "マルカリュード線",
+"color": "#a41d8a",
+"text": "「Markarydsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Mellansel-Örnsköldsvik": {
+"name": "メランセル〜エルンシェルドスヴィーク線",
+"color": "#1e8b8f",
+"text": "メランセルとエルンシェルドスヴィークを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Mellersta Södermanlands Järnväg": {
+"name": "メレルスタ・セデルマンランドス線（昔の線）",
+"color": "#8c3570",
+"text": "「Mellersta Södermanlands Järnväg」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Mellsta": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Mora-Märbäck": {
+"name": "モラ〜メルベック線",
+"color": "#2d7589",
+"text": "モラとメルベックを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Morjärv-Karlsborgsbruk": {
+"name": "モリエルヴ〜カルルスボリスブルク線",
+"color": "#85325b",
+"text": "モリエルヴとカルルスボリスブルクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Museiföreningen Västra Centralbanans Järnväg": {
+"name": "ムセイフェレニンゲン・西・セントラルバナンス線",
+"color": "#219f65",
+"text": "「Museiföreningen Västra Centralbanans Järnväg」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Museispårvägen": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Museispårvägen Malmö": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Möja järnväg": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"NSJ": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Nacka": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Nockebybanan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Nora Bergslags Järnväg": {
+"name": "保存鉄道（スウェーデン）",
+"color": "#a0602a",
+"text": "昔の機関車や客車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Nora Bergslags Veteranjärnväg": {
+"name": "保存鉄道（スウェーデン）",
+"color": "#a0602a",
+"text": "昔の機関車や客車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Norge-/Vänerbanan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Norra": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Norra Södermanlands järnväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Norra hamnspåret": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Norra Östergötlands Järnvägar": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Nunnebanan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Nybergsbanan": {
+"name": "ニュベリ線（昔の線）",
+"color": "#828f1e",
+"text": "「Nybergsbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Närsen-Grontjärns Järnväg": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Nässjö-Åseda": {
+"name": "ネスショー〜オーセダ線",
+"color": "#928a24",
+"text": "ネスショーとオーセダを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ohsabanan": {
+"name": "保存鉄道（スウェーデン）",
+"color": "#a0602a",
+"text": "昔の機関車や客車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Orsa plattfabrik": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ostkustbanan, Dingersjö - Kubikenborg": {
+"name": "オストクストバナン・ディンゲルショー〜クビケンボリ線",
+"color": "#9c4b1b",
+"text": "オストクストバナン・ディンゲルショーとクビケンボリの間の、計画中か工事中の線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ostkustbanan, fyra spår söder Bergsbrunna - Uppsala": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Ostkustbanans gamla sträckning": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ostlänken": {
+"name": "オストレンケン（ストックホルム方面〜リンシェーピング高速線・工事中）",
+"color": "#e0402a",
+"text": "時速250kmの新しい複線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+],
+"future": "2035年ごろの開業をめざしています。"
+},
+"Ostlänkens bibana": {
+"name": "オストレンケンス・ビ線",
+"color": "#8a4918",
+"text": "「Ostlänkens bibana」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ostlänkens bibana Nyköping": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Otterbäcksbanan": {
+"name": "オッテルベック線（昔の線）",
+"color": "#309146",
+"text": "「Otterbäcksbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Piteåbanan": {
+"name": "ピテオ線",
+"color": "#3d2b82",
+"text": "「Piteåbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Pålsboda–Finspång Järnväg": {
+"name": "ポールスボダ〜フィンスポーング線",
+"color": "#937b1a",
+"text": "ポールスボダとフィンスポーングを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"R1": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"R2": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Railway line Ånge-Ånge godsbangård-Ångebyn": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Rallare på Östergarnsholm": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Returspår": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Risten-Lakviks järnväg": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Riven järnväg till statens oljedepå i berget": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Robertsfors Bruksjärnväg": {
+"name": "ロベルトスフォルス・ブルク線",
+"color": "#342082",
+"text": "「Robertsfors Bruksjärnväg」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Romeleåsens Dressincykling": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Roslagsbanan": {
+"name": "ロスラーゲン線（ストックホルムの北の近郊線）",
+"color": "#5a9a4a",
+"text": "線路の幅891mmの、1885年に開業した近郊の電車です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Roslagsbanan till city": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Rämshyttetunneln": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Rååbanan": {
+"name": "ローオ線",
+"color": "#277186",
+"text": "「Rååbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Röda linjen": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Röda vagnen": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"S3 spår": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"S6": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"SCA Timmerterminal": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"SWB-banan": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sala-Eskilstuna-Oxelösund": {
+"name": "サラ〜エシルストゥナ〜オクセレスンド線",
+"color": "#2f7b7d",
+"text": "サラとオクセレスンドを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Saltsjöbanan": {
+"name": "サルトシェー線（ストックホルム〜サルトシェバーデン）",
+"color": "#3a8ab0",
+"text": "海辺の町へ行く、1893年に開業した電車です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Sickla": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Sikforsvikensbana": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Simrishamnsbanan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Skara-Lundsbrunns järnväg": {
+"name": "保存鉄道（スウェーデン）",
+"color": "#a0602a",
+"text": "昔の機関車や客車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Skara-Timmersdala järnväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Skellefteåbanan": {
+"name": "シェレフテオ線",
+"color": "#7e1a39",
+"text": "「Skellefteåbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Skoghallsbanan": {
+"name": "スコグハル線",
+"color": "#2f637d",
+"text": "「Skoghallsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Skåne-Smålands Järnväg": {
+"name": "スコーネ〜スモーランドス線",
+"color": "#937c38",
+"text": "スコーネとスモーランドスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Slaggspåret": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Slaggvagn SR": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Smalspåret": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Smalspårsjärnvägen Hultsfred-Västervik": {
+"name": "フルツフレード〜ヴェステルヴィーク狭軌鉄道",
+"color": "#a0502a",
+"text": "線路の幅891mmの、国でいちばん長い保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Snoggebanan": {
+"name": "スノッゲ線（昔の線）",
+"color": "#263c72",
+"text": "「Snoggebanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Sofia": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Sollentuna enskilda järnväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Spånga–Lövsta järnväg": {
+"name": "スポーンガ〜レヴスタ線",
+"color": "#402097",
+"text": "スポーンガとレヴスタを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Spårväg City": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Staffanstorpsbanan": {
+"name": "スタッファンストルプ線（昔の線）",
+"color": "#8a223c",
+"text": "「Staffanstorpsbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Stockholm–Roslagens Järnvägar": {
+"name": "ストックホルム〜ロスラゲンス線",
+"color": "#1a8a18",
+"text": "ストックホルムとロスラゲンスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Stångådalsbanan": {
+"name": "ストーンゴーダール線",
+"color": "#227630",
+"text": "「Stångådalsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Sundsbruk station": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Svanskogsbanan": {
+"name": "スヴァンスコグ線",
+"color": "#8a2256",
+"text": "「Svanskogsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Svappavaarabanan": {
+"name": "スヴァッパヴァアラ線",
+"color": "#638627",
+"text": "「Svappavaarabanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Svartåbanan": {
+"name": "スヴァルトオ線（昔の線）",
+"color": "#a36528",
+"text": "「Svartåbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Sveg-Hede": {
+"name": "スヴェグ〜ヘデ線",
+"color": "#7d8c35",
+"text": "スヴェグとヘデを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Sydostlänken": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Säfsnäs järnväg": {
+"name": "保存鉄道（スウェーデン）",
+"color": "#a0602a",
+"text": "昔の機関車や客車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Södertäljebanan": {
+"name": "セーデルテリエ線",
+"color": "#841da4",
+"text": "「Södertäljebanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Södra": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Södra hamnspåret": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tidaholmsbanan": {
+"name": "ティダホルム線（昔の線）",
+"color": "#4d287a",
+"text": "「Tidaholmsbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Tjustbanan": {
+"name": "シュスト線",
+"color": "#228a3a",
+"text": "「Tjustbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Torpgärdans industrispår": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tortuna Testcenter": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Torup-Hyltebruk": {
+"name": "トルプ〜ヒュルテブルク線",
+"color": "#3d1b9c",
+"text": "トルプとヒュルテブルクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Torvedsbanan": {
+"name": "トルヴェド線（昔の線）",
+"color": "#86272c",
+"text": "「Torvedsbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Tranan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Trelleborg–Rydsgårds Järnväg": {
+"name": "トレレボリ〜リュドスゴールドス線",
+"color": "#323091",
+"text": "トレレボリとリュドスゴールドスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Triangelspåret": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tvärbanan": {
+"name": "ストックホルム 横の線の延長（工事中）",
+"color": "#e08a5a",
+"text": "街の外側をまわるライトレールを延ばす工事です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Uddagårdsbanan": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ultunalänken": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Uppsala - Gävle Järnväg": {
+"name": "ウプサラ〜イェヴレ線",
+"color": "#269b5d",
+"text": "ウプサラとイェヴレを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Uppsala–Enköpings Järnväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Upsala-Lenna Jernväg": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Upsala-Länna Jernväg": {
+"name": "保存鉄道（スウェーデン）",
+"color": "#a0602a",
+"text": "昔の機関車や客車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ursprungliga sträckningen av Örebro-Pålsboda järnväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"V7": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vaggerydsbanan": {
+"name": "ヴァッゲリュード線",
+"color": "#219f27",
+"text": "「Vaggerydsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Valåsspåret": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Verköbanan": {
+"name": "ヴェルケ線",
+"color": "#9c1b72",
+"text": "「Verköbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Viskadalsbanan": {
+"name": "ヴィスカダール線",
+"color": "#762237",
+"text": "「Viskadalsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Voxna-Lobonäs Järnväg": {
+"name": "ヴォクスナ〜ロボネース線",
+"color": "#938a1a",
+"text": "ヴォクスナとロボネースを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Väggen": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vändspåret Österplan": {
+"name": "計画・工事中の短い線（スウェーデン）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Värtabanan": {
+"name": "ヴェルタ線",
+"color": "#7a4228",
+"text": "「Värtabanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Västerdalsbanan": {
+"name": "ヴェステルダール線",
+"color": "#8e297a",
+"text": "「Västerdalsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Västergötland-Göteborgs Järnvägar": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Västra Centralbanan": {
+"name": "西・中央線（昔の線）",
+"color": "#76712c",
+"text": "「Västra Centralbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Wadstena Fogelsta Järnväg": {
+"name": "ヴァドステナ・フォゲルスタ線",
+"color": "#912d9e",
+"text": "「Wadstena Fogelsta Järnväg」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ystad-Brösarps Järnväg": {
+"name": "保存鉄道（スウェーデン）",
+"color": "#a0602a",
+"text": "昔の機関車や客車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ystad–Eslövs Järnväg": {
+"name": "ユスタード〜エスレヴス線",
+"color": "#4b228a",
+"text": "ユスタードとエスレヴスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ystad–Gärsnäs Järnväg": {
+"name": "ユスタード〜イェルスネース線",
+"color": "#2d1682",
+"text": "ユスタードとイェルスネースを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Zafari Expressen": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"f.d. Spårväg": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"gamla banvallen": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Älmhult-Olofström": {
+"name": "エルムフルト〜オロフストレム線",
+"color": "#809932",
+"text": "エルムフルトとオロフストレムを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Älvsborgsbanan": {
+"name": "エルヴスボリ線",
+"color": "#7a1e46",
+"text": "「Älvsborgsbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Ängelsberg-Snyten": {
+"name": "エンゲルスベリ〜スニュテン線",
+"color": "#2b3096",
+"text": "エンゲルスベリとスニュテンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Å33 - Bergbanan": {
+"name": "短い線・近道の線（スウェーデン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Åhusbanan": {
+"name": "オーフ線",
+"color": "#2d9e85",
+"text": "「Åhusbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Örbyhus-Hallstavik": {
+"name": "エルビュフス〜ハルスタヴィーク線",
+"color": "#1e8f45",
+"text": "エルビュフスとハルスタヴィークを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Örebro-Skebäcks Järnväg": {
+"name": "エレブルー〜シェベックス線",
+"color": "#563893",
+"text": "エレブルーとシェベックスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Österlenbanan": {
+"name": "エステルレン線",
+"color": "#518f1e",
+"text": "「Österlenbanan」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Östra Södermanlands Järnväg": {
+"name": "保存鉄道（スウェーデン）",
+"color": "#a0602a",
+"text": "昔の機関車や客車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"Östra Värends Järnväg ÖVJ": {
+"name": "そのほかの廃線（スウェーデン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Övertorneåbanan": {
+"name": "エヴェルトルネオ線（昔の線）",
+"color": "#32855e",
+"text": "「Övertorneåbanan」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|light_rail|21": {
+"name": "ストックホルム リーディンゲー線",
+"color": "#7a4a2a",
+"text": "リーディンゲー島を走る電車です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|light_rail|30": {
+"name": "ストックホルム 横の線（トヴェールバーナン）",
+"color": "#e07a1a",
+"text": "街の中心を通らずに、まわりの町を横に結ぶ、2000年に開業したライトレールです。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|light_rail|31": {
+"name": "ストックホルムの電車 31系統",
+"color": "#8a7a4a",
+"text": "街と近郊を走る電車です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|subway|10": {
+"name": "ストックホルム地下鉄 10系統",
+"color": "#1a5ab0",
+"text": "1950年に開業した地下鉄です。岩をそのままほった壁に絵がかかれた駅が多く「世界でいちばん長い美術館」といわれます。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|subway|11": {
+"name": "ストックホルム地下鉄 11系統",
+"color": "#2a8a4a",
+"text": "1950年に開業した地下鉄です。岩をそのままほった壁に絵がかかれた駅が多く「世界でいちばん長い美術館」といわれます。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|subway|13": {
+"name": "ストックホルム地下鉄 13系統",
+"color": "#7a4a9a",
+"text": "1950年に開業した地下鉄です。岩をそのままほった壁に絵がかかれた駅が多く「世界でいちばん長い美術館」といわれます。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|subway|14": {
+"name": "ストックホルム地下鉄 14系統",
+"color": "#2a9ab0",
+"text": "1950年に開業した地下鉄です。岩をそのままほった壁に絵がかかれた駅が多く「世界でいちばん長い美術館」といわれます。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|subway|17": {
+"name": "ストックホルム地下鉄 17系統",
+"color": "#6a8a2a",
+"text": "1950年に開業した地下鉄です。岩をそのままほった壁に絵がかかれた駅が多く「世界でいちばん長い美術館」といわれます。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|subway|18": {
+"name": "ストックホルム地下鉄 18系統",
+"color": "#4a6a9a",
+"text": "1950年に開業した地下鉄です。岩をそのままほった壁に絵がかかれた駅が多く「世界でいちばん長い美術館」といわれます。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|subway|19": {
+"name": "ストックホルム地下鉄 19系統",
+"color": "#b07a3a",
+"text": "1950年に開業した地下鉄です。岩をそのままほった壁に絵がかかれた駅が多く「世界でいちばん長い美術館」といわれます。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|tram|12": {
+"name": "ストックホルムの電車 12系統",
+"color": "#8a7a4a",
+"text": "街と近郊を走る電車です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|tram|7": {
+"name": "ストックホルムの電車 7系統",
+"color": "#8a7a4a",
+"text": "街と近郊を走る電車です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|tram|7N": {
+"name": "ストックホルム 路面電車 7N号線",
+"color": "#1da498",
+"text": "スカンセンスリンガン〜ノルマルムストリを走ります。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ストックホルム|tram|Spårvagn 7N": {
+"name": "ストックホルム 路面電車 スポールヴァグン・N7",
+"color": "#278671",
+"text": "ノルマルムストリ〜スカンセンスリンガンを走ります。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ノルシェーピング|tram|2": {
+"name": "ノルシェーピングの路面電車 2号線",
+"color": "#2a8a4a",
+"text": "1904年に始まった、黄色い路面電車です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ノルシェーピング|tram|3": {
+"name": "ノルシェーピングの路面電車 3号線",
+"color": "#d08a1a",
+"text": "1904年に始まった、黄色い路面電車です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|1": {
+"name": "ヨーテボリの路面電車 1系統",
+"color": "#1a5ab0",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|10": {
+"name": "ヨーテボリの路面電車 10系統",
+"color": "#1a5ab0",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|11": {
+"name": "ヨーテボリの路面電車 11系統",
+"color": "#2a8a4a",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|12": {
+"name": "ヨーテボリの路面電車 12系統",
+"color": "#d08a1a",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|13": {
+"name": "ヨーテボリの路面電車 13系統",
+"color": "#7a4a9a",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|2": {
+"name": "ヨーテボリの路面電車 2系統",
+"color": "#2a8a4a",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|3": {
+"name": "ヨーテボリの路面電車 3系統",
+"color": "#d08a1a",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|4": {
+"name": "ヨーテボリの路面電車 4系統",
+"color": "#7a4a9a",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|5": {
+"name": "ヨーテボリの路面電車 5系統",
+"color": "#2a9ab0",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|6": {
+"name": "ヨーテボリの路面電車 6系統",
+"color": "#a05a2a",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|7": {
+"name": "ヨーテボリの路面電車 7系統",
+"color": "#c04a8a",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|8": {
+"name": "ヨーテボリの路面電車 8系統",
+"color": "#6a8a2a",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|9": {
+"name": "ヨーテボリの路面電車 9系統",
+"color": "#4a6a9a",
+"text": "1879年に始まった、北ヨーロッパでいちばん大きな路面電車の網です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ヨーテボリ|tram|Lisebergslinjen": {
+"name": "ヨーテボリ 路面電車 リセベリスリニエン",
+"color": "#822020",
+"text": "ドロットニングトリエト〜サンクト・シグフリドス・プランを走ります。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+},
+"ルンド|tram|1": {
+"name": "ルンドの路面電車",
+"color": "#2a8a6a",
+"text": "2020年12月に開業した、大学と新しい研究所へ行く電車です。",
+"src": [
+[
+"Rail transport in Sweden - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sweden"
+]
+]
+}
+},
+"stations": {
+"Örnsköldsvik": {
+"name": "エルンシェルドスヴィーク"
+},
+"Örnsköldsvik Norra": {
+"name": "エルンシェルドスヴィーク・北"
+},
+"Husum": {
+"name": "フスム"
+},
+"Nordmaling": {
+"name": "ノルドマリング"
+},
+"Hörnefors": {
+"name": "ヘルネフォルス"
+},
+"Arlanda norra": {
+"name": "アルランダ・北"
+},
+"Arlanda central": {
+"name": "アルランダ・中央"
+},
+"Arlanda södra": {
+"name": "アルランダ・南"
+},
+"Gävle": {
+"name": "イェヴレ"
+},
+"Sandviken station": {
+"name": "サンドヴィケン駅"
+},
+"Storvik": {
+"name": "ストルヴィーク"
+},
+"Hofors": {
+"name": "ホフォルス"
+},
+"Falun": {
+"name": "ファルン"
+},
+"Bredsjö": {
+"name": "ブレドショー"
+},
+"Bredsjö herrgårdar": {
+"name": "ブレドショー・ヘルゴールダル"
+},
+"Grythyttan": {
+"name": "グリュテュッタン"
+},
+"Grängesberg": {
+"name": "グレンゲスベリ"
+},
+"Hällefors": {
+"name": "ヘレフォルス"
+},
+"Kopparberg": {
+"name": "コッパルベリ"
+},
+"Lindesberg": {
+"name": "リンデスベリ"
+},
+"Loka": {
+"name": "ロカ"
+},
+"Ludvika": {
+"name": "ルドヴィカ"
+},
+"Mölnbacka": {
+"name": "メルンバッカ"
+},
+"Sikfors": {
+"name": "シクフォルス"
+},
+"Skäret": {
+"name": "シェレト"
+},
+"Storå": {
+"name": "ストルオ"
+},
+"Ställdalen": {
+"name": "ステルダレン"
+},
+"Fjälkinge": {
+"name": "フィエルキンゲ"
+},
+"Bromölla": {
+"name": "ブロメラ"
+},
+"Sölvesborg": {
+"name": "セルヴェスボリ"
+},
+"Mörrum": {
+"name": "メルム"
+},
+"Karlshamn": {
+"name": "カルルスハムン"
+},
+"Bräkne Hoby": {
+"name": "ブレクネ・ホビュー"
+},
+"Ronneby": {
+"name": "ロンネビュー"
+},
+"Stockholm City": {
+"name": "ストックホルム・シテュ"
+},
+"Odenplan": {
+"name": "オデンプラーン"
+},
+"Stockholm Odenplan": {
+"name": "ストックホルム・オデンプラーン"
+},
+"Hyllie": {
+"name": "ヒュリエ"
+},
+"Triangeln": {
+"name": "トリアンゲルン"
+},
+"Vittinge": {
+"name": "ヴィッティンゲ"
+},
+"Morgongåva": {
+"name": "モルゴンゴーヴァ"
+},
+"Heby": {
+"name": "ヘビュー"
+},
+"Sala": {
+"name": "サラ"
+},
+"Avesta Krylbo": {
+"name": "アヴェスタ・クリュルボ"
+},
+"Avesta centrum": {
+"name": "アヴェスタ・中心"
+},
+"Hedemora": {
+"name": "ヘデモラ"
+},
+"Säter": {
+"name": "セテル"
+},
+"Djurås": {
+"name": "ユルオース"
+},
+"Gagnef": {
+"name": "ガグネフ"
+},
+"Insjön": {
+"name": "インション"
+},
+"Leksand": {
+"name": "レクサンド"
+},
+"Tällberg": {
+"name": "テルベリ"
+},
+"Borlänge": {
+"name": "ボルレンゲ"
+},
+"Rättvik": {
+"name": "レットヴィーク"
+},
+"Fors": {
+"name": "フォルス"
+},
+"Horndals bruk": {
+"name": "ホルンダルス・ブルク"
+},
+"Torsåker": {
+"name": "トルソーケル"
+},
+"Karbenning": {
+"name": "カルベンニング"
+},
+"Fagersta C": {
+"name": "ファゲルスタ・中央"
+},
+"Skinnskatteberg": {
+"name": "シンンスカッテベリ"
+},
+"Frövi": {
+"name": "フレヴィ"
+},
+"Örebro centralstation": {
+"name": "エレブルー・中央"
+},
+"Hallsberg": {
+"name": "ハルスベリ"
+},
+"Kumla": {
+"name": "クムラ"
+},
+"Lerbäck": {
+"name": "レルベック"
+},
+"Motala C": {
+"name": "モタラ・中央"
+},
+"Skänninge": {
+"name": "シェンニンゲ"
+},
+"Örebro Södra": {
+"name": "エレブルー・南"
+},
+"Hundsjön": {
+"name": "フンドション"
+},
+"Degerselet": {
+"name": "デゲルセレト"
+},
+"Avafors": {
+"name": "アヴァフォルス"
+},
+"Kalix västra": {
+"name": "カリクス・西"
+},
+"Haparanda": {
+"name": "ハパランダ"
+},
+"Sandhem": {
+"name": "サンドヘム"
+},
+"Mullsjö": {
+"name": "ムルショー"
+},
+"Habo": {
+"name": "ハボ"
+},
+"Bankeryd": {
+"name": "バンケリュード"
+},
+"Jönköping Centralstation": {
+"name": "ヨンショーピング・中央"
+},
+"Huskvarna": {
+"name": "フスクヴァルナ"
+},
+"Tenhult": {
+"name": "テンフルト"
+},
+"Forserum": {
+"name": "フォルセルム"
+},
+"Äng": {
+"name": "エング"
+},
+"Nässjö C": {
+"name": "ネスショー・中央"
+},
+"Persborg": {
+"name": "ペルスボリ"
+},
+"Rosengård": {
+"name": "ロセンゴールド"
+},
+"Östervärn": {
+"name": "エステルヴェルン"
+},
+"Västra Ingelstad": {
+"name": "西・インゲルスタード"
+},
+"Östra Grevie": {
+"name": "東・グレヴィエ"
+},
+"Trelleborg C": {
+"name": "トレレボリ・中央"
+},
+"Göteborgs central": {
+"name": "ヨーテボリ・中央"
+},
+"Liseberg": {
+"name": "リセベリ"
+},
+"Mölnlycke": {
+"name": "メルンリュッケ"
+},
+"Långenäs station": {
+"name": "ローンゲネース駅"
+},
+"Hindås": {
+"name": "ヒンドオース"
+},
+"Rävlanda": {
+"name": "レヴランダ"
+},
+"Bollebygd": {
+"name": "ボレビュグド"
+},
+"Sandared": {
+"name": "サンダレド"
+},
+"Borås C": {
+"name": "ボロース・中央"
+},
+"Länghem": {
+"name": "レングヘム"
+},
+"Limmared": {
+"name": "リマレド"
+},
+"Hestra": {
+"name": "ヘストラ"
+},
+"Gnosjö": {
+"name": "グノショー"
+},
+"Hillerstorp": {
+"name": "ヒレルストルプ"
+},
+"Bergåsa": {
+"name": "ベルゴーサ"
+},
+"Bor": {
+"name": "ボル"
+},
+"Emmaboda": {
+"name": "エマボダ"
+},
+"Gemla": {
+"name": "イェムラ"
+},
+"Holmsjö": {
+"name": "ホルムショー"
+},
+"Horda": {
+"name": "ホルダ"
+},
+"Hovmantorp": {
+"name": "ホヴマントルプ"
+},
+"Kalmar C": {
+"name": "カルマル・中央"
+},
+"Karlskrona C": {
+"name": "カルルスクロナ・中央"
+},
+"Lessebo": {
+"name": "レッセボ"
+},
+"Nybro": {
+"name": "ニュブロ"
+},
+"Rydaholm": {
+"name": "リュダホルム"
+},
+"Rörstorp": {
+"name": "レルストルプ"
+},
+"Saleboda": {
+"name": "サレボダ"
+},
+"Smedby": {
+"name": "スメドビュー"
+},
+"Trekanten": {
+"name": "トレカンテン"
+},
+"Vissefjärda": {
+"name": "ヴィッセフィエルダ"
+},
+"Värnamo": {
+"name": "ヴェルナモ"
+},
+"Växjö": {
+"name": "ヴェクショー"
+},
+"Örsjö": {
+"name": "エルショー"
+},
+"Furulund": {
+"name": "フルルンド"
+},
+"Lomma": {
+"name": "ロマ"
+},
+"Notviken": {
+"name": "ノトヴィケン"
+},
+"Sunderby sjukhus": {
+"name": "スンデルビュー病院"
+},
+"Boden C": {
+"name": "ボーデン・中央"
+},
+"Gullträsk": {
+"name": "グルトレスク"
+},
+"Murjek": {
+"name": "ムリエク"
+},
+"Nattavaara": {
+"name": "ナッタヴァアラ"
+},
+"Gällivare": {
+"name": "イェリヴァレ"
+},
+"Fjällåsen": {
+"name": "フィエローセン"
+},
+"Kaitum": {
+"name": "カイトゥム"
+},
+"Sjisjka": {
+"name": "シシュカ"
+},
+"Katterjåkk": {
+"name": "カッテリョーック"
+},
+"Riksgränsen": {
+"name": "リクスグレンセン"
+},
+"Abisko Turiststation": {
+"name": "アビスコ・トゥリストスタティオン"
+},
+"Abisko Östra": {
+"name": "アビスコ・東"
+},
+"Björkliden": {
+"name": "ビエルクリデン"
+},
+"Låktatjåkka": {
+"name": "ロークタショーッカ"
+},
+"Vassijaure": {
+"name": "ヴァッシヤウレ"
+},
+"Kiruna": {
+"name": "キルナ"
+},
+"Malmö central": {
+"name": "マルメ・中央"
+},
+"Bodaborg": {
+"name": "ボダボリ"
+},
+"Bräcke": {
+"name": "ブレッケ"
+},
+"Erikslund": {
+"name": "エリクスルンド"
+},
+"Fränsta": {
+"name": "フレンスタ"
+},
+"Ljungaverk": {
+"name": "ユンガヴェルク"
+},
+"Stöde": {
+"name": "ステデ"
+},
+"Sundsvall C": {
+"name": "スンツヴァル・中央"
+},
+"Sundsvall Västra": {
+"name": "スンツヴァル・西"
+},
+"Torpshammar": {
+"name": "トルプスハマル"
+},
+"Ånge": {
+"name": "オーンゲ"
+},
+"Stavre": {
+"name": "スタヴレ"
+},
+"Gällö": {
+"name": "イェレ"
+},
+"Pilgrimstad": {
+"name": "ピルグリムスタード"
+},
+"Brunflo": {
+"name": "ブルンフロ"
+},
+"Östersund C": {
+"name": "エステルスンド・中央"
+},
+"Östersund Västra": {
+"name": "エステルスンド・西"
+},
+"Jamtli": {
+"name": "ヤムトリ"
+},
+"Krokom": {
+"name": "クロコム"
+},
+"Nälden": {
+"name": "ネルデン"
+},
+"Mörsil": {
+"name": "メルシル"
+},
+"Järpen": {
+"name": "イェルペン"
+},
+"Undersåker": {
+"name": "ウンデルソーケル"
+},
+"Station Åre": {
+"name": "オーレ駅"
+},
+"Duved": {
+"name": "ドゥヴェド"
+},
+"Ånn": {
+"name": "オーンン"
+},
+"Enafors": {
+"name": "エナフォルス"
+},
+"Storlien": {
+"name": "ストルリエン"
+},
+"Arboga": {
+"name": "アルボガ"
+},
+"Fellingsbro station": {
+"name": "フェリングスブロ駅"
+},
+"Köping": {
+"name": "シェーピング"
+},
+"Kolbäck": {
+"name": "コルベック"
+},
+"Dingtuna": {
+"name": "ディングトゥナ"
+},
+"Västerås Central": {
+"name": "ヴェステロース・中央"
+},
+"Enköping": {
+"name": "エンシェーピング"
+},
+"Bålsta": {
+"name": "ボールスタ"
+},
+"Bro": {
+"name": "ブロ"
+},
+"Kungsängen": {
+"name": "クングセンゲン"
+},
+"Barkarby": {
+"name": "バルカルビュー"
+},
+"Jakobsberg": {
+"name": "ヤコブスベリ"
+},
+"Kallhäll": {
+"name": "カルヘル"
+},
+"Karlberg": {
+"name": "カルルベリ"
+},
+"Spånga": {
+"name": "スポーンガ"
+},
+"Stockholm Central": {
+"name": "ストックホルム・中央"
+},
+"Sundbyberg": {
+"name": "スンドビュベリ"
+},
+"Sundbybergs centrum": {
+"name": "スンドビュベリス・中心"
+},
+"Alvhem": {
+"name": "アルヴヘム"
+},
+"Bohus": {
+"name": "ボフス"
+},
+"Gamlestaden": {
+"name": "ガムレスタデン"
+},
+"Gamlestads Torg": {
+"name": "ガムレスタドス広場"
+},
+"Lödöse södra": {
+"name": "レデセ・南"
+},
+"Nol": {
+"name": "ノル"
+},
+"Nödinge": {
+"name": "ネディンゲ"
+},
+"Surte": {
+"name": "スルテ"
+},
+"Trollhättan": {
+"name": "トロルヘッタン"
+},
+"Älvängen": {
+"name": "エルヴェンゲン"
+},
+"Öxnered": {
+"name": "エクスネレド"
+},
+"Mellerud": {
+"name": "メレルド"
+},
+"Säffle": {
+"name": "セッフレ"
+},
+"Värmlands Bro": {
+"name": "ヴェルムランドス・ブロ"
+},
+"Grums": {
+"name": "グルムス"
+},
+"Dalskog": {
+"name": "ダルスコグ"
+},
+"Ed": {
+"name": "エド"
+},
+"Bollnäs": {
+"name": "ボルネース"
+},
+"Granbo": {
+"name": "グランボ"
+},
+"Holmsveden": {
+"name": "ホルムスヴェデン"
+},
+"Kilafors": {
+"name": "シラフォルス"
+},
+"Lilltjära": {
+"name": "リルシェラ"
+},
+"Lingbo": {
+"name": "リングボ"
+},
+"Ockelbo": {
+"name": "オッケルボ"
+},
+"Arbrå": {
+"name": "アルブルオ"
+},
+"Vallsta": {
+"name": "ヴァルスタ"
+},
+"Järvsö": {
+"name": "イェルヴセ"
+},
+"Ljusdal": {
+"name": "ユスダール"
+},
+"Järna": {
+"name": "イェルナ"
+},
+"Vagnhärad": {
+"name": "ヴァグンヘラド"
+},
+"Nyköping C": {
+"name": "ニュシェーピング・中央"
+},
+"Kolmården": {
+"name": "コルモールデン"
+},
+"Bråviken hållplats": {
+"name": "ブローヴィケン"
+},
+"Porsgata hållplats": {
+"name": "ポルスガタ"
+},
+"Älvsjö": {
+"name": "エルヴショー"
+},
+"Farsta strand": {
+"name": "ファルスタ・ストランド"
+},
+"Trångsund": {
+"name": "トローングスンド"
+},
+"Skogås": {
+"name": "スコグオース"
+},
+"Vega": {
+"name": "ヴェガ"
+},
+"Handen": {
+"name": "ハンデン"
+},
+"Jordbro": {
+"name": "ヨルドブロ"
+},
+"Västerhaninge": {
+"name": "ヴェステルハニンゲ"
+},
+"Krigslida": {
+"name": "クリグスリダ"
+},
+"Tungelsta": {
+"name": "トゥンゲルスタ"
+},
+"Hemfosa": {
+"name": "ヘムフォサ"
+},
+"Gröndalsviken": {
+"name": "グレンダルスヴィケン"
+},
+"Nynäsgård": {
+"name": "ニュネスゴールド"
+},
+"Nynäshamn": {
+"name": "ニュネスハムン"
+},
+"Segersäng": {
+"name": "セゲルセング"
+},
+"Ösmo": {
+"name": "エスモ"
+},
+"Furuvik": {
+"name": "フルヴィーク"
+},
+"Gussi": {
+"name": "グッシ"
+},
+"Helenelund": {
+"name": "ヘレネルンド"
+},
+"Häggvik": {
+"name": "ヘッグヴィーク"
+},
+"Knivsta": {
+"name": "クニヴスタ"
+},
+"Ljusne": {
+"name": "ユスネ"
+},
+"Marma": {
+"name": "マルマ"
+},
+"Mehedeby": {
+"name": "メヘデビュー"
+},
+"Märsta": {
+"name": "メルスタ"
+},
+"Norrviken": {
+"name": "ノルヴィケン"
+},
+"Rosersberg": {
+"name": "ロセルスベリ"
+},
+"Rotebro": {
+"name": "ロテブロ"
+},
+"Skutskär": {
+"name": "スクトシェル"
+},
+"Skyttorp": {
+"name": "シュットルプ"
+},
+"Sollentuna": {
+"name": "ソレントゥナ"
+},
+"Solna": {
+"name": "ソルナ"
+},
+"Storvreta": {
+"name": "ストルヴレタ"
+},
+"Tierp": {
+"name": "ティエルプ"
+},
+"Tobo": {
+"name": "トボ"
+},
+"Ulriksdal": {
+"name": "ウルリクスダール"
+},
+"Upplands Väsby": {
+"name": "ウップランドス・ヴェスビュー"
+},
+"Uppsala central": {
+"name": "ウプサラ・中央"
+},
+"Uppsala östra": {
+"name": "ウプサラ・東"
+},
+"Vattholma": {
+"name": "ヴァットルマ"
+},
+"Älvkarleby": {
+"name": "エルヴカルレビュー"
+},
+"Örbyhus": {
+"name": "エルビュフス"
+},
+"Söderhamn": {
+"name": "セデルハムン"
+},
+"Iggesund": {
+"name": "イッゲスンド"
+},
+"Hudiksvall": {
+"name": "フディクスヴァル"
+},
+"Gnarp": {
+"name": "グナルプ"
+},
+"Njurundabommen": {
+"name": "ニュルンダボメン"
+},
+"Kristianstad C": {
+"name": "クリシャンスタード・中央"
+},
+"Vinslöv": {
+"name": "ヴィンスレヴ"
+},
+"Önnestad": {
+"name": "エンネスタード"
+},
+"Tyringe": {
+"name": "テュリンゲ"
+},
+"Perstorp": {
+"name": "ペルストルプ"
+},
+"Klippan": {
+"name": "クリッパン"
+},
+"Kvidinge": {
+"name": "クヴィディンゲ"
+},
+"Åstorp": {
+"name": "オーストルプ"
+},
+"Bjuv": {
+"name": "ビュヴ"
+},
+"Helsingborg C": {
+"name": "ヘルシンボリ・中央"
+},
+"Kattarp": {
+"name": "カッタルプ"
+},
+"Mörarp": {
+"name": "メラルプ"
+},
+"Påarp": {
+"name": "ポーアルプ"
+},
+"Ramlösa": {
+"name": "ラムレサ"
+},
+"Byvattnet": {
+"name": "ビュヴァットネト"
+},
+"Trehörningsjö": {
+"name": "トレヘルニングショー"
+},
+"Bastuträsk": {
+"name": "バストゥトレスク"
+},
+"Hällnäs": {
+"name": "ヘルネース"
+},
+"Jörn": {
+"name": "イェルン"
+},
+"Korsträsk": {
+"name": "コルストレスク"
+},
+"Tvärålund": {
+"name": "トヴェロールンド"
+},
+"Vindeln": {
+"name": "ヴィンデルン"
+},
+"Vännäs": {
+"name": "ヴェンネース"
+},
+"Älvsbyn": {
+"name": "エルヴスビュン"
+},
+"Läggesta": {
+"name": "レッゲスタ"
+},
+"Nykvarn": {
+"name": "ニュクヴァルン"
+},
+"Strängnäs": {
+"name": "ストレングネース"
+},
+"Södertälje Syd": {
+"name": "セーデルテリエ・シュド"
+},
+"Eskilstuna C": {
+"name": "エシルストゥナ・中央"
+},
+"Kungsör": {
+"name": "クングセル"
+},
+"Ängelholm": {
+"name": "エンゲルホルム"
+},
+"Billesholm": {
+"name": "ビレスホルム"
+},
+"Kågeröd": {
+"name": "コーゲレド"
+},
+"Svalöv": {
+"name": "スヴァレヴ"
+},
+"Alvesta": {
+"name": "アルヴェスタ"
+},
+"Ballingslöv": {
+"name": "バリングスレヴ"
+},
+"Burlöv": {
+"name": "ブルレヴ"
+},
+"Diö": {
+"name": "ディエ"
+},
+"Eslöv": {
+"name": "エスレヴ"
+},
+"Hjärup": {
+"name": "イェルプ"
+},
+"Hässleholm C": {
+"name": "ヘッスレホルム・中央"
+},
+"Hästveda": {
+"name": "ヘストヴェダ"
+},
+"Höör": {
+"name": "ヘエル"
+},
+"Killeberg": {
+"name": "シレベリ"
+},
+"Klostergården": {
+"name": "クロステルゴールデン"
+},
+"Lund centralstation": {
+"name": "ルンド・中央"
+},
+"Osby": {
+"name": "オスビュー"
+},
+"Stehag": {
+"name": "ステハグ"
+},
+"Stångby": {
+"name": "ストーングビュー"
+},
+"Sösdala": {
+"name": "セスダラ"
+},
+"Tjörnarp": {
+"name": "シェルナルプ"
+},
+"Vislanda": {
+"name": "ヴィスランダ"
+},
+"Älmhult": {
+"name": "エルムフルト"
+},
+"Åkarp": {
+"name": "オーカルプ"
+},
+"Örtofta": {
+"name": "エルトフタ"
+},
+"Moheda": {
+"name": "モヘダ"
+},
+"Lammhult": {
+"name": "ランムフルト"
+},
+"Stockaryd": {
+"name": "ストッカリュード"
+},
+"Sävsjö": {
+"name": "セヴショー"
+},
+"Bodafors": {
+"name": "ボダフォルス"
+},
+"Aneby": {
+"name": "アネビュー"
+},
+"Tranås": {
+"name": "トランオース"
+},
+"Boxholm": {
+"name": "ボクスホルム"
+},
+"Mjölby": {
+"name": "ミエルビュー"
+},
+"Mantorp": {
+"name": "マントルプ"
+},
+"Vikingstad": {
+"name": "ヴィキングスタード"
+},
+"Linköping C": {
+"name": "リンシェーピング・中央"
+},
+"Linghem": {
+"name": "リングヘム"
+},
+"Kimstad": {
+"name": "シムスタード"
+},
+"Norrköpings resecentrum": {
+"name": "ノルケピングス・総合駅"
+},
+"Norrköping C": {
+"name": "ノルシェーピング・中央"
+},
+"Katrineholm C": {
+"name": "カトリネホルム・中央"
+},
+"Vännäsby": {
+"name": "ヴェンネスビュー"
+},
+"Umeå Central": {
+"name": "ウメオ・中央"
+},
+"Umeå Östra": {
+"name": "ウメオ・東"
+},
+"Laxå": {
+"name": "ラクスオ"
+},
+"Degerfors": {
+"name": "デゲルフォルス"
+},
+"Kristinehamn": {
+"name": "クリスティネハムン"
+},
+"Ölme": {
+"name": "エルメ"
+},
+"Väse": {
+"name": "ヴェセ"
+},
+"Välsviken": {
+"name": "ヴェルスヴィケン"
+},
+"Karlstads central": {
+"name": "カルルスタドス・中央"
+},
+"Arvika": {
+"name": "アルヴィカ"
+},
+"Brunsberg": {
+"name": "ブルンスベリ"
+},
+"Charlottenberg": {
+"name": "カルロッテンベリ"
+},
+"Edane": {
+"name": "エダネ"
+},
+"Fagerås": {
+"name": "ファゲルオース"
+},
+"Gunnarsbyn": {
+"name": "グンナルスビュン"
+},
+"Högboda": {
+"name": "ヘグボダ"
+},
+"Kil": {
+"name": "シル"
+},
+"Lene": {
+"name": "レネ"
+},
+"Lerot": {
+"name": "レロト"
+},
+"Ottebol": {
+"name": "オッテボル"
+},
+"Åmotfors": {
+"name": "オーモトフォルス"
+},
+"Ås": {
+"name": "オース"
+},
+"Maria": {
+"name": "マリア"
+},
+"Rydebäck": {
+"name": "リュデベック"
+},
+"Glumslöv": {
+"name": "グルムスレヴ"
+},
+"Landskrona": {
+"name": "ランドスクロナ"
+},
+"Häljarp": {
+"name": "ヘリャルプ"
+},
+"Ödåkra": {
+"name": "エドークラ"
+},
+"Dösjebro": {
+"name": "デシェブロ"
+},
+"Gunnesbo": {
+"name": "グンネスボ"
+},
+"Kävlinge": {
+"name": "シェヴリンゲ"
+},
+"Barkåkra": {
+"name": "バルコークラ"
+},
+"Förslöv": {
+"name": "フェルスレヴ"
+},
+"Båstad": {
+"name": "ボースタード"
+},
+"Laholm": {
+"name": "ラホルム"
+},
+"Halmstad C": {
+"name": "ハルムスタード・中央"
+},
+"Sannarp": {
+"name": "サンナルプ"
+},
+"Falkenberg": {
+"name": "ファルケンベリ"
+},
+"Varberg": {
+"name": "ヴァルベリ"
+},
+"Åsa": {
+"name": "オーサ"
+},
+"Kungsbacka": {
+"name": "クングスバッカ"
+},
+"Hede": {
+"name": "ヘデ"
+},
+"Anneberg": {
+"name": "アンネベリ"
+},
+"Lindome": {
+"name": "リンドメ"
+},
+"Kållered": {
+"name": "コーレレド"
+},
+"Mölndal": {
+"name": "メルンダール"
+},
+"Tullinge": {
+"name": "トゥリンゲ"
+},
+"Tumba": {
+"name": "トゥンバ"
+},
+"Rönninge": {
+"name": "レンニンゲ"
+},
+"Östertälje": {
+"name": "エステルテリエ"
+},
+"Södertälje hamn": {
+"name": "セーデルテリエ港"
+},
+"Södertälje syd": {
+"name": "セーデルテリエ・シュド"
+},
+"Alingsås": {
+"name": "アリングスオース"
+},
+"Aspedalen": {
+"name": "アスペダレン"
+},
+"Aspen": {
+"name": "アスペン"
+},
+"Floda": {
+"name": "フロダ"
+},
+"Jonsered": {
+"name": "ヨンセレド"
+},
+"Lerum": {
+"name": "レルム"
+},
+"Norsesund": {
+"name": "ノルセスンド"
+},
+"Partille": {
+"name": "パルティレ"
+},
+"Stenkullen": {
+"name": "ステンクレン"
+},
+"Sävenäs": {
+"name": "セヴェネース"
+},
+"Västra Bodarna": {
+"name": "西・ボダルナ"
+},
+"Vårgårda": {
+"name": "ヴォールゴールダ"
+},
+"Herrljunga": {
+"name": "ヘルリュンガ"
+},
+"Floby": {
+"name": "フロビュー"
+},
+"Falköping": {
+"name": "ファルシェーピング"
+},
+"Stenstorp": {
+"name": "ステンストルプ"
+},
+"Skövde": {
+"name": "シェヴデ"
+},
+"Tidan": {
+"name": "ティダン"
+},
+"Töreboda": {
+"name": "テレボダ"
+},
+"Gårdsjö": {
+"name": "ゴールドショー"
+},
+"Vingåker": {
+"name": "ヴィンゴーケル"
+},
+"Flen": {
+"name": "フレン"
+},
+"Gnesta": {
+"name": "グネスタ"
+},
+"Mölnbo": {
+"name": "メルンボ"
+},
+"Flemingsberg": {
+"name": "フレミングスベリ"
+},
+"Gamla stan": {
+"name": "旧・スタン"
+},
+"Huddinge": {
+"name": "フッディンゲ"
+},
+"Stockholms södra": {
+"name": "ストックホルム・南"
+},
+"Stuvsta": {
+"name": "ストゥヴスタ"
+},
+"Årstaberg": {
+"name": "オールスタベリ"
+},
+"Oxie": {
+"name": "オクシエ"
+},
+"Skabersjö": {
+"name": "スカベルショー"
+},
+"Svedala": {
+"name": "スヴェダラ"
+},
+"Skurup": {
+"name": "スクルプ"
+},
+"Rydsgård": {
+"name": "リュドスゴールド"
+},
+"Svarte": {
+"name": "スヴァルテ"
+},
+"Ystad": {
+"name": "ユスタード"
+},
+"Timrå": {
+"name": "ティムルオ"
+},
+"Härnösand": {
+"name": "ヘルネサンド"
+},
+"Kramfors": {
+"name": "クラムフォルス"
+},
+"Västeraspby": {
+"name": "ヴェステラスプビュー"
+},
+"Malmö Syd Svågertorp": {
+"name": "マルメ・シュド・スヴォーゲルトルプ"
+},
+"Gräfsnäs": {
+"name": "グレフスネース"
+},
+"Kvarnabo": {
+"name": "クヴァルナボ"
+},
+"Arelid": {
+"name": "アレリド"
+},
+"Brobacka": {
+"name": "ブロバッカ"
+},
+"Barkarbystaden": {
+"name": "バルカルビュスタデン"
+},
+"Berga": {
+"name": "ベルガ"
+},
+"Bohult": {
+"name": "ボフルト"
+},
+"Oskarshamn": {
+"name": "オスカルスハムン"
+},
+"Hallstahammar": {
+"name": "ハルスタハマル"
+},
+"Surahammar": {
+"name": "スラハマル"
+},
+"Ramnäs": {
+"name": "ラムネース"
+},
+"Virsbo": {
+"name": "ヴィルスボ"
+},
+"Ängelsberg": {
+"name": "エンゲルスベリ"
+},
+"Fagersta Norra": {
+"name": "ファゲルスタ・北"
+},
+"Vad": {
+"name": "ヴァド"
+},
+"Söderbärke": {
+"name": "セデルベルケ"
+},
+"Smedjebacken": {
+"name": "スメディエバッケン"
+},
+"Hamnen": {
+"name": "ハムネン"
+},
+"Kalkbrottet": {
+"name": "カルクブロッテト"
+},
+"Akalla": {
+"name": "アカラ"
+},
+"Brinellskolan": {
+"name": "ブリネルスコラン"
+},
+"Ormaryd": {
+"name": "オルマリュード"
+},
+"Eksjö": {
+"name": "エクショー"
+},
+"Hult": {
+"name": "フルト"
+},
+"Bruzaholm": {
+"name": "ブルサホルム"
+},
+"Hjältevad": {
+"name": "イェルテヴァド"
+},
+"Ingatorp": {
+"name": "インガトルプ"
+},
+"Mariannelund": {
+"name": "マリアンネルンド"
+},
+"Lönneberga": {
+"name": "レンネベルガ"
+},
+"Silverdalen": {
+"name": "シルヴェルダレン"
+},
+"Hultsfred": {
+"name": "フルトスフレド"
+},
+"Ytterby": {
+"name": "ユッテルビュー"
+},
+"Kode": {
+"name": "コデ"
+},
+"Stora Höga": {
+"name": "ストゥーラ・ヘガ"
+},
+"Stenungsund": {
+"name": "ステヌングスンド"
+},
+"Svenshögen": {
+"name": "スヴェンスヘゲン"
+},
+"Ljungskile": {
+"name": "ユングシレ"
+},
+"Uddevalla Östra": {
+"name": "ウッデヴァラ・東"
+},
+"Uddevalla Central": {
+"name": "ウッデヴァラ・中央"
+},
+"Hogstorp": {
+"name": "ホグストルプ"
+},
+"Åtorp": {
+"name": "オートルプ"
+},
+"Munkedals nedre": {
+"name": "ムンケダルス・ネドレ"
+},
+"Munkedal": {
+"name": "ムンケダール"
+},
+"Dingle": {
+"name": "ディングレ"
+},
+"Hällevadsholm": {
+"name": "ヘレヴァドスホルム"
+},
+"Rabbalshede": {
+"name": "ラッバルスヘデ"
+},
+"Tanum": {
+"name": "タヌム"
+},
+"Överby": {
+"name": "エヴェルビュー"
+},
+"Skee": {
+"name": "シェエ"
+},
+"Strömstad": {
+"name": "ストレムスタード"
+},
+"Orsa": {
+"name": "オルサ"
+},
+"Skattungsjön": {
+"name": "スカットゥングション"
+},
+"Furudal": {
+"name": "フルダール"
+},
+"Ingribyn": {
+"name": "イングリビュン"
+},
+"Skållerud": {
+"name": "スコーレルド"
+},
+"Åsensbruk": {
+"name": "オーセンスブルク"
+},
+"Håverud": {
+"name": "ホーヴェルド"
+},
+"Buterud": {
+"name": "ブテルド"
+},
+"Tisselskog": {
+"name": "ティッセルスコグ"
+},
+"Dals Långed": {
+"name": "ダルス・ローンゲド"
+},
+"Långbron": {
+"name": "ローングブロン"
+},
+"Friluftsgården": {
+"name": "フリルフトスゴールデン"
+},
+"Billingsfors Norra": {
+"name": "ビリングスフォルス・北"
+},
+"Bengtsfors": {
+"name": "ベングトスフォルス"
+},
+"Delsbo": {
+"name": "デルスボ"
+},
+"Fredriksfors": {
+"name": "フレドリクスフォルス"
+},
+"Flugeby": {
+"name": "フルゲビュー"
+},
+"Holsbybrunn": {
+"name": "ホルスビュブルンン"
+},
+"Tälläng": {
+"name": "テレング"
+},
+"Järnforsen": {
+"name": "イェルンフォルセン"
+},
+"Flybäcken": {
+"name": "フリュベッケン"
+},
+"Bosundet": {
+"name": "ボスンデト"
+},
+"Trångstad": {
+"name": "トローングスタード"
+},
+"Tolita": {
+"name": "トリタ"
+},
+"Frykåsen": {
+"name": "フリュコーセン"
+},
+"Bäckebron": {
+"name": "ベッケブロン"
+},
+"Västra Ämtervik": {
+"name": "西・エムテルヴィーク"
+},
+"Öjervik": {
+"name": "エイェルヴィーク"
+},
+"Rottneros": {
+"name": "ロットネロス"
+},
+"Kolsnäs": {
+"name": "コルスネース"
+},
+"Sunne": {
+"name": "スンネ"
+},
+"Ingmår": {
+"name": "イングモール"
+},
+"Edsbjörke": {
+"name": "エドスビエルケ"
+},
+"Ivarsbjörke": {
+"name": "イヴァルスビエルケ"
+},
+"Lysvik": {
+"name": "リュスヴィーク"
+},
+"Oleby": {
+"name": "オレビュー"
+},
+"Stjerneskolan": {
+"name": "シェルネスコラン"
+},
+"Torsby": {
+"name": "トルスビュー"
+},
+"Talludden": {
+"name": "タルッデン"
+},
+"Granskogen": {
+"name": "グランスコゲン"
+},
+"Hagaberg": {
+"name": "ハガベリ"
+},
+"Östra Flakaträsk": {
+"name": "東・フラカトレスク"
+},
+"Bodträsk": {
+"name": "ボドトレスク"
+},
+"Räktjärv": {
+"name": "レクシェルヴ"
+},
+"Hagsätra": {
+"name": "ハグセートラ"
+},
+"Gullmarsplan": {
+"name": "グルマルスプラーン"
+},
+"Råcksta": {
+"name": "ローックスタ"
+},
+"Vällingby": {
+"name": "ヴェリングビュー"
+},
+"Åkeshov": {
+"name": "オーケスホヴ"
+},
+"Hagastaden": {
+"name": "ハガスタデン"
+},
+"Södra Hagalund": {
+"name": "南・ハガルンド"
+},
+"Solna station": {
+"name": "ソルナ駅"
+},
+"Arenastaden": {
+"name": "アレナスタデン"
+},
+"Fridhemsplan": {
+"name": "フリドヘムスプラーン"
+},
+"Liljeholmen": {
+"name": "リリエホルメン"
+},
+"Årstafältet": {
+"name": "オールスタフェルテト"
+},
+"Östbergahöjden": {
+"name": "エストベルガヘイデン"
+},
+"Gyllebosjö": {
+"name": "ユレボショー"
+},
+"Gärsnäs": {
+"name": "イェルスネース"
+},
+"Fredriksdal": {
+"name": "フレドリクスダール"
+},
+"Hok": {
+"name": "ホク"
+},
+"Klevshult": {
+"name": "クレヴスフルト"
+},
+"Malmbäck": {
+"name": "マルンベック"
+},
+"Skillingaryd": {
+"name": "シリンガリュード"
+},
+"Vaggeryd": {
+"name": "ヴァッゲリュード"
+},
+"Forsheda": {
+"name": "フォルスヘダ"
+},
+"Bredaryd": {
+"name": "ブレダリュード"
+},
+"Reftele": {
+"name": "レフテレ"
+},
+"Smålandsstenar": {
+"name": "スモーランドッステナル"
+},
+"Landeryd": {
+"name": "ランデリュード"
+},
+"Kinnared": {
+"name": "シンナレド"
+},
+"Torup": {
+"name": "トルプ"
+},
+"Oskarström": {
+"name": "オスカルストレム"
+},
+"Åled": {
+"name": "オーレド"
+},
+"Hammarby kanal": {
+"name": "ハマルビュー・カナル"
+},
+"Nybroplan": {
+"name": "ニュブロプラーン"
+},
+"Bredegården": {
+"name": "ブレデゴールデン"
+},
+"Dala": {
+"name": "ダラ"
+},
+"Gladaberg": {
+"name": "グラダベリ"
+},
+"Skatan": {
+"name": "スカタン"
+},
+"Åmsele": {
+"name": "オームセレ"
+},
+"Arvsele": {
+"name": "アルヴセレ"
+},
+"Arvån": {
+"name": "アルヴォーン"
+},
+"Lycksele": {
+"name": "リュックセレ"
+},
+"Umgransele": {
+"name": "ウムグランセレ"
+},
+"Medelås": {
+"name": "メデルオース"
+},
+"Kovallberget": {
+"name": "コヴァルベルゲト"
+},
+"Sörsjöliden": {
+"name": "セルシェリデン"
+},
+"Skiråsen": {
+"name": "シローセン"
+},
+"Storuman": {
+"name": "ストルマン"
+},
+"Badsta": {
+"name": "バドスタ"
+},
+"Björnidet": {
+"name": "ビエルニデト"
+},
+"Bodarsjöns grusgrop": {
+"name": "ボダルシェンス・グルスグロプ"
+},
+"Bryngelhögen": {
+"name": "ブリュンゲルヘゲン"
+},
+"Brånan": {
+"name": "ブローナン"
+},
+"Bäckedal": {
+"name": "ベッケダール"
+},
+"Emådalen": {
+"name": "エモーダレン"
+},
+"Filipstad": {
+"name": "フィリプスタード"
+},
+"Fågelsjö": {
+"name": "フォーゲルショー"
+},
+"Fåker": {
+"name": "フォーケル"
+},
+"Gäsen": {
+"name": "イェセン"
+},
+"Hackås": {
+"name": "ハックオース"
+},
+"Haxäng": {
+"name": "ハクセング"
+},
+"Hundsjövallen": {
+"name": "フンドシェヴァレン"
+},
+"Kropptjärn": {
+"name": "クロップシェルン"
+},
+"Kvarnsjö": {
+"name": "クヴァルンショー"
+},
+"Lillhamra": {
+"name": "リルハムラ"
+},
+"Mora lasarett": {
+"name": "モラ・ラサレット"
+},
+"Morastrand": {
+"name": "モラストランド"
+},
+"Nederhögen": {
+"name": "ネデルヘゲン"
+},
+"Nykroppa": {
+"name": "ニュクロッパ"
+},
+"Näkten": {
+"name": "ネクテン"
+},
+"Oppigården": {
+"name": "オッピゴールデン"
+},
+"Röjan": {
+"name": "レヤン"
+},
+"Skanderåsen": {
+"name": "スカンデローセン"
+},
+"Storfors": {
+"name": "ストルフォルス"
+},
+"Sveg": {
+"name": "スヴェグ"
+},
+"Svenstavik Centrum": {
+"name": "スヴェンスタヴィーク・中心"
+},
+"Sörtjärn": {
+"name": "セルシェルン"
+},
+"Tallhed": {
+"name": "タルヘド"
+},
+"Tandsbyn": {
+"name": "タンドスビュン"
+},
+"Vassjön": {
+"name": "ヴァスション"
+},
+"Vattnäs": {
+"name": "ヴァットネース"
+},
+"Ytterbergsbyn": {
+"name": "ユッテルベリスビュン"
+},
+"Ytterhogdal": {
+"name": "ユッテルホグダール"
+},
+"Älvho": {
+"name": "エルヴホ"
+},
+"Åsarna": {
+"name": "オーサルナ"
+},
+"Åsarna södra": {
+"name": "オーサルナ・南"
+},
+"Överhogdal": {
+"name": "エヴェルホグダール"
+},
+"Litsnäset": {
+"name": "リトスネセト"
+},
+"Lit": {
+"name": "リト"
+},
+"Häggenås": {
+"name": "ヘッゲンオース"
+},
+"Gulåstjärn": {
+"name": "グローシェルン"
+},
+"Jämtlands Sikås": {
+"name": "イェムトランドス・シクオース"
+},
+"Hallviken": {
+"name": "ハルヴィケン"
+},
+"Tännviken": {
+"name": "テンンヴィケン"
+},
+"Ulriksfors": {
+"name": "ウルリクスフォルス"
+},
+"Renmyrkullen": {
+"name": "レンミュルクレン"
+},
+"Hoting Camping": {
+"name": "ホティング・カンピング"
+},
+"Hoting": {
+"name": "ホティング"
+},
+"Dorotea Camping": {
+"name": "ドロテア・カンピング"
+},
+"Dorotea": {
+"name": "ドロテア"
+},
+"Meselefors Camping": {
+"name": "メセレフォルス・カンピング"
+},
+"Meselefors": {
+"name": "メセレフォルス"
+},
+"Vilhelmina": {
+"name": "ヴィルヘルミナ"
+},
+"Vilhelmina norra": {
+"name": "ヴィルヘルミナ・北"
+},
+"Aronsjölid": {
+"name": "アロンシェリド"
+},
+"Volgsele": {
+"name": "ヴォルグセレ"
+},
+"Vojmån": {
+"name": "ヴォイモーン"
+},
+"Fiandberg": {
+"name": "フィアンドベリ"
+},
+"Norrheden": {
+"name": "ノルヘデン"
+},
+"Vinlidsberg": {
+"name": "ヴィンリドスベリ"
+},
+"Svärtträsk": {
+"name": "スヴェルットレスク"
+},
+"Bokktion": {
+"name": "ボックティオン"
+},
+"Lomselenäs": {
+"name": "ロムセレネース"
+},
+"Sandsjönäs": {
+"name": "サンドシェネース"
+},
+"Blattnicksele": {
+"name": "ブラットニックセレ"
+},
+"Sorsele": {
+"name": "ソルセレ"
+},
+"Svergoträsk": {
+"name": "スヴェルゴトレスク"
+},
+"Buresjön": {
+"name": "ブレション"
+},
+"Slagnäs": {
+"name": "スラグネース"
+},
+"Gullön": {
+"name": "グレン"
+},
+"Buddnakk": {
+"name": "ブッドナック"
+},
+"Renviken": {
+"name": "レンヴィケン"
+},
+"Avaviken": {
+"name": "アヴァヴィケン"
+},
+"Dunliden": {
+"name": "ドゥンリデン"
+},
+"Julträsk": {
+"name": "ユルトレスク"
+},
+"Arvidsjaur": {
+"name": "アルヴィドシャウル"
+},
+"Akkavare": {
+"name": "アッカヴァレ"
+},
+"Apokätno": {
+"name": "アポケトノ"
+},
+"Attavaara": {
+"name": "アッタヴァアラ"
+},
+"Auktsjaur": {
+"name": "アウクトシャウル"
+},
+"Avvakajjo": {
+"name": "アッヴァカヨ"
+},
+"Geografiska Polcirkeln": {
+"name": "イェオグラフィスカ・ポルシルケルン"
+},
+"Harsprånget": {
+"name": "ハルスプローンゲト"
+},
+"Harsprångsselet": {
+"name": "ハルスプローングッセレト"
+},
+"Hippasrova": {
+"name": "ヒッパスロヴァ"
+},
+"Jokkmokk": {
+"name": "ヨックモック"
+},
+"Jutsajaure": {
+"name": "ユトサヤウレ"
+},
+"Kasajåkk": {
+"name": "カサヨーック"
+},
+"Kitajaur": {
+"name": "シタヤウル"
+},
+"Kuosakåbbå": {
+"name": "クオサコーッブオ"
+},
+"Kuri": {
+"name": "クリ"
+},
+"Kvänberget": {
+"name": "クヴェンベルゲト"
+},
+"Kåbdalis": {
+"name": "コーブダリス"
+},
+"Kåbdalisvägen": {
+"name": "コーブダリスヴェーゲン"
+},
+"Liggavägen": {
+"name": "リッガヴェーゲン"
+},
+"Luleälvsbron": {
+"name": "ルレエルヴスブロン"
+},
+"Luspebryggan": {
+"name": "ルスペブリュッガン"
+},
+"Maitum": {
+"name": "マイトゥム"
+},
+"Moskosel": {
+"name": "モスコセル"
+},
+"Pakkoselet": {
+"name": "パッコセレト"
+},
+"Piatis": {
+"name": "ピアティス"
+},
+"Piteälvsbron": {
+"name": "ピテエルヴスブロン"
+},
+"Porjus": {
+"name": "ポリュス"
+},
+"Rahanåive": {
+"name": "ラハノーイヴェ"
+},
+"Ravenjaur": {
+"name": "ラヴェニャウル"
+},
+"Sasnekape": {
+"name": "サスネカペ"
+},
+"Tellejåkk": {
+"name": "テレヨーック"
+},
+"Trollforsen": {
+"name": "トロルフォルセン"
+},
+"Tårajaur": {
+"name": "トーラヤウル"
+},
+"Vaimat": {
+"name": "ヴァイマト"
+},
+"Varjisträsk": {
+"name": "ヴァリストレスク"
+},
+"Ödemarksvägen": {
+"name": "エデマルクスヴェーゲン"
+},
+"Brintbodarna": {
+"name": "ブリントボダルナ"
+},
+"Erikfors": {
+"name": "エリクフォルス"
+},
+"Gävunda": {
+"name": "イェヴンダ"
+},
+"Norra Vika": {
+"name": "北・ヴィカ"
+},
+"Ryssån": {
+"name": "リュッソーン"
+},
+"Siljansfors": {
+"name": "シリャンスフォルス"
+},
+"Van": {
+"name": "ヴァン"
+},
+"Vika": {
+"name": "ヴィカ"
+},
+"Vimo": {
+"name": "ヴィモ"
+},
+"Vimosågen": {
+"name": "ヴィモソーゲン"
+},
+"Tretjärn": {
+"name": "トレシェルン"
+},
+"Vakern": {
+"name": "ヴァケルン"
+},
+"Vakerskogen": {
+"name": "ヴァケルスコゲン"
+},
+"Gräddsjön": {
+"name": "グレッドション"
+},
+"Sågen": {
+"name": "ソーゲン"
+},
+"Neva": {
+"name": "ネヴァ"
+},
+"Gåsgruvan": {
+"name": "ゴースグルヴァン"
+},
+"Lesjöfors": {
+"name": "レシェフォルス"
+},
+"Långbansände": {
+"name": "ローングバンセンデ"
+},
+"Rämmen": {
+"name": "レメン"
+},
+"Persberg": {
+"name": "ペルスベリ"
+},
+"Jädraås": {
+"name": "イェドラオース"
+},
+"Åbo": {
+"name": "オーボ"
+},
+"Pallanite": {
+"name": "パラニテ"
+},
+"Finkelboda": {
+"name": "フィンケルボダ"
+},
+"Tallås": {
+"name": "タルオース"
+},
+"Svartbäcken Nedre": {
+"name": "スヴァルトベッケン・ネドレ"
+},
+"Järla": {
+"name": "イェルラ"
+},
+"Skara": {
+"name": "スカラ"
+},
+"Åseda": {
+"name": "オーセダ"
+},
+"Sissehult": {
+"name": "シッセフルト"
+},
+"Hultanäs": {
+"name": "フルタネース"
+},
+"Triabo": {
+"name": "トリアボ"
+},
+"Virserum": {
+"name": "ヴィルセルム"
+},
+"Hultarp": {
+"name": "フルタルプ"
+},
+"Flaten": {
+"name": "フラテン"
+},
+"Gårdveda": {
+"name": "ゴールドヴェダ"
+},
+"Målilla sanatorium": {
+"name": "モーリラ・サナトリウム"
+},
+"Granbäck": {
+"name": "グランベック"
+},
+"Stensträsk": {
+"name": "ステンストレスク"
+},
+"Missenträsk": {
+"name": "ミッセントレスク"
+},
+"Glommersträsk": {
+"name": "グロメルストレスク"
+},
+"Moräng": {
+"name": "モレング"
+},
+"Hålbergsliden": {
+"name": "ホールベリスリデン"
+},
+"Saltmyran": {
+"name": "サルトミュラン"
+},
+"Abborrträsk": {
+"name": "アッボルトレスク"
+},
+"Rålund": {
+"name": "ロールンド"
+},
+"Bränntjärn": {
+"name": "ブレンンシェルン"
+},
+"Igelstorp": {
+"name": "イゲルストルプ"
+},
+"Mölltorp": {
+"name": "メルトルプ"
+},
+"Skärblacka": {
+"name": "シェルブラッカ"
+},
+"Hova": {
+"name": "ホヴァ"
+},
+"Torved": {
+"name": "トルヴェド"
+},
+"Lyrestad": {
+"name": "リュレスタード"
+},
+"Hasslerör": {
+"name": "ハッスレレル"
+},
+"Hassle-Säby": {
+"name": "ハッスレ・セビュー"
+},
+"Mariestad": {
+"name": "マリエスタード"
+},
+"Lugnås": {
+"name": "ルグンオース"
+},
+"Svaneberg": {
+"name": "スヴァネベリ"
+},
+"Äskekärr": {
+"name": "エシェケル"
+},
+"Österäng": {
+"name": "エステレング"
+},
+"Forshem": {
+"name": "フォルスヘム"
+},
+"Hällekis": {
+"name": "ヘレキス"
+},
+"Råbäck": {
+"name": "ローベック"
+},
+"Trolmen": {
+"name": "トロルメン"
+},
+"Blomberg": {
+"name": "ブロンベリ"
+},
+"Källby": {
+"name": "シェルビュー"
+},
+"Filsbäck": {
+"name": "フィルスベック"
+},
+"Lidköping": {
+"name": "リドシェーピング"
+},
+"Framnäs city": {
+"name": "フラムネース・シテュ"
+},
+"Lovene": {
+"name": "ロヴェネ"
+},
+"Järpås": {
+"name": "イェルプオース"
+},
+"Stora Levene": {
+"name": "ストゥーラ・レヴェネ"
+},
+"Håkantorp": {
+"name": "ホーカントルプ"
+},
+"Ultunaallén": {
+"name": "ウルトゥナアレン"
+},
+"Ultuna": {
+"name": "ウルトゥナ"
+},
+"Gälbo": {
+"name": "イェルボ"
+},
+"Vinghästtorget": {
+"name": "ヴィングヘストトリエト"
+},
+"Gottsunda torg": {
+"name": "ゴットスンダ広場"
+},
+"Folke Bernadottes plats": {
+"name": "フォルケ・ベルナドッテス・プラトス"
+},
+"Valsätra idrottsplats": {
+"name": "ヴァルセトラ・イドロットスプラトス"
+},
+"Lyrikparken": {
+"name": "リュリクパルケン"
+},
+"Ångströmlaboratoriet": {
+"name": "オーングストレムラボラトリエト"
+},
+"Uppsala C": {
+"name": "ウプサラ・中央"
+},
+"Rosendals gård": {
+"name": "ロセンダルス・ゴード"
+},
+"Rosendals torg": {
+"name": "ロセンダルス広場"
+},
+"Talltorget": {
+"name": "タルトリエト"
+},
+"Akademiska sjukhuset": {
+"name": "アカデミスカ・シュクフセト"
+},
+"Akademiska sjukhuset södra": {
+"name": "アカデミスカ・シュクフセト・南"
+},
+"Svandammen": {
+"name": "スヴァンダメン"
+},
+"Uppsala Science Park": {
+"name": "ウプサラ・ッシエンセ・パルク"
+},
+"Sjöbo": {
+"name": "シェボ"
+},
+"Gåshaga brygga": {
+"name": "ゴースハガ・ブリュッガ"
+},
+"Torsvik/Millesgården": {
+"name": "トルスヴィーク・ミレスゴールデン"
+},
+"Ropsten": {
+"name": "ロプステン"
+},
+"Östra Vemmerlöv": {
+"name": "東・ヴェメルレヴ"
+},
+"Virrestad": {
+"name": "ヴィレスタード"
+},
+"Smedberg": {
+"name": "スメドベリ"
+},
+"Hallinden": {
+"name": "ハリンデン"
+},
+"Brodalen": {
+"name": "ブロダレン"
+},
+"Gåseberg": {
+"name": "ゴーセベリ"
+},
+"Lysekil": {
+"name": "リュセキル"
+},
+"Ekebyholms Anhalt": {
+"name": "エケビュホルムス・アンハルト"
+},
+"Finsta": {
+"name": "フィンスタ"
+},
+"Länna": {
+"name": "レンナ"
+},
+"Almunge": {
+"name": "アルムンゲ"
+},
+"Moga": {
+"name": "モガ"
+},
+"Faringe": {
+"name": "ファリンゲ"
+},
+"Malmköping": {
+"name": "マルムシェーピング"
+},
+"Signalgränd": {
+"name": "シグナルグレンド"
+},
+"Uplandskubben": {
+"name": "ウプランドスクッベン"
+},
+"Trumslagarskogen": {
+"name": "トルムスラガルスコゲン"
+},
+"Malmakvarn": {
+"name": "マルマクヴァルン"
+},
+"Udden": {
+"name": "ウッデン"
+},
+"Östersjön": {
+"name": "エステルション"
+},
+"Hosjö gård": {
+"name": "ホショー・ゴード"
+},
+"Hosjö": {
+"name": "ホショー"
+},
+"Markaryd": {
+"name": "マルカリュード"
+},
+"Vittsjö": {
+"name": "ヴィットショー"
+},
+"Bjärnum": {
+"name": "ビエルヌム"
+},
+"Morkarlby": {
+"name": "モルカルルビュー"
+},
+"Gopshus": {
+"name": "ゴプスフス"
+},
+"Blyberg": {
+"name": "ブリュベリ"
+},
+"Gåsvarv": {
+"name": "ゴースヴァルヴ"
+},
+"Ambjörnarp": {
+"name": "アンビエルナルプ"
+},
+"Sjötofta": {
+"name": "シェトフタ"
+},
+"Stadsbiblioteket": {
+"name": "スタドスビブリオテケト"
+},
+"Eon": {
+"name": "エオン"
+},
+"Linnéplatsen": {
+"name": "リンネプラトセン"
+},
+"Fågeldammarna": {
+"name": "フォーゲルダマルナ"
+},
+"Turbinen": {
+"name": "トゥルビネン"
+},
+"Tekniska museet": {
+"name": "テクニスカ・ムセエト"
+},
+"Malmöhus": {
+"name": "マルメフス"
+},
+"Bastionen": {
+"name": "バスティオネン"
+},
+"Banérkajen": {
+"name": "バネルカイェン"
+},
+"Nacka": {
+"name": "ナッカ"
+},
+"Alvik": {
+"name": "アルヴィーク"
+},
+"Nockeby": {
+"name": "ノッケビュー"
+},
+"Nora": {
+"name": "ノラ"
+},
+"Gyttorp": {
+"name": "ユットルプ"
+},
+"Källarhalsen": {
+"name": "シェラルハルセン"
+},
+"Stora Mon": {
+"name": "ストゥーラ・モン"
+},
+"Mellanmon": {
+"name": "メランモン"
+},
+"Lilla Mon": {
+"name": "リッラ・モン"
+},
+"Järle": {
+"name": "イェルレ"
+},
+"Stensjön": {
+"name": "ステンション"
+},
+"Rödjenäs": {
+"name": "レディエネース"
+},
+"Björköby": {
+"name": "ビエルケビュー"
+},
+"Tjunnaryd": {
+"name": "シュンナリュード"
+},
+"Ekenässjön": {
+"name": "エケネスション"
+},
+"Vetlanda": {
+"name": "ヴェトランダ"
+},
+"Bor Norra": {
+"name": "ボル・北"
+},
+"Tagel": {
+"name": "タゲル"
+},
+"Sjövägen": {
+"name": "シェヴェーゲン"
+},
+"Hösjömo": {
+"name": "ヘシェモ"
+},
+"Gimmarpsby": {
+"name": "イマルプスビュー"
+},
+"Gimarp": {
+"name": "イマルプ"
+},
+"Elgaryd": {
+"name": "エルガリュード"
+},
+"Ekebohult": {
+"name": "エケボフルト"
+},
+"Impregneringen": {
+"name": "インプレグネリンゲン"
+},
+"Ohs bruk": {
+"name": "オス・ブルク"
+},
+"Bergsbrunna": {
+"name": "ベリスブルンナ"
+},
+"Gullspång": {
+"name": "グルスポーング"
+},
+"Värmlands-Säby": {
+"name": "ヴェルムランドス・セビュー"
+},
+"Konsterud": {
+"name": "コンステルド"
+},
+"Rastplats Mosstorp": {
+"name": "ラストプラトス・モッストルプ"
+},
+"Håkanbol": {
+"name": "ホーカンボル"
+},
+"Högberg": {
+"name": "ヘグベリ"
+},
+"Dressinstation Degerfors Trelänsbanan": {
+"name": "ドレッシンスタティオン・デゲルフォルス・トレレンスバナン"
+},
+"Risten": {
+"name": "リステン"
+},
+"Lakvik": {
+"name": "ラクヴィーク"
+},
+"Altorp": {
+"name": "アルトルプ"
+},
+"Arninge": {
+"name": "アルニンゲ"
+},
+"Bråvallavägen": {
+"name": "ブローヴァラヴェーゲン"
+},
+"Bällsta": {
+"name": "ベルスタ"
+},
+"Djursholms Ekeby": {
+"name": "ユルスホルムス・エケビュー"
+},
+"Djursholms Ösby": {
+"name": "ユルスホルムス・エスビュー"
+},
+"Enebyberg": {
+"name": "エネビュベリ"
+},
+"Ensta": {
+"name": "エンスタ"
+},
+"Galoppfältet": {
+"name": "ガロップフェルテト"
+},
+"Hägernäs": {
+"name": "ヘゲルネース"
+},
+"Kragstalund": {
+"name": "クラグスタルンド"
+},
+"Lahäll": {
+"name": "ラヘル"
+},
+"Mörby": {
+"name": "メルビュー"
+},
+"Näsby allé": {
+"name": "ネスビュー・アレ"
+},
+"Näsbypark": {
+"name": "ネスビュパルク"
+},
+"Ormsta": {
+"name": "オルムスタ"
+},
+"Roslags Näsby": {
+"name": "ロスラグス・ネスビュー"
+},
+"Rydbo": {
+"name": "リュドボ"
+},
+"Stockholms östra": {
+"name": "ストックホルム・東"
+},
+"Stocksund": {
+"name": "ストックスンド"
+},
+"Tekniska högskolan": {
+"name": "テクニスカ・ヘグスコラン"
+},
+"Tibble": {
+"name": "ティッブレ"
+},
+"Täby centrum": {
+"name": "テビュー・中心"
+},
+"Täby kyrkby": {
+"name": "テビュー・シュルクビュー"
+},
+"Universitetet": {
+"name": "大学"
+},
+"Vallentuna": {
+"name": "ヴァレントゥナ"
+},
+"Vendevägen": {
+"name": "ヴェンデヴェーゲン"
+},
+"Viggbyholm": {
+"name": "ヴィッグビュホルム"
+},
+"Visinge": {
+"name": "ヴィシンゲ"
+},
+"Östberga": {
+"name": "エストベルガ"
+},
+"Molnby": {
+"name": "モルンビュー"
+},
+"Lindholmen": {
+"name": "リンドホルメン"
+},
+"Täljö": {
+"name": "テリエ"
+},
+"Frösunda": {
+"name": "フレスンダ"
+},
+"Ekskogen": {
+"name": "エクスコゲン"
+},
+"Åkers Runö": {
+"name": "オーケルス・ルネ"
+},
+"Tunagård": {
+"name": "トゥナゴールド"
+},
+"Åkersberga": {
+"name": "オーケルスベルガ"
+},
+"Österskär": {
+"name": "エステルシェル"
+},
+"Kårsta": {
+"name": "コールスタ"
+},
+"Rådmansgatan": {
+"name": "ロードマンスガータン"
+},
+"Gantofta": {
+"name": "ガントフタ"
+},
+"Vallåkra": {
+"name": "ヴァロークラ"
+},
+"Tågarp": {
+"name": "トーガルプ"
+},
+"Billeberga": {
+"name": "ビレベルガ"
+},
+"Marieholm": {
+"name": "マリエホルム"
+},
+"Fruängen": {
+"name": "フルエンゲン"
+},
+"Mörby centrum": {
+"name": "メルビュー・中心"
+},
+"Alby": {
+"name": "アルビュー"
+},
+"Norsborg": {
+"name": "ノルスボリ"
+},
+"Stigtomta": {
+"name": "スティグトムタ"
+},
+"Hälleforsnäs": {
+"name": "ヘレフォルスネース"
+},
+"Ransta": {
+"name": "ランスタ"
+},
+"Kvicksund": {
+"name": "クヴィックスンド"
+},
+"Lillängen": {
+"name": "リレンゲン"
+},
+"Saltsjö-Duvnäs": {
+"name": "サルトショー・ドゥヴネース"
+},
+"Saltsjö-Järla": {
+"name": "サルトショー・イェルラ"
+},
+"Storängen": {
+"name": "ストレンゲン"
+},
+"Östervik": {
+"name": "エステルヴィーク"
+},
+"Erstaviksbadet": {
+"name": "エルスタヴィクスバデト"
+},
+"Fisksätra": {
+"name": "フィスクセトラ"
+},
+"Igelboda": {
+"name": "イゲルボダ"
+},
+"Neglinge": {
+"name": "ネグリンゲ"
+},
+"Ringvägen": {
+"name": "リングヴェーゲン"
+},
+"Saltsjöbaden": {
+"name": "サルトシェバデン"
+},
+"Solsidan": {
+"name": "ソルシダン"
+},
+"Tattby": {
+"name": "タットビュー"
+},
+"Tippen": {
+"name": "ティッペン"
+},
+"Henriksdal": {
+"name": "ヘンリクスダール"
+},
+"Sickla": {
+"name": "シックラ"
+},
+"Tveta": {
+"name": "トヴェタ"
+},
+"Myråsen": {
+"name": "ミュローセン"
+},
+"Skogsmark": {
+"name": "スコグスマルク"
+},
+"Dala kvarn": {
+"name": "ダラ・クヴァルン"
+},
+"Lundsbrunn": {
+"name": "ルンドスブルンン"
+},
+"Lundsbrunns kurort": {
+"name": "ルンドスブルンンス・クロルト"
+},
+"Slind": {
+"name": "スリンド"
+},
+"Hultsfred hembygdspark": {
+"name": "フルトスフレド・ヘンビュグドスパルク"
+},
+"Kloster": {
+"name": "クロステル"
+},
+"Kristinebergsbadet": {
+"name": "クリスティネベリスバデト"
+},
+"Gnötteln": {
+"name": "グネッテルン"
+},
+"Vena": {
+"name": "ヴェナ"
+},
+"Väderum": {
+"name": "ヴェデルム"
+},
+"Tuna": {
+"name": "トゥナ"
+},
+"Spångenäs": {
+"name": "スポーンゲネース"
+},
+"Blägda": {
+"name": "ブレグダ"
+},
+"Totebo": {
+"name": "トテボ"
+},
+"Hjorted": {
+"name": "ヨルテド"
+},
+"Fagersand": {
+"name": "ファゲルサンド"
+},
+"Långsjön": {
+"name": "ローングション"
+},
+"Ankarsrum": {
+"name": "アンカルスルム"
+},
+"Tjursbo": {
+"name": "シュルスボ"
+},
+"Fårhult": {
+"name": "フォールフルト"
+},
+"Valstad": {
+"name": "ヴァルスタード"
+},
+"Verkebäck": {
+"name": "ヴェルケベック"
+},
+"Jenny": {
+"name": "イェンニュ"
+},
+"Sofia": {
+"name": "ソフィア"
+},
+"Skansen": {
+"name": "スカンセン"
+},
+"Skansenslingan": {
+"name": "スカンセンスリンガン"
+},
+"T-Centralen": {
+"name": "T・中央"
+},
+"Staffanstorp": {
+"name": "スタッファンストルプ"
+},
+"Tannefors": {
+"name": "タンネフォルス"
+},
+"Rimforsa": {
+"name": "リムフォルサ"
+},
+"Kisa": {
+"name": "シサ"
+},
+"Astrid Lindgrens värld": {
+"name": "アストリド・リンドグレンス・ヴェルルド"
+},
+"Vimmerby": {
+"name": "ヴィメルビュー"
+},
+"Blomstermåla": {
+"name": "ブロムステルモーラ"
+},
+"Högsby": {
+"name": "ヘグスビュー"
+},
+"Målilla": {
+"name": "モーリラ"
+},
+"Rosenfors": {
+"name": "ロセンフォルス"
+},
+"Svanskog": {
+"name": "スヴァンスコグ"
+},
+"Svanskog Folkets Hus": {
+"name": "スヴァンスコグ・フォルケトス・フス"
+},
+"Ömmeln": {
+"name": "エメルン"
+},
+"Kroppan": {
+"name": "クロッパン"
+},
+"Bårnäs": {
+"name": "ボールネース"
+},
+"Hanefors": {
+"name": "ハネフォルス"
+},
+"Finntorp": {
+"name": "フィンントルプ"
+},
+"Jakobsbyn": {
+"name": "ヤコブスビュン"
+},
+"Slommerud": {
+"name": "スロメルド"
+},
+"Kvistbro": {
+"name": "クヴィストブロ"
+},
+"Södertälje centrum": {
+"name": "セーデルテリエ・中心"
+},
+"Kälvene": {
+"name": "シェルヴェネ"
+},
+"Basthagen": {
+"name": "バスタゲン"
+},
+"Åtvidaberg": {
+"name": "オートヴィダベリ"
+},
+"Falerum": {
+"name": "ファレルム"
+},
+"Tjustskolan": {
+"name": "シュストスコラン"
+},
+"Västervik": {
+"name": "ヴェステルヴィーク"
+},
+"Överums bruk": {
+"name": "エヴェルムス・ブルク"
+},
+"Almvik": {
+"name": "アルムヴィーク"
+},
+"Fästad": {
+"name": "フェスタード"
+},
+"Gamleby": {
+"name": "ガムレビュー"
+},
+"Siggarud": {
+"name": "シッガルド"
+},
+"Bromma flygplats": {
+"name": "ブロマ空港"
+},
+"Norra Ulvsunda": {
+"name": "北・ウルヴスンダ"
+},
+"Bäcklösa torg": {
+"name": "ベックレサ広場"
+},
+"Skåneplan": {
+"name": "スコーネプラーン"
+},
+"Sävja": {
+"name": "セヴィア"
+},
+"Stordammen": {
+"name": "ストルダメン"
+},
+"Bergsbrunna station": {
+"name": "ベリスブルンナ駅"
+},
+"Fyrislund": {
+"name": "フュリスルンド"
+},
+"Årsta": {
+"name": "オールスタ"
+},
+"Skölsta": {
+"name": "シェルスタ"
+},
+"Bärby": {
+"name": "ベルビュー"
+},
+"Gunsta": {
+"name": "グンスタ"
+},
+"Marielund": {
+"name": "マリエルンド"
+},
+"Lövstahagen": {
+"name": "レヴスタハゲン"
+},
+"Selknä": {
+"name": "セルクネ"
+},
+"Löt": {
+"name": "レト"
+},
+"Rocksjön": {
+"name": "ロックション"
+},
+"Hovslätt": {
+"name": "ホヴスレット"
+},
+"Norrahammar": {
+"name": "ノラハマル"
+},
+"Taberg": {
+"name": "タベリ"
+},
+"Månsarp": {
+"name": "モーンサルプ"
+},
+"Ekeryd": {
+"name": "エケリュード"
+},
+"Bratteborg": {
+"name": "ブラッテボリ"
+},
+"Sandviken": {
+"name": "サンドヴィケン"
+},
+"Viskafors": {
+"name": "ヴィスカフォルス"
+},
+"Fritsla": {
+"name": "フリトスラ"
+},
+"Kinna": {
+"name": "シンナ"
+},
+"Assberg": {
+"name": "アッスベリ"
+},
+"Skene": {
+"name": "シェネ"
+},
+"Berghem": {
+"name": "ベルグヘム"
+},
+"Björketorp": {
+"name": "ビエルケトルプ"
+},
+"Horred": {
+"name": "ホレド"
+},
+"Veddige": {
+"name": "ヴェッディゲ"
+},
+"Derome": {
+"name": "デロメ"
+},
+"Tofta": {
+"name": "トフタ"
+},
+"Mockfjärd": {
+"name": "モックフィエルド"
+},
+"Dala-Floda": {
+"name": "ダラ・フロダ"
+},
+"Björbo": {
+"name": "ビエルボ"
+},
+"Malungs folkhögskola": {
+"name": "マルングス・フォルクヘグスコラ"
+},
+"Vallerås": {
+"name": "ヴァレルオース"
+},
+"Yttermalung": {
+"name": "ユッテルマルング"
+},
+"Rågsveden": {
+"name": "ローグスヴェデン"
+},
+"Hagakyrkan": {
+"name": "ハガキュルカン"
+},
+"Göteborgs Haga": {
+"name": "ヨーテボリ・ハガ"
+},
+"Handelshögskolan": {
+"name": "ハンデルスヘグスコラン"
+},
+"Korsvägen": {
+"name": "コルスヴェーゲン"
+},
+"Hällabäck": {
+"name": "ヘラベック"
+},
+"Quisbergs Allé": {
+"name": "クヴィスベリス・アレ"
+},
+"Brösarp": {
+"name": "ブレサルプ"
+},
+"Ravlundabro": {
+"name": "ラヴルンダブロ"
+},
+"Ravlunda bränneri": {
+"name": "ラヴルンダ・ブレンネリ"
+},
+"Vitaby": {
+"name": "ヴィタビュー"
+},
+"Sankt Olof": {
+"name": "サンクト・オロフ"
+},
+"Tomelilla": {
+"name": "トメリラ"
+},
+"Vänersborg C": {
+"name": "ヴェネルスボリ・中央"
+},
+"Grästorp": {
+"name": "グレストルプ"
+},
+"Ulvstorp": {
+"name": "ウルヴストルプ"
+},
+"Vara": {
+"name": "ヴァラ"
+},
+"Vedum": {
+"name": "ヴェドゥム"
+},
+"Ljung": {
+"name": "ユング"
+},
+"Borgstena": {
+"name": "ボリステナ"
+},
+"Fristad": {
+"name": "フリスタード"
+},
+"Knalleland": {
+"name": "クナレランド"
+},
+"Mollaryd": {
+"name": "モラリュード"
+},
+"Torpåkra": {
+"name": "トルポークラ"
+},
+"Ängelsbergs bruk": {
+"name": "エンゲルスベリス・ブルク"
+},
+"Nyland": {
+"name": "ニュランド"
+},
+"Oringen": {
+"name": "オリンゲン"
+},
+"Veda": {
+"name": "ヴェダ"
+},
+"Kristianstads södra": {
+"name": "クリスティアンスタドス・南"
+},
+"Hallstavik": {
+"name": "ハルスタヴィーク"
+},
+"Köpingebro": {
+"name": "シェピンゲブロ"
+},
+"Lunnarp": {
+"name": "ルンナルプ"
+},
+"Simrishamn": {
+"name": "シムリスハムン"
+},
+"Smedstorp": {
+"name": "スメドストルプ"
+},
+"Läggesta nedre": {
+"name": "レッゲスタ・ネドレ"
+},
+"Jagbacken": {
+"name": "ヤグバッケン"
+},
+"Hjorthagen": {
+"name": "ヨルタゲン"
+},
+"Gripsholmsviken": {
+"name": "グリプスホルムスヴィケン"
+},
+"Mariefred": {
+"name": "マリエフレド"
+},
+"Värdshuset": {
+"name": "ヴェルドスフセト"
+},
+"Mariefreds Ångbåtsstation": {
+"name": "マリエフレドス・オーングボートッスタティオン"
+},
+"Hedlandet": {
+"name": "ヘドランデト"
+},
+"Sjöbygget": {
+"name": "シェビュッゲト"
+},
+"Härnön": {
+"name": "ヘルネン"
+},
+"Taxinge-Näsby": {
+"name": "タクシンゲ・ネスビュー"
+},
+"Bäckesta": {
+"name": "ベッケスタ"
+},
+"Hedenäset": {
+"name": "ヘデネセト"
+},
+"Baggeby": {
+"name": "バッゲビュー"
+},
+"Bodal": {
+"name": "ボダール"
+},
+"Larsberg": {
+"name": "ラルスベリ"
+},
+"AGA": {
+"name": "AGA"
+},
+"Skärsätra": {
+"name": "シェルセトラ"
+},
+"Kottla": {
+"name": "コットラ"
+},
+"Högberga": {
+"name": "ヘグベルガ"
+},
+"Brevik": {
+"name": "ブレヴィーク"
+},
+"Käppala": {
+"name": "シェッパラ"
+},
+"Gåshaga": {
+"name": "ゴースハガ"
+},
+"Sickla udde": {
+"name": "シックラ・ウッデ"
+},
+"Sickla kaj": {
+"name": "シックラ・カイ"
+},
+"Luma": {
+"name": "ルマ"
+},
+"Mårtensdal": {
+"name": "モールテンスダール"
+},
+"Globen": {
+"name": "グロベン"
+},
+"Linde": {
+"name": "リンデ"
+},
+"Valla torg": {
+"name": "ヴァラ広場"
+},
+"Årstadal": {
+"name": "オールスタダール"
+},
+"Gröndal": {
+"name": "グレンダール"
+},
+"Stora Essingen": {
+"name": "ストゥーラ・エッシンゲン"
+},
+"Alviks strand": {
+"name": "アルヴィクス・ストランド"
+},
+"Johannesfred": {
+"name": "ヨハンネスフレド"
+},
+"Karlsbodavägen": {
+"name": "カルルスボダヴェーゲン"
+},
+"Bällsta bro": {
+"name": "ベルスタ・ブロ"
+},
+"Solna Business Park": {
+"name": "ソルナ・ブシネッス・パルク"
+},
+"Solna centrum": {
+"name": "ソルナ・中心"
+},
+"Bromma Blocks": {
+"name": "ブロマ・ブロックス"
+},
+"Kungsträdgården": {
+"name": "クングストレドゴールデン"
+},
+"Rådhuset": {
+"name": "ロードフセト"
+},
+"Stadshagen": {
+"name": "スタドスハゲン"
+},
+"Västra skogen": {
+"name": "西・スコゲン"
+},
+"Huvudsta": {
+"name": "フヴドスタ"
+},
+"Solna strand": {
+"name": "ソルナ・ストランド"
+},
+"Duvbo": {
+"name": "ドゥヴボ"
+},
+"Rissne": {
+"name": "リッスネ"
+},
+"Rinkeby": {
+"name": "リンケビュー"
+},
+"Tensta": {
+"name": "テンスタ"
+},
+"Hjulsta": {
+"name": "ユルスタ"
+},
+"Husby": {
+"name": "フスビュー"
+},
+"Kista": {
+"name": "シスタ"
+},
+"Näckrosen": {
+"name": "ネックロセン"
+},
+"Hallunda": {
+"name": "ハルンダ"
+},
+"Fittja": {
+"name": "フィトシャ"
+},
+"Masmo": {
+"name": "マスモ"
+},
+"Vårby gård": {
+"name": "ヴォールビュー・ゴード"
+},
+"Vårberg": {
+"name": "ヴォールベリ"
+},
+"Skärholmen": {
+"name": "シェルホルメン"
+},
+"Sätra": {
+"name": "セトラ"
+},
+"Bredäng": {
+"name": "ブレデング"
+},
+"Mälarhöjden": {
+"name": "メラルヘイデン"
+},
+"Axelsberg": {
+"name": "アクセルスベリ"
+},
+"Örnsberg": {
+"name": "エルンスベリ"
+},
+"Aspudden": {
+"name": "アスプッデン"
+},
+"Hornstull": {
+"name": "ホルンストゥル"
+},
+"Zinkensdamm": {
+"name": "シンケンスダンム"
+},
+"Mariatorget": {
+"name": "マリアトリエト"
+},
+"Slussen": {
+"name": "スルッセン"
+},
+"Östermalmstorg": {
+"name": "エステルマルムストリ"
+},
+"Karlaplan": {
+"name": "カルラプラーン"
+},
+"Gärdet": {
+"name": "イェルデト"
+},
+"Danderyds sjukhus": {
+"name": "ダンデリュドス病院"
+},
+"Bergshamra": {
+"name": "ベリスハムラ"
+},
+"Stadion": {
+"name": "スタディオン"
+},
+"Midsommarkransen": {
+"name": "ミドソマルクランセン"
+},
+"Telefonplan": {
+"name": "テレフォンプラーン"
+},
+"Hägerstensåsen": {
+"name": "ヘゲルステンソーセン"
+},
+"Västertorp": {
+"name": "ヴェステルトルプ"
+},
+"Hässelby strand": {
+"name": "ヘッセルビュー・ストランド"
+},
+"Hässelby gård": {
+"name": "ヘッセルビュー・ゴード"
+},
+"Johannelund": {
+"name": "ヨハンネルンド"
+},
+"Blackeberg": {
+"name": "ブラッケベリ"
+},
+"Islandstorget": {
+"name": "イスランドストリエト"
+},
+"Ängbyplan": {
+"name": "エングビュプラーン"
+},
+"Brommaplan": {
+"name": "ブロマプラーン"
+},
+"Abrahamsberg": {
+"name": "アブラハムスベリ"
+},
+"Stora mossen": {
+"name": "ストゥーラ・モッセン"
+},
+"Kristineberg": {
+"name": "クリスティネベリ"
+},
+"Thorildsplan": {
+"name": "トリルドスプラーン"
+},
+"Sankt Eriksplan": {
+"name": "サンクト・エリクスプラーン"
+},
+"Hötorget": {
+"name": "ヘトリエト"
+},
+"Medborgarplatsen": {
+"name": "メドボルガルプラトセン"
+},
+"Skanstull": {
+"name": "スカンストゥル"
+},
+"Skärmarbrink": {
+"name": "シェルマルブリンク"
+},
+"Hammarbyhöjden": {
+"name": "ハマルビュヘイデン"
+},
+"Björkhagen": {
+"name": "ビエルクハゲン"
+},
+"Kärrtorp": {
+"name": "シェルトルプ"
+},
+"Bagarmossen": {
+"name": "バガルモッセン"
+},
+"Skarpnäck": {
+"name": "スカルプネック"
+},
+"Blåsut": {
+"name": "ブロースト"
+},
+"Sandsborg": {
+"name": "サンドスボリ"
+},
+"Skogskyrkogården": {
+"name": "スコグシュルコゴールデン"
+},
+"Tallkrogen": {
+"name": "タルクロゲン"
+},
+"Gubbängen": {
+"name": "グッベンゲン"
+},
+"Hökarängen": {
+"name": "ヘカレンゲン"
+},
+"Farsta": {
+"name": "ファルスタ"
+},
+"Enskede gård": {
+"name": "エンシェデ・ゴード"
+},
+"Sockenplan": {
+"name": "ソッケンプラーン"
+},
+"Svedmyra": {
+"name": "スヴェドミュラ"
+},
+"Stureby": {
+"name": "ストゥレビュー"
+},
+"Bandhagen": {
+"name": "バンドハゲン"
+},
+"Högdalen": {
+"name": "ヘグダレン"
+},
+"Rågsved": {
+"name": "ローグスヴェド"
+},
+"Alléparken": {
+"name": "アレパルケン"
+},
+"Klövervägen": {
+"name": "クレヴェルヴェーゲン"
+},
+"Smedslätten": {
+"name": "スメドスレッテン"
+},
+"Ålstensgatan": {
+"name": "オールステンスガータン"
+},
+"Ålstens gård": {
+"name": "オールステンス・ゴード"
+},
+"Höglandstorget": {
+"name": "ヘグランドストリエト"
+},
+"Olovslund": {
+"name": "オロヴスルンド"
+},
+"Nockeby torg": {
+"name": "ノッケビュー広場"
+},
+"Waldemarsudde": {
+"name": "ヴァルデマルスッデ"
+},
+"Bellmansro": {
+"name": "ベルマンスロ"
+},
+"Djurgårdsskolan": {
+"name": "ユルゴールドッスコラン"
+},
+"Liljevalchs/Gröna Lund": {
+"name": "リリエヴァルクス・グレナ・ルンド"
+},
+"Nordiska museet/Vasamuseet": {
+"name": "ノルディスカ・ムセエト・ヴァサムセエト"
+},
+"Djurgårdsbron": {
+"name": "ユルゴールドスブロン"
+},
+"Styrmansgatan": {
+"name": "ステュルマンスガータン"
+},
+"Norrmalmstorg": {
+"name": "ノルマルムストリ"
+},
+"Fridvalla": {
+"name": "フリドヴァラ"
+},
+"Heleneborgsgatan": {
+"name": "ヘレネボリスガータン"
+},
+"De Geersgatan": {
+"name": "デ・イェエルスガータン"
+},
+"Eneby centrum": {
+"name": "エネビュー・中心"
+},
+"Slåttergatan": {
+"name": "スローッテルガータン"
+},
+"Cedersborgsvägen": {
+"name": "セデルスボリスヴェーゲン"
+},
+"Hagaskolan": {
+"name": "ハガスコラン"
+},
+"Matteusskolan": {
+"name": "マッテウッスコラン"
+},
+"Norrtull": {
+"name": "ノルトゥル"
+},
+"Nya torget": {
+"name": "新広場"
+},
+"Djäkneparksskolan": {
+"name": "イェクネパルクッスコラン"
+},
+"Gustaf Adolfsplan": {
+"name": "グスタフ・アドルフスプラーン"
+},
+"Stortorget": {
+"name": "ストルトリエト"
+},
+"Söder Tull": {
+"name": "セデル・トゥル"
+},
+"Broocmansplan": {
+"name": "ブロオクマンスプラーン"
+},
+"Albrektsvägen": {
+"name": "アルブレクトスヴェーゲン"
+},
+"Ljura centrum": {
+"name": "ユラ・中心"
+},
+"Ljura spårvägsbro": {
+"name": "ユラ・スポールヴェグスブロ"
+},
+"Hageby vårdcentral": {
+"name": "ハゲビュー・ヴォールドセントラル"
+},
+"Hageby centrum": {
+"name": "ハゲビュー・中心"
+},
+"Hyvlaregatan": {
+"name": "ヒュヴラレガータン"
+},
+"Trumpetaregatan": {
+"name": "トルンペタレガータン"
+},
+"Atriumhusen": {
+"name": "アトリウムフセン"
+},
+"Ringdansens centrum": {
+"name": "リングダンセンス・中心"
+},
+"Kvarnberget": {
+"name": "クヴァルンベルゲト"
+},
+"Klockaretorpets vändplats": {
+"name": "クロッカレトルペトス・ヴェンドプラトス"
+},
+"Klockaretorpets centrum": {
+"name": "クロッカレトルペトス・中心"
+},
+"Bastuban": {
+"name": "バストゥバン"
+},
+"Sandtorp": {
+"name": "サンドトルプ"
+},
+"Skarphagsgatan": {
+"name": "スカルファグスガータン"
+},
+"Lokegatan": {
+"name": "ロケガータン"
+},
+"Vägträffen": {
+"name": "ヴェグトレッフェン"
+},
+"Strömbacken": {
+"name": "ストレンバッケン"
+},
+"Väster Tull": {
+"name": "ヴェステル・トゥル"
+},
+"Hörsalsparken": {
+"name": "ヘルサルスパルケン"
+},
+"Breda vägen": {
+"name": "ブレダ・ヴェゲン"
+},
+"Sandbyhov": {
+"name": "サンドビュホヴ"
+},
+"Rågången": {
+"name": "ローゴーンゲン"
+},
+"Vidablick": {
+"name": "ヴィダブリック"
+},
+"Östra Sjukhuset": {
+"name": "東病院"
+},
+"Tingvallsvägen": {
+"name": "ティングヴァルスヴェーゲン"
+},
+"Kaggeledstorget": {
+"name": "カッゲレドストリエト"
+},
+"Munkebäckstorget": {
+"name": "ムンケベックストリエト"
+},
+"Härlanda": {
+"name": "ヘルランダ"
+},
+"Stockholmsgatan": {
+"name": "ストックホルムスガータン"
+},
+"Redbergsplatsen": {
+"name": "レドベリスプラトセン"
+},
+"Olskrokstorget": {
+"name": "オルスクロクストリエト"
+},
+"Svingeln": {
+"name": "スヴィンゲルン"
+},
+"Ullevi Norra": {
+"name": "ウレヴィ・北"
+},
+"Drottningtorget": {
+"name": "ドロットニングトリエト"
+},
+"Brunnsparken": {
+"name": "ブルンンスパルケン"
+},
+"Stenpiren": {
+"name": "ステンピレン"
+},
+"Järntorget": {
+"name": "イェルントリエト"
+},
+"Prinsgatan": {
+"name": "プリンスガータン"
+},
+"Olivedalsgatan": {
+"name": "オリヴェダルスガータン"
+},
+"Botaniska Trädgården": {
+"name": "ボタニスカ・トレドゴールデン"
+},
+"Marklandsgatan": {
+"name": "マルクランドスガータン"
+},
+"Axel Dahlströms torg": {
+"name": "アクセル・ダルストレムス広場"
+},
+"Lantmilsgatan": {
+"name": "ラントミルスガータン"
+},
+"Nymilsgatan": {
+"name": "ニュミルスガータン"
+},
+"Musikvägen": {
+"name": "ムシクヴェーゲン"
+},
+"Positivgatan": {
+"name": "ポシティヴガータン"
+},
+"Frölunda Torg": {
+"name": "フレルンダ広場"
+},
+"Briljantgatan": {
+"name": "ブリリャントガータン"
+},
+"Smaragdgatan": {
+"name": "スマラグドガータン"
+},
+"Opaltorget": {
+"name": "オパルトリエト"
+},
+"Pumpgatan": {
+"name": "プンプガータン"
+},
+"Jubileumsparken": {
+"name": "ユビレウムスパルケン"
+},
+"Lilla Bommen": {
+"name": "リッラ・ボメン"
+},
+"Kungsportsplatsen": {
+"name": "クングスポルトスプラトセン"
+},
+"Valand": {
+"name": "ヴァランド"
+},
+"Vasaplatsen": {
+"name": "ヴァサプラトセン"
+},
+"Kapellplatsen": {
+"name": "カペルプラトセン"
+},
+"Chalmers": {
+"name": "カルメルス"
+},
+"Wavrinskys Plats": {
+"name": "ヴァヴリンシュス・プラトス"
+},
+"Doktor Fries Torg": {
+"name": "ドクトル・フリエス広場"
+},
+"Doktor Sydows Gata": {
+"name": "ドクトル・シュドヴス・ガタ"
+},
+"Saltholmen": {
+"name": "サルトルメン"
+},
+"Långedrag": {
+"name": "ローンゲドラグ"
+},
+"Hinsholmen": {
+"name": "ヒンスホルメン"
+},
+"Käringberget": {
+"name": "シェリングベルゲト"
+},
+"Tranered": {
+"name": "トラネレド"
+},
+"Hagen": {
+"name": "ハゲン"
+},
+"Nya Varvsallén": {
+"name": "新・ヴァルヴサレン"
+},
+"Kungssten": {
+"name": "クングッステン"
+},
+"Sandarna": {
+"name": "サンダルナ"
+},
+"Sannaplan": {
+"name": "サンナプラーン"
+},
+"Mariaplan": {
+"name": "マリアプラーン"
+},
+"Godhemsgatan": {
+"name": "ゴドヘムスガータン"
+},
+"Majvallen": {
+"name": "マイヴァレン"
+},
+"Fjällgatan": {
+"name": "フィエルガータン"
+},
+"Stigbergstorget": {
+"name": "スティグベリストリエト"
+},
+"Masthuggstorget": {
+"name": "マストゥッグストリエト"
+},
+"SKF": {
+"name": "SKF"
+},
+"Bellevue": {
+"name": "ベレヴエ"
+},
+"Kviberg": {
+"name": "クヴィベリ"
+},
+"Beväringsgatan": {
+"name": "ベヴェリングスガータン"
+},
+"Nymånegatan": {
+"name": "ニュモーネガータン"
+},
+"Runstavsgatan": {
+"name": "ルンスタヴスガータン"
+},
+"Kortedala Torg": {
+"name": "コルテダラ広場"
+},
+"Allhelgonakyrkan": {
+"name": "アルヘルゴナキュルカン"
+},
+"Januarigatan": {
+"name": "ヤヌアリガータン"
+},
+"Galileis Gata": {
+"name": "ガリレイス・ガタ"
+},
+"Teleskopgatan": {
+"name": "テレスコプガータン"
+},
+"Rymdtorget": {
+"name": "リュムドトリエト"
+},
+"Komettorget": {
+"name": "コメトトリエト"
+},
+"Mölndals Innerstad": {
+"name": "メルンダルス・インネルスタード"
+},
+"Mölndals sjukhus": {
+"name": "メルンダルス病院"
+},
+"Lackarebäck": {
+"name": "ラッカレベック"
+},
+"Krokslätts Fabriker": {
+"name": "クロクスレットス・ファブリケル"
+},
+"Krokslätts torg": {
+"name": "クロクスレットス広場"
+},
+"Lana": {
+"name": "ラナ"
+},
+"Varbergsgatan": {
+"name": "ヴァルベリスガータン"
+},
+"Elisedal": {
+"name": "エリセダール"
+},
+"Almedal": {
+"name": "アルメダール"
+},
+"Liseberg Södra": {
+"name": "リセベリ・南"
+},
+"Scandinavium": {
+"name": "スカンディナヴィウム"
+},
+"Ullevi Södra": {
+"name": "ウレヴィ・南"
+},
+"Nils Ericsonsplatsen": {
+"name": "ニルス・エリクソンスプラトセン"
+},
+"Sahlgrenska Huvudentré": {
+"name": "サルグレンスカ・フヴデントレ"
+},
+"Medicinaregatan": {
+"name": "メディシナレガータン"
+},
+"Seminariegatan": {
+"name": "セミナリエガータン"
+},
+"Brunnsgatan": {
+"name": "ブルンンスガータン"
+},
+"Vasa Viktoriagatan": {
+"name": "ヴァサ・ヴィクトリアガータン"
+},
+"Grönsakstorget": {
+"name": "グレンサクストリエト"
+},
+"Domkyrkan": {
+"name": "ドムキュルカン"
+},
+"Frihamnen": {
+"name": "フリハムネン"
+},
+"Hjalmar Brantingsplatsen": {
+"name": "ヤルマル・ブランティングスプラトセン"
+},
+"Vågmästareplatsen": {
+"name": "ヴォーグメスタレプラトセン"
+},
+"Wieselgrensplatsen": {
+"name": "ヴィエセルグレンスプラトセン"
+},
+"Rambergsvallen": {
+"name": "ランベリスヴァレン"
+},
+"Gropegårdsgatan": {
+"name": "グロペゴールドスガータン"
+},
+"Eketrägatan": {
+"name": "エケトレガータン"
+},
+"Sälöfjordsgatan": {
+"name": "セレフィオルドスガータン"
+},
+"Vårväderstorget": {
+"name": "ヴォールヴェデルストリエト"
+},
+"Mildvädersgatan": {
+"name": "ミルドヴェデルスガータン"
+},
+"Önskevädersgatan": {
+"name": "エンシェヴェデルスガータン"
+},
+"Friskväderstorget": {
+"name": "フリスクヴェデルストリエト"
+},
+"Väderilsgatan": {
+"name": "ヴェデリルスガータン"
+},
+"Virginsgatan": {
+"name": "ヴィルギンスガータン"
+},
+"Solrosgatan": {
+"name": "ソルロスガータン"
+},
+"Kaptensgatan": {
+"name": "カプテンスガータン"
+},
+"Chapmans Torg": {
+"name": "カプマンス広場"
+},
+"Jægerdorffsplatsen": {
+"name": "イゲルドルッフスプラトセン"
+},
+"Vagnhallen Majorna": {
+"name": "ヴァグンハレン・マヨルナ"
+},
+"Ostindiegatan": {
+"name": "オスティンディエガータン"
+},
+"Klintens Väg": {
+"name": "クリンテンス・ヴェグ"
+},
+"Högsbogatan": {
+"name": "ヘグスボガータン"
+},
+"Bokekullsgatan": {
+"name": "ボケクルスガータン"
+},
+"Berzeliigatan": {
+"name": "ベルセリイガータン"
+},
+"Hjällbo": {
+"name": "イェルボ"
+},
+"Hammarkullen": {
+"name": "ハマルクレン"
+},
+"Storås": {
+"name": "ストルオース"
+},
+"Angered Centrum": {
+"name": "アンゲレド・中心"
+},
+"Welandergatan": {
+"name": "ヴェランデルガータン"
+},
+"Töpelsgatan": {
+"name": "テペルスガータン"
+},
+"Bögatan": {
+"name": "ベガータン"
+},
+"Ekmanska": {
+"name": "エクマンスカ"
+},
+"Sankt Sigfrids Plan": {
+"name": "サンクト・シグフリドス・プラン"
+},
+"Liseberg Station": {
+"name": "リセベリ駅"
+},
+"Temperaturgatan": {
+"name": "テンペラトゥルガータン"
+},
+"Varmfrontsgatan": {
+"name": "ヴァルムフロントスガータン"
+},
+"Ejdergatan": {
+"name": "エイデルガータン"
+},
+"Aprilgatan": {
+"name": "アプリルガータン"
+},
+"Lund C": {
+"name": "ルンド・中央"
+},
+"Lund Universitetssjukhuset": {
+"name": "ルンド・ウニヴェルシテトスシュクフセト"
+},
+"Lund LTH": {
+"name": "ルンド・LTH"
+},
+"Lund Ideontorget": {
+"name": "ルンド・イデオントリエト"
+},
+"Lund Telefonplan": {
+"name": "ルンド・テレフォンプラーン"
+},
+"Lund Solbjer": {
+"name": "ルンド・ソルビエル"
+},
+"Lund Brunnshögstorget": {
+"name": "ルンド・ブルンンスヘグストリエト"
+},
+"Lund MAX IV": {
+"name": "ルンド・MAX・IV"
+},
+"Lund ESS / Science Village": {
+"name": "ルンド・ESS・ッシエンセ・ヴィラゲ"
+},
+"Andåsvallen": {
+"name": "アンドースヴァレン"
+},
+"Axelfors": {
+"name": "アクセルフォルス"
+},
+"Badabruk": {
+"name": "バダブルク"
+},
+"Bengtstorp": {
+"name": "ベングトストルプ"
+},
+"Beted": {
+"name": "ベテド"
+},
+"Blomskog": {
+"name": "ブロムスコグ"
+},
+"Bodarsjön": {
+"name": "ボダルション"
+},
+"Bottnaryd": {
+"name": "ボットナリュード"
+},
+"Brattforshyttan": {
+"name": "ブラットフォルスヒュッタン"
+},
+"Bötåberget": {
+"name": "ベトーベルゲト"
+},
+"Dalsjöfors": {
+"name": "ダルシェフォルス"
+},
+"Dingelvik": {
+"name": "ディンゲルヴィーク"
+},
+"Eldforsen": {
+"name": "エルドフォルセン"
+},
+"Essunga": {
+"name": "エッスンガ"
+},
+"Fiskarheden": {
+"name": "フィスカルヘデン"
+},
+"Fjugesta": {
+"name": "フィュゲスタ"
+},
+"Fredriksberg": {
+"name": "フレドリクスベリ"
+},
+"Gammalkroppa": {
+"name": "ガマルクロッパ"
+},
+"Gammalkroppa övre": {
+"name": "ガマルクロッパ・エヴレ"
+},
+"Gendalen": {
+"name": "イェンダレン"
+},
+"Gilserud": {
+"name": "イルセルド"
+},
+"Glissjöberg": {
+"name": "グリスシェベリ"
+},
+"Grävbacka": {
+"name": "グレヴバッカ"
+},
+"Gråtbäck": {
+"name": "グロートベック"
+},
+"Gustavsfors": {
+"name": "グスタヴスフォルス"
+},
+"Gånghester": {
+"name": "ゴーングヘステル"
+},
+"Götene": {
+"name": "ヨーテネ"
+},
+"Hallanda": {
+"name": "ハランダ"
+},
+"Hedeviken": {
+"name": "ヘデヴィケン"
+},
+"Horrmund": {
+"name": "ホルムンド"
+},
+"Humletorp": {
+"name": "フムレトルプ"
+},
+"Hästholmen": {
+"name": "ヘストルメン"
+},
+"Håberget": {
+"name": "ホーベルゲト"
+},
+"Högstrand": {
+"name": "ヘグストランド"
+},
+"Högsäter": {
+"name": "ヘグセテル"
+},
+"Istrum": {
+"name": "イストルム"
+},
+"Jämnvallen": {
+"name": "イェムンヴァレン"
+},
+"Jämshög": {
+"name": "イェムスヘグ"
+},
+"Jössefors": {
+"name": "イェッセフォルス"
+},
+"Jössefors Östra": {
+"name": "イェッセフォルス・東"
+},
+"Kaflås": {
+"name": "カフルオース"
+},
+"Kinnemalma": {
+"name": "シンネマルマ"
+},
+"Kronan": {
+"name": "クロナン"
+},
+"Kyrkudden": {
+"name": "シュルクッデン"
+},
+"Kättilsbyn": {
+"name": "シェッティルスビュン"
+},
+"Kånna": {
+"name": "コーンナ"
+},
+"Latorpsbruk": {
+"name": "ラトルプスブルク"
+},
+"Lerdala": {
+"name": "レルダラ"
+},
+"Leverhögen": {
+"name": "レヴェルヘゲン"
+},
+"Lilla Edet": {
+"name": "リッラ・エデト"
+},
+"Limedsforsen": {
+"name": "リメドスフォルセン"
+},
+"Långban": {
+"name": "ローングバン"
+},
+"Malung": {
+"name": "マルング"
+},
+"Malungs gymnasium": {
+"name": "マルングス・ユムナシウム"
+},
+"Megrinn": {
+"name": "メグリンン"
+},
+"Mjöbäck": {
+"name": "ミエベック"
+},
+"Mosstakan": {
+"name": "モッスタカン"
+},
+"Norane": {
+"name": "ノラネ"
+},
+"Nygård": {
+"name": "ニュゴールド"
+},
+"Nyhyttan": {
+"name": "ニュヒュッタン"
+},
+"Nås": {
+"name": "ノース"
+},
+"Oforsen": {
+"name": "オフォルセン"
+},
+"Salå station": {
+"name": "サルオ駅"
+},
+"Sandaholm": {
+"name": "サンダホルム"
+},
+"Sandnäs": {
+"name": "サンドネース"
+},
+"Sidertjärn": {
+"name": "シデルシェルン"
+},
+"Sillerud": {
+"name": "シレルド"
+},
+"Sjövik": {
+"name": "シェヴィーク"
+},
+"Skillingsfors": {
+"name": "シリングスフォルス"
+},
+"Skällsäter": {
+"name": "シェルセテル"
+},
+"Slutarp": {
+"name": "スルタルプ"
+},
+"Strängsered": {
+"name": "ストレングセレド"
+},
+"Suntak": {
+"name": "スンタク"
+},
+"Svensbro": {
+"name": "スヴェンスブロ"
+},
+"Särna": {
+"name": "セルナ"
+},
+"Söpple": {
+"name": "セップレ"
+},
+"Sörsjön": {
+"name": "セルション"
+},
+"Tandsjöborg": {
+"name": "タンドシェボリ"
+},
+"Tandö": {
+"name": "タンデ"
+},
+"Torhult": {
+"name": "トルフルト"
+},
+"Trehörningen": {
+"name": "トレヘルニンゲン"
+},
+"Ubbaredsby": {
+"name": "ウッバレドスビュー"
+},
+"Ulricehamn": {
+"name": "ウルリセハムン"
+},
+"Veinge": {
+"name": "ヴェインゲ"
+},
+"Vemdalen": {
+"name": "ヴェムダレン"
+},
+"Vessigebro": {
+"name": "ヴェッシゲブロ"
+},
+"Vikbäcken": {
+"name": "ヴィクベッケン"
+},
+"Vikersvik": {
+"name": "ヴィケルスヴィーク"
+},
+"Väne-Åsaka": {
+"name": "ヴェネ・オーサカ"
+},
+"Vännacka": {
+"name": "ヴェンナッカ"
+},
+"Växvik": {
+"name": "ヴェクスヴィーク"
+},
+"Älvros": {
+"name": "エルヴロス"
+},
+"Äppelbo": {
+"name": "エッペルボ"
+},
+"Åsarp": {
+"name": "オーサルプ"
+},
+"Åsebyfors": {
+"name": "オーセビュフォルス"
+},
+"Ödeshög": {
+"name": "エデスヘグ"
+},
+"Öje": {
+"name": "エイェ"
+},
+"Öjvallberget": {
+"name": "エイヴァルベルゲト"
+},
+"Örslösa": {
+"name": "エルスレサ"
+},
+"Överberg": {
+"name": "エヴェルベリ"
+},
+"Korsberga": {
+"name": "コルスベルガ"
+},
+"Östanvik": {
+"name": "エスタンヴィーク"
+},
+"Halleby": {
+"name": "ハレビュー"
+},
+"Yxviken": {
+"name": "ユクスヴィケン"
+},
+"Bergsgården": {
+"name": "ベリスゴールデン"
+},
+"Falun Norra": {
+"name": "ファルン・北"
+},
+"Göringen": {
+"name": "ヨーリンゲン"
+},
+"Dalfors": {
+"name": "ダルフォルス"
+},
+"Åssjöbo": {
+"name": "オースシェボ"
+},
+"Tungsen": {
+"name": "トゥングセン"
+},
+"Finnshögst": {
+"name": "フィンンスヘグスト"
+},
+"Skute": {
+"name": "スクテ"
+},
+"Ångsta": {
+"name": "オーングスタ"
+},
+"Norderåsen": {
+"name": "ノルデローセン"
+},
+"Voxnabruk": {
+"name": "ヴォクスナブルク"
+},
+"Voxna": {
+"name": "ヴォクスナ"
+},
+"Björvallen": {
+"name": "ビエルヴァレン"
+},
+"Munkflohögen": {
+"name": "ムンクフロヘゲン"
+},
+"Hammerdal": {
+"name": "ハメルダール"
+},
+"Homna": {
+"name": "ホムナ"
+},
+"Älmeskullen": {
+"name": "エルメスクレン"
+},
+"Gisselås": {
+"name": "イッセルオース"
+},
+"Lillboklitten": {
+"name": "リルボクリッテン"
+},
+"Flåsjön": {
+"name": "フローション"
+},
+"Stornäset": {
+"name": "ストルネセト"
+},
+"Ovanåker": {
+"name": "オヴァノーケル"
+},
+"Viksjöfors": {
+"name": "ヴィクシェフォルス"
+},
+"Kärrgruvan övre": {
+"name": "シェルグルヴァン・エヴレ"
+},
+"Rörström": {
+"name": "レルストレム"
+},
+"Blåtjärns grusgrop": {
+"name": "ブローシェルンス・グルスグロプ"
+},
+"Dala Finnhyttan": {
+"name": "ダラ・フィンンヒュッタン"
+},
+"Garpenberg": {
+"name": "ガルペンベリ"
+},
+"Månsbo": {
+"name": "モーンスボ"
+},
+"Freluga": {
+"name": "フレルガ"
+},
+"Dannemora": {
+"name": "ダンネモラ"
+},
+"Trönödal": {
+"name": "トレネダール"
+},
+"Avavikens grusgrop": {
+"name": "アヴァヴィケンス・グルスグロプ"
+},
+"Bocktjärn": {
+"name": "ボックシェルン"
+},
+"Granberget": {
+"name": "グランベルゲト"
+},
+"Gustavsholm": {
+"name": "グスタヴスホルム"
+},
+"Holmsele": {
+"name": "ホルムセレ"
+},
+"Holmsele hamn": {
+"name": "ホルムセレ港"
+},
+"Iggejaur": {
+"name": "イッゲヤウル"
+},
+"Kronsågen": {
+"name": "クロンソーゲン"
+},
+"Kusfors": {
+"name": "クスフォルス"
+},
+"Kvarnbränna": {
+"name": "クヴァルンブレンナ"
+},
+"Nasviken": {
+"name": "ナスヴィケン"
+},
+"Porjusfallen": {
+"name": "ポリュスファレン"
+},
+"Saxvattnet": {
+"name": "サクスヴァットネト"
+},
+"Utterträsk": {
+"name": "ウッテルトレスク"
+},
+"Vaikijaur": {
+"name": "ヴァイキヤウル"
+},
+"Åmål": {
+"name": "オーモール"
+},
+"Kärrgruvan": {
+"name": "シェルグルヴァン"
+},
+"Svartvik": {
+"name": "スヴァルトヴィーク"
+},
+"Vilan": {
+"name": "ヴィラン"
+},
+"Munkedals hamn": {
+"name": "ムンケダルス港"
+},
+"Buffalo Spring": {
+"name": "ブッファロ・スプリング"
+},
+"Main Street": {
+"name": "マイン・ストレエト"
+},
+"Old Mexico": {
+"name": "オルド・メクシコ"
+},
+"Eken": {
+"name": "エケン"
+},
+"Hesselby": {
+"name": "ヘッセルビュー"
+},
+"Kambshagtorp": {
+"name": "カンブスハグトルプ"
+},
+"Munkebos": {
+"name": "ムンケボス"
+},
+"Nygårds": {
+"name": "ニュゴールドス"
+},
+"Roma": {
+"name": "ロマ"
+},
+"Roma Kungsgård": {
+"name": "ロマ・クングスゴールド"
+},
+"Tule": {
+"name": "トゥレ"
+},
+"Alnarp": {
+"name": "アルナルプ"
+},
+"Flädie": {
+"name": "フレディエ"
+},
+"Lönsboda": {
+"name": "レンスボダ"
+},
+"Vilshult": {
+"name": "ヴィルスフルト"
+},
+"Slakthusområdet": {
+"name": "スラクトゥソムローデト"
+},
+"Svingeln södra": {
+"name": "スヴィンゲルン・南"
+},
+"Kråkviken": {
+"name": "クロークヴィケン"
+},
+"Strömsnäsbruk": {
+"name": "ストレムスネスブルク"
+},
+"Svärdlång": {
+"name": "スヴェルドローング"
+},
+"Sånna": {
+"name": "ソーンナ"
+},
+"Teckomatorp": {
+"name": "テッコマトルプ"
+},
+"Traryd": {
+"name": "トラリュード"
+},
+"Högfors": {
+"name": "ヘグフォルス"
+},
+"Mimerlaven": {
+"name": "ミメルラヴェン"
+},
+"Norberg": {
+"name": "ノルベリ"
+},
+"Luleå C": {
+"name": "ルレオ・中央"
+},
+"Mora": {
+"name": "モラ"
+},
+"Kyrkeryd": {
+"name": "シュルケリュード"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（スウェーデン）",
+"radius": 99.0,
+"other": "名前の登録がない廃線（スウェーデン）",
+"cities": [
+[
+"名前の登録がない廃線（スウェーデン・スコーネ）",
+13.5,
+55.8
+],
+[
+"名前の登録がない廃線（スウェーデン・スモーランド・エーランド）",
+15.3,
+57.1
+],
+[
+"名前の登録がない廃線（スウェーデン・ヨーテボリ・ヴェステルイェートランド）",
+12.9,
+58.0
+],
+[
+"名前の登録がない廃線（スウェーデン・エステルイェートランド）",
+15.6,
+58.4
+],
+[
+"名前の登録がない廃線（スウェーデン・ゴットランド島）",
+18.5,
+57.5
+],
+[
+"名前の登録がない廃線（スウェーデン・ストックホルム・ウプサラ）",
+17.9,
+59.6
+],
+[
+"名前の登録がない廃線（スウェーデン・セルムランド・ネルケ）",
+16.0,
+59.1
+],
+[
+"名前の登録がない廃線（スウェーデン・ヴェルムランド）",
+13.3,
+59.7
+],
+[
+"名前の登録がない廃線（スウェーデン・ダーラナ・ベリスラーゲン）",
+15.0,
+60.3
+],
+[
+"名前の登録がない廃線（スウェーデン・イェヴレ・ヘルシングランド）",
+16.6,
+61.3
+],
+[
+"名前の登録がない廃線（スウェーデン・ノルランド）",
+18.5,
+64.0
+]
+]
+}
+]
+}

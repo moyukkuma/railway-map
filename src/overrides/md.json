@@ -1,0 +1,1030 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"1435 mm": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Abaclia - Cantemir tronson feroviar": {
+"name": "アバクリア〜カンテミル線",
+"color": "#52822b",
+"text": "アバクリアとカンテミルを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Basarabeasca-Abaclia (2)": {
+"name": "バサラベアスカ〜アバクリア線",
+"color": "#5f1ead",
+"text": "バサラベアスカとアバクリアを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Bender/Tighina-Galați tronson feroviar": {
+"name": "ベンデル・ティギナ〜ガラツィ線",
+"color": "#658a22",
+"text": "ベンデル・ティギナとガラツィを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Bălți - Cobasna tronson feroviar": {
+"name": "バルツィ〜コバスナ線",
+"color": "#8a2229",
+"text": "バルツィとコバスナを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Bălți - Ocnita tronson feroviar": {
+"name": "バルツィ〜オクニタ線",
+"color": "#1e7a5b",
+"text": "バルツィとオクニタを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Bălți - Ungheni tronson feroviar": {
+"name": "バルツィ〜ウンゲニ線",
+"color": "#2d962b",
+"text": "バルツィとウンゲニを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Cantemir - Falciu tronson feroviar": {
+"name": "カンテミル〜ファルチュ線",
+"color": "#9f2129",
+"text": "カンテミルとファルチュを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Cantemir - Giurgiulești tronson feroviar": {
+"name": "カンテミル〜ジュルジュレシュティ線",
+"color": "#84a41d",
+"text": "カンテミルとジュルジュレシュティを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Chișinău - Bender tronson feroviar": {
+"name": "キシナウ〜ベンデル線",
+"color": "#9c28a3",
+"text": "キシナウとベンデルを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Chișinău - Ungheni tronson feroviar": {
+"name": "キシナウ〜ウンゲニ線（ルーマニア方面）",
+"color": "#2a6ab0",
+"text": "ルーマニアのヤシへ行く、1875年に開業した線です。国境のウンゲニで、広い線路の幅から、標準の幅にかえます。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Criva - Lipcani": {
+"name": "クリヴァ〜リプカニ線",
+"color": "#8a1874",
+"text": "クリヴァとリプカニを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Criva - Lipcani tronson feroviar": {
+"name": "クリヴァ〜リプカニ線",
+"color": "#8a1874",
+"text": "クリヴァとリプカニを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"I": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"II": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kornešti - Pîrliţa (II)": {
+"name": "コルネティ〜プルリツァ線",
+"color": "#8c356b",
+"text": "コルネティとプルリツァを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Medveja - Lipcani tronson feroviar": {
+"name": "メドヴェジャ〜リプカニ線",
+"color": "#2a6e60",
+"text": "メドヴェジャとリプカニを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Ocniţa - Otaci tronson feroviar": {
+"name": "オクニツァ〜オタチ線",
+"color": "#225476",
+"text": "オクニツァとオタチを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Ocniţa - Sokireani tronson feroviar": {
+"name": "オクニツァ〜ソキレアニ線",
+"color": "#2c3d76",
+"text": "オクニツァとソキレアニを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Rediul Mare - Brătuşeni tronson feroviar": {
+"name": "レディウル・マーレ〜ブラトゥシェニ線",
+"color": "#8f1e2c",
+"text": "レディウル・マーレとブラトゥシェニを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Revaca - Chişinău (I)": {
+"name": "レヴァカ〜キシナウ線",
+"color": "#6d2276",
+"text": "レヴァカとキシナウを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Revaca - Chișinău (I)": {
+"name": "レヴァカ〜キシナウ線",
+"color": "#6d2276",
+"text": "レヴァカとキシナウを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Revaca - Căinari tronson feroviar": {
+"name": "レヴァカ〜カイナリ線",
+"color": "#26726b",
+"text": "レヴァカとカイナリを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Бендеры - Кучурган": {
+"name": "ベンデル〜ティラスポリ〜クチュルガン線（トランスニストリア）",
+"color": "#a04a5a",
+"text": "1871年に開業した、ウクライナのオデーサへ行く線です。モルドバから離れて動いている「沿ドニエストル」の土地を通ります。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Перегін Кучурган (Одеська залізниця України) - Новосавицька (Молдовська залізниця - CFM) (I)": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Перегін Кучурган (Одеська залізниця України) - Новосавицька (Молдовська залізниця - CFM) (II)": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Перегін Кучурган (Одеська залізниця України) - Новосавицька (Придністровська залізнція) (II)": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Сокиряни (УЗ) - Ocniţa (CFM)": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Buncăr de primire": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Cale ferată demontată": {
+"name": "そのほかの廃線（モルドバ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Calea de descărcare": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Calea de descărcare a materialelor în vrac": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Calea de scurgere": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Calea macaralei portante": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Cântare de vagon": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Demontată": {
+"name": "そのほかの廃線（モルドバ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Descărcare pasaj": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Macara feroviar": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pasaj de descărcare": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pasaj pentru descărcare": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Răuţel - Glodeni tronson feroviar": {
+"name": "ラウツェル〜グロデニ線",
+"color": "#822097",
+"text": "ラウツェルとグロデニを結ぶ線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Scurgere pasaj": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Secția 603 Bârlad - Fălciu Nord/Prut": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Trenul de incendiu": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tronson feroviar catre Centrala Termoelectrica Cuciurgan": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunel distrus": {
+"name": "そのほかの廃線（モルドバ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"calea macaralei": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"cântare de vagon": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"demontată": {
+"name": "そのほかの廃線（モルドバ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Șina macaralei": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Вагонные весы": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Попелюхи - Студена - Кам'янка": {
+"name": "ポペリュヒ〜ストゥデナ〜カムヤンカ線",
+"color": "#96322b",
+"text": "ポペリュヒとカムヤンカを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Moldova - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Moldova"
+]
+]
+},
+"Разгрузочная эстакада": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"вагонные весы": {
+"name": "短い線・近道の線（モルドバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"разобр.": {
+"name": "そのほかの廃線（モルドバ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+}
+},
+"stations": {
+"Giurgiuleşti": {
+"name": "ジュルジュレシュティ"
+},
+"Abaclia": {
+"name": "アバクリア"
+},
+"6 Km": {
+"name": "6・クム"
+},
+"Cioc-Maidan": {
+"name": "チョク・マイダン"
+},
+"Bașcalia": {
+"name": "バシュカリア"
+},
+"Ciucur-Mingir": {
+"name": "チュクル・ミンジル"
+},
+"Komrat": {
+"name": "コムラト"
+},
+"Dezghingea": {
+"name": "デズギンジャ"
+},
+"Cenac": {
+"name": "チェナク"
+},
+"Hîrtop": {
+"name": "フルトプ"
+},
+"Băiuș": {
+"name": "バイウシュ"
+},
+"Iargara": {
+"name": "イアルガラ"
+},
+"72 Km": {
+"name": "72・クム"
+},
+"Cuporani": {
+"name": "クポラニ"
+},
+"Hănăseni": {
+"name": "ハナセニ"
+},
+"Tătărești": {
+"name": "タタレシュティ"
+},
+"Prut": {
+"name": "プルト"
+},
+"174 Km": {
+"name": "174・クム"
+},
+"200 Km": {
+"name": "200・クム"
+},
+"208 Km": {
+"name": "208・クム"
+},
+"Basarabeasca": {
+"name": "バサラベアスカ"
+},
+"Beșchioz": {
+"name": "ベシュキオズ"
+},
+"Cazaclia": {
+"name": "カザクリア"
+},
+"Chiriet-Lunga": {
+"name": "キリエト・ルンガ"
+},
+"Chiriutnea (Corten)": {
+"name": "キリウトネア"
+},
+"Ciadîr-Lunga": {
+"name": "チャドゥル・ルンガ"
+},
+"Culma": {
+"name": "クルマ"
+},
+"Cuza-Vodă": {
+"name": "クザ・ヴォダ"
+},
+"Etulia": {
+"name": "エトゥリア"
+},
+"Greceni": {
+"name": "グレチェニ"
+},
+"Joltai": {
+"name": "ジョルタイ"
+},
+"Taraclia": {
+"name": "タラクリア"
+},
+"Valul Roman": {
+"name": "ヴァルル・ロマン"
+},
+"Vulcănești": {
+"name": "ヴルカネシュティ"
+},
+"111 Km": {
+"name": "111・クム"
+},
+"Iserlia": {
+"name": "イセルリア"
+},
+"Ivanovca": {
+"name": "イヴァノヴカ"
+},
+"Cimișlia": {
+"name": "チミシュリア"
+},
+"Selemet": {
+"name": "セレメト"
+},
+"Satul Nou": {
+"name": "サトゥル・ノウ"
+},
+"Ciuflești": {
+"name": "チュフレシュティ"
+},
+"89 Km": {
+"name": "89・クム"
+},
+"Zloți": {
+"name": "ズロツィ"
+},
+"Cărbuna": {
+"name": "カルブナ"
+},
+"63 Km": {
+"name": "63・クム"
+},
+"Căinari": {
+"name": "カイナリ"
+},
+"Coşcalia": {
+"name": "コシュカリア"
+},
+"Sălcuţa": {
+"name": "サルクツァ"
+},
+"Zaim": {
+"name": "ザイム"
+},
+"37 Km": {
+"name": "37・クム"
+},
+"Căuşeni": {
+"name": "カウシェニ"
+},
+"Chircăiești": {
+"name": "キルカイエシュティ"
+},
+"Hagimus": {
+"name": "ハジムス"
+},
+"Suvorovo": {
+"name": "スヴォロヴォ"
+},
+"Шёлковый Комбинат": {
+"name": "ショルコヴィー・コンビナト"
+},
+"Бендеры-1": {
+"name": "ベンデル・1"
+},
+"Колбасная": {
+"name": "コルバスナヤ"
+},
+"Воронково": {
+"name": "ヴォロンコヴォ"
+},
+"Рыбница": {
+"name": "ルブニツァ"
+},
+"120 Km": {
+"name": "120・クム"
+},
+"Mateuți": {
+"name": "マテウツィ"
+},
+"Lipceni": {
+"name": "リプチェニ"
+},
+"106 Km": {
+"name": "106・クム"
+},
+"Șoldănești": {
+"name": "ショルダネシュティ"
+},
+"Olișcani": {
+"name": "オリシュカニ"
+},
+"Cobîlnea": {
+"name": "コブルネア"
+},
+"Cuhurești": {
+"name": "クフレシュティ"
+},
+"Unchitești": {
+"name": "ウンキテシュティ"
+},
+"Pohoarna": {
+"name": "ポホアルナ"
+},
+"Rogojeni": {
+"name": "ロゴジェニ"
+},
+"Coșernița": {
+"name": "コシェルニツァ"
+},
+"Țîra": {
+"name": "ツラ"
+},
+"Ghindești": {
+"name": "ギンデシュティ"
+},
+"Gura Camencii": {
+"name": "グラ・カメンチイ"
+},
+"Florești": {
+"name": "フロレシュティ"
+},
+"Mărculești": {
+"name": "マルクレシュティ"
+},
+"Gura Căinarului": {
+"name": "グラ・カイナルルイ"
+},
+"Putinești": {
+"name": "プティネシュティ"
+},
+"Alexăndreni": {
+"name": "アレクサンドレニ"
+},
+"Elizaveta": {
+"name": "エリザヴェタ"
+},
+"Ocnița": {
+"name": "オクニツァ"
+},
+"172 km": {
+"name": "172km地点"
+},
+"Grinăuți": {
+"name": "グリナウツィ"
+},
+"Rediul Mare": {
+"name": "レディウル・マーレ"
+},
+"154 Km": {
+"name": "154・クム"
+},
+"Dondușeni": {
+"name": "ドンドゥシェニ"
+},
+"Tîrnova": {
+"name": "トゥルノヴァ"
+},
+"Ghizdita": {
+"name": "ギズディタ"
+},
+"124 Km": {
+"name": "124・クム"
+},
+"Drochia": {
+"name": "ドロキア"
+},
+"113 Km": {
+"name": "113・クム"
+},
+"Sofia": {
+"name": "ソフィア"
+},
+"101 Km": {
+"name": "101・クム"
+},
+"Pelinia (localitate-stație de cale ferată)": {
+"name": "ペリニア"
+},
+"Bălți-Slobozia": {
+"name": "バルツィ・スロボジア"
+},
+"Ungheni": {
+"name": "ウンゲニ"
+},
+"Berești": {
+"name": "ベレシュティ"
+},
+"Zagarancea": {
+"name": "ザガランチャ"
+},
+"Semeni": {
+"name": "セメニ"
+},
+"Petrești": {
+"name": "ペトレシュティ"
+},
+"Medeleni": {
+"name": "メデレニ"
+},
+"Buciumeni": {
+"name": "ブチュメニ"
+},
+"23 Km": {
+"name": "23・クム"
+},
+"Cioropcanii Noi": {
+"name": "チョロプカニイ・ノイ"
+},
+"Stolniceni": {
+"name": "ストルニチェニ"
+},
+"Scumpia": {
+"name": "スクンピア"
+},
+"Sărata Veche": {
+"name": "サラタ・ヴェケ"
+},
+"Fălești": {
+"name": "ファレシュティ"
+},
+"51 Km": {
+"name": "51・クム"
+},
+"Catranic": {
+"name": "カトラニク"
+},
+"Hiliuți": {
+"name": "ヒリウツィ"
+},
+"Sovhoz": {
+"name": "ソヴホズ"
+},
+"Răuțel": {
+"name": "ラウツェル"
+},
+"75 Km": {
+"name": "75・クム"
+},
+"Bălți Oraș": {
+"name": "バルツィ・市内"
+},
+"Post 8 km": {
+"name": "ポスト・8・クム"
+},
+"Prut-2": {
+"name": "プルト・2"
+},
+"Stoianovca": {
+"name": "ストイアノヴカ"
+},
+"Gheltosu": {
+"name": "ゲルトス"
+},
+"Flămînda": {
+"name": "フラムンダ"
+},
+"Gotești": {
+"name": "ゴテシュティ"
+},
+"Chircani": {
+"name": "キルカニ"
+},
+"26 Km": {
+"name": "26・クム"
+},
+"Zîrnești": {
+"name": "ズルネシュティ"
+},
+"Cahul": {
+"name": "カフル"
+},
+"44 Km": {
+"name": "44・クム"
+},
+"Chirhanii Vechi": {
+"name": "キルハニイ・ヴェキ"
+},
+"Pașcani": {
+"name": "パシュカニ"
+},
+"Manta": {
+"name": "マンタ"
+},
+"Vadul-lui-Isac": {
+"name": "ヴァドゥル・ルイ・イサク"
+},
+"Colibași": {
+"name": "コリバシ"
+},
+"Brînza": {
+"name": "ブルンザ"
+},
+"Văleni": {
+"name": "ヴァレニ"
+},
+"Slobozia-Mare": {
+"name": "スロボジア・マーレ"
+},
+"Cîșlița-Prut": {
+"name": "クシュリツァ・プルト"
+},
+"Бендеры-2": {
+"name": "ベンデル・2"
+},
+"Bender-3": {
+"name": "ベンデル・3"
+},
+"Varnița": {
+"name": "ヴァルニツァ"
+},
+"Cartierul de Nord": {
+"name": "カルティエルル・デ・北"
+},
+"Postul de călătorie 1501 Km": {
+"name": "ポストゥル・デ・カラトリエ・1501・クム"
+},
+"P.o. 1503 Km": {
+"name": "ポ・1503・クム"
+},
+"Satul Calfa": {
+"name": "サトゥル・カルファ"
+},
+"Calfa": {
+"name": "カルファ"
+},
+"Roșcani": {
+"name": "ロシュカニ"
+},
+"Bulboaca": {
+"name": "ブルボアカ"
+},
+"Anenii-Noi": {
+"name": "アネニイ・ノイ"
+},
+"Socoleni": {
+"name": "ソコレニ"
+},
+"Jemciug": {
+"name": "ジェムチュグ"
+},
+"Chirca": {
+"name": "キルカ"
+},
+"Mereni": {
+"name": "メレニ"
+},
+"Sîngera": {
+"name": "スンジェラ"
+},
+"Chișinău": {
+"name": "キシナウ"
+},
+"Chișinău-2": {
+"name": "キシナウ・2"
+},
+"Chișinău-3 (S.T.V.C. - direcția Bender)": {
+"name": "キシナウ・3"
+},
+"Revaca": {
+"name": "レヴァカ"
+},
+"Unțești": {
+"name": "ウンツェシュティ"
+},
+"Nicolaevca": {
+"name": "ニコラエヴカ"
+},
+"1646 Km": {
+"name": "1646・クム"
+},
+"Pîrlița": {
+"name": "プルリツァ"
+},
+"Bumbăta": {
+"name": "ブンバタ"
+},
+"1636 Km": {
+"name": "1636・クム"
+},
+"Cornești": {
+"name": "コルネシュティ"
+},
+"Bahmut": {
+"name": "バフムト"
+},
+"Sipoteni": {
+"name": "シポテニ"
+},
+"Călărași": {
+"name": "カララシ"
+},
+"Pitușca": {
+"name": "ピトゥシュカ"
+},
+"Bucovăț": {
+"name": "ブコヴァツ"
+},
+"Pănășești": {
+"name": "パナシェシュティ"
+},
+"Strășeni": {
+"name": "ストラシェニ"
+},
+"Romașka": {
+"name": "ロマシュカ"
+},
+"Plajă": {
+"name": "プラジャ"
+},
+"Ghidighici": {
+"name": "ギディギチ"
+},
+"Pruncul": {
+"name": "プルンクル"
+},
+"Lipcani": {
+"name": "リプカニ"
+},
+"68 Km": {
+"name": "68・クム"
+},
+"Criva": {
+"name": "クリヴァ"
+},
+"B.P. 61 Km": {
+"name": "ブプ・61・クム"
+},
+"Visterniceni": {
+"name": "ヴィステルニチェニ"
+},
+"Varticauți": {
+"name": "ヴァルティカウツィ"
+},
+"Medveja": {
+"name": "メドヴェジャ"
+},
+"Otaci": {
+"name": "オタチ"
+},
+"Vălcineț": {
+"name": "ヴァルチネツ"
+},
+"202 Km": {
+"name": "202・クム"
+},
+"Verejeni": {
+"name": "ヴェレジェニ"
+},
+"193 Km": {
+"name": "193・クム"
+},
+"Naslavcea": {
+"name": "ナスラヴチャ"
+},
+"Gîrbova": {
+"name": "グルボヴァ"
+},
+"Brătușeni": {
+"name": "ブラトゥシェニ"
+},
+"Chișinău-3 (S.T.V.C. - direcția Chișinău)": {
+"name": "キシナウ・3"
+},
+"Pervomaisc": {
+"name": "ペルヴォマイスク"
+},
+"34 Km": {
+"name": "34・クム"
+},
+"Gangura": {
+"name": "ガングラ"
+},
+"Bălțați": {
+"name": "バルツァツィ"
+},
+"Dobrogea": {
+"name": "ドブロジャ"
+},
+"Parc Revaca": {
+"name": "レヴァカ公園"
+},
+"Новосавицкая": {
+"name": "ノヴォサヴィツカヤ"
+},
+"Тирасполь": {
+"name": "チラスポリ"
+},
+"Parcani": {
+"name": "パルカニ"
+},
+"Glodeni": {
+"name": "グロデニ"
+},
+"Ливада": {
+"name": "リヴァダ"
+},
+"Каменка-Днестровская": {
+"name": "カメンカ・ドネストロフスカヤ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

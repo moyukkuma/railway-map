@@ -1,0 +1,887 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Geležinkelio (Žaliasis) tiltas": {
+"name": "短い線・近道の線（リトアニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kaišiadorys - Radviliškis railway line": {
+"name": "カイシャドリース〜ラドヴィリシュキス線",
+"color": "#267266",
+"text": "カイシャドリースとラドヴィリシュキスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Kauno geležinkelio tunelis": {
+"name": "短い線・近道の線（リトアニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kauno krovininių traukinių aplinkkelis": {
+"name": "カウナスの街をよける貨物線",
+"color": "#7a8a9a",
+"text": "街の中と、昔のトンネルをよけて走るための線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Kena - Маладзечна": {
+"name": "ケナ〜マラドゼチナ線",
+"color": "#a36528",
+"text": "ケナとマラドゼチナを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Klaipėda - Pagėgiai": {
+"name": "クライペダ〜パゲーギャイ線",
+"color": "#537622",
+"text": "クライペダとパゲーギャイを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Kretinga - Kužiai railway line": {
+"name": "クレティンガ〜クジャイ線",
+"color": "#28a390",
+"text": "クレティンガとクジャイを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Kyviškės - Valčiūnai": {
+"name": "キーヴィシュケース〜ヴァルチューナイ線",
+"color": "#70298e",
+"text": "キーヴィシュケースとヴァルチューナイを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Pagėgiai – Šilėnai": {
+"name": "パゲーギャイ〜シレーナイ線",
+"color": "#7e1a3f",
+"text": "パゲーギャイとシレーナイを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Rail Baltica": {
+"name": "レール・バルティカ（カウナス〜ポーランド国境）",
+"color": "#e0402a",
+"text": "線路の幅1435mmの、ポーランドへつながる線です。2015年に最初の区間ができました。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+],
+"future": "速く走れるようにする工事が続いています。"
+},
+"Vilnius - Kena": {
+"name": "ヴィリニュス〜ケナ線",
+"color": "#6c9720",
+"text": "ヴィリニュスとケナを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Šiauliai - Obeliai": {
+"name": "シャウレイ〜オベリャイ線",
+"color": "#188a5c",
+"text": "シャウレイとオベリャイを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Мінск - Маладзечна - Гудагай - Вільня": {
+"name": "ミンスク〜グダガイ〜ヴィルニャ線",
+"color": "#511a93",
+"text": "ミンスクとヴィルニャを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Saint Petersburg – Warsaw Railway": {
+"name": "サンクトペテルブルク〜ワルシャワ鉄道（トゥルマンタス〜ヴィリニュス〜ヴァレナ）",
+"color": "#8a4a5a",
+"text": "ロシアの都とワルシャワを結んだ、1862年に全部が開業した線です。リトアニアで最初の鉄道です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Aleksoto funikulierius": {
+"name": "短い線・近道の線（リトアニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Aukštaitijos siaurukas": {
+"name": "アウクシュタイティヤの狭軌鉄道（パネヴェジース〜アニークシュチャイ〜ルビキャイ）",
+"color": "#2a8a4a",
+"text": "線路の幅750mmの、ヨーロッパでもとくに長い、昔の小さな鉄道です。観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Buvusi Smiltynės siauruko trasa": {
+"name": "クライペダ（メーメル）のまわりのドイツ時代の小さな鉄道",
+"color": "#8a7a5a",
+"text": "ドイツの土地だった時代に造られた、狭い線路の鉄道です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Gedimino kalno funikulierius": {
+"name": "短い線・近道の線（リトアニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Geležinkelio tilto statinių kompleksas": {
+"name": "そのほかの廃線（リトアニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Jonava - Rizgonys railway line": {
+"name": "ヨナヴァ〜リズゴニース線",
+"color": "#269b89",
+"text": "ヨナヴァとリズゴニースを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Kauno tramvajus": {
+"name": "カウナスの路面電車（計画）",
+"color": "#8a9ac0",
+"text": "新しい路面電車を走らせる計画です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Kauno tunelio aplinkkelis": {
+"name": "カウナスの街をよける貨物線",
+"color": "#7a8a9a",
+"text": "街の中と、昔のトンネルをよけて走るための線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Kleinbahn Pogegen–Schmalleningken": {
+"name": "クライペダ（メーメル）のまわりのドイツ時代の小さな鉄道",
+"color": "#8a7a5a",
+"text": "ドイツの土地だった時代に造られた、狭い線路の鉄道です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Kleinbahn Tilsit–Mikieten": {
+"name": "そのほかの廃線（リトアニア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Mažeikiai – Vainiauda – Priekulė": {
+"name": "マジェイキャイ〜ヴァイニャウダ〜プリエクレー線",
+"color": "#9c231b",
+"text": "マジェイキャイとプリエクレーを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Memeler Kleinbahn": {
+"name": "クライペダ（メーメル）のまわりのドイツ時代の小さな鉄道",
+"color": "#8a7a5a",
+"text": "ドイツの土地だった時代に造られた、狭い線路の鉄道です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Palemonas - Gaižiūnai railway line": {
+"name": "パレモナス〜ガイジューナイ線",
+"color": "#8f8d1e",
+"text": "パレモナスとガイジューナイを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Petrašiūnai - Radviliškis railway line": {
+"name": "ペトラシューナイ〜ラドヴィリシュキス線",
+"color": "#7b3285",
+"text": "ペトラシューナイとラドヴィリシュキスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Rail Baltica (approximate route)": {
+"name": "レール・バルティカ（ラトビア方面〜カウナス・計画）",
+"color": "#e0705a",
+"text": "バルト三国を南北に通る、新しい高速線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+],
+"future": "2030年の開業をめざしています。"
+},
+"Siaurukas": {
+"name": "アウクシュタイティヤの狭軌鉄道（パネヴェジース〜アニークシュチャイ〜ルビキャイ）",
+"color": "#2a8a4a",
+"text": "線路の幅750mmの、ヨーロッパでもとくに長い、昔の小さな鉄道です。観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Taravimo laboratorija": {
+"name": "短い線・近道の線（リトアニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Šeštokai - Alytus railway line": {
+"name": "シェシュトカイ〜アリートゥス線",
+"color": "#9e2d73",
+"text": "シェシュトカイとアリートゥスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Lithuania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lithuania"
+]
+]
+},
+"Žaliakalnio funikulierius": {
+"name": "短い線・近道の線（リトアニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+}
+},
+"stations": {
+"Gaižiūnai": {
+"name": "ガイジューナイ"
+},
+"Kaišiadorys": {
+"name": "カイシャドリース"
+},
+"Livintai": {
+"name": "リヴィンタイ"
+},
+"Jonava": {
+"name": "ヨナヴァ"
+},
+"Žeimiai": {
+"name": "ジェイミャイ"
+},
+"Lukšiai": {
+"name": "ルクシャイ"
+},
+"Šilainiai": {
+"name": "シライニャイ"
+},
+"Baisogala": {
+"name": "バイソガラ"
+},
+"Dotnuva": {
+"name": "ドトヌヴァ"
+},
+"Gimbogala": {
+"name": "ギンボガラ"
+},
+"Gudžiūnai": {
+"name": "グジューナイ"
+},
+"Kėdainiai": {
+"name": "ケーダイニャイ"
+},
+"Palemonas": {
+"name": "パレモナス"
+},
+"Šumskas": {
+"name": "シュムスカス"
+},
+"Klaipėda": {
+"name": "クライペダ"
+},
+"Rimkai": {
+"name": "リムカイ"
+},
+"Gružeikiai": {
+"name": "グルジェイキャイ"
+},
+"Dituva": {
+"name": "ディトゥヴァ"
+},
+"Priekulė": {
+"name": "プリエクレー"
+},
+"Vilkyčiai": {
+"name": "ヴィルキーチャイ"
+},
+"Kukorai": {
+"name": "クコライ"
+},
+"Šilutė": {
+"name": "シルテー"
+},
+"Pagėgiai": {
+"name": "パゲーギャイ"
+},
+"Kūlupėnai": {
+"name": "クールペーナイ"
+},
+"Šateikiai": {
+"name": "シャテイキャイ"
+},
+"Plungė": {
+"name": "プルンゲー"
+},
+"Tarvainiai": {
+"name": "タルヴァイニャイ"
+},
+"Lieplaukė": {
+"name": "リエプラウケー"
+},
+"Telšiai": {
+"name": "テルシャイ"
+},
+"Dūseikiai": {
+"name": "ドゥーセイキャイ"
+},
+"Tryškiai": {
+"name": "トリーシュキャイ"
+},
+"Raudėnai": {
+"name": "ラウデーナイ"
+},
+"Pavenčiai": {
+"name": "パヴェンチャイ"
+},
+"Kužiai": {
+"name": "クジャイ"
+},
+"Juodšiliai": {
+"name": "ユオドシリャイ"
+},
+"Šilėnai": {
+"name": "シレーナイ"
+},
+"Mankiškiai": {
+"name": "マンキシュキャイ"
+},
+"Jonaitiškiai": {
+"name": "ヨナイティシュキャイ"
+},
+"Tytuvėnai": {
+"name": "ティートゥヴェーナイ"
+},
+"Lyduvėnai": {
+"name": "リードゥヴェーナイ"
+},
+"Viduklė": {
+"name": "ヴィドゥクレー"
+},
+"Varlaukis LG": {
+"name": "ヴァルラウキス・LG"
+},
+"Tauragės Geležinkelio stotis": {
+"name": "タウラゲース・ゲレジンケリョ駅"
+},
+"Lauksargiai LG": {
+"name": "ラウクサルギャイ・LG"
+},
+"Mockava": {
+"name": "モツカヴァ"
+},
+"Šeštokai": {
+"name": "シェシュトカイ"
+},
+"Kalvarija": {
+"name": "カルヴァリヤ"
+},
+"Turgalaukis": {
+"name": "トゥルガラウキス"
+},
+"Marijampolė": {
+"name": "マリヤンポレー"
+},
+"Būdviečiai": {
+"name": "ブードヴィエチャイ"
+},
+"Vinčai": {
+"name": "ヴィンチャイ"
+},
+"Bebruliškė": {
+"name": "ベブルリシュケー"
+},
+"Kazlų Rūda": {
+"name": "カズルー・ルーダ"
+},
+"Jūrė": {
+"name": "ユーレー"
+},
+"Pabališkiai": {
+"name": "パバリシュキャイ"
+},
+"Mauručiai": {
+"name": "マウルチャイ"
+},
+"Garliava": {
+"name": "ガルリャヴァ"
+},
+"Pavilnys": {
+"name": "パヴィルニース"
+},
+"Naujoji Vilnia": {
+"name": "ナウヨイ・ヴィルニャ"
+},
+"Elektrinių traukinių depas-2": {
+"name": "エレクトリニュー・トラウキニュー・デパス・2"
+},
+"Kena": {
+"name": "ケナ"
+},
+"Pakenė": {
+"name": "パケネー"
+},
+"Obeliai": {
+"name": "オベリャイ"
+},
+"Tindžiuliai": {
+"name": "ティンジュリャイ"
+},
+"Kupiškis": {
+"name": "クピシュキス"
+},
+"Radžiūnai": {
+"name": "ラジューナイ"
+},
+"Bygailiai": {
+"name": "ビーガイリャイ"
+},
+"Karsakiškis": {
+"name": "カルサキシュキス"
+},
+"Panevėžys": {
+"name": "パネヴェジース"
+},
+"Gustonys": {
+"name": "グストニース"
+},
+"Labučiai": {
+"name": "ラブチャイ"
+},
+"Laba": {
+"name": "ラバ"
+},
+"Šeduva": {
+"name": "シェドゥヴァ"
+},
+"Radviliškis": {
+"name": "ラドヴィリシュキス"
+},
+"Durpynas": {
+"name": "ドゥルピーナス"
+},
+"Kutiškiai": {
+"name": "クティシュキャイ"
+},
+"Sodai": {
+"name": "ソダイ"
+},
+"Zokniai": {
+"name": "ゾクニャイ"
+},
+"Šiauliai": {
+"name": "シャウレイ"
+},
+"Kyviškės": {
+"name": "キーヴィシュケース"
+},
+"Turmantas": {
+"name": "トゥルマンタス"
+},
+"Visaginas": {
+"name": "ヴィサギナス"
+},
+"Visagino geležinkelio stotis": {
+"name": "ヴィサギノ・ゲレジンケリョ駅"
+},
+"Gerkonys": {
+"name": "ゲルコニース"
+},
+"Dūkštas": {
+"name": "ドゥークシュタス"
+},
+"Lobiniai": {
+"name": "ロビニャイ"
+},
+"Ignalina": {
+"name": "イグナリナ"
+},
+"Pakretuonė": {
+"name": "パクレトゥオネー"
+},
+"Švenčionėliai": {
+"name": "シュヴェンチョネーリャイ"
+},
+"Žeimena": {
+"name": "ジェイメナ"
+},
+"Pažeimenė": {
+"name": "パジェイメネー"
+},
+"Pabradė": {
+"name": "パブラデー"
+},
+"Pailgis": {
+"name": "パイルギス"
+},
+"Santaka": {
+"name": "サンタカ"
+},
+"Skersabaliai": {
+"name": "スケルサバリャイ"
+},
+"Bezdonys": {
+"name": "ベズドニース"
+},
+"Elektrinių traukinių depas-1": {
+"name": "エレクトリニュー・トラウキニュー・デパス・1"
+},
+"Kalviai": {
+"name": "カルヴィアイ"
+},
+"Klepočiai": {
+"name": "クレポチャイ"
+},
+"Lentvaris": {
+"name": "レントヴァリス"
+},
+"Matuizos": {
+"name": "マトゥイゾス"
+},
+"Mickūnai": {
+"name": "ミツクーナイ"
+},
+"Miškiniai": {
+"name": "ミシュキニャイ"
+},
+"Pamerkiai": {
+"name": "パメルキャイ"
+},
+"Paneriai": {
+"name": "パネリャイ"
+},
+"Rūdiškės": {
+"name": "ルーディシュケース"
+},
+"Senieji Trakai": {
+"name": "セニエイ・トラカイ"
+},
+"Vilnius": {
+"name": "ヴィリニュス"
+},
+"Vokė": {
+"name": "ヴォケー"
+},
+"Zervynos": {
+"name": "ゼルヴィーノス"
+},
+"Šklėriai": {
+"name": "シュクレーリャイ"
+},
+"Rubikiai": {
+"name": "ルビキャイ"
+},
+"Bičionys": {
+"name": "ビチョニース"
+},
+"Žažumbris": {
+"name": "ジャジュンブリス"
+},
+"Anykščiai": {
+"name": "アニークシュチャイ"
+},
+"Pagojė": {
+"name": "パゴイェー"
+},
+"Troškūnai": {
+"name": "トロシュクーナイ"
+},
+"Vašuokėnai": {
+"name": "ヴァシュオケーナイ"
+},
+"Surdegis": {
+"name": "スルデギス"
+},
+"Raguvėlė": {
+"name": "ラグヴェーレー"
+},
+"Bajoriškiai": {
+"name": "バヨリシュキャイ"
+},
+"Rekstino miškas": {
+"name": "レクスティノ・ミシュカス"
+},
+"Taruškos": {
+"name": "タルシュコス"
+},
+"Žasliai": {
+"name": "ジャスリャイ"
+},
+"Vievis": {
+"name": "ヴィエヴィス"
+},
+"Baltamiškis": {
+"name": "バルタミシュキス"
+},
+"Lazdėnai": {
+"name": "ラズデーナイ"
+},
+"Rykantai": {
+"name": "リーカンタイ"
+},
+"Sausiai": {
+"name": "サウシャイ"
+},
+"Joniškėlio geležinkelio stotis": {
+"name": "ヨニシュケーリョ・ゲレジンケリョ駅"
+},
+"Darželiai": {
+"name": "ダルジェリャイ"
+},
+"Druskininkai": {
+"name": "ドルスキニンカイ"
+},
+"Skuodas": {
+"name": "スクオダス"
+},
+"Darbėnai": {
+"name": "ダルベーナイ"
+},
+"Kretinga": {
+"name": "クレティンガ"
+},
+"Akmenė": {
+"name": "アクメネー"
+},
+"Kirtimai": {
+"name": "キルティマイ"
+},
+"Mažeikiai": {
+"name": "マジェイキャイ"
+},
+"Pilviškiai": {
+"name": "ピルヴィシュキャイ"
+},
+"Vilkaviškis": {
+"name": "ヴィルカヴィシュキス"
+},
+"Gavys": {
+"name": "ガヴィース"
+},
+"Paplūdimys": {
+"name": "パプルーディミース"
+},
+"Stovykla": {
+"name": "ストヴィークラ"
+},
+"Kidarai": {
+"name": "キダライ"
+},
+"Senosios Stasylos": {
+"name": "セノショス・スタシーロス"
+},
+"Stasylos": {
+"name": "スタシーロス"
+},
+"Jašiūnai": {
+"name": "ヤシューナイ"
+},
+"Oro uostas": {
+"name": "空港"
+},
+"Parudaminys": {
+"name": "パルダミニース"
+},
+"Terešiškės": {
+"name": "テレシシュケース"
+},
+"Valčiūnai": {
+"name": "ヴァルチューナイ"
+},
+"Kariotiškės": {
+"name": "カリョティシュケース"
+},
+"Marcinkonys": {
+"name": "マルツィンコニース"
+},
+"Trakai": {
+"name": "トラカイ"
+},
+"Valkininkai": {
+"name": "ヴァルキニンカイ"
+},
+"Varėna": {
+"name": "ヴァレーナ"
+},
+"Kaugonys": {
+"name": "カウゴニース"
+},
+"Karčiupis": {
+"name": "カルチュピス"
+},
+"Pagiriai": {
+"name": "パギリャイ"
+},
+"Pamieris": {
+"name": "パミエリス"
+},
+"Pravieniškės": {
+"name": "プラヴィエニシュケース"
+},
+"Alksnėnai": {
+"name": "アルクスネーナイ"
+},
+"Alvitas": {
+"name": "アルヴィタス"
+},
+"Bagotoji": {
+"name": "バゴトイ"
+},
+"Kaunas": {
+"name": "カウナス"
+},
+"Kybartai": {
+"name": "キーバルタイ"
+},
+"Bajorai": {
+"name": "バヨライ"
+},
+"Giruliai": {
+"name": "ギルリャイ"
+},
+"Kalotė": {
+"name": "カロテー"
+},
+"Kretingalė": {
+"name": "クレティンガレー"
+},
+"Kuršėnai": {
+"name": "クルシェーナイ"
+},
+"Meškuičiai": {
+"name": "メシュクイチャイ"
+},
+"Papilė": {
+"name": "パピレー"
+},
+"Viekšniai": {
+"name": "ヴィエクシュニャイ"
+},
+"Voveriškiai": {
+"name": "ヴォヴェリシュキャイ"
+},
+"Joniškis": {
+"name": "ヨニシュキス"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（リトアニア）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（リトアニア）",
+"cities": [
+[
+"名前の登録がない鉄道（リトアニア・ヴィリニュス・カウナス）",
+24.6,
+54.7
+],
+[
+"名前の登録がない鉄道（リトアニア・北（シャウレイ・パネヴェジース））",
+23.7,
+55.8
+],
+[
+"名前の登録がない鉄道（リトアニア・西（クライペダ））",
+21.5,
+55.6
+],
+[
+"名前の登録がない鉄道（リトアニア・南）",
+23.7,
+54.2
+]
+]
+}
+]
+}

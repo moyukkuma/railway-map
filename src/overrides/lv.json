@@ -1,0 +1,1988 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Daugavpils - Indra": {
+"name": "ダウガウピルス〜インドラ線",
+"color": "#7a5b28",
+"text": "ダウガウピルスとインドラを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Daugavpils šķir. - Rēzekne I - Kārsava - Valsts robeža": {
+"name": "ダウガウピルス〜レーゼクネ・I〜カールサヴァ線",
+"color": "#2b9650",
+"text": "ダウガウピルスとカールサヴァを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Dzelzceļa līnija Jelgava—Krustpils": {
+"name": "イェルガヴァ〜クルストピルス線",
+"color": "#22762b",
+"text": "イェルガヴァとクルストピルスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Dzelzceļa līnija Rīga—Daugavpils": {
+"name": "リガ〜ダウガウピルス線",
+"color": "#c0302a",
+"text": "ダウガヴァ川にそって走る、1861年に開業した、国でとくに古い線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Jelgava - Liepāja": {
+"name": "イェルガヴァ〜リエパーヤ線",
+"color": "#359932",
+"text": "イェルガヴァとリエパーヤを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Jelgava - Tukums 2": {
+"name": "イェルガヴァ〜トゥクムス・2線",
+"color": "#5b7226",
+"text": "イェルガヴァとトゥクムス・2を結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Krustpils - Zilupe": {
+"name": "クルストピルス〜ジルペ線",
+"color": "#9b2d26",
+"text": "クルストピルスとジルペを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Riga - Jelgava - Meitene - Valsts": {
+"name": "リガ〜イェルガヴァ〜メイテネ線",
+"color": "#2a8a5a",
+"text": "昔の宮殿の街イェルガヴァへ行く、1868年に開業した線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Riga - Ventspils": {
+"name": "リガ〜ヴェンツピルス線",
+"color": "#762237",
+"text": "リガとヴェンツピルスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Rīga - Daugavpils": {
+"name": "リガ〜ダウガウピルス線",
+"color": "#c0302a",
+"text": "ダウガヴァ川にそって走る、1861年に開業した、国でとくに古い線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Rīga - Lugaži - Valsts robeža": {
+"name": "リガ〜シグルダ〜ヴァルカ線（エストニア方面）",
+"color": "#7a8a3a",
+"text": "城と森の谷のシグルダを通って、エストニアへ行く、1889年に開業した線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Rīga - Rēzekne": {
+"name": "短い線・近道の線（ラトビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Rīga - Zilupe": {
+"name": "リガ〜ジルペ線",
+"color": "#8f561e",
+"text": "リガとジルペを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Rīga – Krustpils": {
+"name": "リガ〜クルストピルス線",
+"color": "#492f7d",
+"text": "リガとクルストピルスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Rīga – Skulte": {
+"name": "リガ〜サウルクラスティ〜スクルテ線",
+"color": "#2a9ab0",
+"text": "砂浜の町をつなぐ、海岸の線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Rīga – Valga": {
+"name": "リガ〜シグルダ〜ヴァルカ線（エストニア方面）",
+"color": "#7a8a3a",
+"text": "城と森の谷のシグルダを通って、エストニアへ行く、1889年に開業した線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Torņakalns - Tukums II": {
+"name": "トルニャカルンス〜トゥクムス・II線",
+"color": "#8a223c",
+"text": "トルニャカルンスとトゥクムス・IIを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Zemitāni - Skulte": {
+"name": "短い線・近道の線（ラトビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Zemitāni – Šķirotava": {
+"name": "ゼミターニ〜シュキロタヴァ線",
+"color": "#5a9932",
+"text": "ゼミターニとシュキロタヴァを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Šiauliai - Obeliai": {
+"name": "シアウリアイ〜オベリアイ線",
+"color": "#919f21",
+"text": "シアウリアイとオベリアイを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Saint Petersburg – Warsaw Railway": {
+"name": "サンクトペテルブルク〜ワルシャワ鉄道（レーゼクネ〜ダウガウピルス）",
+"color": "#8a4a5a",
+"text": "ロシアの都とワルシャワを結んだ、1862年に全部が開業した線です。ラトビアで最初の鉄道は、この線の区間です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Alūksne - Valka": {
+"name": "そのほかの廃線（ラトビア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Baložu kūdras muzejdzelzceļš": {
+"name": "短い線・近道の線（ラトビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Dzelzceļa līnija: Mercendarbe-Skarbes atzars": {
+"name": "そのほかの廃線（ラトビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Glūda - Reņģe - Mažeikiai": {
+"name": "グルーダ〜レニュギエ〜マジェイキアイ線",
+"color": "#6e2a36",
+"text": "グルーダとマジェイキアイを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Glūda - Reņģe - Valsts robeža": {
+"name": "短い線・近道の線（ラトビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Inčukalna Allažu meža dzelzceļš": {
+"name": "そのほかの廃線（ラトビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Jaunkalsnava – Veseta": {
+"name": "ヤウンカルスナヴァ〜ヴェセタ線",
+"color": "#8f1e3a",
+"text": "ヤウンカルスナヴァとヴェセタを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Kuldīga — Alsunga": {
+"name": "そのほかの廃線（ラトビア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Liepāja - Aizpute": {
+"name": "リエパーヤ〜アイズプテ線",
+"color": "#762c75",
+"text": "リエパーヤとアイズプテを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Mažeikiai – Vainiauda – Priekulė": {
+"name": "そのほかの廃線（ラトビア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ogre meža dzelzceļi": {
+"name": "そのほかの廃線（ラトビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Pāvilosta - Alsunga": {
+"name": "パーヴィロスタ〜アルスンガ線",
+"color": "#1b9c68",
+"text": "パーヴィロスタとアルスンガを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Pļaviņas – Gulbene": {
+"name": "プリャヴィニャス〜グルベネ線",
+"color": "#8a7a3a",
+"text": "北東の町グルベネへ行く線です。グルベネからは、線路の幅750mmの小さな鉄道が、いまも毎日走ります。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"RIX Express": {
+"name": "計画・工事中の短い線（ラトビア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Rail Baltica": {
+"name": "レール・バルティカ（エストニア〜リガ〜リトアニア・工事中）",
+"color": "#e0402a",
+"text": "バルト三国を南北に通って、ポーランドへ行く、線路の幅1435mm、時速249kmの新しい高速線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+],
+"future": "2030年の開業をめざしています。"
+},
+"Rīga Preču – Saurieši": {
+"name": "リガ・プレチュ〜サウリエシ線",
+"color": "#999f21",
+"text": "リガ・プレチュとサウリエシを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Rīgas bērnu dzelzceļš": {
+"name": "そのほかの廃線（ラトビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Tilts pār Vārnupīti": {
+"name": "そのほかの廃線（ラトビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Valsts robeža - Vaiņode - Priekule - Valsts robeža": {
+"name": "ヴァイニョデ〜プリエクレ線",
+"color": "#2881a3",
+"text": "ヴァイニョデとプリエクレを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Vecais dzelzceļš": {
+"name": "そのほかの廃線（ラトビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vīles tilts": {
+"name": "そのほかの廃線（ラトビア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Zasulauks - Bolderāja": {
+"name": "ザスラウクス〜ボルデラーヤ線",
+"color": "#327699",
+"text": "ザスラウクスとボルデラーヤを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Čiekurkalns - Rīga Krasta": {
+"name": "チエクルカルンス〜リガ・クラスタ線",
+"color": "#1ead85",
+"text": "チエクルカルンスとリガ・クラスタを結ぶ線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"Šaursliežu dzelzceļa līnija: Lāčplēsis - Vitkopi": {
+"name": "シャウルスリエジュ・ラーチプレーシス〜ヴィトコピ線",
+"color": "#913072",
+"text": "シャウルスリエジュ・ラーチプレーシスとヴィトコピを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"ダウガウピルス|tram|1": {
+"name": "ダウガウピルスの路面電車 1号線",
+"color": "#1a5ab0",
+"text": "1946年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"ダウガウピルス|tram|2": {
+"name": "ダウガウピルスの路面電車 2号線",
+"color": "#2a8a4a",
+"text": "1946年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"ダウガウピルス|tram|3": {
+"name": "ダウガウピルスの路面電車 3号線",
+"color": "#d08a1a",
+"text": "1946年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"ダウガウピルス|tram|4": {
+"name": "ダウガウピルスの路面電車 4号線",
+"color": "#7a4a9a",
+"text": "1946年に始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"リエパーヤ|tram|1": {
+"name": "リエパーヤの路面電車",
+"color": "#c05a2a",
+"text": "1899年に始まった、バルト三国で最初の、電気で走る路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"リガ|tram|1": {
+"name": "リガの路面電車 1系統",
+"color": "#1a5ab0",
+"text": "1882年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"リガ|tram|10": {
+"name": "リガの路面電車 10系統",
+"color": "#1a5ab0",
+"text": "1882年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"リガ|tram|11": {
+"name": "リガの路面電車 11系統",
+"color": "#2a8a4a",
+"text": "1882年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"リガ|tram|14": {
+"name": "リガの路面電車 14系統",
+"color": "#2a9ab0",
+"text": "1882年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"リガ|tram|5": {
+"name": "リガの路面電車 5系統",
+"color": "#2a9ab0",
+"text": "1882年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"リガ|tram|7": {
+"name": "リガの路面電車 7系統",
+"color": "#c04a8a",
+"text": "1882年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"リガ|tram|8": {
+"name": "リガの路面電車 8系統",
+"color": "#6a8a2a",
+"text": "1882年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+},
+"リガ|tram|8a": {
+"name": "リガの路面電車 8a系統",
+"color": "#4a6a9a",
+"text": "1882年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Latvia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Latvia"
+]
+]
+}
+},
+"stations": {
+"Indra": {
+"name": "インドラ"
+},
+"Krāslava": {
+"name": "クラースラヴァ"
+},
+"Naujene": {
+"name": "ナウイェネ"
+},
+"Aglona": {
+"name": "アグロナ"
+},
+"Krāce": {
+"name": "クラーツェ"
+},
+"Garoza": {
+"name": "ガロザ"
+},
+"Zālīte": {
+"name": "ザーリーテ"
+},
+"Iecava": {
+"name": "イエツァヴァ"
+},
+"Misa": {
+"name": "ミサ"
+},
+"210. km": {
+"name": "210・クム"
+},
+"Vecumnieki": {
+"name": "ヴェツムニエキ"
+},
+"Birze": {
+"name": "ビルゼ"
+},
+"Goba": {
+"name": "ゴバ"
+},
+"Lāčplēsis": {
+"name": "ラーチプレーシス"
+},
+"Taurkalne": {
+"name": "タウルカルネ"
+},
+"Menta": {
+"name": "メンタ"
+},
+"256. km": {
+"name": "256・クム"
+},
+"Daudzeva": {
+"name": "ダウゼヴァ"
+},
+"Sece": {
+"name": "セツェ"
+},
+"Staburags": {
+"name": "スタブラグス"
+},
+"Sēlpils": {
+"name": "セールピルス"
+},
+"Daugava": {
+"name": "ダウガヴァ"
+},
+"Krustpils": {
+"name": "クルストピルス"
+},
+"Mežciems": {
+"name": "メジュツィエムス"
+},
+"Ozolsala": {
+"name": "オゾルサラ"
+},
+"Pļaviņas": {
+"name": "プリャヴィニャス"
+},
+"Alotene": {
+"name": "アロテネ"
+},
+"Koknese": {
+"name": "コクネセ"
+},
+"Aizkraukle": {
+"name": "アイズクラウクレ"
+},
+"Muldakmens": {
+"name": "ムルダクメンス"
+},
+"Skrīveri": {
+"name": "スクリーヴェリ"
+},
+"Dendrārijs": {
+"name": "デンドラーリイス"
+},
+"Jumprava": {
+"name": "ユンプラヴァ"
+},
+"Kaibala": {
+"name": "カイバラ"
+},
+"Lielvārde": {
+"name": "リエルヴァールデ"
+},
+"Ķegums": {
+"name": "キエグムス"
+},
+"Ciemupe": {
+"name": "ツィエムペ"
+},
+"Pārogre": {
+"name": "パーログレ"
+},
+"Ogre": {
+"name": "オグレ"
+},
+"Jaunogre": {
+"name": "ヤウノグレ"
+},
+"Ikšķile": {
+"name": "イクシュキレ"
+},
+"Saulkalne": {
+"name": "サウルカルネ"
+},
+"Salaspils": {
+"name": "サラスピルス"
+},
+"Dole": {
+"name": "ドレ"
+},
+"Dārziņi": {
+"name": "ダールジニ"
+},
+"Rumbula": {
+"name": "ルンブラ"
+},
+"Gaisma": {
+"name": "ガイスマ"
+},
+"Šķirotava": {
+"name": "シュキロタヴァ"
+},
+"Daugmale": {
+"name": "ダウグマレ"
+},
+"Jāņavārti": {
+"name": "ヤーニャヴァールティ"
+},
+"Vagonu parks": {
+"name": "ヴァゴヌ公園"
+},
+"50. km": {
+"name": "50・クム"
+},
+"Dorupe": {
+"name": "ドルペ"
+},
+"Glūda": {
+"name": "グルーダ"
+},
+"Jelgava": {
+"name": "イェルガヴァ"
+},
+"Viesturi": {
+"name": "ヴィエストゥリ"
+},
+"Lāči": {
+"name": "ラーチ"
+},
+"Dobele": {
+"name": "ドベレ"
+},
+"Gardene": {
+"name": "ガルデネ"
+},
+"Bērzupe": {
+"name": "ベールズペ"
+},
+"Biksti": {
+"name": "ビクスティ"
+},
+"Josta": {
+"name": "ヨスタ"
+},
+"Blīdene": {
+"name": "ブリーデネ"
+},
+"Saldus": {
+"name": "サルドゥス"
+},
+"Lutriņi": {
+"name": "ルトリニ"
+},
+"Lašupe": {
+"name": "ラシュペ"
+},
+"Airīte": {
+"name": "アイリーテ"
+},
+"Skrunda": {
+"name": "スクルンダ"
+},
+"Sieksāte": {
+"name": "シエクサーテ"
+},
+"Rudbārži": {
+"name": "ルドバールジ"
+},
+"Padone": {
+"name": "パドネ"
+},
+"Durbe": {
+"name": "ドゥルベ"
+},
+"Tadaiķi": {
+"name": "タダイキ"
+},
+"Stacija Ālande": {
+"name": "アーランデ駅"
+},
+"Liepāja": {
+"name": "リエパーヤ"
+},
+"Brakšķi": {
+"name": "ブラクシュキ"
+},
+"Līvbērze": {
+"name": "リーヴベールゼ"
+},
+"Džūkste": {
+"name": "ジュークステ"
+},
+"Slampe": {
+"name": "スランペ"
+},
+"Praviņi": {
+"name": "プラヴィニ"
+},
+"Tukums II": {
+"name": "トゥクムス・II"
+},
+"Zilupe": {
+"name": "ジルペ"
+},
+"Istalsna": {
+"name": "イスタルスナ"
+},
+"Rēzekne-2": {
+"name": "レーゼクネ・2"
+},
+"Rīgas Centrālā stacija": {
+"name": "リガ・中央駅"
+},
+"Torņakalns": {
+"name": "トルニャカルンス"
+},
+"Torņakalna stacija": {
+"name": "トルニャカルナ駅"
+},
+"Bieriņi/Bērnu slimnīca": {
+"name": "ビエリニ・ベールヌ病院"
+},
+"Biznesa augstskola \"Turība\"": {
+"name": "ビズネサ・アウグスツコラ・トゥリーバ"
+},
+"Tīraine": {
+"name": "ティーライネ"
+},
+"Medemciems": {
+"name": "メデムツィエムス"
+},
+"Jaunolaine": {
+"name": "ヤウノライネ"
+},
+"Olaine": {
+"name": "オライネ"
+},
+"Dalbe": {
+"name": "ダルベ"
+},
+"Cena": {
+"name": "ツェナ"
+},
+"Ozolnieki": {
+"name": "オゾルニエキ"
+},
+"Cukurfabrika": {
+"name": "ツクルファブリカ"
+},
+"Meitene": {
+"name": "メイテネ"
+},
+"Ventspils II": {
+"name": "ヴェンツピルス・II"
+},
+"Elkšķene": {
+"name": "エルクシュキエネ"
+},
+"Puze": {
+"name": "プゼ"
+},
+"Ugāle": {
+"name": "ウガーレ"
+},
+"Usma": {
+"name": "ウスマ"
+},
+"Spāre": {
+"name": "スパーレ"
+},
+"Līči": {
+"name": "リーチ"
+},
+"Stende": {
+"name": "ステンデ"
+},
+"Sabile": {
+"name": "サビレ"
+},
+"Līgciems": {
+"name": "リーグツィエムス"
+},
+"Kandava": {
+"name": "カンダヴァ"
+},
+"Pūre": {
+"name": "プーレ"
+},
+"Zvāre": {
+"name": "ズヴァーレ"
+},
+"Tukums I": {
+"name": "トゥクムス・I"
+},
+"Milzkalne": {
+"name": "ミルズカルネ"
+},
+"Smārde": {
+"name": "スマールデ"
+},
+"Ķemeri": {
+"name": "キエメリ"
+},
+"Kūdra": {
+"name": "クードラ"
+},
+"Asari": {
+"name": "アサリ"
+},
+"Babīte": {
+"name": "バビーテ"
+},
+"Bulduri": {
+"name": "ブルドゥリ"
+},
+"Depo": {
+"name": "デポ"
+},
+"Dubulti": {
+"name": "ドゥブルティ"
+},
+"Dzintari": {
+"name": "ジンタリ"
+},
+"Imanta": {
+"name": "イマンタ"
+},
+"Jaundubulti": {
+"name": "ヤウンドゥブルティ"
+},
+"Lielupe": {
+"name": "リエルペ"
+},
+"Majori": {
+"name": "マヨリ"
+},
+"Melluži": {
+"name": "メルジ"
+},
+"Priedaine": {
+"name": "プリエダイネ"
+},
+"Pumpuri": {
+"name": "プンプリ"
+},
+"Sloka": {
+"name": "スロカ"
+},
+"Vaivari": {
+"name": "ヴァイヴァリ"
+},
+"Zasulauka stacija": {
+"name": "ザスラウカ駅"
+},
+"Zasulauks": {
+"name": "ザスラウクス"
+},
+"Zolitūde": {
+"name": "ゾリトゥーデ"
+},
+"Stacija": {
+"name": "駅"
+},
+"Līksna": {
+"name": "リークスナ"
+},
+"Vabole": {
+"name": "ヴァボレ"
+},
+"Nīcgale": {
+"name": "ニーツガレ"
+},
+"Jersika": {
+"name": "イェルシカ"
+},
+"Asote": {
+"name": "アソテ"
+},
+"Trepe": {
+"name": "トレペ"
+},
+"Briģi": {
+"name": "ブリギ"
+},
+"Cirma": {
+"name": "ツィルマ"
+},
+"Ludza": {
+"name": "ルザ"
+},
+"Nerza": {
+"name": "ネルザ"
+},
+"Taudejāņi": {
+"name": "タウデヤーニ"
+},
+"Sakstagals": {
+"name": "サクスタガルス"
+},
+"Viļāni": {
+"name": "ヴィリャーニ"
+},
+"Varakļāni": {
+"name": "ヴァラクリャーニ"
+},
+"Stirniene": {
+"name": "スティルニエネ"
+},
+"Atašiene": {
+"name": "アタシエネ"
+},
+"Mežāre": {
+"name": "メジャーレ"
+},
+"Kūkas": {
+"name": "クーカス"
+},
+"Brasa": {
+"name": "ブラサ"
+},
+"Sarkandaugava": {
+"name": "サルカンダウガヴァ"
+},
+"Dauderi": {
+"name": "ダウデリ"
+},
+"Gaujienas iela": {
+"name": "ガウイエナス通り"
+},
+"Mangaļi": {
+"name": "マンガリ"
+},
+"Ziemeļblāzma": {
+"name": "ジエメルブラーズマ"
+},
+"Vecdaugava": {
+"name": "ヴェツダウガヴァ"
+},
+"Vecāķi": {
+"name": "ヴェツァーキ"
+},
+"Kalngale": {
+"name": "カルンガレ"
+},
+"Garciems": {
+"name": "ガルツィエムス"
+},
+"Garupe": {
+"name": "ガルペ"
+},
+"Carnikava": {
+"name": "ツァルニカヴァ"
+},
+"Gauja": {
+"name": "ガウヤ"
+},
+"Inčupe": {
+"name": "インチュペ"
+},
+"Lilaste": {
+"name": "リラステ"
+},
+"Pabaži": {
+"name": "パバジ"
+},
+"Saulkrasti": {
+"name": "サウルクラスティ"
+},
+"Skulte": {
+"name": "スクルテ"
+},
+"Zvejniekciems": {
+"name": "ズヴェイニエクツィエムス"
+},
+"Ķīšupe": {
+"name": "キーシュペ"
+},
+"Baltezers": {
+"name": "バルテゼルス"
+},
+"Egļupe": {
+"name": "エグリュペ"
+},
+"Garkalne": {
+"name": "ガルカルネ"
+},
+"Ieriķi": {
+"name": "イエリキ"
+},
+"Inčukalns": {
+"name": "インチュカルンス"
+},
+"Jugla": {
+"name": "ユグラ"
+},
+"Krievupe": {
+"name": "クリエヴペ"
+},
+"Līgatne": {
+"name": "リーガトネ"
+},
+"Melturi": {
+"name": "メルトゥリ"
+},
+"Silciems": {
+"name": "シルツィエムス"
+},
+"Vangaži": {
+"name": "ヴァンガジ"
+},
+"Zemitāni": {
+"name": "ゼミターニ"
+},
+"Āraiši": {
+"name": "アーライシ"
+},
+"Čiekurkalns": {
+"name": "チエクルカルンス"
+},
+"Šmerlis": {
+"name": "シュメルリス"
+},
+"Sigulda": {
+"name": "シグルダ"
+},
+"Jāņamuiža": {
+"name": "ヤーニャムイジャ"
+},
+"Lode": {
+"name": "ロデ"
+},
+"Bāle": {
+"name": "バーレ"
+},
+"Valmiera": {
+"name": "ヴァルミエラ"
+},
+"Brenguļi": {
+"name": "ブレングリ"
+},
+"Strenči": {
+"name": "ストレンチ"
+},
+"Seda": {
+"name": "セダ"
+},
+"Saule": {
+"name": "サウレ"
+},
+"Lugaži": {
+"name": "ルガジ"
+},
+"Grīva": {
+"name": "グリーヴァ"
+},
+"Zemgale": {
+"name": "ゼムガレ"
+},
+"524. kilometrs": {
+"name": "524・キロメトルス"
+},
+"Zaļumi": {
+"name": "ザリュミ"
+},
+"Medupe": {
+"name": "メドゥペ"
+},
+"Višķi": {
+"name": "ヴィシュキ"
+},
+"Bozovas Stacija": {
+"name": "ボゾヴァス駅"
+},
+"Burzava": {
+"name": "ブルザヴァ"
+},
+"Ilzēni": {
+"name": "イルゼーニ"
+},
+"Kārsava": {
+"name": "カールサヴァ"
+},
+"Mežvidi": {
+"name": "メジュヴィディ"
+},
+"Pureņi": {
+"name": "プレニ"
+},
+"Pūpoli": {
+"name": "プーポリ"
+},
+"Rēzekne 1": {
+"name": "レーゼクネ・1"
+},
+"Krimūnas": {
+"name": "クリムーナス"
+},
+"Apgulde": {
+"name": "アプグルデ"
+},
+"Bēne": {
+"name": "ベーネ"
+},
+"Auce": {
+"name": "アウツェ"
+},
+"Reņģes dzelzceļa stacija": {
+"name": "レニュギエス・ゼルズツェリャ駅"
+},
+"Veseta": {
+"name": "ヴェセタ"
+},
+"Stacija Labrags": {
+"name": "ラブラグス駅"
+},
+"Spīgana": {
+"name": "スピーガナ"
+},
+"Jaunkalsnava": {
+"name": "ヤウンカルスナヴァ"
+},
+"Kalsnava": {
+"name": "カルスナヴァ"
+},
+"Mārciena": {
+"name": "マールツィエナ"
+},
+"Madona": {
+"name": "マドナ"
+},
+"Cesvaine": {
+"name": "ツェスヴァイネ"
+},
+"Dzelzava": {
+"name": "ゼルザヴァ"
+},
+"Jaungulbene": {
+"name": "ヤウングルベネ"
+},
+"Elste": {
+"name": "エルステ"
+},
+"Gulbene": {
+"name": "グルベネ"
+},
+"Lidosta Rīga": {
+"name": "リガ空港"
+},
+"Daugavkrasti (Salaspils)": {
+"name": "ダウガヴクラスティ"
+},
+"Acone": {
+"name": "アツォネ"
+},
+"Bērzpils (Jaunolaine)": {
+"name": "ベールズピルス"
+},
+"Dārzciems": {
+"name": "ダールズツィエムス"
+},
+"Jaunmārupe": {
+"name": "ヤウンマールペ"
+},
+"Lieliecava": {
+"name": "リエリエツァヴァ"
+},
+"Rīga-Preču": {
+"name": "リガ・プレチュ"
+},
+"Saurieši": {
+"name": "サウリエシ"
+},
+"Skultes muiža": {
+"name": "スクルテス・ムイジャ"
+},
+"Jauniešu": {
+"name": "ヤウニエシュ"
+},
+"Pionieru": {
+"name": "ピオニエル"
+},
+"Alejas": {
+"name": "アレヤス"
+},
+"Kalēti": {
+"name": "カレーティ"
+},
+"Priekule": {
+"name": "プリエクレ"
+},
+"Vaiņode": {
+"name": "ヴァイニョデ"
+},
+"Elvīras iela": {
+"name": "エルヴィーラス通り"
+},
+"Iļģuciems": {
+"name": "イルギュツィエムス"
+},
+"Jaunsaules iela": {
+"name": "ヤウンサウレス通り"
+},
+"Jūrmalas gatve": {
+"name": "ユールマラス・ガトヴェ"
+},
+"Kandavas iela": {
+"name": "カンダヴァス通り"
+},
+"Lāčupe": {
+"name": "ラーチュペ"
+},
+"Tapešu iela": {
+"name": "タペシュ通り"
+},
+"Iļģuciema Kravas stacija": {
+"name": "イルギュツィエマ・クラヴァス駅"
+},
+"Bolderāja II": {
+"name": "ボルデラーヤ・II"
+},
+"Bolderāja": {
+"name": "ボルデラーヤ"
+},
+"Bukultu iela": {
+"name": "ブクルトゥ通り"
+},
+"Butļerova iela": {
+"name": "ブトリエロヴァ通り"
+},
+"Cialkovska iela": {
+"name": "ツィアルコヴスカ通り"
+},
+"Zeļinska iela": {
+"name": "ゼリンスカ通り"
+},
+"Jātnieku iela": {
+"name": "ヤートニエク通り"
+},
+"Kultūras un sporta pils": {
+"name": "クルトゥーラス・ウン・スポルタ・ピルス"
+},
+"Iespēju vidusskola": {
+"name": "イエスペーユ・ヴィドゥッスコラ"
+},
+"Valkas iela": {
+"name": "ヴァルカス通り"
+},
+"Tukuma iela": {
+"name": "トゥクマ通り"
+},
+"Jelgavas iela": {
+"name": "イェルガヴァス通り"
+},
+"Ventspils iela": {
+"name": "ヴェンツピルス通り"
+},
+"Baznīcu kalns": {
+"name": "バズニーツ・カルンス"
+},
+"Pilsētas poliklīnika": {
+"name": "ピルセータス・ポリクリーニカ"
+},
+"Cietokšņa iela": {
+"name": "ツィエトクシュニャ通り"
+},
+"Vienības iela": {
+"name": "ヴィエニーバス通り"
+},
+"Universitāte": {
+"name": "大学"
+},
+"Vienības nams": {
+"name": "ヴィエニーバス・ナムス"
+},
+"Tirgus": {
+"name": "ティルグス"
+},
+"Alejas iela": {
+"name": "アレヤス通り"
+},
+"Arodu iela": {
+"name": "アロドゥ通り"
+},
+"Jātnieku iela (Forštate)": {
+"name": "ヤートニエク通り"
+},
+"Aglonas iela": {
+"name": "アグロナス通り"
+},
+"Andreja Pumpura iela": {
+"name": "アンドレヤ・プンプラ通り"
+},
+"Lokomotīvju demo": {
+"name": "ロコモティーヴィュ"
+},
+"Lokomotīvju depo": {
+"name": "ロコモティーヴィュ車庫"
+},
+"Maizes kombināts": {
+"name": "マイゼス・コンビナーツ"
+},
+"Cietoksnis": {
+"name": "ツィエトクスニス"
+},
+"Balvu iela": {
+"name": "バルヴ通り"
+},
+"Stropu sporta trase": {
+"name": "ストロプ・スポルタ・トラセ"
+},
+"Pilsētas slimnīca": {
+"name": "ピルセータス病院"
+},
+"Čiekuru iela": {
+"name": "チエクル通り"
+},
+"Brāļu kapi": {
+"name": "ブラーリュ墓地"
+},
+"Komunālie kapi": {
+"name": "コムナーリエ墓地"
+},
+"4. līnija": {
+"name": "4・リーニヤ"
+},
+"Klusā iela": {
+"name": "クルサー通り"
+},
+"Stropu ezers": {
+"name": "ストロプ・エゼルス"
+},
+"Stropu ciemats": {
+"name": "ストロプ・ツィエマツ"
+},
+"Metalurgs": {
+"name": "メタルルグス"
+},
+"Dzelzceļnieku iela": {
+"name": "ゼルズツェルニエク通り"
+},
+"Olimpiskais centrs": {
+"name": "オリンピスカイス・ツェントルス"
+},
+"Esperanto iela": {
+"name": "エスペラント通り"
+},
+"Koncertzāle": {
+"name": "コンツェルトザーレ"
+},
+"Pētertirgus": {
+"name": "ペーテルティルグス"
+},
+"Jūrmalas iela": {
+"name": "ユールマラス通り"
+},
+"Līvas laukums": {
+"name": "リーヴァス広場"
+},
+"Ventas iela": {
+"name": "ヴェンタス通り"
+},
+"Vaiņodes iela": {
+"name": "ヴァイニョデス通り"
+},
+"Ganību iela": {
+"name": "ガニーブ通り"
+},
+"Cieceres iela": {
+"name": "ツィエツェレス通り"
+},
+"Mirdzas Ķempes iela": {
+"name": "ミルザス・キエンペス通り"
+},
+"Mārkalnes iela": {
+"name": "マールカルネス通り"
+},
+"Tirzas iela": {
+"name": "ティルザス通り"
+},
+"Meža skola": {
+"name": "メジャ学校"
+},
+"Sporta akadēmija": {
+"name": "スポルタ・アカデーミヤ"
+},
+"Alfa": {
+"name": "アルファ"
+},
+"Krustabaznīcas iela": {
+"name": "クルスタバズニーツァス通り"
+},
+"Džutas iela": {
+"name": "ジュタス通り"
+},
+"45. vidusskola": {
+"name": "45・ヴィドゥッスコラ"
+},
+"Lēdmanes iela": {
+"name": "レードマネス通り"
+},
+"Gustava Zemgala gatve": {
+"name": "グスタヴァ・ゼムガラ・ガトヴェ"
+},
+"VEF": {
+"name": "VEF"
+},
+"Brīvības iela": {
+"name": "ブリーヴィーバス通り"
+},
+"Krišjāņa Barona iela": {
+"name": "クリシャーニャ・バロナ通り"
+},
+"Pērnavas iela": {
+"name": "ペールナヴァス通り"
+},
+"Sporta nams \"Daugava\"": {
+"name": "スポルタ・ナムス・ダウガヴァ"
+},
+"Tallinas iela": {
+"name": "タリナス通り"
+},
+"\"Bērnu pasaule\"": {
+"name": "ベールヌ・パサウレ"
+},
+"Ģertrūdes iela": {
+"name": "ギエルトルーデス通り"
+},
+"Dzirnavu iela": {
+"name": "ジルナヴ通り"
+},
+"Merķeļa iela": {
+"name": "メルキエリャ通り"
+},
+"Aspazijas bulvāris": {
+"name": "アスパジヤス・ブルヴァーリス"
+},
+"Stacijas laukums": {
+"name": "スタツィヤス広場"
+},
+"13. janvāra iela": {
+"name": "13・ヤンヴァーラ通り"
+},
+"Grēcinieku iela": {
+"name": "グレーツィニエク通り"
+},
+"Nacionālā bibliotēka": {
+"name": "ナツィオナーラー・ビブリオテーカ"
+},
+"Uzvaras parks": {
+"name": "ウズヴァラス公園"
+},
+"Aleksandra Grīna bulvāris": {
+"name": "アレクサンドラ・グリーナ・ブルヴァーリス"
+},
+"Nometņu iela": {
+"name": "ノメトニュ通り"
+},
+"Valsts arhīvs": {
+"name": "ヴァルスツ・アルヒーヴス"
+},
+"Mārtiņa iela": {
+"name": "マールティニャ通り"
+},
+"Baldones iela": {
+"name": "バルドネス通り"
+},
+"Botāniskais dārzs/Rīgas Stradiņa universitāte": {
+"name": "ボターニスカイス・庭・リガ・ストラディニャ大学"
+},
+"Kurzemes prospekts": {
+"name": "クルゼメス・プロスペクツ"
+},
+"Bebru iela": {
+"name": "ベブル通り"
+},
+"Imantas iela": {
+"name": "イマンタス通り"
+},
+"Kleistu iela": {
+"name": "クレイストゥ通り"
+},
+"Dammes iela": {
+"name": "ダメス通り"
+},
+"Centrāltirgus": {
+"name": "中央市場"
+},
+"Jēzusbaznīcas iela": {
+"name": "イェーズスバズニーツァス通り"
+},
+"Elijas iela": {
+"name": "エリヤス通り"
+},
+"Katoļu iela": {
+"name": "カトリュ通り"
+},
+"Daugavpils iela": {
+"name": "ダウガウピルス通り"
+},
+"Mazā Kalna iela": {
+"name": "マザー・カルナ通り"
+},
+"Latgales parks": {
+"name": "ラトガレス公園"
+},
+"Autoosta": {
+"name": "アウトオスタ"
+},
+"Arkādijas parks": {
+"name": "アルカーディヤス公園"
+},
+"Satiksmes iela": {
+"name": "サティクスメス通り"
+},
+"Vienības gatve/Bērnu slimnīca": {
+"name": "ヴィエニーバス・ガトヴェ・ベールヌ病院"
+},
+"Jelgavas iela/Bērnu slimnīca": {
+"name": "イェルガヴァス・通り・ベールヌ病院"
+},
+"Telts iela": {
+"name": "テルツ通り"
+},
+"Viesītes iela": {
+"name": "ヴィエシーテス通り"
+},
+"Skaistkalnes iela": {
+"name": "スカイストカルネス通り"
+},
+"Stērstu iela/CSDD": {
+"name": "ステールストゥ・通り・CSDD"
+},
+"Mazā Stērstu iela": {
+"name": "マザー・ステールストゥ通り"
+},
+"Ziepniekkalna iela": {
+"name": "ジエプニエッカルナ通り"
+},
+"Mazā Bauskas iela": {
+"name": "マザー・バウスカス通り"
+},
+"Doles iela": {
+"name": "ドレス通り"
+},
+"Bišumuiža": {
+"name": "ビシュムイジャ"
+},
+"Spīķeri": {
+"name": "スピーキエリ"
+},
+"Ezermalas iela": {
+"name": "エゼルマラス通り"
+},
+"Mežaparks / ZOO": {
+"name": "メジャパルクス・ZOO"
+},
+"Visbijas prospekts": {
+"name": "ヴィスビヤス・プロスペクツ"
+},
+"Hamburgas iela": {
+"name": "ハンブルガス通り"
+},
+"Rusova iela/Valsts biroji": {
+"name": "ルソヴァ・通り・ヴァルスツ・ビロイ"
+},
+"Gaujas iela": {
+"name": "ガウヤス通り"
+},
+"2. Meža kapi": {
+"name": "2・メジャ墓地"
+},
+"Brasas stacija": {
+"name": "ブラサス駅"
+},
+"Kazarmu iela/Lielie kapi": {
+"name": "カザルム・通り・リエリエ墓地"
+},
+"Mēness iela": {
+"name": "メーネッス通り"
+},
+"Dzemdību nams": {
+"name": "ゼムディーブ・ナムス"
+},
+"Laima": {
+"name": "ライマ"
+},
+"Nacionālā opera": {
+"name": "ナツィオナーラー・オペラ"
+},
+"Nacionālais teātris": {
+"name": "ナツィオナーライス・テアートリス"
+},
+"Ausekļa iela": {
+"name": "アウセクリャ通り"
+},
+"Buļļu iela": {
+"name": "ブリュ通り"
+},
+"Saldus iela": {
+"name": "サルドゥス通り"
+},
+"Pulka sēta": {
+"name": "プルカ・セータ"
+},
+"Rēznas iela": {
+"name": "レーズナス通り"
+},
+"Atpūtas centrs \"Lido\"": {
+"name": "アトプータス・ツェントルス・リド"
+},
+"Krasta masīvs": {
+"name": "クラスタ・マシーヴス"
+},
+"Dienvidu tilts": {
+"name": "ディエンヴィドゥ橋"
+},
+"Ķengaraga iela": {
+"name": "キエンガラガ通り"
+},
+"Prūšu iela": {
+"name": "プルーシュ通り"
+},
+"Rušonu iela": {
+"name": "ルショヌ通り"
+},
+"Malnavas iela": {
+"name": "マルナヴァス通り"
+},
+"Eglaines iela/Dole": {
+"name": "エグライネス・通り・ドレ"
+},
+"Rasas iela": {
+"name": "ラサス通り"
+},
+"Ikšķiles iela": {
+"name": "イクシュキレス通り"
+},
+"Mobilitātes punkts Ķengarags - izkāpšana": {
+"name": "モビリターテス・プンクツ・キエンガラグス・イズカープシャナ"
+},
+"Mobilitātes punkts Ķengarags": {
+"name": "モビリターテス・プンクツ・キエンガラグス"
+},
+"Vašingtona laukums": {
+"name": "ヴァシングトナ広場"
+},
+"Eksportosta": {
+"name": "エクスポルトスタ"
+},
+"Katrīnas iela": {
+"name": "カトリーナス通り"
+},
+"Pētersala": {
+"name": "ペーテルサラ"
+},
+"Kultūru vidusskola": {
+"name": "クルトゥール・ヴィドゥッスコラ"
+},
+"Lugažu iela": {
+"name": "ルガジュ通り"
+},
+"Rankas iela": {
+"name": "ランカス通り"
+},
+"Rāmuļu iela": {
+"name": "ラームリュ通り"
+},
+"1. trolejbusu parks": {
+"name": "1・トロレイブス公園"
+},
+"Rūpnīca \"RER\"": {
+"name": "ループニーツァ・RER"
+},
+"Duntes iela": {
+"name": "ドゥンテス通り"
+},
+"Allažu iela": {
+"name": "アラジュ通り"
+},
+"Aldaris": {
+"name": "アルダリス"
+},
+"Daudersala": {
+"name": "ダウデルサラ"
+},
+"Mīlgrāvis": {
+"name": "ミールグラーヴィス"
+},
+"Eduarda Smiļģa iela": {
+"name": "エドゥアルダ・スミルギャ通り"
+},
+"Āgenskalna tirgus": {
+"name": "アーゲンスカルナ市場"
+},
+"Pārslas iela": {
+"name": "パールスラス通り"
+},
+"Ormaņu iela": {
+"name": "オルマニュ通り"
+},
+"Kalnciema iela": {
+"name": "カルンツィエマ通り"
+},
+"Ainaži": {
+"name": "アイナジ"
+},
+"Dikļu stacija": {
+"name": "ディクリュ駅"
+},
+"Inte": {
+"name": "インテ"
+},
+"Lielezers": {
+"name": "リエレゼルス"
+},
+"Lielirbe": {
+"name": "リエリルベ"
+},
+"Lonaste": {
+"name": "ロナステ"
+},
+"Lāde": {
+"name": "ラーデ"
+},
+"Lūžņa": {
+"name": "ルージュニャ"
+},
+"Mauri": {
+"name": "マウリ"
+},
+"Mazirbe": {
+"name": "マジルベ"
+},
+"Nora": {
+"name": "ノラ"
+},
+"Ovīši": {
+"name": "オヴィーシ"
+},
+"Pāce": {
+"name": "パーツェ"
+},
+"Rinda": {
+"name": "リンダ"
+},
+"Sarcene": {
+"name": "サルツェネ"
+},
+"Sikrags": {
+"name": "シクラグス"
+},
+"Stacija Krogzemji": {
+"name": "クログゼミ駅"
+},
+"Stiene": {
+"name": "スティエネ"
+},
+"Valdgale": {
+"name": "ヴァルドガレ"
+},
+"Virpe": {
+"name": "ヴィルペ"
+},
+"Ziedini": {
+"name": "ジエディニ"
+},
+"Pendiga": {
+"name": "ペンディガ"
+},
+"Baltava": {
+"name": "バルタヴァ"
+},
+"Siliņi": {
+"name": "シリニ"
+},
+"Buļļukrogs": {
+"name": "ブリュクログス"
+},
+"Suseja": {
+"name": "スセヤ"
+},
+"Zīlāni": {
+"name": "ジーラーニ"
+},
+"Kurilas": {
+"name": "クリラス"
+},
+"Geidāni": {
+"name": "ゲイダーニ"
+},
+"Zasa": {
+"name": "ザサ"
+},
+"Galgauska": {
+"name": "ガルガウスカ"
+},
+"Krauja": {
+"name": "クラウヤ"
+},
+"Kamalda": {
+"name": "カマルダ"
+},
+"Ape": {
+"name": "アペ"
+},
+"Lubāna": {
+"name": "ルバーナ"
+},
+"Sita": {
+"name": "シタ"
+},
+"Vaidava": {
+"name": "ヴァイダヴァ"
+},
+"Paparde": {
+"name": "パパルデ"
+},
+"Kalniena": {
+"name": "カルニエナ"
+},
+"Stāmeriene": {
+"name": "スターメリエネ"
+},
+"Pūriņi": {
+"name": "プーリニ"
+},
+"Kalns": {
+"name": "カルンス"
+},
+"Muzejs": {
+"name": "ムゼイス"
+},
+"Pludmale": {
+"name": "プルドマレ"
+},
+"Priedes": {
+"name": "プリエデス"
+},
+"Cēsis": {
+"name": "ツェーシス"
+},
+"Daugavpils": {
+"name": "ダウガウピルス"
+},
+"Līvāni": {
+"name": "リーヴァーニ"
+},
+"Ventspils-1": {
+"name": "ヴェンツピルス・1"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ラトビア）",
+"radius": 99.0,
+"other": "名前の登録がない廃線（ラトビア）",
+"cities": [
+[
+"名前の登録がない廃線（ラトビア・リガのまわり）",
+24.2,
+56.9
+],
+[
+"名前の登録がない廃線（ラトビア・クルゼメ（西））",
+21.8,
+56.8
+],
+[
+"名前の登録がない廃線（ラトビア・ヴィゼメ（北東））",
+26.0,
+57.3
+],
+[
+"名前の登録がない廃線（ラトビア・ラトガレ（東））",
+27.0,
+56.3
+],
+[
+"名前の登録がない廃線（ラトビア・ゼムガレ（南））",
+24.3,
+56.4
+]
+]
+}
+]
+}

@@ -1,0 +1,24 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Cyprus Goverment Railway": {
+"name": "キプロス政府鉄道（ファマグスタ〜ニコシア〜エヴリフ・廃止）",
+"color": "#b0602a",
+"text": "イギリスが1905年に開業した、線路の幅762mmの鉄道です。1951年になくなりました。",
+"src": [
+[
+"Rail transport in Cyprus - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cyprus"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

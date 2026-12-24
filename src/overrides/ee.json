@@ -1,0 +1,1073 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Edelaraudtee Tallinn <--> Viljandi": {
+"name": "短い線・近道の線（エストニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Keila - Turba": {
+"name": "ケイラ〜トゥルバ線",
+"color": "#826320",
+"text": "ケイラとトゥルバを結ぶ線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tallinn - Paldiski": {
+"name": "タリン〜パルディスキ線",
+"color": "#641e7a",
+"text": "タリンとパルディスキを結ぶ線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tallinn - Viljandi": {
+"name": "タリン〜ヴィリャンディ線",
+"color": "#829f21",
+"text": "タリンとヴィリャンディを結ぶ線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tallinna – Narva": {
+"name": "タリン〜ナルヴァ線",
+"color": "#2b5796",
+"text": "タリンとナルヴァを結ぶ線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tapa – Tartu": {
+"name": "タパ〜タルトゥ線",
+"color": "#40762c",
+"text": "タパとタルトゥを結ぶ線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tartu - Valga": {
+"name": "タルトゥ〜ヴァルガ線",
+"color": "#855632",
+"text": "タルトゥとヴァルガを結ぶ線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tartu – Koidula": {
+"name": "タルトゥ〜コイドゥラ線",
+"color": "#7a1e40",
+"text": "タルトゥとコイドゥラを結ぶ線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tartu – Valga": {
+"name": "タルトゥ〜ヴァルガ線",
+"color": "#855632",
+"text": "タルトゥとヴァルガを結ぶ線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tartu-Koidula": {
+"name": "タルトゥ〜コイドゥラ線",
+"color": "#7a1e40",
+"text": "タルトゥとコイドゥラを結ぶ線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Valga – Petseri": {
+"name": "ヴァルガ〜ペツェリ線",
+"color": "#2b8249",
+"text": "ヴァルガとペツェリを結ぶ線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Псков-Пассажирский - Печоры-Псковские": {
+"name": "短い線・近道の線（エストニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Halinga viadukt": {
+"name": "そのほかの廃線（エストニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Helsinki–Tallinna-rautatietunneli / Tallinna ja Helsingi vaheline raudteetunnel": {
+"name": "ヘルシンキ〜タリン海底トンネル（構想）",
+"color": "#9a9ac0",
+"text": "フィンランド湾の下をくぐって、ヘルシンキへ行く、約100kmの海底トンネルの構想です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Jänese raudteesild": {
+"name": "そのほかの廃線（エストニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Viljandi-Mõisaküla raudteetamm": {
+"name": "ヴィリャンディ〜モイサキュラ線",
+"color": "#292097",
+"text": "ヴィリャンディとモイサキュラを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Pärnu - Mõisaküla raudteetamm": {
+"name": "パルヌ〜モイサキュラ線",
+"color": "#7e201a",
+"text": "パルヌとモイサキュラを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Pärnu kesklinna raudteejaam": {
+"name": "パルヌの街の中の昔の線",
+"color": "#8a8078",
+"text": "街の中心の駅へ行っていた、昔の線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Raasiku - Jägala kitsarööpmeline raudtee": {
+"name": "そのほかの廃線（エストニア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Rail Baltica": {
+"name": "レール・バルティカ（タリン〜パルヌ〜ラトビア方面・工事中）",
+"color": "#e0402a",
+"text": "バルト三国を南北に通って、ポーランドへ行く、線路の幅1435mm、時速249kmの新しい高速線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+],
+"future": "2030年の開業をめざしています。"
+},
+"Sonda-Aseri raudtee": {
+"name": "ソンダ〜アセリ線",
+"color": "#384c93",
+"text": "ソンダとアセリを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tallinn - Lelle - Pärnu raudtee": {
+"name": "タリン〜レレ〜パルヌ線",
+"color": "#2a9ab0",
+"text": "海水浴の町パルヌへ行った線です。パルヌまでの列車は、2018年12月に止まりました。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tartu - Tallinn": {
+"name": "短い線・近道の線（エストニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Tootsi - Lavasaare raudtee": {
+"name": "トーツィ〜ラヴァサーレ線",
+"color": "#825f16",
+"text": "トーツィとラヴァサーレを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Tootsi turbatööstuse raudtee": {
+"name": "トーツィ・トゥルバトーストゥセ線（昔の線）",
+"color": "#4a298e",
+"text": "「Tootsi turbatööstuse raudtee」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"Turba - Haapsalu - Rohuküla": {
+"name": "短い線・近道の線（エストニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Türi-Tamsalu": {
+"name": "テュリ〜タムサル線",
+"color": "#783893",
+"text": "テュリとタムサルを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"raudteetunnel": {
+"name": "短い線・近道の線（エストニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"УЖД торфопредприятия Тоотси": {
+"name": "そのほかの廃線（エストニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"タリン|tram|T1": {
+"name": "タリンの路面電車 T1系統",
+"color": "#1a5ab0",
+"text": "1888年に馬の車で始まった路面電車です。空港へも行きます。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"タリン|tram|T2": {
+"name": "タリンの路面電車 T2系統",
+"color": "#2a8a4a",
+"text": "1888年に馬の車で始まった路面電車です。空港へも行きます。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"タリン|tram|T3": {
+"name": "タリンの路面電車 T3系統",
+"color": "#d08a1a",
+"text": "1888年に馬の車で始まった路面電車です。空港へも行きます。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"タリン|tram|T4": {
+"name": "タリンの路面電車 T4系統",
+"color": "#7a4a9a",
+"text": "1888年に馬の車で始まった路面電車です。空港へも行きます。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"タリン|tram|T5": {
+"name": "タリンの路面電車 T5系統",
+"color": "#2a9ab0",
+"text": "1888年に馬の車で始まった路面電車です。空港へも行きます。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+},
+"タリン|tram|T6": {
+"name": "タリンの路面電車 T6系統",
+"color": "#a05a2a",
+"text": "1888年に馬の車で始まった路面電車です。空港へも行きます。",
+"src": [
+[
+"Rail transport in Estonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Estonia"
+]
+]
+}
+},
+"stations": {
+"Viljandi": {
+"name": "ヴィリャンディ"
+},
+"Kulna": {
+"name": "クルナ"
+},
+"Vasalemma": {
+"name": "ヴァサレマ"
+},
+"Kibuna": {
+"name": "キブナ"
+},
+"Laitse": {
+"name": "ライツェ"
+},
+"Jaanika": {
+"name": "ヤーニカ"
+},
+"Riisipere": {
+"name": "リーシペレ"
+},
+"Turba": {
+"name": "トゥルバ"
+},
+"Tallinn": {
+"name": "タリン"
+},
+"Lilleküla": {
+"name": "リレキュラ"
+},
+"Tondi": {
+"name": "トンディ"
+},
+"Järve": {
+"name": "ヤルヴェ"
+},
+"Rahumäe": {
+"name": "ラフマエ"
+},
+"Nõmme": {
+"name": "ノメ"
+},
+"Hiiu": {
+"name": "ヒーウ"
+},
+"Kivimäe": {
+"name": "キヴィマエ"
+},
+"Pääsküla": {
+"name": "パースキュラ"
+},
+"Laagri": {
+"name": "ラーグリ"
+},
+"Urda": {
+"name": "ウルダ"
+},
+"Padula": {
+"name": "パドゥラ"
+},
+"Saue": {
+"name": "サウエ"
+},
+"Valingu": {
+"name": "ヴァリング"
+},
+"Keila": {
+"name": "ケイラ"
+},
+"Niitvälja": {
+"name": "ニートヴァリャ"
+},
+"Klooga": {
+"name": "クローガ"
+},
+"Klooga-Aedlinn": {
+"name": "クローガ・アエドリンン"
+},
+"Põllküla": {
+"name": "ポルキュラ"
+},
+"Laoküla": {
+"name": "ラオキュラ"
+},
+"Paldiski": {
+"name": "パルディスキ"
+},
+"Kitseküla": {
+"name": "キツェキュラ"
+},
+"Tallinn-Väike": {
+"name": "タリン・ヴァイケ"
+},
+"Liiva": {
+"name": "リーヴァ"
+},
+"Valdeku": {
+"name": "ヴァルデク"
+},
+"Männiku": {
+"name": "マンニク"
+},
+"Saku": {
+"name": "サク"
+},
+"Kasemetsa": {
+"name": "カセメツァ"
+},
+"Kiisa": {
+"name": "キーサ"
+},
+"Roobuka": {
+"name": "ローブカ"
+},
+"Vilivere": {
+"name": "ヴィリヴェレ"
+},
+"Kohila": {
+"name": "コヒラ"
+},
+"Lohu": {
+"name": "ロフ"
+},
+"Hagudi": {
+"name": "ハグディ"
+},
+"Rapla": {
+"name": "ラプラ"
+},
+"Keava": {
+"name": "ケアヴァ"
+},
+"Lelle": {
+"name": "レレ"
+},
+"Käru": {
+"name": "カル"
+},
+"Kolu": {
+"name": "コル"
+},
+"Türi": {
+"name": "テュリ"
+},
+"Taikse": {
+"name": "タイクセ"
+},
+"Kärevere": {
+"name": "カレヴェレ"
+},
+"Ollepa": {
+"name": "オレパ"
+},
+"Võhma": {
+"name": "ヴォマ"
+},
+"Olustvere": {
+"name": "オルストヴェレ"
+},
+"Sürgavere": {
+"name": "シュルガヴェレ"
+},
+"Ülemiste": {
+"name": "ユレミステ"
+},
+"Vesse": {
+"name": "ヴェッセ"
+},
+"Lagedi": {
+"name": "ラゲディ"
+},
+"Kulli": {
+"name": "クリ"
+},
+"Aruküla": {
+"name": "アルキュラ"
+},
+"Raasiku": {
+"name": "ラーシク"
+},
+"Parila": {
+"name": "パリラ"
+},
+"Kehra": {
+"name": "ケラ"
+},
+"Lahinguvälja": {
+"name": "ラヒングヴァリャ"
+},
+"Mustjõe": {
+"name": "ムスティオエ"
+},
+"Aegviidu": {
+"name": "アエグヴィードゥ"
+},
+"Nelijärve": {
+"name": "ネリヤルヴェ"
+},
+"Jäneda": {
+"name": "ヤネダ"
+},
+"Lehtse": {
+"name": "レツェ"
+},
+"Tapa": {
+"name": "タパ"
+},
+"Jõhvi": {
+"name": "ヨヴィ"
+},
+"Kabala": {
+"name": "カバラ"
+},
+"Kadrina": {
+"name": "カドリナ"
+},
+"Kiviõli": {
+"name": "キヴィオリ"
+},
+"Kohtla-Nõmme": {
+"name": "コトラ・ノメ"
+},
+"Narva": {
+"name": "ナルヴァ"
+},
+"Oru": {
+"name": "オル"
+},
+"Püssi": {
+"name": "ピュッシ"
+},
+"Rakvere": {
+"name": "ラクヴェレ"
+},
+"Sonda": {
+"name": "ソンダ"
+},
+"Vaeküla": {
+"name": "ヴァエキュラ"
+},
+"Vaivara": {
+"name": "ヴァイヴァラ"
+},
+"Kärkna": {
+"name": "カルクナ"
+},
+"Tabivere": {
+"name": "タビヴェレ"
+},
+"Kaarepere": {
+"name": "カーレペレ"
+},
+"Jõgeva": {
+"name": "ヨゲヴァ"
+},
+"Pedja": {
+"name": "ペディア"
+},
+"Vägeva": {
+"name": "ヴァゲヴァ"
+},
+"Rakke": {
+"name": "ラッケ"
+},
+"Kiltsi": {
+"name": "キルツィ"
+},
+"Tamsalu": {
+"name": "タムサル"
+},
+"Nõmmküla": {
+"name": "ノンムキュラ"
+},
+"Valga": {
+"name": "ヴァルガ"
+},
+"Tartu": {
+"name": "タルトゥ"
+},
+"Aardla": {
+"name": "アールドラ"
+},
+"Kirsi": {
+"name": "キルシ"
+},
+"Ülenurme": {
+"name": "ユレヌルメ"
+},
+"Uhti": {
+"name": "ウティ"
+},
+"Reola": {
+"name": "レオラ"
+},
+"Vana-Kuuste": {
+"name": "旧・クーステ"
+},
+"Rebase": {
+"name": "レバセ"
+},
+"Vastse-Kuuste": {
+"name": "ヴァスツェ・クーステ"
+},
+"Valgemetsa": {
+"name": "ヴァルゲメツァ"
+},
+"Kiidjärve": {
+"name": "キーディアルヴェ"
+},
+"Taevaskoja": {
+"name": "タエヴァスコヤ"
+},
+"Põlva": {
+"name": "ポルヴァ"
+},
+"Holvandi": {
+"name": "ホルヴァンディ"
+},
+"Ruusa": {
+"name": "ルーサ"
+},
+"Veriora": {
+"name": "ヴェリオラ"
+},
+"Ilumetsa": {
+"name": "イルメツァ"
+},
+"Orava": {
+"name": "オラヴァ"
+},
+"Variku": {
+"name": "ヴァリク"
+},
+"Ropka": {
+"name": "ロプカ"
+},
+"Nõo": {
+"name": "ノー"
+},
+"Tõravere": {
+"name": "トラヴェレ"
+},
+"Peedu": {
+"name": "ペードゥ"
+},
+"Elva": {
+"name": "エルヴァ"
+},
+"Palupera": {
+"name": "パルペラ"
+},
+"Puka": {
+"name": "プカ"
+},
+"Mägiste": {
+"name": "マギステ"
+},
+"Keeni": {
+"name": "ケーニ"
+},
+"Sangaste": {
+"name": "サンガステ"
+},
+"Sõmerpalu raudteejaam": {
+"name": "ソメルパル駅"
+},
+"Piusa": {
+"name": "ピウサ"
+},
+"Koidula": {
+"name": "コイドゥラ"
+},
+"Laatre": {
+"name": "ラートレ"
+},
+"Halliste": {
+"name": "ハリステ"
+},
+"Loodi": {
+"name": "ローディ"
+},
+"Sinialliku": {
+"name": "シニアリク"
+},
+"Mõisaküla": {
+"name": "モイサキュラ"
+},
+"Voltveti": {
+"name": "ヴォルトヴェティ"
+},
+"Papiniidu": {
+"name": "パピニードゥ"
+},
+"Pärnu (Raeküla)": {
+"name": "パルヌ"
+},
+"Koogiste": {
+"name": "コーギステ"
+},
+"Eidapere": {
+"name": "エイダペレ"
+},
+"Kõnnu": {
+"name": "コンヌ"
+},
+"Viluvere": {
+"name": "ヴィルヴェレ"
+},
+"Tori": {
+"name": "トリ"
+},
+"Tammiste": {
+"name": "タミステ"
+},
+"Pulli": {
+"name": "プリ"
+},
+"Paide": {
+"name": "パイデ"
+},
+"Õisu": {
+"name": "オイス"
+},
+"Abja": {
+"name": "アビャ"
+},
+"Kaarli": {
+"name": "カールリ"
+},
+"Kadriorg": {
+"name": "カドリオルグ"
+},
+"L. Koidula": {
+"name": "L・コイドゥラ"
+},
+"J. Poska": {
+"name": "J・ポスカ"
+},
+"Tallinna Ülikool": {
+"name": "タリン・ユリコール"
+},
+"Hobujaama": {
+"name": "ホブヤーマ"
+},
+"Mere puiestee": {
+"name": "メレ・プイエステー"
+},
+"Kanuti": {
+"name": "カヌティ"
+},
+"Suur Rannavärav": {
+"name": "スール・ランナヴァラヴ"
+},
+"Põhja puiestee": {
+"name": "ポヤ・プイエステー"
+},
+"Balti jaam": {
+"name": "バルト駅"
+},
+"Telliskivi": {
+"name": "テリスキヴィ"
+},
+"Salme": {
+"name": "サルメ"
+},
+"Volta": {
+"name": "ヴォルタ"
+},
+"Krulli": {
+"name": "クルリ"
+},
+"Angerja": {
+"name": "アンゲリャ"
+},
+"Sitsi": {
+"name": "シツィ"
+},
+"Maleva": {
+"name": "マレヴァ"
+},
+"Sirbi": {
+"name": "シルビ"
+},
+"Marati": {
+"name": "マラティ"
+},
+"Sepa": {
+"name": "セパ"
+},
+"Kopli": {
+"name": "コプリ"
+},
+"Viru": {
+"name": "ヴィル"
+},
+"Vabaduse väljak": {
+"name": "自由広場"
+},
+"Kosmos": {
+"name": "コスモス"
+},
+"Vineeri": {
+"name": "ヴィネーリ"
+},
+"Linnahall": {
+"name": "リンナハル"
+},
+"Vanasadam": {
+"name": "ヴァナサダム"
+},
+"Laeva": {
+"name": "ラエヴァ"
+},
+"Laeva (ajutine)": {
+"name": "ラエヴァ"
+},
+"A. Laikmaa": {
+"name": "A・ライクマー"
+},
+"Paberi": {
+"name": "パベリ"
+},
+"Keskturg": {
+"name": "中央市場"
+},
+"Bussijaam": {
+"name": "ブッシヤーム"
+},
+"Majaka": {
+"name": "マヤカ"
+},
+"Sikupilli": {
+"name": "シクピリ"
+},
+"Majaka põik": {
+"name": "マヤカ・ポイク"
+},
+"Ülemiste linnak": {
+"name": "ユレミステ・リンナク"
+},
+"Lennujaam": {
+"name": "空港"
+},
+"Kalev": {
+"name": "カレヴ"
+},
+"Vana-Lõuna": {
+"name": "旧・ロウナ"
+},
+"Suur-Paala": {
+"name": "スール・パーラ"
+},
+"Väike-Paala": {
+"name": "ヴァイケ・パーラ"
+},
+"Pae": {
+"name": "パエ"
+},
+"Mõniste": {
+"name": "モニステ"
+},
+"Taheva": {
+"name": "タヘヴァ"
+},
+"Laanemetsa": {
+"name": "ラーネメツァ"
+},
+"Lümatu": {
+"name": "リュマトゥ"
+},
+"Sirtsi": {
+"name": "シルツィ"
+},
+"Tudu": {
+"name": "トゥドゥ"
+},
+"Adomäe": {
+"name": "アドマエ"
+},
+"Suigu": {
+"name": "スイグ"
+},
+"Koikküla": {
+"name": "コイッキュラ"
+},
+"Ellamaa": {
+"name": "エラマー"
+},
+"Esna": {
+"name": "エスナ"
+},
+"Järva-Jaani": {
+"name": "ヤルヴァ・ヤーニ"
+},
+"Karuse": {
+"name": "カルセ"
+},
+"Kilingi-Nõmme": {
+"name": "キリンギ・ノメ"
+},
+"Kirbla": {
+"name": "キルブラ"
+},
+"Kirna": {
+"name": "キルナ"
+},
+"Koikse": {
+"name": "コイクセ"
+},
+"Luuri": {
+"name": "ルーリ"
+},
+"Metsa": {
+"name": "メツァ"
+},
+"Märjamaa": {
+"name": "マリャマー"
+},
+"Nigula": {
+"name": "ニグラ"
+},
+"Paeküla": {
+"name": "パエキュラ"
+},
+"Palivere": {
+"name": "パリヴェレ"
+},
+"Pärnu (Papiniidu)": {
+"name": "パルヌ"
+},
+"Pühatu": {
+"name": "ピュハトゥ"
+},
+"Raikküla": {
+"name": "ライッキュラ"
+},
+"Ridala": {
+"name": "リダラ"
+},
+"Risti": {
+"name": "リスティ"
+},
+"Rootsi": {
+"name": "ローツィ"
+},
+"Rumba": {
+"name": "ルンバ"
+},
+"Sigaste": {
+"name": "シガステ"
+},
+"Sindi": {
+"name": "シンディ"
+},
+"Surju": {
+"name": "スリュ"
+},
+"Taebla": {
+"name": "タエブラ"
+},
+"Tootsi": {
+"name": "トーツィ"
+},
+"Tuudi": {
+"name": "トゥーディ"
+},
+"Uuemõisa": {
+"name": "ウーエモイサ"
+},
+"Vaharu": {
+"name": "ヴァハル"
+},
+"Vana-Vändra": {
+"name": "旧・ヴァンドラ"
+},
+"Vaskrääma": {
+"name": "ヴァスクラーマ"
+},
+"Vigala": {
+"name": "ヴィガラ"
+},
+"Virtsu": {
+"name": "ヴィルツ"
+},
+"Vodja": {
+"name": "ヴォディア"
+},
+"Mustvee": {
+"name": "ムストヴェー"
+},
+"Vajangu": {
+"name": "ヴァヤング"
+},
+"Lasterong": {
+"name": "ラステロング"
+},
+"Kloogaranna": {
+"name": "クローガランナ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（エストニア）",
+"radius": 99.0,
+"other": "名前の登録がない廃線（エストニア）",
+"cities": [
+[
+"名前の登録がない廃線（エストニア・タリンのまわり）",
+24.7,
+59.3
+],
+[
+"名前の登録がない廃線（エストニア・西・パルヌ）",
+24.4,
+58.5
+],
+[
+"名前の登録がない廃線（エストニア・東・ナルヴァ）",
+27.0,
+59.2
+],
+[
+"名前の登録がない廃線（エストニア・南・タルトゥ）",
+26.5,
+58.0
+]
+]
+}
+]
+}

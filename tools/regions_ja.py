@@ -8,3 +8,9 @@ LA=('mx','gt','sv','hon','ni','cr','pa','cu','dr','pr')      # スペイン語�
 Z.update(mx='メキシコ',gt='グアテマラ',sv='エルサルバドル',hon='ホンジュラス',ni='ニカラグア',cr='コスタリカ',pa='パナマ',cu='キューバ',dr='ドミニカ共和国',pr='プエルトリコ',bz='ベリーズ',jm='ジャマイカ',tt='トリニダード・トバゴ',bb='バルバドス',kn='セントクリストファー・ネイビス')
 AF.update(bz='en',jm='en',tt='en',bb='en',kn='en')
 WE.update(mx='Mexico',gt='Guatemala',sv='El_Salvador',hon='Honduras',ni='Nicaragua',cr='Costa_Rica',pa='Panama',cu='Cuba',dr='the_Dominican_Republic',pr='Puerto_Rico',bz='Belize',jm='Jamaica',tt='Trinidad_and_Tobago',bb='Barbados',kn='Saint_Kitts_and_Nevis')
+
+NB='dk no se fi ee lv lt is ge am az kz uz tm kg tjk mn'.split()      # nb_kana.py で読む国
+SM='af pk np ir iq sy lb jo il ps sa ae qa kw bh om'.split()          # 英語名から読む国
+Z.update(dk='デンマーク',no='ノルウェー',se='スウェーデン',fi='フィンランド',ee='エストニア',lv='ラトビア',lt='リトアニア',md='モルドバ',cy='キプロス',im='マン島',ge='ジョージア',am='アルメニア',az='アゼルバイジャン',kz='カザフスタン',uz='ウズベキスタン',tm='トルクメニスタン',kg='キルギス',tjk='タジキスタン',mn='モンゴル国',af='アフガニスタン',pk='パキスタン',np='ネパール',ir='イラン',iq='イラク',sy='シリア',lb='レバノン',jo='ヨルダン',il='イスラエル',ps='パレスチナ',sa='サウジアラビア',ae='アラブ首長国連邦',qa='カタール',kw='クウェート',bh='バーレーン',om='オマーン');Z['is']='アイスランド'
+WE.update(dk='Denmark',no='Norway',se='Sweden',fi='Finland',ee='Estonia',lv='Latvia',lt='Lithuania',md='Moldova',cy='Cyprus',im='the_Isle_of_Man',ge='Georgia_(country)',am='Armenia',az='Azerbaijan',kz='Kazakhstan',uz='Uzbekistan',tm='Turkmenistan',kg='Kyrgyzstan',tjk='Tajikistan',mn='Mongolia',af='Afghanistan',pk='Pakistan',np='Nepal',ir='Iran',iq='Iraq',sy='Syria',lb='Lebanon',jo='Jordan',il='Israel',ps='Palestine',sa='Saudi_Arabia',ae='the_United_Arab_Emirates',qa='Qatar',kw='Kuwait',bh='Bahrain',om='Oman');WE['is']='Iceland'
+AF.update(im='en',cy='en',**{k:'ar' for k in SM if k not in('pk','np')},pk='en',np='en')

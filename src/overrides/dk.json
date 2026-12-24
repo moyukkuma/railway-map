@@ -1,0 +1,3514 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"København-Køge-Ringsted Banen": {
+"name": "コペンハーゲン〜ケーエ〜リングステズ高速線",
+"color": "#e0302a",
+"text": "2019年に開業した、国で最初の、時速250kmのための線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Ringsted-Femern Banen": {
+"name": "フェーマルン・ベルトの海底トンネルとつながる線（工事中）",
+"color": "#8a2ac0",
+"text": "デンマークのロラン島と、ドイツのフェーマルン島を、約18kmの海底トンネルで結びます。箱の形のトンネルを海の底に沈めてつなぐ、世界でいちばん長い沈埋トンネルです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Aarhus-Randers-banen": {
+"name": "オーフス〜ラナース線",
+"color": "#4a8ab0",
+"text": "1862年に開業した、ユトランド半島で最初の鉄道です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Den fynske hovedbane": {
+"name": "ニュボー〜オーデンセ〜ミゼルファート線（フュン島の本線）",
+"color": "#d0602a",
+"text": "童話のアンデルセンが生まれた街オーデンセを通る、1865年に開業した線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Fredericia-Aarhus-banen": {
+"name": "フレゼリシア〜オーフス線",
+"color": "#2a6ab0",
+"text": "ユトランド半島の東の海岸の街を結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Fredericia-Vamdrup banen": {
+"name": "フレゼリシア〜ヴァムドロプ線",
+"color": "#ad911e",
+"text": "フレゼリシアとヴァムドロプを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Godsforbindelsesbanen": {
+"name": "ゴドスフォルビンデルセ線",
+"color": "#a38b28",
+"text": "「Godsforbindelsesbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Kystbanen": {
+"name": "コペンハーゲン〜ヘルシンゲル線（海岸の線）",
+"color": "#2a9ab0",
+"text": "ハムレットの城で知られるヘルシンゲルへ、海のそばを走る、1897年に開業した線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"København-Køge-Ringsted-banen": {
+"name": "コペンハーゲン〜ケーエ〜リングステズ高速線",
+"color": "#e0302a",
+"text": "2019年に開業した、国で最初の、時速250kmのための線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Lunderskov-Esbjerg-banen": {
+"name": "ルンデルスコウ〜エスビャウ線",
+"color": "#8a6a2a",
+"text": "西の漁港の街エスビャウへ行く線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Randers-Aalborg Jernbane": {
+"name": "ラナース〜オールボー線",
+"color": "#3a7ac0",
+"text": "1869年に開業した、北の街オールボーへ行く線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Sydbanen": {
+"name": "リングステズ〜ネストヴェズ〜ニュケビング線（南の線）",
+"color": "#2a8a5a",
+"text": "南の島へ行く線です。ドイツとの間の新しい海底トンネルに向けて、速く走れるように直しています。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Vamdrup-Padborg-banen": {
+"name": "ヴァムドロプ〜パズボー線（ドイツ方面）",
+"color": "#8a4a8a",
+"text": "ドイツのフレンスブルクへ行く、国際列車の線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Vestbanen": {
+"name": "ストアベルト海峡〜ロスキレ〜コアセー線（西の線）",
+"color": "#c0302a",
+"text": "コペンハーゲン〜ロスキレは、1847年6月27日に開業した、いまのデンマークで最初の鉄道です。1997年に、大きな海の橋とトンネルで、となりのフュン島とつながりました。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Öresundsbanan": {
+"name": "エーレスンド線（コペンハーゲン〜空港〜マルメ）",
+"color": "#d0a01a",
+"text": "2000年7月に開業した、エーレスンド橋と海底トンネルで、スウェーデンのマルメへ行く線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Øresundsbanen": {
+"name": "エーレスンド線（コペンハーゲン〜空港〜マルメ）",
+"color": "#d0a01a",
+"text": "2000年7月に開業した、エーレスンド橋と海底トンネルで、スウェーデンのマルメへ行く線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Østjyske Længdebane": {
+"name": "エスティュスケ・レングデ線",
+"color": "#82219f",
+"text": "「Østjyske Længdebane」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"\"Bjergbanen\"": {
+"name": "保存鉄道（デンマーク）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る、保存鉄道などです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"AMJ": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Aabenraa Veteranbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Aabenraabanen": {
+"name": "オーベンロー線",
+"color": "#236aa8",
+"text": "「Aabenraabanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Aalborg Havnebane": {
+"name": "オールボー・ハウネ線",
+"color": "#722655",
+"text": "「Aalborg Havnebane」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Aalborg-Hadsund Jernbane": {
+"name": "オールボー〜ハドスン線",
+"color": "#41a41d",
+"text": "オールボーとハドスンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Aarhus Letbane": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Almindingen Gudhjem Jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Amagerbanen": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Assensbanen": {
+"name": "アセン線（昔の線）",
+"color": "#204982",
+"text": "「Assensbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Bjergbanen": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Blovstrød Banen": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bogensebanen": {
+"name": "ボエンセ線（昔の線）",
+"color": "#37762c",
+"text": "「Bogensebanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Bramming-Tønder-banen": {
+"name": "ブラミング〜テナー線",
+"color": "#188a2b",
+"text": "ブラミングとテナーを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Brobybanen": {
+"name": "ブロビュー線（昔の線）",
+"color": "#219f9b",
+"text": "「Brobybanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Den Jyske Diagonalbane": {
+"name": "ユトランドをななめに横切る線（シレボー〜ブランネほか・廃止）",
+"color": "#8a7a6a",
+"text": "ユトランド半島をななめに走っていた線です。1970年代までになくなりました。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Den Jyske Midtbane": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Den vestjyske længdebane": {
+"name": "エスビャウ〜スキャーン〜ホルステブロ線（西ユトランドの線）",
+"color": "#7a7a2a",
+"text": "西の海の側を南北に走る線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Drejeskiven": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Duplo Express": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Fehmarn Belt tunnel": {
+"name": "フェーマルン・ベルトの海底トンネルとつながる線（工事中）",
+"color": "#8a2ac0",
+"text": "デンマークのロラン島と、ドイツのフェーマルン島を、約18kmの海底トンネルで結びます。箱の形のトンネルを海の底に沈めてつなぐ、世界でいちばん長い沈埋トンネルです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Frederiksværkbanen": {
+"name": "フレデリクスヴェアク線",
+"color": "#58a328",
+"text": "「Frederiksværkbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Banestien Øst": {
+"name": "自転車道になった昔の線（デンマーク）",
+"color": "#8a8078",
+"text": "線路がなくなって、歩く道や自転車の道になっている、昔の鉄道の跡です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Frihavnsbanen": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Fårup Railways": {
+"name": "保存鉄道（デンマーク）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る、保存鉄道などです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Gedserbanen": {
+"name": "ゲサー線",
+"color": "#3a7d2f",
+"text": "「Gedserbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Grenaabanen": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Gribskovbanen": {
+"name": "グリブスコウ線",
+"color": "#722f26",
+"text": "「Gribskovbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Haderslevbanen": {
+"name": "ハデアスレウ線",
+"color": "#96812b",
+"text": "「Haderslevbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Hammelbanen": {
+"name": "ハメル線（昔の線）",
+"color": "#1d87a4",
+"text": "「Hammelbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Hareskovbanen": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Hedelands Veteranbane": {
+"name": "保存鉄道（デンマーク）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る、保存鉄道などです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Herning-Skjern Jernbane": {
+"name": "ヘアニング〜スケアン線",
+"color": "#2b3f82",
+"text": "ヘアニングとスケアンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Hirtshalsbanen": {
+"name": "ヒルトスハル線",
+"color": "#68ad1e",
+"text": "「Hirtshalsbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Hjørring-Løkken-Aabybro Jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Hornbækbanen": {
+"name": "ホルンベク線",
+"color": "#6a1e7a",
+"text": "「Hornbækbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Vedbæksalle": {
+"name": "自転車道になった昔の線（デンマーク）",
+"color": "#8a8078",
+"text": "線路がなくなって、歩く道や自転車の道になっている、昔の鉄道の跡です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Hovedstadens Letbane": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Hørve - Værslev Jernbane": {
+"name": "ヘアヴェ〜ヴェアスレウ線",
+"color": "#90962b",
+"text": "ヘアヴェとヴェアスレウを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"KBS 136: Niebüll <=> Dagebüll Mole": {
+"name": "ニービュル〜ダーゲビュル線（ドイツ）",
+"color": "#8a96a0",
+"text": "ドイツの北の港へ行く線の一部です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Kalvehavebanen": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Kertemindebanen": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Klampenborgbanen": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Køge Bugt-banen": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Køge-Ringsted Banen": {
+"name": "ケーエ〜リングステス線",
+"color": "#828016",
+"text": "ケーエとリングステスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Langelandsbanen": {
+"name": "ランゲラン線（昔の線）",
+"color": "#382097",
+"text": "「Langelandsbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Langå-Struer-banen": {
+"name": "ランゴー〜ストルーア線",
+"color": "#931a8a",
+"text": "ランゴーとストルーアを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Lego Tog": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lille Nord": {
+"name": "ヘルシンゲル〜ヒレレズ線（リトル・ノース）",
+"color": "#7a8a4a",
+"text": "北シェランの城の町を結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Lille Syd": {
+"name": "ロスキレ〜ケーエ〜ネストヴェズ線（リトル・サウス）",
+"color": "#7a9a5a",
+"text": "1870年に開業した線です。いまは電池の列車を走らせる計画があります。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Lille Vildmosecentret smalsporsbane": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Lollandsbanen": {
+"name": "ロラン線",
+"color": "#247e44",
+"text": "「Lollandsbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Mariager-Handest Veteranjernbane": {
+"name": "保存鉄道（デンマーク）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る、保存鉄道などです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Jernbanestien": {
+"name": "自転車道になった昔の線（デンマーク）",
+"color": "#8a8078",
+"text": "線路がなくなって、歩く道や自転車の道になっている、昔の鉄道の跡です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Maribo - Torrig Jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Metro M5 Phase 1": {
+"name": "コペンハーゲン・メトロ M5線（計画）",
+"color": "#8a8ac0",
+"text": "海を埋めて造る新しい島「リュネッテホルメン」の方へ行く、地下鉄の計画です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Metro M5 Phase 2": {
+"name": "コペンハーゲン・メトロ M5線（計画）",
+"color": "#8a8ac0",
+"text": "海を埋めて造る新しい島「リュネッテホルメン」の方へ行く、地下鉄の計画です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Monorail": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Museumsbanen": {
+"name": "保存鉄道（デンマーク）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る、保存鉄道などです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Museumsbanen Maribo-Bandholm": {
+"name": "保存鉄道（デンマーク）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る、保存鉄道などです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Nakskov - Rødby Jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Nakskov-Kragenæs Jernbane": {
+"name": "ナクスコウ〜クラエネス線",
+"color": "#209767",
+"text": "ナクスコウとクラエネスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Nordbanen": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Nordhavnslinjen": {
+"name": "コペンハーゲン・メトロの北の港の線（計画）",
+"color": "#8a9ac0",
+"text": "新しい街の北の港へ、地下鉄を延ばす計画です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Nordvestbanen": {
+"name": "ロスキレ〜ホルベク〜カルンボー線（北西の線）",
+"color": "#5a8a3a",
+"text": "西の港町カルンボーへ行く、1874年に開業した線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Nordvestfyenske Jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Nordvestfynske Jernbane": {
+"name": "ノルドヴェストフュンスケ線（昔の線）",
+"color": "#6f1a93",
+"text": "「Nordvestfynske Jernbane」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Ny bane over Vestfyn": {
+"name": "フェーマルン・ベルトの海底トンネルとつながる線（工事中）",
+"color": "#8a2ac0",
+"text": "デンマークのロラン島と、ドイツのフェーマルン島を、約18kmの海底トンネルで結びます。箱の形のトンネルを海の底に沈めてつなぐ、世界でいちばん長い沈埋トンネルです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Nykøbing Falster - Nysted Jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Næstved-Præstø-Mern Banen": {
+"name": "ネストヴェズ〜プレスト〜メアン線",
+"color": "#2d7089",
+"text": "ネストヴェズとメアンを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Odense Letbane": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Odense Letbane Etape 2": {
+"name": "オーデンセ・ライトレールの延長（計画）",
+"color": "#c08a8a",
+"text": "街の西へ延ばす計画です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Odense-Nørre Broby-Faaborg Jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Odsherredsbanen": {
+"name": "オドスヘアレス線",
+"color": "#7d1b9c",
+"text": "「Odsherredsbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"RAJ": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"RNJ": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Naturstien Ringe-Korinth": {
+"name": "自転車道になった昔の線（デンマーク）",
+"color": "#8a8078",
+"text": "線路がなくなって、歩く道や自転車の道になっている、昔の鉄道の跡です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Ringe-Faaborg Banen": {
+"name": "リンゲ〜フォーボー線",
+"color": "#2c219f",
+"text": "リンゲとフォーボーを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Ringe-Nyborg Banen": {
+"name": "リンゲ〜ニュボー線",
+"color": "#93301a",
+"text": "リンゲとニュボーを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Rømøbanen": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Rønne Allinge Jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Rønne Nexø Jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Rønne Nexø nedlagte jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Silkeborg - Kjellerup - Rødkærsbro Jernbane": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Silkeborg-Herning Jernbane": {
+"name": "シルケボー〜ヘアニング線",
+"color": "#51a328",
+"text": "シルケボーとヘアニングを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Sjællandske midtbane": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Skagensbanen": {
+"name": "スケーエン線",
+"color": "#18398a",
+"text": "「Skagensbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Skanderborg-Silkeborg Jernbane": {
+"name": "スカンデアボー〜シルケボー線",
+"color": "#1e557a",
+"text": "スカンデアボーとシルケボーを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Skrøbelev-Spodsbjerg": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Fodsporet": {
+"name": "自転車道になった昔の線（デンマーク）",
+"color": "#8a8078",
+"text": "線路がなくなって、歩く道や自転車の道になっている、昔の鉄道の跡です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Slagelse-Høng-Tølløsebanen": {
+"name": "スラエルセ〜ヘング〜テレセバネン線",
+"color": "#298e2d",
+"text": "スラエルセとテレセバネンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Stubbekøbing - Nykøbing Falster Jernbane": {
+"name": "ストゥベケビング〜ニュケビング・ファルスタ線",
+"color": "#1ead8e",
+"text": "ストゥベケビングとニュケビング・ファルスタを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Svendborg-Faaborg Banen": {
+"name": "スヴェンドボー〜フォーボー線",
+"color": "#824b2b",
+"text": "スヴェンドボーとフォーボーを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Svendborg-Nyborg Banen": {
+"name": "スヴェンドボー〜ニュボー線",
+"color": "#7a681e",
+"text": "スヴェンドボーとニュボーを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Svendborgbanen": {
+"name": "スヴェンドボー線",
+"color": "#402d89",
+"text": "「Svendborgbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Sydfyenske Veteranjernbane": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Sønderborgbanen": {
+"name": "センデアボー線",
+"color": "#30269b",
+"text": "「Sønderborgbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Thybanen": {
+"name": "テュ線",
+"color": "#5c2f7d",
+"text": "「Thybanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Troldhedebanen": {
+"name": "トロルドヘデ線（昔の線）",
+"color": "#a3287c",
+"text": "「Troldhedebanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Tølløsebanen": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Tønder-Tinglev-banen": {
+"name": "テナー〜ティングレウ線",
+"color": "#278f1e",
+"text": "テナーとティングレウを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Tønder–Højer-Banen": {
+"name": "テナー〜ホイエル線",
+"color": "#317226",
+"text": "テナーとホイエルを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Tørvebanen": {
+"name": "保存鉄道（デンマーク）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る、保存鉄道などです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Tørvebanen på Hjerl Hede": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Varde-Nørre Nebel Jernbane": {
+"name": "ヴァレ〜ネレ・ネベル線",
+"color": "#2b968c",
+"text": "ヴァレとネレ・ネベルを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Vejle-Holstebro-banen": {
+"name": "ヴァイレ〜ホルステブロ線",
+"color": "#427a1e",
+"text": "ヴァイレとホルステブロを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Vemb-Lemvig-Thyborøn Jernbane": {
+"name": "ヴェンブ〜レムヴィ〜テュボレン線",
+"color": "#9f2196",
+"text": "ヴェンブとテュボレンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Vendsysselbanen": {
+"name": "オールボー〜イェアリング〜フレゼリクスハウン線",
+"color": "#6a5aa0",
+"text": "国の北のはしの地方を走る線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Vestsjællands Veterantog": {
+"name": "短い線・近道の線（デンマーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Veteranbanen Bryrup Vrads": {
+"name": "保存鉄道（デンマーク）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る、保存鉄道などです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Veteranbanen Bryrup-Vrads": {
+"name": "保存鉄道（デンマーク）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る、保存鉄道などです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"Vodskov-Østervrå": {
+"name": "そのほかの廃線（デンマーク）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Østbanen": {
+"name": "東線",
+"color": "#898f1e",
+"text": "「Østbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"オーデンセ|tram|L": {
+"name": "オーデンセ・ライトレール",
+"color": "#e0402a",
+"text": "2022年5月に開業した電車です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"オーフス|light_rail|L1": {
+"name": "オーフス・ライトレール L1系統",
+"color": "#2a9ab0",
+"text": "2017年12月に開業した、国で最初の新しいライトレールです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"オーフス|light_rail|L2": {
+"name": "オーフス・ライトレール L2系統",
+"color": "#a05a2a",
+"text": "2017年12月に開業した、国で最初の新しいライトレールです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|light_rail|910": {
+"name": "コペンハーゲンの北の近郊線 910系統",
+"color": "#7a8a4a",
+"text": "首都の北の町と森を走る、地方の電車です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|light_rail|A": {
+"name": "コペンハーゲンのS電車 A系統",
+"color": "#2a9ab0",
+"text": "1934年に走りはじめた、首都の近郊の電車です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|light_rail|B": {
+"name": "コペンハーゲンのS電車 B系統",
+"color": "#a05a2a",
+"text": "1934年に走りはじめた、首都の近郊の電車です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|light_rail|Bx": {
+"name": "コペンハーゲンのS電車 Bx系統",
+"color": "#a05a2a",
+"text": "1934年に走りはじめた、首都の近郊の電車です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|light_rail|C": {
+"name": "コペンハーゲンのS電車 C系統",
+"color": "#c04a8a",
+"text": "1934年に走りはじめた、首都の近郊の電車です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|light_rail|E": {
+"name": "コペンハーゲンのS電車 E系統",
+"color": "#4a6a9a",
+"text": "1934年に走りはじめた、首都の近郊の電車です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|light_rail|F": {
+"name": "コペンハーゲンのS電車 F系統",
+"color": "#b07a3a",
+"text": "1934年に走りはじめた、首都の近郊の電車です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|light_rail|H": {
+"name": "コペンハーゲンのS電車 H系統",
+"color": "#c0302a",
+"text": "1934年に走りはじめた、首都の近郊の電車です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|light_rail|L": {
+"name": "コペンハーゲンの北の近郊線 L系統",
+"color": "#7a8a4a",
+"text": "首都の北の町と森を走る、地方の電車です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|light_rail|L41": {
+"name": "コペンハーゲン近郊のライトレール（リュンビュー〜イスホイ）",
+"color": "#2a7a4a",
+"text": "街の外側の町をぐるりと結ぶ、新しいライトレールです。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|subway|M1": {
+"name": "コペンハーゲン・メトロ M1線",
+"color": "#1a5ab0",
+"text": "運転する人のいない、24時間走る地下鉄です。最初の線は2002年10月に開業しました。M3線は、街の中心をまわる輪の線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|subway|M2": {
+"name": "コペンハーゲン・メトロ M2線",
+"color": "#2a8a4a",
+"text": "運転する人のいない、24時間走る地下鉄です。最初の線は2002年10月に開業しました。M3線は、街の中心をまわる輪の線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|subway|M3": {
+"name": "コペンハーゲン・メトロ M3線",
+"color": "#d08a1a",
+"text": "運転する人のいない、24時間走る地下鉄です。最初の線は2002年10月に開業しました。M3線は、街の中心をまわる輪の線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+},
+"コペンハーゲン|subway|M4": {
+"name": "コペンハーゲン・メトロ M4線",
+"color": "#7a4a9a",
+"text": "運転する人のいない、24時間走る地下鉄です。最初の線は2002年10月に開業しました。M3線は、街の中心をまわる輪の線です。",
+"src": [
+[
+"Rail transport in Denmark - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Denmark"
+]
+]
+}
+},
+"stations": {
+"Køge Nord": {
+"name": "ケーエ・北"
+},
+"Rødby": {
+"name": "レスビュー"
+},
+"Aarhus H": {
+"name": "オーフス・中央"
+},
+"Hinnerup": {
+"name": "ヒネロプ"
+},
+"Hadsten": {
+"name": "ハドステン"
+},
+"Randers": {
+"name": "ラナース"
+},
+"Langå": {
+"name": "ランゴー"
+},
+"Nyborg": {
+"name": "ニュボー"
+},
+"Langeskov": {
+"name": "ランゲスコウ"
+},
+"Odense": {
+"name": "オーデンセ"
+},
+"Holmstrup": {
+"name": "ホルムストロプ"
+},
+"Tommerup": {
+"name": "トメロプ"
+},
+"Skalbjerg": {
+"name": "スカルベア"
+},
+"Bred": {
+"name": "ブレス"
+},
+"Aarup": {
+"name": "オーロプ"
+},
+"Gelsted": {
+"name": "ゲルステス"
+},
+"Ejby": {
+"name": "アイビュー"
+},
+"Nørre Aaby": {
+"name": "ネレ・オービュー"
+},
+"Kavslunde": {
+"name": "カヴスルネ"
+},
+"Middelfart": {
+"name": "ミデルファルト"
+},
+"Fredericia": {
+"name": "フレゼリシア"
+},
+"Kongsvang": {
+"name": "コングスヴァング"
+},
+"Rosenhøj": {
+"name": "ロセンホイ"
+},
+"Hørning": {
+"name": "ヘアニング"
+},
+"Skanderborg": {
+"name": "スカンデアボー"
+},
+"Vejle": {
+"name": "ヴァイレ"
+},
+"Hedensted": {
+"name": "ヘデンステス"
+},
+"Brejning": {
+"name": "ブライニング"
+},
+"Børkop": {
+"name": "ベアコプ"
+},
+"Horsens": {
+"name": "ホーセンス"
+},
+"Taulov": {
+"name": "タウロウ"
+},
+"Kolding": {
+"name": "コリング"
+},
+"Lunderskov": {
+"name": "ルネアスコウ"
+},
+"Vamdrup": {
+"name": "ヴァムドロプ"
+},
+"Hvidovre": {
+"name": "ヴィドヴレ"
+},
+"Vigerslev Allé": {
+"name": "ヴィエアスレウ・アレ"
+},
+"Københavns Hovedbanegård": {
+"name": "コペンハーゲン・中央"
+},
+"Vesterport": {
+"name": "ヴェスターポート"
+},
+"Nørreport": {
+"name": "ネアポート"
+},
+"Østerport": {
+"name": "エスターポート"
+},
+"Nordhavn": {
+"name": "ノルドハウン"
+},
+"Svanemøllen": {
+"name": "スヴァネメレン"
+},
+"Hellerup": {
+"name": "ヘレロプ"
+},
+"Charlottenlund": {
+"name": "カルロテンルン"
+},
+"Ordrup": {
+"name": "オルドロプ"
+},
+"Klampenborg": {
+"name": "クランペンボー"
+},
+"Skodsborg": {
+"name": "スコドスボー"
+},
+"Vedbæk": {
+"name": "ヴェドベク"
+},
+"Rungsted Kyst": {
+"name": "ルングステス・キュスト"
+},
+"Kokkedal": {
+"name": "コケダル"
+},
+"Nivå": {
+"name": "ニヴォー"
+},
+"Humlebæk": {
+"name": "フムレベク"
+},
+"Espergærde": {
+"name": "エスペアゲレ"
+},
+"Snekkersten": {
+"name": "スネケアステン"
+},
+"Helsingør": {
+"name": "ヘルシンゲル"
+},
+"København Syd": {
+"name": "コペンハーゲン・南"
+},
+"Sjælør": {
+"name": "シェラ"
+},
+"Sydhavn": {
+"name": "シュドハウン"
+},
+"Vejen": {
+"name": "ヴァイエン"
+},
+"Brørup": {
+"name": "ブレロプ"
+},
+"Holsted": {
+"name": "ホルステス"
+},
+"Gørding": {
+"name": "ゲアディング"
+},
+"Bramming": {
+"name": "ブラミング"
+},
+"Tjæreborg": {
+"name": "ティエレボー"
+},
+"Jerne": {
+"name": "イェアネ"
+},
+"Esbjerg": {
+"name": "エスビャウ"
+},
+"Hobro": {
+"name": "ホブロ"
+},
+"Arden": {
+"name": "アルデン"
+},
+"Skørping": {
+"name": "スケアピング"
+},
+"Støvring": {
+"name": "ステヴリング"
+},
+"Svenstrup": {
+"name": "スヴェンストロプ"
+},
+"Skalborg": {
+"name": "スカルボー"
+},
+"Aalborg": {
+"name": "オールボー"
+},
+"Ringsted": {
+"name": "リングステス"
+},
+"Glumsø": {
+"name": "グルムソ"
+},
+"Næstved": {
+"name": "ネストヴェズ"
+},
+"Lundby": {
+"name": "ルンビュー"
+},
+"Vordingborg": {
+"name": "ヴォルディングボー"
+},
+"Masnedsund": {
+"name": "マスネドスン"
+},
+"Eskilstrup": {
+"name": "エスキルストロプ"
+},
+"Nykøbing F": {
+"name": "ニュケビング・F"
+},
+"Nørre Alslev": {
+"name": "ネレ・アルスレウ"
+},
+"Padborg": {
+"name": "パドボー"
+},
+"Tinglev": {
+"name": "ティングレウ"
+},
+"Rødekro": {
+"name": "レデクロ"
+},
+"Vojens": {
+"name": "ヴォイェンス"
+},
+"Albertslund": {
+"name": "アルベアトスルン"
+},
+"Brøndbyøster": {
+"name": "ブレンドビュエスタ"
+},
+"Carlsberg": {
+"name": "カルルスベア"
+},
+"Danshøj": {
+"name": "ダンスホイ"
+},
+"Dybbølsbro": {
+"name": "デュベルスブロ"
+},
+"Glostrup": {
+"name": "グロストロプ"
+},
+"Rødovre": {
+"name": "レドヴレ"
+},
+"Taastrup": {
+"name": "トーストロプ"
+},
+"Valby": {
+"name": "ヴァルビュー"
+},
+"Høje Taastrup": {
+"name": "ホイエ・トーストロプ"
+},
+"Hedehusene": {
+"name": "ヘデフセネ"
+},
+"Trekroner": {
+"name": "トレクロナ"
+},
+"Roskilde": {
+"name": "ロスキレ"
+},
+"Viby Sjælland": {
+"name": "ヴィビュー・シェラン"
+},
+"Borup": {
+"name": "ボロプ"
+},
+"Sorø": {
+"name": "ソロ"
+},
+"Slagelse": {
+"name": "スラエルセ"
+},
+"Korsør": {
+"name": "コセーア"
+},
+"Sluseholmen": {
+"name": "スルセホルメン"
+},
+"Ørestad": {
+"name": "エレスタス"
+},
+"Tårnby": {
+"name": "トールンビュー"
+},
+"Københavns Lufthavn": {
+"name": "コペンハーゲン空港"
+},
+"Københavns Lufthavn Kastrup": {
+"name": "コペンハーゲン・空港・カストロプ"
+},
+"Viby J": {
+"name": "ヴィビュー・J"
+},
+"Gistrup": {
+"name": "ギストロプ"
+},
+"Limfjorden": {
+"name": "リムフィオルデン"
+},
+"Østeraadalen": {
+"name": "エステローダレン"
+},
+"Lundegaarde": {
+"name": "ルネゴーエ"
+},
+"Lystrup": {
+"name": "リュストロプ"
+},
+"Lisbjergskolen": {
+"name": "リスベアスコレン"
+},
+"Odder": {
+"name": "オダ"
+},
+"Lemvig Havn": {
+"name": "レムヴィ港"
+},
+"Blovstrød Hallen": {
+"name": "ブロヴストレス・ハレン"
+},
+"Storkevad": {
+"name": "ストルケヴァス"
+},
+"Oskar Jensens Bro": {
+"name": "オスカル・イェンセンス・ブロ"
+},
+"Teglværket": {
+"name": "テグルヴェアケト"
+},
+"Gredstedbro": {
+"name": "グレドステスブロ"
+},
+"Ribe": {
+"name": "リーベ"
+},
+"Ribe Nørremark": {
+"name": "リーベ・ネアレマーク"
+},
+"Sejstrup": {
+"name": "サイストロプ"
+},
+"Hviding": {
+"name": "ヴィディング"
+},
+"Rejsby": {
+"name": "ライスビュー"
+},
+"Brøns": {
+"name": "ブレンス"
+},
+"Bredebro": {
+"name": "ブレデブロ"
+},
+"Døstrup Sønderjylland": {
+"name": "デストロプ・センデアユラン"
+},
+"Skærbæk": {
+"name": "スケアベク"
+},
+"Tønder": {
+"name": "テナー"
+},
+"Tønder Nord": {
+"name": "テナー・北"
+},
+"Visby": {
+"name": "ヴィスビュー"
+},
+"Herning": {
+"name": "ヘアニング"
+},
+"Struer": {
+"name": "ストルーア"
+},
+"Hjerm": {
+"name": "イェアム"
+},
+"Holstebro": {
+"name": "ホルステブロ"
+},
+"Gårde": {
+"name": "ゴーエ"
+},
+"Tistrup": {
+"name": "ティストロプ"
+},
+"Ølgod": {
+"name": "エルゴス"
+},
+"Sig": {
+"name": "シ"
+},
+"Tarm": {
+"name": "タルム"
+},
+"Bur": {
+"name": "ブル"
+},
+"Arnbjerg Trinbræt": {
+"name": "アルンベア"
+},
+"Gjesing": {
+"name": "ゲシング"
+},
+"Guldager": {
+"name": "グルダエル"
+},
+"Hee": {
+"name": "ヘエ"
+},
+"Lem": {
+"name": "レム"
+},
+"Ringkøbing": {
+"name": "リングケビング"
+},
+"Skjern": {
+"name": "スケアン"
+},
+"Spangsbjerg": {
+"name": "スパングスベア"
+},
+"Tim": {
+"name": "ティム"
+},
+"Ulfborg": {
+"name": "ウルフボー"
+},
+"Varde": {
+"name": "ヴァレ"
+},
+"Varde Kaserne": {
+"name": "ヴァレ・カセアネ"
+},
+"Varde Nord": {
+"name": "ヴァレ・北"
+},
+"Vemb": {
+"name": "ヴェンブ"
+},
+"Legoland Monorail": {
+"name": "レゴラン・モノライル"
+},
+"Dyssekilde": {
+"name": "デュセキレ"
+},
+"Frederiksværk": {
+"name": "フレデリクスヴェアク"
+},
+"Hanehoved": {
+"name": "ハネホヴェス"
+},
+"Hundested Havn": {
+"name": "フンデステス港"
+},
+"Melby": {
+"name": "メルビュー"
+},
+"Østerbjerg": {
+"name": "エステアベア"
+},
+"Hundested": {
+"name": "フンデステス"
+},
+"Vibehus": {
+"name": "ヴィベフス"
+},
+"Lille Kregme": {
+"name": "リレ・クレグメ"
+},
+"Kregme": {
+"name": "クレグメ"
+},
+"Ølsted": {
+"name": "エルステス"
+},
+"Grimstrup": {
+"name": "グリムストロプ"
+},
+"Skævinge": {
+"name": "スケヴィンゲ"
+},
+"Gørløse": {
+"name": "ゲアレセ"
+},
+"Brødeskov": {
+"name": "ブレデスコウ"
+},
+"Favrholm": {
+"name": "ファヴルホルム"
+},
+"Hillerød": {
+"name": "ヒレレズ"
+},
+"Aquapark": {
+"name": "アクアパルク"
+},
+"Indgangen": {
+"name": "インドガンゲン"
+},
+"Fårup Grillen": {
+"name": "フォーロプ・グリレン"
+},
+"Skødstrup": {
+"name": "スケドストロプ"
+},
+"Grenaa": {
+"name": "グレノー"
+},
+"Tisvildeleje": {
+"name": "ティスヴィルデライエ"
+},
+"Godhavn": {
+"name": "ゴドハウン"
+},
+"Holløse": {
+"name": "ホレセ"
+},
+"Vejby": {
+"name": "ヴァイビュー"
+},
+"Ørby": {
+"name": "エルビュー"
+},
+"Troldebakkerne": {
+"name": "トロルデバケアネ"
+},
+"Helsinge": {
+"name": "ヘルシンゲ"
+},
+"Duemose": {
+"name": "ドゥエモセ"
+},
+"Græsted": {
+"name": "グレステス"
+},
+"Gilleleje": {
+"name": "ギレライエ"
+},
+"Mårum": {
+"name": "モールム"
+},
+"Kagerup": {
+"name": "カエロプ"
+},
+"Haderslev Vest": {
+"name": "ハデアスレウ・西"
+},
+"Farum": {
+"name": "ファルム"
+},
+"Fem Ege": {
+"name": "フェム・エエ"
+},
+"Plantagen Trinbræt": {
+"name": "プランタエン"
+},
+"Rubjerg": {
+"name": "ルベア"
+},
+"Flintebjerg Trinbræt": {
+"name": "フリンテベア"
+},
+"Brandhøj": {
+"name": "ブランドホイ"
+},
+"Hedehusgård": {
+"name": "ヘデフスゴー"
+},
+"Stenager Trinbræt": {
+"name": "ステナエル"
+},
+"Sølund": {
+"name": "セルン"
+},
+"Herning Messecenter": {
+"name": "ヘアニング・メセセンタ"
+},
+"Studsgård": {
+"name": "ストゥドスゴー"
+},
+"Kibæk": {
+"name": "キベク"
+},
+"Troldhede": {
+"name": "トロルドヘデ"
+},
+"Borris": {
+"name": "ボリス"
+},
+"Hjørring": {
+"name": "イェアリング"
+},
+"Kvægtorvet": {
+"name": "クヴェグトルヴェト"
+},
+"Teglgårdsvej": {
+"name": "テグルゴースヴァイ"
+},
+"Herregårdsparken": {
+"name": "ヘアレゴースパルケン"
+},
+"Vellingshøj": {
+"name": "ヴェリングスホイ"
+},
+"Langholm": {
+"name": "ラングホルム"
+},
+"Vidstrup": {
+"name": "ヴィドストロプ"
+},
+"Tornby": {
+"name": "トルンビュー"
+},
+"Horne": {
+"name": "ホルネ"
+},
+"Emmersbæk": {
+"name": "エメアスベク"
+},
+"Lilleheden": {
+"name": "リレヘデン"
+},
+"Hirtshals": {
+"name": "ヒアツハルス"
+},
+"Grønnehave": {
+"name": "グレネハヴェ"
+},
+"Hellebæk": {
+"name": "ヘレベク"
+},
+"Højstrup": {
+"name": "ホイストロプ"
+},
+"Marienlyst": {
+"name": "マリエンリュスト"
+},
+"Ålsgårde": {
+"name": "オールスゴーエ"
+},
+"Skibstrup St": {
+"name": "スキブストロプ・スト"
+},
+"Dronningmølle": {
+"name": "ドロニングメレ"
+},
+"Firhøj": {
+"name": "フィルホイ"
+},
+"Gilleleje Øst": {
+"name": "ギレライエ・東"
+},
+"Hornbæk": {
+"name": "ホルンベク"
+},
+"Horneby Sand": {
+"name": "ホルネビュー・サン"
+},
+"Karinebæk": {
+"name": "カリネベク"
+},
+"Kildekrog": {
+"name": "キレクロ"
+},
+"Saunte": {
+"name": "サウンテ"
+},
+"Stæremosen": {
+"name": "ステレモセン"
+},
+"Søborg": {
+"name": "セボー"
+},
+"Ishøj": {
+"name": "イスホイ"
+},
+"Lundtofte": {
+"name": "ルントフテ"
+},
+"Alleshave": {
+"name": "アレスハヴェ"
+},
+"Staalvænge": {
+"name": "ストールヴェンゲ"
+},
+"Vestenbæk": {
+"name": "ヴェステンベク"
+},
+"Hundige": {
+"name": "フンディエ"
+},
+"Farendløse": {
+"name": "ファレンドレセ"
+},
+"Sneslev": {
+"name": "スネスレウ"
+},
+"Bjæverskov": {
+"name": "ビエヴェアスコウ"
+},
+"Bjæverskov Mølle": {
+"name": "ビエヴェアスコウ・メレ"
+},
+"Gørslev Vænge": {
+"name": "ゲアスレウ・ヴェンゲ"
+},
+"Gørslevgaard": {
+"name": "ゲアスレヴゴー"
+},
+"Østervang": {
+"name": "エステアヴァング"
+},
+"Bjerringbro": {
+"name": "ビエアリングブロ"
+},
+"Rødkærsbro": {
+"name": "レドケアスブロ"
+},
+"Ulstrup": {
+"name": "ウルストロプ"
+},
+"Viborg": {
+"name": "ヴィボー"
+},
+"Sparkær": {
+"name": "スパルカ"
+},
+"Stoholm": {
+"name": "ストホルム"
+},
+"Højslev": {
+"name": "ホイスレウ"
+},
+"Skive": {
+"name": "スキーヴェ"
+},
+"Rønbjerg": {
+"name": "レンベア"
+},
+"Vinderup": {
+"name": "ヴィンデロプ"
+},
+"Grønholt": {
+"name": "グレンホルト"
+},
+"Kratbjerg": {
+"name": "クラトベア"
+},
+"Fredensborg": {
+"name": "フレデンスボー"
+},
+"Langerød": {
+"name": "ランゲレス"
+},
+"Kvistgård": {
+"name": "クヴィストゴー"
+},
+"Mørdrup": {
+"name": "メアドロプ"
+},
+"Næstved Nord": {
+"name": "ネストヴェズ・北"
+},
+"Holme-Olstrup": {
+"name": "ホルメ・オルストロプ"
+},
+"Haslev": {
+"name": "ハスレウ"
+},
+"Tureby": {
+"name": "トゥレビュー"
+},
+"Herfølge": {
+"name": "ヘアフェルゲ"
+},
+"Gadstrup": {
+"name": "ガドストロプ"
+},
+"Havdrup": {
+"name": "ハヴドロプ"
+},
+"Køge": {
+"name": "ケーエ"
+},
+"Lille Skensved": {
+"name": "リレ・スケンスヴェス"
+},
+"Roskilde Festivalplads": {
+"name": "ロスキレ・フェスティヴァルプラドス"
+},
+"Ølby": {
+"name": "エルビュー"
+},
+"Avnede": {
+"name": "アウネデ"
+},
+"Maribo": {
+"name": "マリボ"
+},
+"Nakskov": {
+"name": "ナクスコウ"
+},
+"Ryde": {
+"name": "リュデ"
+},
+"Søllested": {
+"name": "セレステス"
+},
+"Sakskøbing": {
+"name": "サクスケビング"
+},
+"Grænge": {
+"name": "グレンゲ"
+},
+"Øster Toreby": {
+"name": "エスター・トレビュー"
+},
+"Handest": {
+"name": "ハンデスト"
+},
+"Glenstrup": {
+"name": "グレンストロプ"
+},
+"Vester Tørslev": {
+"name": "ヴェスター・テアスレウ"
+},
+"Brødløs": {
+"name": "ブレドレス"
+},
+"True": {
+"name": "トルエ"
+},
+"Lunddalen": {
+"name": "ルンダレン"
+},
+"Mariager": {
+"name": "マリアエル"
+},
+"Søholtvejen": {
+"name": "セホルトヴァイエン"
+},
+"Bursø": {
+"name": "ブルソ"
+},
+"Holeby": {
+"name": "ホレビュー"
+},
+"Højbygård": {
+"name": "ホイビュゴー"
+},
+"Vennersminde": {
+"name": "ヴェネアスミネ"
+},
+"Rødbyhavn": {
+"name": "レドビュハウン"
+},
+"v/Prags Boulevard Øst (Kløverparken)": {
+"name": "v・プラグス・ボウレヴァル・東"
+},
+"Lergravsparken": {
+"name": "レアグラヴスパルケン"
+},
+"v/Amagerbrogade S (Sundbyøster Plads)": {
+"name": "v・アマエアブロゲーゼ・S"
+},
+"DR Byen": {
+"name": "DR・ビュエン"
+},
+"v/Bryggebroen": {
+"name": "v・ブリュゲブロエン"
+},
+"v/Lynetteholm N": {
+"name": "v・リュネテホルム・N"
+},
+"v/Lynetteholm S": {
+"name": "v・リュネテホルム・S"
+},
+"v/Refshaleøen": {
+"name": "v・レフスハレエエン"
+},
+"Merritskov": {
+"name": "メアリトスコウ"
+},
+"Bandholm": {
+"name": "バンドホルム"
+},
+"Bandholm Havn": {
+"name": "バンドホルム港"
+},
+"Kragenæs": {
+"name": "クラエネス"
+},
+"Egholm": {
+"name": "エグホルム"
+},
+"Holte": {
+"name": "ホルテ"
+},
+"Birkerød": {
+"name": "ビルケレス"
+},
+"Orientkaj": {
+"name": "オリエントカイ"
+},
+"Nordsø Plads": {
+"name": "ノルドソ広場"
+},
+"Levantkaj": {
+"name": "レヴァントカイ"
+},
+"Kalundborg Øst": {
+"name": "カルンボー・東"
+},
+"Værslev": {
+"name": "ヴェアスレウ"
+},
+"Svebølle": {
+"name": "スヴェベレ"
+},
+"Jyderup": {
+"name": "ユデロプ"
+},
+"Mørkøv": {
+"name": "メアケヴ"
+},
+"Knabstrup": {
+"name": "クナブストロプ"
+},
+"Regstrup": {
+"name": "レグストロプ"
+},
+"Stenhus": {
+"name": "ステンフス"
+},
+"Holbæk": {
+"name": "ホルベク"
+},
+"Vipperød": {
+"name": "ヴィペレス"
+},
+"Tølløse": {
+"name": "テレセ"
+},
+"Hvalsø": {
+"name": "ヴァルソ"
+},
+"Lejre": {
+"name": "ライレ"
+},
+"Skibinge": {
+"name": "スキビンゲ"
+},
+"Hjallese": {
+"name": "ヤレセ"
+},
+"Hjallese St.": {
+"name": "ヤレセ・スト"
+},
+"Vesterbro": {
+"name": "ヴェスタブロ"
+},
+"Tarup Center": {
+"name": "タロプ・センタ"
+},
+"Ny Hagested": {
+"name": "ニュー・ハエステス"
+},
+"Gislinge": {
+"name": "ギスリンゲ"
+},
+"Sandby": {
+"name": "サンビュー"
+},
+"Svinninge": {
+"name": "スヴィニンゲ"
+},
+"Hørve": {
+"name": "ヘアヴェ"
+},
+"Fårevejle": {
+"name": "フォーレヴァイレ"
+},
+"Asnæs": {
+"name": "アスネス"
+},
+"Grevinge": {
+"name": "グレヴィンゲ"
+},
+"Vig": {
+"name": "ヴィ"
+},
+"Nørre Asmindrup": {
+"name": "ネレ・アスミンドロプ"
+},
+"Sommerland Sjælland": {
+"name": "ソメアラン・シェラン"
+},
+"Højby Sjælland": {
+"name": "ホイビュー・シェラン"
+},
+"Nyled": {
+"name": "ニュレス"
+},
+"Nykøbing Sjælland Station": {
+"name": "ニュケビング・シェラン駅"
+},
+"Nykøbing Sj": {
+"name": "ニュケビング・シュ"
+},
+"Korinth": {
+"name": "コリント"
+},
+"Grønderup": {
+"name": "グレンデロプ"
+},
+"Pejrup": {
+"name": "パイロプ"
+},
+"Katterød": {
+"name": "カテレス"
+},
+"Lucienhøj": {
+"name": "ルシエンホイ"
+},
+"Horseløkke": {
+"name": "ホルセレケ"
+},
+"Faaborg": {
+"name": "フォーボー"
+},
+"Silkeborg": {
+"name": "シルケボー"
+},
+"Funder": {
+"name": "フンダ"
+},
+"Engesvang": {
+"name": "エンゲスヴァング"
+},
+"Bording": {
+"name": "ボルディング"
+},
+"Ikast": {
+"name": "イカスト"
+},
+"Hammerum": {
+"name": "ハメルム"
+},
+"Birk Centerpark": {
+"name": "ビルク・センテアパルク"
+},
+"Eilers Eg": {
+"name": "エイレアス・エ"
+},
+"Broen": {
+"name": "ブロエン"
+},
+"Gammel Sparegodtvej": {
+"name": "旧・スパレゴドトヴァイ"
+},
+"Skovkanten": {
+"name": "スコウカンテン"
+},
+"Flemmingsminde": {
+"name": "フレミングスミネ"
+},
+"Skagen": {
+"name": "スケーエン"
+},
+"Frederikshavnsvej": {
+"name": "フレデリクスハウンスヴァイ"
+},
+"Højen": {
+"name": "ホイエン"
+},
+"Hulsig": {
+"name": "フルシ"
+},
+"Bunken": {
+"name": "ブンケン"
+},
+"Ålbæk": {
+"name": "オールベク"
+},
+"Napstjert": {
+"name": "ナプスティエアト"
+},
+"Jerup": {
+"name": "イェロプ"
+},
+"Rimmen": {
+"name": "リメン"
+},
+"Strandby": {
+"name": "ストランビュー"
+},
+"Frederikshavn": {
+"name": "フレゼリクスハウン"
+},
+"Alken": {
+"name": "アルケン"
+},
+"Ry": {
+"name": "リュ"
+},
+"Laven": {
+"name": "ラヴェン"
+},
+"Svejbæk": {
+"name": "スヴァイベク"
+},
+"Kirke Eskilstrup": {
+"name": "エスキルストロプ教会"
+},
+"Store Merløse": {
+"name": "ストーレ・メアレセ"
+},
+"Bagmarken": {
+"name": "バグマルケン"
+},
+"Nyrup": {
+"name": "ニュロプ"
+},
+"Stenlille": {
+"name": "ステンリレ"
+},
+"Vedde": {
+"name": "ヴェデ"
+},
+"Dianalund": {
+"name": "ディアナルン"
+},
+"Skellebjerg": {
+"name": "スケレベア"
+},
+"Ruds Vedby": {
+"name": "ルドス・ヴェスビュー"
+},
+"Havrebjerg": {
+"name": "ハヴレベア"
+},
+"Løve": {
+"name": "レヴェ"
+},
+"Fodby": {
+"name": "フォスビュー"
+},
+"Hyllinge": {
+"name": "ヒュリンゲ"
+},
+"Ladby Sjælland": {
+"name": "ラスビュー・シェラン"
+},
+"Holsteinborg": {
+"name": "ホルステインボー"
+},
+"Dalmose": {
+"name": "ダルモセ"
+},
+"Karleby": {
+"name": "カルレビュー"
+},
+"Særslev": {
+"name": "セアスレウ"
+},
+"Sønder Vedby": {
+"name": "セナー・ヴェスビュー"
+},
+"Svendborg": {
+"name": "スヴェンドボー"
+},
+"Odense Sygehus": {
+"name": "オーデンセ・シュエフス"
+},
+"Fruens Bøge": {
+"name": "フルエンス・ベエ"
+},
+"Højby": {
+"name": "ホイビュー"
+},
+"Årslev": {
+"name": "オールスレウ"
+},
+"Pederstrup": {
+"name": "ペデアストロプ"
+},
+"Ringe": {
+"name": "リンゲ"
+},
+"Rudme": {
+"name": "ルドメ"
+},
+"Kværndrup": {
+"name": "クヴェアンドロプ"
+},
+"Stenstrup": {
+"name": "ステンストロプ"
+},
+"Stenstrup Syd": {
+"name": "ステンストロプ・南"
+},
+"Svendborg Vest": {
+"name": "スヴェンドボー・西"
+},
+"Gråsten": {
+"name": "グローステン"
+},
+"Sønderborg": {
+"name": "センデアボー"
+},
+"Kliplev": {
+"name": "クリプレウ"
+},
+"Thisted": {
+"name": "ティステズ"
+},
+"Sjørring": {
+"name": "シェアリング"
+},
+"Snedsted": {
+"name": "スネドステス"
+},
+"Hørdum": {
+"name": "ヘアドゥム"
+},
+"Bedsted Thy": {
+"name": "ベドステス・テュ"
+},
+"Hurup Thy": {
+"name": "フロプ・テュ"
+},
+"Ydby": {
+"name": "ユスビュー"
+},
+"Lyngs": {
+"name": "リュングス"
+},
+"Hvidbjerg": {
+"name": "ヴィドベア"
+},
+"Uglev": {
+"name": "ウグレウ"
+},
+"Oddesund Nord": {
+"name": "オデスン・北"
+},
+"Humlum": {
+"name": "フムルム"
+},
+"Høng": {
+"name": "ヘング"
+},
+"Nørre Nebel": {
+"name": "ネレ・ネベル"
+},
+"Lunde": {
+"name": "ルネ"
+},
+"Løftgård": {
+"name": "レフトゴー"
+},
+"Outrup": {
+"name": "オウトロプ"
+},
+"Henne": {
+"name": "ヘネ"
+},
+"Dyreby": {
+"name": "デュレビュー"
+},
+"Jegum": {
+"name": "イェグム"
+},
+"Vrøgum": {
+"name": "ヴロイウム"
+},
+"Baunhøj": {
+"name": "バウンホイ"
+},
+"Oksbøl": {
+"name": "オクスベル"
+},
+"Hesselmed": {
+"name": "ヘセルメス"
+},
+"Billum": {
+"name": "ビルム"
+},
+"Janderup": {
+"name": "ヤンデロプ"
+},
+"Hyllerslev": {
+"name": "ヒュレアスレウ"
+},
+"Boulevarden": {
+"name": "ボウレヴァルデン"
+},
+"Varde Vest": {
+"name": "ヴァレ・西"
+},
+"Frisvadvej": {
+"name": "フリスヴァスヴァイ"
+},
+"Gadbjerg": {
+"name": "ガドベア"
+},
+"Jelling": {
+"name": "イェリング"
+},
+"Grejsdal": {
+"name": "グライスダル"
+},
+"Thyregod": {
+"name": "テュレゴス"
+},
+"Brande": {
+"name": "ブラネ"
+},
+"Fasterholt": {
+"name": "ファステアホルト"
+},
+"Kølkær": {
+"name": "ケルカ"
+},
+"Gødstrup": {
+"name": "ゲドストロプ"
+},
+"Skibbild": {
+"name": "スキビル"
+},
+"Tvis": {
+"name": "トヴィス"
+},
+"Vildbjerg": {
+"name": "ヴィルドベア"
+},
+"Thyborøn": {
+"name": "テュボレン"
+},
+"Thyborøn Kirke": {
+"name": "テュボレン教会"
+},
+"Sprogøvej": {
+"name": "スプロゴヴァイ"
+},
+"Rønland": {
+"name": "レンラン"
+},
+"Harboøre": {
+"name": "ハルボエレ"
+},
+"Vrist": {
+"name": "ヴリスト"
+},
+"Victoria Street Station": {
+"name": "ヴィクトリア・ストレエト駅"
+},
+"Strande": {
+"name": "ストラネ"
+},
+"Nejrup": {
+"name": "ナイロプ"
+},
+"Klinkby": {
+"name": "クリンクビュー"
+},
+"Ramme": {
+"name": "ラメ"
+},
+"Bonnet": {
+"name": "ボネト"
+},
+"Balleby": {
+"name": "バレビュー"
+},
+"Armose": {
+"name": "アルモセ"
+},
+"Fåre": {
+"name": "フォーレ"
+},
+"Sinkbæk": {
+"name": "シンクベク"
+},
+"Bækmarksbro": {
+"name": "ベクマルクスブロ"
+},
+"Amstrup": {
+"name": "アムストロプ"
+},
+"Lemvig": {
+"name": "レムヴィ"
+},
+"Aalborg Vestby": {
+"name": "オールボー・ヴェストビュー"
+},
+"Lindholm": {
+"name": "リンドホルム"
+},
+"Sulsted": {
+"name": "スルステス"
+},
+"Brønderslev": {
+"name": "ブレンデアスレウ"
+},
+"Vrå": {
+"name": "ヴロー"
+},
+"Hjørring Øst": {
+"name": "イェアリング・東"
+},
+"Sindal": {
+"name": "シンダル"
+},
+"Tolne": {
+"name": "トルネ"
+},
+"Kvissel": {
+"name": "クヴィセル"
+},
+"Faxe Ladeplads": {
+"name": "ファクセ・ラデプラドス"
+},
+"Faxe Syd": {
+"name": "ファクセ・南"
+},
+"Tokkerup": {
+"name": "トケロプ"
+},
+"Karise": {
+"name": "カリセ"
+},
+"Lille Linde": {
+"name": "リレ・リネ"
+},
+"Rødvig": {
+"name": "レドヴィ"
+},
+"Egøje": {
+"name": "エゴイエ"
+},
+"Grubberholm": {
+"name": "グルベアホルム"
+},
+"Himlingøje": {
+"name": "ヒムリンゴイエ"
+},
+"Hårlev": {
+"name": "ホールレウ"
+},
+"Klippinge": {
+"name": "クリピンゲ"
+},
+"Store Heddinge": {
+"name": "ストーレ・ヘディンゲ"
+},
+"Vallø": {
+"name": "ヴァロ"
+},
+"Varpelev": {
+"name": "ヴァルペレウ"
+},
+"Hestehaven": {
+"name": "ヘステハヴェン"
+},
+"Parkering Odense Syd": {
+"name": "パルケリング・オーデンセ・南"
+},
+"SDU": {
+"name": "SDU"
+},
+"Campus Odense": {
+"name": "カンプス・オーデンセ"
+},
+"Cortex Park": {
+"name": "コルテクス・パルク"
+},
+"Bilka": {
+"name": "ビルカ"
+},
+"IKEA": {
+"name": "IKEA"
+},
+"Rosengårdcentret": {
+"name": "ロセンゴーセントレト"
+},
+"Ejerslykke": {
+"name": "アイエアスリュケ"
+},
+"Korsløkke": {
+"name": "コルスレケ"
+},
+"Østerbæksvej": {
+"name": "エステアベクスヴァイ"
+},
+"Palnatokesvej": {
+"name": "パルナトケスヴァイ"
+},
+"Benedikts Plads": {
+"name": "ベネディクトス広場"
+},
+"Albani Torv": {
+"name": "アルバニ広場"
+},
+"Odeon": {
+"name": "オデオン"
+},
+"Odense Banegård": {
+"name": "オーデンセ・バネゴー"
+},
+"Kongensgade": {
+"name": "コンゲンスゲーゼ"
+},
+"Vestre Stationsvej": {
+"name": "西・スタティオンスヴァイ"
+},
+"Bolbro": {
+"name": "ボルブロ"
+},
+"Idrætsparken": {
+"name": "イドレトスパルケン"
+},
+"Hessel": {
+"name": "ヘセル"
+},
+"Trustrup": {
+"name": "トルストロプ"
+},
+"Kolind": {
+"name": "コリン"
+},
+"Ryomgård": {
+"name": "リュオムゴー"
+},
+"Thorsager": {
+"name": "トルサエル"
+},
+"Mørke": {
+"name": "メアケ"
+},
+"Hornslet": {
+"name": "ホルンスレト"
+},
+"Løgten": {
+"name": "ロイテン"
+},
+"Hjortshøj": {
+"name": "ヨルトスホイ"
+},
+"Torsøvej": {
+"name": "トルソヴァイ"
+},
+"Vestre Strandalle": {
+"name": "西・ストラナレ"
+},
+"Risskov Strandpark": {
+"name": "リスコウ・ストランパルク"
+},
+"Østbanetorvet": {
+"name": "エストバネトルヴェト"
+},
+"Skolebakken": {
+"name": "スコレバケン"
+},
+"Dokk1": {
+"name": "Dokk1"
+},
+"Nye": {
+"name": "ニュエ"
+},
+"Lisbjerg - Terp": {
+"name": "リスベア・テアプ"
+},
+"Lisbjerg-Terp": {
+"name": "リスベア・テアプ"
+},
+"Lisbjerg Bygade": {
+"name": "リスベア・ビュゲーゼ"
+},
+"Klokhøjen": {
+"name": "クロクホイエン"
+},
+"Humlehuse": {
+"name": "フムレフセ"
+},
+"Gl. Skejby": {
+"name": "旧・スカイビュー"
+},
+"Universitetshospitalet": {
+"name": "ウニヴェアシテトスホスピタレト"
+},
+"Olof Palmes Allé": {
+"name": "オロフ・パルメス・アレ"
+},
+"Nehrus Allé": {
+"name": "ネルス・アレ"
+},
+"Vandtårnet (Ringvejen)": {
+"name": "ヴァンドトールネト"
+},
+"Stockholmsgade": {
+"name": "ストクホルムスゲーゼ"
+},
+"Stjernepladsen": {
+"name": "スティエアネプラドセン"
+},
+"Aarhus Universitet (Ringgaden)": {
+"name": "オーフス大学"
+},
+"Universitetsparken": {
+"name": "ウニヴェアシテトスパルケン"
+},
+"Øllegårdsvej": {
+"name": "エレゴースヴァイ"
+},
+"Gunnar Clausens Vej": {
+"name": "グナル・クラウセンス・ヴァイ"
+},
+"G. Clausens Vej": {
+"name": "G・クラウセンス・ヴァイ"
+},
+"Tranbjerg": {
+"name": "トランベア"
+},
+"Nørrevænget": {
+"name": "ネアレヴェンゲト"
+},
+"Mølleparken": {
+"name": "メレパルケン"
+},
+"Mårslet": {
+"name": "モールスレト"
+},
+"Vilhelmsborg": {
+"name": "ヴィルヘルムスボー"
+},
+"Beder": {
+"name": "ベダ"
+},
+"Malling": {
+"name": "マリング"
+},
+"Assedrup": {
+"name": "アセドロプ"
+},
+"Rude Havvej": {
+"name": "ルデ・ハウヴァイ"
+},
+"Jægersborg": {
+"name": "イェエアスボー"
+},
+"Nørgaardsvej": {
+"name": "ネアゴースヴァイ"
+},
+"Lyngby Lokal": {
+"name": "リュングビュー・ロカル"
+},
+"Fuglevad": {
+"name": "フグレヴァス"
+},
+"Brede": {
+"name": "ブレデ"
+},
+"Ørholm": {
+"name": "エアホルム"
+},
+"Ravnholm": {
+"name": "ラウンホルム"
+},
+"Nærum": {
+"name": "ネルム"
+},
+"Jersie": {
+"name": "イェアシエ"
+},
+"Solrød Strand": {
+"name": "ソルレス・ストラン"
+},
+"Karlslunde": {
+"name": "カルルスルネ"
+},
+"Greve": {
+"name": "グレヴェ"
+},
+"Vallensbæk": {
+"name": "ヴァレンスベク"
+},
+"Brøndby Strand": {
+"name": "ブレンビュー・ストラン"
+},
+"Avedøre": {
+"name": "アヴェデレ"
+},
+"Friheden": {
+"name": "フリヘデン"
+},
+"Åmarken": {
+"name": "オーマルケン"
+},
+"København H": {
+"name": "コペンハーゲン・中央"
+},
+"Bernstorffsvej": {
+"name": "ベアンストルフスヴァイ"
+},
+"Gentofte": {
+"name": "ゲントフテ"
+},
+"Lyngby": {
+"name": "リュングビュー"
+},
+"Sorgenfri": {
+"name": "ソルゲンフリ"
+},
+"Virum": {
+"name": "ヴィルム"
+},
+"Allerød": {
+"name": "アレレス"
+},
+"Værløse": {
+"name": "ヴェアレセ"
+},
+"Hareskov": {
+"name": "ハレスコウ"
+},
+"Skovbrynet": {
+"name": "スコウブリュネト"
+},
+"Bagsværd": {
+"name": "バグスヴァ"
+},
+"Stengården": {
+"name": "ステンゴー"
+},
+"Buddinge": {
+"name": "ブディンゲ"
+},
+"Kildebakke": {
+"name": "キレバケ"
+},
+"Vangede": {
+"name": "ヴァンゲデ"
+},
+"Dyssegård": {
+"name": "デュセゴー"
+},
+"Emdrup": {
+"name": "エムドロプ"
+},
+"Ryparken": {
+"name": "リュパルケン"
+},
+"Frederikssund": {
+"name": "フレデリクスン"
+},
+"Vinge": {
+"name": "ヴィンゲ"
+},
+"Ølstykke": {
+"name": "エルステュケ"
+},
+"Egedal": {
+"name": "エエダル"
+},
+"Stenløse": {
+"name": "ステンレセ"
+},
+"Veksø": {
+"name": "ヴェクソ"
+},
+"Kildedal": {
+"name": "キレダル"
+},
+"Måløv": {
+"name": "モーレヴ"
+},
+"Ballerup": {
+"name": "バレロプ"
+},
+"Malmparken": {
+"name": "マルンパルケン"
+},
+"Skovlunde": {
+"name": "スコウルネ"
+},
+"Herlev": {
+"name": "ヘアレウ"
+},
+"Husum": {
+"name": "フスム"
+},
+"Islev": {
+"name": "イスレウ"
+},
+"Jyllingevej": {
+"name": "ユリンゲヴァイ"
+},
+"Vanløse": {
+"name": "ヴァンレセ"
+},
+"Flintholm": {
+"name": "フリントルム"
+},
+"Peter Bangs Vej": {
+"name": "ペタ・バングス・ヴァイ"
+},
+"Langgade": {
+"name": "ラングゲーゼ"
+},
+"Bispebjerg": {
+"name": "ビスペベア"
+},
+"Nørrebro": {
+"name": "ネアレブロ"
+},
+"Fuglebakken": {
+"name": "フグレバケン"
+},
+"Grøndal": {
+"name": "グレンダル"
+},
+"KB Hallen": {
+"name": "KB・ハレン"
+},
+"Ålholm": {
+"name": "オールホルム"
+},
+"Rævehøjvej": {
+"name": "レヴェホイヴァイ"
+},
+"Anker Engelunds Vej - DTU": {
+"name": "アンカ・エンゲルンス・ヴァイ・DTU"
+},
+"Akademivej - DTU": {
+"name": "アカデミヴァイ・DTU"
+},
+"Fortunbyen": {
+"name": "フォルトゥンビュエン"
+},
+"Lyngby Centrum": {
+"name": "リュングビュー・セントルム"
+},
+"Gammelmosevej": {
+"name": "ガメルモセヴァイ"
+},
+"Gladsaxe Rådhus": {
+"name": "グラドサクセ・ロードフス"
+},
+"Gladsaxevej": {
+"name": "グラドサクセヴァイ"
+},
+"Gladsaxe Trafikplads": {
+"name": "グラドサクセ・トラフィクプラドス"
+},
+"Dynamovej": {
+"name": "デュナモヴァイ"
+},
+"Herlev Hospital": {
+"name": "ヘアレウ病院"
+},
+"Herlev Bymidte": {
+"name": "ヘアレウ・ビュミドテ"
+},
+"Herlev Syd": {
+"name": "ヘアレウ・南"
+},
+"Rødovre Nord": {
+"name": "レドヴレ・北"
+},
+"Glostrup Ejby": {
+"name": "グロストロプ・アイビュー"
+},
+"Glostrup Nord": {
+"name": "グロストロプ・北"
+},
+"Glostrup Hospital - Rigshospitalet": {
+"name": "グロストロプ・病院・リグスホスピタレト"
+},
+"Kirkebjerg": {
+"name": "キルケベア"
+},
+"Brøndbyvester": {
+"name": "ブレンドビュヴェスタ"
+},
+"Delta Park": {
+"name": "デルタ・パルク"
+},
+"Strandhaven": {
+"name": "ストランハヴェン"
+},
+"Ishøj Strand - Arken": {
+"name": "イスホイ・ストラン・アルケン"
+},
+"Fjellenstrup": {
+"name": "フィエレンストロプ"
+},
+"Græsted syd": {
+"name": "グレステス・シュス"
+},
+"Pårup": {
+"name": "ポーロプ"
+},
+"Saltrup": {
+"name": "サルトロプ"
+},
+"Gribsø": {
+"name": "グリブソ"
+},
+"Slotspavillonen": {
+"name": "スロトスパヴィロネン"
+},
+"Lindevang": {
+"name": "リンデヴァング"
+},
+"Fasanvej": {
+"name": "ファサンヴァイ"
+},
+"Frederiksberg": {
+"name": "フレゼリクスベア"
+},
+"Forum": {
+"name": "フォルム"
+},
+"Kongens Nytorv": {
+"name": "コンゲンス・ニュトルヴ"
+},
+"Christianshavn": {
+"name": "クリスティアンスハウン"
+},
+"Islands Brygge": {
+"name": "イスランス・ブリュゲ"
+},
+"Sundby": {
+"name": "スンビュー"
+},
+"Bella Center": {
+"name": "ベラ・センタ"
+},
+"Vestamager": {
+"name": "ヴェスタマエル"
+},
+"Amagerbro": {
+"name": "アマエルブロ"
+},
+"Øresund": {
+"name": "エレスン"
+},
+"Amager Strand": {
+"name": "アマエル・ストラン"
+},
+"Femøren": {
+"name": "フェメレン"
+},
+"Kastrup": {
+"name": "カストロプ"
+},
+"Aksel Møllers Have": {
+"name": "アクセル・メレアス・ハヴェ"
+},
+"Nuuks Plads": {
+"name": "ヌウクス広場"
+},
+"Nørrebros Runddel": {
+"name": "ネアレブロス・ルンデル"
+},
+"Skjolds Plads": {
+"name": "スコルドス広場"
+},
+"Vibenhus Runddel": {
+"name": "ヴィベンフス・ルンデル"
+},
+"Poul Henningsens Plads": {
+"name": "ポウル・ヘニングセンス広場"
+},
+"Trianglen": {
+"name": "トリアングレン"
+},
+"Marmorkirken": {
+"name": "マルモルキルケン"
+},
+"Gammel Strand": {
+"name": "旧・ストラン"
+},
+"Rådhuspladsen": {
+"name": "ロードフスプラドセン"
+},
+"Enghave Plads": {
+"name": "エングハヴェ広場"
+},
+"Frederiksberg Allé": {
+"name": "フレゼリクスベア・アレ"
+},
+"Havneholmen": {
+"name": "ハウネホルメン"
+},
+"Enghave Brygge": {
+"name": "エングハヴェ・ブリュゲ"
+},
+"Mozarts Plads": {
+"name": "モサルトス広場"
+},
+"Christiansdalsvej": {
+"name": "クリスティアンスダルスヴァイ"
+},
+"Tårsvej": {
+"name": "トールスヴァイ"
+},
+"Jerslev": {
+"name": "イェアスレウ"
+},
+"Nyråd": {
+"name": "ニュロース"
+},
+"Store Fuglede": {
+"name": "ストーレ・フグレデ"
+},
+"Oldgård": {
+"name": "オルドゴー"
+},
+"Tingerup": {
+"name": "ティンゲロプ"
+},
+"Døstrup": {
+"name": "デストロプ"
+},
+"Aars": {
+"name": "オールス"
+},
+"Jelstrup Gaarde": {
+"name": "イェルストロプ・ゴーエ"
+},
+"Pisselhøj": {
+"name": "ピセルホイ"
+},
+"Forpladsen": {
+"name": "フォルプラドセン"
+},
+"Skjoldenæsvej": {
+"name": "スコルデネスヴァイ"
+},
+"Tobaksmarken (ophævet)": {
+"name": "トバクスマルケン"
+},
+"Valby Langgade": {
+"name": "ヴァルビュー・ラングゲーゼ"
+},
+"Aalborg Lufthavn": {
+"name": "オールボー空港"
+},
+"Aulum": {
+"name": "アウルム"
+},
+"Give": {
+"name": "ギヴェ"
+},
+"Vejle Sygehus": {
+"name": "ヴァイレ・シュエフス"
+},
+"Gedser": {
+"name": "ゲサー"
+},
+"Gørlev": {
+"name": "ゲアレウ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（デンマーク）",
+"radius": 99.0,
+"other": "名前の登録がない廃線（デンマーク）",
+"cities": [
+[
+"名前の登録がない廃線（デンマーク・シェラン島）",
+11.9,
+55.5
+],
+[
+"名前の登録がない廃線（デンマーク・ロラン・ファルスター島）",
+11.5,
+54.8
+],
+[
+"名前の登録がない廃線（デンマーク・フュン島）",
+10.4,
+55.3
+],
+[
+"名前の登録がない廃線（デンマーク・南ユトランド）",
+9.1,
+55.2
+],
+[
+"名前の登録がない廃線（デンマーク・中部ユトランド）",
+9.2,
+56.2
+],
+[
+"名前の登録がない廃線（デンマーク・北ユトランド）",
+9.8,
+57.1
+]
+]
+}
+]
+}

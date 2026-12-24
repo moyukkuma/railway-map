@@ -1,0 +1,6468 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Follobanen": {
+"name": "フォロ線（オスロ〜シー）",
+"color": "#d0502a",
+"text": "2022年12月に開業した、約20kmの、北ヨーロッパでとくに長い鉄道トンネルの線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gardermobanen": {
+"name": "ガーデモエン高速線（オスロ〜空港〜アイツヴォル）",
+"color": "#e0302a",
+"text": "1998年に、オスロの空港といっしょに開業した、国で最初の高速線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Romeriksporten": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vestfoldbanen": {
+"name": "ヴェストフォル線（ドランメン〜ラルヴィク〜シーエン）",
+"color": "#6a5aa0",
+"text": "西のフィヨルドの街をつなぐ、1882年に全部が開業した線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Askerbanen": {
+"name": "アスケル線",
+"color": "#3e7a28",
+"text": "「Askerbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Bergensbanen": {
+"name": "ベルゲン線（ヘーネフォス〜フィンセ〜ベルゲン）",
+"color": "#1a7ac0",
+"text": "標高1,237mのフィンセの高原をこえて、西の港町ベルゲンへ行く、1909年に開業した線です。北ヨーロッパでいちばん高い所を走る本線で、世界でもとくに景色のよい鉄道といわれます。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Dovrebanen": {
+"name": "ドヴレ線（オスロ〜トロンハイム）",
+"color": "#c0302a",
+"text": "ドヴレの高い山をこえて、2つの大きな街を結ぶ、1921年に開業した線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Drammenbanen": {
+"name": "ドランメン線",
+"color": "#853260",
+"text": "「Drammenbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gamle Drammenbanen": {
+"name": "ドランメン線",
+"color": "#853260",
+"text": "「Gamle Drammenbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gjøvikbanen": {
+"name": "ヨーヴィク線（オスロ〜ヨーヴィク）",
+"color": "#7a8a3a",
+"text": "森と湖の中を走る、1902年に開業した線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Jærbanen": {
+"name": "イェル線",
+"color": "#298e8b",
+"text": "「Jærbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Kongsvingerbanen": {
+"name": "コングスヴィンゲル線（リレストレム〜コングスヴィンゲル〜スウェーデン方面）",
+"color": "#8a7a2a",
+"text": "ストックホルムへ行く線で、1865年に開業しました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Meråkerbanen": {
+"name": "メローケル線（ヘル〜ストールリエン）",
+"color": "#7a6a9a",
+"text": "トロンハイムから、スウェーデンへ行く線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Nordlandsbanen": {
+"name": "ヌールラン線（トロンハイム〜ボードー）",
+"color": "#2a6ab0",
+"text": "北極圏に入る、約729kmの、国でいちばん長い線です。1962年にボードーまで全部がつながりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Norge/Vänerbanan": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ofotbanen": {
+"name": "オーフォート線（ナルヴィク〜スウェーデン国境）",
+"color": "#5a6a8a",
+"text": "スウェーデンのキルナの鉄の石を、冬も凍らないナルヴィクの港へ運ぶ、1902〜03年に開業した線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Oslotunnelen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Randsfjordbanen": {
+"name": "ランドスフィオルド線",
+"color": "#2b4f82",
+"text": "「Randsfjordbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Raumabanen": {
+"name": "ラウマ線（ドンボース〜オンダルスネス）",
+"color": "#2a9a7a",
+"text": "高い崖のある谷を下りて、フィヨルドの町へ行く、1924年に開業した景色のよい線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Rørosbanen": {
+"name": "レーロース線（ハーマル〜レーロース〜ステーレン）",
+"color": "#8a5a2a",
+"text": "世界遺産の銅の町レーロースを通る、1877年に開業した線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Saltenbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Spor 1": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 10": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 13": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 16": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 7": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 8": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Sørlandsbanen": {
+"name": "南海岸線（オスロ〜クリスチャンサン〜スタヴァンゲル）",
+"color": "#2a8a5a",
+"text": "国の南をまわって、西の海の街スタヴァンゲルへ行く線です。1944年に全部がつながりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Sørlandsbanen nordre tilsving Dalane": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Østfoldbanen": {
+"name": "エストフォル線（オスロ〜ハルデン〜スウェーデン方面）",
+"color": "#b0602a",
+"text": "1879年に開業した、スウェーデンのヨーテボリの方へ行く線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Aarum tegleverk": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ahusbanen": {
+"name": "アフ線",
+"color": "#7d2f78",
+"text": "「Ahusbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Alfred Andersen sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Alnabanen": {
+"name": "アルナ線",
+"color": "#23a87b",
+"text": "「Alnabanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Alvimsporet": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Arendalsbanen": {
+"name": "アレンダール線",
+"color": "#7b8627",
+"text": "「Arendalsbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Arvdalslina": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Barkost Torvstrøfabrikk": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Begna sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bergensbanen (nedlagt)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Berkåk industrispor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bertilmoen tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Bjorevja grustak sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bjørnhammaren tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Bjørntvedt sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bobbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Borregård industrispor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Brakerøya sidespor -Schreinersporet": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Bratsbergbanen": {
+"name": "ブラトスベルグ線",
+"color": "#277186",
+"text": "「Bratsbergbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Brevikbanen": {
+"name": "ブレヴィーク線",
+"color": "#7b2786",
+"text": "「Brevikbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Briskebylinjen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Bru over Andelva nr.3": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bru over Andelva nr.4": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bru over Andelva nr.5": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bru over Andelva nr.6": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Brynsbakken": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Bråtene tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Bybanen": {
+"name": "ベルゲン・ライトレールの延長（計画）",
+"color": "#8a9ac0",
+"text": "街の北へ延ばす計画です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Bønsparsellen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Bøverbru kalkverk": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Christian VII stoll": {
+"name": "保存鉄道（ノルウェー）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る保存鉄道と、鉱山の中を走る観光の列車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Dale konverteringsstasjon, sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Dalegården Spor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Djupdalen tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Dobbeltspor Arna-Vaksdal": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Dobbeltspor Vaksdal-Stanghelle": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Drammenselvens Papirfabrikker": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ekebergbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ekebergbanen (nedlagt trasé)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Fagerneslinja": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Farsjø tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Fiborgtangen sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Flekkefjordbanen": {
+"name": "フレッケフィオルド線",
+"color": "#29408e",
+"text": "「Flekkefjordbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Flytårnet": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Flåmsbana": {
+"name": "フロム鉄道（ミュルダール〜フロム）",
+"color": "#2a8a3a",
+"text": "高原から、海のフィヨルドの底まで、20kmで約860mも下りる、世界でもとくに急な坂の鉄道です。1940年に開業しました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Fløibanen": {
+"name": "フレイバネン（ケーブルカー）",
+"color": "#8a6d1f",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Fornebu": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Fornebubanen": {
+"name": "フォルネブー線（オスロ地下鉄の新しい線・工事中）",
+"color": "#e08a3a",
+"text": "昔の空港の跡の新しい街へ行く、地下鉄の工事です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Fornebuporten": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Frank Mohn sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Frognerlinjen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Furusetbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Fyllingsdalen underground depot": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Fyllingsdalen underground depot and access": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Galleberg Stasjon (smalspor)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gamel Flekkefjordbanen": {
+"name": "フレッケフィオルド線（昔の線）",
+"color": "#9923a8",
+"text": "「Gamel Flekkefjordbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gamle Eidsvoll stasjon": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gamle Flekkefjordbanen": {
+"name": "フレッケフィオルド線（昔の線）",
+"color": "#9923a8",
+"text": "「Gamle Flekkefjordbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gamle Gardermobanen": {
+"name": "ガルデルモ線（昔の線）",
+"color": "#913030",
+"text": "「Gamle Gardermobanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gamle Jærbanen": {
+"name": "イェル線（昔の線）",
+"color": "#1a934c",
+"text": "「Gamle Jærbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gamle Vossbanen Tunnel": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gamle Vossebanen veteranbane": {
+"name": "保存鉄道（ノルウェー）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る保存鉄道と、鉱山の中を走る観光の列車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gamlel Flekkefjordbanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Gammel Flekkefjordbanen": {
+"name": "フレッケフィオルド線（昔の線）",
+"color": "#9923a8",
+"text": "「Gammel Flekkefjordbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gammel trasé Hovedbanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Gammel trasé linje 1 (1901-1961)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gammel trasé linje 1 (1901-1988)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gammel trasé linje 1 (1913-1988)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gammel trasé linje 2 (1913-1968)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gammel trasé linje 2 (1928-1968)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gardsenden kryssingsspor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gaustabanen": {
+"name": "保存鉄道（ノルウェー）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る保存鉄道と、鉱山の中を走る観光の列車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gaustadlinjen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Gisna sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gysbuveien": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gjøvik trafostasjon sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Gjøvikbanen new alignment Brynsbakken": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Gleda sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Godssporet Loenga–Alnabru": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Grasmo sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Grasmo sidespor (eldre spor)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Grasmobanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Grenlandsbanen": {
+"name": "グレンラン線",
+"color": "#2b7482",
+"text": "「Grenlandsbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Gropa grustak": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Grorudbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Gruvetunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Grønvollfoss sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Grünerløkka–Torshov-linjen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Hafslundbanen": {
+"name": "ハフスルン線（昔の線）",
+"color": "#1a8893",
+"text": "「Hafslundbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Hamang Industrispor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Hamnebane nord 3": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hardangerbana": {
+"name": "ハルダンゲル線（昔の線）",
+"color": "#7d6e2f",
+"text": "「Hardangerbana」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Hardangerbana Voss - Palmafoss": {
+"name": "ハルダンゲルバナ・ヴォス〜パルマフォッス線",
+"color": "#9c1b4b",
+"text": "ハルダンゲルバナ・ヴォスとパルマフォッスを結ぶ線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Haugamo sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Haukelibanen": {
+"name": "ハウケリ線（オスロ〜ハウゲスン・ベルゲン・構想）",
+"color": "#9a9ac0",
+"text": "南の高原をこえて、西の海岸まで高速で走る線の構想です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Havnebane nord (til Skoltegrunnskaien)": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Havnebanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Havnespor levanger": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Havnesporet": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Havsjøen sagbruk": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Hedmark treimpregnering sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Heggedal Sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Hegghola tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Hen grustak sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Hensettingsspor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hesbøl sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Holmen sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Holmenkollbanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Holmestrand - Vittingfossbanen": {
+"name": "ホルメストラン〜ヴィッティングフォッスバネン線",
+"color": "#619338",
+"text": "ホルメストランとヴィッティングフォッスバネンを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Holmestrand-Vittingfossbanen": {
+"name": "ホルメストラン〜ヴィッティングフォッスバネン線",
+"color": "#619338",
+"text": "ホルメストランとヴィッティングフォッスバネンを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Hortenlinjen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Hovedbanen": {
+"name": "最初の本線（オスロ〜アイツヴォル）",
+"color": "#a0302a",
+"text": "1854年9月1日に開業した、国で最初の鉄道です。蒸気機関車を作ったスティーヴンソンの息子が、造るのを指図しました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Hundpolltuva tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Høl sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Høymyr pukkverk sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Industrispor til Hunton Fabrikker": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ishussporet": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Jarlsbergbanen": {
+"name": "ヤルルスベルグ線（昔の線）",
+"color": "#86291c",
+"text": "「Jarlsbergbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"KV industrispor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kalvberget tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Kammerfoss tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Kanalkai Nord": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kanalterminalen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Karbiden sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kasa sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kirkenes–Bjørnevatnbanen": {
+"name": "キルケネス〜ビョルネヴァトン線",
+"color": "#7a5a6a",
+"text": "国の北のはし、ロシアとの国境の近くの、鉄の石を運ぶ線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Kjelsåsbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Klevfossbanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Klopp stasjon": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Klopp stasjon frilastespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kobbhammaren tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Kongheisen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kragerøbanen": {
+"name": "クラゲロ線（昔の線）",
+"color": "#7d2082",
+"text": "「Kragerøbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Krøderbanen": {
+"name": "保存鉄道（ノルウェー）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る保存鉄道と、鉱山の中を走る観光の列車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Kurdøla tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Kvalaberg verksted": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kvevli sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kvinå kryssingsspor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ladekaia spor tysk ammunisjonslager": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Lambertseterbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Langevassoset sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Langfjordeidbanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Langøya Industribane": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Lappelva bru": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Larvik Impregneringskompani": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Larvik omformerstasjon sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Lastegate": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lastespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lierbanen": {
+"name": "リエル線（昔の線）",
+"color": "#2b5796",
+"text": "「Lierbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Lierstranda": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lierstranda Tømmerterminal": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lilleakerbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Linje 3 (1955-1968)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Linjeomlegging 1958": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Linjeomlegging Harpefoss 1965": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Litltinden tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Litlvasstuva tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Ljansviadukten": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Loenga–Alnabrulinjen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Lommedalsbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Losbylinja": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Lundebanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Lyngodden": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Lysaker": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Lyse sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Løken tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Løpende elg": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Markøya pukkverk sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Merkforrbakkan tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Middagsfjellet tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Migaren I": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Migaren II": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Moan bru": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Moelven bruk Flesberg": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Molobanen i Vadsø (1895-1906)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Murovik sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Muruvik sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Namsosbanen": {
+"name": "ナムソ線（昔の線）",
+"color": "#1c7c86",
+"text": "「Namsosbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Nesbyen omformerstasjon sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Neslandsvatn omformerstasjons sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Nesttun–Osbanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Nidelv jernbanebru": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Nordfjordelva bru": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Norsk olje sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Numedalsbanen": {
+"name": "ヌメダール線（昔の線）",
+"color": "#4d822b",
+"text": "「Numedalsbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Ny avgrening Østre Linje": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Nye Stanghelle Stasjon": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Nye Vaksdal Stasjon": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Nøkleby omformerstasjon sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Odalen Innkjøpslager AS": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Oppdal komm. sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Oppdal omformerstasjon": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Oppstillingsspor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Os grustaks sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Otterdals sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pikerfoss sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Platon sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Polarbanen": {
+"name": "極北線（ファウスケ〜ナルヴィク方面・未成線）",
+"color": "#8a8ab0",
+"text": "第二次世界大戦のとき、ドイツの軍が、つかまえた人たちを働かせて造っていた線です。たくさんの人が亡くなり、開業しないまま終わりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Pukkspor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Rabban tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Rallerud": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Rallerud stasjon": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ramnes Stasjon frilastespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ramnes Stasjon militærspor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Raskkavarre tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Resvika sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Revet Sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Revet sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Rieber & Søn sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ringebu pukkverk": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ringeriksbanen": {
+"name": "リンゲリケ線（サンヴィカ〜ヘーネフォス・計画）",
+"color": "#8a9ac0",
+"text": "オスロとベルゲンの間を近道する、新しい線の計画です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Rjukanbanen": {
+"name": "リューカン線・ティンノス線（世界遺産の工場の線）",
+"color": "#8a5a4a",
+"text": "肥料の工場の町リューカンの、湖を船でわたって結んだ鉄道です。工場の町といっしょに、2015年に世界遺産になりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Roa–Hønefosslinjen": {
+"name": "ロア〜ヘネフォッスリニエン線",
+"color": "#5c9130",
+"text": "ロアとヘネフォッスリニエンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Rogaland brann og redning IKS": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Rogalinken": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Rosenborgsløyfa (1955-1968)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Rotvatnet bru": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Røabanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Røstvangen Stoppested (1911-1952)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Røyknes tunnel II": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Røynes tunnel I": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Røyrskogen tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"SIKA-tomta terminal": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"SKK sidespor Grønvollfoss": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"SKK sidespor Årlifoss": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sagene ring": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sandsporet": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sandå sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sangerlia sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sefrivatn pukkverk": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Setesdalsbanen": {
+"name": "保存鉄道（ノルウェー）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る保存鉄道と、鉱山の中を走る観光の列車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Sidespor Anton West": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sidespor Vatne (Lundebanen)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sidespor fra Grusgropa": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sidespor sandvaskeriet (Lundebanen)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sidespor til Dokkeskjærkaien": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sidespor til Lena meieri": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sidespor til Lillehammer Dampsag og Høvleri": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sidespor til Mesna Kartonfabrik": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sidespor til Mesna Kartonfabrik og Lillehammer Dampsag og Høvleri": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Silospor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Simonstad sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Sinsen Kornmagasin sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sinsenlinja": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Skage industrispor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Skogmo industrispor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Skøyen": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Skøyen-Filipstadlinjen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Skøyenlinjen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Smaalensbanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Snøan": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sognsvannsbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Soknabruket sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Solbergfossbanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Solørbanen": {
+"name": "ソレル線",
+"color": "#a48a1d",
+"text": "「Solørbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Sperillbanen": {
+"name": "スペリル線（昔の線）",
+"color": "#8e292f",
+"text": "「Sperillbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Spikkestadbanen": {
+"name": "スピッケスタ線",
+"color": "#8a6f22",
+"text": "「Spikkestadbanen」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Spor 11": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 12": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 14": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 15": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 2": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 4": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor 5": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Spor til Throndjem st. (1864-1884)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Spor til vognhall Hospitalløkkan (1901-1923)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Stavanger havnespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Stavanger havnespor, Skagenkaien": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Stavanger havnespor, Strandkaien": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Stavne - Leangenbanen": {
+"name": "スタヴネ〜レアンゲンバネン線",
+"color": "#49762c",
+"text": "スタヴネとレアンゲンバネンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Steinbakkfjellet tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Steinbrudd-sporet på Folstad (1877-1990)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Steinsporet": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Stokkaland sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Storbrofoss sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Strømmen bru": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Støa tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Sunde grustak sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Svadde sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Svatinden tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Svene Pukkverk sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Svene sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sverresborg tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Sørbø sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sørfjordelva bru": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Sørfoldbukta bru": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"T-banesporet": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tangeheia tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Tangen sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Tangenkai sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tarven grustak": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Thamshavnbanen": {
+"name": "保存鉄道（ノルウェー）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る保存鉄道と、鉱山の中を走る観光の列車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Tinnosbanen": {
+"name": "リューカン線・ティンノス線（世界遺産の工場の線）",
+"color": "#8a5a4a",
+"text": "肥料の工場の町リューカンの、湖を船でわたって結んだ鉄道です。工場の町といっしょに、2015年に世界遺産になりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Tistedal sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Tofte Industrispor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Toten Cellulose sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Trallebanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Trasé linje 2 (1901-1983)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Trasé linje 2 (1913-1983)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Trasé linje 2 (1923-1983)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Trasé linje 2 (1958-1988)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Trasé linje 3 (1927-1968)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Treschow Fritzøe sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Treungenbanen": {
+"name": "トレウンゲン線（昔の線）",
+"color": "#7a7928",
+"text": "「Treungenbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Tunga kryssingsspor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Tveitereid tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Tømmerspor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tønsberg-Eidsfossbanen": {
+"name": "テンスベルグ〜アイドスフォッスバネン線",
+"color": "#96602b",
+"text": "テンスベルグとアイドスフォッスバネンを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Tønsberg–Eidsfossbanen": {
+"name": "テンスベルグ〜アイドスフォッスバネン線",
+"color": "#96602b",
+"text": "テンスベルグとアイドスフォッスバネンを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Tøyen trafostasjon sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Underbergstollen": {
+"name": "保存鉄道（ノルウェー）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る保存鉄道と、鉱山の中を走る観光の列車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Urskog-Hølandsbanen": {
+"name": "保存鉄道（ノルウェー）",
+"color": "#a0502a",
+"text": "昔の機関車や客車が走る保存鉄道と、鉱山の中を走る観光の列車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Urskog–Hølandsbanen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Vadfoss tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Valdresbanen": {
+"name": "ヴァルドレ線（昔の線）",
+"color": "#41962b",
+"text": "「Valdresbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Vammabanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Vaskehall": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vatnestrøm sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vendesløyfe Dalsenget (1949-1983)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vendesløyfe Voldsminde(1936-1968)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vendesløyfe rundt Lademoparken (1921-1936)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Verdal industrispor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Verkstedspor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Veslemona sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vestfoldbanen (gammel trasé)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kråkfossvegen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vestmo tømmerterminal": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vikalinjen": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Vinstra Kraftselskap sidespor (1951-1965)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vital infrastruktur arena": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vongraven tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Voss Cementvare-fabrikk sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vossebanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Vækerø": {
+"name": "計画・工事中の短い線（ノルウェー）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Ytre Kurdøla tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"omlagt felles trasé (1961-1988)": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"|tram|1": {
+"name": "ノルウェー 路面電車 1号線",
+"color": "#8e4829",
+"text": "カルデモメ・ビュ〜カルデモメ・ブルを走ります。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Ålgårdbanen": {
+"name": "オールゴールド線（昔の線）",
+"color": "#7d8220",
+"text": "「Ålgårdbanen」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Øraker tunnel": {
+"name": "新しい線路と、北ノルウェー線などの計画",
+"color": "#8a8ab0",
+"text": "線路を増やす計画や、ボードーの北のナルヴィク・トロムソへ鉄道を延ばす構想などの、トンネルや橋です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Ørvik sidespor": {
+"name": "短い線・近道の線（ノルウェー）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Østensjøbanen": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Østfoldbanen Østre linje": {
+"name": "エストフォル線（オスロ〜ハルデン〜スウェーデン方面）",
+"color": "#b0602a",
+"text": "1879年に開業した、スウェーデンのヨーテボリの方へ行く線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"Øveraasen motorfabrikk sidespor": {
+"name": "そのほかの廃線（ノルウェー）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"オスロ|subway|1": {
+"name": "オスロ地下鉄 1号線",
+"color": "#1a5ab0",
+"text": "街の地下と、まわりの森の丘を走る電車です。1号線は、1898年に開業した、スキーのジャンプ台のあるホルメンコーレンへ行く、北ヨーロッパで最初の電車の線から始まりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|subway|2": {
+"name": "オスロ地下鉄 2号線",
+"color": "#2a8a4a",
+"text": "街の地下と、まわりの森の丘を走る電車です。1号線は、1898年に開業した、スキーのジャンプ台のあるホルメンコーレンへ行く、北ヨーロッパで最初の電車の線から始まりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|subway|3": {
+"name": "オスロ地下鉄 3号線",
+"color": "#d08a1a",
+"text": "街の地下と、まわりの森の丘を走る電車です。1号線は、1898年に開業した、スキーのジャンプ台のあるホルメンコーレンへ行く、北ヨーロッパで最初の電車の線から始まりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|subway|4": {
+"name": "オスロ地下鉄 4号線",
+"color": "#7a4a9a",
+"text": "街の地下と、まわりの森の丘を走る電車です。1号線は、1898年に開業した、スキーのジャンプ台のあるホルメンコーレンへ行く、北ヨーロッパで最初の電車の線から始まりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|subway|5": {
+"name": "オスロ地下鉄 5号線",
+"color": "#2a9ab0",
+"text": "街の地下と、まわりの森の丘を走る電車です。1号線は、1898年に開業した、スキーのジャンプ台のあるホルメンコーレンへ行く、北ヨーロッパで最初の電車の線から始まりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|subway|Fellesstrekningen i øst": {
+"name": "オスロ地下鉄の線路",
+"color": "#8a8a9a",
+"text": "いくつもの系統がいっしょに走る線路です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|subway|Fellestunnelen": {
+"name": "オスロ地下鉄の線路",
+"color": "#8a8a9a",
+"text": "いくつもの系統がいっしょに走る線路です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|subway|Furusetbanen": {
+"name": "オスロ地下鉄の線路",
+"color": "#8a8a9a",
+"text": "いくつもの系統がいっしょに走る線路です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|subway|Holmenkollbanen": {
+"name": "オスロ地下鉄の線路",
+"color": "#8a8a9a",
+"text": "いくつもの系統がいっしょに走る線路です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|subway|T-baneringen": {
+"name": "オスロ地下鉄の線路",
+"color": "#8a8a9a",
+"text": "いくつもの系統がいっしょに走る線路です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|tram|11": {
+"name": "オスロの路面電車 11系統",
+"color": "#2a8a4a",
+"text": "1875年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|tram|12": {
+"name": "オスロの路面電車 12系統",
+"color": "#d08a1a",
+"text": "1875年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|tram|13": {
+"name": "オスロの路面電車 13系統",
+"color": "#7a4a9a",
+"text": "1875年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|tram|17": {
+"name": "オスロの路面電車 17系統",
+"color": "#6a8a2a",
+"text": "1875年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|tram|18": {
+"name": "オスロの路面電車 18系統",
+"color": "#4a6a9a",
+"text": "1875年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"オスロ|tram|19": {
+"name": "オスロの路面電車 19系統",
+"color": "#b07a3a",
+"text": "1875年に馬の車で始まった路面電車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"トロンハイム|tram|9": {
+"name": "トロンハイムの路面電車",
+"color": "#2a7a8a",
+"text": "世界でいちばん北を走る路面電車です。1901年に街で始まりました。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"ベルゲン|light_rail|1": {
+"name": "ベルゲン・ライトレール 1号線",
+"color": "#1a5ab0",
+"text": "2010年6月に開業した、空港や、南と西の住宅地へ行く電車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"ベルゲン|light_rail|2": {
+"name": "ベルゲン・ライトレール 2号線",
+"color": "#2a8a4a",
+"text": "2010年6月に開業した、空港や、南と西の住宅地へ行く電車です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"ベルゲン|light_rail|Bybanen til Fyllingsdalen": {
+"name": "ベルゲン・ライトレール 2号線",
+"color": "#3a9a6a",
+"text": "2022年11月に開業した、西の谷へ行く線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"ベルゲン|light_rail|Bybanen til Fyllingsdalen, deltrinn 1": {
+"name": "ベルゲン・ライトレール 2号線",
+"color": "#3a9a6a",
+"text": "2022年11月に開業した、西の谷へ行く線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"ベルゲン|light_rail|Bybanen til Fyllingsdalen, deltrinn 2": {
+"name": "ベルゲン・ライトレール 2号線",
+"color": "#3a9a6a",
+"text": "2022年11月に開業した、西の谷へ行く線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"ベルゲン|light_rail|Bybanen til Fyllingsdalen, deltrinn 3": {
+"name": "ベルゲン・ライトレール 2号線",
+"color": "#3a9a6a",
+"text": "2022年11月に開業した、西の谷へ行く線です。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+},
+"ベルゲン|tram|Museumslinjen": {
+"name": "ベルゲン 路面電車 ムセウムスリニエン",
+"color": "#5f23a8",
+"text": "メレンプリス〜エンゲンを走ります。",
+"src": [
+[
+"Rail transport in Norway - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Norway"
+]
+]
+}
+},
+"stations": {
+"Oslo S": {
+"name": "オスロ・中央"
+},
+"Holtet": {
+"name": "ホルテ"
+},
+"Ski": {
+"name": "シ"
+},
+"Eidsvoll": {
+"name": "アイツヴォル"
+},
+"Eidsvoll verk": {
+"name": "アイツヴォル・ヴェルク"
+},
+"Oslo lufthavn": {
+"name": "オスロ空港"
+},
+"Kløfta": {
+"name": "クレフタ"
+},
+"Lindeberg": {
+"name": "リンデベルグ"
+},
+"Leirsund": {
+"name": "ライルスン"
+},
+"Lillestrøm": {
+"name": "リレストレム"
+},
+"Strømmen": {
+"name": "ストレメン"
+},
+"Bryn": {
+"name": "ブリュン"
+},
+"Brynseng": {
+"name": "ブリュンセング"
+},
+"Tønsberg": {
+"name": "テンスベルグ"
+},
+"Horten": {
+"name": "ホルテン"
+},
+"Holmestrand": {
+"name": "ホルメストラン"
+},
+"Sande": {
+"name": "サンデ"
+},
+"Vølen": {
+"name": "ヴェレン"
+},
+"Grytingen": {
+"name": "グリュティンゲン"
+},
+"Grimestad": {
+"name": "グリメスタ"
+},
+"Stokke": {
+"name": "ストッケ"
+},
+"Kile bru": {
+"name": "シレ・ブル"
+},
+"Stavnum": {
+"name": "スタヴヌム"
+},
+"Tue": {
+"name": "トゥエ"
+},
+"Råstad": {
+"name": "ロースタ"
+},
+"Torp": {
+"name": "トルプ"
+},
+"Unneberg": {
+"name": "ウンネベルグ"
+},
+"Gogstad": {
+"name": "ゴグスタ"
+},
+"Hosle": {
+"name": "ホスレ"
+},
+"Sandefjord": {
+"name": "サンデフィオルド"
+},
+"Virrik": {
+"name": "ヴィリク"
+},
+"Skiringssal": {
+"name": "シリングッサル"
+},
+"Bærløkka": {
+"name": "ベルレッカ"
+},
+"Hybbestad": {
+"name": "ヒュッベスタ"
+},
+"Skalberg": {
+"name": "スカルベルグ"
+},
+"Vikvegen": {
+"name": "ヴィクヴェゲン"
+},
+"Viksfjord": {
+"name": "ヴィクスフィオルド"
+},
+"Guri": {
+"name": "グリ"
+},
+"Kaupang": {
+"name": "カウパング"
+},
+"Grøtting": {
+"name": "グレッティング"
+},
+"Skreppestad": {
+"name": "スクレッペスタ"
+},
+"Torstrand holdeplass": {
+"name": "トルストラン"
+},
+"Larvik": {
+"name": "ラルヴィーク"
+},
+"Lysaker": {
+"name": "リュサケル"
+},
+"Sandvika": {
+"name": "サンドヴィカ"
+},
+"Veme": {
+"name": "ヴェメ"
+},
+"Sokna": {
+"name": "ソクナ"
+},
+"Ørgenvika": {
+"name": "エルゲンヴィカ"
+},
+"Trolldalen": {
+"name": "トロルダレン"
+},
+"Gulsvik": {
+"name": "グルスヴィーク"
+},
+"Flå": {
+"name": "フロー"
+},
+"Bergheim": {
+"name": "ベルグハイム"
+},
+"Nesbyen": {
+"name": "ネスビュエン"
+},
+"Gol": {
+"name": "ゴル"
+},
+"Torpo": {
+"name": "トルポ"
+},
+"Ål": {
+"name": "オール"
+},
+"Hol": {
+"name": "ホル"
+},
+"Geilo": {
+"name": "ガイロ"
+},
+"Ustaoset": {
+"name": "ウスタオセ"
+},
+"Haugastøl": {
+"name": "ハウガステル"
+},
+"Finse": {
+"name": "フィンセ"
+},
+"Hallingskeid": {
+"name": "ハリングシャイ"
+},
+"Myrdal": {
+"name": "ミュルダール"
+},
+"Upsete": {
+"name": "ウプセテ"
+},
+"Vieren": {
+"name": "ヴィエレン"
+},
+"Ørneberget": {
+"name": "エルネベルゲ"
+},
+"Ljosanbotn": {
+"name": "リョサンボトン"
+},
+"Mjølfjell": {
+"name": "ミエルフィエル"
+},
+"Eggjareid": {
+"name": "エギャライ"
+},
+"Volli": {
+"name": "ヴォリ"
+},
+"Reimegrend": {
+"name": "ライメグレンド"
+},
+"Skiple": {
+"name": "シプレ"
+},
+"Øyeflaten": {
+"name": "オイエフラテン"
+},
+"Urdland": {
+"name": "ウルドラン"
+},
+"Kløve": {
+"name": "クレヴェ"
+},
+"Ygre": {
+"name": "ユグレ"
+},
+"Gjerdåker": {
+"name": "イェルドーケル"
+},
+"Voss": {
+"name": "ヴォス"
+},
+"Bulken": {
+"name": "ブルケン"
+},
+"Seimsgrend": {
+"name": "サイムスグレンド"
+},
+"Saghaug": {
+"name": "サグハウグ"
+},
+"Evanger": {
+"name": "エヴァンゲル"
+},
+"Jørnevik": {
+"name": "イェルネヴィーク"
+},
+"Bolstadøyri": {
+"name": "ボルスタドイリ"
+},
+"Dale": {
+"name": "ダレ"
+},
+"Hellestræ": {
+"name": "ヘレストレ"
+},
+"Stanghelle": {
+"name": "スタングヘレ"
+},
+"Bergen": {
+"name": "ベルゲン"
+},
+"Nonneseter": {
+"name": "ノンネセテル"
+},
+"Arna": {
+"name": "アルナ"
+},
+"Bogegrend": {
+"name": "ボゲグレンド"
+},
+"Langhelle": {
+"name": "ラングヘレ"
+},
+"Risneset": {
+"name": "リスネセ"
+},
+"Romslo": {
+"name": "ロムスロ"
+},
+"Trengereid": {
+"name": "トレンゲライ"
+},
+"Vaksdal": {
+"name": "ヴァクスダール"
+},
+"Ottestad": {
+"name": "オッテスタ"
+},
+"Stange": {
+"name": "スタンゲ"
+},
+"Tangen": {
+"name": "タンゲン"
+},
+"Hamar": {
+"name": "ハーマル"
+},
+"Jessnes": {
+"name": "イェッスネス"
+},
+"Brumunddal": {
+"name": "ブルムンダール"
+},
+"Rudshøgda": {
+"name": "ルドスヘグダ"
+},
+"Ringsaker": {
+"name": "リングサケル"
+},
+"Moelv": {
+"name": "モエルヴ"
+},
+"Bergsvika": {
+"name": "ベルグスヴィカ"
+},
+"Brøttum": {
+"name": "ブレットゥム"
+},
+"Lillehammer": {
+"name": "リレハンメル"
+},
+"Hunderfossen": {
+"name": "フンデルフォッセン"
+},
+"Hafjell": {
+"name": "ハフィエル"
+},
+"Fåvang": {
+"name": "フォーヴァング"
+},
+"Kvitfjell": {
+"name": "クヴィトフィエル"
+},
+"Ringebu": {
+"name": "リンゲブ"
+},
+"Hundorp": {
+"name": "フンドルプ"
+},
+"Harpefoss": {
+"name": "ハルペフォッス"
+},
+"Vinstra": {
+"name": "ヴィンストラ"
+},
+"Kvam": {
+"name": "クヴァム"
+},
+"Otta": {
+"name": "オッタ"
+},
+"Basmoen": {
+"name": "バスモエン"
+},
+"Krogstadsanden": {
+"name": "クログスタドサンデン"
+},
+"Støren": {
+"name": "ステレン"
+},
+"Hovin": {
+"name": "ホヴィン"
+},
+"Krogstadløkken": {
+"name": "クログスタドレッケン"
+},
+"Ler": {
+"name": "レル"
+},
+"Lundamo": {
+"name": "ルンダモ"
+},
+"Møsta": {
+"name": "メスタ"
+},
+"Nyhus": {
+"name": "ニュフス"
+},
+"Sel": {
+"name": "セル"
+},
+"Berkåk": {
+"name": "ベルコーク"
+},
+"Fagerhaug": {
+"name": "ファゲルハウグ"
+},
+"Heimdal": {
+"name": "ハイムダール"
+},
+"Kvål": {
+"name": "クヴォール"
+},
+"Marienborg": {
+"name": "マリエンボルグ"
+},
+"Melhus kirke": {
+"name": "メルフス教会"
+},
+"Melhus skysstasjon": {
+"name": "メルフス・シュッスタション"
+},
+"Nypan": {
+"name": "ニュパン"
+},
+"Selsbakk": {
+"name": "セルスバック"
+},
+"Skansen": {
+"name": "スカンセン"
+},
+"Skjerdingstad": {
+"name": "シェルディングスタ"
+},
+"Trondheim S": {
+"name": "トロンハイム・中央"
+},
+"Ulsberg": {
+"name": "ウルスベルグ"
+},
+"Kongsvoll": {
+"name": "コングスヴォル"
+},
+"Hjerkinn": {
+"name": "イェルキンン"
+},
+"Dovre": {
+"name": "ドヴレ"
+},
+"Drivstua": {
+"name": "ドリヴストゥア"
+},
+"Vålåsjø": {
+"name": "ヴォーローショ"
+},
+"Oppdal": {
+"name": "オップダール"
+},
+"Dombås": {
+"name": "ドンボース"
+},
+"Elisenberg": {
+"name": "エリセンベルグ"
+},
+"Skøyen": {
+"name": "ショイエン"
+},
+"Stabekk": {
+"name": "スタベック"
+},
+"Høvik": {
+"name": "ホヴィーク"
+},
+"Blommenholm": {
+"name": "ブロメンホルム"
+},
+"Slependen": {
+"name": "スレペンデン"
+},
+"Billingstad": {
+"name": "ビリングスタ"
+},
+"Hvalstad": {
+"name": "ヴァルスタ"
+},
+"Vakås": {
+"name": "ヴァコース"
+},
+"Høn": {
+"name": "ヘン"
+},
+"Brakerøya": {
+"name": "ブラケルオイア"
+},
+"Lier": {
+"name": "リエル"
+},
+"Bjørgeseter": {
+"name": "ビエルゲセテル"
+},
+"Grefsen": {
+"name": "グレフセン"
+},
+"Grua": {
+"name": "グルア"
+},
+"Hakadal": {
+"name": "ハカダール"
+},
+"Harestua": {
+"name": "ハレストゥア"
+},
+"Jensrud": {
+"name": "イェンスル"
+},
+"Kjelsås": {
+"name": "シェルソース"
+},
+"Monsrud": {
+"name": "モンスル"
+},
+"Movatn": {
+"name": "モヴァトン"
+},
+"Nittedal": {
+"name": "ニッテダール"
+},
+"Nydalen": {
+"name": "ニュダレン"
+},
+"Rundelen": {
+"name": "ルンデレン"
+},
+"Sandermosen": {
+"name": "サンデルモセン"
+},
+"Sinsen": {
+"name": "シンセン"
+},
+"Snippen": {
+"name": "スニッペン"
+},
+"Storo": {
+"name": "ストロ"
+},
+"Storo (A)": {
+"name": "ストロ"
+},
+"Storo (B)": {
+"name": "ストロ"
+},
+"Stryken": {
+"name": "ストリュケン"
+},
+"Tøyen": {
+"name": "トイエン"
+},
+"Varingskollen": {
+"name": "ヴァリングスコレン"
+},
+"Viubråtan": {
+"name": "ヴィウブロータン"
+},
+"Åneby": {
+"name": "オーネビュー"
+},
+"Roa": {
+"name": "ロア"
+},
+"Lunner": {
+"name": "ルンネル"
+},
+"Gran": {
+"name": "グラン"
+},
+"Nordtangen": {
+"name": "ノルドタンゲン"
+},
+"Jaren": {
+"name": "ヤレン"
+},
+"Bleiken": {
+"name": "ブライケン"
+},
+"Hennung": {
+"name": "ヘンヌング"
+},
+"Eina": {
+"name": "アイナ"
+},
+"Gjøvik": {
+"name": "ヨヴィーク"
+},
+"Nygard": {
+"name": "ニュガルド"
+},
+"Raufoss": {
+"name": "ラウフォッス"
+},
+"Reinsvoll": {
+"name": "ラインスヴォル"
+},
+"Egersund": {
+"name": "エゲルスン"
+},
+"Hellvik": {
+"name": "ヘルヴィーク"
+},
+"Sirevåg": {
+"name": "シレヴォーグ"
+},
+"Ogna": {
+"name": "オグナ"
+},
+"Brusand": {
+"name": "ブルサンド"
+},
+"Vigrestad": {
+"name": "ヴィグレスタ"
+},
+"Varhaug": {
+"name": "ヴァルハウグ"
+},
+"Kvia": {
+"name": "クヴィア"
+},
+"Nærbø": {
+"name": "ネルボ"
+},
+"Hognestad": {
+"name": "ホグネスタ"
+},
+"Bryne": {
+"name": "ブリュネ"
+},
+"Klepp": {
+"name": "クレップ"
+},
+"Øksnavadporten": {
+"name": "エクスナヴァドポルテン"
+},
+"Ganddal": {
+"name": "ガンドダール"
+},
+"Gausel": {
+"name": "ガウセル"
+},
+"Jåttåvågen": {
+"name": "ヨーットーヴォーゲン"
+},
+"Mariero": {
+"name": "マリエロ"
+},
+"Paradis": {
+"name": "パラディス"
+},
+"Sandnes sentrum": {
+"name": "サンドネス・中心"
+},
+"Skeiane": {
+"name": "シャイアネ"
+},
+"Stavanger": {
+"name": "スタヴァンゲル"
+},
+"Tuen": {
+"name": "トゥエン"
+},
+"Nerdrum": {
+"name": "ネルドルム"
+},
+"Fetsund": {
+"name": "フェトスン"
+},
+"Svingen": {
+"name": "スヴィンゲン"
+},
+"Guttersrud": {
+"name": "グッテルスル"
+},
+"Sørumsand": {
+"name": "セルムサンド"
+},
+"Urskog-Hølandsbanen (Tertitten)": {
+"name": "ウルスコグ・ヘランスバネン"
+},
+"Bingsfos": {
+"name": "ビングスフォス"
+},
+"Blaker": {
+"name": "ブラケル"
+},
+"Rånåfoss": {
+"name": "ローノーフォッス"
+},
+"Auli": {
+"name": "アウリ"
+},
+"Haga": {
+"name": "ハガ"
+},
+"Bodung": {
+"name": "ボドゥング"
+},
+"Årnes": {
+"name": "オールネス"
+},
+"Skarnes": {
+"name": "スカルネス"
+},
+"Kongsvinger": {
+"name": "コングスヴィンゲル"
+},
+"Hell": {
+"name": "ヘル"
+},
+"Eidum": {
+"name": "アイドゥム"
+},
+"Hegra": {
+"name": "ヘグラ"
+},
+"Sona": {
+"name": "ソナ"
+},
+"Flornes": {
+"name": "フロルネス"
+},
+"Gudå": {
+"name": "グドー"
+},
+"Meråker": {
+"name": "メローケル"
+},
+"Kopperå": {
+"name": "コッペロー"
+},
+"Tovmodalen": {
+"name": "トヴモダレン"
+},
+"Myra": {
+"name": "ミュラ"
+},
+"Teveldal": {
+"name": "テヴェルダール"
+},
+"Trondheim lufthavn (Værnes)": {
+"name": "トロンハイム空港"
+},
+"Vold": {
+"name": "ヴォル"
+},
+"Skatval": {
+"name": "スカトヴァル"
+},
+"Hommelvik": {
+"name": "ホメルヴィーク"
+},
+"Midtsandan": {
+"name": "ミドトサンダン"
+},
+"Vikhammer": {
+"name": "ヴィクハメル"
+},
+"Ranheim": {
+"name": "ランハイム"
+},
+"Ladalen": {
+"name": "ラダレン"
+},
+"Lademoen": {
+"name": "ラデモエン"
+},
+"Leangen": {
+"name": "レアンゲン"
+},
+"Lilleby": {
+"name": "リレビュー"
+},
+"Rotvoll": {
+"name": "ロトヴォル"
+},
+"Alstad": {
+"name": "アルスタ"
+},
+"Langstein": {
+"name": "ラングスタイン"
+},
+"Vudu": {
+"name": "ヴドゥ"
+},
+"Åsen": {
+"name": "オーセン"
+},
+"Hammerberg": {
+"name": "ハメルベルグ"
+},
+"Ronglan": {
+"name": "ロングラン"
+},
+"Skogn": {
+"name": "スコグン"
+},
+"Levanger": {
+"name": "レヴァンゲル"
+},
+"Elberg": {
+"name": "エルベルグ"
+},
+"Røstad": {
+"name": "ロスタ"
+},
+"Østborg": {
+"name": "エストボルグ"
+},
+"Rinnan": {
+"name": "リンナン"
+},
+"Bergsgrav": {
+"name": "ベルグスグラヴ"
+},
+"Verdal": {
+"name": "ヴェルダール"
+},
+"Røra": {
+"name": "レラ"
+},
+"Vollan": {
+"name": "ヴォラン"
+},
+"Sparbu": {
+"name": "スパルブ"
+},
+"Mære": {
+"name": "メレ"
+},
+"Vist": {
+"name": "ヴィスト"
+},
+"Steinkjer": {
+"name": "スタインシェル"
+},
+"Sunnan": {
+"name": "スンナン"
+},
+"Stod": {
+"name": "スト"
+},
+"Valøy": {
+"name": "ヴァロイ"
+},
+"Heggesbekk": {
+"name": "ヘッゲスベック"
+},
+"Jørstad": {
+"name": "イェルスタ"
+},
+"Snåsa - Snåase": {
+"name": "スノーサ・スノーアセ"
+},
+"Agle": {
+"name": "アグレ"
+},
+"Grong": {
+"name": "グロング"
+},
+"Gartland": {
+"name": "ガルトラン"
+},
+"Harran": {
+"name": "ハラン"
+},
+"Aunfoss": {
+"name": "アウンフォッス"
+},
+"Lassemoen": {
+"name": "ラッセモエン"
+},
+"Brekkvasselv": {
+"name": "ブレックヴァッスエルヴ"
+},
+"Namsskogan": {
+"name": "ナムッスコガン"
+},
+"Bjørnstad": {
+"name": "ビエルンスタ"
+},
+"Smalåsen": {
+"name": "スマローセン"
+},
+"Majavatn / Maajehjaevrie": {
+"name": "マヤヴァトン・モーイェヤエヴリエ"
+},
+"Sefrivatn": {
+"name": "セフリヴァトン"
+},
+"Holmvassås": {
+"name": "ホルムヴァッソース"
+},
+"Trofors": {
+"name": "トロフォルス"
+},
+"Laksfors": {
+"name": "ラクスフォルス"
+},
+"Eiterstraum": {
+"name": "アイテルストラウム"
+},
+"Mosjøen": {
+"name": "モシェエン"
+},
+"Drevvatn": {
+"name": "ドレッヴァトン"
+},
+"Bjerka": {
+"name": "ビエルカ"
+},
+"Mo i Rana / Måefie": {
+"name": "モ・i・ラナ・モーエフィエ"
+},
+"Skonseng": {
+"name": "スコンセング"
+},
+"Grønfjelldal": {
+"name": "グレンフィエルダール"
+},
+"Ørtfjell": {
+"name": "エルトフィエル"
+},
+"Dunderland": {
+"name": "ドゥンデルラン"
+},
+"Bolna": {
+"name": "ボルナ"
+},
+"Polarsirkelen": {
+"name": "ポラルシルケレン"
+},
+"Lønsdal / Luonosvágge (Lønsdalen)": {
+"name": "レンスダール・ルオノスヴッゲ"
+},
+"Røkland / Rævkka": {
+"name": "レクラン・レヴッカ"
+},
+"Røkland - Rivvka": {
+"name": "レクラン・リッヴカ"
+},
+"Rognan": {
+"name": "ログナン"
+},
+"Fauske / Fuossko": {
+"name": "ファウスケ・フオッスコ"
+},
+"Bodø - Bådåddjo": {
+"name": "ボードー・ボードーッディオ"
+},
+"Mørkved": {
+"name": "メルクヴェ"
+},
+"Oteråga": {
+"name": "オテローガ"
+},
+"Tverlandet": {
+"name": "トヴェルランデ"
+},
+"Valnesfjord": {
+"name": "ヴァルネスフィオルド"
+},
+"Djupvik": {
+"name": "ディュプヴィーク"
+},
+"Narvik": {
+"name": "ナルヴィク"
+},
+"Straumsnes": {
+"name": "ストラウムスネス"
+},
+"Rombak - Ruoppat": {
+"name": "ロンバク・ルオッパト"
+},
+"Bjørnfjell": {
+"name": "ビエルンフィエル"
+},
+"Katterat": {
+"name": "カッテラト"
+},
+"Søsterbekk": {
+"name": "セステルベック"
+},
+"Jernbanetorget": {
+"name": "ヤーンバーネトルゲ（鉄道広場）"
+},
+"Nationaltheatret": {
+"name": "ナティオナルテアトレ"
+},
+"Inkognitogata": {
+"name": "インコグニトガータ"
+},
+"Hønefoss": {
+"name": "ヘネフォッス"
+},
+"Tyristrand": {
+"name": "テュリストラン"
+},
+"Vikersund": {
+"name": "ヴィケルスン"
+},
+"Skotselv": {
+"name": "スコトスエルヴ"
+},
+"Burud": {
+"name": "ブル"
+},
+"Hokksund": {
+"name": "ホックスン"
+},
+"Gulskogen": {
+"name": "グルスコゲン"
+},
+"Mjøndalen": {
+"name": "ミエンダレン"
+},
+"Pukerud": {
+"name": "プケル"
+},
+"Steinberg": {
+"name": "スタインベルグ"
+},
+"Bottheim": {
+"name": "ボッタイム"
+},
+"Lesja": {
+"name": "レシャ"
+},
+"Lora": {
+"name": "ロラ"
+},
+"Lesjaverk": {
+"name": "レシャヴェルク"
+},
+"Lesjaskog": {
+"name": "レシャスコグ"
+},
+"Bjorli": {
+"name": "ビョルリ"
+},
+"Verma": {
+"name": "ヴェルマ"
+},
+"Marstein": {
+"name": "マルスタイン"
+},
+"Romsdalshorn": {
+"name": "ロムスダルスホルン"
+},
+"Åndalsnes": {
+"name": "オンダルスネス"
+},
+"Folstad": {
+"name": "フォルスタ"
+},
+"Grytbekken": {
+"name": "グリュトベッケン"
+},
+"Rognes": {
+"name": "ログネス"
+},
+"Kotsøy": {
+"name": "コトソイ"
+},
+"Bjørgen": {
+"name": "ビエルゲン"
+},
+"Osøi bru": {
+"name": "オセイ・ブル"
+},
+"Singsås": {
+"name": "シングソース"
+},
+"Reitstøa": {
+"name": "ライトステア"
+},
+"Langlete": {
+"name": "ラングレテ"
+},
+"Gildseth skole": {
+"name": "イルドセ学校"
+},
+"Haltdalen": {
+"name": "ハルトダレン"
+},
+"Ramlo": {
+"name": "ラムロ"
+},
+"Stensli": {
+"name": "ステンスリ"
+},
+"Ålen": {
+"name": "オーレン"
+},
+"Reitan": {
+"name": "ライタン"
+},
+"Glåmos": {
+"name": "グローモス"
+},
+"Røros": {
+"name": "レロス"
+},
+"Høsøien": {
+"name": "ヘセイエン"
+},
+"Os": {
+"name": "オス"
+},
+"Tolga": {
+"name": "トルガ"
+},
+"Telneset": {
+"name": "テルネセ"
+},
+"Tynset": {
+"name": "テュンセ"
+},
+"Auma": {
+"name": "アウマ"
+},
+"Alvdal": {
+"name": "アルヴダール"
+},
+"Bellingmo": {
+"name": "ベリングモ"
+},
+"Barkald": {
+"name": "バルカルド"
+},
+"Hanestad": {
+"name": "ハネスタ"
+},
+"Atna": {
+"name": "アトナ"
+},
+"Koppang": {
+"name": "コッパング"
+},
+"Stai": {
+"name": "スタイ"
+},
+"Evenstad": {
+"name": "エヴェンスタ"
+},
+"Rasta": {
+"name": "ラスタ"
+},
+"Opphus": {
+"name": "オップフス"
+},
+"Steinvik": {
+"name": "スタインヴィーク"
+},
+"Rena": {
+"name": "レナ"
+},
+"Skjærodden": {
+"name": "シェロッデン"
+},
+"Delebekk": {
+"name": "デレベック"
+},
+"Åsta": {
+"name": "オースタ"
+},
+"Nygarden": {
+"name": "ニュガルデン"
+},
+"Bråten": {
+"name": "ブローテン"
+},
+"Rudstad": {
+"name": "ルスタ"
+},
+"Torgerstua": {
+"name": "トルゲルストゥア"
+},
+"Øksna": {
+"name": "エクスナ"
+},
+"Sæteren": {
+"name": "セテレン"
+},
+"Bjørnenga": {
+"name": "ビエルネンガ"
+},
+"Grundset": {
+"name": "グルンセ"
+},
+"Grundsetmoen holdeplass": {
+"name": "グルンセトモエン"
+},
+"Elverum": {
+"name": "エルヴェルム"
+},
+"Ebru holdeplass": {
+"name": "エブル"
+},
+"Roset": {
+"name": "ロセ"
+},
+"Løten": {
+"name": "レテン"
+},
+"Ilseng": {
+"name": "イルセング"
+},
+"Hjellum": {
+"name": "イェルム"
+},
+"Hjuksebø": {
+"name": "ユクセボ"
+},
+"Holtsås": {
+"name": "ホルトソース"
+},
+"Meheia": {
+"name": "メハイア"
+},
+"Øysteinstul": {
+"name": "オイスタインストゥル"
+},
+"Kongsberg": {
+"name": "コングスベルグ"
+},
+"Saggrenda": {
+"name": "サッグレンダ"
+},
+"Nordagutu": {
+"name": "ノルダグトゥ"
+},
+"Darbu": {
+"name": "ダルブ"
+},
+"Vestfossen": {
+"name": "ヴェストフォッセン"
+},
+"Moen": {
+"name": "モエン"
+},
+"Akkerhaugen": {
+"name": "アッケルハウゲン"
+},
+"Prestholt": {
+"name": "プレストルト"
+},
+"Gvarv": {
+"name": "グヴァルヴ"
+},
+"Håtveit": {
+"name": "ホートヴァイト"
+},
+"Bø": {
+"name": "ボ"
+},
+"Staurheim": {
+"name": "スタウルハイム"
+},
+"Tjønnås": {
+"name": "シェンノース"
+},
+"Kleppe": {
+"name": "クレッペ"
+},
+"Svenseid": {
+"name": "スヴェンサイ"
+},
+"Lunde": {
+"name": "ルンデ"
+},
+"Nakksjø": {
+"name": "ナックショ"
+},
+"Kjosen": {
+"name": "ショセン"
+},
+"Hansbuflaten": {
+"name": "ハンスブフラテン"
+},
+"Drangedal": {
+"name": "ドランゲダール"
+},
+"Revsdal": {
+"name": "レヴスダール"
+},
+"Nordgarden": {
+"name": "ノルドガルデン"
+},
+"Eggevåg": {
+"name": "エッゲヴォーグ"
+},
+"Sønderå": {
+"name": "センデロー"
+},
+"Neslandsvatn": {
+"name": "ネスランスヴァトン"
+},
+"Lyser": {
+"name": "リュセル"
+},
+"Gjerstad": {
+"name": "イェルスタ"
+},
+"Skorstøl": {
+"name": "スコルステル"
+},
+"Vegårshei": {
+"name": "ヴェゴールスハイ"
+},
+"Selåsvatn": {
+"name": "セロースヴァトン"
+},
+"Audnedal": {
+"name": "アウドネダール"
+},
+"Bjørkevoll": {
+"name": "ビエルケヴォル"
+},
+"Breland": {
+"name": "ブレラン"
+},
+"Fedog": {
+"name": "フェドグ"
+},
+"Fidjetun": {
+"name": "フィディエトゥン"
+},
+"Fossestøl": {
+"name": "フォッセステル"
+},
+"Frivoll": {
+"name": "フリヴォル"
+},
+"Gjerelstad": {
+"name": "イェレルスタ"
+},
+"Grovane": {
+"name": "グロヴァネ"
+},
+"Gyland": {
+"name": "ユラン"
+},
+"Helldalsmo": {
+"name": "ヘルダルスモ"
+},
+"Helleland": {
+"name": "ヘレラン"
+},
+"Herefoss": {
+"name": "ヘレフォッス"
+},
+"Hynnekleiv": {
+"name": "ヒュンネクライヴ"
+},
+"Høye": {
+"name": "ホイエ"
+},
+"Kristiansand": {
+"name": "クリスチャンサン"
+},
+"Krossen": {
+"name": "クロッセン"
+},
+"Kvarstein": {
+"name": "クヴァルスタイン"
+},
+"Kvineshei": {
+"name": "クヴィネスハイ"
+},
+"Leirkilen": {
+"name": "ライルキレン"
+},
+"Lindland": {
+"name": "リンドラン"
+},
+"Litlemoen": {
+"name": "リトレモエン"
+},
+"Marnardal": {
+"name": "マルナルダール"
+},
+"Moi": {
+"name": "モイ"
+},
+"Nodeland": {
+"name": "ノデラン"
+},
+"Oggevatn": {
+"name": "オッゲヴァトン"
+},
+"Omland": {
+"name": "オムラン"
+},
+"Sandvatn": {
+"name": "サンドヴァトン"
+},
+"Sira": {
+"name": "シラ"
+},
+"Sjåvatn": {
+"name": "ショーヴァトン"
+},
+"Skogtun": {
+"name": "スコグトゥン"
+},
+"Skår": {
+"name": "スコール"
+},
+"Snartemo": {
+"name": "スナルテモ"
+},
+"Storekvina": {
+"name": "ストレクヴィナ"
+},
+"Ualand": {
+"name": "ウアラン"
+},
+"Vatnestrøm": {
+"name": "ヴァトネストレム"
+},
+"Vennesla": {
+"name": "ヴェンネスラ"
+},
+"Vennesla skole": {
+"name": "ヴェンネスラ学校"
+},
+"Øyslebø": {
+"name": "オイスレボ"
+},
+"Bekkelaget": {
+"name": "ベッケラゲ"
+},
+"Greverud": {
+"name": "グレヴェル"
+},
+"Haug": {
+"name": "ハウグ"
+},
+"Hauketo": {
+"name": "ハウケト"
+},
+"Holmlia": {
+"name": "ホルムリア"
+},
+"Kambo": {
+"name": "カンボ"
+},
+"Kolbotn": {
+"name": "コルボトン"
+},
+"Langhus": {
+"name": "ラングフス"
+},
+"Ljan": {
+"name": "リャン"
+},
+"Middelalderparken": {
+"name": "ミッデラルデルパルケン"
+},
+"Moss": {
+"name": "モッス"
+},
+"Myrvoll": {
+"name": "ミュルヴォル"
+},
+"Nordstrand": {
+"name": "ノルドストラン"
+},
+"Oppegård": {
+"name": "オッペゴールド"
+},
+"Oslo Hospital": {
+"name": "オスロ・ホスピタル"
+},
+"Rosenholm": {
+"name": "ロセンホルム"
+},
+"Rygge": {
+"name": "リュッゲ"
+},
+"Solbråtan": {
+"name": "ソルブロータン"
+},
+"Sonsveien": {
+"name": "ソンスヴァイエン"
+},
+"Vestby": {
+"name": "ヴェストビュー"
+},
+"Vevelstad": {
+"name": "ヴェヴェルスタ"
+},
+"Ås": {
+"name": "オース"
+},
+"Råde": {
+"name": "ローデ"
+},
+"Onsøy": {
+"name": "オンソイ"
+},
+"Fredrikstad": {
+"name": "フレドリクスタ"
+},
+"Lisleby": {
+"name": "リスレビュー"
+},
+"Sandesund": {
+"name": "サンデスン"
+},
+"Sarpsborg": {
+"name": "サルプスボルグ"
+},
+"Skjeberg": {
+"name": "シェベルグ"
+},
+"Ingedal": {
+"name": "インゲダール"
+},
+"Aspedammen": {
+"name": "アスペダメン"
+},
+"Halden": {
+"name": "ハルデン"
+},
+"Prestebakke": {
+"name": "プレステバッケ"
+},
+"Tistedal": {
+"name": "ティステダール"
+},
+"Visperud": {
+"name": "ヴィスペル"
+},
+"Rolvsrud": {
+"name": "ロルヴスル"
+},
+"Ahus": {
+"name": "アフス"
+},
+"Løren": {
+"name": "レレン"
+},
+"Nelaug": {
+"name": "ネラウグ"
+},
+"Flaten": {
+"name": "フラテン"
+},
+"Haugsjå": {
+"name": "ハウグショー"
+},
+"Bøylestad": {
+"name": "ボイレスタ"
+},
+"Eivindstad": {
+"name": "アイヴィンドスタ"
+},
+"Froland": {
+"name": "フロラン"
+},
+"Blakstad": {
+"name": "ブラクスタ"
+},
+"Messel": {
+"name": "メッセル"
+},
+"Rise": {
+"name": "リセ"
+},
+"Rossedalen": {
+"name": "ロッセダレン"
+},
+"Bråstad": {
+"name": "ブロースタ"
+},
+"Stoa": {
+"name": "ストア"
+},
+"Torbjørnsbu": {
+"name": "トルビエルンスブ"
+},
+"Arendal": {
+"name": "アレンダール"
+},
+"Rugldalen": {
+"name": "ルグルダレン"
+},
+"Porsgrunn": {
+"name": "ポルスグルンン"
+},
+"Skien Stasjon": {
+"name": "シーエン駅"
+},
+"Hoppestad": {
+"name": "ホッペスタ"
+},
+"Nisterud": {
+"name": "ニステル"
+},
+"Valesæter": {
+"name": "ヴァレセテル"
+},
+"Valebø": {
+"name": "ヴァレボ"
+},
+"Dalsvatn": {
+"name": "ダルスヴァトン"
+},
+"Eidanger": {
+"name": "アイダンゲル"
+},
+"Prestealleen": {
+"name": "プレステアレエン"
+},
+"Nystrand": {
+"name": "ニュストラン"
+},
+"Mule": {
+"name": "ムレ"
+},
+"Skjelsvik": {
+"name": "シェルスヴィーク"
+},
+"Valen": {
+"name": "ヴァレン"
+},
+"Heistad": {
+"name": "ハイスタ"
+},
+"Ørvik": {
+"name": "エルヴィーク"
+},
+"Dalen": {
+"name": "ダレン"
+},
+"Brevik": {
+"name": "ブレヴィーク"
+},
+"Majorstuen": {
+"name": "マヨルストゥエン"
+},
+"Riddervolds plass": {
+"name": "リッデルヴォルス広場"
+},
+"Bergen lufthavn": {
+"name": "ベルゲン空港"
+},
+"Kristianborg": {
+"name": "クリスティアンボルグ"
+},
+"Vågsbotn": {
+"name": "ヴォーグスボトン"
+},
+"Langarinden": {
+"name": "ランガリンデン"
+},
+"Nyborg": {
+"name": "ニュボルグ"
+},
+"Åsane Sentrum": {
+"name": "オーサネ・セントルム"
+},
+"Åsane Terminal": {
+"name": "オーサネ・テルミナル"
+},
+"Tertneskrysset": {
+"name": "テルトネスクリュッセ"
+},
+"Eidsvåg": {
+"name": "アイドスヴォーグ"
+},
+"NHH": {
+"name": "NHH"
+},
+"Sandviken sykehus": {
+"name": "サンドヴィケン病院"
+},
+"Amalie Skrams vei": {
+"name": "アマリエ・スクラムス通り"
+},
+"Sandviken kirke": {
+"name": "サンドヴィケン教会"
+},
+"Sandbrogaten": {
+"name": "サンドブロガテン"
+},
+"Torget": {
+"name": "トルゲ"
+},
+"Spelhaugen": {
+"name": "スペルハウゲン"
+},
+"Byparken": {
+"name": "ビュパルケン"
+},
+"Fyllingsdalen terminal": {
+"name": "フュリングスダレン・テルミナル"
+},
+"Kaigaten": {
+"name": "カイガテン"
+},
+"Bøn": {
+"name": "ベン"
+},
+"Nye Tangen Stasjon": {
+"name": "新・タンゲン駅"
+},
+"Minnesund": {
+"name": "ミンネスン"
+},
+"Gulfoss": {
+"name": "グルフォッス"
+},
+"Geithus": {
+"name": "ガイトゥス"
+},
+"Bakkekleivi": {
+"name": "バッケクライヴィ"
+},
+"Sirnesmoen": {
+"name": "シルネスモエン"
+},
+"Sirnes": {
+"name": "シルネス"
+},
+"Regevik": {
+"name": "レゲヴィーク"
+},
+"Flikkeid": {
+"name": "フリッカイ"
+},
+"Lavold": {
+"name": "ラヴォル"
+},
+"Solandsvegen": {
+"name": "ソランスヴェゲン"
+},
+"Straumlandsvegen": {
+"name": "ストラウムランスヴェゲン"
+},
+"Logan": {
+"name": "ロガン"
+},
+"Logaåsen": {
+"name": "ロガオーセン"
+},
+"Loga": {
+"name": "ロガ"
+},
+"Drangeid": {
+"name": "ドランガイ"
+},
+"Flytårnet": {
+"name": "フリュトールネ"
+},
+"Vatnahalsen": {
+"name": "ヴァトナハルセン"
+},
+"Reinunga haldeplass": {
+"name": "ライヌンガ・ハルデプラッス"
+},
+"Kjosfossen haldeplass": {
+"name": "ショスフォッセン・ハルデプラッス"
+},
+"Kårdal": {
+"name": "コールダール"
+},
+"Blomheller": {
+"name": "ブロムヘレル"
+},
+"Berekvam": {
+"name": "ベレクヴァム"
+},
+"Dalsbotn": {
+"name": "ダルスボトン"
+},
+"Dalsbotn haldeplass": {
+"name": "ダルスボトン・ハルデプラッス"
+},
+"Håreina": {
+"name": "ホーライナ"
+},
+"Lunden": {
+"name": "ルンデン"
+},
+"Flåm": {
+"name": "フロム"
+},
+"Fløibanen, nedre stasjon": {
+"name": "フレイバネン・ネドレ駅"
+},
+"Fløyen": {
+"name": "フロイエン"
+},
+"Skansemyren": {
+"name": "スカンセミュレン"
+},
+"Fjellveien": {
+"name": "フィエルヴァイエン"
+},
+"Promsgate": {
+"name": "プロムスガテ"
+},
+"Fornebu": {
+"name": "フォルネブ"
+},
+"Volvat stasjon": {
+"name": "ヴォルヴァト駅"
+},
+"Hoff": {
+"name": "ホッフ"
+},
+"Vækerø": {
+"name": "ヴェケロ"
+},
+"Fornebuporten": {
+"name": "フォルネブポルテン"
+},
+"Kjellstad": {
+"name": "シェルスタ"
+},
+"Reistad stasjon": {
+"name": "ライスタ駅"
+},
+"Tunes": {
+"name": "トゥネス"
+},
+"Garnes": {
+"name": "ガルネス"
+},
+"Seimsmark": {
+"name": "サイムスマルク"
+},
+"Gamle Arna": {
+"name": "旧・アルナ"
+},
+"Espeland": {
+"name": "エスペラン"
+},
+"Lone": {
+"name": "ロネ"
+},
+"Haukeland": {
+"name": "ハウケラン"
+},
+"Brattland": {
+"name": "ブラットラン"
+},
+"Grimåsen": {
+"name": "グリモーセン"
+},
+"Helldal": {
+"name": "ヘルダール"
+},
+"Midttun": {
+"name": "ミドットゥン"
+},
+"Tronvik": {
+"name": "トロンヴィーク"
+},
+"Gaustadalléen": {
+"name": "ガウスタダレエン"
+},
+"Forskningsparken": {
+"name": "フォルスクニングスパルケン"
+},
+"John Colletts plass": {
+"name": "ヨン・コレットス広場"
+},
+"Tinghuset": {
+"name": "ティングフセ"
+},
+"Welhavens gate": {
+"name": "ヴェルハヴェンス通り"
+},
+"Rikshospitalet": {
+"name": "リクスホスピタレ"
+},
+"Dalsbergstien": {
+"name": "ダルスベルグスティエン"
+},
+"Vestli": {
+"name": "ヴェストリ"
+},
+"Grønvollfoss": {
+"name": "グレンヴォルフォッス"
+},
+"Storgata": {
+"name": "ストルガータ"
+},
+"Bjørgum": {
+"name": "ビエルグム"
+},
+"Granvin": {
+"name": "グランヴィン"
+},
+"Kinne": {
+"name": "シンネ"
+},
+"Kollanes": {
+"name": "コラネス"
+},
+"Mala": {
+"name": "マラ"
+},
+"Nesheim": {
+"name": "ネスハイム"
+},
+"Vittingfoss": {
+"name": "ヴィッティングフォッス"
+},
+"Gullhaug": {
+"name": "グルハウグ"
+},
+"Holmestrand privatbanestasjon": {
+"name": "ホルメストラン・プリヴァトバネスタション"
+},
+"Reversen": {
+"name": "レヴェルセン"
+},
+"Haslestad": {
+"name": "ハスレスタ"
+},
+"Hof": {
+"name": "ホフ"
+},
+"Borre": {
+"name": "ボレ"
+},
+"Skoppum": {
+"name": "スコップム"
+},
+"Asper": {
+"name": "アスペル"
+},
+"Dal": {
+"name": "ダル"
+},
+"Frogner": {
+"name": "フログネル"
+},
+"Hauerseter": {
+"name": "ハウエルセテル"
+},
+"Jessheim": {
+"name": "イェッスハイム"
+},
+"Nordby": {
+"name": "ノルドビュー"
+},
+"Sand": {
+"name": "サンド"
+},
+"Varud": {
+"name": "ヴァル"
+},
+"Sagdalen": {
+"name": "サグダレン"
+},
+"Fjellhamar": {
+"name": "フィエルハマル"
+},
+"Hanaborg": {
+"name": "ハナボルグ"
+},
+"Lørenskog": {
+"name": "レレンスコグ"
+},
+"Høybråten": {
+"name": "ホイブローテン"
+},
+"Haugenstua": {
+"name": "ハウゲンストゥア"
+},
+"Grorud": {
+"name": "グロル"
+},
+"Nyland": {
+"name": "ニュラン"
+},
+"Alna": {
+"name": "アルナ"
+},
+"Sandsværmoen": {
+"name": "サンドスヴェルモエン"
+},
+"Kjelsåsalleen": {
+"name": "シェルソーサレエン"
+},
+"Disen": {
+"name": "ディセン"
+},
+"Ådalsbruk": {
+"name": "オーダルスブルク"
+},
+"Klopp": {
+"name": "クロップ"
+},
+"Kurdøla": {
+"name": "クルデラ"
+},
+"Merkebekk": {
+"name": "メルケベック"
+},
+"Bådalshøgda": {
+"name": "ボーダルスヘグダ"
+},
+"Saga": {
+"name": "サガ"
+},
+"Farsjø": {
+"name": "ファルショ"
+},
+"Kragerø": {
+"name": "クラゲロ"
+},
+"Sannidal": {
+"name": "サンニダール"
+},
+"Tveitereid": {
+"name": "トヴァイテライ"
+},
+"Grøtterud": {
+"name": "グレッテル"
+},
+"Hære": {
+"name": "ヘレ"
+},
+"Jemterud": {
+"name": "イェムテル"
+},
+"Sysle": {
+"name": "シュスレ"
+},
+"Løkka": {
+"name": "レッカ"
+},
+"Gundhus": {
+"name": "グンドフス"
+},
+"Asbjørnhus": {
+"name": "アスビエルンフス"
+},
+"Snarum": {
+"name": "スナルム"
+},
+"Olavsby": {
+"name": "オラヴスビュー"
+},
+"Grina": {
+"name": "グリナ"
+},
+"Morud": {
+"name": "モル"
+},
+"Lia": {
+"name": "リア"
+},
+"Kløftefoss": {
+"name": "クレフテフォッス"
+},
+"Slettemoen": {
+"name": "スレッテモエン"
+},
+"Krøderen": {
+"name": "クレデレン"
+},
+"Kvevli": {
+"name": "クヴェヴリ"
+},
+"Bergkrystallen": {
+"name": "ベルグクリュスタレン"
+},
+"Ryen": {
+"name": "リュエン"
+},
+"Lilleaker": {
+"name": "リレアケル"
+},
+"Øraker": {
+"name": "エラケル"
+},
+"Bekkestua": {
+"name": "ベッケストゥア"
+},
+"Jar": {
+"name": "ヤル"
+},
+"Gundershogget": {
+"name": "グンデルスホッゲ"
+},
+"Bjørkåsen": {
+"name": "ビエルコーセン"
+},
+"Vensåsbakken": {
+"name": "ヴェンソースバッケン"
+},
+"Smutterud": {
+"name": "スムッテル"
+},
+"Dun": {
+"name": "ドゥン"
+},
+"Sjemsvoll": {
+"name": "シェムスヴォル"
+},
+"Jørem": {
+"name": "イェレム"
+},
+"Øyheim": {
+"name": "オイハイム"
+},
+"Øysletta": {
+"name": "オイスレッタ"
+},
+"Heknbakk": {
+"name": "ヘクンバック"
+},
+"Skogmo": {
+"name": "スコグモ"
+},
+"Himo": {
+"name": "ヒモ"
+},
+"Overhalla": {
+"name": "オヴェルハラ"
+},
+"Barlia": {
+"name": "バルリア"
+},
+"Øysvoll": {
+"name": "オイスヴォル"
+},
+"Myrmo": {
+"name": "ミュルモ"
+},
+"Halvardmo": {
+"name": "ハルヴァルドモ"
+},
+"Skage": {
+"name": "スカゲ"
+},
+"Grytøya": {
+"name": "グリュトオイア"
+},
+"Kvatninga": {
+"name": "クヴァトニンガ"
+},
+"Meosen": {
+"name": "メオセン"
+},
+"Høyknes": {
+"name": "ホイクネス"
+},
+"Angelskjæret": {
+"name": "アンゲルシェレ"
+},
+"Namsos gamle stasjon": {
+"name": "ナムソス・ガムレ駅"
+},
+"Stjørdal": {
+"name": "スシェルダール"
+},
+"Bjørnsrud": {
+"name": "ビエルンスル"
+},
+"Bakkerud": {
+"name": "バッケル"
+},
+"Fossan": {
+"name": "フォッサン"
+},
+"Djupdal": {
+"name": "ディュプダール"
+},
+"Selsteigen": {
+"name": "セルスタイゲン"
+},
+"Kjome": {
+"name": "ショメ"
+},
+"Rollag": {
+"name": "ロラグ"
+},
+"Tråen": {
+"name": "トローエン"
+},
+"Rollag kirke": {
+"name": "ロラグ教会"
+},
+"Bjorsåte": {
+"name": "ビョルソーテ"
+},
+"Laugi": {
+"name": "ラウギ"
+},
+"Vamre": {
+"name": "ヴァムレ"
+},
+"Risteigen": {
+"name": "リスタイゲン"
+},
+"Veggli": {
+"name": "ヴェッグリ"
+},
+"Tveitkåsa": {
+"name": "トヴァイトコーサ"
+},
+"Kjerre": {
+"name": "シェレ"
+},
+"Fossebrekke": {
+"name": "フォッセブレッケ"
+},
+"Kravikfjord": {
+"name": "クラヴィクフィオルド"
+},
+"Kittelsland": {
+"name": "シッテルスラン"
+},
+"Eidsstryken": {
+"name": "アイドッストリュケン"
+},
+"Norefjord": {
+"name": "ノレフィオルド"
+},
+"Svendsrud": {
+"name": "スヴェンドスル"
+},
+"Midtstigen": {
+"name": "ミドトスティゲン"
+},
+"Søndre Sandnes": {
+"name": "南・サンドネス"
+},
+"Gvammen": {
+"name": "グヴァメン"
+},
+"Rødberg vokterbolig": {
+"name": "ロベルグ・ヴォクテルボリグ"
+},
+"Rødberg": {
+"name": "ロベルグ"
+},
+"Spiten": {
+"name": "スピテン"
+},
+"Herbru": {
+"name": "ヘルブル"
+},
+"Ramsrud": {
+"name": "ラムスル"
+},
+"Furuly": {
+"name": "フルリュ"
+},
+"Toresplassen": {
+"name": "トレスプラッセン"
+},
+"Lampeland": {
+"name": "ランペラン"
+},
+"Fløtterud": {
+"name": "フレッテル"
+},
+"Vangestad": {
+"name": "ヴァンゲスタ"
+},
+"Eie": {
+"name": "アイエ"
+},
+"Nye Stanghelle Stasjon": {
+"name": "新・スタングヘレ駅"
+},
+"Nye Vaksdal Stasjon": {
+"name": "新・ヴァクスダール駅"
+},
+"Pikerfoss": {
+"name": "ピケルフォッス"
+},
+"Ramnes": {
+"name": "ラムネス"
+},
+"Lågen": {
+"name": "ローゲン"
+},
+"Mæl": {
+"name": "メル"
+},
+"Buslåtten": {
+"name": "ブスローッテン"
+},
+"Miland": {
+"name": "ミラン"
+},
+"Skeie": {
+"name": "シャイエ"
+},
+"Øverland": {
+"name": "エヴェルラン"
+},
+"Bjørkhaug": {
+"name": "ビエルクハウグ"
+},
+"Ingolfsland": {
+"name": "インゴルフスラン"
+},
+"Rjukan": {
+"name": "リュカン"
+},
+"Kalvsjø": {
+"name": "カルヴショ"
+},
+"Grindvoll": {
+"name": "グリンドヴォル"
+},
+"Gunstad stasjon": {
+"name": "グンスタ駅"
+},
+"Østerås": {
+"name": "エステロース"
+},
+"Årlifoss": {
+"name": "オールリフォッス"
+},
+"Paulen": {
+"name": "パウレン"
+},
+"Paulen gård": {
+"name": "パウレン・ゴールド"
+},
+"Kringsjå": {
+"name": "クリングショー"
+},
+"Vrengen": {
+"name": "ヴレンゲン"
+},
+"Løyning": {
+"name": "ロイニング"
+},
+"Beihølen dam": {
+"name": "バイヘレン・ダム"
+},
+"Beihøldalen": {
+"name": "バイヘルダレン"
+},
+"Røyknes": {
+"name": "ロイクネス"
+},
+"Augland": {
+"name": "アウグラン"
+},
+"Heimdalsgata": {
+"name": "ハイムダルスガータ"
+},
+"Sognsvann": {
+"name": "ソグンスヴァンン"
+},
+"Roverud": {
+"name": "ロヴェル"
+},
+"Brandval": {
+"name": "ブランドヴァル"
+},
+"Namnå": {
+"name": "ナムノー"
+},
+"Arneberg": {
+"name": "アルネベルグ"
+},
+"Hasle": {
+"name": "ハスレ"
+},
+"Våler": {
+"name": "ヴォーレル"
+},
+"Jømna": {
+"name": "イェムナ"
+},
+"Sperillen stasjon": {
+"name": "スペリレン駅"
+},
+"Ringmoen stasjon": {
+"name": "リングモエン駅"
+},
+"Somma stasjon": {
+"name": "ソマ駅"
+},
+"Hallingby stasjon": {
+"name": "ハリングビュー駅"
+},
+"Bondivann": {
+"name": "ボンディヴァンン"
+},
+"Gullhella": {
+"name": "グルヘラ"
+},
+"Heggedal": {
+"name": "ヘッゲダール"
+},
+"Hallenskog": {
+"name": "ハレンスコグ"
+},
+"Røyken": {
+"name": "ロイケン"
+},
+"Åsåker": {
+"name": "オーソーケル"
+},
+"Spikkestad": {
+"name": "スピッケスタ"
+},
+"Kalvskinnet": {
+"name": "カルヴシンネ"
+},
+"Lerkendal": {
+"name": "レルケンダール"
+},
+"Holane": {
+"name": "ホラネ"
+},
+"Svene": {
+"name": "スヴェネ"
+},
+"Gangdalen": {
+"name": "ガングダレン"
+},
+"Thamshavn": {
+"name": "タムスハヴン"
+},
+"Orkanger": {
+"name": "オルカンゲル"
+},
+"Hov": {
+"name": "ホヴ"
+},
+"Jordhusmoen": {
+"name": "ヨルドフスモエン"
+},
+"Skjøtskift": {
+"name": "シェトシフト"
+},
+"Klinghåmmår'n": {
+"name": "クリングホーモールン"
+},
+"Svorkmo": {
+"name": "スヴォルクモ"
+},
+"Øyum": {
+"name": "オイウム"
+},
+"Solbusøy": {
+"name": "ソルブソイ"
+},
+"Ekli": {
+"name": "エクリ"
+},
+"Blåsmo": {
+"name": "ブロースモ"
+},
+"Fannrem": {
+"name": "ファンンレム"
+},
+"Fannremsmo": {
+"name": "ファンンレムスモ"
+},
+"Follo": {
+"name": "フォロ"
+},
+"Gymnaset": {
+"name": "ユムナセ"
+},
+"Bårdshaug": {
+"name": "ボールドスハウグ"
+},
+"Tinnoset": {
+"name": "ティンノセ"
+},
+"Rugholt": {
+"name": "ルグホルト"
+},
+"Storemo": {
+"name": "ストレモ"
+},
+"Håve": {
+"name": "ホーヴェ"
+},
+"Lienvegen": {
+"name": "リエンヴェゲン"
+},
+"Notodden": {
+"name": "ノトッデン"
+},
+"Trykkerud": {
+"name": "トリュッケル"
+},
+"Tveitan": {
+"name": "トヴァイタン"
+},
+"Gransherad": {
+"name": "グランスヘラ"
+},
+"Sandå": {
+"name": "サンドー"
+},
+"Simonstad": {
+"name": "シモンスタ"
+},
+"Øy stoppested": {
+"name": "オイ・ストッペステ"
+},
+"Seljås": {
+"name": "セリョース"
+},
+"Bjorevja": {
+"name": "ビョレヴィア"
+},
+"Gaukås stasjon": {
+"name": "ガウコース駅"
+},
+"Gaukås": {
+"name": "ガウコース"
+},
+"Tjønnefoss": {
+"name": "シェンネフォッス"
+},
+"Treungen": {
+"name": "トレウンゲン"
+},
+"Nelaug gamle stasjon": {
+"name": "ネラウグ・ガムレ駅"
+},
+"Øynes": {
+"name": "オイネス"
+},
+"Fresti": {
+"name": "フレスティ"
+},
+"Revetal": {
+"name": "レヴェタル"
+},
+"Kopstad": {
+"name": "コプスタ"
+},
+"Stubben": {
+"name": "ストゥッベン"
+},
+"Fossum": {
+"name": "フォッスム"
+},
+"Trevatn": {
+"name": "トレヴァトン"
+},
+"Skrukli": {
+"name": "スクルクリ"
+},
+"Fall": {
+"name": "ファル"
+},
+"Fall stasjon": {
+"name": "ファル駅"
+},
+"Bjørnerud": {
+"name": "ビエルネル"
+},
+"Fluberg": {
+"name": "フルベルグ"
+},
+"Odnes": {
+"name": "オネス"
+},
+"Nordsinni": {
+"name": "ノルドシンニ"
+},
+"Etna": {
+"name": "エトナ"
+},
+"Tonsåsen": {
+"name": "トンソーセン"
+},
+"Bjørgo": {
+"name": "ビエルゴ"
+},
+"Aurdal": {
+"name": "アウルダール"
+},
+"Skogtveit": {
+"name": "スコグトヴァイト"
+},
+"Nykirke": {
+"name": "ニュキルケ"
+},
+"Holm": {
+"name": "ホルム"
+},
+"Kjose": {
+"name": "ショセ"
+},
+"Strandsmyr": {
+"name": "ストランスミュル"
+},
+"Eikenes": {
+"name": "アイケネス"
+},
+"Bakke": {
+"name": "バッケ"
+},
+"Bjørkedal": {
+"name": "ビエルケダール"
+},
+"Oklungen": {
+"name": "オクルンゲン"
+},
+"Nye Torp Stasjon": {
+"name": "新・トルプ駅"
+},
+"Kardemomme by": {
+"name": "カルデモメ・ビュ"
+},
+"Kardemomme bru": {
+"name": "カルデモメ・ブル"
+},
+"Vagle": {
+"name": "ヴァグレ"
+},
+"Foss-Eigeland": {
+"name": "フォッス・アイゲラン"
+},
+"Bråstein": {
+"name": "ブロースタイン"
+},
+"Figgjo": {
+"name": "フィギョ"
+},
+"Ålgård": {
+"name": "オールゴールド"
+},
+"Mortensrud": {
+"name": "モルテンスル"
+},
+"Drømtorp": {
+"name": "ドレムトルプ"
+},
+"Kråkstad": {
+"name": "クロークスタ"
+},
+"Langli": {
+"name": "ラングリ"
+},
+"Skotbu": {
+"name": "スコトブ"
+},
+"Solberg": {
+"name": "ソルベルグ"
+},
+"Tomter": {
+"name": "トムテル"
+},
+"Elverød": {
+"name": "エルヴェロ"
+},
+"Knapstad": {
+"name": "クナプスタ"
+},
+"Spydeberg": {
+"name": "スピュデベルグ"
+},
+"Askim": {
+"name": "アシム"
+},
+"Sulerud": {
+"name": "スレル"
+},
+"Slitu": {
+"name": "スリトゥ"
+},
+"Østereng": {
+"name": "エステレング"
+},
+"Mysen": {
+"name": "ミュセン"
+},
+"Folkenborg": {
+"name": "フォルケンボルグ"
+},
+"Hotvedt": {
+"name": "ホトヴェドト"
+},
+"Eidsberg": {
+"name": "アイドスベルグ"
+},
+"Gutu": {
+"name": "グトゥ"
+},
+"Heia": {
+"name": "ハイア"
+},
+"Kåen": {
+"name": "コーエン"
+},
+"Rakkestad": {
+"name": "ラッケスタ"
+},
+"Gautestad": {
+"name": "ガウテスタ"
+},
+"Gautestad stasjom": {
+"name": "ガウテスタ・スタショム"
+},
+"Rudskau": {
+"name": "ルドスカウ"
+},
+"Mikkelshytta": {
+"name": "ミッケルスヒュッタ"
+},
+"Vestvoll holdeplass": {
+"name": "ヴェストヴォル"
+},
+"Ise": {
+"name": "イセ"
+},
+"Munkelia": {
+"name": "ムンケリア"
+},
+"Lambertseter": {
+"name": "ランベルトセテル"
+},
+"Karlsrud": {
+"name": "カルルスル"
+},
+"Brattlikollen": {
+"name": "ブラットリコレン"
+},
+"Manglerud": {
+"name": "マングレル"
+},
+"Høyenhall": {
+"name": "ホイエンハル"
+},
+"Helsfyr": {
+"name": "ヘルスフュル"
+},
+"Ensjø": {
+"name": "エンショ"
+},
+"Grønland": {
+"name": "グレンラン"
+},
+"Stortinget": {
+"name": "ストルティンゲ"
+},
+"Frøen": {
+"name": "フレエン"
+},
+"Steinerud": {
+"name": "スタイネル"
+},
+"Vinderen": {
+"name": "ヴィンデレン"
+},
+"Gaustad": {
+"name": "ガウスタ"
+},
+"Ris": {
+"name": "リス"
+},
+"Slemdal": {
+"name": "スレムダール"
+},
+"Gråkammen": {
+"name": "グローカメン"
+},
+"Gulleråsen": {
+"name": "グレローセン"
+},
+"Vettakollen": {
+"name": "ヴェッタコレン"
+},
+"Skådalen": {
+"name": "スコーダレン"
+},
+"Midtstuen": {
+"name": "ミドトストゥエン"
+},
+"Besserud": {
+"name": "ベッセル"
+},
+"Holmenkollen": {
+"name": "ホルメンコーレン"
+},
+"Voksenlia": {
+"name": "ヴォクセンリア"
+},
+"Skogen": {
+"name": "スコゲン"
+},
+"Lillevann": {
+"name": "リレヴァンン"
+},
+"Voksenkollen": {
+"name": "ヴォクセンコレン"
+},
+"Frognerseteren": {
+"name": "フログネルセテレン"
+},
+"Ellingsrudåsen": {
+"name": "エリングスルドーセン"
+},
+"Furuset": {
+"name": "フルセ"
+},
+"Trosterud": {
+"name": "トロステル"
+},
+"Haugerud": {
+"name": "ハウゲル"
+},
+"Tveita": {
+"name": "トヴァイタ"
+},
+"Hellerud": {
+"name": "ヘレル"
+},
+"Borgen": {
+"name": "ボルゲン"
+},
+"Smestad": {
+"name": "スメスタ"
+},
+"Makrellbekken": {
+"name": "マクレルベッケン"
+},
+"Holmen": {
+"name": "ホルメン"
+},
+"Hovseter": {
+"name": "ホヴセテル"
+},
+"Røa": {
+"name": "レア"
+},
+"Ekraveien": {
+"name": "エクラヴァイエン"
+},
+"Eiksmarka": {
+"name": "アイクスマルカ"
+},
+"Lijordet": {
+"name": "リヨルデ"
+},
+"Skullerud": {
+"name": "スクレル"
+},
+"Bogerud": {
+"name": "ボゲル"
+},
+"Bøler": {
+"name": "ベレル"
+},
+"Ulsrud": {
+"name": "ウルスル"
+},
+"Oppsal": {
+"name": "オップサル"
+},
+"Skøyenåsen": {
+"name": "ショイエノーセン"
+},
+"Godlia": {
+"name": "ゴドリア"
+},
+"Montebello": {
+"name": "モンテベロ"
+},
+"Ullernåsen": {
+"name": "ウレルノーセン"
+},
+"Åsjordet": {
+"name": "オーショルデ"
+},
+"Bjørnsletta": {
+"name": "ビエルンスレッタ"
+},
+"Ringstabekk": {
+"name": "リングスタベック"
+},
+"Gjønnes": {
+"name": "イェンネス"
+},
+"Haslum": {
+"name": "ハスルム"
+},
+"Avløs": {
+"name": "アヴレス"
+},
+"Gjettum": {
+"name": "イェットゥム"
+},
+"Hauger": {
+"name": "ハウゲル"
+},
+"Kolsås": {
+"name": "コルソース"
+},
+"Blindern": {
+"name": "ブリンデルン"
+},
+"Ullevål stadion": {
+"name": "ウレヴォール・スタディオン"
+},
+"Økern": {
+"name": "エケルン"
+},
+"Risløkka": {
+"name": "リスレッカ"
+},
+"Vollebekk": {
+"name": "ヴォレベック"
+},
+"Linderud": {
+"name": "リンデル"
+},
+"Veitvet": {
+"name": "ヴァイトヴェ"
+},
+"Rødtvet": {
+"name": "レドトヴェ"
+},
+"Kalbakken": {
+"name": "カルバッケン"
+},
+"Ammerud": {
+"name": "アメル"
+},
+"Romsås": {
+"name": "ロムソース"
+},
+"Rommen": {
+"name": "ロメン"
+},
+"Stovner": {
+"name": "ストヴネル"
+},
+"Carl Berners plass": {
+"name": "カルル・ベルネルス広場"
+},
+"Berg": {
+"name": "ベルグ"
+},
+"Tåsen": {
+"name": "トーセン"
+},
+"Østhorn": {
+"name": "エストルン"
+},
+"Holstein": {
+"name": "ホルスタイン"
+},
+"Bogstadveien": {
+"name": "ボグスタヴァイエン"
+},
+"Rosenborg": {
+"name": "ロセンボルグ"
+},
+"Homansbyen": {
+"name": "ホマンスビュエン"
+},
+"Stortorvet": {
+"name": "ストルトルヴェ"
+},
+"Briskeby": {
+"name": "ブリスケビュー"
+},
+"Øvre Slottsgate": {
+"name": "エヴレ・スロットスガテ"
+},
+"Dronningens gate": {
+"name": "ドロンニンゲンス通り"
+},
+"Nybrua": {
+"name": "ニュブルア"
+},
+"Schous plass": {
+"name": "ショウス広場"
+},
+"Olaf Ryes plass": {
+"name": "オラフ・リュエス広場"
+},
+"Birkelunden": {
+"name": "ビルケルンデン"
+},
+"Biermanns gate": {
+"name": "ビエルマンンス通り"
+},
+"Torshov": {
+"name": "トルスホヴ"
+},
+"Sandaker senter": {
+"name": "サンダケル・センテル"
+},
+"Grefsenveien": {
+"name": "グレフセンヴァイエン"
+},
+"Doktor Smiths vei": {
+"name": "ドクトル・スミトス通り"
+},
+"Glads vei": {
+"name": "グラドス通り"
+},
+"Grefsenplatået": {
+"name": "グレフセンプラトーエ"
+},
+"Grefsen stadion": {
+"name": "グレフセン・スタディオン"
+},
+"Frogner stadion": {
+"name": "フログネル・スタディオン"
+},
+"Vigelandsparken": {
+"name": "ヴィゲランスパルケン"
+},
+"Frogner plass": {
+"name": "フログネル広場"
+},
+"Lille Frogner allé": {
+"name": "リレ・フログネル・アレ"
+},
+"Niels Juels gate": {
+"name": "ニエルス・ユエルス通り"
+},
+"Solli": {
+"name": "ソリ"
+},
+"Ruseløkka": {
+"name": "ルセレッカ"
+},
+"Aker brygge": {
+"name": "アケル・ブリュッゲ"
+},
+"Kontraskjæret": {
+"name": "コントラシェレ"
+},
+"Sollerud": {
+"name": "ソレル"
+},
+"Furulund": {
+"name": "フルルン"
+},
+"Ullern": {
+"name": "ウレルン"
+},
+"Abbediengen": {
+"name": "アッベディエンゲン"
+},
+"Thune": {
+"name": "トゥネ"
+},
+"Nobels gate": {
+"name": "ノベルス通り"
+},
+"Skarpsno": {
+"name": "スカルプスノ"
+},
+"Skillebekk": {
+"name": "シレベック"
+},
+"Bjørvika": {
+"name": "ビエルヴィカ"
+},
+"Ekebergparken": {
+"name": "エケベルグパルケン"
+},
+"Sportsplassen": {
+"name": "スポルトスプラッセン"
+},
+"Sørli": {
+"name": "セルリ"
+},
+"Kastellet": {
+"name": "カステレ"
+},
+"Sæter": {
+"name": "セテル"
+},
+"Ljabru": {
+"name": "リャブル"
+},
+"Grefsen stasjon": {
+"name": "グレフセン駅"
+},
+"Sinsenkrysset (G)": {
+"name": "シンセンクリュッセ"
+},
+"Sinsenkrysset (H)": {
+"name": "シンセンクリュッセ"
+},
+"Sinsenterrassen": {
+"name": "シンセンテラッセン"
+},
+"Rosenhoff": {
+"name": "ロセンホッフ"
+},
+"Sofienberg": {
+"name": "ソフィエンベルグ"
+},
+"Lakkegata skole": {
+"name": "ラッケガータ学校"
+},
+"Tullinløkka": {
+"name": "トゥリンレッカ"
+},
+"Holbergs plass": {
+"name": "ホルベルグス広場"
+},
+"Frydenlund": {
+"name": "フリュデンルン"
+},
+"Bislett": {
+"name": "ビスレット"
+},
+"Stensgata": {
+"name": "ステンスガータ"
+},
+"Adamstuen": {
+"name": "アダムストゥエン"
+},
+"Ullevål sykehus": {
+"name": "ウレヴォール病院"
+},
+"Universitetet Blindern": {
+"name": "ウニヴェルシテテ・ブリンデルン"
+},
+"St. Olavs gate": {
+"name": "スト・オラヴス通り"
+},
+"Hospitalskirka": {
+"name": "ホスピタルシルカ"
+},
+"Ila": {
+"name": "イラ"
+},
+"Bergsli gate": {
+"name": "ベルグスリ通り"
+},
+"Nyveibakken": {
+"name": "ニュヴァイバッケン"
+},
+"Bygrensen": {
+"name": "ビュグレンセン"
+},
+"Belvedere": {
+"name": "ベルヴェデレ"
+},
+"Breidablikk": {
+"name": "ブライダブリック"
+},
+"Nordre Hoem": {
+"name": "北・ホエム"
+},
+"Søndre Hoem": {
+"name": "南・ホエム"
+},
+"Rognheim": {
+"name": "ログンハイム"
+},
+"Munkvoll": {
+"name": "ムンクヴォル"
+},
+"Ferstad": {
+"name": "フェルスタ"
+},
+"Ugla": {
+"name": "ウグラ"
+},
+"Kyvannet": {
+"name": "シュヴァンネ"
+},
+"Vestmarka": {
+"name": "ヴェストマルカ"
+},
+"Herlofsonløypa": {
+"name": "ヘルロフソンロイパ"
+},
+"Lian": {
+"name": "リアン"
+},
+"Bergen busstasjon": {
+"name": "ベルゲン・ブッスタション"
+},
+"Nygård": {
+"name": "ニュゴールド"
+},
+"Florida": {
+"name": "フロリダ"
+},
+"Danmarks plass": {
+"name": "ダンマルクス広場"
+},
+"Kronstad": {
+"name": "クロンスタ"
+},
+"Brann stadion": {
+"name": "ブランン・スタディオン"
+},
+"Wergeland": {
+"name": "ヴェルゲラン"
+},
+"Sletten": {
+"name": "スレッテン"
+},
+"Slettebakken": {
+"name": "スレッテバッケン"
+},
+"Fantoft": {
+"name": "ファントフト"
+},
+"Hop": {
+"name": "ホプ"
+},
+"Nesttun Terminal": {
+"name": "ネスットゥン・テルミナル"
+},
+"Nesttun sentrum": {
+"name": "ネスットゥン・中心"
+},
+"Skjoldskiftet": {
+"name": "ショルドシフテ"
+},
+"Mårdalen": {
+"name": "モールダレン"
+},
+"Skjold": {
+"name": "ショルド"
+},
+"Lagunen": {
+"name": "ラグネン"
+},
+"Råstølen": {
+"name": "ローステレン"
+},
+"Sandslivegen": {
+"name": "サンドスリヴェゲン"
+},
+"Sandslimarka": {
+"name": "サンドスリマルカ"
+},
+"Kokstad": {
+"name": "コクスタ"
+},
+"Birkelandsskiftet": {
+"name": "ビルケランスシフテ"
+},
+"Kokstadflaten": {
+"name": "コクスタドフラテン"
+},
+"Mindemyren": {
+"name": "ミンデミュレン"
+},
+"Haukeland sjukehus": {
+"name": "ハウケラン・シュケフス"
+},
+"Fløen": {
+"name": "フレエン"
+},
+"Møhlenpris": {
+"name": "メレンプリス"
+},
+"Muséplassen": {
+"name": "ムセプラッセン"
+},
+"Johanneskirken": {
+"name": "ヨハンネシルケン"
+},
+"Bergen Kino": {
+"name": "ベルゲン・シノ"
+},
+"Engen": {
+"name": "エンゲン"
+},
+"Dalane": {
+"name": "ダラネ"
+},
+"Grosevei": {
+"name": "グロセヴァイ"
+},
+"Bringsvær": {
+"name": "ブリングスヴェル"
+},
+"Fjære": {
+"name": "フィエレ"
+},
+"Grimstad stasjon": {
+"name": "グリムスタ駅"
+},
+"Kornsjø": {
+"name": "コルンショ"
+},
+"Lillesandvei": {
+"name": "リレサンドヴァイ"
+},
+"Lindtveit": {
+"name": "リンドトヴァイト"
+},
+"Løddesøl": {
+"name": "レッデセル"
+},
+"Naudenes": {
+"name": "ナウデネス"
+},
+"Nokkhaugen": {
+"name": "ノックハウゲン"
+},
+"Resvika": {
+"name": "レスヴィカ"
+},
+"Roresanden": {
+"name": "ロレサンデン"
+},
+"Rosholt": {
+"name": "ロスホルト"
+},
+"Rykene": {
+"name": "リュケネ"
+},
+"Spedalen": {
+"name": "スペダレン"
+},
+"Stene": {
+"name": "ステネ"
+},
+"Stru bru": {
+"name": "ストル・ブル"
+},
+"Tykkeris": {
+"name": "テュッケリス"
+},
+"Tørra": {
+"name": "テラ"
+},
+"Aurskog": {
+"name": "アウルスコグ"
+},
+"Bakstvål": {
+"name": "バクストヴォール"
+},
+"Barkost": {
+"name": "バルコスト"
+},
+"Barkåker": {
+"name": "バルコーケル"
+},
+"Bjørkelangen": {
+"name": "ビエルケランゲン"
+},
+"Brangerud": {
+"name": "ブランゲル"
+},
+"Bøylefoss bru": {
+"name": "ボイレフォッス・ブル"
+},
+"Bøylefossbru": {
+"name": "ボイレフォッスブル"
+},
+"Dilling": {
+"name": "ディリング"
+},
+"Disenå": {
+"name": "ディセノー"
+},
+"Eidsfoss": {
+"name": "アイドスフォッス"
+},
+"Eskilt": {
+"name": "エシルト"
+},
+"Finstadbru": {
+"name": "フィンスタドブル"
+},
+"Flisa": {
+"name": "フリサ"
+},
+"Fosser": {
+"name": "フォッセル"
+},
+"Galterud": {
+"name": "ガルテル"
+},
+"Granli": {
+"name": "グランリ"
+},
+"Greåker": {
+"name": "グレオーケル"
+},
+"Grinder": {
+"name": "グリンデル"
+},
+"Gullaug": {
+"name": "グラウグ"
+},
+"Heldøla": {
+"name": "ヘルデラ"
+},
+"Hemnes": {
+"name": "ヘムネス"
+},
+"Hillestad": {
+"name": "ヒレスタ"
+},
+"Hjellebøl": {
+"name": "イェレベル"
+},
+"Hornåseng": {
+"name": "ホルノーセング"
+},
+"Hynnås": {
+"name": "ヒュンノース"
+},
+"Jåberg stasjon": {
+"name": "ヨーベルグ駅"
+},
+"Kalstadbrua": {
+"name": "カルスタドブルア"
+},
+"Kalstadkilen": {
+"name": "カルスタドキレン"
+},
+"Kammerfoss": {
+"name": "カメルフォッス"
+},
+"Killingmo": {
+"name": "シリングモ"
+},
+"Kirkenær": {
+"name": "シルケネル"
+},
+"Kleppan": {
+"name": "クレッパン"
+},
+"Lauve": {
+"name": "ラウヴェ"
+},
+"Lierfoss": {
+"name": "リエルフォッス"
+},
+"Løken": {
+"name": "レケン"
+},
+"Magnor": {
+"name": "マグノル"
+},
+"Matrand": {
+"name": "マトランド"
+},
+"Mork": {
+"name": "モルク"
+},
+"Olbergveien": {
+"name": "オルベルグヴァイエン"
+},
+"Sem": {
+"name": "セム"
+},
+"Seterstøa": {
+"name": "セテルステア"
+},
+"Skoger": {
+"name": "スコゲル"
+},
+"Sundbyfoss": {
+"name": "スンドビュフォッス"
+},
+"Svinevoll": {
+"name": "スヴィネヴォル"
+},
+"Åbogen": {
+"name": "オーボゲン"
+},
+"Ørken": {
+"name": "エルケン"
+},
+"Hen": {
+"name": "ヘン"
+},
+"Krekling": {
+"name": "クレクリング"
+},
+"Lisleherad": {
+"name": "リスレヘラ"
+},
+"Midtskog stoppested": {
+"name": "ミドトスコグ・ストッペステ"
+},
+"Molykkja": {
+"name": "モリュクシャ"
+},
+"Morskogen": {
+"name": "モルスコゲン"
+},
+"Skollenborg": {
+"name": "スコレンボルグ"
+},
+"Steinsrud": {
+"name": "スタインスル"
+},
+"Strandlykkja": {
+"name": "ストランリュクシャ"
+},
+"Strandlykkja (gamle)": {
+"name": "ストランリュクシャ"
+},
+"Terningmoen": {
+"name": "テルニングモエン"
+},
+"Tinnegrend": {
+"name": "ティンネグレンド"
+},
+"Tyri": {
+"name": "テュリ"
+},
+"Viul": {
+"name": "ヴィウル"
+},
+"Åmli": {
+"name": "オームリ"
+},
+"Fåberg": {
+"name": "フォーベルグ"
+},
+"Elsfjord": {
+"name": "エルスフィオルド"
+},
+"Kvalfors": {
+"name": "クヴァルフォルス"
+},
+"Losna": {
+"name": "ロスナ"
+},
+"Fagernes": {
+"name": "ファゲルネス"
+},
+"Fron": {
+"name": "フロン"
+},
+"Innherred Sykehus": {
+"name": "インンヘレ・シュケフス"
+},
+"Leira": {
+"name": "ライラ"
+},
+"Sjoa": {
+"name": "ショア"
+},
+"Heddeland": {
+"name": "ヘッデラン"
+},
+"Flekkefjord": {
+"name": "フレッケフィオルド"
+},
+"Laudal": {
+"name": "ラウダール"
+},
+"Leivoll": {
+"name": "ライヴォル"
+},
+"Selura": {
+"name": "セルラ"
+},
+"Brennhaug": {
+"name": "ブレンンハウグ"
+},
+"Dalsleitet": {
+"name": "ダルスライテ"
+},
+"Flatlandsmo": {
+"name": "フラトランスモ"
+},
+"Fokstua": {
+"name": "フォクストゥア"
+},
+"Garli": {
+"name": "ガルリ"
+},
+"Mønshaug": {
+"name": "メンスハウグ"
+},
+"Selland": {
+"name": "セラン"
+},
+"Skjervet": {
+"name": "シェルヴェ"
+},
+"Soknedal": {
+"name": "ソクネダール"
+},
+"Såkvitno": {
+"name": "ソークヴィトノ"
+},
+"Reli Safari": {
+"name": "レリ・サファリ"
+},
+"Dronningens gate 62": {
+"name": "ドロンニンゲンス・通り・62"
+},
+"Diakonhjemmet": {
+"name": "ディアコニエメ"
+},
+"Asker": {
+"name": "アスケル"
+},
+"Drammen": {
+"name": "ドランメン"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ノルウェー）",
+"radius": 99.0,
+"other": "名前の登録がない廃線（ノルウェー）",
+"cities": [
+[
+"名前の登録がない廃線（ノルウェー・オスロ・エストフォル）",
+10.9,
+59.6
+],
+[
+"名前の登録がない廃線（ノルウェー・テレマルク・南）",
+8.5,
+58.9
+],
+[
+"名前の登録がない廃線（ノルウェー・ベルゲン・西）",
+6.0,
+60.5
+],
+[
+"名前の登録がない廃線（ノルウェー・内陸）",
+11.0,
+61.0
+],
+[
+"名前の登録がない廃線（ノルウェー・トロンハイム）",
+10.8,
+63.5
+],
+[
+"名前の登録がない廃線（ノルウェー・北ノルウェー）",
+17.0,
+68.0
+]
+]
+}
+]
+}
