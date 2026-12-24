@@ -401,10 +401,11 @@ def spanish(q,ll=(0,40)):
     if m: return (spanish(m[1],ll) or '')+'（旧駅）'
     m=re.fullmatch(r'(?i)(?:km\.?|kil[oó]metro) ?(\d+(?:[.,]\d+)?)',q.strip())
     if m: return m[1]+'km地点'
+    x,y=ll;q=re.sub(r'^(Estación )?(?:E)?\d{1,2} ?[-–.:]? (?=(?!de |del )[A-ZÁÉÍÓÚÑ][a-záéíóúñ])','',q) if y<12 and x<-60 else q
     x,y=ll;q=q.replace('’',"'");p=[z.strip() for z in re.split(r'\s*/\s*|\s+[|]\s+',q) if z.strip()]
     if len(p)>1 and p[0]!='C': return '・'.join(dict.fromkeys(z for z in (spanish(w,ll) for w in p[:2]) if z)) or None
     q=re.sub(r'\(.*?\)','',q);q=re.sub(r"\b[LlDd]'(?=[A-ZÀ-Ža-zà-ž])",lambda m:'d_' if m[0][0] in 'Dd' else 'l_',q)
-    q=_pre(q,"Universidad|Plaza|Plaça|Praza|Avenida|Avinguda|Calle|Carrer|Paseo|Passeig|Estación|Estació|Apeadero|Parque|Parc|Hospital|Antigua [Ee]stación|Antiguo [Aa]peadero")
+    q=_pre(q,"Universidad|Av|Plaza|Plaça|Praza|Avenida|Avinguda|Calle|Carrer|Paseo|Passeig|Estación|Estació|Apeadero|Parque|Parc|Hospital|Antigua [Ee]stación|Antiguo [Aa]peadero")
     ca=x>.15 and y>40.45 or x>1.1 and y<40.3 or -.9<x<.6 and 38.2<y<40.7 and re.search("ny|ç|l·l|Platja|Estació|^El |^Sant |[àèò]",q);ga=x<-6.8 and y>41.8
     def f(w):
         n=re.match('[dl]_',w) and w[0];w=re.sub('^[dl]_','',w)
