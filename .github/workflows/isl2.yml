@@ -1,0 +1,26 @@
+name: 島の抜き出し2（作業用）
+on:
+  push:
+    branches: [extract]
+    paths: ['.github/workflows/isl2.yml']
+permissions:
+  contents: write
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: extract, fetch-depth: 1}
+      - run: |
+          sudo apt-get install -yq osmium-tool || (sudo apt-get update -q && sudo apt-get install -yq osmium-tool)
+          mkdir -p extract; : > extract/g-log.txt
+          UA="railway-map import (github.com/moyukkuma/railway-map)"
+          for u in europe/azores europe/monaco europe/malta europe/liechtenstein europe/andorra europe/faroe-islands europe/guernsey-jersey asia/east-timor asia/maldives africa/saint-helena-ascension-and-tristan-da-cunha australia-oceania/american-oceania australia-oceania/cook-islands australia-oceania/fiji australia-oceania/kiribati australia-oceania/marshall-islands australia-oceania/micronesia australia-oceania/nauru australia-oceania/new-caledonia australia-oceania/niue australia-oceania/palau australia-oceania/papua-new-guinea australia-oceania/pitcairn-islands australia-oceania/polynesie-francaise australia-oceania/samoa australia-oceania/solomon-islands australia-oceania/tokelau australia-oceania/tonga australia-oceania/tuvalu australia-oceania/vanuatu australia-oceania/wallis-et-futuna north-america/us/us-virgin-islands; do
+            n=$(basename $u)
+            curl -4 -fsSL --retry 4 --retry-delay 10 -A "$UA" -o x.pbf https://download.geofabrik.de/$u-latest.osm.pbf || { echo "$n 取れない" >> extract/g-log.txt; continue; }
+            osmium tags-filter -O -o extract/g-$n.osm.pbf x.pbf nwr/railway nwr/disused:railway nwr/abandoned:railway nwr/razed:railway nwr/dismantled:railway nwr/demolished:railway nwr/historic:railway nwr/construction:railway nwr/proposed:railway nwr/historic=railway,railway_station r/route=railway,tracks,subway,light_rail,tram,monorail,funicular,train
+            osmium tags-filter -O -o extract/g-$n-place.osm.pbf x.pbf n/place=city,town,municipality,suburb,village
+            echo "$n $(osmium fileinfo -e -g data.count.ways extract/g-$n.osm.pbf)" >> extract/g-log.txt; rm x.pbf
+          done
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f extract/g-*; git commit -m "島の抜き出し2"; for i in 1 2 3 4; do git pull --rebase origin extract && git push origin HEAD:extract && break; sleep 5; done
