@@ -1,0 +1,631 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"1": {
+"name": "短い線・近道の線（ドミニカ共和国）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ferrocarril Batey Cacata - Batey Nigua": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Guaymate": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Higüeral": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril La Romana - Batey Romanita": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey 16": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey 20A": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey 22 - Batey Marchena": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey 50": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey 82": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Cabeza de Toro": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Campo Nuevo": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Concho Primo": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Guerrero - Batey Campiña": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Higo Claro": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Higüeyana": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey La Gina": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Los Pinos": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Magdalena": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Maragua": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Palo Blanco - Batey Campiña": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Batey Solano": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Ensanche Alto": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Kilómetro 8": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Las Cejas": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Santa Lucía": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Ferrocarril Santa Rita": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Locomotora de Vapor": {
+"name": "そのほかの廃線（ドミニカ共和国）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Línea 1: Mamá Tingó → Centro de los Héroes": {
+"name": "サントドミンゴ・メトロ 1号線",
+"color": "#2a5ab0",
+"text": "2009年1月に開業した、カリブ海の島で最初の地下鉄です。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Línea 1 del Metro de Santo Domingo (Etapa 1B)": {
+"name": "サントドミンゴ・メトロ 1号線の延長（工事中）",
+"color": "#6a8ac0",
+"text": "1号線を延ばす工事です。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Línea 1 del Tren Metropolitano": {
+"name": "サントドミンゴの都市圏の列車（計画）",
+"color": "#8a9ac0",
+"text": "首都と、まわりの町を結ぶ、新しい列車の計画です。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Línea 2: Pablo Adón Guzmán → Concepción Bona": {
+"name": "サントドミンゴ・メトロ 2号線",
+"color": "#d0302a",
+"text": "2013年4月に開業した、街を東西に走る地下鉄です。西のロス・アルカリーソスへも延びました。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"Línea 2 del Metro de Santo Domingo (Etapa 2C)": {
+"name": "短い線・近道の線（ドミニカ共和国）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Monorriel de Santiago (2da etapa en construcción)": {
+"name": "サンティアゴのモノレール（工事中・試運転）",
+"color": "#8a4a9a",
+"text": "国で2番目の街サンティアゴの、約13kmのモノレールです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+],
+"future": "2026年の終わりに試運転を続けていて、2027年のはじめの開業をめざしています。",
+"status": "construction"
+},
+"Monorriel de Santiago (en construcción)": {
+"name": "サンティアゴのモノレール（工事中・試運転）",
+"color": "#8a4a9a",
+"text": "国で2番目の街サンティアゴの、約13kmのモノレールです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+],
+"future": "2026年の終わりに試運転を続けていて、2027年のはじめの開業をめざしています。",
+"status": "construction"
+},
+"Vía del Ferrocarril": {
+"name": "ラ・ロマーナのさとうきび鉄道",
+"color": "#7a9a3a",
+"text": "1910年代から、さとうきびを大きな工場へ運んでいる、私鉄の網です。「バテイ」は、さとうきびを刈る人たちの村のことです。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+},
+"abandoned": {
+"name": "短い線・近道の線（ドミニカ共和国）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"名前の登録がない鉄道（ドミニカ共和国）": {
+"name": "さとうきびの鉄道（ドミニカ共和国の南）",
+"color": "#8a9a4a",
+"text": "さとうきびを工場へ運ぶ鉄道です。",
+"src": [
+[
+"Rail transport in the Dominican Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Dominican_Republic"
+]
+]
+}
+},
+"stations": {
+"Mamá Tingó": {
+"name": "ママ・ティンゴ"
+},
+"Gregorio Urbano Gilbert": {
+"name": "グレゴリオ・ウルバノ・ヒルベルト"
+},
+"Gregorio Luperón": {
+"name": "グレゴリオ・ルペロン"
+},
+"José Francisco Peña Gómez": {
+"name": "ホセ・フランシスコ・ペニャ・ゴメス"
+},
+"Hermanas Mirabal": {
+"name": "エルマナス・ミラバル"
+},
+"Máximo Gómez": {
+"name": "マクシモ・ゴメス"
+},
+"Los Taínos": {
+"name": "ロス・タイノス"
+},
+"Pedro Livio Cedeño": {
+"name": "ペドロ・リビオ・セデニョ"
+},
+"Manuel Arturo Peña Batlle": {
+"name": "マヌエル・アルトゥロ・ペニャ・バトリエ"
+},
+"Juan Pablo Duarte": {
+"name": "フアン・パブロ・ドゥアルテ"
+},
+"Profesor Juan Bosch": {
+"name": "プロフェソル・フアン・ボスチ"
+},
+"Casandra Damirón": {
+"name": "カサンドラ・ダミロン"
+},
+"Joaquín Balaguer": {
+"name": "ホアキン・バラゲル"
+},
+"Amín Abel Hasbún": {
+"name": "アミン・アベル・アスブン"
+},
+"Francisco Alberto Caamaño Deñó": {
+"name": "フランシスコ・アルベルト・カマニョ・デニョ"
+},
+"Centro de los Héroes": {
+"name": "セントロ・デ・ロス・エロエス"
+},
+"San Felipe": {
+"name": "サン・フェリペ"
+},
+"Ramón Matías Mella": {
+"name": "ラモン・マティアス・メリャ"
+},
+"Terminal Aeroporturaria Las Américas (AILA)": {
+"name": "ターミナル・アエロポルトゥラリア・ラス・アメリカス"
+},
+"Terminal La Caleta": {
+"name": "ターミナル・ラ・カレタ"
+},
+"Instituto Tecnológico de Las Américas (ITLA)": {
+"name": "インスティトゥト・テクノロヒコ・デ・ラス・アメリカス"
+},
+"Villa Panamericana": {
+"name": "ビリャ・パナメリカナ"
+},
+"Campo Lindo": {
+"name": "カンポ・リンド"
+},
+"Circunvalación Santo Domingo": {
+"name": "シルクンバラシオン・サント・ドミンゴ"
+},
+"Ciudad Juan Bosch": {
+"name": "シウダド・フアン・ボスチ"
+},
+"Hipódromo V Centenario": {
+"name": "イポドロモ・V・センテナリオ"
+},
+"Brisa Oriental": {
+"name": "ブリサ・オリエンタル"
+},
+"Los Frailes": {
+"name": "ロス・フライレス"
+},
+"Av. Charles de Gaulle": {
+"name": "チャルレス・デ・ガウリエ大通り"
+},
+"Los Tres Ojos": {
+"name": "ロス・トレス・オホス"
+},
+"Terminal del Este": {
+"name": "ターミナル・デル・エステ"
+},
+"San Vicente de Paúl": {
+"name": "サン・ビセンテ・デ・パウル"
+},
+"Darío Contreras": {
+"name": "ダリオ・コントレラス"
+},
+"Farolito": {
+"name": "ファロリト"
+},
+"Domingo Savio": {
+"name": "ドミンゴ・サビオ"
+},
+"Duarte con París": {
+"name": "ドゥアルテ・コン・パリス"
+},
+"Coronel Rafael Tomás Fernández Domínguez": {
+"name": "コロネル・ラファエル・トマス・フェルナンデス・ドミンゲス"
+},
+"Pablo Adón Guzmán": {
+"name": "パブロ・アドン・グスマン"
+},
+"Freddy Gatón Arce": {
+"name": "フレディ・ガトン・アルセ"
+},
+"27 de Febrero": {
+"name": "27・デ・フェブレロ"
+},
+"Franklin Mieses Burgos": {
+"name": "フランクリン・ミエセス・ブルゴス"
+},
+"Pedro Martínez": {
+"name": "ペドロ・マルティネス"
+},
+"María Montez": {
+"name": "マリア・モンテス"
+},
+"Pedro Francisco Bonó": {
+"name": "ペドロ・フランシスコ・ボノ"
+},
+"Francisco Gregorio Billini": {
+"name": "フランシスコ・グレゴリオ・ビリニ"
+},
+"Ulises Francisco Espaillat": {
+"name": "ウリセス・フランシスコ・エスパイリャト"
+},
+"Pedro Mir": {
+"name": "ペドロ・ミル"
+},
+"Freddy Beras Goico": {
+"name": "フレディ・ベラス・ゴイコ"
+},
+"Freddy Beras-Goico": {
+"name": "フレディ・ベラス・ゴイコ"
+},
+"Juan Ulises García Saleta": {
+"name": "フアン・ウリセス・ガルシア・サレタ"
+},
+"Mauricio Báez": {
+"name": "マウリシオ・バエス"
+},
+"Ramón Cáceres": {
+"name": "ラモン・カセレス"
+},
+"Horacio Vásquez": {
+"name": "オラシオ・バスケス"
+},
+"Manuel de Jesús Galván": {
+"name": "マヌエル・デ・ヘスス・ガルバン"
+},
+"Eduardo Brito": {
+"name": "エドゥアルド・ブリト"
+},
+"Ercilia Pepín": {
+"name": "エルシリア・ペピン"
+},
+"Rosa Duarte": {
+"name": "ロサ・ドゥアルテ"
+},
+"Trina de Moya de Vásquez": {
+"name": "トリナ・デ・モヤ・デ・バスケス"
+},
+"Concepción Bona": {
+"name": "コンセプシオン・ボナ"
+},
+"Las Carreras": {
+"name": "ラス・カレラス"
+},
+"Monumento a los Héroes": {
+"name": "モヌメント・ア・ロス・エロエス"
+},
+"Madre y Maestra / PUCMM": {
+"name": "マドレ・マエストラ・プクム"
+},
+"Pekin": {
+"name": "ペキン"
+},
+"Villa Olímpica": {
+"name": "ビリャ・オリンピカ"
+},
+"Cienfuegos": {
+"name": "シエンフエゴス"
+},
+"San Lorenzo": {
+"name": "サン・ロレンソ"
+},
+"Espaillat": {
+"name": "エスパイリャト"
+},
+"La Plazona": {
+"name": "ラ・プラソナ"
+},
+"Circunvalación": {
+"name": "シルクンバラシオン"
+},
+"Cuesta Colorada": {
+"name": "クエスタ・コロラダ"
+},
+"Águilas Cibaeñas": {
+"name": "アギラス・シバエニャス"
+},
+"Estación Central": {
+"name": "中央駅"
+},
+"Pueblo Nuevo": {
+"name": "プエブロ・ヌエボ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

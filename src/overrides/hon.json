@@ -1,0 +1,28 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Ferrocarril Nacional": {
+"name": "ホンジュラスの鉄道（プエルト・コルテス〜サン・ペドロ・スーラ〜テラ・バナナの鉄道）",
+"color": "#a07a2a",
+"text": "1869年に造りはじめた国の鉄道と、アメリカの果物の会社がバナナを運ぶために造った鉄道です。いまは、ほとんど使われていません。",
+"src": [
+[
+"Rail transport in Honduras - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Honduras"
+]
+]
+}
+},
+"stations": {
+"Estación Tela": {
+"name": "テラ駅"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

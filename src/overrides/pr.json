@@ -1,0 +1,143 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Antigua Vía de Ferrocarril": {
+"name": "プエルトリコ・アメリカン鉄道の跡",
+"color": "#a07a4a",
+"text": "1891年に開業し、島の海岸を走った鉄道です。お客さんの列車は1953年に、さとうきびの列車は1957年に終わりました。",
+"src": [
+[
+"Rail transport in Puerto Rico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Puerto_Rico"
+]
+]
+},
+"Antigua Vía de Ferrocarril Americano": {
+"name": "プエルトリコ・アメリカン鉄道の跡",
+"color": "#a07a4a",
+"text": "1891年に開業し、島の海岸を走った鉄道です。お客さんの列車は1953年に、さとうきびの列車は1957年に終わりました。",
+"src": [
+[
+"Rail transport in Puerto Rico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Puerto_Rico"
+]
+]
+},
+"Antigua Vía de Ferrocarril de Circunvalación de Puerto Rico": {
+"name": "プエルトリコ・アメリカン鉄道の跡",
+"color": "#a07a4a",
+"text": "1891年に開業し、島の海岸を走った鉄道です。お客さんの列車は1953年に、さとうきびの列車は1957年に終わりました。",
+"src": [
+[
+"Rail transport in Puerto Rico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Puerto_Rico"
+]
+]
+},
+"Antigua Vía del Ferrocarril Americano": {
+"name": "プエルトリコ・アメリカン鉄道の跡",
+"color": "#a07a4a",
+"text": "1891年に開業し、島の海岸を走った鉄道です。お客さんの列車は1953年に、さとうきびの列車は1957年に終わりました。",
+"src": [
+[
+"Rail transport in Puerto Rico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Puerto_Rico"
+]
+]
+},
+"Línea Funicular El Conquistador": {
+"name": "短い線・近道の線（プエルトリコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Línea del Tren Urbano": {
+"name": "短い線・近道の線（プエルトリコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Old Train Bridge - CLOSED": {
+"name": "そのほかの廃線（プエルトリコ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Tren Urbano: Sagrado Corazón => Bayamón": {
+"name": "トレン・ウルバノ（サン・フアンの電車）",
+"color": "#2a7ac0",
+"text": "2004年12月に開業した、首都サン・フアンの電車です。",
+"src": [
+[
+"Rail transport in Puerto Rico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Puerto_Rico"
+]
+]
+},
+"名前の登録がない廃線（プエルトリコ）": {
+"name": "プエルトリコ・アメリカン鉄道の跡",
+"color": "#a07a4a",
+"text": "1891年に開業し、島の海岸を走った鉄道です。お客さんの列車は1953年に、さとうきびの列車は1957年に終わりました。",
+"src": [
+[
+"Rail transport in Puerto Rico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Puerto_Rico"
+]
+]
+}
+},
+"stations": {
+"Sagrado Corazón": {
+"name": "サグラド・コラソン"
+},
+"Bayamón": {
+"name": "バヤモン"
+},
+"Hato Rey": {
+"name": "アト・レイ"
+},
+"Roosevelt": {
+"name": "ロセベルト"
+},
+"Domenech": {
+"name": "ドメネチ"
+},
+"Piñero": {
+"name": "ピニェロ"
+},
+"Universidad": {
+"name": "大学"
+},
+"Río Piedras": {
+"name": "リオ・ピエドラス"
+},
+"Cupey": {
+"name": "クペイ"
+},
+"Centro Médico": {
+"name": "セントロ・メディコ"
+},
+"San Francisco": {
+"name": "サン・フランシスコ"
+},
+"Las Lomas": {
+"name": "ラス・ロマス"
+},
+"Martínez Nadal": {
+"name": "マルティネス・ナダル"
+},
+"Torrimar": {
+"name": "トリマル"
+},
+"Jardines": {
+"name": "ハルディネス"
+},
+"Deportivo": {
+"name": "デポルティボ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

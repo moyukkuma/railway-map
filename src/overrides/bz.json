@@ -1,0 +1,35 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Gallon Jug-Hill Bank Line": {
+"name": "ギャロン・ジャグ〜ヒル・バンク線（森の鉄道・廃止）",
+"color": "#6a8a4a",
+"text": "マホガニーの木を運んだ、森の鉄道です。1900年代のなかばに終わりました。",
+"src": [
+[
+"Rail transport in Belize - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belize"
+]
+]
+},
+"名前の登録がない廃線（ベリーズ）": {
+"name": "スタン・クリーク鉄道（廃止）",
+"color": "#8a6a3a",
+"text": "バナナを港のダンリガへ運んだ、線路の幅914mmの鉄道です。1908年ごろから1937年まで走りました。",
+"src": [
+[
+"Rail transport in Belize - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Belize"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

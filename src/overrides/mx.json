@@ -1,0 +1,4138 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"El Insurgente": {
+"name": "エル・インスルヘンテ（メキシコシティ〜トルーカ）",
+"color": "#c0202a",
+"text": "高原の街トルーカと、首都の西を結ぶ、新しい都市間の電車です。2023年9月に最初の区間が開業し、少しずつ首都の中へ延びてきました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril Suburbano Ramal 1": {
+"name": "メキシコシティ近郊電車（ブエナビスタ〜クアウティトラン）",
+"color": "#d0302a",
+"text": "2008年に開業した、首都の北へ行く電車です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"International Industrial Lead": {
+"name": "アメリカとの国境の線（ブラウンズビル〜マタモロス）",
+"color": "#7a7a9a",
+"text": "2015年に開業した、国境をこえる新しい橋の線などです。アメリカとメキシコの間に新しい鉄道の橋ができたのは、100年あまりぶりでした。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea A": {
+"name": "メキシコシティ〜ケレタロ〜トレオン〜チワワ〜シウダー・フアレス線（A線）",
+"color": "#b0402a",
+"text": "高原を北へつらぬいて、アメリカのエル・パソの向かいのシウダー・フアレスまで行く、約1,970kmの線です。1884年に全部がつながりました。昔のメキシコ中央鉄道です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea AM": {
+"name": "コルタサル〜サン・ミゲル・オクトパン線（AM）",
+"color": "#1c931a",
+"text": "メキシコの鉄道で「AM線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea B": {
+"name": "メキシコシティ〜サン・ルイス・ポトシ〜モンテレイ〜ヌエボ・ラレド線（B線）",
+"color": "#1a5ab0",
+"text": "アメリカのテキサスへ行く、国でいちばん貨物の多い線の1つです。1888年に全部がつながりました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea BC": {
+"name": "エピグメニオ・ゴンサレス〜ビリャ・レイェス線（BC）",
+"color": "#358c43",
+"text": "メキシコの鉄道で「BC線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea BD": {
+"name": "コモンフォルト〜サン・ルイス・デ・ラ・パス線（BD）",
+"color": "#822b6b",
+"text": "メキシコの鉄道で「BD線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea BF": {
+"name": "ペスケリア〜カンペストレ・フンダドレス線（BF）",
+"color": "#318a22",
+"text": "メキシコの鉄道で「BF線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea BS": {
+"name": "サルティリョ〜ラ・エンカンタダ線（BS）",
+"color": "#451b9c",
+"text": "メキシコの鉄道で「BS線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea F": {
+"name": "モンテレイ〜マタモロス線（F線）",
+"color": "#9a4a6a",
+"text": "メキシコ湾の近くの、アメリカとの国境の街マタモロスへ行く線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea FA": {
+"name": "コアツァコアルコス〜パレンケ線（FA線）",
+"color": "#2a8aa0",
+"text": "熱帯の低い土地を通って、マヤの遺跡パレンケへ行く線です。1950年に開業し、ユカタン半島を国の鉄道の網につなぎました。マヤ鉄道とつながっています。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea G": {
+"name": "コルドバ〜ティエラ・ブランカ〜メディアス・アグアス線（G線）",
+"color": "#5a7a9a",
+"text": "メキシコシティの方と、テワンテペク地峡やユカタン半島をつなぐ線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea GA": {
+"name": "ティエラ・ブランカ〜ベラクルス線（GA）",
+"color": "#7a2828",
+"text": "メキシコの鉄道で「GA線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea I": {
+"name": "イラプアト〜グアダラハラ〜マンサニーヨ線（I線）",
+"color": "#c0502a",
+"text": "太平洋のいちばん大きな港マンサニーヨへ行く線です。1908年に開業しました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea IN": {
+"name": "シラウエン〜ペンハモ線（IN）",
+"color": "#1da46e",
+"text": "メキシコの鉄道で「IN線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea Juárez": {
+"name": "クアウティトラン〜カレラス・デ・オブラフエロ線（Juárez）",
+"color": "#246692",
+"text": "メキシコの鉄道で「Juárez線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea K": {
+"name": "テワンテペク〜タパチュラ〜シウダー・イダルゴ線（K線・汎アメリカ鉄道）",
+"color": "#2a9a7a",
+"text": "グアテマラとの国境へ行く、1908年に開業した線です。2005年のハリケーンでこわれ、いまは海軍が、テワンテペク地峡鉄道の線として造り直しています。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+],
+"future": "2025年11月にトナラまで開業しました。その先の区間は、2026年の終わりの完成をめざしています。"
+},
+"Línea L": {
+"name": "アグアスカリエンテス〜サン・ルイス・ポトシ〜タンピコ線（L線）",
+"color": "#7a7a2a",
+"text": "高原から、けわしい山を下りてタンピコの港へ行く線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea LB": {
+"name": "サリナス・デ・イダルゴ〜ポシトス線（LB）",
+"color": "#82204b",
+"text": "メキシコの鉄道で「LB線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea M": {
+"name": "トレオン〜モンテレイ〜タンピコ線（M線）",
+"color": "#8a5a2a",
+"text": "北の工業の街モンテレイと、メキシコ湾の港タンピコを結ぶ線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea MF": {
+"name": "サン・フアン〜ランチェリア・ラ・プロビデンシア線（MF）",
+"color": "#569720",
+"text": "メキシコの鉄道で「MF線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea Morelos": {
+"name": "ブエナビスタ〜カレラス・デ・オブラフエロ線（Morelos）",
+"color": "#5c3893",
+"text": "メキシコの鉄道で「Morelos線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea N": {
+"name": "メキシコシティ〜トルーカ〜アカンバロ〜モレリア〜ウルアパン線（N線）",
+"color": "#6a5a9a",
+"text": "昔のメキシコ国有鉄道の、狭い線路から始まった線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea NB": {
+"name": "エンパルメ・エスコベド〜アカンバロ線（NB）",
+"color": "#1e5a8f",
+"text": "メキシコの鉄道で「NB線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea NE": {
+"name": "ウルアパン〜ラサロ・カルデナス線（NE線）",
+"color": "#7a6a8a",
+"text": "製鉄所のある太平洋の港へ行く、1979年に開業した線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea NF": {
+"name": "シラウエン〜ウルアパン線（NF）",
+"color": "#168250",
+"text": "メキシコの鉄道で「NF線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea Q": {
+"name": "チワワ太平洋鉄道（チェペ・オヒナガ〜チワワ〜ロス・モチス〜トポロバンポ）",
+"color": "#c0702a",
+"text": "アメリカのグランド・キャニオンより深い「銅の谷（バランカ・デル・コブレ）」を、たくさんのトンネルと橋で通る線です。1961年に全部が開業しました。観光の列車「チェペ」で知られます。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea R": {
+"name": "サルティヨ〜モンクローバ〜ピエドラス・ネグラス線（R線）",
+"color": "#8a4a3a",
+"text": "製鉄の街モンクローバを通って、アメリカのテキサスへ行く線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea S": {
+"name": "メキシコシティ〜オリサバ〜ベラクルス線（S線・メキシコ鉄道）",
+"color": "#d0302a",
+"text": "1873年1月1日に全部が開業した、国で最初の長い鉄道です。高原から海へ、マルトラタの急な坂とメトラックの深い谷を下ります。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea SB": {
+"name": "サンタ・クララ・コアティトラ〜エカテペク線（SB）",
+"color": "#933849",
+"text": "メキシコの鉄道で「SB線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea SC": {
+"name": "カニャダ・モレロス〜フォルティン・デ・ラス・フロレス線（SC）",
+"color": "#84892d",
+"text": "メキシコの鉄道で「SC線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea SH": {
+"name": "サンタ・アナ・ネクストラパン〜テオティワカン線（SH）",
+"color": "#962b4c",
+"text": "メキシコの鉄道で「SH線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea T": {
+"name": "グアダラハラ〜マサトラン〜エルモシーヨ〜ノガレス線（T線）",
+"color": "#2a8a6a",
+"text": "太平洋の側を通って、アメリカのアリゾナへ行く、約1,750kmの線です。昔のメキシコ南太平洋鉄道で、全部がつながったのは1927年です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TS": {
+"name": "ブエナビスタ〜テオティワカン線（TS）",
+"color": "#388b93",
+"text": "メキシコの鉄道で「TS線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea U": {
+"name": "メヒカリ〜ベンハミン・イル線（U線・ソノラの砂漠の線）",
+"color": "#b08a3a",
+"text": "アルタルの大きな砂漠を横切る線です。1948年に開業し、カリフォルニア半島を国の鉄道の網につなぎました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea UA": {
+"name": "メヒカリ〜エヒド・プエブラ線（UA）",
+"color": "#8e298d",
+"text": "メキシコの鉄道で「UA線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea UB": {
+"name": "ティフアナ〜テカテ線（サン・ディエゴ・アリゾナ鉄道のメキシコの区間）",
+"color": "#5a9a8a",
+"text": "アメリカのサン・ディエゴからの線が、国境をこえて通る区間です。1919年に全部が開業しました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea V": {
+"name": "メキシコシティ〜ハラパ〜ベラクルス線（V線・昔の大洋間鉄道）",
+"color": "#4a8a4a",
+"text": "ハラパの森の高原を通って海へ下りる、もう1つのベラクルスへの線です。1891年に開業しました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea VS": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea Z": {
+"name": "テワンテペク地峡鉄道（コアツァコアルコス〜サリナ・クルス・Z線）",
+"color": "#e07a1a",
+"text": "メキシコ湾と太平洋を、いちばんせまい所で結ぶ、約300kmの線です。1907年に本格的に開業し、パナマ運河ができる前は、船の荷物をたくさん運びました。海軍が造り直して、2023年12月にお客さんの列車がもどりました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea ZT": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Patrick J. Ottensmeyer International Railway Bridge": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tren Maya": {
+"name": "マヤ鉄道（パレンケ〜メリダ〜カンクン〜チェトゥマル）",
+"color": "#1a8a5a",
+"text": "マヤの遺跡や、カリブ海の海水浴の街をまわる、約1,500kmの新しい鉄道です。2023年12月に最初の区間が、2024年12月に残りの区間が開業しました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+],
+"future": "貨物列車を走らせるための工事が、2026年12月の時点で約80%進んでいます。"
+},
+"Tren Maya tramo 4": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vía oriente": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"West Rail Bypass": {
+"name": "アメリカとの国境の線（ブラウンズビル〜マタモロス）",
+"color": "#7a7a9a",
+"text": "2015年に開業した、国境をこえる新しい橋の線などです。アメリカとメキシコの間に新しい鉄道の橋ができたのは、100年あまりぶりでした。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Acceso John Deere": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Aerotrén": {
+"name": "空港の乗り物・遊園地の列車など（メキシコ）",
+"color": "#8a96a0",
+"text": "メキシコシティの空港の無人の乗り物「アエロトレン」や、公園の小さな列車です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Antigua Línea F": {
+"name": "昔の線路（モンテレイのまわりほか）",
+"color": "#8a8a8a",
+"text": "付けかえで使われなくなった線路や、短い貨物の線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Antigua Línea I": {
+"name": "昔の線路（モンテレイのまわりほか）",
+"color": "#8a8a8a",
+"text": "付けかえで使われなくなった線路や、短い貨物の線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Avenida José María Luis Mora": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antigua Línea M": {
+"name": "昔の線路（モンテレイのまわりほか）",
+"color": "#8a8a8a",
+"text": "付けかえで使われなくなった線路や、短い貨物の線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Antigua Vía San Blas - Huaristemba": {
+"name": "旧・ビア・サン・ブラス〜ウアリステンバ線",
+"color": "#325e85",
+"text": "旧・ビア・サン・ブラスとウアリステンバを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Antigua espuela del molino Monserrat": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antigua línea I": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antigua vía del tranvía": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antiguo Ferrocarril a Ixmiquilpan": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Antiguo ferrocarril de Ixmiquilpan": {
+"name": "イスミキルパン鉄道（廃止）",
+"color": "#8a7a6a",
+"text": "イダルゴ州の乾いた谷へ行った鉄道です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Avenida Álvaro Obregón": {
+"name": "道や公園になった昔の線（メキシコ）",
+"color": "#8a8078",
+"text": "いまは道や公園になっている、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Calle Circunvalación": {
+"name": "道や公園になった昔の線（メキシコ）",
+"color": "#8a8078",
+"text": "いまは道や公園になっている、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Calle Ferrocarril": {
+"name": "道や公園になった昔の線（メキシコ）",
+"color": "#8a8078",
+"text": "いまは道や公園になっている、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Calle Tuxpango": {
+"name": "道や公園になった昔の線（メキシコ）",
+"color": "#8a8078",
+"text": "いまは道や公園になっている、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Camino Carrillo Puerto - Sian Kaan": {
+"name": "道や公園になった昔の線（メキシコ）",
+"color": "#8a8078",
+"text": "いまは道や公園になっている、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Camino a Vigía Chico": {
+"name": "道や公園になった昔の線（メキシコ）",
+"color": "#8a8078",
+"text": "いまは道や公園になっている、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Cerrada la Morena": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ciénega de Juan": {
+"name": "工場への線・短い線（メキシコ）",
+"color": "#8a96a0",
+"text": "工場や鉱山への短い線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Avenida Naciones Unidas Norte": {
+"name": "道や公園になった昔の線（メキシコ）",
+"color": "#8a8078",
+"text": "いまは道や公園になっている、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Calle 9 Sur": {
+"name": "道や公園になった昔の線（メキシコ）",
+"color": "#8a8078",
+"text": "いまは道や公園になっている、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"El Malacate": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Espuela de El Saucillo": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"FC de Chiapas": {
+"name": "チアパス・マヤブ鉄道の昔の線路",
+"color": "#7a8a6a",
+"text": "マヤ鉄道などに造り直される前の、昔の線路です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"FC de Y División del Oeste": {
+"name": "西の線の昔の区間（メキシコ）",
+"color": "#8a8078",
+"text": "いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril": {
+"name": "道や公園になった昔の線（メキシコ）",
+"color": "#8a8078",
+"text": "いまは道や公園になっている、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril Antiguo": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ferrocarril Coahuila y Zacatecas (trazo antiguo)": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ferrocarril Coatzacoalcos-Mérida": {
+"name": "チアパス・マヤブ鉄道の昔の線路",
+"color": "#7a8a6a",
+"text": "マヤ鉄道などに造り直される前の、昔の線路です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril Felipe Ángeles": {
+"name": "近郊電車の空港線（レチェリア〜フェリペ・アンヘレス空港）",
+"color": "#8a2a5a",
+"text": "2022年に開業した、首都の北の新しい空港へ行く線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril Guadalajara–Aguascalientes": {
+"name": "グアダラハラ〜アグアスカリエンテス線（造りかけ・未成線）",
+"color": "#a08a9a",
+"text": "まっすぐに結ぶために、1990年代ごろまでに一部を造って、止まった線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril Mexicano. Ramal de Ometusco a Pachuca": {
+"name": "オメトゥスコ〜パチューカ線（メキシコ鉄道の支線・廃止）",
+"color": "#a07a6a",
+"text": "銀の街パチューカへ行った、メキシコ鉄道の支線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril México - Pachuca": {
+"name": "メキシコシティ〜パチューカ線（新しい旅客線・工事中）",
+"color": "#d06a3a",
+"text": "銀の鉱山の街パチューカへ行く、新しい電車の線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+],
+"future": "2026年12月の時点で、工事は約50%進んでいます。最初の開業は2027年の見こみです。"
+},
+"Ferrocarril México - Querétaro": {
+"name": "メキシコシティ〜ケレタロ線（新しい旅客線・工事中）",
+"color": "#d04a6a",
+"text": "226kmの、お客さんのための新しい線です。貨物の線のとなりに造っています。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+],
+"future": "2026年12月の時点で、工事は約43%進んでいます。最初の開業は2027年の見こみです。"
+},
+"Ferrocarril Querétaro - Guadalajara": {
+"name": "ケレタロ〜イラプアト〜グアダラハラ線（新しい旅客線・工事中）",
+"color": "#c05a8a",
+"text": "お客さんのための新しい線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+],
+"future": "ケレタロ〜イラプアトは、2026年12月の時点で約33%進んでいます。"
+},
+"Ferrocarril de Chiapas y El Mayab": {
+"name": "チアパス・マヤブ鉄道の昔の線路",
+"color": "#7a8a6a",
+"text": "マヤ鉄道などに造り直される前の、昔の線路です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril de Conejos a Indé y El Oro": {
+"name": "コネジョス・ア・インデ・エル・オロ鉄道（廃線）",
+"color": "#896c2d",
+"text": "「Ferrocarril de Conejos a Indé y El Oro」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril de San Rafael y Atlixco": {
+"name": "サン・ラファエル・アトリスコ鉄道（廃止）",
+"color": "#7a9a5a",
+"text": "火山のふもとの紙の工場へ行った、線路の幅914mmの鉄道です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril del Norte": {
+"name": "北の新しい旅客線（サルティヨ〜モンテレイ〜ヌエボ・ラレド・工事中）",
+"color": "#b05aa0",
+"text": "アメリカとの国境へ行く、お客さんのための新しい線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ferrocarril del Sur": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ferromex": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Funicular Grutas de García": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Funicular a Pípila": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Libramiento ferroviario de Veracruz": {
+"name": "ベラクルスの新しい線路（街をよける線）",
+"color": "#6a8aa0",
+"text": "港の列車が、街の中を通らないようにした線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Libramiento Ímuris - Nogales": {
+"name": "イムリス〜ノガレス線（付けかえ・工事中）",
+"color": "#8a8ab0",
+"text": "ノガレスの街の中を通らないようにする、新しい線路です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Linea 4 (Tlajomulco Centro → Las Juntas)": {
+"name": "グアダラハラ ライトレール 4号線",
+"color": "#e08a2a",
+"text": "南の町トラホムルコへ行く、昔の貨物の線にそって造った電車です。2025年12月に開業しました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Linea 4 del Tren Eléctrico Urbano de Guadalajara": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Linea 6": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Linea 7": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Líinea P": {
+"name": "イダルゴ・デル・パラル〜サンタ・バルバラの昔の線（P）",
+"color": "#862773",
+"text": "メキシコの鉄道で「P線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 1 (Pantitlán → Observatorio)": {
+"name": "メキシコシティ地下鉄 1号線（パンティトラン〜オブセルバトリオ）",
+"color": "#f04a90",
+"text": "1969年9月4日に開業した、国で最初の地下鉄です。駅ごとに、字が読めない人にも分かる絵のしるしがあります。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 1 del Tren Eléctrico Urbano": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Línea 12 (Mixcoac → Tláhuac)": {
+"name": "メキシコシティ地下鉄 12号線（ミスコアク〜トラワク）",
+"color": "#b89848",
+"text": "2012年に開業しました。2021年5月に高架橋が落ちる大きな事故があり、直して、2024年1月に全部の区間がもどりました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 12": {
+"name": "メキシコシティ地下鉄 12号線の延長（ミスコアク〜オブセルバトリオ・工事中）",
+"color": "#b8a05a",
+"text": "12号線を、1号線と都市間電車のオブセルバトリオ駅まで延ばす工事です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 2 (Cuatro Caminos → Tasqueña)": {
+"name": "メキシコシティ地下鉄 2号線（クアトロ・カミーノス〜タスケーニャ）",
+"color": "#0060a8",
+"text": "1970年に開業した、街のまんなかの広場ソカロを通る線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 2 Metrorrey": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Línea 3 (Indios Verdes → Universidad)": {
+"name": "メキシコシティ地下鉄 3号線（インディオス・ベルデス〜大学）",
+"color": "#a8a020",
+"text": "1970年に開業した、大学都市へ行く線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 4 (Martín Carrera → Santa Anita)": {
+"name": "メキシコシティ地下鉄 4号線（マルティン・カレーラ〜サンタ・アニタ）",
+"color": "#60b8a8",
+"text": "1981年に開業しました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 4": {
+"name": "モンテレイ・メトロ 4号線（モノレール・工事中）",
+"color": "#3a7ac0",
+"text": "街の南西へ行く、高架のモノレールです。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 5 (Politécnico → Pantitlán)": {
+"name": "メキシコシティ地下鉄 5号線（ポリテクニコ〜パンティトラン）",
+"color": "#e8c000",
+"text": "1981年に開業しました。空港のターミナルの駅があります。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 6 (Martín Carrera → El Rosario)": {
+"name": "メキシコシティ地下鉄 6号線（エル・ロサリオ〜マルティン・カレーラ）",
+"color": "#d02020",
+"text": "1983年に開業しました。聖母をまつるグアダルーペ寺院の近くを通ります。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 6": {
+"name": "モンテレイ・メトロ 6号線（モノレール・工事中）",
+"color": "#6a4a9a",
+"text": "空港の方のアポダカへ行く、高架のモノレールです。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 7 (El Rosario → Barranca del Muerto)": {
+"name": "メキシコシティ地下鉄 7号線（エル・ロサリオ〜バランカ・デル・ムエルト）",
+"color": "#e87820",
+"text": "1984年に開業した、とても深い所を走る線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 8 (Garibaldi/Lagunilla → Constitución de 1917)": {
+"name": "メキシコシティ地下鉄 8号線（ガリバルディ〜コンスティトゥシオン・デ・1917）",
+"color": "#208848",
+"text": "1994年に開業しました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea 9 (Tacubaya → Pantitlán)": {
+"name": "メキシコシティ地下鉄 9号線（タクバヤ〜パンティトラン）",
+"color": "#70401a",
+"text": "1987年に開業しました。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea ??": {
+"name": "工場への線・短い線（メキシコ）",
+"color": "#8a96a0",
+"text": "工場や鉱山への短い線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea AB": {
+"name": "トゥラ〜パチュカの昔の線（AB）",
+"color": "#1b989c",
+"text": "メキシコの鉄道で「AB線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea AC": {
+"name": "サラマンカ〜ハラル・デル・プログレソの昔の線（AC）",
+"color": "#1c866f",
+"text": "メキシコの鉄道で「AC線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea AE": {
+"name": "シラオ〜サンタ・テレサ線（AE）",
+"color": "#7a461e",
+"text": "メキシコの鉄道で「AE線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea AJ": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Línea AK": {
+"name": "ブリティンガム〜ディナミタ線（AK）",
+"color": "#227654",
+"text": "メキシコの鉄道で「AK線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea AL": {
+"name": "サン・フアン・デル・リオ〜サン・ニコラス線（AL）",
+"color": "#358c59",
+"text": "メキシコの鉄道で「AL線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea AQ": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea Antigua F": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Línea Antigua M": {
+"name": "昔の線路（モンテレイのまわりほか）",
+"color": "#8a8a8a",
+"text": "付けかえで使われなくなった線路や、短い貨物の線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea BA": {
+"name": "サン・ルイス・デ・ラ・パス〜ドロレス・イダルゴの昔の線（BA）",
+"color": "#297622",
+"text": "メキシコの鉄道で「BA線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea BB": {
+"name": "マテウアラ〜バネガス・デ・アバホの昔の線（BB）",
+"color": "#743299",
+"text": "メキシコの鉄道で「BB線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea BG": {
+"name": "ゴメス・ファリアス〜マヌエル・ロドリゲス・メンデスの昔の線（BG）",
+"color": "#1b9c40",
+"text": "メキシコの鉄道で「BG線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea BJ": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea BM": {
+"name": "カルメン〜サリナス・ビクトリア線（BM）",
+"color": "#6d2c76",
+"text": "メキシコの鉄道で「BM線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea BMA": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea C": {
+"name": "ヌエボ・バルサス〜ナウカルパン・デ・フアレスの昔の線（C）",
+"color": "#2b6f82",
+"text": "メキシコの鉄道で「C線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea CNA": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea DA": {
+"name": "シンコ・デ・マヨ〜ゴメス・パラシオ線（DA）",
+"color": "#50298e",
+"text": "メキシコの鉄道で「DA線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea DA-DB": {
+"name": "シンコ・デ・マヨ〜ホセ・マリア・モレロス・パボン線（DA-DB）",
+"color": "#298e65",
+"text": "メキシコの鉄道で「DA-DB線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea DA-DC": {
+"name": "シンコ・デ・マヨ〜ベリサリオ・ドミンゲス線（DA-DC）",
+"color": "#245f92",
+"text": "メキシコの鉄道で「DA-DC線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea DB": {
+"name": "サンタ・カタリナ・デ・テペウアネス〜ドゥランゴの昔の線（DB）",
+"color": "#1c8655",
+"text": "メキシコの鉄道で「DB線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea DC": {
+"name": "ドゥランゴ〜カニタス・デ・フェリペ・ペスカドル線（DC）",
+"color": "#3b9224",
+"text": "メキシコの鉄道で「DC線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea DE": {
+"name": "ビリャ・ウニオン〜ドゥランゴの昔の線（DE）",
+"color": "#1c7686",
+"text": "メキシコの鉄道で「DE線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea DF": {
+"name": "ソンブレレテ〜イグナシオ・サラゴサの昔の線（DF）",
+"color": "#3f3893",
+"text": "メキシコの鉄道で「DF線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea DN": {
+"name": "ナバハス〜サン・アントニオ・アネクソスの昔の線（DN）",
+"color": "#2f7d71",
+"text": "メキシコの鉄道で「DN線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea E": {
+"name": "サン・パブロ・テペトシンゴ〜トラコルラの昔の線（E）",
+"color": "#762c3a",
+"text": "メキシコの鉄道で「E線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea EA": {
+"name": "サンティアゴ・ミアウアトラン〜カニャダ・モレロス線（EA）",
+"color": "#1e7a3e",
+"text": "メキシコの鉄道で「EA線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea EB": {
+"name": "オアクサカ〜オコトラン・デ・モレロスの昔の線（EB）",
+"color": "#a88e23",
+"text": "メキシコの鉄道で「EB線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea El Cayal": {
+"name": "ラ・オリリャ〜ラサロ・カルデナス線（El Cayal）",
+"color": "#168264",
+"text": "メキシコの鉄道で「El Cayal線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea FD": {
+"name": "ドシタス〜ティシミンの昔の線（FD）",
+"color": "#6e322a",
+"text": "メキシコの鉄道で「FD線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea FL": {
+"name": "レルマ〜カンペチェの昔の線（FL）",
+"color": "#9f216f",
+"text": "メキシコの鉄道で「FL線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea FN": {
+"name": "プログレソ〜メリダの昔の線（FN）",
+"color": "#7d732f",
+"text": "メキシコの鉄道で「FN線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea FP": {
+"name": "アカンセ〜プログレシトの昔の線（FP）",
+"color": "#2d9e77",
+"text": "メキシコの鉄道で「FP線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea FS": {
+"name": "セイェ〜ソトゥタの昔の線（FS）",
+"color": "#168228",
+"text": "メキシコの鉄道で「FS線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea GB": {
+"name": "カルロス・A・カリリョ〜トレス・バリエスの昔の線（GB）",
+"color": "#76482c",
+"text": "メキシコの鉄道で「GB線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea GD": {
+"name": "フアン・ロドリゲス・クララ〜サン・アンドレス・トゥクストラの昔の線（GD）",
+"color": "#429224",
+"text": "メキシコの鉄道で「GD線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea GE": {
+"name": "トレス・バリエス〜ヌエボ・パソ・ナサレノの昔の線（GE）",
+"color": "#204f82",
+"text": "メキシコの鉄道で「GE線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea GF": {
+"name": "プエブロ・ヌエボ〜カメリア・ロハ線（GF）",
+"color": "#1a5393",
+"text": "メキシコの鉄道で「GF線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea H": {
+"name": "センポアラ〜オネイの昔の線（H）",
+"color": "#166482",
+"text": "メキシコの鉄道で「H線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea H linea de ferrocarril abandonada": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Línea HA": {
+"name": "サン・ホセ・パルマ・ゴルダ〜テリエスの昔の線（HA）",
+"color": "#855b32",
+"text": "メキシコの鉄道で「HA線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea HB": {
+"name": "エミリアノ・サパタ〜サン・アグスティン・サポトラン線（HB）",
+"color": "#2d5389",
+"text": "メキシコの鉄道で「HB線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea HC": {
+"name": "パチュカ〜センポアラ線（HC）",
+"color": "#2879a3",
+"text": "メキシコの鉄道で「HC線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea HD": {
+"name": "サンティアゴ・トゥランテペク〜ベリスタインの昔の線（HD）",
+"color": "#22763a",
+"text": "メキシコの鉄道で「HD線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea HE": {
+"name": "ウルバノ・ナパテコ公園〜アプルコの昔の線（HE）",
+"color": "#68ad1e",
+"text": "メキシコの鉄道で「HE線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea HO": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Libramiento Los Reyes - San Sebastian": {
+"name": "ロス・レイェス〜サン・セバスティアンの昔の線",
+"color": "#8a8078",
+"text": "いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea IC": {
+"name": "アトトニルコ・エル・アルト〜オコトランの昔の線（IC）",
+"color": "#532276",
+"text": "メキシコの鉄道で「IC線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea IO": {
+"name": "サポティルティク〜エル・リンコン線（IO）",
+"color": "#2c5d76",
+"text": "メキシコの鉄道で「IO線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea IP": {
+"name": "マンサニリョ〜エル・コロモ線（IP）",
+"color": "#85327f",
+"text": "メキシコの鉄道で「IP線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea IZ": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea J": {
+"name": "トレオン〜ラ・エンカンタダの昔の線（J）",
+"color": "#9f2150",
+"text": "メキシコの鉄道で「J線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea KA": {
+"name": "ラ・エスペランサ〜プエルト・チアパス線（KA）",
+"color": "#267266",
+"text": "メキシコの鉄道で「KA線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea LA": {
+"name": "リオベルデ〜グランヘナルの昔の線（LA）",
+"color": "#7e931a",
+"text": "メキシコの鉄道で「LA線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea MA": {
+"name": "ヌエボ・キンテロ〜タムインの昔の線（MA）",
+"color": "#724226",
+"text": "メキシコの鉄道で「MA線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea MB": {
+"name": "アルタミラ〜エヒド・リカルド・フロレス・マゴン線（MB）",
+"color": "#28a362",
+"text": "メキシコの鉄道で「MB線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea MC": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea NA": {
+"name": "レフィネリア〜トラルネパントラ線（NA）",
+"color": "#304091",
+"text": "メキシコの鉄道で「NA線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea NBA": {
+"name": "リンコン・デ・タマヨ〜サン・ミゲル・オクトパン線（NBA）",
+"color": "#7a284c",
+"text": "メキシコの鉄道で「NBA線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea NC": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea ND": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Línea O": {
+"name": "シタクアロ〜マラバティオの昔の線（O）",
+"color": "#7a1e5d",
+"text": "メキシコの鉄道で「O線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea OA": {
+"name": "オカンポ〜ミネラル・デ・アンガンゲオの昔の線（OA）",
+"color": "#933887",
+"text": "メキシコの鉄道で「OA線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea P": {
+"name": "サン・ガブリエル〜ヒメネスの昔の線（P）",
+"color": "#578e29",
+"text": "メキシコの鉄道で「P線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea PA": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Línea PB": {
+"name": "エル・アラミト〜サン・フランシスコ・デル・オロの昔の線（PB）",
+"color": "#864a27",
+"text": "メキシコの鉄道で「PB線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea QA": {
+"name": "ラ・フンタ〜シウダー・フアレスの昔の線（QA）",
+"color": "#246b7e",
+"text": "メキシコの鉄道で「QA線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea RA": {
+"name": "アリエンデ〜シウダー・アクニャの昔の線（RA）",
+"color": "#317d2f",
+"text": "メキシコの鉄道で「RA線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea RB": {
+"name": "サビナス〜ヌエバ・ロシタの昔の線（RB）",
+"color": "#759c1b",
+"text": "メキシコの鉄道で「RB線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea RC": {
+"name": "バロテラン〜パラウ線（RC）",
+"color": "#168228",
+"text": "メキシコの鉄道で「RC線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea RD": {
+"name": "チワワの北の線（ラ・フンタ〜ヌエボ・カサス・グランデスほか・RD線）",
+"color": "#8a7a4a",
+"text": "北の山と牧場の地方を通る線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea RH": {
+"name": "パラウ〜ラス・エスペランサスの昔の線（RH）",
+"color": "#7a2847",
+"text": "メキシコの鉄道で「RH線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea RK": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea RL": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea SA": {
+"name": "プエブラ〜アピサコ線（SA）",
+"color": "#1ea0ad",
+"text": "メキシコの鉄道で「SA線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea SD": {
+"name": "コスコマテペク・デ・ブラボ〜コルドバの昔の線（SD）",
+"color": "#7e7224",
+"text": "メキシコの鉄道で「SD線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea SF": {
+"name": "ムニョス〜チグナウアパンの昔の線（SF）",
+"color": "#219f94",
+"text": "メキシコの鉄道で「SF線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TA": {
+"name": "エル・タホ〜エロイカ・ノガレス線（TA）",
+"color": "#2b9657",
+"text": "メキシコの鉄道で「TA線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TB": {
+"name": "カナネア〜エミリアノ・サパタ線（TB）",
+"color": "#892d44",
+"text": "メキシコの鉄道で「TB線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TC": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Línea TD": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea TE": {
+"name": "エルモシリョ〜エル・バヒオ線（TE）",
+"color": "#6e9e2d",
+"text": "メキシコの鉄道で「TE線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TF": {
+"name": "エンパルメ〜グアイマス線（TF）",
+"color": "#825216",
+"text": "メキシコの鉄道で「TF線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TG": {
+"name": "ウアタバンポ〜ナボホア線（TG）",
+"color": "#3d1b9c",
+"text": "メキシコの鉄道で「TG線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TH": {
+"name": "ナランホ〜グアサベ線（TH）",
+"color": "#227659",
+"text": "メキシコの鉄道で「TH線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TI": {
+"name": "クリアカン〜ナボラト線（TI）",
+"color": "#1a938f",
+"text": "メキシコの鉄道で「TI線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TJ": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Línea TK": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea TL": {
+"name": "フラク・ロス・ルイセニョレス〜アメカの昔の線（TL）",
+"color": "#385d93",
+"text": "メキシコの鉄道で「TL線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TM": {
+"name": "ラ・ベガ〜エトサトランの昔の線（TM）",
+"color": "#994532",
+"text": "メキシコの鉄道で「TM線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TO": {
+"name": "エル・パパロテ〜エルモシリョ線（TO）",
+"color": "#38937a",
+"text": "メキシコの鉄道で「TO線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea TP": {
+"name": "サンタ・テレサ・デ・ラ・クルス〜エル・バヒオ線（TP）",
+"color": "#43287a",
+"text": "メキシコの鉄道で「TP線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea VA": {
+"name": "クアウトラ〜イクスタパルカの昔の線（VA）",
+"color": "#3b9224",
+"text": "メキシコの鉄道で「VA線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea VB": {
+"name": "エミリアノ・サパタ〜シウダー・デ・ラファエル・ララ・グラハレス線（VB）",
+"color": "#1c867c",
+"text": "メキシコの鉄道で「VB線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea VC": {
+"name": "プエンテ・デ・イクストラ〜モモクスパン・ラ・カルカニャの昔の線（VC）",
+"color": "#4a8e29",
+"text": "メキシコの鉄道で「VC線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea VF": {
+"name": "オリエンタル〜テシウトランの昔の線（VF）",
+"color": "#8e5529",
+"text": "メキシコの鉄道で「VF線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea VI": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Línea VK": {
+"name": "リオ・デ・レメディオス〜サン・マテオ・ウイトシルシンゴ線（VK）",
+"color": "#5d2d89",
+"text": "メキシコの鉄道で「VK線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea VL": {
+"name": "アヤパンゴ〜サン・ラファエルの昔の線（VL）",
+"color": "#76752c",
+"text": "メキシコの鉄道で「VL線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea W": {
+"name": "パソ・デル・トロ〜アルバラドの昔の線（W）",
+"color": "#9b264a",
+"text": "メキシコの鉄道で「W線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea X": {
+"name": "テリエス〜トゥランシンゴの昔の線（X）",
+"color": "#8c3091",
+"text": "メキシコの鉄道で「X線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea XX": {
+"name": "オネイ〜タモスの昔の線（XX）",
+"color": "#825b2b",
+"text": "メキシコの鉄道で「XX線」と呼ばれる線です。いまは列車の走らない線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea YB": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea YH": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Línea YL": {
+"name": "トラルネパントラ〜メキシコシティ線（YL）",
+"color": "#386e93",
+"text": "メキシコの鉄道で「YL線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Línea ZA": {
+"name": "ミナティトラン〜コソレアカケ線（ZA）",
+"color": "#8e294e",
+"text": "メキシコの鉄道で「ZA線」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Maniobras del Tren Eléctrico Urbano": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Privada Aldama Interior": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Privada de la Morena": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Puente Río Atoyac": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal a Puerto Progreso": {
+"name": "マヤ鉄道 プログレソ港への線（工事中）",
+"color": "#3a9a7a",
+"text": "貨物を、ユカタン半島の港プログレソへつなぐための線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Ramal a refinería Dos Bocas": {
+"name": "ロベルト・アヤラ〜ドス・ボカス線（製油所への線・工事中）",
+"color": "#8a7a5a",
+"text": "タバスコ州の新しい製油所へ行く、貨物の線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Tren Ligero (Tasqueña → Xochimilco)": {
+"name": "メキシコシティ ライトレール（タスケーニャ〜ソチミルコ）",
+"color": "#1a6ab0",
+"text": "昔の路面電車の線を造り直した電車です。花の小舟で知られるソチミルコの水路へ行きます。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Tren Ligero Linea 1 (Periférico Sur → Auditorio)": {
+"name": "グアダラハラ ライトレール 1号線",
+"color": "#d0302a",
+"text": "1989年に開業した、街を南北に走る電車です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Tren Ligero Linea 2 (Juárez → Tetlán)": {
+"name": "グアダラハラ ライトレール 2号線",
+"color": "#2a9a4a",
+"text": "1994年に開業した、街の真ん中の地下を東西に走る電車です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Tren Ligero Linea 3 (Central de Autobuses →Arcos de Zapopan)": {
+"name": "グアダラハラ ライトレール 3号線",
+"color": "#c04a9a",
+"text": "2020年9月に開業した電車です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Tren Ligero de la Ciudad de México": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tren Turístico Puebla-Cholula": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Tren escénico": {
+"name": "道や公園になった昔の線（メキシコ）",
+"color": "#8a8078",
+"text": "いまは道や公園になっている、昔の線路の跡です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Tren ligero Texcoco-La Paz": {
+"name": "テスココ〜ラ・パス ライトレール（計画）",
+"color": "#8a9ac0",
+"text": "首都の東の町への電車の計画です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Tren ligero a Tlalpan": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Trenecito de La Encantada": {
+"name": "短い線・近道の線（メキシコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vía del Grasero": {
+"name": "工場への線・短い線（メキシコ）",
+"color": "#8a96a0",
+"text": "工場や鉱山への短い線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Vía del Tren Haroldito": {
+"name": "空港の乗り物・遊園地の列車など（メキシコ）",
+"color": "#8a96a0",
+"text": "メキシコシティの空港の無人の乗り物「アエロトレン」や、公園の小さな列車です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"Vías de Alpek": {
+"name": "工場への線・短い線（メキシコ）",
+"color": "#8a96a0",
+"text": "工場や鉱山への短い線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+},
+"ferrocarril de Ixmiquilpan": {
+"name": "そのほかの廃線（メキシコ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"vias del tren paso agua blanca": {
+"name": "工場への線・短い線（メキシコ）",
+"color": "#8a96a0",
+"text": "工場や鉱山への短い線です。",
+"src": [
+[
+"Rail transport in Mexico - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mexico"
+]
+]
+}
+},
+"stations": {
+"Observatorio": {
+"name": "オブセルバトリオ"
+},
+"Vasco de Quiroga": {
+"name": "バスコ・デ・キロガ"
+},
+"Santa Fe": {
+"name": "サンタ・フェ"
+},
+"Estacón Santa Fé": {
+"name": "エスタコン・サンタ・フェ"
+},
+"Lerma": {
+"name": "レルマ"
+},
+"Metepec": {
+"name": "メテペク"
+},
+"Toluca Centro": {
+"name": "トルカ・セントロ"
+},
+"Zinacantepec": {
+"name": "シナカンテペク"
+},
+"San Rafael": {
+"name": "サン・ラファエル"
+},
+"Tultitlán": {
+"name": "トゥルティトラン"
+},
+"CETRAM Suburbano Cuautitlán": {
+"name": "セトラム・スブルバノ・クアウティトラン"
+},
+"Cuautitlán": {
+"name": "クアウティトラン"
+},
+"Lechería": {
+"name": "レチェリア"
+},
+"Tlalnepantla": {
+"name": "トラルネパントラ"
+},
+"Fortuna": {
+"name": "フォルトゥナ"
+},
+"Buenavista": {
+"name": "ブエナビスタ"
+},
+"La Paz": {
+"name": "ラ・パス"
+},
+"Los Reyes": {
+"name": "ロス・レイェス"
+},
+"Santa Marta": {
+"name": "サンタ・マルタ"
+},
+"Acatitla": {
+"name": "アカティトラ"
+},
+"Peñón Viejo": {
+"name": "ペニョン・ビエホ"
+},
+"Guelatao": {
+"name": "ゲラタオ"
+},
+"Tepalcates": {
+"name": "テパルカテス"
+},
+"Canal de San Juan": {
+"name": "カナル・デ・サン・フアン"
+},
+"Agrícola Oriental": {
+"name": "アグリコラ・オリエンタル"
+},
+"Pantitlán": {
+"name": "パンティトラン"
+},
+"Guerrero": {
+"name": "ゲレロ"
+},
+"Garibaldi/Lagunilla": {
+"name": "ガリバルディ・ラグニリャ"
+},
+"Lagunilla": {
+"name": "ラグニリャ"
+},
+"Tepito": {
+"name": "テピト"
+},
+"Morelos": {
+"name": "モレロス"
+},
+"San Lázaro": {
+"name": "サン・ラサロ"
+},
+"Ricardo Flores Magón": {
+"name": "リカルド・フロレス・マゴン"
+},
+"Romero Rubio": {
+"name": "ロメロ・ルビオ"
+},
+"Oceanía": {
+"name": "オセアニア"
+},
+"Deportivo Oceanía": {
+"name": "デポルティボ・オセアニア"
+},
+"Bosque de Aragón": {
+"name": "ボスケ・デ・アラゴン"
+},
+"Villa de Aragón": {
+"name": "ビリャ・デ・アラゴン"
+},
+"Nezahualcóyotl": {
+"name": "ネサウアルコヨトル"
+},
+"Impulsora": {
+"name": "インプルソラ"
+},
+"Río de Remedios": {
+"name": "リオ・デ・レメディオス"
+},
+"Múzquiz": {
+"name": "ムスキス"
+},
+"Ecatepec": {
+"name": "エカテペク"
+},
+"Olímpica": {
+"name": "オリンピカ"
+},
+"Plaza Aragón": {
+"name": "アラゴン広場"
+},
+"Ciudad Azteca": {
+"name": "シウダド・アステカ"
+},
+"Estación Villa Reyes": {
+"name": "ビリャ・レイェス駅"
+},
+"Antigua Estacion de Ferrocariles de Rio Bravo": {
+"name": "フェロカリレス・デ・リオ・ブラボ（旧駅）"
+},
+"Los Aldama": {
+"name": "ロス・アルダマ"
+},
+"Los Herreras": {
+"name": "ロス・エレラス"
+},
+"Estación Pakal-Ná": {
+"name": "パカル・ナ駅"
+},
+"Estación Salto de Agua": {
+"name": "サルト・デ・アグア駅"
+},
+"Estación Pino Suárez": {
+"name": "ピノ・スアレス駅"
+},
+"Estación de Ferrocarril Teapa": {
+"name": "フェロカリル・テアパ駅"
+},
+"Estación Juárez": {
+"name": "フアレス駅"
+},
+"Estación Roberto Ayala": {
+"name": "ロベルト・アヤラ駅"
+},
+"Estación Las Choapas": {
+"name": "ラス・チョアパス駅"
+},
+"Estación Cuichapa": {
+"name": "クイチャパ駅"
+},
+"Estación Coatzacoalcos": {
+"name": "コアトサコアルコス駅"
+},
+"José Cuervo Express": {
+"name": "ホセ・クエルボ・エクスプレス"
+},
+"Las Juntas": {
+"name": "ラス・フンタス"
+},
+"Acueducto": {
+"name": "アクエドゥクト"
+},
+"Jalisco 200 Años": {
+"name": "ハリスコ・200・アニョス"
+},
+"Real del Valle": {
+"name": "レアル・デル・バリエ"
+},
+"Estación La Capilla": {
+"name": "ラ・カピリャ駅"
+},
+"Concepción del Valle": {
+"name": "コンセプシオン・デル・バリエ"
+},
+"El Cuervo": {
+"name": "エル・クエルボ"
+},
+"Lomas del Sur": {
+"name": "ロマス・デル・南"
+},
+"CUTLAJO": {
+"name": "クトラホ"
+},
+"Tlajomulco Centro": {
+"name": "トラホムルコ・セントロ"
+},
+"Antigua estación de Zacoalco": {
+"name": "サコアルコ（旧駅）"
+},
+"Antigüa Estación de Tren": {
+"name": "アンティグア・駅・デ・トレン"
+},
+"Estación Ciudad Hidalgo": {
+"name": "シウダド・イダルゴ駅"
+},
+"Comaltitlán": {
+"name": "コマルティトラン"
+},
+"Estación Tonalá": {
+"name": "トナラ駅"
+},
+"Estación Arriaga": {
+"name": "アリアガ駅"
+},
+"Estación Chahuites": {
+"name": "チャウイテス駅"
+},
+"Estación Reforma de Pineda": {
+"name": "レフォルマ・デ・ピネダ駅"
+},
+"Estación Unión Hidalgo": {
+"name": "ウニオン・イダルゴ駅"
+},
+"Estación Juchitán": {
+"name": "フチタン駅"
+},
+"Estación El Espinal": {
+"name": "エル・エスピナル駅"
+},
+"Antigua Estación Ferrocarril de Taretan": {
+"name": "フェロカリル・デ・タレタン（旧駅）"
+},
+"Nueva Italia": {
+"name": "ヌエバ・イタリア"
+},
+"Pátzcuaro": {
+"name": "パトスクアロ"
+},
+"Antigua Estación de Tren": {
+"name": "（旧駅）"
+},
+"Estación Queréndaro": {
+"name": "ケレンダロ駅"
+},
+"Tepetitlan": {
+"name": "テペティトラン"
+},
+"Salvatierra": {
+"name": "サルバティエラ"
+},
+"Los Mochis": {
+"name": "ロス・モチス"
+},
+"El Fuerte Station": {
+"name": "エル・フエルテ・スタティオン"
+},
+"Los Pozos": {
+"name": "ロス・ポソス"
+},
+"El Descanso": {
+"name": "エル・デスカンソ"
+},
+"Jesús Cruz": {
+"name": "ヘスス・クルス"
+},
+"Tacuina": {
+"name": "タクイナ"
+},
+"Julio Ornelas": {
+"name": "フリオ・オルネラス"
+},
+"Temoris": {
+"name": "テモリス"
+},
+"Estación Irigoyen": {
+"name": "イリゴイェン駅"
+},
+"Bahuichivo": {
+"name": "バウイチボ"
+},
+"Estación Cuiteco": {
+"name": "クイテコ駅"
+},
+"Estación Chihuahuicame": {
+"name": "チウアウイカメ駅"
+},
+"Posada Barrancas": {
+"name": "ポサダ・バランカス"
+},
+"Estación Divisadero": {
+"name": "ディビサデロ駅"
+},
+"Estación Pitorreal": {
+"name": "ピトレアル駅"
+},
+"Estación Federico Lopez": {
+"name": "フェデリコ・ロペス駅"
+},
+"Creel": {
+"name": "クレル"
+},
+"San Juanito": {
+"name": "サン・フアニト"
+},
+"Cuauhtémoc Station": {
+"name": "クアウテモク・スタティオン"
+},
+"Cuauhtémoc": {
+"name": "クアウテモク"
+},
+"Patio de ferrocarril de Chihuahua (pasajeros)": {
+"name": "パティオ・デ・フェロカリル・デ・チウアウア"
+},
+"Apan": {
+"name": "アパン"
+},
+"Guadalupe": {
+"name": "グアダルペ"
+},
+"Agua Zarca": {
+"name": "アグア・サルカ"
+},
+"Benjamín Hill": {
+"name": "ベンハミン・イル"
+},
+"Calera": {
+"name": "カレラ"
+},
+"Camou": {
+"name": "カモウ"
+},
+"Carbó": {
+"name": "カルボ"
+},
+"Casita": {
+"name": "カシタ"
+},
+"Ciudad Industrial": {
+"name": "シウダド・インドゥストリアル"
+},
+"Cumeral": {
+"name": "クメラル"
+},
+"Dynatech": {
+"name": "ディナテチ"
+},
+"Encina": {
+"name": "エンシナ"
+},
+"Hermosillo": {
+"name": "エルモシリョ"
+},
+"Imuris": {
+"name": "イムリス"
+},
+"Llano": {
+"name": "リャノ"
+},
+"Magdalena": {
+"name": "マグダレナ"
+},
+"Nogales": {
+"name": "ノガレス"
+},
+"Ortiz": {
+"name": "オルティス"
+},
+"Pesqueira": {
+"name": "ペスケイラ"
+},
+"Pierson": {
+"name": "ピエルソン"
+},
+"Poza": {
+"name": "ポサ"
+},
+"Querobabi": {
+"name": "ケロバビ"
+},
+"Selva": {
+"name": "セルバ"
+},
+"Vega": {
+"name": "ベガ"
+},
+"Willard": {
+"name": "ウイリャルド"
+},
+"Zamora": {
+"name": "サモラ"
+},
+"Acaponeta": {
+"name": "アカポネタ"
+},
+"Compostela": {
+"name": "コンポステーラ"
+},
+"Tetitlan": {
+"name": "テティトラン"
+},
+"Ahuacatlán": {
+"name": "アウアカトラン"
+},
+"Ixtlán del Río": {
+"name": "イクストラン・デル・リオ"
+},
+"Barrancas": {
+"name": "バランカス"
+},
+"Tequila": {
+"name": "テキラ"
+},
+"Amatitlán": {
+"name": "アマティトラン"
+},
+"Cueyamil": {
+"name": "クエヤミル"
+},
+"La Loma": {
+"name": "ラ・ロマ"
+},
+"Estación Teyahualco": {
+"name": "テヤウアルコ駅"
+},
+"Teyahualco": {
+"name": "テヤウアルコ"
+},
+"Prados Sur": {
+"name": "プラドス・南"
+},
+"Cajiga": {
+"name": "カヒガ"
+},
+"Pascualitos": {
+"name": "パスクアリトス"
+},
+"Cerro Prieto": {
+"name": "セロ・プリエト"
+},
+"Delta": {
+"name": "デルタ"
+},
+"Victoria": {
+"name": "ビクトリア"
+},
+"Coahuila": {
+"name": "コアウイラ"
+},
+"Rito": {
+"name": "リト"
+},
+"El Doctor": {
+"name": "エル・ドクトル"
+},
+"Los Pioneros": {
+"name": "ロス・ピオネロス"
+},
+"Sanchez Islas": {
+"name": "サンチェス・イスラス"
+},
+"Torres B": {
+"name": "トレス・B"
+},
+"Lopez Callada": {
+"name": "ロペス・カリャダ"
+},
+"Gustavo Sotelo": {
+"name": "グスタボ・ソテロ"
+},
+"Puerto Peñasco": {
+"name": "プエルト・ペニャスコ"
+},
+"Irigoyen": {
+"name": "イリゴイェン"
+},
+"Almejas": {
+"name": "アルメハス"
+},
+"Las Enchilayas": {
+"name": "ラス・エンチラヤス"
+},
+"El Coyote": {
+"name": "エル・コヨテ"
+},
+"Los Sapos": {
+"name": "ロス・サポス"
+},
+"Caborca": {
+"name": "カボルカ"
+},
+"Pitiquito": {
+"name": "ピティキト"
+},
+"La Ventana": {
+"name": "ラ・ベンタナ"
+},
+"La Verbena": {
+"name": "ラ・ベルベナ"
+},
+"Trincheras": {
+"name": "トリンチェラス"
+},
+"Ruiz Diaz": {
+"name": "ルイス・ディアス"
+},
+"Tijuana": {
+"name": "ティフアナ"
+},
+"García": {
+"name": "ガルシア"
+},
+"Valle Redondo": {
+"name": "バリエ・レドンド"
+},
+"Tecate": {
+"name": "テカテ"
+},
+"Estación Salina Cruz": {
+"name": "サリナ・クルス駅"
+},
+"Estación Tehuantepec": {
+"name": "テウアンテペク駅"
+},
+"Estación Comitancillo": {
+"name": "コミタンシリョ駅"
+},
+"Estación Ixtepec": {
+"name": "イクステペク駅"
+},
+"Estación Nizanda": {
+"name": "ニサンダ駅"
+},
+"Estación Chivela": {
+"name": "チベラ駅"
+},
+"Estación Matías Romero": {
+"name": "マティアス・ロメロ駅"
+},
+"Estación Mogoñé": {
+"name": "モゴニェ駅"
+},
+"Estación Donají": {
+"name": "ドナヒ駅"
+},
+"Estación Jesús Carranza": {
+"name": "ヘスス・カランサ駅"
+},
+"Estación Medias Aguas": {
+"name": "メディアス・アグアス駅"
+},
+"Estación Jáltipan": {
+"name": "ハルティパン駅"
+},
+"Estación Cancún": {
+"name": "カンクン駅"
+},
+"Estación Chichen-Itzá": {
+"name": "チチェン・イトサ駅"
+},
+"Estación Felipe Carrillo Puerto": {
+"name": "フェリペ・カリリョ・プエルト駅"
+},
+"Estación Izamal": {
+"name": "イサマル駅"
+},
+"Estación Leona Vicario": {
+"name": "レオナ・ビカリオ駅"
+},
+"Estación Limones/Chacchoben": {
+"name": "リモネス駅・チャクチョベン"
+},
+"Estación Nuevo Xcán": {
+"name": "ヌエボ・スカン駅"
+},
+"Estación Playa del Carmen": {
+"name": "プラヤ・デル・カルメン駅"
+},
+"Estación Puerto Morelos": {
+"name": "プエルト・モレロス駅"
+},
+"Estación Tulum": {
+"name": "トゥルム駅"
+},
+"Estación Tulúm Aeropuerto": {
+"name": "トゥルム・空港駅"
+},
+"Estación Valladolid": {
+"name": "バリャドリード駅"
+},
+"Estación Tixkokob": {
+"name": "ティクスココブ駅"
+},
+"Estación Teya-Mérida": {
+"name": "テヤ・メリダ駅"
+},
+"Estación Umán": {
+"name": "ウマン駅"
+},
+"Estación Maxcanú": {
+"name": "マクスカヌ駅"
+},
+"Estación Calkiní": {
+"name": "カルキニ駅"
+},
+"Estación Hecelchakán": {
+"name": "エセルチャカン駅"
+},
+"Estación Tenabo": {
+"name": "テナボ駅"
+},
+"Estación Campeche": {
+"name": "カンペチェ駅"
+},
+"Estación Edzná": {
+"name": "エドスナ駅"
+},
+"Estación Bacalar": {
+"name": "バカラル駅"
+},
+"Estación Chetumal Aeropuerto": {
+"name": "チェトゥマル・空港駅"
+},
+"Estación Nicolás Bravo / Kohunlich": {
+"name": "ニコラス・ブラボ駅・コウンリチ"
+},
+"Estación Xpujil": {
+"name": "スプヒル駅"
+},
+"Estación Carrillo Puerto": {
+"name": "カリリョ・プエルト駅"
+},
+"Estación Calakmul": {
+"name": "カラクムル駅"
+},
+"Estación Centenario": {
+"name": "センテナリオ駅"
+},
+"Estación Escárcega": {
+"name": "エスカルセガ駅"
+},
+"Estación Boca del Cerro": {
+"name": "ボカ・デル・セロ駅"
+},
+"Estación Candelaria": {
+"name": "カンデラリア駅"
+},
+"Estación El Triunfo": {
+"name": "エル・トリウンフォ駅"
+},
+"Estación Palenque": {
+"name": "パレンケ駅"
+},
+"Estación Tenosique": {
+"name": "テノシケ駅"
+},
+"Mactún": {
+"name": "マクトゥン"
+},
+"Pénjamo": {
+"name": "ペンハモ"
+},
+"Terminal 1": {
+"name": "ターミナル・1"
+},
+"Terminal 2": {
+"name": "ターミナル・2"
+},
+"AIFA/FAIA": {
+"name": "アイファ・ファイア"
+},
+"Xaltocan": {
+"name": "サルトカン"
+},
+"Estación Pachuca": {
+"name": "パチュカ駅"
+},
+"Estación Jagüey de Téllez": {
+"name": "ハグエイ・デ・テリエス駅"
+},
+"Estación Platah": {
+"name": "プラタ駅"
+},
+"Estación Empalme del Rey": {
+"name": "エンパルメ・デル・レイ駅"
+},
+"Estación Tizayuca": {
+"name": "ティサユカ駅"
+},
+"Estación Huitzila": {
+"name": "ウイトシラ駅"
+},
+"Estación Xolox": {
+"name": "ソロクス駅"
+},
+"Estación Xaltocan II": {
+"name": "サルトカン・II駅"
+},
+"Estación Tula": {
+"name": "トゥラ駅"
+},
+"Estación San Juan del Río": {
+"name": "サン・フアン・デル・リオ駅"
+},
+"Estación El Marqués": {
+"name": "エル・マルケス駅"
+},
+"Estación Salamanca": {
+"name": "サラマンカ駅"
+},
+"Valladolid": {
+"name": "バリャドリード"
+},
+"Antigua Estacion de Amecameca": {
+"name": "アメカメカ（旧駅）"
+},
+"El Rosario": {
+"name": "エル・ロサリオ"
+},
+"Zaragoza": {
+"name": "サラゴサ"
+},
+"Gómez Farías": {
+"name": "ゴメス・ファリアス"
+},
+"Boulevard Puerto Aéreo": {
+"name": "ボウレバルド・プエルト・アエレオ"
+},
+"Balbuena": {
+"name": "バルブエナ"
+},
+"Moctezuma": {
+"name": "モクテスマ"
+},
+"Candelaria L1": {
+"name": "カンデラリア・L1"
+},
+"Merced": {
+"name": "メルセド"
+},
+"Pino Suárez": {
+"name": "ピノ・スアレス"
+},
+"Isabel la Católica": {
+"name": "イサベル・ラ・カトリカ"
+},
+"Salto del Agua": {
+"name": "サルト・デル・アグア"
+},
+"Balderas": {
+"name": "バルデラス"
+},
+"Insurgentes": {
+"name": "インスルヘンテス"
+},
+"Sevilla": {
+"name": "セビリア"
+},
+"Chapultepec": {
+"name": "チャプルテペク"
+},
+"Juanacatlán": {
+"name": "フアナカトラン"
+},
+"Tacubaya (Línea 1)": {
+"name": "タクバヤ"
+},
+"Del Golfo": {
+"name": "デル・ゴルフォ"
+},
+"Félix U. Gomez": {
+"name": "フェリクス・U・ゴメス"
+},
+"Arena Monterrey": {
+"name": "アレナ・モンテレイ"
+},
+"Y Griega": {
+"name": "Y・グリエガ"
+},
+"Eloy Cavazos": {
+"name": "エロイ・カバソス"
+},
+"Lerdo de Tejada": {
+"name": "レルド・デ・テハダ"
+},
+"Exposición": {
+"name": "エクスポシシオン"
+},
+"Central": {
+"name": "中央"
+},
+"Edison": {
+"name": "エディソン"
+},
+"Hospital": {
+"name": "病院"
+},
+"Simón Bolívar": {
+"name": "シモン・ボリバル"
+},
+"Mitras": {
+"name": "ミトラス"
+},
+"Alfonso Reyes": {
+"name": "アルフォンソ・レイェス"
+},
+"Penitenciaría": {
+"name": "ペニテンシアリア"
+},
+"Aztlán": {
+"name": "アストラン"
+},
+"Unidad Modelo": {
+"name": "ウニダド・モデロ"
+},
+"San Bernabé": {
+"name": "サン・ベルナベ"
+},
+"Talleres": {
+"name": "タリエレス"
+},
+"Periférico Sur": {
+"name": "ペリフェリコ・南"
+},
+"Auditorio": {
+"name": "アウディトリオ"
+},
+"Mixcoac": {
+"name": "ミクスコアク"
+},
+"Insurgentes Sur": {
+"name": "インスルヘンテス・南"
+},
+"Hospital 20 de Noviembre": {
+"name": "20・デ・ノビエンブレ病院"
+},
+"Zapata": {
+"name": "サパタ"
+},
+"Parque de los Venados": {
+"name": "ロス・ベナドス公園"
+},
+"Eje Central": {
+"name": "エヘ・中央"
+},
+"Ermita": {
+"name": "エルミタ"
+},
+"Mexicaltzingo": {
+"name": "メクシカルトシンゴ"
+},
+"Atlalilco": {
+"name": "アトラリルコ"
+},
+"Culhuacán": {
+"name": "クルアカン"
+},
+"San Andrés Tomatlán": {
+"name": "サン・アンドレス・トマトラン"
+},
+"Lomas Estrella": {
+"name": "ロマス・エストレリャ"
+},
+"Calle 11": {
+"name": "11通り"
+},
+"Periférico Oriente": {
+"name": "ペリフェリコ・オリエンテ"
+},
+"Tezonco": {
+"name": "テソンコ"
+},
+"Olivos": {
+"name": "オリボス"
+},
+"Nopalera": {
+"name": "ノパレラ"
+},
+"Zapotitlán": {
+"name": "サポティトラン"
+},
+"Tlaltenco": {
+"name": "トラルテンコ"
+},
+"Tláhuac": {
+"name": "トラウアク"
+},
+"Valentín Campa": {
+"name": "バレンティン・カンパ"
+},
+"Álvaro Obregón": {
+"name": "アルバロ・オブレゴン"
+},
+"Observatorio L12": {
+"name": "オブセルバトリオ・L12"
+},
+"Cuatro Caminos": {
+"name": "クアトロ・カミノス"
+},
+"Panteones": {
+"name": "パンテオネス"
+},
+"Tacuba": {
+"name": "タクバ"
+},
+"Cuitláhuac": {
+"name": "クイトラウアク"
+},
+"Popotla": {
+"name": "ポポトラ"
+},
+"Colegio Militar": {
+"name": "コレヒオ・ミリタル"
+},
+"Normal": {
+"name": "ノルマル"
+},
+"San Cosme": {
+"name": "サン・コスメ"
+},
+"Revolución": {
+"name": "レボルシオン"
+},
+"Hidalgo": {
+"name": "イダルゴ"
+},
+"Bellas Artes": {
+"name": "ベリャス・アルテス"
+},
+"Allende": {
+"name": "アリエンデ"
+},
+"Zócalo/Tenochtitlan": {
+"name": "ソカロ・テノチティトラン"
+},
+"San Antonio Abad": {
+"name": "サン・アントニオ・アバド"
+},
+"Chabacano L2": {
+"name": "チャバカノ・L2"
+},
+"Viaducto": {
+"name": "ビアドゥクト"
+},
+"Xola": {
+"name": "ソラ"
+},
+"Villa de Cortés": {
+"name": "ビリャ・デ・コルテス"
+},
+"Nativitas": {
+"name": "ナティビタス"
+},
+"Portales": {
+"name": "ポルタレス"
+},
+"General Anaya": {
+"name": "ヘネラル・アナヤ"
+},
+"Tasqueña": {
+"name": "タスケニャ"
+},
+"Regina": {
+"name": "レヒナ"
+},
+"Niños Heroes": {
+"name": "ニニョス・エロエス"
+},
+"Universidad": {
+"name": "大学"
+},
+"Anáhuac": {
+"name": "アナウアク"
+},
+"San Nicolás": {
+"name": "サン・ニコラス"
+},
+"Santiago Tapia": {
+"name": "サンティアゴ・タピア"
+},
+"Sendero": {
+"name": "センデロ"
+},
+"Alameda": {
+"name": "アラメダ"
+},
+"Fundadores": {
+"name": "フンダドレス"
+},
+"Padre Mier": {
+"name": "パドレ・ミエル"
+},
+"General I. Zaragoza": {
+"name": "ヘネラル・I・サラゴサ"
+},
+"Indios Verdes": {
+"name": "インディオス・ベルデス"
+},
+"Deportivo 18 de Marzo": {
+"name": "デポルティボ・18・デ・マルソ"
+},
+"Potrero": {
+"name": "ポトレロ"
+},
+"La Raza": {
+"name": "ラ・ラサ"
+},
+"Tlatelolco": {
+"name": "トラテロルコ"
+},
+"Juárez": {
+"name": "フアレス"
+},
+"Niños Héroes": {
+"name": "ニニョス・エロエス"
+},
+"Hospital General": {
+"name": "ヘネラル病院"
+},
+"Centro Médico": {
+"name": "セントロ・メディコ"
+},
+"Etiopía/Plaza de la Transparencia": {
+"name": "エティオピア・ラ・トランスパレンシア広場"
+},
+"Eugenia": {
+"name": "エウヘニア"
+},
+"División del Norte": {
+"name": "ディビシオン・デル・北"
+},
+"Coyoacán": {
+"name": "コヨアカン"
+},
+"Viveros-Derechos Humanos": {
+"name": "ビベロス・デレチョス・ウマノス"
+},
+"Miguel Ángel de Quevedo": {
+"name": "ミゲル・アンヘル・デ・ケベド"
+},
+"Copilco": {
+"name": "コピルコ"
+},
+"Santa Lucía": {
+"name": "サンタ・ルシア"
+},
+"Colonia Obrera": {
+"name": "コロニア・オブレラ"
+},
+"Félix U. Gómez": {
+"name": "フェリクス・U・ゴメス"
+},
+"Metalúrgicos": {
+"name": "メタルルヒコス"
+},
+"Moderna": {
+"name": "モデルナ"
+},
+"Ruiz Cortinez": {
+"name": "ルイス・コルティネス"
+},
+"Los Ángeles": {
+"name": "ロス・アンヘレス"
+},
+"Hospital Metropolitano": {
+"name": "メトロポリタノ病院"
+},
+"Martín Carrera": {
+"name": "マルティン・カレラ"
+},
+"Talismán": {
+"name": "タリスマン"
+},
+"Bondojito": {
+"name": "ボンドヒト"
+},
+"Consulado L4": {
+"name": "コンスラド・L4"
+},
+"Canal del Norte": {
+"name": "カナル・デル・北"
+},
+"Candelaria L4": {
+"name": "カンデラリア・L4"
+},
+"Fray Servando": {
+"name": "フライ・セルバンド"
+},
+"Jamaica": {
+"name": "ハマイカ"
+},
+"Santa Anita": {
+"name": "サンタ・アニタ"
+},
+"Ginecología": {
+"name": "ヒネコロヒア"
+},
+"Barrio Antiguo": {
+"name": "バリオ・旧"
+},
+"Macroplaza": {
+"name": "マクロプラサ"
+},
+"Puente del Papa": {
+"name": "プエンテ・デル・パパ"
+},
+"Serafin Pena": {
+"name": "セラフィン・ペナ"
+},
+"Fuerza Civil": {
+"name": "フエルサ・シビル"
+},
+"Obispado / Torre Rise": {
+"name": "オビスパド・トレ・リセ"
+},
+"Pablo G. Garza": {
+"name": "パブロ・G・ガルサ"
+},
+"Politécnico": {
+"name": "ポリテクニコ"
+},
+"Instituto del Petróleo": {
+"name": "インスティトゥト・デル・ペトロレオ"
+},
+"Autobuses del Norte": {
+"name": "アウトブセス・デル・北"
+},
+"Misterios": {
+"name": "ミステリオス"
+},
+"Valle Gómez": {
+"name": "バリエ・ゴメス"
+},
+"Consulado L5": {
+"name": "コンスラド・L5"
+},
+"Eduardo Molina": {
+"name": "エドゥアルド・モリナ"
+},
+"Aragón": {
+"name": "アラゴン"
+},
+"Terminal Aérea": {
+"name": "ターミナル・アエレア"
+},
+"Hangares": {
+"name": "アンガレス"
+},
+"La Villa-Basílica": {
+"name": "ラ・ビリャ・バシリカ"
+},
+"Lindavista": {
+"name": "リンダビスタ"
+},
+"Vallejo": {
+"name": "バリエホ"
+},
+"Norte 45": {
+"name": "北・45"
+},
+"Ferrería/Arena Ciudad de México": {
+"name": "フェレリア・アレナ・シウダド・デ・メクシコ"
+},
+"UAM-Azcapotzalco": {
+"name": "ウアム・アスカポトサルコ"
+},
+"Tezozómoc": {
+"name": "テソソモク"
+},
+"Arco Vial": {
+"name": "アルコ・ビアル"
+},
+"Apodaca": {
+"name": "アポダカ"
+},
+"Concordia": {
+"name": "コンコルディア"
+},
+"El Milagro": {
+"name": "エル・ミラグロ"
+},
+"Isidro Sepúlveda": {
+"name": "イシドロ・セプルベダ"
+},
+"La Fe": {
+"name": "ラ・フェ"
+},
+"La Talaverna": {
+"name": "ラ・タラベルナ"
+},
+"La Victoria": {
+"name": "ラ・ビクトリア"
+},
+"Bonifacio Salinas": {
+"name": "ボニファシオ・サリナス"
+},
+"Libertad": {
+"name": "リベルタド"
+},
+"Churubusco": {
+"name": "チュルブスコ"
+},
+"Parque Fundidora": {
+"name": "フンディドラ公園"
+},
+"Aquiles Serdán": {
+"name": "アキレス・セルダン"
+},
+"Camarones": {
+"name": "カマロネス"
+},
+"Refinería": {
+"name": "レフィネリア"
+},
+"San Joaquín": {
+"name": "サン・ホアキン"
+},
+"Polanco": {
+"name": "ポランコ"
+},
+"Constituyentes": {
+"name": "コンスティトゥイェンテス"
+},
+"Tacubaya (Línea 7)": {
+"name": "タクバヤ"
+},
+"San Pedro de los Pinos": {
+"name": "サン・ペドロ・デ・ロス・ピノス"
+},
+"San Antonio": {
+"name": "サン・アントニオ"
+},
+"Barranca del Muerto": {
+"name": "バランカ・デル・ムエルト"
+},
+"San Juan de Letrán": {
+"name": "サン・フアン・デ・レトラン"
+},
+"Doctores": {
+"name": "ドクトレス"
+},
+"Obrera": {
+"name": "オブレラ"
+},
+"Chabacano": {
+"name": "チャバカノ"
+},
+"La Viga": {
+"name": "ラ・ビガ"
+},
+"Coyuya": {
+"name": "コユヤ"
+},
+"Iztacalco": {
+"name": "イスタカルコ"
+},
+"Apatlaco": {
+"name": "アパトラコ"
+},
+"Aculco": {
+"name": "アクルコ"
+},
+"Escuadrón 201": {
+"name": "エスクアドロン・201"
+},
+"Iztapalapa": {
+"name": "イスタパラパ"
+},
+"Cerro de la Estrella": {
+"name": "セロ・デ・ラ・エストレリャ"
+},
+"UAM-I": {
+"name": "ウアム・I"
+},
+"Constitución de 1917": {
+"name": "コンスティトゥシオン・デ・1917"
+},
+"Tacubaya (Línea 9)": {
+"name": "タクバヤ"
+},
+"Patriotismo": {
+"name": "パトリオティスモ"
+},
+"Chilpancingo": {
+"name": "チルパンシンゴ"
+},
+"Lázaro Cárdenas": {
+"name": "ラサロ・カルデナス"
+},
+"Mixiuhca": {
+"name": "ミクシウカ"
+},
+"Velódromo": {
+"name": "ベロドロモ"
+},
+"Ciudad Deportiva": {
+"name": "シウダド・デポルティバ"
+},
+"Puebla": {
+"name": "プエブラ"
+},
+"Biciescuela Miguel Hidalgo": {
+"name": "ビシエスクエラ・ミゲル・イダルゴ"
+},
+"Empalme Purísima": {
+"name": "エンパルメ・プリシマ"
+},
+"Antigua Estación de San Antonio Nanahuatípam": {
+"name": "サン・アントニオ・ナナウアティパム（旧駅）"
+},
+"Antigua estación del tren de Tecomavaca": {
+"name": "テコマバカ（旧駅）"
+},
+"Estación de Tecamachalco (abandoned)": {
+"name": "テカマチャルコ駅"
+},
+"Campeche": {
+"name": "カンペチェ"
+},
+"Antigua Estación de San Andrés Tuxtla": {
+"name": "サン・アンドレス・トゥクストラ（旧駅）"
+},
+"Antigua estación del ferrocarril San Antonio": {
+"name": "サン・アントニオ（旧駅）"
+},
+"Estación Tarecuato (abandoned)": {
+"name": "タレクアト駅"
+},
+"Estación Mercado (abandoned)": {
+"name": "メルカド駅"
+},
+"Estación Guascaro (abandoned)": {
+"name": "グアスカロ駅"
+},
+"Estación Angel (abandoned)": {
+"name": "アンヘル駅"
+},
+"Estación La Soldedad (abandoned)": {
+"name": "ラ・ソルデダド駅"
+},
+"Estación Guaracha (abandoned)": {
+"name": "グアラチャ駅"
+},
+"Estación Moreno (abandoned)": {
+"name": "モレノ駅"
+},
+"Estación Chavinda (abandoned)": {
+"name": "チャビンダ駅"
+},
+"Estación de Atotonilco el Alto": {
+"name": "アトトニルコ・エル・アルト駅"
+},
+"Estación Río Hondo": {
+"name": "リオ・オンド駅"
+},
+"Jajalpa": {
+"name": "ハハルパ"
+},
+"Estación de El Oro (abandoned)": {
+"name": "エル・オロ駅"
+},
+"Estación Ferrocarril Zitácuaro": {
+"name": "フェロカリル・シタクアロ駅"
+},
+"Hueyotlipan - Mercado Hidalgo": {
+"name": "ウエヨトリパン・メルカド・イダルゴ"
+},
+"El Tajo": {
+"name": "エル・タホ"
+},
+"Calabazas": {
+"name": "カラバサス"
+},
+"Vigia": {
+"name": "ビヒア"
+},
+"Esqueda": {
+"name": "エスケダ"
+},
+"Fronteras": {
+"name": "フロンテラス"
+},
+"Cima": {
+"name": "シマ"
+},
+"Cabullona": {
+"name": "カブリョナ"
+},
+"Empalme Agua Prieta": {
+"name": "エンパルメ・アグア・プリエタ"
+},
+"La Calera": {
+"name": "ラ・カレラ"
+},
+"Mina de Oro": {
+"name": "ミナ・デ・オロ"
+},
+"Villa Verde": {
+"name": "ビリャ・ベルデ"
+},
+"Del Rio": {
+"name": "デル・リオ"
+},
+"Sauceda": {
+"name": "サウセダ"
+},
+"Molina": {
+"name": "モリナ"
+},
+"La Bota": {
+"name": "ラ・ボタ"
+},
+"Zorrilla": {
+"name": "ソリリャ"
+},
+"Santa Cruz": {
+"name": "サンタ・クルス"
+},
+"Martinez": {
+"name": "マルティネス"
+},
+"Santa Barbara": {
+"name": "サンタ・バルバラ"
+},
+"Mascareñas": {
+"name": "マスカレニャス"
+},
+"Portezuelo": {
+"name": "ポルテスエロ"
+},
+"Cananea": {
+"name": "カナネア"
+},
+"Agua Prieta": {
+"name": "アグア・プリエタ"
+},
+"Huatabampo": {
+"name": "ウアタバンポ"
+},
+"Estación de El Refugio": {
+"name": "エル・レフヒオ駅"
+},
+"Estación de La Vega": {
+"name": "ラ・ベガ駅"
+},
+"Estación de Ameca": {
+"name": "アメカ駅"
+},
+"Estación de Ahualulco": {
+"name": "アウアルルコ駅"
+},
+"Estación de Etzatlán": {
+"name": "エトサトラン駅"
+},
+"Antigua Estación de Ferrocarril de Cuautlixco": {
+"name": "クアウトリクスコ（旧駅）"
+},
+"Antigua Estación de Ferrocarril de Yecapixtla": {
+"name": "イェカピクストラ（旧駅）"
+},
+"Antigua Estación de Ferrocarril Cascada (Atlatlahucan)": {
+"name": "カスカダ（旧駅）"
+},
+"La Unión": {
+"name": "ラ・ウニオン"
+},
+"Beneficencia": {
+"name": "ベネフィセンシア"
+},
+"Antigua Estación de Ferrocarril Calderón": {
+"name": "カルデロン（旧駅）"
+},
+"Antigua Estación de Ferrocarril de Tlaltizapán": {
+"name": "トラルティサパン（旧駅）"
+},
+"Cholula": {
+"name": "チョルラ"
+},
+"Momoxpan - La Carcaña": {
+"name": "モモクスパン・ラ・カルカニャ"
+},
+"Antigua Estación de Ferrocarril Isabel Jauregui": {
+"name": "イサベル・ハウレギ（旧駅）"
+},
+"Tetlán": {
+"name": "テトラン"
+},
+"Las Torres": {
+"name": "ラス・トレス"
+},
+"Ciudad Jardín": {
+"name": "シウダド・ハルディン"
+},
+"La Virgen": {
+"name": "ラ・ビルヘン"
+},
+"Xotepingo": {
+"name": "ソテピンゴ"
+},
+"Nezahualpilli": {
+"name": "ネサウアルピリ"
+},
+"Registro Federal": {
+"name": "レヒストロ・フェデラル"
+},
+"Textitlan": {
+"name": "テクスティトラン"
+},
+"El Vergel": {
+"name": "エル・ベルヘル"
+},
+"Estadio Azteca": {
+"name": "エスタディオ・アステカ"
+},
+"Huipulco": {
+"name": "ウイプルコ"
+},
+"Xomali": {
+"name": "ソマリ"
+},
+"Periférico": {
+"name": "ペリフェリコ"
+},
+"Tepepan": {
+"name": "テペパン"
+},
+"La Noria": {
+"name": "ラ・ノリア"
+},
+"Huichapan": {
+"name": "ウイチャパン"
+},
+"Francisco Goitia": {
+"name": "フランシスコ・ゴイティア"
+},
+"Xochimilco": {
+"name": "ソチミルコ"
+},
+"Periférico Norte": {
+"name": "ペリフェリコ・北"
+},
+"Dermatológico": {
+"name": "デルマトロヒコ"
+},
+"Atemajac": {
+"name": "アテマハク"
+},
+"Division del Norte": {
+"name": "ディビシオン・デル・北"
+},
+"Avila Camacho": {
+"name": "アビラ・カマチョ"
+},
+"Mezquitán": {
+"name": "メスキタン"
+},
+"Refugio": {
+"name": "レフヒオ"
+},
+"Washington": {
+"name": "ワシングトン"
+},
+"Santa Filomena": {
+"name": "サンタ・フィロメナ"
+},
+"Unidad Deportiva": {
+"name": "ウニダド・デポルティバ"
+},
+"Urdaneta": {
+"name": "ウルダネタ"
+},
+"18 de Marzo": {
+"name": "18・デ・マルソ"
+},
+"Isla Raza": {
+"name": "イスラ・ラサ"
+},
+"Patria": {
+"name": "パトリア"
+},
+"España": {
+"name": "エスパニャ"
+},
+"Santuario Mártires de Cristo Rey": {
+"name": "サントゥアリオ・マルティレス・デ・クリスト・レイ"
+},
+"La Aurora": {
+"name": "ラ・アウロラ"
+},
+"San Jacinto": {
+"name": "サン・ハシント"
+},
+"San Andrés": {
+"name": "サン・アンドレス"
+},
+"Cristobal de Oñate": {
+"name": "クリストバル・デ・オニャテ"
+},
+"Oblatos": {
+"name": "オブラトス"
+},
+"Belisario Dominguez": {
+"name": "ベリサリオ・ドミンゲス"
+},
+"San Juan de Dios": {
+"name": "サン・フアン・デ・ディオス"
+},
+"Plaza Universidad": {
+"name": "広場大学"
+},
+"Juárez II": {
+"name": "フアレス・II"
+},
+"Arcos de Zapopan": {
+"name": "アルコス・デ・サポパン"
+},
+"Periférico Belenes": {
+"name": "ペリフェリコ・ベレネス"
+},
+"Mercado del Mar": {
+"name": "メルカド・デル・マル"
+},
+"Zapopan Centro": {
+"name": "サポパン・セントロ"
+},
+"Plaza Patria": {
+"name": "パトリア広場"
+},
+"Circunvalación Country": {
+"name": "シルクンバラシオン・コウントリ"
+},
+"Ávila Camacho": {
+"name": "アビラ・カマチョ"
+},
+"La Normal (CETRAM)": {
+"name": "ラ・ノルマル"
+},
+"Santuario": {
+"name": "サントゥアリオ"
+},
+"Guadalajara Centro": {
+"name": "グアダラハラ・セントロ"
+},
+"Independencia": {
+"name": "インデペンデンシア"
+},
+"Independencia L3": {
+"name": "インデペンデンシア・L3"
+},
+"Plaza de la Bandera": {
+"name": "ラ・バンデラ広場"
+},
+"CUCEI": {
+"name": "クセイ"
+},
+"Río Nilo": {
+"name": "リオ・ニロ"
+},
+"Tlaquepaque Centro": {
+"name": "トラケパケ・セントロ"
+},
+"Central de Autobuses": {
+"name": "中央・デ・アウトブセス"
+},
+"Francisco Villa": {
+"name": "フランシスコ・ビリャ"
+},
+"Piedras Negras": {
+"name": "ピエドラス・ネグラス"
+},
+"Central de Abasto": {
+"name": "中央・デ・アバスト"
+},
+"Puerta Texcoco": {
+"name": "プエルタ・テクスココ"
+},
+"Centro Cultural Bicentenario": {
+"name": "セントロ・クルトゥラル・ビセンテナリオ"
+},
+"San Bernardino": {
+"name": "サン・ベルナルディノ"
+},
+"Autónoma Chapingo": {
+"name": "アウトノマ・チャピンゴ"
+},
+"Texcoco": {
+"name": "テクスココ"
+},
+"Estacion Haroldito": {
+"name": "エスタシオン・アロルディト"
+},
+"Naco": {
+"name": "ナコ"
+},
+"Tepehuanes": {
+"name": "テペウアネス"
+},
+"San Antonio Tehuitz": {
+"name": "サン・アントニオ・テウイトス"
+},
+"Tekantó": {
+"name": "テカント"
+},
+"Antigua Estacion Amecameca": {
+"name": "アメカメカ（旧駅）"
+},
+"Antigua estación de Tren Turístico Puebla-Cholula": {
+"name": "トゥリスティコ・プエブラ・チョルラ（旧駅）"
+},
+"Estación del tren de Chapultepec": {
+"name": "トレン・デ・チャプルテペク駅"
+},
+"Estación Rinconada": {
+"name": "リンコナダ駅"
+},
+"Estación San José": {
+"name": "サン・ホセ駅"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（メキシコ）",
+"radius": 99.0,
+"other": "名前の登録がない廃線（メキシコ）",
+"cities": [
+[
+"名前の登録がない廃線（メキシコ・チワワ州）",
+-104.8,
+28.3
+],
+[
+"名前の登録がない廃線（メキシコ・コアウイラ州）",
+-102.0,
+25.7
+],
+[
+"名前の登録がない廃線（メキシコ・ヌエボ・レオン州・タマウリパス州）",
+-99.5,
+26.0
+],
+[
+"名前の登録がない廃線（メキシコ・ソノラ州・シナロア州）",
+-109.5,
+28.5
+],
+[
+"名前の登録がない廃線（メキシコ・ドゥランゴ州・サカテカス州）",
+-104.6,
+24.0
+],
+[
+"名前の登録がない廃線（メキシコ・サン・ルイス・ポトシ州）",
+-100.5,
+22.7
+],
+[
+"名前の登録がない廃線（メキシコ・ハリスコ州・ミチョアカン州）",
+-102.7,
+20.0
+],
+[
+"名前の登録がない廃線（メキシコ・グアナフアト州・ケレタロ州）",
+-100.8,
+20.7
+],
+[
+"名前の登録がない廃線（メキシコ・メキシコシティのまわり）",
+-99.0,
+19.4
+],
+[
+"名前の登録がない廃線（メキシコ・プエブラ州・ベラクルス州）",
+-97.2,
+19.2
+],
+[
+"名前の登録がない廃線（メキシコ・テワンテペク・オアハカ州）",
+-95.3,
+17.5
+],
+[
+"名前の登録がない廃線（メキシコ・ユカタン半島）",
+-89.5,
+20.7
+],
+[
+"名前の登録がない廃線（メキシコ・バハ・カリフォルニア）",
+-115.5,
+32.3
+]
+]
+}
+]
+}

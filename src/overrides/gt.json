@@ -1,0 +1,212 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"グアテマラシティ〜プエルト・バリオス線（大西洋の線）": {
+"name": "グアテマラシティ〜プエルト・バリオス線（大西洋の線）",
+"color": "#a0502a",
+"text": "首都と、大西洋（カリブ海）の港を結んだ、1908年に開業した線です。バナナの会社が動かしました。首都には高い鉄の橋「牛の橋」が残っています。2007年に貨物列車が止まり、国の鉄道は全部終わりました。",
+"src": [
+[
+"Rail transport in Guatemala - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guatemala"
+]
+]
+},
+"グアテマラシティ〜エスクイントラ〜アユトラ線（太平洋の線）": {
+"name": "グアテマラシティ〜エスクイントラ〜アユトラ線（太平洋の線）",
+"color": "#2a7a9a",
+"text": "1880年に、太平洋の港サン・ホセ〜エスクイントラで始まった、国で最初の鉄道です。コーヒーの地方を通って、メキシコの国境まで行きました。",
+"src": [
+[
+"Rail transport in Guatemala - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guatemala"
+]
+]
+},
+"サカパ〜チキムラ〜エルサルバドル国境線": {
+"name": "サカパ〜チキムラ〜エルサルバドル国境線",
+"color": "#7a6a9a",
+"text": "となりのエルサルバドルへつながっていた線です。1929年に開業しました。",
+"src": [
+[
+"Rail transport in Guatemala - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guatemala"
+]
+]
+},
+"Antigua Vía del Ferrocarril": {
+"name": "グアテマラシティ〜プエルト・バリオス線（大西洋の線）",
+"color": "#a0502a",
+"text": "首都と、大西洋（カリブ海）の港を結んだ、1908年に開業した線です。バナナの会社が動かしました。首都には高い鉄の橋「牛の橋」が残っています。2007年に貨物列車が止まり、国の鉄道は全部終わりました。",
+"src": [
+[
+"Rail transport in Guatemala - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guatemala"
+]
+]
+},
+"Avenida del Ferrocarril": {
+"name": "グアテマラシティ〜プエルト・バリオス線（大西洋の線）",
+"color": "#a0502a",
+"text": "首都と、大西洋（カリブ海）の港を結んだ、1908年に開業した線です。バナナの会社が動かしました。首都には高い鉄の橋「牛の橋」が残っています。2007年に貨物列車が止まり、国の鉄道は全部終わりました。",
+"src": [
+[
+"Rail transport in Guatemala - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guatemala"
+]
+]
+},
+"Avenida del Ferrocarril (Diagonal 3)": {
+"name": "そのほかの廃線（グアテマラ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ferrocarriles de Guatemala": {
+"name": "グアテマラシティ〜プエルト・バリオス線（大西洋の線）",
+"color": "#a0502a",
+"text": "首都と、大西洋（カリブ海）の港を結んだ、1908年に開業した線です。バナナの会社が動かしました。首都には高い鉄の橋「牛の橋」が残っています。2007年に貨物列車が止まり、国の鉄道は全部終わりました。",
+"src": [
+[
+"Rail transport in Guatemala - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guatemala"
+]
+]
+},
+"Línea K": {
+"name": "そのほかの廃線（グアテマラ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"MetroRiel": {
+"name": "計画・工事中の短い線（グアテマラ）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"MetroRiel Línea Blanca": {
+"name": "グアテマラシティのメトロリエル（計画）",
+"color": "#8a9ac0",
+"text": "昔の鉄道の土地を使って、首都の中を走る電車を造る計画です。",
+"src": [
+[
+"Rail transport in Guatemala - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guatemala"
+]
+]
+},
+"Puente de Las Vacas": {
+"name": "そのほかの廃線（グアテマラ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vía de Ferrocarril abandonada": {
+"name": "グアテマラシティ〜プエルト・バリオス線（大西洋の線）",
+"color": "#a0502a",
+"text": "首都と、大西洋（カリブ海）の港を結んだ、1908年に開業した線です。バナナの会社が動かしました。首都には高い鉄の橋「牛の橋」が残っています。2007年に貨物列車が止まり、国の鉄道は全部終わりました。",
+"src": [
+[
+"Rail transport in Guatemala - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Guatemala"
+]
+]
+}
+},
+"stations": {
+"Puerto Barrios": {
+"name": "プエルト・バリオス"
+},
+"Estación del Ferrocaril, Zacapa": {
+"name": "フェロカリル・サカパ駅"
+},
+"Ipala": {
+"name": "イパラ"
+},
+"Antigua Estación de Tren": {
+"name": "（旧駅）"
+},
+"Coatepeque": {
+"name": "コアテペケ"
+},
+"Cocales": {
+"name": "コカレス"
+},
+"Estación Tecún Umán": {
+"name": "テクン・ウマン駅"
+},
+"Pajapita": {
+"name": "パハピタ"
+},
+"Río Bravo": {
+"name": "リオ・ブラボ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（グアテマラ）",
+"radius": 0.75,
+"other": "名前の登録がない廃線（グアテマラ）",
+"cities": [
+[
+"グアテマラシティ〜プエルト・バリオス線（大西洋の線）",
+-90.0,
+15.0
+],
+[
+"グアテマラシティ〜プエルト・バリオス線（大西洋の線）",
+-89.5,
+15.0
+],
+[
+"グアテマラシティ〜プエルト・バリオス線（大西洋の線）",
+-88.5,
+15.5
+],
+[
+"グアテマラシティ〜プエルト・バリオス線（大西洋の線）",
+-90.3,
+14.75
+],
+[
+"グアテマラシティ〜プエルト・バリオス線（大西洋の線）",
+-89.0,
+15.5
+],
+[
+"グアテマラシティ〜エスクイントラ〜アユトラ線（太平洋の線）",
+-92.0,
+14.5
+],
+[
+"グアテマラシティ〜エスクイントラ〜アユトラ線（太平洋の線）",
+-91.0,
+14.5
+],
+[
+"グアテマラシティ〜エスクイントラ〜アユトラ線（太平洋の線）",
+-91.5,
+14.5
+],
+[
+"グアテマラシティ〜エスクイントラ〜アユトラ線（太平洋の線）",
+-91.0,
+14.0
+],
+[
+"グアテマラシティ〜エスクイントラ〜アユトラ線（太平洋の線）",
+-90.6,
+14.35
+],
+[
+"サカパ〜チキムラ〜エルサルバドル国境線",
+-89.5,
+14.6
+]
+]
+}
+]
+}

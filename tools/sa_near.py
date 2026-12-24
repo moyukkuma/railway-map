@@ -85,7 +85,7 @@ def _load():
     G={}
     for l in open(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/near.txt'):
         if l[0]=='#' or not l.strip(): continue
-        r,k,rad,n,c,t,f,P=l.rstrip('\n').split('~');m='名前の登録がない'+dict(D='廃線',A='鉄道',P='計画・建設中の線')[k]+f'（{Z[r]}）'
+        r,k,rad,n,c,t,f,P=l.rstrip('\n').split('~');m='名前の登録がない'+dict(D='廃線',A='鉄道',P='計画・建設中の線',F='引込線・専用線')[k]+f'（{Z[r]}）'
         G.setdefault((r,m),[float(rad),[]])[1].append((n,c,t,f,[tuple(map(float,x.split(','))) for x in P.split()]))
     for (r,m),(rad,T) in G.items(): W.setdefault(r,[]).append((m,m,rad,T))
 if os.path.exists(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/near.txt'): _load()

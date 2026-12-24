@@ -1,0 +1,127 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"JRC Mainline (Kingston - Montego Bay)": {
+"name": "キングストン〜スパニッシュ・タウン〜モンテゴ・ベイ線",
+"color": "#2a8a4a",
+"text": "キングストン〜スパニッシュ・タウンは、1845年11月21日に開業しました。カリブ海のイギリスの植民地で最初の鉄道です。モンテゴ・ベイへは1894年に着きました。お客さんの列車は1992年に終わり、2022年に、短い区間で学校の子どものための列車が走りました。",
+"src": [
+[
+"Rail transport in Jamaica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Jamaica"
+]
+]
+},
+"JRC Mainline (Kingston to Montego Bay)": {
+"name": "キングストン〜スパニッシュ・タウン〜モンテゴ・ベイ線",
+"color": "#2a8a4a",
+"text": "キングストン〜スパニッシュ・タウンは、1845年11月21日に開業しました。カリブ海のイギリスの植民地で最初の鉄道です。モンテゴ・ベイへは1894年に着きました。お客さんの列車は1992年に終わり、2022年に、短い区間で学校の子どものための列車が走りました。",
+"src": [
+[
+"Rail transport in Jamaica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Jamaica"
+]
+]
+},
+"Rail Line Spur to Kirkvine Works": {
+"name": "ボーキサイトの鉄道（ジャマイカ）",
+"color": "#b0603a",
+"text": "赤い土のボーキサイトから作ったアルミナを、港へ運ぶ線です。",
+"src": [
+[
+"Rail transport in Jamaica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Jamaica"
+]
+]
+},
+"ALPART Line (Nain to Port Kaiser)": {
+"name": "ボーキサイトの鉄道（ジャマイカ）",
+"color": "#b0603a",
+"text": "赤い土のボーキサイトから作ったアルミナを、港へ運ぶ線です。",
+"src": [
+[
+"Rail transport in Jamaica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Jamaica"
+]
+]
+},
+"Bauxite Railroad": {
+"name": "ボーキサイトの鉄道（ジャマイカ）",
+"color": "#b0603a",
+"text": "赤い土のボーキサイトから作ったアルミナを、港へ運ぶ線です。",
+"src": [
+[
+"Rail transport in Jamaica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Jamaica"
+]
+]
+},
+"Cockfight Bridge, JRC Mainline (Kingston to Montego Bay)": {
+"name": "そのほかの廃線（ジャマイカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"JRC LINE": {
+"name": "短い線・近道の線（ジャマイカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"JRC Spanish Town": {
+"name": "そのほかの廃線（ジャマイカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"名前の登録がない廃線（ジャマイカ）": {
+"name": "ジャマイカの昔の支線（ポート・アントニオ・フランクフィールドほか）",
+"color": "#8a7a5a",
+"text": "バナナの港ポート・アントニオや、山の町へ行った線です。",
+"src": [
+[
+"Rail transport in Jamaica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Jamaica"
+]
+]
+},
+"名前の登録がない鉄道（ジャマイカ）": {
+"name": "ボーキサイトの鉄道（ジャマイカ）",
+"color": "#b0603a",
+"text": "赤い土のボーキサイトから作ったアルミナを、港へ運ぶ線です。",
+"src": [
+[
+"Rail transport in Jamaica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Jamaica"
+]
+]
+}
+},
+"stations": {
+"Four Paths Railway Station (1900)": {
+"name": "フォー・パス・鉄道駅"
+},
+"Cambridge Railway Station (Disused)": {
+"name": "ケンブリッジ・鉄道駅"
+},
+"Stonehenge Train Depot (Disused)": {
+"name": "ストーンヘンジ・トレイン・デポット"
+},
+"Ipswich Railway Station (Disused)": {
+"name": "イプスウィッチ・鉄道駅"
+},
+"Greenvale Station": {
+"name": "グリーンヴェール駅"
+},
+"Old Harbour Railway Station": {
+"name": "旧・港・鉄道駅"
+},
+"Old Bog Walk Railway Station": {
+"name": "旧・ボッグ・ウォーク・鉄道駅"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

@@ -1,0 +1,45 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"St. Nicholas Abbey Heritage Railway": {
+"name": "セント・ニコラス・アビー保存鉄道",
+"color": "#8a3a5a",
+"text": "1600年代の古い屋敷を走る、線路の幅762mmの観光の蒸気鉄道です。2019年ごろに開業しました。",
+"src": [
+[
+"Rail transport in Barbados - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Barbados"
+]
+]
+},
+"名前の登録がない廃線（バルバドス）": {
+"name": "バルバドス鉄道の跡",
+"color": "#8a7a5a",
+"text": "1881年に開業し、1937年になくなった、海岸の鉄道の跡です。",
+"src": [
+[
+"Rail transport in Barbados - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Barbados"
+]
+]
+}
+},
+"stations": {
+"Croquet Lawn Halt": {
+"name": "クロッケット・ローン停留所"
+},
+"St. Nicholas Abbey": {
+"name": "セント・ニコラス・アビー"
+},
+"Cherry Tree Hill": {
+"name": "チェリー・ツリー・ヒル"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

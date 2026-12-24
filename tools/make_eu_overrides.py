@@ -7,9 +7,9 @@ from in_ways import d
 from make_in_overrides import col
 from make_sea_overrides import WP
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'
-from regions_ja import Z,AF,WE
+from regions_ja import Z,AF,WE,LA
 GEN=('cz','it','es','esc','pt','si','hr','ba','me','al','gr','xk','mk','rs','gl','hu','sk','ro','bg','ar','cl','br','uy','py','bo','pe','ec','co','ve','gy','sr','gf')
-GEN+=tuple(AF)
+GEN+=tuple(AF)+LA
 DE=('dn','dw','dm','ds','do')
 SRC=dict(fr=[WP('Rail transport in France','Rail_transport_in_France')],ch=[WP('Rail transport in Switzerland','Rail_transport_in_Switzerland')],ua=[WP('Ukrainian Railways','Ukrainian_Railways')],tr=[WP('Rail transport in Turkey','Rail_transport_in_Turkey')])
 SRC.update(be=[WP('Rail transport in Belgium','Rail_transport_in_Belgium')],nl=[WP('Rail transport in the Netherlands','Rail_transport_in_the_Netherlands')],pl=[WP('Rail transport in Poland','Rail_transport_in_Poland')],by=[WP('Rail transport in Belarus','Rail_transport_in_Belarus')])
@@ -320,7 +320,7 @@ def xy(k):
     return a.strip(),b.strip()
 def main(rs):
     for r in rs:
-        X=json.load(open(R+f'regions/{r}.osm.json'));EN={s['native']:s['en'] for l in X for s in [l]+[s for b in l['branches'] for s in b['stations']] if s.get('native') and s.get('en')};L={k:dict(v,src=SRC[r]) for k,v in sa_near.extra(r).items()};S={};ng=set();PL=lambda q:eu_kana.polish(re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|[Rr]\d+|R\.?\d+|za T\d+)$','',re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|R\d+)$','',q)));K={**{x:lambda s:eu_kana.spanish(s['q'],s['ll']) for x in('es','esc')},'pt':lambda s:eu_kana.portug(s['q']),**{x:lambda s:eu_kana.sloven(s['q']) for x in('si','hr','ba','me','mk','rs')},'al':lambda s:eu_kana.albanian(s['q']),'xk':lambda s:eu_kana.balkan(s['q']),'gr':lambda s:eu_kana.greek(s['q']),'gl':lambda s:s['q'],**{x:lambda s:eu_kana.spanish(s['q'],s['ll']) for x in('ar','cl','uy','py','bo','pe','ec','co','ve','gy','sr')},'gf':lambda s:eu_kana.fr(s['q']),**{x:(lambda md:lambda s:eu_kana.africa(s['q'],md) or eu_kana.africa(EN.get(s['q'],'؟'),'ar' if md!='pt' else md) or eu_kana.arabic(s['q']))(AF[x]) for x in AF},'br':lambda s:eu_kana.portug(s['q']),'hu':lambda s:eu_kana.hungarian(s['q']),'sk':lambda s:eu_kana.slovak(s['q']),'ro':lambda s:eu_kana.romanian(s['q']),'bg':lambda s:eu_kana.bulgarian(s['q']),'cz':lambda s:eu_kana.czech(s['q']),'it':lambda s:eu_kana.italian(s['q'],s['ll']),'at':lambda s:eu_kana.austrian(s['q']),'be':lambda s:eu_kana.belgian(s['q'],s['ll']),'nl':lambda s:eu_kana.nl(s['q']),'pl':lambda s:eu_kana.polish(s['q']),'by':lambda s:eu_kana.belarus(s['q']) if re.search('[А-я]',s['q']) else eu_kana.polish(s['q']),**{x:lambda s:eu_kana.german(s['q']) for x in DE},'fr':lambda s:eu_kana.fr(s['q']),'ch':lambda s:eu_kana.swiss(s['q'],s['ll']),'tr':lambda s:eu_kana.turkish(s['q']),'ua':lambda s:eu_kana.ukr(s['q'])}[r];kn=lambda q,ll=(7.6,46.9):K(dict(q=q,ll=ll))
+        X=json.load(open(R+f'regions/{r}.osm.json'));EN={s['native']:s['en'] for l in X for s in [l]+[s for b in l['branches'] for s in b['stations']] if s.get('native') and s.get('en')};L={k:dict(v,src=SRC[r]) for k,v in sa_near.extra(r).items()};S={};ng=set();PL=lambda q:eu_kana.polish(re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|[Rr]\d+|R\.?\d+|za T\d+)$','',re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|R\d+)$','',q)));K={**{x:lambda s:eu_kana.spanish(s['q'],s['ll']) for x in('es','esc')},'pt':lambda s:eu_kana.portug(s['q']),**{x:lambda s:eu_kana.sloven(s['q']) for x in('si','hr','ba','me','mk','rs')},'al':lambda s:eu_kana.albanian(s['q']),'xk':lambda s:eu_kana.balkan(s['q']),'gr':lambda s:eu_kana.greek(s['q']),'gl':lambda s:s['q'],**{x:lambda s:eu_kana.spanish(s['q'],s['ll']) for x in('ar','cl','uy','py','bo','pe','ec','co','ve','gy','sr')+LA},'gf':lambda s:eu_kana.fr(s['q']),**{x:(lambda md:lambda s:eu_kana.africa(s['q'],md) or eu_kana.africa(EN.get(s['q'],'؟'),'ar' if md!='pt' else md) or eu_kana.arabic(s['q']))(AF[x]) for x in AF},'br':lambda s:eu_kana.portug(s['q']),'hu':lambda s:eu_kana.hungarian(s['q']),'sk':lambda s:eu_kana.slovak(s['q']),'ro':lambda s:eu_kana.romanian(s['q']),'bg':lambda s:eu_kana.bulgarian(s['q']),'cz':lambda s:eu_kana.czech(s['q']),'it':lambda s:eu_kana.italian(s['q'],s['ll']),'at':lambda s:eu_kana.austrian(s['q']),'be':lambda s:eu_kana.belgian(s['q'],s['ll']),'nl':lambda s:eu_kana.nl(s['q']),'pl':lambda s:eu_kana.polish(s['q']),'by':lambda s:eu_kana.belarus(s['q']) if re.search('[А-я]',s['q']) else eu_kana.polish(s['q']),**{x:lambda s:eu_kana.german(s['q']) for x in DE},'fr':lambda s:eu_kana.fr(s['q']),'ch':lambda s:eu_kana.swiss(s['q'],s['ll']),'tr':lambda s:eu_kana.turkish(s['q']),'ua':lambda s:eu_kana.ukr(s['q'])}[r];kn=lambda q,ll=(7.6,46.9):K(dict(q=q,ll=ll))
         if r in('fr','ch'):
             w={y for l in X for b in l['branches'] for s in b['stations'] for y in re.split(r"[\s\-–—/_,.:;()\[\]]+",(s.get('native') or s['name']).replace('’',"'")) if y}|({y for l in X for y in re.split(r"[\s\-–—/_,.:;()\[\]]+",fkey(l.get('native') or l['name'])) if y} if r=='fr' else set());w={x.capitalize() if x.isupper() else x for x in w}
             eu_kana.preload(w,'fr');r=='ch' and eu_kana.preload(w,'de')
@@ -388,7 +388,7 @@ def main(rs):
                     elif r=='ro':
                         m=re.match(r'\s*(?:Secția|Linia|CFR line)\s*c?(\d+\w*):?\s*(?:-\s*)?(.*)$',q);no=m and m[1];q=m[2] if m else q
                         q=re.sub(r'(?i)^(?:fosta )?(?:cale[a]? ferat[aă]|mocănița|cf[rfi]|cf|narrow-gauge railway|terasamentul|îngustă|minieră|reabilitare|lot \d|[ ])+|forestry(?:/military)? railway|\.$|/\w+(?= -|$)','',q)
-                    elif r in('ar','cl','uy','py','bo','pe','ec','co','ve'):
+                    elif r in('ar','cl','uy','py','bo','pe','ec','co','ve')+LA:
                         no=None;q=re.sub(r'(?i)^(?:División \d+: |(?:ex|antiguo|trazado|original|del?|subramal|exramal|ramal|ferroviari[oa]|ferrocarril|ff?cc|fc|línea|san martín:|sarmiento:|división \d+:|gm-\d+|servicio|a oficina)\b[ .:-]*)+','',q);q=re.sub(r'^(?:[A-Z]{1,2}\d*(?= - | [A-Z])[ -]*)','',q);q=re.sub(r'(?i)\(suspendido\)|railway','',q)
                     elif r in AF:
                         no=None;q=EN.get(k,q) if re.search('[\u0600-\u06ff\u1200-\u137f]',q) else q
@@ -422,6 +422,9 @@ def main(rs):
                     m=re.fullmatch(r"(?:Antig[ao] )?(Linha|Ramal) d[aeo]s? ([A-ZÀ-Ž][\w'’ -]+)",k) if r in('pt','br') else None
                     if m:
                         n=kn(m[2])+('線' if m[1]=='Linha' else '支線');L[k]=dict(name=n,color=col(n),text=f'「{k}」と呼ばれる'+('、いまはなくなった線です。' if dead else '線です。'),src=SRC[r]);auto.append((k,n));continue
+                    m=re.fullmatch(r"(?:(?:Antigu?[ao]|Antígua) )?(?:Sub )?(Línea|Ramal|Ferrocarril|Linea|Enlace)(?: ferroviario)?(?: de(?: la| los)?| del| al?)? ([A-ZÑÁÉÍÓÚ0-9][\w'’. -]+)",k) if r in LA else None
+                    if m and (m[1]!='Línea' or len(m[2])>3):
+                        n=(kn(m[2]) or m[2])+dict(Ramal='支線',Enlace='連絡線',Ferrocarril='鉄道').get(m[1],'線')+('（廃線）' if dead else '');L[k]=dict(name=n,color=col(n),text=f'「{k}」と呼ばれる'+('、いまはなくなった線です。' if dead else '線です。'),src=SRC[r]);auto.append((k,n));continue
                     L[k]=dict(name=f'そのほかの廃線（{Z[r]}）',color='#8a8078',text='短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。') if dead else dict(name=f'計画・工事中の短い線（{Z[r]}）',color='#8a8aa8',text='線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。') if l['status'] in('planned','construction') else dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。')
                     auto.append((k,'短'));continue
                 if r in('pl','do','by'):

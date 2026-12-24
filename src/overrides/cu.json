@@ -1,0 +1,4187 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Ferrocarril Artemisa - Guarajay": {
+"name": "アルテミサ〜グアラハイ線",
+"color": "#861c4a",
+"text": "アルテミサとグアラハイを結ぶ線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril Central": {
+"name": "キューバ中央鉄道（ハバナ〜サンタ・クララ〜カマグエイ〜サンティアゴ・デ・クーバ）",
+"color": "#c0302a",
+"text": "島を東西につらぬく、約850kmの線です。カナダの鉄道を造ったヴァン・ホーンが、1902年に、わずか1年半ほどで東の半分をつなぎました。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril del Mariel": {
+"name": "マリエル港の線（ハバナ〜アルテミサ〜マリエル）",
+"color": "#5a6a9a",
+"text": "新しいコンテナの港マリエルへ行く、2010年代に造られた線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Cienfuegos - Santa Clara": {
+"name": "シエンフエゴス〜サンタ・クララ線",
+"color": "#2a6e68",
+"text": "シエンフエゴスとサンタ・クララを結ぶ線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Cienfuegos Santa Clara": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Línea Oeste": {
+"name": "西の線（ハバナ〜ピナール・デル・リオ〜グアネ）",
+"color": "#4a8a3a",
+"text": "葉巻のたばこ畑の地方へ行く線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Muelle de Regla": {
+"name": "ムエリエ・デ・レグラ支線",
+"color": "#2c7476",
+"text": "「Ramal Muelle de Regla」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Puerto de Cienfuegos": {
+"name": "プエルト・デ・シエンフエゴス支線",
+"color": "#822b56",
+"text": "「Ramal Puerto de Cienfuegos」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Tren Urbano de Las Tunas": {
+"name": "ラス・トゥナスの街の列車",
+"color": "#6a8a9a",
+"text": "街の中を走る短い列車です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antigua Línea Central": {
+"name": "キューバ中央鉄道の昔の線路",
+"color": "#a08080",
+"text": "付けかえで使われなくなった線路です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antigua Línea Chaparra Velazco": {
+"name": "チャパーラのさとうの鉄道",
+"color": "#8a8a3a",
+"text": "世界でもとくに大きかった、チャパーラのさとうの工場の鉄道です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antigua Línea Cruces-Cumanayagua": {
+"name": "旧・リネア・クルセス〜クマナヤグア線",
+"color": "#2d822b",
+"text": "旧・リネア・クルセスとクマナヤグアを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antigua Línea Guanajay": {
+"name": "グアナジャイ線（廃線）",
+"color": "#6728a3",
+"text": "「Antigua Línea Guanajay」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antigua Línea Güines Matanzas": {
+"name": "ギネス・マタンザス線（廃線）",
+"color": "#1c8634",
+"text": "「Antigua Línea Güines Matanzas」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antigua Línea Iberia - Santa Lucía": {
+"name": "旧・リネア・イベリア〜サンタ・ルシア線",
+"color": "#621682",
+"text": "旧・リネア・イベリアとサンタ・ルシアを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antigua Línea Norte": {
+"name": "北線（廃線）",
+"color": "#573285",
+"text": "「Antigua Línea Norte」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antigua Línea Oeste": {
+"name": "そのほかの廃線（キューバ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Antigua Línea a Cojímar": {
+"name": "そのほかの廃線（キューバ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Antigua Línea de Sagua": {
+"name": "そのほかの廃線（キューバ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Antigua Línea de San Fernando": {
+"name": "そのほかの廃線（キューバ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Antigua Línea de Villanueva a Guanajay": {
+"name": "ヴィリャヌエヴァ・ア・グアナジャイ線（廃線）",
+"color": "#2d5f89",
+"text": "「Antigua Línea de Villanueva a Guanajay」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antigua línea de United Fruit Company Los Pinos - Boston": {
+"name": "そのほかの廃線（キューバ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antigua vía estrecha Caibarién Placetas": {
+"name": "そのほかの廃線（キューバ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antiguo Ferrocarril Central": {
+"name": "キューバ中央鉄道の昔の線路",
+"color": "#a08080",
+"text": "付けかえで使われなくなった線路です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antiguo Ferrocarril de Chaparra": {
+"name": "チャパーラのさとうの鉄道",
+"color": "#8a8a3a",
+"text": "世界でもとくに大きかった、チャパーラのさとうの工場の鉄道です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antiguo Ferrocarril de Gibara a Holguín": {
+"name": "ジバラ・ア・オルギン鉄道（廃線）",
+"color": "#913072",
+"text": "「Antiguo Ferrocarril de Gibara a Holguín」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antiguo Ferrocarril de Guantánamo": {
+"name": "グアンタナモ鉄道（廃線）",
+"color": "#2b4a96",
+"text": "「Antiguo Ferrocarril de Guantánamo」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antiguo Ferrocarril de Júcaro": {
+"name": "ジュカロ鉄道（廃線）",
+"color": "#287a68",
+"text": "「Antiguo Ferrocarril de Júcaro」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antiguo Ramal Pablo Noriega": {
+"name": "パブロ・ノリエガ支線（廃線）",
+"color": "#224f76",
+"text": "「Antiguo Ramal Pablo Noriega」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Antígua Línea Guanajay": {
+"name": "グアナジャイ線（廃線）",
+"color": "#6728a3",
+"text": "「Antígua Línea Guanajay」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Independencia": {
+"name": "そのほかの廃線（キューバ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"El Malecón": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"El Túnel": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Enlace Auza": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Enlace Central Mella": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Enlace Cienfuegos": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Enlace Hershey": {
+"name": "ハーシー電気鉄道（カサブランカ〜ハーシー〜マタンサス）",
+"color": "#7a4a2a",
+"text": "アメリカのチョコレートの会社ハーシーが、さとうを運ぶために造った電気の鉄道です。1922年に全部がつながりました。2017年のハリケーンのあと、走れない区間があります。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Enlace Placetas Línea Norte": {
+"name": "プラセタス・リネア・北連絡線",
+"color": "#2b2e82",
+"text": "「Enlace Placetas Línea Norte」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Enlace Zaza del Medio": {
+"name": "ザザ・デル・メディオ連絡線",
+"color": "#822026",
+"text": "「Enlace Zaza del Medio」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Enlace a Hershey": {
+"name": "ハーシー電気鉄道（カサブランカ〜ハーシー〜マタンサス）",
+"color": "#7a4a2a",
+"text": "アメリカのチョコレートの会社ハーシーが、さとうを運ぶために造った電気の鉄道です。1922年に全部がつながりました。2017年のハリケーンのあと、走れない区間があります。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril Antilla - Cueto": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ferrocarril Artemisa - El Rincón": {
+"name": "アルテミサ〜エル・リンコン線",
+"color": "#66861c",
+"text": "アルテミサとエル・リンコンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril Banes - Macabí": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ferrocarril Dumois": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ferrocarril Nuevitas - Camagüey": {
+"name": "ヌエビタス〜カマグエイ線",
+"color": "#3a931a",
+"text": "ヌエビタスとカマグエイを結ぶ線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril Valle de los Ingenios": {
+"name": "トリニダー〜さとう工場の谷の鉄道",
+"color": "#b07a4a",
+"text": "世界遺産の「ロス・インヘニオス渓谷」を走る線です。蒸気機関車の観光の列車が走ったことがあります。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril de Banes": {
+"name": "バネス鉄道",
+"color": "#682d89",
+"text": "「Ferrocarril de Banes」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril de Chaparra": {
+"name": "チャパーラのさとうの鉄道",
+"color": "#8a8a3a",
+"text": "世界でもとくに大きかった、チャパーラのさとうの工場の鉄道です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril de Chaparra - Ramal Vedado": {
+"name": "チャパーラのさとうの鉄道",
+"color": "#8a8a3a",
+"text": "世界でもとくに大きかった、チャパーラのさとうの工場の鉄道です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril de Chaparra- Ramal Santa María": {
+"name": "チャパーラのさとうの鉄道",
+"color": "#8a8a3a",
+"text": "世界でもとくに大きかった、チャパーラのさとうの工場の鉄道です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril de Guantánamo": {
+"name": "グアンタナモの線",
+"color": "#9a5a5a",
+"text": "東のはしの、グアンタナモ湾の街へ行く線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril de Hershey": {
+"name": "ハーシー電気鉄道（カサブランカ〜ハーシー〜マタンサス）",
+"color": "#7a4a2a",
+"text": "アメリカのチョコレートの会社ハーシーが、さとうを運ぶために造った電気の鉄道です。1922年に全部がつながりました。2017年のハリケーンのあと、走れない区間があります。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril de Hershey (ramal Bainoa)": {
+"name": "ハーシー電気鉄道（カサブランカ〜ハーシー〜マタンサス）",
+"color": "#7a4a2a",
+"text": "アメリカのチョコレートの会社ハーシーが、さとうを運ぶために造った電気の鉄道です。1922年に全部がつながりました。2017年のハリケーンのあと、走れない区間があります。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril de Hershey (ramal Santa Cruz)": {
+"name": "ハーシー電気鉄道（カサブランカ〜ハーシー〜マタンサス）",
+"color": "#7a4a2a",
+"text": "アメリカのチョコレートの会社ハーシーが、さとうを運ぶために造った電気の鉄道です。1922年に全部がつながりました。2017年のハリケーンのあと、走れない区間があります。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ferrocarril de Sancti Spíritus": {
+"name": "サンクティ・スピリトゥス鉄道",
+"color": "#9c8a1b",
+"text": "「Ferrocarril de Sancti Spíritus」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Linea a Centro Limpieza": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Linea a talller de locomotoras": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Linea de entra a basculador": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Linea del tranvía": {
+"name": "そのほかの廃線（キューバ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Linea principal batey": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Linea salida de tolvas": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Linea salida del basculador": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea Antigua de Carmita": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Línea Boris Luis Santa Coloma": {
+"name": "ボリス・ルイス・サンタ・コロマ線",
+"color": "#a33028",
+"text": "「Línea Boris Luis Santa Coloma」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Caimanera": {
+"name": "カイマネラ線",
+"color": "#487226",
+"text": "「Línea Caimanera」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Caracas": {
+"name": "カラカス線（廃線）",
+"color": "#247e4f",
+"text": "「Línea Caracas」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Constancia": {
+"name": "コンスタンシア線（廃線）",
+"color": "#2b5f82",
+"text": "「Línea Constancia」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Guanajay": {
+"name": "グアナジャイ線（廃線）",
+"color": "#6728a3",
+"text": "「Línea Guanajay」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Juraguá": {
+"name": "ジュラグア線",
+"color": "#9b6726",
+"text": "「Línea Juraguá」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea La Esperanza": {
+"name": "ラ・エスペランザ線",
+"color": "#8d9c1b",
+"text": "「Línea La Esperanza」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Miranda": {
+"name": "ミランダ線",
+"color": "#a6ad1e",
+"text": "「Línea Miranda」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Norte": {
+"name": "北の線（サンタ・クララ〜モロン〜ヌエビタス）",
+"color": "#2a7a9a",
+"text": "北の海岸に近い、さとうきびの平野を走る線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Sagua": {
+"name": "サグア線",
+"color": "#7d8c35",
+"text": "「Línea Sagua」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea Sur": {
+"name": "南の線（ハバナ〜グイネス〜シエンフエゴス）",
+"color": "#8a6a2a",
+"text": "ハバナ〜ベフカルは、1837年11月19日に開業しました。スペイン本国より11年早い、ラテン・アメリカで最初の鉄道です。さとうを運ぶために造られました。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea de La Trocha": {
+"name": "トローチャの線（フーカロ〜シエゴ・デ・アビラ〜モロン）",
+"color": "#7a7a5a",
+"text": "19世紀に、スペインの軍が、独立の軍を止めるために、とりでを並べて造った線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Línea de ferrocarril abandonada": {
+"name": "そのほかの廃線（キューバ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Puente Dubrocq": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Puente Giratorio": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Puente Noroña": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Puente de Canoa": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal 10 de Octubre": {
+"name": "10・デ・オクトゥブレ支線",
+"color": "#478216",
+"text": "「Ramal 10 de Octubre」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal 30 de Noviembre": {
+"name": "30・デ・ノヴィエンブレ支線",
+"color": "#99323f",
+"text": "「Ramal 30 de Noviembre」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal 5 de Septiembre": {
+"name": "5・デ・セプティエンブレ支線",
+"color": "#24924b",
+"text": "「Ramal 5 de Septiembre」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Agramonte": {
+"name": "アグラモンテ支線",
+"color": "#2d893d",
+"text": "「Ramal Agramonte」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Aguacate Güines": {
+"name": "アグアカテ・ギネス支線",
+"color": "#6e502a",
+"text": "「Ramal Aguacate Güines」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Antilla": {
+"name": "アンティリャ支線",
+"color": "#851b9c",
+"text": "「Ramal Antilla」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Antillana": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal Antonio Recio": {
+"name": "アントニオ・レシオ支線（廃線）",
+"color": "#732097",
+"text": "「Ramal Antonio Recio」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal B Masó": {
+"name": "B・マゾ支線",
+"color": "#34219f",
+"text": "「Ramal B Masó」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Baraguá": {
+"name": "バラグア支線",
+"color": "#1e667a",
+"text": "「Ramal Baraguá」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Batabanó": {
+"name": "バタバノ支線",
+"color": "#7a291e",
+"text": "「Ramal Batabanó」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Bayamo": {
+"name": "バヤモ線（マルティ〜バヤモ〜サン・ルイス）",
+"color": "#a0602a",
+"text": "東の古い街バヤモを通る、南まわりの線です。1910〜11年ごろに開業しました。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Báguano": {
+"name": "バグアノ支線",
+"color": "#8f411e",
+"text": "「Ramal Báguano」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Caibarién": {
+"name": "カイバリエン支線",
+"color": "#348627",
+"text": "「Ramal Caibarién」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Carúpano": {
+"name": "カルパノ支線",
+"color": "#382a6e",
+"text": "「Ramal Carúpano」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Cifuentes-Camajuaní": {
+"name": "シフエンテス〜カマフアニ線",
+"color": "#927d24",
+"text": "シフエンテスとカマフアニを結ぶ線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Covadonga": {
+"name": "コヴァドンガ支線",
+"color": "#938d38",
+"text": "「Ramal Covadonga」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Cruces": {
+"name": "クルセス支線",
+"color": "#326985",
+"text": "「Ramal Cruces」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Cumbre": {
+"name": "クンブレ支線（廃線）",
+"color": "#389130",
+"text": "「Ramal Cumbre」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Cunagua": {
+"name": "クナグア支線",
+"color": "#825916",
+"text": "「Ramal Cunagua」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Cárdenas": {
+"name": "カルデナス支線",
+"color": "#2d893d",
+"text": "「Ramal Cárdenas」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Dubrock": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal Dubrocq": {
+"name": "ドゥブロック支線",
+"color": "#722c76",
+"text": "「Ramal Dubrocq」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Elecroquímica": {
+"name": "エレクロキミカ支線",
+"color": "#82205d",
+"text": "「Ramal Elecroquímica」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Elpidio Gómez": {
+"name": "エルピディオ・ゴメズ支線",
+"color": "#20825b",
+"text": "「Ramal Elpidio Gómez」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Esles": {
+"name": "エスレス支線（廃線）",
+"color": "#5e7e24",
+"text": "「Ramal Esles」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Esmeralda": {
+"name": "エスメラルダ支線",
+"color": "#2b822e",
+"text": "「Ramal Esmeralda」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Fertilizantes": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal Fábrica Cemento Cienfuegos": {
+"name": "ファブリカ・セメント・シエンフエゴス支線",
+"color": "#2e1e8f",
+"text": "「Ramal Fábrica Cemento Cienfuegos」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Grito de Yara": {
+"name": "グリト・デ・イアラ支線",
+"color": "#2e2276",
+"text": "「Ramal Grito de Yara」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Guareiras": {
+"name": "グアレイラス支線",
+"color": "#358c49",
+"text": "「Ramal Guareiras」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Guayabal": {
+"name": "グアイアバル支線",
+"color": "#7b8532",
+"text": "「Ramal Guayabal」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Guines": {
+"name": "ギネス支線",
+"color": "#167e82",
+"text": "「Ramal Guines」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Haiti Amancio": {
+"name": "アイティ・アマンシオ支線",
+"color": "#892d61",
+"text": "「Ramal Haiti Amancio」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Hector Molina": {
+"name": "エクトル・モリナ支線",
+"color": "#264f9b",
+"text": "「Ramal Hector Molina」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Holguín": {
+"name": "オルギン支線",
+"color": "#2b9692",
+"text": "「Ramal Holguín」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Ifraín Alfonso": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal Itabo": {
+"name": "イタボ支線（廃線）",
+"color": "#8c5035",
+"text": "「Ramal Itabo」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal José Martí": {
+"name": "ジョゼ・マルティ支線",
+"color": "#918430",
+"text": "「Ramal José Martí」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Juan Criollo": {
+"name": "ジュアン・クリオリョ支線",
+"color": "#762256",
+"text": "「Ramal Juan Criollo」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal La Angelina": {
+"name": "ラ・アンジェリナ支線",
+"color": "#ad7f1e",
+"text": "「Ramal La Angelina」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Las Nuevas": {
+"name": "ラス・ヌエヴァス支線",
+"color": "#3f9338",
+"text": "「Ramal Las Nuevas」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Macabí": {
+"name": "マカビ支線",
+"color": "#762275",
+"text": "「Ramal Macabí」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Macagua": {
+"name": "マカグア支線",
+"color": "#7a1e5d",
+"text": "「Ramal Macagua」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Maceo": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal Majibacoa": {
+"name": "マジバコア支線",
+"color": "#1e73ad",
+"text": "「Ramal Majibacoa」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Manuel Isla": {
+"name": "マヌエル・イスラ支線",
+"color": "#4d247e",
+"text": "「Ramal Manuel Isla」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Manzanillo": {
+"name": "マンザニリョ支線",
+"color": "#9f9e21",
+"text": "「Ramal Manzanillo」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Mario Muñoz": {
+"name": "マリオ・ムオズ支線",
+"color": "#165082",
+"text": "「Ramal Mario Muñoz」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Melones": {
+"name": "メロネス支線",
+"color": "#7e1a20",
+"text": "「Ramal Melones」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Montalvo": {
+"name": "モンタルヴォ支線",
+"color": "#239ba8",
+"text": "「Ramal Montalvo」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Nuevitas": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal Orlando González": {
+"name": "オルランド・ゴンザレズ支線",
+"color": "#1e8f7d",
+"text": "「Ramal Orlando González」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Palo Alto": {
+"name": "パロ・アルト支線",
+"color": "#328545",
+"text": "「Ramal Palo Alto」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Paquito": {
+"name": "パキト支線",
+"color": "#82166d",
+"text": "「Ramal Paquito」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Perseverancia": {
+"name": "ペルセヴェランシア支線",
+"color": "#381c86",
+"text": "「Ramal Perseverancia」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Pina": {
+"name": "ピナ支線",
+"color": "#866227",
+"text": "「Ramal Pina」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Preston": {
+"name": "プレストン支線",
+"color": "#628c35",
+"text": "「Ramal Preston」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Recreo": {
+"name": "レクレオ支線（廃線）",
+"color": "#477e1a",
+"text": "「Ramal Recreo」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Refinería": {
+"name": "レフィネリア支線",
+"color": "#91304e",
+"text": "「Ramal Refinería」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Refinería de Cienfuegos": {
+"name": "レフィネリア・デ・シエンフエゴス支線",
+"color": "#168250",
+"text": "「Ramal Refinería de Cienfuegos」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Sabanilla": {
+"name": "サバニリャ支線",
+"color": "#9c331b",
+"text": "「Ramal Sabanilla」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal San Antonio": {
+"name": "サン・アントニオ支線",
+"color": "#2e7622",
+"text": "「Ramal San Antonio」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal San Juan de los Yeras": {
+"name": "サン・ジュアン・デ・ロス・イエラス支線（廃線）",
+"color": "#7a351e",
+"text": "「Ramal San Juan de los Yeras」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal San Martín": {
+"name": "サン・マルティン支線",
+"color": "#442672",
+"text": "「Ramal San Martín」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Sancti Spíritus": {
+"name": "サンクティ・スピリトゥス支線",
+"color": "#762c5a",
+"text": "「Ramal Sancti Spíritus」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Santa Cruz": {
+"name": "サンタ・クルズ支線",
+"color": "#267a1e",
+"text": "「Ramal Santa Cruz」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Sardiñas": {
+"name": "サルディアス支線（廃線）",
+"color": "#168235",
+"text": "「Ramal Sardiñas」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Senado": {
+"name": "セナド支線",
+"color": "#168271",
+"text": "「Ramal Senado」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Tacajó": {
+"name": "タカジョ支線",
+"color": "#7d3e2f",
+"text": "「Ramal Tacajó」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Tacámara": {
+"name": "タカマラ支線",
+"color": "#2d639e",
+"text": "「Ramal Tacámara」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Talleres": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal Tunas Manatí": {
+"name": "トゥナス・マナティ支線",
+"color": "#389352",
+"text": "「Ramal Tunas Manatí」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Unión Preston Banes": {
+"name": "ウニオン・プレストン・バネス支線",
+"color": "#358c79",
+"text": "「Ramal Unión Preston Banes」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Urbano Noris": {
+"name": "ウルバノ・ノリス支線",
+"color": "#8a3b18",
+"text": "「Ramal Urbano Noris」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Urbano Noris - Cristino Naranjo": {
+"name": "ウルバノ・ノリス〜クリスティノ・ナランホ線",
+"color": "#1b289c",
+"text": "ウルバノ・ノリスとクリスティノ・ナランホを結ぶ線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Uruguay": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal Versalles": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal WASHINGTON": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal Zafra": {
+"name": "ザフラ支線",
+"color": "#972062",
+"text": "「Ramal Zafra」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal a Cantera de Palo Seco": {
+"name": "カンテラ・デ・パロ・セコ支線",
+"color": "#262e72",
+"text": "「Ramal a Cantera de Palo Seco」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal a Fábrica de Cemento Moncada": {
+"name": "ファブリカ・デ・セメント・モンカダ支線",
+"color": "#1e9c1b",
+"text": "「Ramal a Fábrica de Cemento Moncada」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal a Planta Mecánica": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal al Combinado Cárnico": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Carmita": {
+"name": "カルミタ支線",
+"color": "#452d9e",
+"text": "「Ramal de Carmita」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Ramal Ñico López": {
+"name": "そのほかの廃線（キューバ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Sub Ramal CUPET": {
+"name": "クペト支線",
+"color": "#59861c",
+"text": "「Sub Ramal CUPET」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Sub Ramal Cemento": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Sub Ramal Fertilizantes": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Sub Ramal Tarafa": {
+"name": "タラファ支線",
+"color": "#936538",
+"text": "「Sub Ramal Tarafa」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Cuba - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cuba"
+]
+]
+},
+"Unión Pina Baraguá": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Valle de Ingenios Railway": {
+"name": "短い線・近道の線（キューバ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+}
+},
+"stations": {
+"Artemisa": {
+"name": "アルテミサ"
+},
+"La Maceo": {
+"name": "ラ・マセオ"
+},
+"Aguacate": {
+"name": "アグアカテ"
+},
+"Bainoa": {
+"name": "バイノア"
+},
+"Cambute": {
+"name": "カンブテ"
+},
+"Campo Florido": {
+"name": "カンポ・フロリド"
+},
+"Canímar": {
+"name": "カニマル"
+},
+"Cascajal": {
+"name": "カスカハル"
+},
+"Ceiba Mocha": {
+"name": "セイバ・モチャ"
+},
+"Cervecería": {
+"name": "セルベセリア"
+},
+"Coliseo": {
+"name": "コリセオ"
+},
+"Colón": {
+"name": "コロン"
+},
+"Cuatro Esquinas": {
+"name": "クアトロ・エスキナス"
+},
+"Esperanza Central": {
+"name": "エスペランサ・中央"
+},
+"Estación Ferrocarriles Jovellanos": {
+"name": "フェロカリレス・ホベリャノス駅"
+},
+"Estación de Ferrocarriles Santo Domingo": {
+"name": "フェロカリレス・サント・ドミンゴ駅"
+},
+"Estación trenes Limonar": {
+"name": "トレネス・リモナル駅"
+},
+"Estación trenes Los Arabos": {
+"name": "トレネス・ロス・アラボス駅"
+},
+"Jaruco": {
+"name": "ハルコ"
+},
+"Jicotea": {
+"name": "ヒコテア"
+},
+"Jovellanos Central": {
+"name": "ホベリャノス・中央"
+},
+"Limonar": {
+"name": "リモナル"
+},
+"Los Arabos": {
+"name": "ロス・アラボス"
+},
+"Manacas": {
+"name": "マナカス"
+},
+"Matanzas Central": {
+"name": "マタンサス・中央"
+},
+"Minas": {
+"name": "ミナス"
+},
+"Mordazo": {
+"name": "モルダソ"
+},
+"Paradero ferrocarriles Perico": {
+"name": "パラデロ・フェロカリレス・ペリコ"
+},
+"Perico": {
+"name": "ペリコ"
+},
+"Quintana": {
+"name": "キンタナ"
+},
+"Río Piedras": {
+"name": "リオ・ピエドラス"
+},
+"San Miguel": {
+"name": "サン・ミゲル"
+},
+"San Pedro Mayabon": {
+"name": "サン・ペドロ・マヤボン"
+},
+"Santo Domingo": {
+"name": "サント・ドミンゴ"
+},
+"Washington": {
+"name": "ワシングトン"
+},
+"Circunvalación": {
+"name": "シルクンバラシオン"
+},
+"Estación de Ferrocarriles \"Marta Abreu\" Santa Clara": {
+"name": "フェロカリレス・マルタ・アブレウ・サンタ・クララ駅"
+},
+"Santa Clara": {
+"name": "サンタ・クララ"
+},
+"Carretera Universidad": {
+"name": "カレテラ大学"
+},
+"Cenizas": {
+"name": "セニサス"
+},
+"Manajanabo": {
+"name": "マナハナボ"
+},
+"Oliver": {
+"name": "オリベル"
+},
+"Placetas": {
+"name": "プラセタス"
+},
+"Calabazas": {
+"name": "カラバサス"
+},
+"Punta de Diamante": {
+"name": "プンタ・デ・ディアマンテ"
+},
+"Piedra": {
+"name": "ピエドラ"
+},
+"Cabaiguán": {
+"name": "カバイグアン"
+},
+"Guayos": {
+"name": "グアヨス"
+},
+"Caja de Agua": {
+"name": "カハ・デ・アグア"
+},
+"Siguaney": {
+"name": "シグアネイ"
+},
+"Jatibonico (Vieja)": {
+"name": "ハティボニコ"
+},
+"Jatibonico": {
+"name": "ハティボニコ"
+},
+"Majagua": {
+"name": "マハグア"
+},
+"Guayacanes": {
+"name": "グアヤカネス"
+},
+"Caguazal": {
+"name": "カグアサル"
+},
+"Ciego de Ávila": {
+"name": "シエゴ・デ・アビラ"
+},
+"Estación de Ferrocarriles Ciego de Ávila": {
+"name": "フェロカリレス・シエゴ・デ・アビラ駅"
+},
+"Vicente": {
+"name": "ビセンテ"
+},
+"Colorado": {
+"name": "コロラド"
+},
+"Gaspar": {
+"name": "ガスパル"
+},
+"Corojo": {
+"name": "コロホ"
+},
+"Nazareno": {
+"name": "ナサレノ"
+},
+"Estación de Ferrocarril de Piedrecitas": {
+"name": "フェロカリル・デ・ピエドレシタス駅"
+},
+"Piedrecitas": {
+"name": "ピエドレシタス"
+},
+"Estación Céspedes": {
+"name": "セスペデス駅"
+},
+"Céspedes": {
+"name": "セスペデス"
+},
+"Florida": {
+"name": "フロリダ"
+},
+"Estación de Ferrocarril de Florida": {
+"name": "フェロカリル・デ・フロリダ駅"
+},
+"Terminal de Trenes Florida": {
+"name": "ターミナル・デ・トレネス・フロリダ"
+},
+"Algarrobo": {
+"name": "アルガロボ"
+},
+"Alto Cedro": {
+"name": "アルト・セドロ"
+},
+"Bartle": {
+"name": "バルトレ"
+},
+"Cacocum": {
+"name": "カコクム"
+},
+"Calixto": {
+"name": "カリクスト"
+},
+"Camagüey": {
+"name": "カマグエイ"
+},
+"Cantera de Guáimaro": {
+"name": "カンテラ・デ・グアイマロ"
+},
+"Chile (Auza)": {
+"name": "チリ"
+},
+"Colás": {
+"name": "コラス"
+},
+"Cupey": {
+"name": "クペイ"
+},
+"El Cristo": {
+"name": "エル・クリスト"
+},
+"Estación Ferroviaria de San Germán": {
+"name": "フェロビアリア・デ・サン・ヘルマン駅"
+},
+"Estación Trenes Nacionales de Camagüey": {
+"name": "トレネス・ナシオナレス・デ・カマグエイ駅"
+},
+"Estación de Ferrocaril Mir": {
+"name": "フェロカリル・ミル駅"
+},
+"Estación de Ferrocarril Maceo": {
+"name": "フェロカリル・マセオ駅"
+},
+"Estrada": {
+"name": "エストラダ"
+},
+"Fuentes": {
+"name": "フエンテス"
+},
+"Galbis": {
+"name": "ガルビス"
+},
+"Garrido": {
+"name": "ガリド"
+},
+"Gastón": {
+"name": "ガストン"
+},
+"Guarina": {
+"name": "グアリナ"
+},
+"Hatuey": {
+"name": "アトゥエイ"
+},
+"Ignacio": {
+"name": "イグナシオ"
+},
+"Imar": {
+"name": "イマル"
+},
+"Jayamá": {
+"name": "ハヤマ"
+},
+"La Rioja": {
+"name": "ラ・リオハ"
+},
+"Las Margaritas": {
+"name": "ラス・マルガリタス"
+},
+"Los Pitos": {
+"name": "ロス・ピトス"
+},
+"Maceo": {
+"name": "マセオ"
+},
+"Manajitas": {
+"name": "マナヒタス"
+},
+"Mangos de Baraguá": {
+"name": "マンゴス・デ・バラグア"
+},
+"Mella (Miranda)": {
+"name": "メリャ"
+},
+"Mir": {
+"name": "ミル"
+},
+"Nora": {
+"name": "ノラ"
+},
+"Omaja": {
+"name": "オマハ"
+},
+"Padierne": {
+"name": "パディエルネ"
+},
+"Palo Seco": {
+"name": "パロ・セコ"
+},
+"Palomo": {
+"name": "パロモ"
+},
+"Parada del tren urbano": {
+"name": "パラダ・デル・トレン・ウルバノ"
+},
+"Planta Mecánica": {
+"name": "プランタ・メカニカ"
+},
+"Reparto Pastorita": {
+"name": "レパルト・パストリタ"
+},
+"Sabanazo": {
+"name": "サバナソ"
+},
+"San Luis - Combinado": {
+"name": "サン・ルイス・コンビナド"
+},
+"Santayana": {
+"name": "サンタヤナ"
+},
+"Santiago de Cuba": {
+"name": "サンティアゴ・デ・クバ"
+},
+"Siboney": {
+"name": "シボネイ"
+},
+"Tomeu": {
+"name": "トメウ"
+},
+"Van Horne": {
+"name": "バン・オルネ"
+},
+"Yariguá": {
+"name": "ヤリグア"
+},
+"Terminal de Contenedores Mariel": {
+"name": "ターミナル・デ・コンテネドレス・マリエル"
+},
+"Angosta ZED Mariel": {
+"name": "アンゴスタ・セド・マリエル"
+},
+"Guanajay": {
+"name": "グアナハイ"
+},
+"Caimito": {
+"name": "カイミト"
+},
+"Bauta": {
+"name": "バウタ"
+},
+"Punta Brava": {
+"name": "プンタ・ブラバ"
+},
+"El Cano": {
+"name": "エル・カノ"
+},
+"CUJAE": {
+"name": "クハエ"
+},
+"Almendares": {
+"name": "アルメンダレス"
+},
+"Naranjito": {
+"name": "ナランヒト"
+},
+"Lawton": {
+"name": "ラウトン"
+},
+"Martí": {
+"name": "マルティ"
+},
+"Luyanó": {
+"name": "ルヤノ"
+},
+"La Habana": {
+"name": "ラ・アバナ"
+},
+"Cherepa": {
+"name": "チェレパ"
+},
+"Cienfuegos": {
+"name": "シエンフエゴス"
+},
+"Espartaco": {
+"name": "エスパルタコ"
+},
+"Estación de Trenes Palmira": {
+"name": "トレネス・パルミラ駅"
+},
+"Estración Ferrocarriles Cienfuegos": {
+"name": "エストラシオン・フェロカリレス・シエンフエゴス"
+},
+"Palmira": {
+"name": "パルミラ"
+},
+"Paradero de Camarones": {
+"name": "パラデロ・デ・カマロネス"
+},
+"Cruces": {
+"name": "クルセス"
+},
+"San Francisco": {
+"name": "サン・フランシスコ"
+},
+"Santa María": {
+"name": "サンタ・マリア"
+},
+"Ranchuelo": {
+"name": "ランチュエロ"
+},
+"Gamboa": {
+"name": "ガンボア"
+},
+"Esperanza": {
+"name": "エスペランサ"
+},
+"Tumba La Burra": {
+"name": "トゥンバ・ラ・ブラ"
+},
+"Aeropuerto": {
+"name": "空港"
+},
+"Andorra": {
+"name": "アンドラ"
+},
+"Arday": {
+"name": "アルダイ"
+},
+"Arroyo Naranjo": {
+"name": "アロヨ・ナランホ"
+},
+"Bacunagua": {
+"name": "バクナグア"
+},
+"Berenguer": {
+"name": "ベレンゲル"
+},
+"Calabazar": {
+"name": "カラバサル"
+},
+"Candelaria": {
+"name": "カンデラリア"
+},
+"Consolación del Sur": {
+"name": "コンソラシオン・デル・南"
+},
+"Crucero la Quebrada": {
+"name": "クルセロ・ラ・ケブラダ"
+},
+"El Canal": {
+"name": "エル・カナル"
+},
+"Herradura": {
+"name": "エラドゥラ"
+},
+"Las Ovas": {
+"name": "ラス・オバス"
+},
+"Lopez Peña": {
+"name": "ロペス・ペニャ"
+},
+"Los Palacios": {
+"name": "ロス・パラシオス"
+},
+"Los Pinos": {
+"name": "ロス・ピノス"
+},
+"Mangas": {
+"name": "マンガス"
+},
+"Mango Jobo": {
+"name": "マンゴ・ホボ"
+},
+"Masón": {
+"name": "マソン"
+},
+"Miraflores": {
+"name": "ミラフロレス"
+},
+"Oceguera": {
+"name": "オセゲラ"
+},
+"Parque Lenin": {
+"name": "レニン公園"
+},
+"Paso Real": {
+"name": "パソ・レアル"
+},
+"Pastoreo": {
+"name": "パストレオ"
+},
+"Pijirigua": {
+"name": "ピヒリグア"
+},
+"Puerta de Golpe": {
+"name": "プエルタ・デ・ゴルペ"
+},
+"Rancho Boyeros (General Peraza)": {
+"name": "ランチョ・ボイェロス"
+},
+"Rincón": {
+"name": "リンコン"
+},
+"Río Hondo": {
+"name": "リオ・オンド"
+},
+"San Cristóbal": {
+"name": "サン・クリストバル"
+},
+"Santiago de las Vegas": {
+"name": "サンティアゴ・デ・ラス・ベガス"
+},
+"Taco taco": {
+"name": "タコ・タコ"
+},
+"Vieja Linda": {
+"name": "ビエハ・リンダ"
+},
+"Competencia": {
+"name": "コンペテンシア"
+},
+"Pinar del Río": {
+"name": "ピナル・デル・リオ"
+},
+"Estación de Ferrocarriles Pinar del Río": {
+"name": "フェロカリレス・ピナル・デル・リオ駅"
+},
+"Distancia": {
+"name": "ディスタンシア"
+},
+"Pedregal": {
+"name": "ペドレガル"
+},
+"Río Feo": {
+"name": "リオ・フェオ"
+},
+"Maximino": {
+"name": "マクシミノ"
+},
+"Medina": {
+"name": "メディナ"
+},
+"Gil": {
+"name": "ヒル"
+},
+"Paradero San Luis": {
+"name": "パラデロ・サン・ルイス"
+},
+"San Luis": {
+"name": "サン・ルイス"
+},
+"Cabanzón": {
+"name": "カバンソン"
+},
+"Vivero": {
+"name": "ビベロ"
+},
+"Debén": {
+"name": "デベン"
+},
+"San Juan y Martínez": {
+"name": "サン・フアン・マルティネス"
+},
+"Campo Hermoso": {
+"name": "カンポ・エルモソ"
+},
+"La Comuna": {
+"name": "ラ・コムナ"
+},
+"Galope": {
+"name": "ガロペ"
+},
+"Galafre": {
+"name": "ガラフレ"
+},
+"Boca de Galafre": {
+"name": "ボカ・デ・ガラフレ"
+},
+"Dupeirón": {
+"name": "ドゥペイロン"
+},
+"Bailén": {
+"name": "バイレン"
+},
+"Sábalo": {
+"name": "サバロ"
+},
+"Naranjo": {
+"name": "ナランホ"
+},
+"Foello": {
+"name": "フォエリョ"
+},
+"Isabel Rubio": {
+"name": "イサベル・ルビオ"
+},
+"Creosola": {
+"name": "クレオソラ"
+},
+"Guane": {
+"name": "グアネ"
+},
+"Las Tunas": {
+"name": "ラス・トゥナス"
+},
+"La Caldosa": {
+"name": "ラ・カルドサ"
+},
+"Antigua Estación de Trenes": {
+"name": "エス（旧駅）"
+},
+"Los Arabos (Vieja)": {
+"name": "ロス・アラボス"
+},
+"Antigua Estación de Ferrocarril de Camarones (Línea Cruces - Cumanayagua)": {
+"name": "カマロネス（旧駅）"
+},
+"Antigua Estación de Ferrocarril": {
+"name": "（旧駅）"
+},
+"Antigua Estación Limonar": {
+"name": "リモナル（旧駅）"
+},
+"Esperanza Unidos": {
+"name": "エスペランサ・ウニドス"
+},
+"Placetas Norte": {
+"name": "プラセタス・北"
+},
+"San Andrés": {
+"name": "サン・アンドレス"
+},
+"Crucero San Andrés": {
+"name": "クルセロ・サン・アンドレス"
+},
+"La Salud": {
+"name": "ラ・サルド"
+},
+"El Gabriel": {
+"name": "エル・ガブリエル"
+},
+"Güira de Melena": {
+"name": "グイラ・デ・メレナ"
+},
+"Estación Güira de Melena": {
+"name": "グイラ・デ・メレナ駅"
+},
+"Estación Alquízar": {
+"name": "アルキサル駅"
+},
+"Alquízar": {
+"name": "アルキサル"
+},
+"Emelina": {
+"name": "エメリナ"
+},
+"Dagame": {
+"name": "ダガメ"
+},
+"Las Cañas": {
+"name": "ラス・カニャス"
+},
+"Dumois": {
+"name": "ドゥモイス"
+},
+"Alambique": {
+"name": "アランビケ"
+},
+"Albaiza": {
+"name": "アルバイサ"
+},
+"Altagracia": {
+"name": "アルタグラシア"
+},
+"Amalia": {
+"name": "アマリア"
+},
+"Amarillos Minas": {
+"name": "アマリリョス・ミナス"
+},
+"Cabaret Minas": {
+"name": "カバレト・ミナス"
+},
+"Circunvalación Norte (Universidad)": {
+"name": "シルクンバラシオン・北"
+},
+"Cromo": {
+"name": "クロモ"
+},
+"Paradero Minas": {
+"name": "パラデロ・ミナス"
+},
+"Punto de Control Norte": {
+"name": "プント・デ・コントロル・北"
+},
+"San Serapio": {
+"name": "サン・セラピオ"
+},
+"San Ginés": {
+"name": "サン・ヒネス"
+},
+"Lugareño": {
+"name": "ルガレニョ"
+},
+"Tiffin": {
+"name": "ティフィン"
+},
+"Piscina": {
+"name": "ピッシナ"
+},
+"Escuela de Remos": {
+"name": "エスクエラ・デ・レモス"
+},
+"San Jacinto": {
+"name": "サン・ハシント"
+},
+"El Mambí": {
+"name": "エル・マンビ"
+},
+"Miramar": {
+"name": "ミラマル"
+},
+"El Crucero": {
+"name": "エル・クルセロ"
+},
+"Pescadería": {
+"name": "ペスカデリア"
+},
+"El Puente": {
+"name": "エル・プエンテ"
+},
+"Estación de Ferrocarril de Nuevitas": {
+"name": "フェロカリル・デ・ヌエビタス駅"
+},
+"Terminal Nuevitas": {
+"name": "ターミナル・ヌエビタス"
+},
+"Meyer": {
+"name": "メイェル"
+},
+"Condado": {
+"name": "コンダド"
+},
+"Guachinango": {
+"name": "グアチナンゴ"
+},
+"Manaca Iznaga": {
+"name": "マナカ・イスナガ"
+},
+"Guárico": {
+"name": "グアリコ"
+},
+"Ferrocarriles Trinidad": {
+"name": "フェロカリレス・トリニダド"
+},
+"Trinidad": {
+"name": "トリニダド"
+},
+"Alto de Los Ángeles": {
+"name": "アルト・デ・ロス・アンヘレス"
+},
+"Cañada Honda": {
+"name": "カニャダ・オンダ"
+},
+"El Colorado": {
+"name": "エル・コロラド"
+},
+"Ferrobús": {
+"name": "フェロブス"
+},
+"La Amelia": {
+"name": "ラ・アメリア"
+},
+"La Anita": {
+"name": "ラ・アニタ"
+},
+"El Corojo": {
+"name": "エル・コロホ"
+},
+"Velazco 30": {
+"name": "ベラスコ・30"
+},
+"Gayol": {
+"name": "ガヨル"
+},
+"Ferro-ómnibus Vázquez": {
+"name": "フェロ・オムニブス・バスケス"
+},
+"Chaparra": {
+"name": "チャパラ"
+},
+"Chaparrita": {
+"name": "チャパリタ"
+},
+"Delicias": {
+"name": "デリシアス"
+},
+"Maniabón": {
+"name": "マニアボン"
+},
+"San Manuel": {
+"name": "サン・マヌエル"
+},
+"Vedado 9": {
+"name": "ベダド・9"
+},
+"Yarey de Vázquez": {
+"name": "ヤレイ・デ・バスケス"
+},
+"Vedado Seis": {
+"name": "ベダド・セイス"
+},
+"Vedado Tres": {
+"name": "ベダド・トレス"
+},
+"Salgacero": {
+"name": "サルガセロ"
+},
+"Santa María Once": {
+"name": "サンタ・マリア・オンセ"
+},
+"Santa María Catorce": {
+"name": "サンタ・マリア・カトルセ"
+},
+"Arroyo Blanco": {
+"name": "アロヨ・ブランコ"
+},
+"Jutinicú": {
+"name": "フティニク"
+},
+"Dos Héroes": {
+"name": "ドス・エロエス"
+},
+"San Benito": {
+"name": "サン・ベニト"
+},
+"Reynaldo Brooks": {
+"name": "レイナルド・ブロクス"
+},
+"Sabanilla": {
+"name": "サバニリャ"
+},
+"Palmarejo": {
+"name": "パルマレホ"
+},
+"Olimpo": {
+"name": "オリンポ"
+},
+"Sabana Abajo": {
+"name": "サバナ・アバホ"
+},
+"Jurisdicción": {
+"name": "フリスディクシオン"
+},
+"Los Reynaldos": {
+"name": "ロス・レイナルドス"
+},
+"Belona": {
+"name": "ベロナ"
+},
+"Ojo de Agua": {
+"name": "オホ・デ・アグア"
+},
+"Costa Rica": {
+"name": "コスタ・リカ"
+},
+"Manantial": {
+"name": "マナンティアル"
+},
+"Cuneira": {
+"name": "クネイラ"
+},
+"Jaibo": {
+"name": "ハイボ"
+},
+"Carrera Larga": {
+"name": "カレラ・ラルガ"
+},
+"Sempre": {
+"name": "センプレ"
+},
+"Perseverancia": {
+"name": "ペルセベランシア"
+},
+"San Idelfonso": {
+"name": "サン・イデルフォンソ"
+},
+"Santa Rosa": {
+"name": "サンタ・ロサ"
+},
+"Guantánamo": {
+"name": "グアンタナモ"
+},
+"Estación de Ferrocarriles de Guantánamo": {
+"name": "フェロカリレス・デ・グアンタナモ駅"
+},
+"Glorieta": {
+"name": "グロリエタ"
+},
+"Reparto Dabull": {
+"name": "レパルト・ダブル"
+},
+"Santa Cecilia": {
+"name": "サンタ・セシリア"
+},
+"Bacuranao": {
+"name": "バクラナオ"
+},
+"Bahía": {
+"name": "バイア"
+},
+"Casablanca": {
+"name": "カサブランカ"
+},
+"Chucho Jagüey": {
+"name": "チュチョ・ハグエイ"
+},
+"Corona": {
+"name": "コロナ"
+},
+"Cuadra": {
+"name": "クアドラ"
+},
+"El Comino": {
+"name": "エル・コミノ"
+},
+"El Conde": {
+"name": "エル・コンデ"
+},
+"Elisa": {
+"name": "エリサ"
+},
+"Estación Tren Hershey": {
+"name": "トレン・エルセイ駅"
+},
+"Guanabacoa": {
+"name": "グアナバコア"
+},
+"Guanabo": {
+"name": "グアナボ"
+},
+"Las Playas": {
+"name": "ラス・プラヤス"
+},
+"Mito Padrón": {
+"name": "ミト・パドロン"
+},
+"Molina": {
+"name": "モリナ"
+},
+"Naval": {
+"name": "ナバル"
+},
+"Paradero Chucho 3": {
+"name": "パラデロ・チュチョ・3"
+},
+"Peñas Altas": {
+"name": "ペニャス・アルタス"
+},
+"Rio Blanco": {
+"name": "リオ・ブランコ"
+},
+"San Antonio de Río Blanco": {
+"name": "サン・アントニオ・デ・リオ・ブランコ"
+},
+"San Matías": {
+"name": "サン・マティアス"
+},
+"Tarará - Barreras": {
+"name": "タララ・バレラス"
+},
+"Tremoleda": {
+"name": "トレモレダ"
+},
+"Vista Alegre": {
+"name": "ビスタ・アレグレ"
+},
+"Hersey": {
+"name": "エルセイ"
+},
+"Hershey": {
+"name": "エルセイ"
+},
+"Paula": {
+"name": "パウラ"
+},
+"San Mateo": {
+"name": "サン・マテオ"
+},
+"Jibacoa": {
+"name": "ヒバコア"
+},
+"San Lorenzo": {
+"name": "サン・ロレンソ"
+},
+"Calderón": {
+"name": "カルデロン"
+},
+"Concuní": {
+"name": "コンクニ"
+},
+"Almenteros": {
+"name": "アルメンテロス"
+},
+"Avendaños": {
+"name": "アベンダニョス"
+},
+"Canasí": {
+"name": "カナシ"
+},
+"Desquite": {
+"name": "デスキテ"
+},
+"San Juan": {
+"name": "サン・フアン"
+},
+"Las Cañadas": {
+"name": "ラス・カニャダス"
+},
+"San José": {
+"name": "サン・ホセ"
+},
+"Nano": {
+"name": "ナノ"
+},
+"San Esteban": {
+"name": "サン・エステバン"
+},
+"San Adrian": {
+"name": "サン・アドリアン"
+},
+"San Antonio": {
+"name": "サン・アントニオ"
+},
+"Corral Nuevo": {
+"name": "コラル・ヌエボ"
+},
+"Margot": {
+"name": "マルゴト"
+},
+"Mena": {
+"name": "メナ"
+},
+"Los Mangos": {
+"name": "ロス・マンゴス"
+},
+"Matanzas (Versalles)": {
+"name": "マタンサス"
+},
+"Rubion": {
+"name": "ルビオン"
+},
+"Caraballo": {
+"name": "カラバリョ"
+},
+"El Salado": {
+"name": "エル・サラド"
+},
+"Guasimal": {
+"name": "グアシマル"
+},
+"Las Bocas": {
+"name": "ラス・ボカス"
+},
+"Paredes": {
+"name": "パレデス"
+},
+"Tayabacoa": {
+"name": "タヤバコア"
+},
+"Jarao": {
+"name": "ハラオ"
+},
+"Petronila": {
+"name": "ペトロニラ"
+},
+"Banao": {
+"name": "バナオ"
+},
+"Estación Sancti Spíritus": {
+"name": "サンクティ・スピリトゥス駅"
+},
+"Sancti Spíritus": {
+"name": "サンクティ・スピリトゥス"
+},
+"Ciudad Caracas": {
+"name": "シウダド・カラカス"
+},
+"Estación Sur": {
+"name": "南駅"
+},
+"Carreño": {
+"name": "カレニョ"
+},
+"Yaguaramas": {
+"name": "ヤグアラマス"
+},
+"Carmita": {
+"name": "カルミタ"
+},
+"La Quinta": {
+"name": "ラ・キンタ"
+},
+"José María Pérez": {
+"name": "ホセ・マリア・ペレス"
+},
+"Floridano": {
+"name": "フロリダノ"
+},
+"San Pablo": {
+"name": "サン・パブロ"
+},
+"Zulueta Sur": {
+"name": "スルエタ・南"
+},
+"Urrutia": {
+"name": "ウルティア"
+},
+"El Junco": {
+"name": "エル・フンコ"
+},
+"Ariosa": {
+"name": "アリオサ"
+},
+"San Gregorio": {
+"name": "サン・グレゴリオ"
+},
+"General Carrillo": {
+"name": "ヘネラル・カリリョ"
+},
+"Elvira": {
+"name": "エルビラ"
+},
+"Jarahueca": {
+"name": "ハラウエカ"
+},
+"Rancho Chico": {
+"name": "ランチョ・チコ"
+},
+"Iguará": {
+"name": "イグアラ"
+},
+"Mérida": {
+"name": "メリダ"
+},
+"La Luz": {
+"name": "ラ・ルス"
+},
+"Dalia": {
+"name": "ダリア"
+},
+"Venegas": {
+"name": "ベネガス"
+},
+"Perea": {
+"name": "ペレア"
+},
+"Los Ramones": {
+"name": "ロス・ラモネス"
+},
+"Lowrey": {
+"name": "ロウレイ"
+},
+"Florencia": {
+"name": "フロレンシア"
+},
+"Mabuya": {
+"name": "マブヤ"
+},
+"Chambas": {
+"name": "チャンバス"
+},
+"Adelaida": {
+"name": "アデライダ"
+},
+"Falla": {
+"name": "ファリャ"
+},
+"Peonía": {
+"name": "ペオニア"
+},
+"Estación de Ferrocarril de Morón": {
+"name": "フェロカリル・デ・モロン駅"
+},
+"Morón": {
+"name": "モロン"
+},
+"Patria": {
+"name": "パトリア"
+},
+"Edén": {
+"name": "エデン"
+},
+"Delia": {
+"name": "デリア"
+},
+"Georgina": {
+"name": "ヘオルヒナ"
+},
+"Violeta": {
+"name": "ビオレタ"
+},
+"Boca de Nasa (Bocanaza)": {
+"name": "ボカ・デ・ナサ"
+},
+"Velasco": {
+"name": "ベラスコ"
+},
+"Tabor": {
+"name": "タボル"
+},
+"Núñez": {
+"name": "ヌニェス"
+},
+"Caunao": {
+"name": "カウナオ"
+},
+"Esmeralda": {
+"name": "エスメラルダ"
+},
+"Estación de Ferrocarril de Esmeralda": {
+"name": "フェロカリル・デ・エスメラルダ駅"
+},
+"Donato": {
+"name": "ドナト"
+},
+"Estacion Donato": {
+"name": "エスタシオン・ドナト"
+},
+"Jiquí": {
+"name": "ヒキ"
+},
+"Jaronú": {
+"name": "ハロヌ"
+},
+"Lombillo": {
+"name": "ロンビリョ"
+},
+"California": {
+"name": "カリフォルニア"
+},
+"Imías": {
+"name": "イミアス"
+},
+"Saimí": {
+"name": "サイミ"
+},
+"Estación de Ferrocarril de Sola": {
+"name": "フェロカリル・デ・ソラ駅"
+},
+"Sola": {
+"name": "ソラ"
+},
+"Terminal Sola": {
+"name": "ターミナル・ソラ"
+},
+"Don Manuel": {
+"name": "ドン・マヌエル"
+},
+"90": {
+"name": "90"
+},
+"Senado": {
+"name": "セナド"
+},
+"Purísima": {
+"name": "プリシマ"
+},
+"Lugareño Norte": {
+"name": "ルガレニョ・北"
+},
+"Lugareño (Línea Norte)": {
+"name": "ルガレニョ"
+},
+"Jesús": {
+"name": "ヘスス"
+},
+"Conyedo": {
+"name": "コニエド"
+},
+"Jicarita": {
+"name": "ヒカリタ"
+},
+"San Diego del Valle": {
+"name": "サン・ディエゴ・デル・バリエ"
+},
+"Rafaelito": {
+"name": "ラファエリト"
+},
+"San Rafael": {
+"name": "サン・ラファエル"
+},
+"La Juanita": {
+"name": "ラ・フアニタ"
+},
+"Cifuentes": {
+"name": "シフエンテス"
+},
+"Sitio Grande": {
+"name": "シティオ・グランデ"
+},
+"Santo Tomás": {
+"name": "サント・トマス"
+},
+"Manuelita Larrondo": {
+"name": "マヌエリタ・ラロンド"
+},
+"Siitiecito": {
+"name": "シティエシト"
+},
+"Salida": {
+"name": "サリダ"
+},
+"Cementerio": {
+"name": "セメンテリオ"
+},
+"Concha (Isabela)": {
+"name": "コンチャ"
+},
+"Estación Sagua La Grande": {
+"name": "サグア・ラ・グランデ駅"
+},
+"Nueva Isabela": {
+"name": "ヌエバ・イサベラ"
+},
+"Nuevo Laredo": {
+"name": "ヌエボ・ラレド"
+},
+"Agramonte": {
+"name": "アグラモンテ"
+},
+"Aguada de Pasajeros": {
+"name": "アグアダ・デ・パサヘロス"
+},
+"Amarillas": {
+"name": "アマリリャス"
+},
+"Arriete": {
+"name": "アリエテ"
+},
+"Baños": {
+"name": "バニョス"
+},
+"Calimete": {
+"name": "カリメテ"
+},
+"Congojas": {
+"name": "コンゴハス"
+},
+"Enlace Capitán": {
+"name": "エンラセ・カピタン"
+},
+"Estación Amarillas": {
+"name": "アマリリャス駅"
+},
+"Estación Ferrocarril Pedro Betancourt": {
+"name": "フェロカリル・ペドロ・ベタンコウルト駅"
+},
+"Estación de Trenes Rodas": {
+"name": "トレネス・ロダス駅"
+},
+"Guareiras": {
+"name": "グアレイラス"
+},
+"Jabacoa": {
+"name": "ハバコア"
+},
+"Jagüey Chico": {
+"name": "ハグエイ・チコ"
+},
+"La Isabel": {
+"name": "ラ・イサベル"
+},
+"La Lolita": {
+"name": "ラ・ロリタ"
+},
+"Lezama": {
+"name": "レサマ"
+},
+"Manguito": {
+"name": "マンギト"
+},
+"Navajas": {
+"name": "ナバハス"
+},
+"Parque Alto": {
+"name": "アルト公園"
+},
+"Pedro Betancourt": {
+"name": "ペドロ・ベタンコウルト"
+},
+"Portela": {
+"name": "ポルテラ"
+},
+"René Fraga (Baró)": {
+"name": "レネ・フラガ"
+},
+"Rodas": {
+"name": "ロダス"
+},
+"Satélite": {
+"name": "サテリテ"
+},
+"Güira de Macurijes": {
+"name": "グイラ・デ・マクリヘス"
+},
+"Bolondrón": {
+"name": "ボロンドロン"
+},
+"Unión de Reyes": {
+"name": "ウニオン・デ・レイェス"
+},
+"Bermeja": {
+"name": "ベルメハ"
+},
+"Tiempo": {
+"name": "ティエンポ"
+},
+"La Lima": {
+"name": "ラ・リマ"
+},
+"Estación Palos": {
+"name": "パロス駅"
+},
+"Palos": {
+"name": "パロス"
+},
+"Quesos": {
+"name": "ケソス"
+},
+"Vegas": {
+"name": "ベガス"
+},
+"San Nicolás de Bari": {
+"name": "サン・ニコラス・デ・バリ"
+},
+"Río Seco": {
+"name": "リオ・セコ"
+},
+"Estación de Güines": {
+"name": "グイネス駅"
+},
+"Güines": {
+"name": "グイネス"
+},
+"Palenque": {
+"name": "パレンケ"
+},
+"Melena del Sur": {
+"name": "メレナ・デル・南"
+},
+"Guara": {
+"name": "グアラ"
+},
+"Durán": {
+"name": "ドゥラン"
+},
+"San Felipe": {
+"name": "サン・フェリペ"
+},
+"Quivicán": {
+"name": "キビカン"
+},
+"Crucero de los Muertos": {
+"name": "クルセロ・デ・ロス・ムエルトス"
+},
+"Conflicto": {
+"name": "コンフリクト"
+},
+"Radamés": {
+"name": "ラダメス"
+},
+"Mozambique": {
+"name": "モサンビケ"
+},
+"Bejucal": {
+"name": "ベフカル"
+},
+"Murgas": {
+"name": "ムルガス"
+},
+"Wajay": {
+"name": "ワハイ"
+},
+"Abel Santamaría": {
+"name": "アベル・サンタマリア"
+},
+"Mazorra": {
+"name": "マソラ"
+},
+"Fontanar": {
+"name": "フォンタナル"
+},
+"Entronque CUJAE": {
+"name": "エントロンケ・クハエ"
+},
+"Reloj Club": {
+"name": "レロフ・クルブ"
+},
+"19 de Noviembre (Tulipán)": {
+"name": "19・デ・ノビエンブレ"
+},
+"Ciudad Deportiva": {
+"name": "シウダド・デポルティバ"
+},
+"Ciénaga": {
+"name": "シエナガ"
+},
+"Acopio": {
+"name": "アコピオ"
+},
+"Tuero": {
+"name": "トゥエロ"
+},
+"El Mijial": {
+"name": "エル・ミヒアル"
+},
+"PINA": {
+"name": "ピナ"
+},
+"El Manguito": {
+"name": "エル・マンギト"
+},
+"Fontanal": {
+"name": "フォンタナル"
+},
+"Limpiones": {
+"name": "リンピオネス"
+},
+"Ceballos": {
+"name": "セバリョス"
+},
+"Guillet": {
+"name": "ギリエト"
+},
+"Ruspoli": {
+"name": "ルスポリ"
+},
+"Grego": {
+"name": "グレゴ"
+},
+"Ortiz": {
+"name": "オルティス"
+},
+"La Guajira": {
+"name": "ラ・グアヒラ"
+},
+"Pista Negra": {
+"name": "ピスタ・ネグラ"
+},
+"Maidique": {
+"name": "マイディケ"
+},
+"Barbero": {
+"name": "バルベロ"
+},
+"Carolina": {
+"name": "カロリナ"
+},
+"Júcaro": {
+"name": "フカロ"
+},
+"La Piñera": {
+"name": "ラ・ピニェラ"
+},
+"Pitajones": {
+"name": "ピタホネス"
+},
+"Plan Piña": {
+"name": "プラン・ピニャ"
+},
+"Silveira": {
+"name": "シルベイラ"
+},
+"Antilla": {
+"name": "アンティリャ"
+},
+"Herrera": {
+"name": "エレラ"
+},
+"Caridad": {
+"name": "カリダド"
+},
+"La Curva": {
+"name": "ラ・クルバ"
+},
+"Edtación Ferroviaria Cueto": {
+"name": "エドタシオン・フェロビアリア・クエト"
+},
+"Toribio": {
+"name": "トリビオ"
+},
+"Marcané": {
+"name": "マルカネ"
+},
+"Marcané Uno": {
+"name": "マルカネ・ウノ"
+},
+"Duany 5": {
+"name": "ドゥアニ・5"
+},
+"Alto Cedro Vieja (Patio Nipe)": {
+"name": "アルト・セドロ・ビエハ"
+},
+"Estación de Batabanó": {
+"name": "バタバノ駅"
+},
+"Batabanó": {
+"name": "バタバノ"
+},
+"Batabanó (San Manuel)": {
+"name": "バタバノ"
+},
+"Pozo Redondo": {
+"name": "ポソ・レドンド"
+},
+"Santa Rita": {
+"name": "サンタ・リタ"
+},
+"Amelia": {
+"name": "アメリア"
+},
+"Estación de Trenes y Guaguas de San Luis": {
+"name": "トレネス・グアグアス・デ・サン・ルイス駅"
+},
+"Hatillo": {
+"name": "アティリョ"
+},
+"Nito Ortega": {
+"name": "ニト・オルテガ"
+},
+"Palma Soriano": {
+"name": "パルマ・ソリアノ"
+},
+"Paraná": {
+"name": "パラナ"
+},
+"Río Grande": {
+"name": "リオ・グランデ"
+},
+"Yarayabo": {
+"name": "ヤラヤボ"
+},
+"Dos Ríos": {
+"name": "ドス・リオス"
+},
+"Central Dos Ríos": {
+"name": "中央・ドス・リオス"
+},
+"Candonga": {
+"name": "カンドンガ"
+},
+"Mefán": {
+"name": "メファン"
+},
+"Oriente": {
+"name": "オリエンテ"
+},
+"Xavier": {
+"name": "サビエル"
+},
+"Los Pasos": {
+"name": "ロス・パソス"
+},
+"Guaninao": {
+"name": "グアニナオ"
+},
+"América": {
+"name": "アメリカ"
+},
+"Contramaestre": {
+"name": "コントラマエストレ"
+},
+"Anacahuita": {
+"name": "アナカウイタ"
+},
+"Pueblo Nuevo": {
+"name": "プエブロ・ヌエボ"
+},
+"Baire": {
+"name": "バイレ"
+},
+"Pino de Baire": {
+"name": "ピノ・デ・バイレ"
+},
+"Jiguaní": {
+"name": "ヒグアニ"
+},
+"Arroyo Hondo": {
+"name": "アロヨ・オンド"
+},
+"Urquiza": {
+"name": "ウルキサ"
+},
+"Turcios Lima": {
+"name": "トゥルシオス・リマ"
+},
+"Cautillo": {
+"name": "カウティリョ"
+},
+"Chapala": {
+"name": "チャパラ"
+},
+"El Tamarindo": {
+"name": "エル・タマリンド"
+},
+"Sakenaf": {
+"name": "サケナフ"
+},
+"Avenida Granma": {
+"name": "グランマ大通り"
+},
+"Plaza de la Revolución": {
+"name": "ラ・レボルシオン広場"
+},
+"Bayamo": {
+"name": "バヤモ"
+},
+"Infantil": {
+"name": "インファンティル"
+},
+"Elpidio": {
+"name": "エルピディオ"
+},
+"Blanquizal": {
+"name": "ブランキサル"
+},
+"Crucero Melones": {
+"name": "クルセロ・メロネス"
+},
+"Río Cauto": {
+"name": "リオ・カウト"
+},
+"Guamo Viejo": {
+"name": "グアモ・ビエホ"
+},
+"Guamo": {
+"name": "グアモ"
+},
+"Puente Guillén": {
+"name": "プエンテ・ギリエン"
+},
+"Berrocal": {
+"name": "ベロカル"
+},
+"Birama": {
+"name": "ビラマ"
+},
+"Borbollón": {
+"name": "ボルボリョン"
+},
+"Cuatro Caminos": {
+"name": "クアトロ・カミノス"
+},
+"Dormitorio": {
+"name": "ドルミトリオ"
+},
+"Jobabo": {
+"name": "ホバボ"
+},
+"Las Gordas": {
+"name": "ラス・ゴルダス"
+},
+"Leningrado": {
+"name": "レニングラド"
+},
+"Ramírez": {
+"name": "ラミレス"
+},
+"Regil": {
+"name": "レヒル"
+},
+"Santa Lucía": {
+"name": "サンタ・ルシア"
+},
+"Sao Corojo": {
+"name": "サオ・コロホ"
+},
+"Estación Ferroviaria Báguanos": {
+"name": "フェロビアリア・バグアノス駅"
+},
+"Carata Báguanos": {
+"name": "カラタ・バグアノス"
+},
+"Terminal de Caibarién": {
+"name": "ターミナル・デ・カイバリエン"
+},
+"Marcelo Salado": {
+"name": "マルセロ・サラド"
+},
+"Curva de Waterlo": {
+"name": "クルバ・デ・ワテルロ"
+},
+"Remedios": {
+"name": "レメディオス"
+},
+"Taguayabón": {
+"name": "タグアヤボン"
+},
+"Vega de Palma (Vueltas)": {
+"name": "ベガ・デ・パルマ"
+},
+"Vega Alta": {
+"name": "ベガ・アルタ"
+},
+"Canoa": {
+"name": "カノア"
+},
+"Tuinicú": {
+"name": "トゥイニク"
+},
+"Abel Santamaria": {
+"name": "アベル・サンタマリア"
+},
+"Encrucijada": {
+"name": "エンクルシハダ"
+},
+"Mata": {
+"name": "マタ"
+},
+"El Vaquerito": {
+"name": "エル・バケリト"
+},
+"Aguada La Piedra": {
+"name": "アグアダ・ラ・ピエドラ"
+},
+"Estadio": {
+"name": "エスタディオ"
+},
+"San Marcos Dos": {
+"name": "サン・マルコス・ドス"
+},
+"San Marcos Uno": {
+"name": "サン・マルコス・ウノ"
+},
+"Ajuria": {
+"name": "アフリア"
+},
+"Yumurí": {
+"name": "ユムリ"
+},
+"Lajas": {
+"name": "ラハス"
+},
+"Estación Cumbre": {
+"name": "クンブレ駅"
+},
+"Guaracabulla": {
+"name": "グアラカブリャ"
+},
+"Arroyo del Medio": {
+"name": "アロヨ・デル・メディオ"
+},
+"Báez": {
+"name": "バエス"
+},
+"Agabama": {
+"name": "アガバマ"
+},
+"Fomento": {
+"name": "フォメント"
+},
+"Corina": {
+"name": "コリナ"
+},
+"Alfonso": {
+"name": "アルフォンソ"
+},
+"Sopimpa": {
+"name": "ソピンパ"
+},
+"Cárdenas": {
+"name": "カルデナス"
+},
+"Estación de Ferrocarriles Cárdenas": {
+"name": "フェロカリレス・カルデナス駅"
+},
+"José Smith Comas": {
+"name": "ホセ・スミト・コマス"
+},
+"Contreras": {
+"name": "コントレラス"
+},
+"Apeadero San Joaquín": {
+"name": "サン・ホアキン停留所"
+},
+"Carlos Rojas": {
+"name": "カルロス・ロハス"
+},
+"Esles de Venero": {
+"name": "エスレス・デ・ベネロ"
+},
+"Magarabomba": {
+"name": "マガラボンバ"
+},
+"Pelaez": {
+"name": "ペラエス"
+},
+"La Caridad": {
+"name": "ラ・カリダド"
+},
+"Barbara": {
+"name": "バルバラ"
+},
+"Cardoso": {
+"name": "カルドソ"
+},
+"Nandín": {
+"name": "ナンディン"
+},
+"Vado del Yeso": {
+"name": "バド・デル・イェソ"
+},
+"Colombia": {
+"name": "コロンビア"
+},
+"Dolores": {
+"name": "ドロレス"
+},
+"San Francisco de Paula": {
+"name": "サン・フランシスコ・デ・パウラ"
+},
+"Campana": {
+"name": "カンパナ"
+},
+"Cotorro": {
+"name": "コトロ"
+},
+"Modelo": {
+"name": "モデロ"
+},
+"Loma de Tierra": {
+"name": "ロマ・デ・ティエラ"
+},
+"La Pesa": {
+"name": "ラ・ペサ"
+},
+"Entronque Liberación": {
+"name": "エントロンケ・リベラシオン"
+},
+"Jamaica": {
+"name": "ハマイカ"
+},
+"San José de las Lajas": {
+"name": "サン・ホセ・デ・ラス・ラハス"
+},
+"Vidrio": {
+"name": "ビドリオ"
+},
+"Ganuza": {
+"name": "ガヌサ"
+},
+"Carmen": {
+"name": "カルメン"
+},
+"Coca": {
+"name": "コカ"
+},
+"Rinconada": {
+"name": "リンコナダ"
+},
+"Vedado": {
+"name": "ベダド"
+},
+"Funeraria de Güines": {
+"name": "フネラリア・デ・グイネス"
+},
+"Cruce Cristino Naranjo": {
+"name": "クルセ・クリスティノ・ナランホ"
+},
+"Jesús María": {
+"name": "ヘスス・マリア"
+},
+"Providencia": {
+"name": "プロビデンシア"
+},
+"Güirabito": {
+"name": "グイラビト"
+},
+"Holguín": {
+"name": "オルギン"
+},
+"Estación Ferrocarriles Holguín": {
+"name": "フェロカリレス・オルギン駅"
+},
+"Antigua Estación Ferrocarril": {
+"name": "フェロカリル（旧駅）"
+},
+"José Martí": {
+"name": "ホセ・マルティ"
+},
+"El Túnel": {
+"name": "エル・トゥネル"
+},
+"Pablo Pérez": {
+"name": "パブロ・ペレス"
+},
+"Juan Criollo Tres": {
+"name": "フアン・クリオリョ・トレス"
+},
+"Jobo Cinco": {
+"name": "ホボ・シンコ"
+},
+"Macabí": {
+"name": "マカビ"
+},
+"Banagüises": {
+"name": "バナグイセス"
+},
+"San José de los Ramos": {
+"name": "サン・ホセ・デ・ロス・ラモス"
+},
+"Maceo 1": {
+"name": "マセオ・1"
+},
+"ESBEC 11": {
+"name": "エスベク・11"
+},
+"Estación Yara": {
+"name": "ヤラ駅"
+},
+"Julia": {
+"name": "フリア"
+},
+"Mabay": {
+"name": "マバイ"
+},
+"Malvango": {
+"name": "マルバンゴ"
+},
+"Río Buey": {
+"name": "リオ・ブエイ"
+},
+"Veguitas": {
+"name": "ベギタス"
+},
+"Yara": {
+"name": "ヤラ"
+},
+"Coboa": {
+"name": "コボア"
+},
+"Jiménez": {
+"name": "ヒメネス"
+},
+"Las Novillas": {
+"name": "ラス・ノビリャス"
+},
+"Faxas": {
+"name": "ファクサス"
+},
+"El Palmar": {
+"name": "エル・パルマル"
+},
+"Estación de Ferrocarriles de Manzanillo Jesús Menéndez": {
+"name": "フェロカリレス・デ・マンサニリョ・ヘスス・メネンデス駅"
+},
+"Cuba": {
+"name": "クバ"
+},
+"Ciego": {
+"name": "シエゴ"
+},
+"Nuevitas": {
+"name": "ヌエビタス"
+},
+"Cabrera": {
+"name": "カブレラ"
+},
+"Las Marías": {
+"name": "ラス・マリアス"
+},
+"Orlando González": {
+"name": "オルランド・ゴンサレス"
+},
+"La Caoba": {
+"name": "ラ・カオバ"
+},
+"Estación de Providencia": {
+"name": "プロビデンシア駅"
+},
+"Cosme Batey": {
+"name": "コスメ・バテイ"
+},
+"Altamisal": {
+"name": "アルタミサル"
+},
+"Pijuán": {
+"name": "ピフアン"
+},
+"Ácana Abajo": {
+"name": "アカナ・アバホ"
+},
+"Cidra": {
+"name": "シドラ"
+},
+"Guanábana": {
+"name": "グアナバナ"
+},
+"Govea": {
+"name": "ゴベア"
+},
+"El Valle": {
+"name": "エル・バリエ"
+},
+"San Antonio de los Baños": {
+"name": "サン・アントニオ・デ・ロス・バニョス"
+},
+"Camino de La Habana": {
+"name": "カミノ・デ・ラ・アバナ"
+},
+"Ranfla": {
+"name": "ランフラ"
+},
+"Combinado": {
+"name": "コンビナド"
+},
+"Zaza del Medio": {
+"name": "ササ・デル・メディオ"
+},
+"Valle Grande": {
+"name": "バリエ・グランデ"
+},
+"Estación de Ferrocarril de Vertientes": {
+"name": "フェロカリル・デ・ベルティエンテス駅"
+},
+"Antón": {
+"name": "アントン"
+},
+"Concordia": {
+"name": "コンコルディア"
+},
+"Batalla de las Guásimas": {
+"name": "バタリャ・デ・ラス・グアシマス"
+},
+"Aguilar": {
+"name": "アギラル"
+},
+"Cuatro Compañeros": {
+"name": "クアトロ・コンパニェロス"
+},
+"Forestal": {
+"name": "フォレスタル"
+},
+"Pino": {
+"name": "ピノ"
+},
+"Cándido González": {
+"name": "カンディド・ゴンサレス"
+},
+"Terminal Santa Cruz del Sur": {
+"name": "ターミナル・サンタ・クルス・デル・南"
+},
+"Santa Cruz del Sur": {
+"name": "サンタ・クルス・デル・南"
+},
+"Tren de Manatí": {
+"name": "トレン・デ・マナティ"
+},
+"Campbell": {
+"name": "カンプベル"
+},
+"Gramal": {
+"name": "グラマル"
+},
+"Dosal": {
+"name": "ドサル"
+},
+"La Guinea": {
+"name": "ラ・ギネア"
+},
+"Picanes": {
+"name": "ピカネス"
+},
+"Piña": {
+"name": "ピニャ"
+},
+"Dumañuecos": {
+"name": "ドゥマニュエコス"
+},
+"Manatí": {
+"name": "マナティ"
+},
+"Transcar": {
+"name": "トランスカル"
+},
+"Estación de Amoníaco": {
+"name": "アモニアコ駅"
+},
+"Estación de Combustibles": {
+"name": "コンブスティブレス駅"
+},
+"Los Pastores": {
+"name": "ロス・パストレス"
+},
+"Antigua Estación ferrocarril Villanueva": {
+"name": "フェロカリル・ビリャヌエバ（旧駅）"
+},
+"Ciencias Médicas": {
+"name": "シエンシアス・メディカス"
+},
+"Pediátrico": {
+"name": "ペディアトリコ"
+},
+"Tren Urbano": {
+"name": "トレン・ウルバノ"
+},
+"Batey Nuevo": {
+"name": "バテイ・ヌエボ"
+},
+"Brigada 7": {
+"name": "ブリガダ・7"
+},
+"Cristales": {
+"name": "クリスタレス"
+},
+"Empresa Provincial de Transporte Ferroviario": {
+"name": "エンプレサ・プロビンシアル・デ・トランスポルテ・フェロビアリオ"
+},
+"Estación Tren Jaruco": {
+"name": "トレン・ハルコ駅"
+},
+"La Diez": {
+"name": "ラ・ディエス"
+},
+"La Fortuna": {
+"name": "ラ・フォルトゥナ"
+},
+"Limoncito": {
+"name": "リモンシト"
+},
+"Maceo 2": {
+"name": "マセオ・2"
+},
+"Maria Lola": {
+"name": "マリア・ロラ"
+},
+"Parada del Carata": {
+"name": "パラダ・デル・カラタ"
+},
+"Quintín Banderas": {
+"name": "キンティン・バンデラス"
+},
+"Sucursal": {
+"name": "スクルサル"
+},
+"Terminal La Coubre": {
+"name": "ターミナル・ラ・コウブレ"
+},
+"Parque de Diversiones": {
+"name": "ディベルシオネス公園"
+},
+"Las Ruinas": {
+"name": "ラス・ルイナス"
+},
+"Piscinas": {
+"name": "ピッシナス"
+},
+"Anguillero": {
+"name": "アンギリエロ"
+},
+"Araca": {
+"name": "アラカ"
+},
+"Caguagua": {
+"name": "カグアグア"
+},
+"Ciudad de la Juventud": {
+"name": "シウダド・デ・ラ・フベントゥド"
+},
+"Crucero de Bandomo": {
+"name": "クルセロ・デ・バンドモ"
+},
+"El Mogote": {
+"name": "エル・モゴテ"
+},
+"El Purio": {
+"name": "エル・プリオ"
+},
+"El Salto": {
+"name": "エル・サルト"
+},
+"Emilio Cordoba": {
+"name": "エミリオ・コルドバ"
+},
+"Estación Ferrocarriles Las Tunas": {
+"name": "フェロカリレス・ラス・トゥナス駅"
+},
+"Expocuba": {
+"name": "エクスポクバ"
+},
+"FNTA": {
+"name": "フンタ"
+},
+"Hospital": {
+"name": "病院"
+},
+"La Estrella": {
+"name": "ラ・エストレリャ"
+},
+"La Panchita": {
+"name": "ラ・パンチタ"
+},
+"La Teresa": {
+"name": "ラ・テレサ"
+},
+"Las Trozas": {
+"name": "ラス・トロサス"
+},
+"Los Negros": {
+"name": "ロス・ネグロス"
+},
+"Lutgardita": {
+"name": "ルトガルディタ"
+},
+"Palma": {
+"name": "パルマ"
+},
+"Playa Ganuza": {
+"name": "プラヤ・ガヌサ"
+},
+"Playas del Este": {
+"name": "プラヤス・デル・エステ"
+},
+"Puerto Manatí": {
+"name": "プエルト・マナティ"
+},
+"Quemado de Güines": {
+"name": "ケマド・デ・グイネス"
+},
+"Rancho Veloz": {
+"name": "ランチョ・ベロス"
+},
+"Sanguily": {
+"name": "サンギリ"
+},
+"Santa Teresa": {
+"name": "サンタ・テレサ"
+},
+"Santo Domingo (Vieja)": {
+"name": "サント・ドミンゴ"
+},
+"Sierra Morena": {
+"name": "シエラ・モレナ"
+},
+"Tunas de Zaza": {
+"name": "トゥナス・デ・ササ"
+},
+"Universidad": {
+"name": "大学"
+},
+"Venezuela": {
+"name": "ベネスエラ"
+},
+"ZETI": {
+"name": "セティ"
+},
+"Potrerillo": {
+"name": "ポトレリリョ"
+},
+"Rafael Freyre": {
+"name": "ラファエル・フレイレ"
+},
+"Argeo Martínez": {
+"name": "アルヘオ・マルティネス"
+},
+"Cruce Ferrocarril de Guantánamo": {
+"name": "クルセ・フェロカリル・デ・グアンタナモ"
+},
+"Honduras": {
+"name": "オンドゥラス"
+},
+"Los Cocos": {
+"name": "ロス・ココス"
+},
+"Manuel Tames": {
+"name": "マヌエル・タメス"
+},
+"San Vicente": {
+"name": "サン・ビセンテ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（キューバ）",
+"radius": 99.0,
+"other": "名前の登録がない廃線（キューバ）",
+"cities": [
+[
+"名前の登録がない廃線（キューバ・ハバナのまわり）",
+-82.3,
+22.95
+],
+[
+"名前の登録がない廃線（キューバ・ピナール・デル・リオ）",
+-83.8,
+22.4
+],
+[
+"名前の登録がない廃線（キューバ・マタンサス）",
+-81.0,
+22.8
+],
+[
+"名前の登録がない廃線（キューバ・シエンフエゴス・サンタ・クララ）",
+-80.0,
+22.4
+],
+[
+"名前の登録がない廃線（キューバ・シエゴ・デ・アビラ）",
+-78.7,
+22.0
+],
+[
+"名前の登録がない廃線（キューバ・カマグエイ）",
+-77.8,
+21.4
+],
+[
+"名前の登録がない廃線（キューバ・ラス・トゥナス・オルギン）",
+-76.3,
+20.9
+],
+[
+"名前の登録がない廃線（キューバ・グランマ・サンティアゴ）",
+-76.4,
+20.2
+],
+[
+"名前の登録がない廃線（キューバ・グアンタナモ）",
+-75.1,
+20.15
+]
+]
+},
+{
+"match": "名前の登録がない鉄道（キューバ）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（キューバ）",
+"cities": [
+[
+"名前の登録がない鉄道（キューバ・ハバナのまわり）",
+-82.3,
+22.95
+],
+[
+"名前の登録がない鉄道（キューバ・ピナール・デル・リオ）",
+-83.8,
+22.4
+],
+[
+"名前の登録がない鉄道（キューバ・マタンサス）",
+-81.0,
+22.8
+],
+[
+"名前の登録がない鉄道（キューバ・シエンフエゴス・サンタ・クララ）",
+-80.0,
+22.4
+],
+[
+"名前の登録がない鉄道（キューバ・シエゴ・デ・アビラ）",
+-78.7,
+22.0
+],
+[
+"名前の登録がない鉄道（キューバ・カマグエイ）",
+-77.8,
+21.4
+],
+[
+"名前の登録がない鉄道（キューバ・ラス・トゥナス・オルギン）",
+-76.3,
+20.9
+],
+[
+"名前の登録がない鉄道（キューバ・グランマ・サンティアゴ）",
+-76.4,
+20.2
+],
+[
+"名前の登録がない鉄道（キューバ・グアンタナモ）",
+-75.1,
+20.15
+]
+]
+},
+{
+"match": "名前の登録がない引込線・専用線（キューバ）",
+"radius": 99.0,
+"other": "名前の登録がない引込線・専用線（キューバ）",
+"cities": [
+[
+"名前の登録がない引込線・専用線（キューバ・ハバナのまわり）",
+-82.3,
+22.95
+],
+[
+"名前の登録がない引込線・専用線（キューバ・ピナール・デル・リオ）",
+-83.8,
+22.4
+],
+[
+"名前の登録がない引込線・専用線（キューバ・マタンサス）",
+-81.0,
+22.8
+],
+[
+"名前の登録がない引込線・専用線（キューバ・シエンフエゴス・サンタ・クララ）",
+-80.0,
+22.4
+],
+[
+"名前の登録がない引込線・専用線（キューバ・シエゴ・デ・アビラ）",
+-78.7,
+22.0
+],
+[
+"名前の登録がない引込線・専用線（キューバ・カマグエイ）",
+-77.8,
+21.4
+],
+[
+"名前の登録がない引込線・専用線（キューバ・ラス・トゥナス・オルギン）",
+-76.3,
+20.9
+],
+[
+"名前の登録がない引込線・専用線（キューバ・グランマ・サンティアゴ）",
+-76.4,
+20.2
+],
+[
+"名前の登録がない引込線・専用線（キューバ・グアンタナモ）",
+-75.1,
+20.15
+]
+]
+}
+]
+}

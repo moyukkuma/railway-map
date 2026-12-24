@@ -1,0 +1,175 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）": {
+"name": "サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+"color": "#b0602a",
+"text": "1882年に開業した、国で最初の鉄道です。コーヒーを港のアカフトラへ運びました。",
+"src": [
+[
+"Rail transport in El Salvador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_El_Salvador"
+]
+]
+},
+"サン・サルバドル〜サン・ミゲル〜ラ・ウニオン線（東の線・廃止）": {
+"name": "サン・サルバドル〜サン・ミゲル〜ラ・ウニオン線（東の線・廃止）",
+"color": "#5a7a4a",
+"text": "国の東の港ラ・ウニオンまで行った、昔の「中央アメリカ国際鉄道」の線です。",
+"src": [
+[
+"Rail transport in El Salvador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_El_Salvador"
+]
+]
+},
+"Antigua Vía del Ferrocarril Nacional de El Salvador": {
+"name": "そのほかの廃線（エルサルバドル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antigua via del ferrocarril (DESUSO)": {
+"name": "サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+"color": "#b0602a",
+"text": "1882年に開業した、国で最初の鉄道です。コーヒーを港のアカフトラへ運びました。",
+"src": [
+[
+"Rail transport in El Salvador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_El_Salvador"
+]
+]
+},
+"FENADESAL": {
+"name": "サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+"color": "#b0602a",
+"text": "1882年に開業した、国で最初の鉄道です。コーヒーを港のアカフトラへ運びました。",
+"src": [
+[
+"Rail transport in El Salvador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_El_Salvador"
+]
+]
+},
+"Linea Ferrea": {
+"name": "サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+"color": "#b0602a",
+"text": "1882年に開業した、国で最初の鉄道です。コーヒーを港のアカフトラへ運びました。",
+"src": [
+[
+"Rail transport in El Salvador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_El_Salvador"
+]
+]
+},
+"Puente viejo FENADESAL": {
+"name": "そのほかの廃線（エルサルバドル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vieja Vía del Ferrocarril Nacional Salvadorense": {
+"name": "サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+"color": "#b0602a",
+"text": "1882年に開業した、国で最初の鉄道です。コーヒーを港のアカフトラへ運びました。",
+"src": [
+[
+"Rail transport in El Salvador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_El_Salvador"
+]
+]
+},
+"Vieja Vía del Ferrocarril Nacional Salvadoreña": {
+"name": "サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+"color": "#b0602a",
+"text": "1882年に開業した、国で最初の鉄道です。コーヒーを港のアカフトラへ運びました。",
+"src": [
+[
+"Rail transport in El Salvador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_El_Salvador"
+]
+]
+},
+"Viejo FENADESAL": {
+"name": "サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+"color": "#b0602a",
+"text": "1882年に開業した、国で最初の鉄道です。コーヒーを港のアカフトラへ運びました。",
+"src": [
+[
+"Rail transport in El Salvador - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_El_Salvador"
+]
+]
+}
+},
+"stations": {
+"Antigua Estación de Ferrocarriles de Atiquizaya": {
+"name": "エス・デ・アティキサヤ（旧駅）"
+},
+"Armenia (En desuso)": {
+"name": "アルメニア"
+},
+"Estación de Tren FENADESAL": {
+"name": "トレン・フェナデサル駅"
+},
+"Antigua Estación de Ferrocarriles de Ahuachapán": {
+"name": "エス・デ・アウアチャパン（旧駅）"
+},
+"La Estación": {
+"name": "ラ駅"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（エルサルバドル）",
+"radius": 0.75,
+"other": "名前の登録がない廃線（エルサルバドル）",
+"cities": [
+[
+"サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+-89.5,
+13.6
+],
+[
+"サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+-89.7,
+13.75
+],
+[
+"サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+-89.5,
+14.0
+],
+[
+"サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+-89.2,
+13.75
+],
+[
+"サン・サルバドル〜ソンソナテ〜アカフトラ・サンタ・アナ線（廃止）",
+-90.0,
+14.0
+],
+[
+"サン・サルバドル〜サン・ミゲル〜ラ・ウニオン線（東の線・廃止）",
+-88.5,
+13.5
+],
+[
+"サン・サルバドル〜サン・ミゲル〜ラ・ウニオン線（東の線・廃止）",
+-88.0,
+13.4
+],
+[
+"サン・サルバドル〜サン・ミゲル〜ラ・ウニオン線（東の線・廃止）",
+-88.8,
+13.55
+]
+]
+}
+]
+}

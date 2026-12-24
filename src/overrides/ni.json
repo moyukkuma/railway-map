@@ -1,0 +1,177 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Antigua Línea León - Rio Grande Ferrocarril del Pacífico de Nicaragua": {
+"name": "レオン〜プエルト・モラサン・リオ・グランデ線（ニカラグア太平洋鉄道・廃止）",
+"color": "#a07a3a",
+"text": "綿と火山の平野を通って、北の港へ行った線です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Antigua Vía del Ferrocarril": {
+"name": "カリブ海の側の昔の鉄道など（ニカラグア）",
+"color": "#8a8078",
+"text": "バナナや木を運んだ、短い鉄道の跡です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Antigua linea Masaya - Diriamba Ferrocarril del Pacífico de Nicaragua": {
+"name": "マナグア〜マサヤ〜グラナダ・ディリアンバ線（ニカラグア太平洋鉄道・廃止）",
+"color": "#7a5a8a",
+"text": "湖のほとりの古い街グラナダと、コーヒーの高原へ行った線です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Antigua línea Granada - Masaya Ferrocarril del Pacífico de Nicaragua": {
+"name": "マナグア〜マサヤ〜グラナダ・ディリアンバ線（ニカラグア太平洋鉄道・廃止）",
+"color": "#7a5a8a",
+"text": "湖のほとりの古い街グラナダと、コーヒーの高原へ行った線です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Antigua línea La Paz - Puerto Momotombo Ferrocarril del Pacífico de Nicaragua": {
+"name": "ラ・パス〜モモトンボ港線（ニカラグア太平洋鉄道・廃止）",
+"color": "#7a8a5a",
+"text": "マナグア湖の港へ行った線です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Antigua línea León - Puerto Morazan Ferrocarril del Pacífico de Nicaragua": {
+"name": "レオン〜プエルト・モラサン・リオ・グランデ線（ニカラグア太平洋鉄道・廃止）",
+"color": "#a07a3a",
+"text": "綿と火山の平野を通って、北の港へ行った線です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Antigua línea Managua - Leon Ferrocarril del Pacífico de Nicaragua": {
+"name": "コリント〜レオン〜マナグア線（ニカラグア太平洋鉄道・廃止）",
+"color": "#b0502a",
+"text": "太平洋の港コリントと、古い都レオン、首都マナグアを結んだ線です。1886年から走り、1993〜94年に国の鉄道は全部なくなりました。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Antigua línea Masaya - Managua Ferrocarril del Pacífico de Nicaragua": {
+"name": "マナグア〜マサヤ〜グラナダ・ディリアンバ線（ニカラグア太平洋鉄道・廃止）",
+"color": "#7a5a8a",
+"text": "湖のほとりの古い街グラナダと、コーヒーの高原へ行った線です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Ferrocarril Antiguo": {
+"name": "カリブ海の側の昔の鉄道など（ニカラグア）",
+"color": "#8a8078",
+"text": "バナナや木を運んだ、短い鉄道の跡です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Ferrocarril del Caribe de Nicaragua": {
+"name": "カリブ海の側の昔の鉄道など（ニカラグア）",
+"color": "#8a8078",
+"text": "バナナや木を運んだ、短い鉄道の跡です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Ferrocarril del Pacífico de Nicaragua": {
+"name": "コリント〜レオン〜マナグア線（ニカラグア太平洋鉄道・廃止）",
+"color": "#b0502a",
+"text": "太平洋の港コリントと、古い都レオン、首都マナグアを結んだ線です。1886年から走り、1993〜94年に国の鉄道は全部なくなりました。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Ferrocarril del Pacífico de Nicaragua via San Jorge - San Juan del Sur": {
+"name": "サン・ホルヘ〜サン・フアン・デル・スル線（ニカラグア太平洋鉄道・廃止）",
+"color": "#2a8a9a",
+"text": "ニカラグア湖と太平洋を、せまい陸の所で結んだ、はなれた線です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Línea Granada - Masaya Ferrocarril del Pacífico de Nicaragua": {
+"name": "マナグア〜マサヤ〜グラナダ・ディリアンバ線（ニカラグア太平洋鉄道・廃止）",
+"color": "#7a5a8a",
+"text": "湖のほとりの古い街グラナダと、コーヒーの高原へ行った線です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+},
+"Línea Masaya - Catarina Ferrocarril del Pacífico de Nicaragua -": {
+"name": "マナグア〜マサヤ〜グラナダ・ディリアンバ線（ニカラグア太平洋鉄道・廃止）",
+"color": "#7a5a8a",
+"text": "湖のほとりの古い街グラナダと、コーヒーの高原へ行った線です。",
+"src": [
+[
+"Rail transport in Nicaragua - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nicaragua"
+]
+]
+}
+},
+"stations": {
+"Antigua Estación de Tren Malpaisillo": {
+"name": "マルパイシリョ（旧駅）"
+},
+"Estacion Central Ferrocarril Pacifico de Nicaragua": {
+"name": "エスタシオン・中央・フェロカリル・パシフィコ・デ・ニカラグア"
+},
+"Antigua Estación del Ferrocarril": {
+"name": "（旧駅）"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

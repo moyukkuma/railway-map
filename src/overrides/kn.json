@@ -1,0 +1,44 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Saint Kitts Scenic Railway": {
+"name": "そのほかの廃線（セントクリストファー・ネイビス）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"St. Kitts Scenic Railway": {
+"name": "セント・キッツ観光鉄道",
+"color": "#2a8ab0",
+"text": "1912年から造られた、さとうきびの鉄道です。2005年にさとう作りは終わりましたが、いまは2階だての観光の列車が、海と火山のそばを走ります。",
+"src": [
+[
+"Rail transport in Saint Kitts and Nevis - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saint_Kitts_and_Nevis"
+]
+]
+},
+"名前の登録がない廃線（セントクリストファー・ネイビス）": {
+"name": "セント・キッツのさとうきび鉄道の跡",
+"color": "#8a9a5a",
+"text": "さとうきびを工場へ運んだ支線の跡です。",
+"src": [
+[
+"Rail transport in Saint Kitts and Nevis - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Saint_Kitts_and_Nevis"
+]
+]
+}
+},
+"stations": {
+"Needsmust": {
+"name": "ニードスムスト"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

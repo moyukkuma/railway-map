@@ -1,0 +1,269 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Panama Railway": {
+"name": "短い線・近道の線（パナマ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vía Ferroviaria Panamá - Colón": {
+"name": "パナマ運河鉄道（パナマシティ〜コロン）",
+"color": "#c0502a",
+"text": "1855年1月28日に開業した、世界で最初の、海と海を結ぶ大陸横断鉄道です。カリフォルニアの金を求める人たちを運びました。造るときに、熱帯の病気で何千人もの人が亡くなりました。2001年に標準の幅に造り直し、コンテナと観光の列車が走ります。",
+"src": [
+[
+"Rail transport in Panama - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Panama"
+]
+]
+},
+"Antigua Línea Ferrocarril de Chiriquí": {
+"name": "そのほかの廃線（パナマ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Antigua Línea del Ferrocarril": {
+"name": "そのほかの廃線（パナマ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Antiguas Líneas del Ferrocarril": {
+"name": "パナマ鉄道の昔の線路",
+"color": "#8a7a6a",
+"text": "運河の湖ができて、付けかえられる前の線路などです。",
+"src": [
+[
+"Rail transport in Panama - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Panama"
+]
+]
+},
+"Antiguas Vías del Ferrocarril": {
+"name": "そのほかの廃線（パナマ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Calle La Linea": {
+"name": "そのほかの廃線（パナマ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"L1: Villa Zaita => Albrook": {
+"name": "パナマ・メトロ 1号線",
+"color": "#d0302a",
+"text": "2014年4月に開業した、中央アメリカで最初の地下鉄です。",
+"src": [
+[
+"Rail transport in Panama - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Panama"
+]
+]
+},
+"L2: Nuevo Tocumen => San Miguelito": {
+"name": "パナマ・メトロ 2号線",
+"color": "#2a9a4a",
+"text": "2019年4月に開業した、東の住宅地へ行く高架の線です。",
+"src": [
+[
+"Rail transport in Panama - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Panama"
+]
+]
+},
+"Linea 2 (Ramal Aeropuerto)": {
+"name": "短い線・近道の線（パナマ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea 1": {
+"name": "短い線・近道の線（パナマ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Línea 2": {
+"name": "パナマ・メトロ 2号線",
+"color": "#2a9a4a",
+"text": "2019年4月に開業した、東の住宅地へ行く高架の線です。",
+"src": [
+[
+"Rail transport in Panama - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Panama"
+]
+]
+},
+"Línea 3": {
+"name": "計画・工事中の短い線（パナマ）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Línea 3 (en construcción)": {
+"name": "パナマ・メトロ 3号線（モノレール・工事中）",
+"color": "#e08a2a",
+"text": "運河の下をトンネルでくぐって、西の街へ行く、約25kmのモノレールです。日本のお金と、日本の日立の車両を使っています。",
+"src": [
+[
+"Rail transport in Panama - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Panama"
+]
+],
+"future": "運河の下のトンネルは掘り終わりました。最初の区間は2027年4月、残りは2028年10月の開業をめざしています。"
+},
+"Muelle Fiscal de Puerto Armuelles": {
+"name": "そのほかの廃線（パナマ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Puente Negro": {
+"name": "そのほかの廃線（パナマ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ramal línea 2 : Corredor Sur → Aeropuerto": {
+"name": "パナマ・メトロ 2号線 空港支線",
+"color": "#4aaa6a",
+"text": "2023年3月に開業した、トクメン国際空港へ行く線です。",
+"src": [
+[
+"Rail transport in Panama - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Panama"
+]
+]
+},
+"Tramway": {
+"name": "短い線・近道の線（パナマ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vía Ferroviaria Industrial": {
+"name": "パナマの港の貨物線",
+"color": "#7a7a7a",
+"text": "運河の港で、コンテナを列車に積みかえるための線です。",
+"src": [
+[
+"Rail transport in Panama - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Panama"
+]
+]
+}
+},
+"stations": {
+"Estación de Pasajeros del Atlántico": {
+"name": "パサヘロス・デル・アトランティコ駅"
+},
+"Estación de Pasajeros de Corozal": {
+"name": "パサヘロス・デ・コロサル駅"
+},
+"Terminal Intermodal del Pacífico": {
+"name": "ターミナル・インテルモダル・デル・パシフィコ"
+},
+"Villa Zaita": {
+"name": "ビリャ・サイタ"
+},
+"San Isidro": {
+"name": "サン・イシドロ"
+},
+"Los Andes": {
+"name": "ロス・アンデス"
+},
+"Pan de Azúcar": {
+"name": "パン・デ・アスカル"
+},
+"San Miguelito": {
+"name": "サン・ミゲリト"
+},
+"Pueblo Nuevo": {
+"name": "プエブロ・ヌエボ"
+},
+"12 de Octubre": {
+"name": "12・デ・オクトゥブレ"
+},
+"El Ingenio": {
+"name": "エル・インヘニオ"
+},
+"Fernández de Córdoba": {
+"name": "フェルナンデス・デ・コルドバ"
+},
+"Vía Argentina": {
+"name": "ビア・アルヘンティナ"
+},
+"Iglesia del Carmen": {
+"name": "イグレシア・デル・カルメン"
+},
+"Santo Tomás": {
+"name": "サント・トマス"
+},
+"Lotería": {
+"name": "ロテリア"
+},
+"5 de Mayo": {
+"name": "5・デ・マヨ"
+},
+"Albrook": {
+"name": "アルブロク"
+},
+"Nuevo Tocumen": {
+"name": "ヌエボ・トクメン"
+},
+"24 de Diciembre": {
+"name": "24・デ・ディシエンブレ"
+},
+"Altos de Tocumen": {
+"name": "アルトス・デ・トクメン"
+},
+"Hospital del Este": {
+"name": "エステ病院"
+},
+"Las Mañanitas": {
+"name": "ラス・マニャニタス"
+},
+"Corredor Sur": {
+"name": "コレドル・南"
+},
+"Don Bosco": {
+"name": "ドン・ボスコ"
+},
+"Pedregal - Las Acacias": {
+"name": "ペドレガル・ラス・アカシアス"
+},
+"San Antonio": {
+"name": "サン・アントニオ"
+},
+"Cerro Viento": {
+"name": "セロ・ビエント"
+},
+"Brisas Del Golf": {
+"name": "ブリサス・デル・ゴルフ"
+},
+"El Crisol": {
+"name": "エル・クリソル"
+},
+"Villa Lucre": {
+"name": "ビリャ・ルクレ"
+},
+"Cincuentenario": {
+"name": "シンクエンテナリオ"
+},
+"Paraiso": {
+"name": "パライソ"
+},
+"ITSE": {
+"name": "イトセ"
+},
+"Aeropuerto": {
+"name": "空港"
+},
+"Torre de Evacuación 1": {
+"name": "トレ・デ・エバクアシオン・1"
+},
+"Terminal Intermodal del Atlántico": {
+"name": "ターミナル・インテルモダル・デル・アトランティコ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

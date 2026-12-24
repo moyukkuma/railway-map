@@ -1,0 +1,545 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Ferrocarril al Atlántico": {
+"name": "大西洋鉄道（サン・ホセ〜トゥリアルバ〜シキレス〜リモン）",
+"color": "#2a7a4a",
+"text": "コーヒーを大西洋の港リモンへ運ぶために造られ、1890年に全部が開業しました。造ったアメリカ人のキースは、線路のそばでバナナを育てて大きな会社を作りました。1991年の地震で、山の区間は走れなくなりました。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ferrocarril al Pacífico": {
+"name": "太平洋鉄道（サン・ホセ〜アテナス〜プンタレナス）",
+"color": "#2a6ab0",
+"text": "首都と、太平洋の港を結ぶ、1910年に開業した線です。中央アメリカで最初に、1930年に電気で走りました。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ferrocarril de Costa Rica - Ramal La Estrella": {
+"name": "短い線・近道の線（コスタリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal La Estrella": {
+"name": "ラ・エストレリャ支線",
+"color": "#6d2b82",
+"text": "「Ramal La Estrella」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Trancari": {
+"name": "トランカリ支線",
+"color": "#8d2492",
+"text": "「Ramal Trancari」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Tren Interurbano | Alajuela - Heredia": {
+"name": "サン・ホセ〜エレディア〜アラフエラ線（都市間電車）",
+"color": "#c05a2a",
+"text": "コーヒーの丘の街を結ぶ通勤の列車です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Tren Interurbano | Alajuela-San José": {
+"name": "短い線・近道の線（コスタリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Tren Interurbano | Atlántico - Pacífico": {
+"name": "サン・ホセ〜ベレン〜シルエラス線（都市間電車）",
+"color": "#4a8a9a",
+"text": "太平洋鉄道の線路を使う通勤の列車です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Tren Interurbano | Cartago - Paraíso": {
+"name": "サン・ホセ〜カルタゴ〜パライソ線（都市間電車）",
+"color": "#8a3a6a",
+"text": "古い都カルタゴへ行く、2013年にもどった通勤の列車です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Tren Interurbano | San José - Cartago": {
+"name": "サン・ホセ〜カルタゴ〜パライソ線（都市間電車）",
+"color": "#8a3a6a",
+"text": "古い都カルタゴへ行く、2013年にもどった通勤の列車です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Tren Interurbano | San José - Heredia": {
+"name": "サン・ホセ〜エレディア〜アラフエラ線（都市間電車）",
+"color": "#c05a2a",
+"text": "コーヒーの丘の街を結ぶ通勤の列車です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Apartadero Inolasa": {
+"name": "そのほかの廃線（コスタリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Espuela muelle de Puntarenas": {
+"name": "そのほかの廃線（コスタリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Espuela muelle del Estero": {
+"name": "そのほかの廃線（コスタリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ferrocarril de Costa Rica": {
+"name": "コスタ・リカ鉄道（廃線）",
+"color": "#657226",
+"text": "「Ferrocarril de Costa Rica」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ferrocarril del Sur": {
+"name": "南部鉄道（ゴルフィト〜パルマール・廃止）",
+"color": "#a08a2a",
+"text": "南の太平洋の側の、バナナの会社の鉄道です。1985年ごろに終わりました。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Ciruelas": {
+"name": "シルエラス支線（廃線）",
+"color": "#6e472a",
+"text": "「Ramal Ciruelas」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Ciruelas/Lagunillas": {
+"name": "そのほかの廃線（コスタリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ramal Esparza": {
+"name": "そのほかの廃線（コスタリカ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal FERTICA": {
+"name": "そのほかの廃線（コスタリカ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal Indiana": {
+"name": "インディアナ支線（廃線）",
+"color": "#2c7476",
+"text": "「Ramal Indiana」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Montecillos": {
+"name": "そのほかの廃線（コスタリカ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal Monteverde": {
+"name": "モンテヴェルデ支線",
+"color": "#861c51",
+"text": "「Ramal Monteverde」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Muelle de Caldera": {
+"name": "そのほかの廃線（コスタリカ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal Pejibaye": {
+"name": "ペジバイエ支線（廃線）",
+"color": "#822097",
+"text": "「Ramal Pejibaye」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Roxana": {
+"name": "ロシャナ支線（廃線）",
+"color": "#862762",
+"text": "「Ramal Roxana」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Río Frío": {
+"name": "リオ・フリオ支線（廃線）",
+"color": "#7a3a1e",
+"text": "「Ramal Río Frío」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Salinas - Caldera": {
+"name": "サリナス〜カルデラ線",
+"color": "#1b389c",
+"text": "サリナスとカルデラを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Ticabán": {
+"name": "ティカバン支線（廃線）",
+"color": "#7e2a24",
+"text": "「Ramal Ticabán」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Toro Amarillo": {
+"name": "トロ・アマリリョ支線（廃線）",
+"color": "#6e4c2a",
+"text": "「Ramal Toro Amarillo」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Ramal Zent": {
+"name": "ゼント支線（廃線）",
+"color": "#8e4229",
+"text": "「Ramal Zent」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Tren Interurbano | San Antonio - Ciruelas": {
+"name": "サン・ホセ〜ベレン〜シルエラス線（都市間電車）",
+"color": "#4a8a9a",
+"text": "太平洋鉄道の線路を使う通勤の列車です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+},
+"Tren Turistico Arenal": {
+"name": "アレナルの観光列車",
+"color": "#6a9a4a",
+"text": "火山の近くの山を走る、新しい観光の列車です。",
+"src": [
+[
+"Rail transport in Costa Rica - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Costa_Rica"
+]
+]
+}
+},
+"stations": {
+"Lesville": {
+"name": "レスビリエ"
+},
+"Guácimo": {
+"name": "グアシモ"
+},
+"Junta": {
+"name": "フンタ"
+},
+"Siquirres": {
+"name": "シキレス"
+},
+"Batán": {
+"name": "バタン"
+},
+"Matina": {
+"name": "マティナ"
+},
+"Estrada": {
+"name": "エストラダ"
+},
+"Limón": {
+"name": "リモン"
+},
+"Ojo de Agua": {
+"name": "オホ・デ・アグア"
+},
+"San Rafael": {
+"name": "サン・ラファエル"
+},
+"El Futuro": {
+"name": "エル・フトゥロ"
+},
+"Belén": {
+"name": "ベレン"
+},
+"Pedregal": {
+"name": "ペドレガル"
+},
+"Metrópoli": {
+"name": "メトロポリ"
+},
+"Demasa (Pueblo Nuevo)": {
+"name": "デマサ"
+},
+"Pecosa (María Reina)": {
+"name": "ペコサ"
+},
+"Pavas": {
+"name": "パバス"
+},
+"Jacks": {
+"name": "ハクス"
+},
+"Tubo Tico (AyA)": {
+"name": "トゥボ・ティコ"
+},
+"La Salle": {
+"name": "ラ・サリエ"
+},
+"Contraloría": {
+"name": "コントラロリア"
+},
+"Cuba": {
+"name": "クバ"
+},
+"Pacífico": {
+"name": "パシフィコ"
+},
+"Patio San Cristobal": {
+"name": "パティオ・サン・クリストバル"
+},
+"Fátima": {
+"name": "ファティマ"
+},
+"Río Segundo": {
+"name": "リオ・セグンド"
+},
+"Flores": {
+"name": "フロレス"
+},
+"San Francisco": {
+"name": "サン・フランシスコ"
+},
+"Heredia": {
+"name": "エレディア"
+},
+"Empalme": {
+"name": "エンパルメ"
+},
+"Ambos Mares": {
+"name": "アンボス・マレス"
+},
+"La Corte": {
+"name": "ラ・コルテ"
+},
+"Plaza Cleto González Víquez": {
+"name": "クレト・ゴンサレス・ビケス広場"
+},
+"Cartago": {
+"name": "カルタゴ"
+},
+"Los Ángeles": {
+"name": "ロス・アンヘレス"
+},
+"Oreamuno": {
+"name": "オレアムノ"
+},
+"Plaza Paraíso (Llanos de Santa Lucía)": {
+"name": "パライソ広場"
+},
+"Paraíso": {
+"name": "パライソ"
+},
+"Quircot": {
+"name": "キルコト"
+},
+"Ochomogo": {
+"name": "オチョモゴ"
+},
+"Tres Ríos": {
+"name": "トレス・リオス"
+},
+"UACA (Cipreses)": {
+"name": "ウアカ"
+},
+"CFIA (Curridabat)": {
+"name": "クフィア"
+},
+"ULatina (Lourdes)": {
+"name": "ウラティナ"
+},
+"UCR (San Pedro)": {
+"name": "ウクル"
+},
+"Atlántico": {
+"name": "アトランティコ"
+},
+"Miraflores": {
+"name": "ミラフロレス"
+},
+"Santa Rosa": {
+"name": "サンタ・ロサ"
+},
+"Colima": {
+"name": "コリマ"
+},
+"Calle Blancos": {
+"name": "ブランコス通り"
+},
+"Estación Santiago": {
+"name": "サンティアゴ駅"
+},
+"Juan Viñas": {
+"name": "フアン・ビニャス"
+},
+"Murcia": {
+"name": "ムルシア"
+},
+"Turrialba": {
+"name": "トゥリアルバ"
+},
+"Pascua": {
+"name": "パスクア"
+},
+"Peralta": {
+"name": "ペラルタ"
+},
+"Barranca": {
+"name": "バランカ"
+},
+"El Roble": {
+"name": "エル・ロブレ"
+},
+"Puntarenas": {
+"name": "プンタレナス"
+},
+"Caldera": {
+"name": "カルデラ"
+},
+"Mata de Limón": {
+"name": "マタ・デ・リモン"
+},
+"Salinas": {
+"name": "サリナス"
+},
+"Cascajal": {
+"name": "カスカハル"
+},
+"La Ceiba": {
+"name": "ラ・セイバ"
+},
+"Coyolar": {
+"name": "コヨラル"
+},
+"Orotina": {
+"name": "オロティナ"
+},
+"Antigua Estacion de trenes de Concepción": {
+"name": "エス・デ・コンセプシオン（旧駅）"
+},
+"Escobal": {
+"name": "エスコバル"
+},
+"Los Mangos": {
+"name": "ロス・マンゴス"
+},
+"Atenas": {
+"name": "アテナス"
+},
+"Balsa": {
+"name": "バルサ"
+},
+"Siquiares": {
+"name": "シキアレス"
+},
+"Sánchez": {
+"name": "サンチェス"
+},
+"La Pequeña Helvecia": {
+"name": "ラ・ペケニャ・エルベシア"
+},
+"Rondorama": {
+"name": "ロンドラマ"
+},
+"Estación de tren propuesta Alajuela Centro": {
+"name": "トレン・プロプエスタ・アラフエラ・セントロ駅"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

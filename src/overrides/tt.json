@@ -1,0 +1,29 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"The Line": {
+"name": "そのほかの廃線（トリニダード・トバゴ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"名前の登録がない廃線（トリニダード・トバゴ）": {
+"name": "トリニダード政府鉄道の跡",
+"color": "#8a7a5a",
+"text": "1876年に開業し、1968年に全部なくなった、トリニダード島の鉄道の跡です。",
+"src": [
+[
+"Rail transport in Trinidad and Tobago - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Trinidad_and_Tobago"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

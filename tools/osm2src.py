@@ -12,6 +12,9 @@ ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescr
 ap.add_argument('pbf');ap.add_argument('--id',required=True,help='地域id（英小文字。例: kr）');ap.add_argument('--name',required=True,help='画面に出す名前（例: 韓国）')
 ap.add_argument('--area-stations',action='store_true',help='点でなく建物や敷地の形で登録されている駅も取り込む');ap.add_argument('--lang',default='ja',help='優先する言語（既定: ja。無ければ現地名）');ap.add_argument('--area',help='この wikidata 番号か名前の行政区域の中だけを取り込む（例: Q15174）');ap.add_argument('--routes',action='store_true',help='地下鉄・ライトレール・路面電車を運転系統（route リレーション）ごとの路線にし、停車順を使う');ap.add_argument('--spurs',action='store_true',help='引込線・専用線（service=spur）も貨物線として取り込む');ap.add_argument('--trunk-only',action='store_true',help='幹線と高速鉄道だけにする')
 ap.add_argument('--split-operator',action='store_true',help='同じ名前の線を運営会社ごとに分ける（アメリカ・カナダの Subdivision など）');A=ap.parse_args()
+import json as _j
+for _r in _j.load(open('src/config.json'))['regions']:      # 記号の取りちがえ（湖南省 hn にホンジュラスなど）で上書きしない
+    if _r['id']==A.id and _r['name']!=A.name: raise SystemExit(f"記号 {A.id} は「{_r['name']}」が使っています")
 if not re.fullmatch('[a-z][a-z0-9-]*',A.id): sys.exit('--id は英小文字・数字・ハイフンで指定してください')
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # src/clip/<id>.geojson があれば、その範囲だけを取り込む（切り出しデータに混ざる隣の国を除くため）
