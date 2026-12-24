@@ -11,7 +11,7 @@ from shapely.ops import linemerge
 ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument('pbf');ap.add_argument('--id',required=True,help='地域id（英小文字。例: kr）');ap.add_argument('--name',required=True,help='画面に出す名前（例: 韓国）')
 ap.add_argument('--area-stations',action='store_true',help='点でなく建物や敷地の形で登録されている駅も取り込む');ap.add_argument('--lang',default='ja',help='優先する言語（既定: ja。無ければ現地名）');ap.add_argument('--area',help='この wikidata 番号か名前の行政区域の中だけを取り込む（例: Q15174）');ap.add_argument('--routes',action='store_true',help='地下鉄・ライトレール・路面電車を運転系統（route リレーション）ごとの路線にし、停車順を使う');ap.add_argument('--spurs',action='store_true',help='引込線・専用線（service=spur）も貨物線として取り込む');ap.add_argument('--trunk-only',action='store_true',help='幹線と高速鉄道だけにする')
-A=ap.parse_args()
+ap.add_argument('--split-operator',action='store_true',help='同じ名前の線を運営会社ごとに分ける（アメリカ・カナダの Subdivision など）');A=ap.parse_args()
 if not re.fullmatch('[a-z][a-z0-9-]*',A.id): sys.exit('--id は英小文字・数字・ハイフンで指定してください')
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # src/clip/<id>.geojson があれば、その範囲だけを取り込む（切り出しデータに混ざる隣の国を除くため）
@@ -116,8 +116,9 @@ for o in osmium.FileProcessor(A.pbf,osmium.osm.NODE|osmium.osm.WAY).with_locatio
         # 廃線跡が道路になっている所では name は道路の名前なので使わない
         own=nm(t) if not(s=='abolished' and (t.get('highway') or t.get('building'))) else next((t[k] for k in('railway:name','abandoned:name','razed:name','old_railway_name','old_name') if t.get(k)),None)
         n=(R and R[1]) or own or '';op=(R and R[3]) or t.get('operator:'+A.lang) or t.get('operator') or ''
+        if A.split_operator and n and '|' not in n and re.search(r'\b(Subdivision|Sub|District|Branch|Line|Lead|Spur|Secondary|Industrial|Main|Corridor)\b',n) and s in('active','freight'): n=f"{n} @ {op.split(';')[0].strip() or '?'}"
         dead='x' if s=='abolished' else 'p' if s in('construction','planned') else 'a'
-        e=G.setdefault((n,('spur' if sp and s=='freight' else ty) if not n else '',dead),dict(ty=ty,op=collections.Counter(),col=None,hs=0,tr=0,len=0,ways=collections.defaultdict(list),alt=(R and R[4]) or alt(t)))
+        e=G.setdefault((n,('spur' if sp and s=='freight' else ty) if not n else '',dead),dict(ty=ty,op=collections.Counter(),col=None,hs=0,tr=0,len=0,ways=collections.defaultdict(list),alt=dict((R and R[4]) or alt(t),**(dict(native=n) if ' @ ' in n else {}))))
         L=LineString(cs).length;e['op'][op]+=L;e['len']+=L;e['hs']+=L*hs;e['tr']+=L*tr;e['col']=e['col'] or (R and R[2]) or color(t.get('colour'));e['ways'][s].append(simp(cs))
 # 駅を、近く（約150m以内）を通る路線に割り当てる
 C=.004;grid=collections.defaultdict(list)

@@ -1,561 +1,654 @@
 {
- "kp": {
-  "name": "北朝鮮",
-  "url": "https://download.geofabrik.de/asia/north-korea/north-korea-latest.osm.pbf"
- },
- "kr": {
-  "name": "韓国",
-  "url": "https://download.geofabrik.de/asia/south-korea/south-korea-latest.osm.pbf"
- },
- "hk": {
-  "name": "香港",
-  "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
-  "area": "Q8646",
-  "spurs": true,
-  "routes": true
- },
- "mo": {
-  "name": "マカオ",
-  "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
-  "area": "Q14773",
-  "spurs": true,
-  "routes": true
- },
- "sz": {
-  "name": "深圳",
-  "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
-  "area": "Q15174",
-  "spurs": true,
-  "routes": true
- },
- "fj": {
-  "name": "福建省",
-  "url": "https://download.geofabrik.de/asia/china/fujian/fujian-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "ln": {
-  "name": "遼寧省",
-  "url": "https://download.geofabrik.de/asia/china/liaoning/liaoning-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "area": "Q43934"
- },
- "jl": {
-  "name": "吉林省",
-  "url": "https://download.geofabrik.de/asia/china/jilin/jilin-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "area": "Q45208"
- },
- "hl": {
-  "name": "黒竜江省",
-  "url": "https://download.geofabrik.de/asia/china/heilongjiang/heilongjiang-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "nm": {
-  "name": "内モンゴル東部",
-  "url": "https://download.geofabrik.de/asia/china/inner-mongolia/inner-mongolia-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "bj": {
-  "name": "北京市",
-  "url": "https://download.geofabrik.de/asia/china/beijing/beijing-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "tj": {
-  "name": "天津市",
-  "url": "https://download.geofabrik.de/asia/china/tianjin/tianjin-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "he": {
-  "name": "河北省",
-  "url": "https://download.geofabrik.de/asia/china/hebei/hebei-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "js": {
-  "name": "江蘇省",
-  "url": "https://download.geofabrik.de/asia/china/jiangsu/jiangsu-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "sh": {
-  "name": "上海市",
-  "url": "https://download.geofabrik.de/asia/china/shanghai/shanghai-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "sd": {
-  "name": "山東省",
-  "url": "https://download.geofabrik.de/asia/china/shandong/shandong-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "zj": {
-  "name": "浙江省",
-  "url": "https://download.geofabrik.de/asia/china/zhejiang/zhejiang-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "gd": {
-  "name": "広東省",
-  "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "gx": {
-  "name": "広西",
-  "url": "https://download.geofabrik.de/asia/china/guangxi/guangxi-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "hi": {
-  "name": "海南省",
-  "url": "https://download.geofabrik.de/asia/china/hainan/hainan-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "ha": {
-  "name": "河南省",
-  "url": "https://download.geofabrik.de/asia/china/henan/henan-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "hb": {
-  "name": "湖北省",
-  "url": "https://download.geofabrik.de/asia/china/hubei/hubei-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "hn": {
-  "name": "湖南省",
-  "url": "https://download.geofabrik.de/asia/china/hunan/hunan-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "ah": {
-  "name": "安徽省",
-  "url": "https://download.geofabrik.de/asia/china/anhui/anhui-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "jx": {
-  "name": "江西省",
-  "url": "https://download.geofabrik.de/asia/china/jiangxi/jiangxi-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "sx": {
-  "name": "山西省",
-  "url": "https://download.geofabrik.de/asia/china/shanxi/shanxi-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "sn": {
-  "name": "陝西省",
-  "url": "https://download.geofabrik.de/asia/china/shaanxi/shaanxi-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "sc": {
-  "name": "四川省",
-  "url": "https://download.geofabrik.de/asia/china/sichuan/sichuan-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "cq": {
-  "name": "重慶市",
-  "url": "https://download.geofabrik.de/asia/china/chongqing/chongqing-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "gz": {
-  "name": "貴州省",
-  "url": "https://download.geofabrik.de/asia/china/guizhou/guizhou-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "yn": {
-  "name": "雲南省",
-  "url": "https://download.geofabrik.de/asia/china/yunnan/yunnan-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "gs": {
-  "name": "甘粛省",
-  "url": "https://download.geofabrik.de/asia/china/gansu/gansu-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "nx": {
-  "name": "寧夏",
-  "url": "https://download.geofabrik.de/asia/china/ningxia/ningxia-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "qh": {
-  "name": "青海省",
-  "url": "https://download.geofabrik.de/asia/china/qinghai/qinghai-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "xj": {
-  "name": "新疆",
-  "url": "https://download.geofabrik.de/asia/china/xinjiang/xinjiang-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "xz": {
-  "name": "チベット",
-  "url": "https://download.geofabrik.de/asia/china/tibet/tibet-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "nw": {
-  "name": "内モンゴル西部",
-  "url": "https://download.geofabrik.de/asia/china/inner-mongolia/inner-mongolia-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "eng": {
-  "name": "イングランド",
-  "url": "https://download.geofabrik.de/europe/great-britain/england-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "sct": {
-  "name": "スコットランド",
-  "url": "https://download.geofabrik.de/europe/great-britain/scotland-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "wls": {
-  "name": "ウェールズ",
-  "url": "https://download.geofabrik.de/europe/great-britain/wales-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "nir": {
-  "name": "北アイルランド",
-  "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "irl": {
-  "name": "アイルランド共和国",
-  "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "vn": {
-  "name": "ベトナム",
-  "url": "https://download.geofabrik.de/asia/vietnam-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "ph": {
-  "name": "フィリピン",
-  "url": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "kh": {
-  "name": "カンボジア",
-  "url": "https://download.geofabrik.de/asia/cambodia-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "th": {
-  "name": "タイ",
-  "url": "https://download.geofabrik.de/asia/thailand-latest.osm.pbf",
-  "spurs": true,
-  "routes": true
- },
- "la": {
-  "name": "ラオス",
-  "url": "https://download.geofabrik.de/asia/laos-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "mm": {
-  "name": "ミャンマー",
-  "url": "https://download.geofabrik.de/asia/myanmar-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "my": {
-  "name": "マレーシア",
-  "url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "sg": {
-  "name": "シンガポール",
-  "url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "id": {
-  "name": "インドネシア",
-  "url": "https://download.geofabrik.de/asia/indonesia-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "bd": {
-  "name": "バングラデシュ",
-  "url": "https://download.geofabrik.de/asia/bangladesh-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "lk": {
-  "name": "スリランカ",
-  "url": "https://download.geofabrik.de/asia/sri-lanka-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "inn": {
-  "name": "インド北部",
-  "url": "https://download.geofabrik.de/asia/india/northern-zone-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "inc": {
-  "name": "インド中部",
-  "url": "https://download.geofabrik.de/asia/india/central-zone-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "ine": {
-  "name": "インド東部",
-  "url": "https://download.geofabrik.de/asia/india/eastern-zone-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "ini": {
-  "name": "インド北東部",
-  "url": "https://download.geofabrik.de/asia/india/north-eastern-zone-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "ins": {
-  "name": "インド南部",
-  "url": "https://download.geofabrik.de/asia/india/southern-zone-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "inw": {
-  "name": "インド西部",
-  "url": "https://download.geofabrik.de/asia/india/western-zone-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "rfe": {
-  "name": "ロシア極東",
-  "url": "https://download.geofabrik.de/russia/far-eastern-fed-district-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "rsi": {
-  "name": "ロシア・シベリア",
-  "url": "https://download.geofabrik.de/russia/siberian-fed-district-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "rur": {
-  "name": "ロシア・ウラル",
-  "url": "https://download.geofabrik.de/russia/ural-fed-district-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "rvo": {
-  "name": "ロシア・ヴォルガ",
-  "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "rnw": {
-  "name": "ロシア北西部",
-  "url": "https://download.geofabrik.de/russia/northwestern-fed-district-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "rkg": {
-  "name": "カリーニングラード",
-  "url": "https://download.geofabrik.de/russia/kaliningrad-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "rce": {
-  "name": "ロシア中央部",
-  "url": "https://download.geofabrik.de/russia/central-fed-district-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "rso": {
-  "name": "ロシア南部",
-  "url": "https://download.geofabrik.de/russia/south-fed-district-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "rnc": {
-  "name": "北カフカス",
-  "url": "https://download.geofabrik.de/russia/north-caucasus-fed-district-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "ny": {
-  "name": "ニューヨーク",
-  "url": "https://download.geofabrik.de/north-america/us/new-york-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "sf": {
-  "name": "サンフランシスコ",
-  "url": "https://download.geofabrik.de/north-america/us/california/norcal-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "nz": {
-  "name": "ニュージーランド",
-  "url": "https://download.geofabrik.de/australia-oceania/new-zealand-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "syd": {
-  "name": "シドニー",
-  "url": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "lu": {
-  "name": "ルクセンブルク",
-  "url": "https://download.geofabrik.de/europe/luxembourg-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "ch": {
-  "name": "スイス",
-  "url": "https://download.geofabrik.de/europe/switzerland-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "ua": {
-  "name": "ウクライナ",
-  "url": "https://download.geofabrik.de/europe/ukraine-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "tr": {
-  "name": "トルコ",
-  "url": "https://download.geofabrik.de/europe/turkey-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "fr": {
-  "name": "フランス",
-  "url": "https://download.geofabrik.de/europe/france-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "be": {
-  "name": "ベルギー",
-  "url": "https://download.geofabrik.de/europe/belgium-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "nl": {
-  "name": "オランダ",
-  "url": "https://download.geofabrik.de/europe/netherlands-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "pl": {
-  "name": "ポーランド",
-  "url": "https://download.geofabrik.de/europe/poland-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "by": {
-  "name": "ベラルーシ",
-  "url": "https://download.geofabrik.de/europe/belarus-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "dn": {
-  "name": "ドイツ北部",
-  "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "dw": {
-  "name": "ドイツ西部",
-  "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "dm": {
-  "name": "ドイツ中部",
-  "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "ds": {
-  "name": "ドイツ南部",
-  "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- },
- "do": {
-  "name": "ドイツ東部",
-  "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
-  "spurs": true,
-  "routes": true,
-  "areaStations": true
- }
+  "kp": {
+    "name": "北朝鮮",
+    "url": "https://download.geofabrik.de/asia/north-korea/north-korea-latest.osm.pbf"
+  },
+  "kr": {
+    "name": "韓国",
+    "url": "https://download.geofabrik.de/asia/south-korea/south-korea-latest.osm.pbf"
+  },
+  "hk": {
+    "name": "香港",
+    "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
+    "area": "Q8646",
+    "spurs": true,
+    "routes": true
+  },
+  "mo": {
+    "name": "マカオ",
+    "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
+    "area": "Q14773",
+    "spurs": true,
+    "routes": true
+  },
+  "sz": {
+    "name": "深圳",
+    "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
+    "area": "Q15174",
+    "spurs": true,
+    "routes": true
+  },
+  "fj": {
+    "name": "福建省",
+    "url": "https://download.geofabrik.de/asia/china/fujian/fujian-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "ln": {
+    "name": "遼寧省",
+    "url": "https://download.geofabrik.de/asia/china/liaoning/liaoning-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "area": "Q43934"
+  },
+  "jl": {
+    "name": "吉林省",
+    "url": "https://download.geofabrik.de/asia/china/jilin/jilin-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "area": "Q45208"
+  },
+  "hl": {
+    "name": "黒竜江省",
+    "url": "https://download.geofabrik.de/asia/china/heilongjiang/heilongjiang-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "nm": {
+    "name": "内モンゴル東部",
+    "url": "https://download.geofabrik.de/asia/china/inner-mongolia/inner-mongolia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "bj": {
+    "name": "北京市",
+    "url": "https://download.geofabrik.de/asia/china/beijing/beijing-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "tj": {
+    "name": "天津市",
+    "url": "https://download.geofabrik.de/asia/china/tianjin/tianjin-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "he": {
+    "name": "河北省",
+    "url": "https://download.geofabrik.de/asia/china/hebei/hebei-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "js": {
+    "name": "江蘇省",
+    "url": "https://download.geofabrik.de/asia/china/jiangsu/jiangsu-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "sh": {
+    "name": "上海市",
+    "url": "https://download.geofabrik.de/asia/china/shanghai/shanghai-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "sd": {
+    "name": "山東省",
+    "url": "https://download.geofabrik.de/asia/china/shandong/shandong-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "zj": {
+    "name": "浙江省",
+    "url": "https://download.geofabrik.de/asia/china/zhejiang/zhejiang-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "gd": {
+    "name": "広東省",
+    "url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "gx": {
+    "name": "広西",
+    "url": "https://download.geofabrik.de/asia/china/guangxi/guangxi-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "hi": {
+    "name": "海南省",
+    "url": "https://download.geofabrik.de/asia/china/hainan/hainan-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "ha": {
+    "name": "河南省",
+    "url": "https://download.geofabrik.de/asia/china/henan/henan-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "hb": {
+    "name": "湖北省",
+    "url": "https://download.geofabrik.de/asia/china/hubei/hubei-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "hn": {
+    "name": "湖南省",
+    "url": "https://download.geofabrik.de/asia/china/hunan/hunan-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "ah": {
+    "name": "安徽省",
+    "url": "https://download.geofabrik.de/asia/china/anhui/anhui-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "jx": {
+    "name": "江西省",
+    "url": "https://download.geofabrik.de/asia/china/jiangxi/jiangxi-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "sx": {
+    "name": "山西省",
+    "url": "https://download.geofabrik.de/asia/china/shanxi/shanxi-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "sn": {
+    "name": "陝西省",
+    "url": "https://download.geofabrik.de/asia/china/shaanxi/shaanxi-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "sc": {
+    "name": "四川省",
+    "url": "https://download.geofabrik.de/asia/china/sichuan/sichuan-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "cq": {
+    "name": "重慶市",
+    "url": "https://download.geofabrik.de/asia/china/chongqing/chongqing-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "gz": {
+    "name": "貴州省",
+    "url": "https://download.geofabrik.de/asia/china/guizhou/guizhou-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "yn": {
+    "name": "雲南省",
+    "url": "https://download.geofabrik.de/asia/china/yunnan/yunnan-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "gs": {
+    "name": "甘粛省",
+    "url": "https://download.geofabrik.de/asia/china/gansu/gansu-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "nx": {
+    "name": "寧夏",
+    "url": "https://download.geofabrik.de/asia/china/ningxia/ningxia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "qh": {
+    "name": "青海省",
+    "url": "https://download.geofabrik.de/asia/china/qinghai/qinghai-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "xj": {
+    "name": "新疆",
+    "url": "https://download.geofabrik.de/asia/china/xinjiang/xinjiang-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "xz": {
+    "name": "チベット",
+    "url": "https://download.geofabrik.de/asia/china/tibet/tibet-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "nw": {
+    "name": "内モンゴル西部",
+    "url": "https://download.geofabrik.de/asia/china/inner-mongolia/inner-mongolia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "eng": {
+    "name": "イングランド",
+    "url": "https://download.geofabrik.de/europe/great-britain/england-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "sct": {
+    "name": "スコットランド",
+    "url": "https://download.geofabrik.de/europe/great-britain/scotland-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "wls": {
+    "name": "ウェールズ",
+    "url": "https://download.geofabrik.de/europe/great-britain/wales-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "nir": {
+    "name": "北アイルランド",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "irl": {
+    "name": "アイルランド共和国",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "vn": {
+    "name": "ベトナム",
+    "url": "https://download.geofabrik.de/asia/vietnam-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "ph": {
+    "name": "フィリピン",
+    "url": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "kh": {
+    "name": "カンボジア",
+    "url": "https://download.geofabrik.de/asia/cambodia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "th": {
+    "name": "タイ",
+    "url": "https://download.geofabrik.de/asia/thailand-latest.osm.pbf",
+    "spurs": true,
+    "routes": true
+  },
+  "la": {
+    "name": "ラオス",
+    "url": "https://download.geofabrik.de/asia/laos-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "mm": {
+    "name": "ミャンマー",
+    "url": "https://download.geofabrik.de/asia/myanmar-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "my": {
+    "name": "マレーシア",
+    "url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "sg": {
+    "name": "シンガポール",
+    "url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "id": {
+    "name": "インドネシア",
+    "url": "https://download.geofabrik.de/asia/indonesia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "bd": {
+    "name": "バングラデシュ",
+    "url": "https://download.geofabrik.de/asia/bangladesh-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "lk": {
+    "name": "スリランカ",
+    "url": "https://download.geofabrik.de/asia/sri-lanka-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "inn": {
+    "name": "インド北部",
+    "url": "https://download.geofabrik.de/asia/india/northern-zone-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "inc": {
+    "name": "インド中部",
+    "url": "https://download.geofabrik.de/asia/india/central-zone-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "ine": {
+    "name": "インド東部",
+    "url": "https://download.geofabrik.de/asia/india/eastern-zone-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "ini": {
+    "name": "インド北東部",
+    "url": "https://download.geofabrik.de/asia/india/north-eastern-zone-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "ins": {
+    "name": "インド南部",
+    "url": "https://download.geofabrik.de/asia/india/southern-zone-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "inw": {
+    "name": "インド西部",
+    "url": "https://download.geofabrik.de/asia/india/western-zone-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "rfe": {
+    "name": "ロシア極東",
+    "url": "https://download.geofabrik.de/russia/far-eastern-fed-district-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "rsi": {
+    "name": "ロシア・シベリア",
+    "url": "https://download.geofabrik.de/russia/siberian-fed-district-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "rur": {
+    "name": "ロシア・ウラル",
+    "url": "https://download.geofabrik.de/russia/ural-fed-district-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "rvo": {
+    "name": "ロシア・ヴォルガ",
+    "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "rnw": {
+    "name": "ロシア北西部",
+    "url": "https://download.geofabrik.de/russia/northwestern-fed-district-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "rkg": {
+    "name": "カリーニングラード",
+    "url": "https://download.geofabrik.de/russia/kaliningrad-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "rce": {
+    "name": "ロシア中央部",
+    "url": "https://download.geofabrik.de/russia/central-fed-district-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "rso": {
+    "name": "ロシア南部",
+    "url": "https://download.geofabrik.de/russia/south-fed-district-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "rnc": {
+    "name": "北カフカス",
+    "url": "https://download.geofabrik.de/russia/north-caucasus-fed-district-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "ny": {
+    "name": "ニューヨーク",
+    "url": "https://download.geofabrik.de/north-america/us/new-york-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "sf": {
+    "name": "サンフランシスコ",
+    "url": "https://download.geofabrik.de/north-america/us/california/norcal-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "nz": {
+    "name": "ニュージーランド",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "syd": {
+    "name": "シドニー",
+    "url": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "lu": {
+    "name": "ルクセンブルク",
+    "url": "https://download.geofabrik.de/europe/luxembourg-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "ch": {
+    "name": "スイス",
+    "url": "https://download.geofabrik.de/europe/switzerland-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "ua": {
+    "name": "ウクライナ",
+    "url": "https://download.geofabrik.de/europe/ukraine-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "tr": {
+    "name": "トルコ",
+    "url": "https://download.geofabrik.de/europe/turkey-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "fr": {
+    "name": "フランス",
+    "url": "https://download.geofabrik.de/europe/france-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "be": {
+    "name": "ベルギー",
+    "url": "https://download.geofabrik.de/europe/belgium-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "nl": {
+    "name": "オランダ",
+    "url": "https://download.geofabrik.de/europe/netherlands-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "pl": {
+    "name": "ポーランド",
+    "url": "https://download.geofabrik.de/europe/poland-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "by": {
+    "name": "ベラルーシ",
+    "url": "https://download.geofabrik.de/europe/belarus-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "dn": {
+    "name": "ドイツ北部",
+    "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "dw": {
+    "name": "ドイツ西部",
+    "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "dm": {
+    "name": "ドイツ中部",
+    "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "ds": {
+    "name": "ドイツ南部",
+    "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "do": {
+    "name": "ドイツ東部",
+    "url": "https://download.geofabrik.de/europe/germany-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "une": {
+    "name": "アメリカ北東部",
+    "url": "https://download.geofabrik.de/north-america/us-northeast-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "splitOperator": true
+  },
+  "ugl": {
+    "name": "アメリカ五大湖",
+    "url": "https://download.geofabrik.de/north-america/us-midwest-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "splitOperator": true
+  },
+  "upl": {
+    "name": "アメリカ大平原",
+    "url": "https://download.geofabrik.de/north-america/us-midwest-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "splitOperator": true
+  },
+  "use": {
+    "name": "アメリカ南東部",
+    "url": "https://download.geofabrik.de/north-america/us-south-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "splitOperator": true
+  },
+  "usc": {
+    "name": "アメリカ南部",
+    "url": "https://download.geofabrik.de/north-america/us-south-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "splitOperator": true
+  },
+  "umt": {
+    "name": "アメリカ山岳部",
+    "url": "https://download.geofabrik.de/north-america/us-west-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "splitOperator": true
+  },
+  "upc": {
+    "name": "アメリカ太平洋側",
+    "url": "https://download.geofabrik.de/north-america/us-west-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "splitOperator": true
+  },
+  "cae": {
+    "name": "カナダ東部",
+    "url": "https://download.geofabrik.de/north-america/canada-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "splitOperator": true
+  },
+  "caw": {
+    "name": "カナダ西部",
+    "url": "https://download.geofabrik.de/north-america/canada-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "splitOperator": true
+  },
+  "aue": {
+    "name": "オーストラリア南東部",
+    "url": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "aun": {
+    "name": "クイーンズランド",
+    "url": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "auw": {
+    "name": "オーストラリア西部・中央部",
+    "url": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  }
 }

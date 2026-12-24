@@ -1,0 +1,1214 @@
+{
+"script": "en",
+"native": "英語の表記",
+"clipShrink": 0,
+"lines": {
+"Central Subdivision @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Coastal Siding": {
+"name": "アラスカ鉄道 コースタル側線",
+"color": "#4e2c76",
+"text": "アラスカ鉄道の線です。現地の名前は「Coastal Siding」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Elmendorf Siding": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Houston Siding": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Jesse Lee Main @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Kenai Subdivision @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Mountain Subdivision @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Alaska Railroad": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"American Subdivision @ White Pass and Yukon Route": {
+"name": "ホワイト・パス・アンド・ユーコン鉄道（スキャグウェイ〜ホワイトホース）",
+"color": "#8a6a1a",
+"text": "クロンダイクの金をめざす人たちのために、1900年に開業した、線路の幅91cmの山の鉄道です。船の旅の客に人気の観光列車が走ります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Anchorage International Airport Branch @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Boundary Slough Bridges": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Cape Fox Tram": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"City Dock Track": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Copper River & Northwestern Railway": {
+"name": "鉱山の鉄道（アメリカ）",
+"color": "#6a5a4a",
+"text": "石炭や銅などを運んだ、鉱山の線です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Copper River and Northwestern Railway": {
+"name": "鉱山の鉄道（アメリカ）",
+"color": "#6a5a4a",
+"text": "石炭や銅などを運んだ、鉱山の線です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Council City and Solomon River Railroad": {
+"name": "カウンシル・シティ・ソロモン・リバー鉄道",
+"color": "#1a567e",
+"text": "いまは使われていない線です。現地の名前は「Council City and Solomon River Railroad」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Crooked Creek & Whiskey Island Railroad": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Eielson Branch @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Eielson East": {
+"name": "イールソン・イースト線",
+"color": "#478220",
+"text": "計画の線です。現地の名前は「Eielson East」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Eielson East Extension": {
+"name": "イールソン・イースト・延長線",
+"color": "#853256",
+"text": "計画の線です。現地の名前は「Eielson East Extension」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Ewa Plantation Company": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Fairbanks International Airport Branch": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Fairbanks International Airport Branch @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Feed Spur @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Fertilizer Spur @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Flint Hills Loop": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Fort Wainright Spurs": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Golden Heart Lead @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Grandview Subdivision": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Hawaii Consolidated Railway": {
+"name": "ハワイの砂糖の鉄道",
+"color": "#7a8a2a",
+"text": "さとうきびと人を運んだ、島の狭い線路の鉄道です。多くは1940年代までになくなりました。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Hawaiian Railway Society": {
+"name": "ハワイの砂糖の鉄道",
+"color": "#7a8a2a",
+"text": "さとうきびと人を運んだ、島の狭い線路の鉄道です。多くは1940年代までになくなりました。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Honolulu Skyline": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"JBER Spur @ ?": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Kahuku Plantation Railway": {
+"name": "カフク・プランテーション鉄道",
+"color": "#361b9c",
+"text": "いまは使われていない線です。現地の名前は「Kahuku Plantation Railway」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Kahului Airport Rent-A-Car Center Tram": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Kahului Airport Tram": {
+"name": "遊園地・動物園・空港の乗りもの（アメリカ）",
+"color": "#8a7aa0",
+"text": "公園の中の小さな汽車や、空港のターミナルを結ぶ無人の電車などです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Kauai Plantation Railway": {
+"name": "ハワイの砂糖の鉄道",
+"color": "#7a8a2a",
+"text": "さとうきびと人を運んだ、島の狭い線路の鉄道です。多くは1940年代までになくなりました。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Kaunakakai Wharf": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Kipapa Ammunition Storage Site Spur": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Ko'olau Railway": {
+"name": "クーラウ鉄道",
+"color": "#2a6e4e",
+"text": "いまは使われていない線です。現地の名前は「Ko'olau Railway」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Koko Crater Tramway": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Marine Railway": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Military Access Road": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Naval Ammunition Depot Oʻahu Spur": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Naval Ammunition Depot West Loch Spur": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"New Park Spur @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"OR&LC Industrial Track": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"OR&LC Oahu Rail & Land Company": {
+"name": "ハワイの砂糖の鉄道",
+"color": "#7a8a2a",
+"text": "さとうきびと人を運んだ、島の狭い線路の鉄道です。多くは1940年代までになくなりました。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"West Loch Bike Path": {
+"name": "ハワイの砂糖の鉄道",
+"color": "#7a8a2a",
+"text": "さとうきびと人を運んだ、島の狭い線路の鉄道です。多くは1940年代までになくなりました。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Oahu Railway and Land Company": {
+"name": "ハワイの砂糖の鉄道",
+"color": "#7a8a2a",
+"text": "さとうきびと人を運んだ、島の狭い線路の鉄道です。多くは1940年代までになくなりました。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Oahu Sugar Company": {
+"name": "オーフ・シュガー・カンパニー線",
+"color": "#8f331e",
+"text": "いまは使われていない線です。現地の名前は「Oahu Sugar Company」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Old Park Spur @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Old Railroad Grade": {
+"name": "線路跡の歩く道・自転車の道（アメリカ）",
+"color": "#8a8078",
+"text": "使われなくなった鉄道の跡が、歩く道や自転車の道になった所です。アメリカは、このような「レール・トレイル」がとても多い国です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Old WP&Y": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Old White Pass Bridge": {
+"name": "ホワイト・パス・アンド・ユーコン鉄道（スキャグウェイ〜ホワイトホース）",
+"color": "#8a6a1a",
+"text": "クロンダイクの金をめざす人たちのために、1900年に開業した、線路の幅91cmの山の鉄道です。船の旅の客に人気の観光列車が走ります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Old White Pass Tunnel": {
+"name": "ホワイト・パス・アンド・ユーコン鉄道（スキャグウェイ〜ホワイトホース）",
+"color": "#8a6a1a",
+"text": "クロンダイクの金をめざす人たちのために、1900年に開業した、線路の幅91cmの山の鉄道です。船の旅の客に人気の観光列車が走ります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Palmer Branch @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Pearlridge Center Monorail": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Poke/Healy Wye": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Port Mackenzie Branch @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Port Mackenzie Rail Extension Project (BMBF Loop)": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Port Mackenzie Rail Extension Project (Segment 1)": {
+"name": "ポート・マッケンジー・レール・延長・プロジェクト線",
+"color": "#323799",
+"text": "建設中の線です。現地の名前は「Port Mackenzie Rail Extension Project (Segment 1)」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Port Mackenzie Rail Extension Project (Segment 2)": {
+"name": "ポート・マッケンジー・レール・延長・プロジェクト線",
+"color": "#323799",
+"text": "建設中の線です。現地の名前は「Port Mackenzie Rail Extension Project (Segment 2)」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Port Mackenzie Rail Extension Project (Segment 3)": {
+"name": "ポート・マッケンジー・レール・延長・プロジェクト線",
+"color": "#323799",
+"text": "建設中の線です。現地の名前は「Port Mackenzie Rail Extension Project (Segment 3)」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Port Mackenzie Rail Extension Project (Segment 4)": {
+"name": "ポート・マッケンジー・レール・延長・プロジェクト線",
+"color": "#323799",
+"text": "建設中の線です。現地の名前は「Port Mackenzie Rail Extension Project (Segment 4)」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Port Mackenzie Rail Extension Project (Segment 5)": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Powder Spur @ ?": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Pump Spur": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Pump spur": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"RIP Track": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Railroad Avenue": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Reservoir Spur": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Seward Peninsula Railway": {
+"name": "スワード・ペニンシュラ鉄道",
+"color": "#438f1e",
+"text": "いまは使われていない線です。現地の名前は「Seward Peninsula Railway」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Shoreside Petroleum": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"South Wasilla Track Realignment Project (Phase 1)": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Sugar Cane Train": {
+"name": "ハワイの砂糖の鉄道",
+"color": "#7a8a2a",
+"text": "さとうきびと人を運んだ、島の狭い線路の鉄道です。多くは1940年代までになくなりました。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Suntrana Branch @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Tanana River Bridge": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"The Alaska Railroad": {
+"name": "アラスカ鉄道の昔の線",
+"color": "#a84c23",
+"text": "いまは使われていない線です。現地の名前は「The Alaska Railroad」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"US Government Railroad": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Union Oil Spur @ ?": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Wainui Road": {
+"name": "ウェイニュー・ロード線",
+"color": "#264f9b",
+"text": "いまは使われていない線です。現地の名前は「Wainui Road」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Waikoloa Monorail": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Wailua Agricultural Company Railroad": {
+"name": "ウェル・アグリカルチャル・カンパニー鉄道",
+"color": "#899f21",
+"text": "いまは使われていない線です。現地の名前は「Wailua Agricultural Company Railroad」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Wailua Agricultural Company Railway": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Waimanalo Sugar Company": {
+"name": "ウェイマナロ・シュガー・カンパニー線",
+"color": "#33ad1e",
+"text": "いまは使われていない線です。現地の名前は「Waimanalo Sugar Company」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Waterfront Track": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Whittier Branch @ Alaska Railroad Corporation": {
+"name": "アラスカ鉄道（スワード〜アンカレッジ〜デナリ〜フェアバンクス）",
+"color": "#1a4a8a",
+"text": "国が造り、1923年に全線が開業した約760kmの鉄道です。大統領のハーディングが、金の犬くぎを打ちました。北アメリカでいちばん高い山デナリの近くを通ります。駅のない所でも、手を振れば止まる列車があります。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Wild Goose Railroad": {
+"name": "ワイルド・グース鉄道",
+"color": "#5d9224",
+"text": "いまは使われていない線です。現地の名前は「Wild Goose Railroad」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Willow Track": {
+"name": "短い線・近道の線（アラスカ・ハワイ）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"Yakutat and Southern Railroad": {
+"name": "ヤクタタット・サザン鉄道",
+"color": "#3a7d2f",
+"text": "いまは使われていない線です。現地の名前は「Yakutat and Southern Railroad」です。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"ʻEwa Plain Plantation Railroad": {
+"name": "そのほかの廃線（アラスカ・ハワイ）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"ホノルル|subway|Skyline - Eastbound": {
+"name": "ホノルル 地下鉄 スカイライン（東行き）",
+"color": "#134574",
+"text": "クアラカイ〜イースト・カポレイ〜カハイキ〜ミドル・ストリート〜カリヒー・トランジット・センターを走ります。2023年6月に開業した、アメリカで最初の、運転士のいない高架の都市鉄道「スカイライン」です。2025年10月に空港まで延びました。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+},
+"ホノルル|subway|Skyline - Westbound": {
+"name": "ホノルル 地下鉄 スカイライン（西行き）",
+"color": "#134574",
+"text": "カハイキ〜ミドル・ストリート〜カリヒー・トランジット・センター〜クアラカイ〜イースト・カポレイを走ります。2023年6月に開業した、アメリカで最初の、運転士のいない高架の都市鉄道「スカイライン」です。2025年10月に空港まで延びました。",
+"src": [
+[
+"Rail transport in the United States - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States"
+]
+]
+}
+},
+"stations": {
+"Anchorage": {
+"name": "アンカレッジ"
+},
+"Wasilla": {
+"name": "ワシラ"
+},
+"Seward": {
+"name": "スワード"
+},
+"Girdwood": {
+"name": "ガードウッド"
+},
+"Portage": {
+"name": "ポータージュ"
+},
+"Spencer Glacier": {
+"name": "スペンサー・グレーシャー"
+},
+"Grandview": {
+"name": "グランビュー"
+},
+"Talkeetna": {
+"name": "タルキートナ"
+},
+"Chase": {
+"name": "チェイス"
+},
+"Curry": {
+"name": "カレー"
+},
+"Sherman": {
+"name": "シャーマン"
+},
+"Gold Creek": {
+"name": "ゴールド・クリーク"
+},
+"Canyon": {
+"name": "キャニオン"
+},
+"Twin Bridges": {
+"name": "ツイン・ブリッジズ"
+},
+"Chulitna": {
+"name": "チュリトナ"
+},
+"Hurricane": {
+"name": "ハリケーン"
+},
+"Denali": {
+"name": "デナリ"
+},
+"Healy": {
+"name": "ヒーリー"
+},
+"Nenana": {
+"name": "ネナナ"
+},
+"Denver": {
+"name": "デンヴァー"
+},
+"Glacier": {
+"name": "グレーシャー"
+},
+"White Pass": {
+"name": "ホワイト・パス"
+},
+"Anchorage Airport": {
+"name": "アンカレッジ空港"
+},
+"Creek Street": {
+"name": "クリーク・ストリート"
+},
+"Cape Fox Hill": {
+"name": "ケープ・フォックス・ヒル"
+},
+"Fairbanks": {
+"name": "フェアバンクス"
+},
+"Koʻolina": {
+"name": "クーリナ"
+},
+"Kalihi": {
+"name": "カリヒー"
+},
+"Honolulu Community College": {
+"name": "ホノルル・コミュニティー・カレッジ"
+},
+"Iwilei": {
+"name": "イワイレイ"
+},
+"Downtown": {
+"name": "ダウンタウン"
+},
+"Civic Center": {
+"name": "シビック・センター"
+},
+"Ala Moana Center": {
+"name": "アラ・モアナ・センター"
+},
+"Kaka'ako": {
+"name": "カカーコ"
+},
+"Kahauiki / Middle Street–Kalihi Transit Center": {
+"name": "カハイキ〜ミドル・ストリート〜カリヒー・トランジット・センター"
+},
+"Kualaka‘i / East Kapolei": {
+"name": "クアラカイ〜イースト・カポレイ"
+},
+"Arrivals Station": {
+"name": "アライバルズ"
+},
+"Departures Station": {
+"name": "デパーチャー"
+},
+"Rental Car Center Station": {
+"name": "レンタル・カー・センター"
+},
+"Kauaʻi Plantation Railway": {
+"name": "カウェア・プランテーション鉄道"
+},
+"South Palmer": {
+"name": "サウス・パーマー"
+},
+"Sugar Cane Train Kaanapali Station": {
+"name": "シュガー・ケーン・トレイン・カーナパリ"
+},
+"Sugar Cane Train Lahaina Station Turntable": {
+"name": "シュガー・ケーン・トレイン・ラハイナ・ターンテーブル"
+},
+"Whittier": {
+"name": "ウィッティア"
+},
+"Keone‘ae / University of Hawaiʻi at West Oʻahu": {
+"name": "キオニー〜大学・ハワイ・ウェスト・オーフ"
+},
+"Honouliuli / Ho'opili": {
+"name": "ホンーリウリ〜フーピリ"
+},
+"Hō‘ae‘ae / West Loch": {
+"name": "ホイー〜ウェスト・ロッチ"
+},
+"Pouhala / Waipahu Transit Center": {
+"name": "プーハラ〜ワイパー・トランジット・センター"
+},
+"Hālaulani / Leeward Community College": {
+"name": "ハラーラニ〜リーワード・コミュニティー・カレッジ"
+},
+"Waiawa / Pearl Highlands": {
+"name": "ワイアワ〜パール・ハイランド"
+},
+"Kalauao / Pearlridge": {
+"name": "カラオオ〜パーリッジ"
+},
+"Hālawa / Aloha Stadium": {
+"name": "ハラワ〜アロハ・スタジアム"
+},
+"Makalapa / Joint Base Pearl Harbor–Hickam": {
+"name": "マカラパ〜ジョイント・ベース・パール・ハーバー〜ヒッカム"
+},
+"Lelepaua / Daniel K. Inouye International Airport": {
+"name": "レレパウア〜ダニエル・K・インアイ・国際空港"
+},
+"Āhua / Lagoon Drive": {
+"name": "アフア〜ラグーン・ドライブ"
+},
+"Skagway": {
+"name": "スキャグウェイ"
+}
+},
+"drop": [],
+"assign": [],
+"addRaw": []
+}

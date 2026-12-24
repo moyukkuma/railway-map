@@ -1,0 +1,6615 @@
+{
+"script": "en",
+"native": "英語の表記",
+"clipShrink": 0,
+"lines": {
+"Abbot Point Branch": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Airtrain": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Airtrain Down": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Airtrain Up": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Annandale Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Aurizon Graham to 18.800km": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Aurizon Graham to Taragoola Quarry": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bauhinia Branch": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Brisbane Sydney Railway": {
+"name": "ARTC ブリスベン・シドニー鉄道",
+"color": "#601c86",
+"text": "ARTCの線です。現地の名前は「Brisbane Sydney Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Callide Coalfields": {
+"name": "カリド・コールフィールズ線",
+"color": "#413299",
+"text": "現地の名前は「Callide Coalfields」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Callide Valley Branch South": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Carmichael Rail": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cecil Plains Branch": {
+"name": "セシル・プレーンズ支線",
+"color": "#1a6e7e",
+"text": "いまは使われていない線です。現地の名前は「Cecil Plains Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Central Western": {
+"name": "セントラル・ウェスタン線（ロックハンプトン〜ロングリーチ〜ウィントン）",
+"color": "#a07a2a",
+"text": "カンタス航空の生まれた町ロングリーチへ向かう線です。列車「スピリット・オブ・ジ・アウトバック」が、週に2回、約24時間かけて走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Central Western Line": {
+"name": "セントラル・ウェスタン線（ロックハンプトン〜ロングリーチ〜ウィントン）",
+"color": "#a07a2a",
+"text": "カンタス航空の生まれた町ロングリーチへ向かう線です。列車「スピリット・オブ・ジ・アウトバック」が、週に2回、約24時間かけて走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cleveland Branch": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cleveland Branch Down": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cleveland Branch Up": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Collinsville-McNaughton Branch": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cross River Rail Up": {
+"name": "クロス・リバー・レール（ブリスベン・建設中）",
+"color": "#d0401a",
+"text": "ブリスベン川の下をくぐる、4つの新しい地下の駅のある約10.2kmの線です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+],
+"future": "2029年ごろの開業が見こまれています。"
+},
+"Dalveen Tunnel": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ensham Balloon Loop": {
+"name": "エンシャム・バルーン・ループ線",
+"color": "#1f8216",
+"text": "現地の名前は「Ensham Balloon Loop」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Etheridge Railway Line": {
+"name": "キュランダ観光鉄道とテーブルランド線（ケアンズ〜キュランダ〜マリーバ）",
+"color": "#a06a2a",
+"text": "滝とジャングルの急な山を、15のトンネルと手で造った橋で登る、1891年に開業した線です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ferny Grove Branch Down": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ferny Grove Branch Up": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Glenmorgan Branch": {
+"name": "グレンモルガン支線",
+"color": "#9c7a1b",
+"text": "いまは使われていない線です。現地の名前は「Glenmorgan Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gold Coast Line": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gold Coast Line Down": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gold Coast Line Platform 2 Road": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gold Coast Line Third": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gold Coast Line Up": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gold Coast Railway": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Goonyella Line": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gordonstone Branch": {
+"name": "オーリゾン ゴードンストーン支線",
+"color": "#278386",
+"text": "オーリゾンの線です。現地の名前は「Gordonstone Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gregory Branch": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Hail Creek Branch": {
+"name": "オーリゾン ヘイル・クリーク支線",
+"color": "#3623a8",
+"text": "オーリゾンの線です。現地の名前は「Hail Creek Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Hughenden Deviation": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Inland Rail": {
+"name": "インランド・レール（メルボルン〜パークス〜ブリスベン・建設中）",
+"color": "#c07a1a",
+"text": "内陸を通って、コンテナを2段に積んだ長い貨物列車を走らせる計画の線です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+],
+"future": "メルボルン〜パークスは2027年の完成をめざしています。パークスより北は、多くが見合わせになりました。"
+},
+"Inner City Line Down": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Inner City Line Up": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Interstate Line": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Interstate Line Narrow Gauge Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Jericho-Blackall-Yaraka Branch": {
+"name": "ジェリコ・ブラック・ヤラカ支線",
+"color": "#919f21",
+"text": "いまは使われていない線です。現地の名前は「Jericho-Blackall-Yaraka Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Jungara Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kajabbi Main": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kinrola Branch": {
+"name": "オーリゾン キンローラ支線",
+"color": "#a823a6",
+"text": "オーリゾンの線です。現地の名前は「Kinrola Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Koorilgah Balloon Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Laleham Branch": {
+"name": "レールハム支線",
+"color": "#829720",
+"text": "いまは使われていない線です。現地の名前は「Laleham Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Long Distance Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Main Line": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Main Line Down": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Main Line Fourth": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Main Line Third": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Main Line Up": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mayne Freight Bypass": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"McNaughton Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Merivale Bridge": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Millmerran Railway Line": {
+"name": "ミルメラン線",
+"color": "#1f8216",
+"text": "いまは使われていない線です。現地の名前は「Millmerran Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mount Isa Line": {
+"name": "グレート・ノーザン線（タウンズビル〜マウントアイザ）",
+"color": "#7a5a3a",
+"text": "銅と鉛の町マウントアイザへ向かう、約977kmの線です。1929年に届きました。列車「インランダー」が走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Moura Short Line": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Newlands Balloon Loop": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Newlands Line": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Normanton to Croydon railway line": {
+"name": "ガルフランダー（ノーマントン〜クロイドン）",
+"color": "#8a5a1a",
+"text": "ほかのどの線にもつながらない、1891年に開業した約152kmの線です。シロアリに食べられないよう、鉄のまくらぎを使いました。週に1回、昔の気動車が走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Coast Line": {
+"name": "ノース・コースト線",
+"color": "#1a7a8a",
+"text": "海にそって走る幹線です。クイーンズランド州ではブリスベン〜ケアンズの約1,680kmで、1924年に全線が開業しました。車体を傾けて走る「ティルト・トレイン」が通ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Coast Line Down": {
+"name": "ノース・コースト線",
+"color": "#1a7a8a",
+"text": "海にそって走る幹線です。クイーンズランド州ではブリスベン〜ケアンズの約1,680kmで、1924年に全線が開業しました。車体を傾けて走る「ティルト・トレイン」が通ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Coast Line Up": {
+"name": "ノース・コースト線",
+"color": "#1a7a8a",
+"text": "海にそって走る幹線です。クイーンズランド州ではブリスベン〜ケアンズの約1,680kmで、1924年に全線が開業しました。車体を傾けて走る「ティルト・トレイン」が通ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Coast railway line": {
+"name": "ノース・コースト線",
+"color": "#1a7a8a",
+"text": "海にそって走る幹線です。クイーンズランド州ではブリスベン〜ケアンズの約1,680kmで、1924年に全線が開業しました。車体を傾けて走る「ティルト・トレイン」が通ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Goonyella Mine Balloon": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Oaky Creek Branch": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Parana Fork": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Phosphate Hill Line": {
+"name": "グレート・ノーザン線（タウンズビル〜マウントアイザ）",
+"color": "#7a5a3a",
+"text": "銅と鉛の町マウントアイザへ向かう、約977kmの線です。1929年に届きました。列車「インランダー」が走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Pinkenba Line": {
+"name": "ピンケンバ線",
+"color": "#7a5d1e",
+"text": "現地の名前は「Pinkenba Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Port of Brisbane Branch": {
+"name": "ポート・ブリスベン支線",
+"color": "#8c3570",
+"text": "現地の名前は「Port of Brisbane Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Port of Brisbane Line": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"QR Graham to Taragoola Quarry": {
+"name": "QR・グラハム〜タラグーラ・クワリー線",
+"color": "#4d1b9c",
+"text": "現地の名前は「QR Graham to Taragoola Quarry」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Redcliffe Peninsula line": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Rocklands Fork": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Shorncliffe Branch": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Shorncliffe Branch Down": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Shorncliffe Branch Up": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"South Walker Creek Branch": {
+"name": "線路跡の歩く道・自転車の道（オーストラリア）",
+"color": "#8a8078",
+"text": "使われなくなった鉄道の跡が、歩く道や自転車の道になった所です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"South Western Line": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"South Western Railway Line": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Southern Line": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Southern Railway Line": {
+"name": "サザン線",
+"color": "#2c4276",
+"text": "いまは使われていない線です。現地の名前は「Southern Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Springfield Branch": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Springfield Branch Down": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Springfield Branch Up": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Suburban Line Down": {
+"name": "近郊線・ダウン線",
+"color": "#479720",
+"text": "現地の名前は「Suburban Line Down」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Suburban Line Loop Down": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Suburban Line Loop Up": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Suburban Line Up": {
+"name": "近郊線・アップ線",
+"color": "#328285",
+"text": "現地の名前は「Suburban Line Up」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tennyson Branch": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tennyson Branch Down": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tennyson Branch Up": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Waitara Refuge": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Western Line": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Western Main Line": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Western Railway Line": {
+"name": "ウェスタン線",
+"color": "#8a3c22",
+"text": "いまは使われていない線です。現地の名前は「Western Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Western Suburban Line": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wotonga Angle": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wotonga-Blair Athol Branch": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"\"Ballast Road\" Gypsum Traffic": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"(original Southern Railway alignment, operational 1888-1961)": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Aberdeen Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Abottoir Siding": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Acid Siding": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Amiens railway line": {
+"name": "アミエンズ線",
+"color": "#993239",
+"text": "いまは使われていない線です。現地の名前は「Amiens railway line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Armuna Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Australian Sugar Cane Railway": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"BP Siding": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Back Road Lines": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Baddow Siding": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Barney Point Branch": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Beaudesert Railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Beaudesert Railway (disused)": {
+"name": "ビュードサート鉄道",
+"color": "#2d962b",
+"text": "いまは使われていない線です。現地の名前は「Beaudesert Railway (disused)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Beaudesert Shire Tramway - Historical Route": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Beaudesert Shire Tramway - Historical Route (Rathdowney Branch)": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Beerburrum to Nambour Rail Upgrade": {
+"name": "ビールブラム〜ナンブール・レール・アップグレード線",
+"color": "#479720",
+"text": "計画の線です。現地の名前は「Beerburrum to Nambour Rail Upgrade」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Beerburrum to Nambour Rail Upgrade Stage 1": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bell Branch": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Belldeen Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Belmont Tramway": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Belmont Tramway (dismantled)": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Benfer's Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Biboohra to-Rumula railway": {
+"name": "ビブール・トー・ルムラ・レールウェイ線",
+"color": "#865627",
+"text": "いまは使われていない線です。現地の名前は「Biboohra to-Rumula railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Birralee Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Blair Athol Balloon": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Boat track": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Boolboonda rail trail": {
+"name": "線路跡の歩く道・自転車の道（オーストラリア）",
+"color": "#8a8078",
+"text": "使われなくなった鉄道の跡が、歩く道や自転車の道になった所です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Boorgoon Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Boundary Creek Bridge, Brisbane Valley Railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Boundary Hill Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bowen Branch": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Box Flat Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Boyne Burnett Inland Rail Trail": {
+"name": "インランド・レール（メルボルン〜パークス〜ブリスベン・建設中）",
+"color": "#c07a1a",
+"text": "内陸を通って、コンテナを2段に積んだ長い貨物列車を走らせる計画の線です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+],
+"future": "メルボルン〜パークスは2027年の完成をめざしています。パークスより北は、多くが見合わせになりました。"
+},
+"Briaba-Almoola Loop": {
+"name": "ブライアバ・アルムーラ・ループ線",
+"color": "#329599",
+"text": "現地の名前は「Briaba-Almoola Loop」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Brisbane Valley Railway": {
+"name": "ブリスベン・バレー鉄道",
+"color": "#6c8532",
+"text": "いまは使われていない線です。現地の名前は「Brisbane Valley Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bulk Yard's Leg": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bundaberg Mount Perry Line": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bundaberg-Mount Perry Line": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bundamba Loop": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bundoora Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Burton Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Byellee (Gladstone) - Monto Branch Railway": {
+"name": "ビエリー〜モント支線鉄道",
+"color": "#2f7d46",
+"text": "いまは使われていない線です。現地の名前は「Byellee (Gladstone) - Monto Branch Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Byellee Flyover": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Byellee Northern Connection": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Byerwen Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cairns to Laura Railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Callide Valley Branch": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Callide Valley Branch North": {
+"name": "カリド・バレー支線・ノース支線",
+"color": "#245f92",
+"text": "いまは使われていない線です。現地の名前は「Callide Valley Branch North」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cane Train": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Canungra Railway - Historical Route": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Canungra Railway Historical Route": {
+"name": "カヌングラ鉄道・ヒストリカル・ルート線",
+"color": "#1e8f53",
+"text": "いまは使われていない線です。現地の名前は「Canungra Railway Historical Route」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Carborough Downs Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cassowary Road": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cattle Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cattle Main Line": {
+"name": "イプスウィッチ〜トゥーンバ〜シャーレビル線（クイーンズランドで最初の鉄道）",
+"color": "#6a4a3a",
+"text": "1865年7月に、イプスウィッチ〜ビッグズ・キャンプで開業した、クイーンズランドで最初の鉄道です。世界で早く、線路の幅1,067mmを幹線に使い、日本の鉄道の幅を決めるときの手本の1つになったといわれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cattle Siding": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cattle Yard's Leg": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Caval Ridge Branch": {
+"name": "キャバル・リッジ支線",
+"color": "#1da46e",
+"text": "貨物の線です。現地の名前は「Caval Ridge Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cerins": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Chillagoe railway": {
+"name": "チラゴー・レールウェイ線",
+"color": "#673893",
+"text": "いまは使われていない線です。現地の名前は「Chillagoe railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Chillagoe-Mungana Private Railway": {
+"name": "キュランダ観光鉄道とテーブルランド線（ケアンズ〜キュランダ〜マリーバ）",
+"color": "#a06a2a",
+"text": "滝とジャングルの急な山を、15のトンネルと手で造った橋で登る、1891年に開業した線です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Chillagoe-Mungana private railway (disused)": {
+"name": "キュランダ観光鉄道とテーブルランド線（ケアンズ〜キュランダ〜マリーバ）",
+"color": "#a06a2a",
+"text": "滝とジャングルの急な山を、15のトンネルと手で造った橋で登る、1891年に開業した線です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Chowey Bridge": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Clark's Bridge": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Clark's Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Clarke Crossing Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Clinton Branch": {
+"name": "クリントン支線",
+"color": "#547e1a",
+"text": "現地の名前は「Clinton Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Coghill's Bridge": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Colley's Bridge": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Collinsville Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Comalco Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Container Terminal Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cooktown to Laura Railway": {
+"name": "クックタウン〜ラウラ鉄道",
+"color": "#1e7cad",
+"text": "いまは使われていない線です。現地の名前は「Cooktown to Laura Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Coolum Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cooper's Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Coppabella Fork": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Crew Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cross River Rail Down": {
+"name": "クロス・リバー・レール（ブリスベン・建設中）",
+"color": "#d0401a",
+"text": "ブリスベン川の下をくぐる、4つの新しい地下の駅のある約10.2kmの線です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+],
+"future": "2029年ごろの開業が見こまれています。"
+},
+"Crows Nest Branch": {
+"name": "クロウス・ネスト支線",
+"color": "#6e2a61",
+"text": "いまは使われていない線です。現地の名前は「Crows Nest Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Curragh Branch": {
+"name": "カラフ支線",
+"color": "#51228a",
+"text": "貨物の線です。現地の名前は「Curragh Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Currawong Rail Trail": {
+"name": "線路跡の歩く道・自転車の道（オーストラリア）",
+"color": "#8a8078",
+"text": "使われなくなった鉄道の跡が、歩く道や自転車の道になった所です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dakenba Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dalrymple Bay Balloon": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dawson Valley Branch": {
+"name": "ダウソン・バレー支線",
+"color": "#972020",
+"text": "いまは使われていない線です。現地の名前は「Dawson Valley Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dayboro Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Deepwater Bridge": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dickabram Bridge": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dimbulah to Mount Mulligan railway": {
+"name": "ディンビュラー〜マウント・マリガン・レールウェイ線",
+"color": "#389363",
+"text": "いまは使われていない線です。現地の名前は「Dimbulah to Mount Mulligan railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dimbulah-Mount Mulligan Railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dreamworld Express": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dugandan Branch Line": {
+"name": "デュガンダン支線",
+"color": "#1e47ad",
+"text": "いまは使われていない線です。現地の名前は「Dugandan Branch Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dugandan Wye": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dunethin Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Durundur Railway": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dysart Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Eaglefield Creek Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ebenezer Branch": {
+"name": "エベネザー支線",
+"color": "#99324c",
+"text": "貨物の線です。現地の名前は「Ebenezer Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Etheridge railway Line": {
+"name": "キュランダ観光鉄道とテーブルランド線（ケアンズ〜キュランダ〜マリーバ）",
+"color": "#a06a2a",
+"text": "滝とジャングルの急な山を、15のトンネルと手で造った橋で登る、1891年に開業した線です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Eudlo Flat Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Eudlo Flat's Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Fairhill Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Fence Road": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ferny Grove-Dayboro": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Finland Road Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Fishcher's Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Fisher's Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Former Cooktown to Laura Railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Former Innisfail railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Former Punt Line Tramway": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Former railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"G:Link": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"GCLR Biggera Waters Extension": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gas Road": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"German Creek Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"German Creek Fork": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gibson Island Branch": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ginger Train": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gladstone Monto Branch": {
+"name": "グラッドストン・モント支線",
+"color": "#24927b",
+"text": "いまは使われていない線です。現地の名前は「Gladstone Monto Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gladstone Powerhouse Branch": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Godfrey's Road Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gold Coast Line (Planned Deviation)": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Goomburra Railway Line": {
+"name": "グーンブラ線",
+"color": "#2d8959",
+"text": "いまは使われていない線です。現地の名前は「Goomburra Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Goonyella Balloon": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Greenvale Line": {
+"name": "グリーンバール線",
+"color": "#2b966b",
+"text": "いまは使われていない線です。現地の名前は「Greenvale Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Greenvale line": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gregory Loop": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gundiah - Bauple Tramway": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Harrisville Wye": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Harrow Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Havilah Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Hay Point Balloon": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Historic Railway Loading Platform": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Horse Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Hughenden - Winton": {
+"name": "セントラル・ウェスタン線（ロックハンプトン〜ロングリーチ〜ウィントン）",
+"color": "#a07a2a",
+"text": "カンタス航空の生まれた町ロングリーチへ向かう線です。列車「スピリット・オブ・ジ・アウトバック」が、週に2回、約24時間かけて走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Injune Line": {
+"name": "インジューン線",
+"color": "#6a1e7a",
+"text": "いまは使われていない線です。現地の名前は「Injune Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Injune Railway Line": {
+"name": "インジューン線",
+"color": "#6a1e7a",
+"text": "いまは使われていない線です。現地の名前は「Injune Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Innisfail Mini Rail": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ipswich Turntable": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ipswich Workshops Branch": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Irvinebank to Boonmoo light railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Irvinebank to Boonmoo rail trail": {
+"name": "線路跡の歩く道・自転車の道（オーストラリア）",
+"color": "#8a8078",
+"text": "使われなくなった鉄道の跡が、歩く道や自転車の道になった所です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Isaac Plains Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Isis Junction to Dallarnil Railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Isis Juntion to Dallarnil narrow gauge": {
+"name": "アイシス・ジャンション〜ダラニル・ナロー・ゲージ線",
+"color": "#296b8e",
+"text": "いまは使われていない線です。現地の名前は「Isis Juntion to Dallarnil narrow gauge」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Isis Mill Cordalba to Wallaville Line": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Isis Mill to Dallarnil": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ivory Creek Bridge, Brisbane Valley Railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Junction Road": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kajabbi Line": {
+"name": "カジャビ線",
+"color": "#41a41d",
+"text": "いまは使われていない線です。現地の名前は「Kajabbi Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kajabbi Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kilcoy Railway Line": {
+"name": "キルコイ線",
+"color": "#827316",
+"text": "いまは使われていない線です。現地の名前は「Kilcoy Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Killarney Line": {
+"name": "キラーニー線",
+"color": "#2d7589",
+"text": "いまは使われていない線です。現地の名前は「Killarney Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kingaroy/Nanango Branch Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kingsthorpe Haden Railway": {
+"name": "キングストープ・ハデン鉄道",
+"color": "#618a18",
+"text": "いまは使われていない線です。現地の名前は「Kingsthorpe Haden Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Konkool Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kruckow Road": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"LGCFR Trinder Park Realignment": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Lake Vermont Branch": {
+"name": "レイク・バーモント支線",
+"color": "#32854a",
+"text": "貨物の線です。現地の名前は「Lake Vermont Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Lake Vermont Fork": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Left Hand Leg": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Leichhardt Range Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"MacArthur Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mackay Rail Line": {
+"name": "マッカイ線",
+"color": "#1e1b9c",
+"text": "貨物の線です。現地の名前は「Mackay Rail Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mackay Railway": {
+"name": "マッカイ鉄道",
+"color": "#4b2d9e",
+"text": "いまは使われていない線です。現地の名前は「Mackay Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Main Line - North Coast Line Fork Down": {
+"name": "ノース・コースト線",
+"color": "#1a7a8a",
+"text": "海にそって走る幹線です。クイーンズランド州ではブリスベン〜ケアンズの約1,680kmで、1924年に全線が開業しました。車体を傾けて走る「ティルト・トレイン」が通ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Main Line - North Coast Line Fork Up": {
+"name": "ノース・コースト線",
+"color": "#1a7a8a",
+"text": "海にそって走る幹線です。クイーンズランド州ではブリスベン〜ケアンズの約1,680kmで、1924年に全線が開業しました。車体を傾けて走る「ティルト・トレイン」が通ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Main Northern Railway": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mapleton Tramway": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Marburg Branch Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Marburg railway line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mareeba to Ravenshoe": {
+"name": "アサートン・ヘルバートン・ヒストリック鉄道 マリーバ〜ラベンシュー線",
+"color": "#1e1c86",
+"text": "アサートン・ヘルバートン・ヒストリック鉄道の線です。現地の名前は「Mareeba to Ravenshoe」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Margaret and Jane landing to Normanton Railway": {
+"name": "ガルフランダー（ノーマントン〜クロイドン）",
+"color": "#8a5a1a",
+"text": "ほかのどの線にもつながらない、1891年に開業した約152kmの線です。シロアリに食べられないよう、鉄のまくらぎを使いました。週に1回、昔の気動車が走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Maroochydore Road Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mary Valley Heritage Rail": {
+"name": "保存鉄道・観光の鉄道（オーストラリア）",
+"color": "#a05a3a",
+"text": "昔の機関車や客車が走る、保存鉄道や観光の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mary to Bay Rail Trail": {
+"name": "線路跡の歩く道・自転車の道（オーストラリア）",
+"color": "#8a8078",
+"text": "使われなくなった鉄道の跡が、歩く道や自転車の道になった所です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Maryborough Branch": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Maryvale branch railway": {
+"name": "マリバール・ブランチ・レールウェイ線",
+"color": "#528627",
+"text": "いまは使われていない線です。現地の名前は「Maryvale branch railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mayne Fork": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Meteor Downs South Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Miallo Bamboo Creek Road": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Middlemount Branch": {
+"name": "ミドレマウント支線",
+"color": "#22478a",
+"text": "貨物の線です。現地の名前は「Middlemount Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Millaa Millaa Branch": {
+"name": "ミラー・ミラー支線",
+"color": "#a328a1",
+"text": "いまは使われていない線です。現地の名前は「Millaa Millaa Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Millennium Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Millmerran Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Minerva Balloon Loop": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mingela-Ravenswood Line (abandoned, approximate position)": {
+"name": "ミンジェラ・ラベンスウッド線",
+"color": "#1d98a4",
+"text": "いまは使われていない線です。現地の名前は「Mingela-Ravenswood Line (abandoned, approximate position)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Moorvale Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Moranbah North Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Moranbah North Branch": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mount Edwards Branch Line": {
+"name": "マウント・エッドワーズ支線",
+"color": "#7d9c1b",
+"text": "いまは使われていない線です。現地の名前は「Mount Edwards Branch Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mount Edwards Wye": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mount Miller South Fork": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Moura Mine Loop": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mt Crosby Branch": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mt Garnet Branch": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mungar Junction (Maryborough) - Monto Branch Railway": {
+"name": "マンガー・ジャンクション〜モント支線鉄道",
+"color": "#547e1a",
+"text": "いまは使われていない線です。現地の名前は「Mungar Junction (Maryborough) - Monto Branch Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mungar Junction to Monto Branch": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Munro Tramway": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Muntapa Tunnel": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Murgon-Proston branch line": {
+"name": "ムルゴン・プロストン・ブランチ線",
+"color": "#2b9296",
+"text": "いまは使われていない線です。現地の名前は「Murgon-Proston branch line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Myrtle Creek Branch": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Nambour Tramway": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Nanango Branch Railway": {
+"name": "ナナンゴ支線鉄道",
+"color": "#93211a",
+"text": "いまは使われていない線です。現地の名前は「Nanango Branch Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Nankin to Broadmount Port": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Nankin to Broadmount Port Railway": {
+"name": "ナンキン〜ブロードマウント・ポート鉄道",
+"color": "#283b7a",
+"text": "いまは使われていない線です。現地の名前は「Nankin to Broadmount Port Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Rockhampton to Emu Park Railway Line": {
+"name": "ノース・ロックハンプトン〜エム・パーク線",
+"color": "#62822b",
+"text": "いまは使われていない線です。現地の名前は「North Rockhampton to Emu Park Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Norwich Park Balloon": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Norwich Park Loop": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Nurinda Road Railway Bridge": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Oakey - Cooyar Railway": {
+"name": "オーキー〜クーヤー鉄道",
+"color": "#9c1b43",
+"text": "いまは使われていない線です。現地の名前は「Oakey - Cooyar Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Beenleigh Nerang Rail Corridor": {
+"name": "ブリスベンとゴールドコーストの近郊電車",
+"color": "#c0232c",
+"text": "ブリスベンを中心に、保養地のゴールドコーストやサンシャインコーストの方へ走る電車です。1979年に電気になりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Samford Railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old South Coast Railway Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Yaraka Branch Railway": {
+"name": "ヤラカ支線鉄道",
+"color": "#3f2f7d",
+"text": "いまは使われていない線です。現地の名前は「Old Yaraka Branch Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old turning triangle location": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Olive Downs Branch": {
+"name": "オーリゾン オリーブ・ダウンズ支線",
+"color": "#587622",
+"text": "オーリゾンの線です。現地の名前は「Olive Downs Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ostojic Siding": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Paynters Creek Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Peak Downs Balloon": {
+"name": "ボーエン炭田の石炭の鉄道（クイーンズランド）",
+"color": "#4a4a4a",
+"text": "鉄を作る石炭を港へ運ぶ、1971年に始まった鉄道です。1,067mmの狭い線路で、長さ2kmの電気の列車が走ります。日本の製鉄所へも多く運ばれます。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Pineapple Train": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Pinkenba Line Down": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Pinkenba Line Up": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Proposed Boyne Burnett Inland Rail Trail": {
+"name": "インランド・レール（メルボルン〜パークス〜ブリスベン・建設中）",
+"color": "#c07a1a",
+"text": "内陸を通って、コンテナを2段に積んだ長い貨物列車を走らせる計画の線です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+],
+"future": "メルボルン〜パークスは2027年の完成をめざしています。パークスより北は、多くが見合わせになりました。"
+},
+"Proposed Inland Rail alignment": {
+"name": "インランド・レール（メルボルン〜パークス〜ブリスベン・建設中）",
+"color": "#c07a1a",
+"text": "内陸を通って、コンテナを2段に積んだ長い貨物列車を走らせる計画の線です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+],
+"future": "メルボルン〜パークスは2027年の完成をめざしています。パークスより北は、多くが見合わせになりました。"
+},
+"Punt Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Q Link": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"QAL Siding": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Racecourse Platform Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Rafting Grounds": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Red Mountain Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Rickard's Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Right Hand Leg": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"River Bridge": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Riverside Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Riverside Crossing Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Rocky Bluff railway": {
+"name": "ロッキー・ブラフ・レールウェイ線",
+"color": "#82402b",
+"text": "いまは使われていない線です。現地の名前は「Rocky Bluff railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Rosewood Railway": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Saraji Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Saraji Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Sawyer": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Sea World Monorail": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Sea World Train": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Seaton Bridge": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Shell": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Shell Siding": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Sherwood - Tennyson fork": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Siding": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Sonoma Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Splitters Creek Railway Bridge": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Springsure Branch": {
+"name": "セントラル・ウェスタン線（ロックハンプトン〜ロングリーチ〜ウィントン）",
+"color": "#a07a2a",
+"text": "カンタス航空の生まれた町ロングリーチへ向かう線です。列車「スピリット・オブ・ジ・アウトバック」が、週に2回、約24時間かけて走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Stacker Reclaimer 1": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Stacker Reclaimer 2": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Stanwell Power Station Balloon": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Starlee Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Stirrat Crossing Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Sugar Cane Railway": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Sugar Refining line": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Sun Metals Spur": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Suttor Creek Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Swanbank Branch Line": {
+"name": "クイーンズランド鉄道 スワンバンク支線",
+"color": "#8f1e72",
+"text": "クイーンズランド鉄道の線です。現地の名前は「Swanbank Branch Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tarong Branch Railway": {
+"name": "タロン支線鉄道",
+"color": "#8a2d9e",
+"text": "いまは使われていない線です。現地の名前は「Tarong Branch Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tarong Branch railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Texas Branch": {
+"name": "テキサス支線",
+"color": "#9b8b26",
+"text": "いまは使われていない線です。現地の名前は「Texas Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"The Wave (Stage 1 | Rail)": {
+"name": "ザ・ウェーブ線",
+"color": "#5d892d",
+"text": "計画の線です。現地の名前は「The Wave (Stage 1 | Rail)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"The Wave (Stage 2 | Rail)": {
+"name": "ザ・ウェーブ線",
+"color": "#5d892d",
+"text": "計画の線です。現地の名前は「The Wave (Stage 2 | Rail)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Thomas Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tivoli Branch": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Town Siding": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tunnel 0": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tunnel 1": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tunnel 2": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tunnel 3": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tunnel 4": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Valdora Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wandoan Line": {
+"name": "ウォンドーン線",
+"color": "#718532",
+"text": "いまは使われていない線です。現地の名前は「Wandoan Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ward's Line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wee Macgregor Tramway": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wellington Point Branch": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Whyanbeel Road": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wiggins Island Branch": {
+"name": "オーリゾン ウィッグ・アイランド支線",
+"color": "#6823a8",
+"text": "オーリゾンの線です。現地の名前は「Wiggins Island Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Winchester Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Windera Branch Railway": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Woolloongabba Branch railway line": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Yan Yan Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Yaraka Branch Railway": {
+"name": "ヤラカ支線鉄道",
+"color": "#3f2f7d",
+"text": "いまは使われていない線です。現地の名前は「Yaraka Branch Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Yaraka Branch Railway (closed 14 October 2005)": {
+"name": "ヤラカ支線鉄道",
+"color": "#3f2f7d",
+"text": "いまは使われていない線です。現地の名前は「Yaraka Branch Railway (closed 14 October 2005)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Yeerongpilly Fork": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Yimbun Station 'Y'-turning formation": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Yugar Rail Tunnel": {
+"name": "そのほかの廃線（クイーンズランド）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Yurbi Balloon Loop": {
+"name": "短い線・近道の線（クイーンズランド）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"former Punt line tramway": {
+"name": "さとうきびの鉄道（クイーンズランド）",
+"color": "#5a8a2a",
+"text": "線路の幅61cmの、さとうきびを製糖工場へ運ぶ鉄道です。いまも約4,000kmあり、6〜12月の刈り取りのとき、小さな機関車が長い列車を引いて畑や町の道を横切ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"ゴールドコースト|light_rail|L1": {
+"name": "ゴールドコースト ライトレール L1線",
+"color": "#ffc425",
+"text": "ヘレンズベイル〜バーレイ・ヘッズを走ります。「G:link」と呼ばれる、2014年7月に開業した、海辺の保養地のライトレールです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+}
+},
+"stations": {
+"International Airport": {
+"name": "国際空港"
+},
+"Domestic Airport": {
+"name": "ドメスティック空港"
+},
+"Callide": {
+"name": "カリド"
+},
+"Gracemere": {
+"name": "グラセミア"
+},
+"Kabra": {
+"name": "カブラ"
+},
+"Neerkol": {
+"name": "ニールコール"
+},
+"Stanwell": {
+"name": "スタンウェル"
+},
+"Bushley": {
+"name": "ブッシュレー"
+},
+"Kakoma": {
+"name": "カコマ"
+},
+"Wycarbah": {
+"name": "ワイカーバー"
+},
+"Namara": {
+"name": "ナマラ"
+},
+"Spring Creek": {
+"name": "スプリング・クリーク"
+},
+"Huxham": {
+"name": "ハクシャム"
+},
+"Westwood": {
+"name": "ウェストウッド"
+},
+"Grantleigh": {
+"name": "グラントル"
+},
+"Edungalba": {
+"name": "エダンガルバ"
+},
+"Boolburra": {
+"name": "ブールブラ"
+},
+"Bimbam": {
+"name": "ビンバム"
+},
+"Aroona": {
+"name": "アルーナ"
+},
+"Duaringa": {
+"name": "デュアリンガ"
+},
+"Dingo": {
+"name": "ディンゴ"
+},
+"Bluff": {
+"name": "ブラフ"
+},
+"Blackwater": {
+"name": "ブラックウォーター"
+},
+"Sagittarius": {
+"name": "サジッタリウス"
+},
+"Rangal": {
+"name": "ランガル"
+},
+"Alice": {
+"name": "アリス"
+},
+"Alpha": {
+"name": "アルファ"
+},
+"Anakie": {
+"name": "アナキー"
+},
+"Barcaldine": {
+"name": "バーカルジン"
+},
+"Beaufort": {
+"name": "ビューフォート"
+},
+"Beta": {
+"name": "ベータ"
+},
+"Bogantungan": {
+"name": "ボガントガン"
+},
+"Burngrove": {
+"name": "バーングローブ"
+},
+"Busthinia": {
+"name": "ブスチニア"
+},
+"Comet": {
+"name": "コメット"
+},
+"Drummond": {
+"name": "ドラムトン"
+},
+"Emerald": {
+"name": "エメラルド"
+},
+"Geera": {
+"name": "ジェラ"
+},
+"Glendarriwill": {
+"name": "グレンダリウィル"
+},
+"Hannams Gap": {
+"name": "ハナムズ・ギャップ"
+},
+"Ilfracombe": {
+"name": "イルフラクーム"
+},
+"Jericho": {
+"name": "ジェリコ"
+},
+"Kanoloo": {
+"name": "カノロ"
+},
+"Lochnagar": {
+"name": "ロックナガー"
+},
+"Longreach": {
+"name": "ロングリーチ"
+},
+"Mamboo": {
+"name": "マンブー"
+},
+"Pine Hill": {
+"name": "パイン・ヒル"
+},
+"Selma": {
+"name": "セルマ"
+},
+"Springvale": {
+"name": "スプリングバール"
+},
+"Tallarenha": {
+"name": "タラレンハ"
+},
+"Taroborah": {
+"name": "タロボラ"
+},
+"Tolmies": {
+"name": "トルミーズ"
+},
+"Weemah": {
+"name": "ウィーマー"
+},
+"Willows": {
+"name": "ウィローズ"
+},
+"Boggo Road": {
+"name": "ボッグー・ロード"
+},
+"Buranda": {
+"name": "ブランダ"
+},
+"Exhibition": {
+"name": "エキシビション"
+},
+"Almaden": {
+"name": "アルマデン"
+},
+"Ootann": {
+"name": "ータンン"
+},
+"Lig SIding": {
+"name": "リグ・サイディング"
+},
+"Gelaro": {
+"name": "ジェラロ"
+},
+"Bullock Creek": {
+"name": "ブロック・クリーク"
+},
+"Lyndbrook": {
+"name": "ラインドブルック"
+},
+"Fossilbrook Creek": {
+"name": "フォシルブルック・クリーク"
+},
+"Frewhurst": {
+"name": "フルーホースト"
+},
+"Mount Surprise": {
+"name": "マウント・サプライズ"
+},
+"Einasleigh": {
+"name": "アイナスレー"
+},
+"Teesdale": {
+"name": "ティーズデール"
+},
+"Sawmill Siding": {
+"name": "ソーミル側線"
+},
+"Wirra Wirra": {
+"name": "ウィラ・ウィラ"
+},
+"Kingston": {
+"name": "キングストン"
+},
+"Loganlea": {
+"name": "ロガンリア"
+},
+"Bethania": {
+"name": "ベタニア"
+},
+"Edens Landing": {
+"name": "エデンス・ランディング"
+},
+"Holmview": {
+"name": "ホルムビュー"
+},
+"Beenleigh": {
+"name": "ビーンレー"
+},
+"Ormeau": {
+"name": "オームー"
+},
+"Pimpama": {
+"name": "ピンパマ"
+},
+"Coomera": {
+"name": "クーメラ"
+},
+"Hope Island": {
+"name": "ホープ・アイランド"
+},
+"Helensvale": {
+"name": "ヘレンズベイル"
+},
+"Nerang": {
+"name": "ネラン"
+},
+"Fruitgrove": {
+"name": "フルーツローブ"
+},
+"Kuraby": {
+"name": "クラビー"
+},
+"Runcorn": {
+"name": "ランコーン"
+},
+"Trinder Park": {
+"name": "トリンダー・パーク"
+},
+"Woodridge": {
+"name": "ウッドリッジ"
+},
+"Altandi": {
+"name": "アルタンディ"
+},
+"Sunnybank": {
+"name": "サニーバンク"
+},
+"Banoon": {
+"name": "バヌーン"
+},
+"Coopers Plains": {
+"name": "クーパーズ・プレーンズ"
+},
+"Salisbury": {
+"name": "ソールズベリー"
+},
+"Rocklea": {
+"name": "ロックリア"
+},
+"Dutton Park": {
+"name": "ダットン・パーク"
+},
+"Fairfield": {
+"name": "フェアフィールド"
+},
+"Moorooka": {
+"name": "ムールーカ"
+},
+"South Bank": {
+"name": "サウス・バンク"
+},
+"South Brisbane": {
+"name": "サウス・ブリスベン"
+},
+"Yeerongpilly": {
+"name": "イヤングピリー"
+},
+"Yeronga": {
+"name": "イエロンガ"
+},
+"Varsity Lakes": {
+"name": "ヴァーシティ・レイクス"
+},
+"Robina": {
+"name": "ロビナ"
+},
+"Dalrymple Bay Crossover": {
+"name": "ダリンプル・ベイ・クロスオーバー"
+},
+"Praguelands": {
+"name": "プラージュアランド"
+},
+"Jilalan": {
+"name": "ジララン"
+},
+"Yukan": {
+"name": "ユーカン"
+},
+"Balook": {
+"name": "バルック"
+},
+"Waitara": {
+"name": "ウェーターラ"
+},
+"Braeside": {
+"name": "ブレーサイド"
+},
+"Tootoolah": {
+"name": "トゥートゥーラー"
+},
+"Broadlea": {
+"name": "ブロードリア"
+},
+"Mallawa": {
+"name": "マラワ"
+},
+"Wotonga": {
+"name": "ウォトンガ"
+},
+"Elphingston Road": {
+"name": "エルフィングストン・ロード"
+},
+"Yelarbon": {
+"name": "イエラーボン"
+},
+"Central": {
+"name": "セントラル"
+},
+"Fortitude Valley": {
+"name": "フォーティチュード・バレー"
+},
+"Bowen Hills": {
+"name": "ボウン・ヒルズ"
+},
+"Boorgoon Junction": {
+"name": "ブーグーン・ジャンクション"
+},
+"Tikardi": {
+"name": "ティカルディ"
+},
+"Roma Street": {
+"name": "ローマ・ストリート"
+},
+"Auchenflower": {
+"name": "オーチェンフラワー"
+},
+"Booval": {
+"name": "ブーバル"
+},
+"Bundamba": {
+"name": "バンダンバ"
+},
+"Chelmer": {
+"name": "チェルマー"
+},
+"Corinda": {
+"name": "コリンダ"
+},
+"Darra": {
+"name": "ダラ"
+},
+"Dinmore": {
+"name": "ディンモール"
+},
+"East Ipswich": {
+"name": "イースト・イプスウィッチ"
+},
+"Ebbw Vale": {
+"name": "エブー・ベール"
+},
+"Gailes": {
+"name": "ゲールズ"
+},
+"Goodna": {
+"name": "グッドナ"
+},
+"Graceville": {
+"name": "グレースビル"
+},
+"Grandchester": {
+"name": "グランチェスター"
+},
+"Indooroopilly": {
+"name": "インドールーピリー"
+},
+"Ipswich": {
+"name": "イプスウィッチ"
+},
+"Karrabin": {
+"name": "カラビン"
+},
+"Milton": {
+"name": "ミルトン"
+},
+"Oxley": {
+"name": "オクスレイ"
+},
+"Redbank": {
+"name": "レッドバンク"
+},
+"Riverview": {
+"name": "リバービュー"
+},
+"Rosewood": {
+"name": "ローズウッド"
+},
+"Sherwood": {
+"name": "シャーウッド"
+},
+"Taringa": {
+"name": "タリンガ"
+},
+"Thagoona": {
+"name": "タグーナ"
+},
+"Thomas Street": {
+"name": "トマス・ストリート"
+},
+"Toowong": {
+"name": "ツーワング"
+},
+"Wacol": {
+"name": "ワコール"
+},
+"Walloon": {
+"name": "ウォルーン"
+},
+"Wulkuraka": {
+"name": "ウルクラカ"
+},
+"Laidley": {
+"name": "レイドレー"
+},
+"Gatton": {
+"name": "ガットン"
+},
+"Helidon": {
+"name": "ヘリドン"
+},
+"Murphys Creek": {
+"name": "マーフィス・クリーク"
+},
+"Spring Bluff": {
+"name": "スプリング・ブラフ"
+},
+"Cloncurry": {
+"name": "クロンカリー"
+},
+"Duchess": {
+"name": "ダッチェス"
+},
+"Mount Isa": {
+"name": "マウントアイザ"
+},
+"Malbon": {
+"name": "マルボン"
+},
+"Oorindi": {
+"name": "オーリンディ"
+},
+"Julia Creek": {
+"name": "ジュリア・クリーク"
+},
+"Nelia": {
+"name": "ネリア"
+},
+"Maxwelton": {
+"name": "マクスウェルトン"
+},
+"Richmond": {
+"name": "リッチモンド"
+},
+"Hughenden": {
+"name": "ヒューエンデン"
+},
+"Torrens Creek": {
+"name": "トレンズ・クリーク"
+},
+"Pentland": {
+"name": "ペントランド"
+},
+"Charters Towers": {
+"name": "チャーターズ・タワーズ"
+},
+"Stowe": {
+"name": "ストー"
+},
+"Collinsville": {
+"name": "コリンスビレ"
+},
+"Mount Aberdeen": {
+"name": "マウント・アバディーン"
+},
+"Jaraga": {
+"name": "ジャラガ"
+},
+"Normanton": {
+"name": "ノーマントン"
+},
+"Normanton Airport": {
+"name": "ノーマントン空港"
+},
+"Clarina": {
+"name": "クラリナ"
+},
+"Glenore": {
+"name": "グレノール"
+},
+"Critters Camp": {
+"name": "クリッターズ・キャンプ"
+},
+"25 miles": {
+"name": "25・マイルス"
+},
+"Haydon Mail Stop": {
+"name": "ヘイドン・メール・ストップ"
+},
+"Crosswater": {
+"name": "クロスウォーター"
+},
+"Haydon": {
+"name": "ヘイドン"
+},
+"East Haydon": {
+"name": "イースト・ヘイドン"
+},
+"Blackbull": {
+"name": "ブラックブル"
+},
+"66 Mile Siding": {
+"name": "66・マイル側線"
+},
+"70 Mile Siding": {
+"name": "70・マイル側線"
+},
+"Green Creek": {
+"name": "グリーン・クリーク"
+},
+"Ellavale": {
+"name": "エラバール"
+},
+"Golden Gate": {
+"name": "ゴールデン・ゲート"
+},
+"Forsyth Siding": {
+"name": "フォーシス側線"
+},
+"Station Creek": {
+"name": "クリーク"
+},
+"Croydon": {
+"name": "クロイドン"
+},
+"Ayr": {
+"name": "エア"
+},
+"Babinda": {
+"name": "ベビンダ"
+},
+"Bobawaba": {
+"name": "ボバワバ"
+},
+"Broadlander": {
+"name": "ブロードランダー"
+},
+"Cairns": {
+"name": "ケアンズ"
+},
+"Cardwell": {
+"name": "カードウェル"
+},
+"Euri": {
+"name": "ユーリー"
+},
+"Giru": {
+"name": "ジル"
+},
+"Gordonvale": {
+"name": "ゴードンバール"
+},
+"Home Hill": {
+"name": "ホーム・ヒル"
+},
+"Ingham": {
+"name": "インガム"
+},
+"Innisfail": {
+"name": "イニスフェール"
+},
+"Kyburra": {
+"name": "キーブラ"
+},
+"Townsville": {
+"name": "タウンズビル"
+},
+"Tully": {
+"name": "タリー"
+},
+"Wakala": {
+"name": "ワカラ"
+},
+"Wathena": {
+"name": "ワテナ"
+},
+"Wilmington": {
+"name": "ウィルミントン"
+},
+"Bowen": {
+"name": "ボウン"
+},
+"Longford Creek": {
+"name": "ロングフォード・クリーク"
+},
+"Ohanlons Siding": {
+"name": "オハンロンズ側線"
+},
+"Bubialo": {
+"name": "ビュビアロ"
+},
+"Proserpine": {
+"name": "プローゼルピン"
+},
+"Caping": {
+"name": "ケーピング"
+},
+"Noorlah": {
+"name": "ヌーラー"
+},
+"Mowo": {
+"name": "モーワ"
+},
+"Mikoolu": {
+"name": "ミクール"
+},
+"Kamo": {
+"name": "カモ"
+},
+"Moondaba": {
+"name": "ムーンダバ"
+},
+"Pelion": {
+"name": "ペリオン"
+},
+"Clanside": {
+"name": "クランサイド"
+},
+"Napri": {
+"name": "ナプリ"
+},
+"Geeberga": {
+"name": "ゲーベルガ"
+},
+"Beallah": {
+"name": "ビーラー"
+},
+"Mulei": {
+"name": "ムレー"
+},
+"Aminungo": {
+"name": "アミヌン"
+},
+"Mapalo": {
+"name": "マパロ"
+},
+"Wundaru": {
+"name": "ウンダル"
+},
+"Wiri": {
+"name": "ウィリ"
+},
+"Mackay": {
+"name": "マッカイ"
+},
+"Dundula": {
+"name": "ダンデュラ"
+},
+"Sarina": {
+"name": "サリナ"
+},
+"Oonooie": {
+"name": "ウンウン"
+},
+"Inneston": {
+"name": "インネストン"
+},
+"Loloma": {
+"name": "ロロマ"
+},
+"Koumala": {
+"name": "クーマラ"
+},
+"Karremal": {
+"name": "カレマル"
+},
+"Koota": {
+"name": "クータ"
+},
+"Orkabie": {
+"name": "オーカビー"
+},
+"Tinerta": {
+"name": "チネルタ"
+},
+"Karloo": {
+"name": "カルルー"
+},
+"Carmila": {
+"name": "カーミラ"
+},
+"Elalie": {
+"name": "イレアリー"
+},
+"Clairview": {
+"name": "クレアビュー"
+},
+"Kalarka": {
+"name": "カラーカ"
+},
+"St Lawrence": {
+"name": "セント・ローレンス"
+},
+"Wumalgi": {
+"name": "ウマルギ"
+},
+"Styx": {
+"name": "スタイクス"
+},
+"Ogmore": {
+"name": "オグモア"
+},
+"Bowman": {
+"name": "ボウマン"
+},
+"Strathmuir": {
+"name": "ストラズミール"
+},
+"Kooltandra": {
+"name": "クールタンドラ"
+},
+"Marlborough": {
+"name": "マールバラ"
+},
+"Princhester": {
+"name": "プリンチェスター"
+},
+"Uromoko": {
+"name": "ウロモコ"
+},
+"Glen Geddes": {
+"name": "グレン・ジェデス"
+},
+"Canoona": {
+"name": "カヌーナ"
+},
+"Yaamba": {
+"name": "ヤンバ"
+},
+"Milman": {
+"name": "ミルマン"
+},
+"Cammoo": {
+"name": "カンムー"
+},
+"The Caves": {
+"name": "ザ・ケーブス"
+},
+"Pandoin": {
+"name": "パンドオイン"
+},
+"Park Avenue": {
+"name": "パーク・アベニュー"
+},
+"Glenmore Junction": {
+"name": "グレンモア・ジャンクション"
+},
+"Archer Park": {
+"name": "アーチャー・パーク"
+},
+"Archer": {
+"name": "アーチャー"
+},
+"Bajool": {
+"name": "バッジュール"
+},
+"Bald Hills": {
+"name": "バールド・ヒルズ"
+},
+"Beerburrum": {
+"name": "ビールブラム"
+},
+"Beerwah": {
+"name": "ビールウォー"
+},
+"Bray Park": {
+"name": "ブレイ・パーク"
+},
+"Burpengary": {
+"name": "バーペンガリー"
+},
+"Caboolture": {
+"name": "カブールチャー"
+},
+"Carseldine": {
+"name": "カーセルジン"
+},
+"Cooran": {
+"name": "クーラン"
+},
+"Cooroy": {
+"name": "クーロイ"
+},
+"Dakabin": {
+"name": "ダカビン"
+},
+"Edinda": {
+"name": "エディンダ"
+},
+"Elimbah": {
+"name": "エリンバー"
+},
+"Eudlo": {
+"name": "ヨードロ"
+},
+"Eumundi": {
+"name": "ユーマンディ"
+},
+"Gavial": {
+"name": "ガビアル"
+},
+"Geebung": {
+"name": "ギーバン"
+},
+"Gladstone": {
+"name": "グラッドストン"
+},
+"Glass House Mountains": {
+"name": "グラス・ハウス・マウンテンス"
+},
+"Gympie North": {
+"name": "ジンピー・ノース"
+},
+"Howard": {
+"name": "ホワード"
+},
+"Isis Junction": {
+"name": "アイシス・ジャンクション"
+},
+"Landsborough": {
+"name": "ランドスボール"
+},
+"Lawnton": {
+"name": "ローントン"
+},
+"Maryborough West": {
+"name": "メアリーバラ・ウェスト"
+},
+"Midgee": {
+"name": "ミッジ"
+},
+"Miriam Vale": {
+"name": "ミリアム・ベール"
+},
+"Mooloolah": {
+"name": "ムールーラー"
+},
+"Morayfield": {
+"name": "モレイフィールド"
+},
+"Mount Larcom": {
+"name": "マウント・ラルコム"
+},
+"Narangba": {
+"name": "ナランバ"
+},
+"Northgate": {
+"name": "ノースゲート"
+},
+"Nundah": {
+"name": "ナンダー"
+},
+"Palmwoods": {
+"name": "パームウッド"
+},
+"Pomona": {
+"name": "ポモナ"
+},
+"Rockhampton": {
+"name": "ロックハンプトン"
+},
+"Rockhampton Railway Station": {
+"name": "ロックハンプトン"
+},
+"Rocklands": {
+"name": "ロックランド"
+},
+"Strathpine": {
+"name": "ストラスピン"
+},
+"Sunshine": {
+"name": "サンシャイン"
+},
+"Toombul": {
+"name": "トンブル"
+},
+"Traveston": {
+"name": "トラベストン"
+},
+"Virginia": {
+"name": "バージニア"
+},
+"Woombye": {
+"name": "ウンビー"
+},
+"Yandina": {
+"name": "ヤンディナ"
+},
+"Yeppen": {
+"name": "イペン"
+},
+"Yurol": {
+"name": "ユーロール"
+},
+"Zillmere": {
+"name": "ジルメー"
+},
+"Nambour": {
+"name": "ナンブール"
+},
+"Albion": {
+"name": "アルビオン"
+},
+"Wooloowin": {
+"name": "ウールアウイン"
+},
+"Eagle Junction": {
+"name": "イーグル・ジャンクション"
+},
+"Petrie": {
+"name": "ペトリー"
+},
+"Ingsdon": {
+"name": "イングスドン"
+},
+"Ascot": {
+"name": "アスコット"
+},
+"Bunour": {
+"name": "ブンー"
+},
+"Clayfield": {
+"name": "クレイフィールド"
+},
+"Doomben": {
+"name": "ドンベン"
+},
+"Eagle Farm": {
+"name": "イーグル・ファーム"
+},
+"Hendra": {
+"name": "ヘンドラ"
+},
+"Meeandah": {
+"name": "ミー"
+},
+"Lindum": {
+"name": "リンダム"
+},
+"Hemmant": {
+"name": "ヘマント"
+},
+"Cannon Hill": {
+"name": "キャノン・ヒル"
+},
+"Coorparoo": {
+"name": "コーパルー"
+},
+"Morningside": {
+"name": "モーニングサイド"
+},
+"Murarrie": {
+"name": "ムラリー"
+},
+"Norman Park": {
+"name": "ノーマン・パーク"
+},
+"Kallangur": {
+"name": "カラングール"
+},
+"Murrumba Downs": {
+"name": "ムルンバ・ダウンズ"
+},
+"Mango Hill": {
+"name": "マンゴ・ヒル"
+},
+"Mango Hill East": {
+"name": "マンゴ・ヒル・イースト"
+},
+"Rothwell": {
+"name": "ロスウェル"
+},
+"Kippa-Ring": {
+"name": "キッパ・リング"
+},
+"Shorncliffe": {
+"name": "ショーンクリフ"
+},
+"Bindha": {
+"name": "ビンダ"
+},
+"Banyo": {
+"name": "バニオ"
+},
+"Nudgee": {
+"name": "ナッジ"
+},
+"Boondall": {
+"name": "ブーンドール"
+},
+"North Boondall": {
+"name": "ノース・ブーンドール"
+},
+"Deagon": {
+"name": "デゴン"
+},
+"Sandgate": {
+"name": "サンデート"
+},
+"Bungunya": {
+"name": "ブングニア"
+},
+"Goondiwindi": {
+"name": "グットディウィンディ"
+},
+"Talwood": {
+"name": "タルウッド"
+},
+"Toobeah": {
+"name": "トゥービー"
+},
+"Whetstone": {
+"name": "ウェットストーン"
+},
+"Inglewood": {
+"name": "イングルウッド"
+},
+"Wheatvale": {
+"name": "ホートヴァール"
+},
+"Toowoomba": {
+"name": "トゥーンバ"
+},
+"DownsSteam Drayton Station": {
+"name": "ダウンススチーム・ドレイトン"
+},
+"Greenmount": {
+"name": "グリーンマウント"
+},
+"Wyreema": {
+"name": "ワイリーマ"
+},
+"Clifton": {
+"name": "クリフトン"
+},
+"Hendon": {
+"name": "ヘンドン"
+},
+"Warwick": {
+"name": "ウォリック"
+},
+"Morgan Park": {
+"name": "モルガン・パーク"
+},
+"Silverwood": {
+"name": "シルバーウッド"
+},
+"Cherry Gully": {
+"name": "チェリー・ガリー"
+},
+"Kerrick": {
+"name": "ケリック"
+},
+"Temangum": {
+"name": "テマンガム"
+},
+"Stanthorpe": {
+"name": "スタントホープ"
+},
+"Ballandean": {
+"name": "バランディーン"
+},
+"Glen Aplin": {
+"name": "グレン・アプリン"
+},
+"Severnlea": {
+"name": "セバンリア"
+},
+"The Summit": {
+"name": "ザ・サミット"
+},
+"Thulimbah": {
+"name": "ツリンバー"
+},
+"Springfield": {
+"name": "スプリングフィールド"
+},
+"Springfield Central": {
+"name": "スプリングフィールド・セントラル"
+},
+"Richlands": {
+"name": "リチランズ"
+},
+"Tennyson": {
+"name": "テニソン"
+},
+"Chinchilla": {
+"name": "チンチラ"
+},
+"Dalby": {
+"name": "ダルビー"
+},
+"Miles": {
+"name": "マイルス"
+},
+"Oakey": {
+"name": "オーキー"
+},
+"Willowburn": {
+"name": "ウィロウバーン"
+},
+"Yuleba": {
+"name": "ユールバ"
+},
+"Blythdale": {
+"name": "ブリスダール"
+},
+"Roma": {
+"name": "ローマ"
+},
+"Bungeworgorai": {
+"name": "バンジワーゴライ"
+},
+"Mitchell": {
+"name": "ミッチェル"
+},
+"Womalilla": {
+"name": "ウォマリラ"
+},
+"Mungallala": {
+"name": "マンガララ"
+},
+"Morven": {
+"name": "モルベン"
+},
+"Charleville": {
+"name": "シャーレビル"
+},
+"Moranbah": {
+"name": "モランバー"
+},
+"Cotton Vale": {
+"name": "コットン・ベール"
+},
+"Australian Sugar Cane Railway": {
+"name": "オーストラリアン・シュガー・ケーン鉄道"
+},
+"Julatten": {
+"name": "ジュラテン"
+},
+"Mount Molloy": {
+"name": "マウント・モロイ"
+},
+"Rumula": {
+"name": "ルムラ"
+},
+"Biboohra": {
+"name": "ビブール"
+},
+"Southedge": {
+"name": "スーテッジ"
+},
+"Goovigen": {
+"name": "グーヴィジェン"
+},
+"Jambin": {
+"name": "ジャンビン"
+},
+"Flourspar": {
+"name": "フラースパー"
+},
+"Calcifier Garden": {
+"name": "カルシファイヤー・ガーデン"
+},
+"Silica": {
+"name": "シリカ"
+},
+"Chillagoe": {
+"name": "チラゴー"
+},
+"Girofla Mine": {
+"name": "ジャイロフラ・マイン"
+},
+"Griffiths": {
+"name": "グリフィス"
+},
+"Zillmanton": {
+"name": "ジルマントン"
+},
+"State Smelters": {
+"name": "ステート・スメルターズ"
+},
+"Flaggy": {
+"name": "フラギー"
+},
+"Jansen": {
+"name": "ジャンセン"
+},
+"Police Camp": {
+"name": "ポリス・キャンプ"
+},
+"Wilton": {
+"name": "ウィルトン"
+},
+"16 Miles 44 Chains Siding": {
+"name": "16・マイルス・44・チェーンズ側線"
+},
+"Coolah": {
+"name": "クーラー"
+},
+"Alderbury": {
+"name": "アルダービューリー"
+},
+"Normamby": {
+"name": "ノーマンビー"
+},
+"Palmer Road": {
+"name": "パーマー・ロード"
+},
+"Battle Camp": {
+"name": "バトル・キャンプ"
+},
+"Wecome": {
+"name": "ウェカム"
+},
+"Woolloongabba": {
+"name": "ウールーンガバ"
+},
+"Albert Street": {
+"name": "アルバート・ストリート"
+},
+"Moura": {
+"name": "ムーラ"
+},
+"Gibihi": {
+"name": "ギビヒ"
+},
+"Nipan": {
+"name": "ニパン"
+},
+"Goolara": {
+"name": "グーララ"
+},
+"Theodore": {
+"name": "テオドア"
+},
+"Thornborough": {
+"name": "トーンボラフ"
+},
+"Central Park": {
+"name": "セントラル・パーク"
+},
+"Wildlife": {
+"name": "ワイルドライフ"
+},
+"Harrisville": {
+"name": "ハリスビル"
+},
+"Woodford": {
+"name": "ウッドフォード"
+},
+"Forsayth": {
+"name": "フォルサイス"
+},
+"Cooktown": {
+"name": "クックタウン"
+},
+"Racecourse": {
+"name": "競馬場"
+},
+"Asmus": {
+"name": "アスマス"
+},
+"Marton": {
+"name": "マートン"
+},
+"Old Eumundi station": {
+"name": "オールド・ユーマンディ"
+},
+"Burleigh Heads": {
+"name": "バーレイ・ヘッズ"
+},
+"Nagoorin": {
+"name": "ナグル"
+},
+"Builyan": {
+"name": "ビリヤン"
+},
+"Goonyella Mine": {
+"name": "グーン・マイン"
+},
+"Oondooroo Siding": {
+"name": "ウンドゥールー側線"
+},
+"Stamford": {
+"name": "スタンフォード"
+},
+"Dividing Siding": {
+"name": "ディバイディング側線"
+},
+"Hughenden West": {
+"name": "ヒューエンデン・ウェスト"
+},
+"Winton": {
+"name": "ウィントン"
+},
+"Blue Lagoon": {
+"name": "ブルー・ラグーン"
+},
+"Komine": {
+"name": "コミン"
+},
+"Innisfail Mini Rail": {
+"name": "イニスフェール・ミニ・レール"
+},
+"RiverLink Shopping Centre": {
+"name": "リバーリンク・ショッピング・センター"
+},
+"The Workshops Rail Museum": {
+"name": "ザ・ワークショップス・レール博物館"
+},
+"Boonmoo": {
+"name": "ブーンムー"
+},
+"Bootharh": {
+"name": "ブーター"
+},
+"Dallarnil (abandoned)": {
+"name": "ダラニル"
+},
+"Kukar (abandoned)": {
+"name": "クーカー"
+},
+"Stanton (abandoned)": {
+"name": "スタントン"
+},
+"Tawah": {
+"name": "タワー"
+},
+"Munderbong": {
+"name": "マンダーボング"
+},
+"Booyal": {
+"name": "ブーヤル"
+},
+"Junien": {
+"name": "ジュニエン"
+},
+"Marule": {
+"name": "マルール"
+},
+"Glenusk": {
+"name": "グレナスク"
+},
+"Yalleroi": {
+"name": "ヤレロイ"
+},
+"345 Miles": {
+"name": "345・マイルス"
+},
+"Lancevale": {
+"name": "ランスバール"
+},
+"Joycedale": {
+"name": "ジョイスダール"
+},
+"Winya": {
+"name": "ウィニヤ"
+},
+"Glenfern": {
+"name": "グレンファーン"
+},
+"Villeneuve": {
+"name": "ビレニューブ"
+},
+"Royston": {
+"name": "ロイストン"
+},
+"Neurum": {
+"name": "ニューラム"
+},
+"Trinder Park (relocation)": {
+"name": "トリンダー・パーク"
+},
+"Pleystowe": {
+"name": "プレイストゥー"
+},
+"Walkerston": {
+"name": "ウォーカーストン"
+},
+"Alexandra": {
+"name": "アレクサンドラ"
+},
+"Ooralea": {
+"name": "オーラリア"
+},
+"Te Kowai": {
+"name": "ティ・コワイ"
+},
+"Nabilla": {
+"name": "ナビラ"
+},
+"Newbury": {
+"name": "ニューベリー"
+},
+"Wollingford": {
+"name": "ウォリングフォード"
+},
+"Wallangarra Railway Station": {
+"name": "ウォランガラ"
+},
+"Mareeba": {
+"name": "マリーバ"
+},
+"Tumbare": {
+"name": "タンベア"
+},
+"Wirpoo": {
+"name": "ウィルプー"
+},
+"Nyleta": {
+"name": "ナイレタ"
+},
+"Wongabel": {
+"name": "ワンガベル"
+},
+"Carington Falls": {
+"name": "カリントン・フォールズ"
+},
+"Herberton": {
+"name": "ヘルバートン"
+},
+"Herberton Historic Village": {
+"name": "ヘルバートン・ヒストリック・ビレッジ"
+},
+"Moomin": {
+"name": "ムーミン"
+},
+"Margaret and Jane landing": {
+"name": "マーガレット・ジャーヌ・ランディング"
+},
+"Old Gympie": {
+"name": "オールド・ジンピー"
+},
+"Monkland": {
+"name": "モンクランド"
+},
+"Lagoon Pocket": {
+"name": "ラグーン・ポケット"
+},
+"Dagun": {
+"name": "ダグン"
+},
+"Amamoor": {
+"name": "アマモア"
+},
+"Kandanga": {
+"name": "カンダンガ"
+},
+"Imbil": {
+"name": "インビル"
+},
+"Beal": {
+"name": "ビール"
+},
+"Gillies": {
+"name": "ギリーズ"
+},
+"Minbun": {
+"name": "マインバン"
+},
+"Moregatta": {
+"name": "モレガッタ"
+},
+"Phillips Siding": {
+"name": "フィリップス側線"
+},
+"Tarzali": {
+"name": "タルツァリ"
+},
+"Jaggan": {
+"name": "ジャガン"
+},
+"Hillcrest": {
+"name": "ヒルクレスト"
+},
+"Malanda": {
+"name": "マランダ"
+},
+"Kureen": {
+"name": "クリーン"
+},
+"Tulla": {
+"name": "タラ"
+},
+"Peeramon": {
+"name": "ピーラモン"
+},
+"Weerimba": {
+"name": "ウィリンバ"
+},
+"Chumbrumba": {
+"name": "チャンブランバ"
+},
+"Kulara": {
+"name": "クララ"
+},
+"Kairi": {
+"name": "カイリ"
+},
+"New Kulara": {
+"name": "ニュー・クララ"
+},
+"Tolga": {
+"name": "トルガ"
+},
+"Yadjin": {
+"name": "ヤジン"
+},
+"Mount Edwards": {
+"name": "マウント・エッドワーズ"
+},
+"Lappa": {
+"name": "ラッパ"
+},
+"Eidsvold": {
+"name": "アイドスボールド"
+},
+"Gueena": {
+"name": "グイーナ"
+},
+"Mondure": {
+"name": "モンデュア"
+},
+"Kawl Kawl": {
+"name": "コール・コール"
+},
+"Hivesville": {
+"name": "ハイブスビル"
+},
+"Kinleymore": {
+"name": "キンレイモール"
+},
+"Proston": {
+"name": "プロストン"
+},
+"Edenvale": {
+"name": "エデンバール"
+},
+"Hornley": {
+"name": "ホーンリー"
+},
+"Darli": {
+"name": "ダーリ"
+},
+"Hodgleigh": {
+"name": "ホッグル"
+},
+"Nankin Junction": {
+"name": "ナンキン・ジャンクション"
+},
+"Bundaberg North": {
+"name": "バンダバーグ・ノース"
+},
+"Cawarral": {
+"name": "カワーラル"
+},
+"Kuringa": {
+"name": "クリンガ"
+},
+"Blackall": {
+"name": "ブラック"
+},
+"Koala": {
+"name": "コアラ"
+},
+"Bundamba Racecourse": {
+"name": "バンダンバ・競馬場"
+},
+"Rocky Bluff": {
+"name": "ロッキー・ブラフ"
+},
+"Cabanda": {
+"name": "カバンダ"
+},
+"Kunkala": {
+"name": "カンカラ"
+},
+"Thallon": {
+"name": "タロン"
+},
+"Noondoo (Closed)": {
+"name": "ヌーンドゥー"
+},
+"Bonathorme (Closed)": {
+"name": "ボナトーム"
+},
+"Dirranbandi": {
+"name": "ディランバンディ"
+},
+"Wurba": {
+"name": "ウルバ"
+},
+"Gindie": {
+"name": "ジンディー"
+},
+"Lochmead": {
+"name": "ロッチメッド"
+},
+"Ullathorne": {
+"name": "ウラソーン"
+},
+"Swanbank": {
+"name": "スワンバンク"
+},
+"Brooklands": {
+"name": "ブルークランド"
+},
+"Tarong": {
+"name": "タロン"
+},
+"Texas": {
+"name": "テキサス"
+},
+"Texas (closed)": {
+"name": "テキサス"
+},
+"Yanna": {
+"name": "ヤンナ"
+},
+"Wyandra": {
+"name": "ウィアンドラ"
+},
+"Coongoola": {
+"name": "クーングーラ"
+},
+"Cunnamulla": {
+"name": "カナムラ"
+},
+"Warnung": {
+"name": "ワーナング"
+},
+"Emmet": {
+"name": "エメット"
+},
+"433 1/2 Miles": {
+"name": "433・1〜2・マイルス"
+},
+"Mekeree": {
+"name": "メカリー"
+},
+"Benlidi": {
+"name": "ベンリディ"
+},
+"Blackall Wool Scour Siding": {
+"name": "ブラック・ウール・スカー側線"
+},
+"Glenstuart": {
+"name": "グレンストゥアート"
+},
+"Malvernton": {
+"name": "マルバントン"
+},
+"Yaraka": {
+"name": "ヤラカ"
+},
+"Konupa": {
+"name": "コンウパ"
+},
+"Ungo": {
+"name": "アンゴ"
+},
+"Parkwood": {
+"name": "パークウッド"
+},
+"Parkwood East": {
+"name": "パークウッド・イースト"
+},
+"Gold Coast University Hospital": {
+"name": "ゴールドコースト大学病院"
+},
+"Griffith University": {
+"name": "グリフィス大学"
+},
+"Queen Street": {
+"name": "クイーン・ストリート"
+},
+"Nerang Street": {
+"name": "ネラン・ストリート"
+},
+"Southport": {
+"name": "サウスポート"
+},
+"Southport South": {
+"name": "サウスポート・サウス"
+},
+"Broadwater Parklands": {
+"name": "ブロードウォーター・パークランド"
+},
+"Main Beach": {
+"name": "メイン・ビーチ"
+},
+"Surfers Paradise North": {
+"name": "サーファーズ・パラダイズ・ノース"
+},
+"Cypress Aveune": {
+"name": "サイプレス・アヴューン"
+},
+"Cavill Avenue": {
+"name": "ケービル・アベニュー"
+},
+"Surfers Paradise": {
+"name": "サーファーズ・パラダイズ"
+},
+"Northcliffe": {
+"name": "ノースクリフ"
+},
+"Florida Gardens": {
+"name": "フロリダ・ガーデンズ"
+},
+"Broadbeach North": {
+"name": "ブロードビーチ・ノース"
+},
+"Broadbeach South": {
+"name": "ブロードビーチ・サウス"
+},
+"Mermaid Beach": {
+"name": "マーメード・ビーチ"
+},
+"Mermaid Beach South": {
+"name": "マーメード・ビーチ・サウス"
+},
+"Nobby Beach": {
+"name": "ノビー・ビーチ"
+},
+"Miami North": {
+"name": "マイアミ・ノース"
+},
+"Miami": {
+"name": "マイアミ"
+},
+"Christine Avenue": {
+"name": "クリスチン・アベニュー"
+},
+"Second Avenue": {
+"name": "2番街"
+},
+"Maryborough": {
+"name": "メアリーバラ"
+},
+"Bondoola": {
+"name": "ボンドーラ"
+},
+"Golembil": {
+"name": "ゴレンビル"
+},
+"Graham": {
+"name": "グラハム"
+},
+"Many Peaks": {
+"name": "マニー・ピークス"
+},
+"Yeppoon": {
+"name": "イエプーン"
+},
+"CQ Salt": {
+"name": "CQ・ソルト"
+},
+"Coolcorra": {
+"name": "クールコラ"
+},
+"Leaholme": {
+"name": "リーホーム"
+},
+"Mount Chalmers": {
+"name": "マウント・チャルマーズ"
+},
+"Mount Nicholson": {
+"name": "マウント・ニコルソン"
+},
+"Sleipner Junction": {
+"name": "スレイプナー・ジャンクション"
+},
+"Manyung": {
+"name": "マニューン"
+},
+"Murgon": {
+"name": "ムルゴン"
+},
+"Kunwarara": {
+"name": "クンワラ"
+},
+"16 Miles 52 Chains Siding": {
+"name": "16・マイルス・52・チェーンズ側線"
+},
+"Airdrome": {
+"name": "エアドローム"
+},
+"Atherton": {
+"name": "アサートン"
+},
+"Ballast Siding": {
+"name": "バラスト側線"
+},
+"Barlil": {
+"name": "バーリル"
+},
+"Batcha": {
+"name": "バッチャ"
+},
+"Bilwon": {
+"name": "ビルウォン"
+},
+"Black Gate": {
+"name": "ブラック・ゲート"
+},
+"Carbeen": {
+"name": "カービーン"
+},
+"Cattle Yards": {
+"name": "カトル・ヤーズ"
+},
+"Deighton": {
+"name": "ダイトン"
+},
+"Fairyland": {
+"name": "フェアリーランド"
+},
+"Flagy Creek": {
+"name": "フラジー・クリーク"
+},
+"Golden Grove": {
+"name": "ゴールデン・グローブ"
+},
+"Hales Sidong": {
+"name": "ヘールス・サイドン"
+},
+"Kaban": {
+"name": "カバン"
+},
+"Kalunga": {
+"name": "カランガ"
+},
+"Kambul": {
+"name": "カンブル"
+},
+"Koah": {
+"name": "コー"
+},
+"Kowrowa": {
+"name": "コルーワ"
+},
+"Laura": {
+"name": "ラウラ"
+},
+"Mantaka": {
+"name": "マンタカ"
+},
+"Mapee": {
+"name": "メイピー"
+},
+"Mount Garnet": {
+"name": "マウント・ガーネット"
+},
+"Mount Morgan": {
+"name": "マウント・モルガン"
+},
+"Mount Mulligan": {
+"name": "マウント・マリガン"
+},
+"Myola": {
+"name": "ミオラ"
+},
+"Nymbool": {
+"name": "ニムブール"
+},
+"Oak Forest": {
+"name": "オーク・フォレスト"
+},
+"Opah": {
+"name": "オパー"
+},
+"Ord": {
+"name": "オード"
+},
+"Progress": {
+"name": "プログレス"
+},
+"Rocky Creek": {
+"name": "ロッキー・クリーク"
+},
+"Sandown": {
+"name": "サンダウン"
+},
+"Spinifex Creek": {
+"name": "スピニフェックス・クリーク"
+},
+"Stannary Hills": {
+"name": "スタナリー・ヒルズ"
+},
+"Sunnypoint": {
+"name": "サンニポイント"
+},
+"Tepon": {
+"name": "テポン"
+},
+"Turkinje": {
+"name": "ターキンジ"
+},
+"Turulka": {
+"name": "ツルールカ"
+},
+"Victoria Siding": {
+"name": "ヴィクトリア側線"
+},
+"Walkamin": {
+"name": "ウォルカミン"
+},
+"Weinart Siding": {
+"name": "ウェイナート側線"
+},
+"Woepen": {
+"name": "ウェープン"
+},
+"Wondecla": {
+"name": "ワンデクラ"
+},
+"Yalkula": {
+"name": "ヤルクラ"
+},
+"Byee": {
+"name": "バイ"
+},
+"Emembi": {
+"name": "イメンビ"
+},
+"Fernlees": {
+"name": "フェルンリーズ"
+},
+"Kammel": {
+"name": "カンメル"
+},
+"Minerva": {
+"name": "ミナーバ"
+},
+"Zamia": {
+"name": "ザーミア"
+},
+"Dajarra": {
+"name": "ダジャラ"
+},
+"Quilpie": {
+"name": "クイルピー"
+},
+"Benarkin": {
+"name": "ベナーキン"
+},
+"Logan Village": {
+"name": "ローガン・ビレッジ"
+},
+"Lowood": {
+"name": "ローウッド"
+},
+"Mill Hill": {
+"name": "ミル・ヒル"
+},
+"Pinkenba": {
+"name": "ピンケンバ"
+},
+"Marina": {
+"name": "マリナ"
+},
+"Don": {
+"name": "ドン"
+},
+"Tannalo": {
+"name": "タナロ"
+},
+"Lumburra": {
+"name": "ルンブラ"
+},
+"Pinnacle": {
+"name": "ピナクル"
+},
+"Mirani": {
+"name": "ミラニ"
+},
+"Mirani West": {
+"name": "ミラニ・ウェスト"
+},
+"Nanyima": {
+"name": "ナニーマ"
+},
+"Boldon": {
+"name": "ボルドン"
+},
+"Marian": {
+"name": "マリアン"
+},
+"Otterburn": {
+"name": "オッターバーン"
+},
+"Childers": {
+"name": "チルダーズ"
+},
+"Doolbi": {
+"name": "ドールビ"
+},
+"Huxley": {
+"name": "ハクスレー"
+},
+"Kowbi": {
+"name": "コービー"
+},
+"Lynwood": {
+"name": "リンウッド"
+},
+"Barron Falls": {
+"name": "バロン・フォールズ"
+},
+"Hydro": {
+"name": "ハイドロ"
+},
+"Kuranda": {
+"name": "キュランダ"
+},
+"Floreat": {
+"name": "フロリアート"
+},
+"Freshwater": {
+"name": "フレッシュウォーター"
+},
+"Old Stoney Creek Station": {
+"name": "オールド・ストーニー・クリーク"
+},
+"Red Bluff": {
+"name": "レッド・ブラフ"
+},
+"Aeroglen": {
+"name": "アエログレン"
+},
+"Jungara": {
+"name": "ジャンガラ"
+},
+"Stratford Siding": {
+"name": "ストラトフォード側線"
+},
+"Cattle Yard": {
+"name": "カトル・操車場"
+},
+"Cairns Regional Council Siding": {
+"name": "ケアンズ・リージョナル・カウンシル側線"
+},
+"Berserker": {
+"name": "ベルサーカー"
+},
+"Cleveland": {
+"name": "クリーブランド"
+},
+"Kalka": {
+"name": "カルカ"
+},
+"Koongal": {
+"name": "クーンガル"
+},
+"Lakes Creek": {
+"name": "レイクス・クリーク"
+},
+"Macalister": {
+"name": "マカリスター"
+},
+"Nerimbera": {
+"name": "ネリンベラ"
+},
+"North Rockhampton": {
+"name": "ノース・ロックハンプトン"
+},
+"Ormiston": {
+"name": "オーミストン"
+},
+"Tiger Street": {
+"name": "タイガー・ストリート"
+},
+"Wellington Point": {
+"name": "ウェリントン・ポイント"
+},
+"Alderley": {
+"name": "アルダーレイ"
+},
+"Birkdale": {
+"name": "バークダール"
+},
+"Enoggera": {
+"name": "エノゲラ"
+},
+"Ferny Grove": {
+"name": "フェルニー・グローブ"
+},
+"Gaythorne": {
+"name": "ゲイトホーン"
+},
+"Grovely": {
+"name": "グローブリー"
+},
+"Keperra": {
+"name": "ケペラ"
+},
+"Lota": {
+"name": "ロータ"
+},
+"Manly": {
+"name": "マンリー"
+},
+"Mitchelton": {
+"name": "ミチェルトン"
+},
+"Newmarket": {
+"name": "ニューマーケット"
+},
+"North Wynnum": {
+"name": "ノース・ウィンナム"
+},
+"Oxford Park": {
+"name": "オックスフォード・パーク"
+},
+"Thorneside": {
+"name": "トーネサイド"
+},
+"Wilston": {
+"name": "ウィルストン"
+},
+"Windsor": {
+"name": "ウィンザー"
+},
+"Wynnum": {
+"name": "ウィンナム"
+},
+"Wynnum Central": {
+"name": "ウィンナム・セントラル"
+},
+"Chewko": {
+"name": "チューコ"
+},
+"Tabacum": {
+"name": "タバカム"
+},
+"Bontaba": {
+"name": "ボンタバ"
+},
+"Lemonside": {
+"name": "レモンサイド"
+},
+"Parada": {
+"name": "パラーダ"
+},
+"Algoma": {
+"name": "アルゴマ"
+},
+"Mutchilba": {
+"name": "マチルバ"
+},
+"Fumar": {
+"name": "フマー"
+},
+"Piemonte": {
+"name": "ピーモンテ"
+},
+"Chircan": {
+"name": "チャーカン"
+},
+"Dimbulah": {
+"name": "ディンビュラー"
+},
+"Leafgold": {
+"name": "リーフゴールド"
+},
+"Carbonate Creek": {
+"name": "カーボネート・クリーク"
+},
+"Solanum": {
+"name": "ソラナム"
+},
+"Thane": {
+"name": "タン"
+},
+"Vendure": {
+"name": "ベンジャー"
+},
+"Cape Horn": {
+"name": "ケープ・ホーン"
+},
+"Capella": {
+"name": "カペラ"
+},
+"Nanya": {
+"name": "ナニヤ"
+},
+"Retro": {
+"name": "レトロ"
+},
+"Koorboora": {
+"name": "コーブル"
+}
+},
+"drop": [],
+"assign": [],
+"addRaw": []
+}

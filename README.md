@@ -186,6 +186,16 @@ OSMに名前なしで登録されている廃線は、`tools/unnamed_1〜4` で�
 - 書き出しは `python3 tools/make_eu_overrides.py be nl by pl dn dw dm ds do`。ドイツは5つの地域に分け、名前の表は `src/eu-named.txt` の `de` をいっしょに使います。ポーランドの「Linia kolejowa nr N」は「N号線（A〜B）」になります。
 - 駅名の読みは `tools/eu_kana.py`（オランダ語は espeak-ng、ポーランド語とベラルーシ語はつづりの決まり）。機械で作った読みなので、地元の呼び方と少しちがうことがあります。
 
+## アメリカ・カナダ・オーストラリア
+
+- 書き出しは `python3 tools/make_am_overrides.py`。ニューヨーク州・サンフランシスコ湾・シドニーのまわりは、前からある `tools/make_en_overrides.py` のままです。
+- 名前で決まる線は `src/am-named.txt`（`{BN:A|B}` は「BNSF の A か B という線区」）、街の電車の説明は `src/am-cities.txt`、地名の読みは `src/en-places.txt` です。
+- アメリカとカナダは「〇〇 Subdivision」という同じ名前が各社にあるので、`tools/osm2src.py --split-operator` で会社ごとに分けて取り込みます（Subdivision などの線区。`src/clip/` の範囲で州ごとに切り分け）。
+
+## 点検（2026年12月）
+
+- 中国・ロシア・アメリカを地域ごとに点検し、廃止された路面電車（コムソモリスク・ナ・アムーレ、ジェルジンスク、トヴェリ）が現役になっていた点、モスクワのモノレールの名前が別の街の線に付いていた点、2026年に開業した中国の高速鉄道の日付などを直しました。
+
 ## 日本の構想線
 
 - 東京湾横断モノレール、日韓トンネル、第二青函トンネルのような「構想だけの線」は `tools/make_jp_concepts.py` の表から書き出しています。位置はおおよそです。

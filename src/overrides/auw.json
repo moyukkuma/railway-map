@@ -1,0 +1,8448 @@
+{
+"script": "en",
+"native": "英語の表記",
+"clipShrink": 0,
+"lines": {
+"3 Millendon Junction - Narngulu (Midland Railway)": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Adelaide - Crystal Brook Standard Gauge Line": {
+"name": "イースタン・ゴールドフィールズ線（パース〜カルグーリー）",
+"color": "#d09a1a",
+"text": "金の町カルグーリーへ、1896年に開業した線です。1968年に標準軌の新しい線になり、特急「プロスペクター」が走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Adelaide Rail Yards": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Adelaide-Darwin Railway Line": {
+"name": "アデレード〜ダーウィン線（タークーラ〜アリススプリングス〜ダーウィン）",
+"color": "#b0522a",
+"text": "大陸を南北につらぬく線です。アリススプリングスまでは1980年、ダーウィンまでは2004年1月に開業しました。100年以上前からの夢でした。寝台列車「ザ・ガン」が2,979kmを走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Airport Line": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Alcoa / Transwa Mundijong Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Amery to Kalannie": {
+"name": "アーク・インフラストラクチャー アメリー〜カラニー線",
+"color": "#749130",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Amery to Kalannie」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Armadale Line": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Australind Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Avon Yard to Albany (Great Southern Railway)": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"BHP Jimblebar Spur": {
+"name": "BHPの鉄鉱石の鉄道（ポートヘッドランド〜ニューマン）",
+"color": "#8a3a1a",
+"text": "赤い大地のピルバラから、鉄鉱石を港へ運ぶ、1969年に開業した約426kmの鉄道です。2001年6月に、682両、長さ約7.3kmの、世界でいちばん長く重い列車を走らせました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Belair Line": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Belair Loop": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bowelling-Wagin railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Broken Hill Railway Line": {
+"name": "ブロークンヒル線（シドニー〜パークス〜ブロークンヒル〜クリスタルブルック）",
+"color": "#9a6a2a",
+"text": "銀と鉛の町ブロークンヒルを通る線です。1970年に標準軌でつながり、シドニー〜パースを乗りかえなしで行けるようになりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Byford Australind Railway Crossing": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Byford Station Platform 1": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Byford Stn Platform 2": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Byford Stn Platform 3": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cardup Australind Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Claisebrook to Bunbury Terminal": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Eastern Goldfields Railway": {
+"name": "イースタン・ゴールドフィールズ線（パース〜カルグーリー）",
+"color": "#d09a1a",
+"text": "金の町カルグーリーへ、1896年に開業した線です。1968年に標準軌の新しい線になり、特急「プロスペクター」が走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Eastern Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ellenbrook Line": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Esperance Railway Line": {
+"name": "アーク・インフラストラクチャー エスペランス線",
+"color": "#275a86",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Esperance Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Eyre Peninsula Railway": {
+"name": "エア半島の鉄道",
+"color": "#7a7a4a",
+"text": "1907年から造られた、ほかとつながらない狭軌の鉄道です。2019年に小麦を運ぶ列車が終わり、石こうを運ぶ線だけが残ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"FMG Solomon Rail": {
+"name": "フォーテスキューとロイヒルの鉄鉱石の鉄道",
+"color": "#6a4a8a",
+"text": "2008年と2015年に開業した、ピルバラの新しい鉄鉱石の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Flinders Line": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Forrestfield-Airport Link": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Fortescue Railway": {
+"name": "フォーテスキューとロイヒルの鉄鉱石の鉄道",
+"color": "#6a4a8a",
+"text": "2008年と2015年に開業した、ピルバラの新しい鉄鉱石の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Fortescue Solomon Spur Line": {
+"name": "フォーテスキューとロイヒルの鉄鉱石の鉄道",
+"color": "#6a4a8a",
+"text": "2008年と2015年に開業した、ピルバラの新しい鉄鉱石の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Fortescue Solomon Spur line": {
+"name": "フォーテスキューとロイヒルの鉄鉱石の鉄道",
+"color": "#6a4a8a",
+"text": "2008年と2015年に開業した、ピルバラの新しい鉄鉱石の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Fremantle Line": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gawler Line": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Goldsworthy Railway": {
+"name": "BHPの鉄鉱石の鉄道（ポートヘッドランド〜ニューマン）",
+"color": "#8a3a1a",
+"text": "赤い大地のピルバラから、鉄鉱石を港へ運ぶ、1969年に開業した約426kmの鉄道です。2001年6月に、682両、長さ約7.3kmの、世界でいちばん長く重い列車を走らせました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Goomaling to West Merredin": {
+"name": "アーク・インフラストラクチャー グーマリング〜ウェスト・メレディン線",
+"color": "#9c7a1b",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Goomaling to West Merredin」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Grange Line": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Great Southern Railway": {
+"name": "アーク・インフラストラクチャー グレート・サザン鉄道",
+"color": "#21469f",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Great Southern Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gudai-Darri Mine Rail Line": {
+"name": "リオ・ティントの鉄鉱石の鉄道（ダンピア〜トム・プライス〜パラバードゥー）",
+"color": "#a0402a",
+"text": "1966年に開業した、ピルバラの鉄鉱石の鉄道です。2018年から、運転士のいない長さ約2.4kmの列車が、世界で最初に走っています。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"H2 Spur Line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Hamersley Railway": {
+"name": "リオ・ティントの鉄鉱石の鉄道（ダンピア〜トム・プライス〜パラバードゥー）",
+"color": "#a0402a",
+"text": "1966年に開業した、ピルバラの鉄鉱石の鉄道です。2018年から、運転士のいない長さ約2.4kmの列車が、世界で最初に走っています。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Joondalup Line": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Karara Mine Railway": {
+"name": "オーリゾン カララ・マイン鉄道",
+"color": "#287a31",
+"text": "オーリゾンの線です。現地の名前は「Karara Mine Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Lake Grace to Hyden": {
+"name": "アーク・インフラストラクチャー レイク・グレース〜ハイデン線",
+"color": "#369c1b",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Lake Grace to Hyden」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Lake Grace-Newdegate Railway": {
+"name": "レイク・グレース・ニューデゲート鉄道",
+"color": "#993258",
+"text": "現地の名前は「Lake Grace-Newdegate Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Leonora Line": {
+"name": "アーク・インフラストラクチャー レオノーラ線",
+"color": "#7e2d1a",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Leonora Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Line 91": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mandurah Line": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Marree Railway Line (Stirling North-Marree Standard Gauge)": {
+"name": "イースタン・ゴールドフィールズ線（パース〜カルグーリー）",
+"color": "#d09a1a",
+"text": "金の町カルグーリーへ、1896年に開業した線です。1968年に標準軌の新しい線になり、特急「プロスペクター」が走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Melbourne - Adelaide Rail Corridor": {
+"name": "メルボルン〜アデレード・レール・コリドール線",
+"color": "#274e86",
+"text": "現地の名前は「Melbourne - Adelaide Rail Corridor」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"MerredinLink": {
+"name": "メレディンクリンク線",
+"color": "#223a8a",
+"text": "現地の名前は「MerredinLink」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Midland Line": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Millendon Junction to Narngulu": {
+"name": "アーク・インフラストラクチャー ミレンドン・ジャンクション〜ナルヌル線",
+"color": "#9b6726",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Millendon Junction to Narngulu」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Morley-Ellenbrook Line": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mount Newman Railway": {
+"name": "BHPの鉄鉱石の鉄道（ポートヘッドランド〜ニューマン）",
+"color": "#8a3a1a",
+"text": "赤い大地のピルバラから、鉄鉱石を港へ運ぶ、1969年に開業した約426kmの鉄道です。2001年6月に、682両、長さ約7.3kmの、世界でいちばん長く重い列車を走らせました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mundijong Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Australia Railway": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Cardup Australind Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Mundijong Alcoa Merge/Split Railway Slip": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Mundijong Alcoa/Australind Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Mundijong Australind Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Mundijong Australind Railway Bridge": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Oliver Hill Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Outer Harbor Line": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Petwood Loop": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Prospector": {
+"name": "アーク・インフラストラクチャー プロスペクター線",
+"color": "#35538c",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Prospector」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"RTIO Yandi Line": {
+"name": "BHPの鉄鉱石の鉄道（ポートヘッドランド〜ニューマン）",
+"color": "#8a3a1a",
+"text": "赤い大地のピルバラから、鉄鉱石を港へ運ぶ、1969年に開業した約426kmの鉄道です。2001年6月に、682両、長さ約7.3kmの、世界でいちばん長く重い列車を走らせました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Robe River Railway": {
+"name": "リオ・ティントの鉄鉱石の鉄道（ダンピア〜トム・プライス〜パラバードゥー）",
+"color": "#a0402a",
+"text": "1966年に開業した、ピルバラの鉄鉱石の鉄道です。2018年から、運転士のいない長さ約2.4kmの列車が、世界で最初に走っています。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Roy Hill Railway": {
+"name": "フォーテスキューとロイヒルの鉄鉱石の鉄道",
+"color": "#6a4a8a",
+"text": "2008年と2015年に開業した、ピルバラの新しい鉄鉱石の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Seaford Line": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"South Byford Australind Railway": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"South Cardup Australind Railway Bridge": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"South Western Railway": {
+"name": "アーク・インフラストラクチャー サウス・ウェスタン鉄道",
+"color": "#2d9e85",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「South Western Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tambellup to Ongerup branch line": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Thornlie-Cockburn Link": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Trans-Australian Railway": {
+"name": "大陸横断鉄道（ポートオーガスタ〜カルグーリー・ナラボー平原）",
+"color": "#c0332a",
+"text": "1917年10月に開業した、オーストラリアの東と西をつなぐ鉄道です。木のないナラボー平原に、約478kmまっすぐな、世界でいちばん長い直線があります。寝台列車「インディアン・パシフィック」が、シドニー〜パースの4,352kmを走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wagin to Newedgate": {
+"name": "アーク・インフラストラクチャー ワジン〜ニューエデート線",
+"color": "#222b76",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Wagin to Newedgate」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Whitby Railway Crossing": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Whyalla railway line": {
+"name": "ワイアラ線",
+"color": "#70298e",
+"text": "現地の名前は「Whyalla railway line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Woodbridge to Kwinana railway": {
+"name": "アーク・インフラストラクチャー ウッドブリッジ〜クウィナナ・レールウェイ線",
+"color": "#1c8676",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Woodbridge to Kwinana railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Yanchep Line": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"15 PInjarra - Narrogin railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"15 Pinjarra - Narrogin Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"15 Pinjarra - Narrogin railway": {
+"name": "15・ピンジャラ〜ナロジン・レールウェイ線",
+"color": "#a8235d",
+"text": "いまは使われていない線です。現地の名前は「15 Pinjarra - Narrogin railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"21-7-19": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"35 Goomaling - West Merredin railway": {
+"name": "35・グーマリング〜ウェスト・メレディン・レールウェイ線",
+"color": "#591c86",
+"text": "いまは使われていない線です。現地の名前は「35 Goomaling - West Merredin railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"37 Burakin - Bonnie Rock railway": {
+"name": "37・ブラキン〜ボンニー・ロック・レールウェイ線",
+"color": "#913054",
+"text": "いまは使われていない線です。現地の名前は「37 Burakin - Bonnie Rock railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"71 Brunswick Junction - Narrogin": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"71 Brunswick Junction - Narrogin railway": {
+"name": "71・ブランズウィック・ジャンクション〜ナロジン・レールウェイ線",
+"color": "#292d8e",
+"text": "いまは使われていない線です。現地の名前は「71 Brunswick Junction - Narrogin railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"71 brunswick Junction - Narrogin": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"72 Bowelling - Wagin railway": {
+"name": "72・ボウェリング〜ワジン・レールウェイ線",
+"color": "#731da4",
+"text": "いまは使われていない線です。現地の名前は「72 Bowelling - Wagin railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"82 Worsley - Hamilton railway": {
+"name": "アーク・インフラストラクチャー 82・ワースリー〜ハミルトン・レールウェイ線",
+"color": "#9e2d9c",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「82 Worsley - Hamilton railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"83 Worsley East - Worsley North railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"A Line": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Adelaide - Melbourne Standard Gauge Line": {
+"name": "イースタン・ゴールドフィールズ線（パース〜カルグーリー）",
+"color": "#d09a1a",
+"text": "金の町カルグーリーへ、1896年に開業した線です。1968年に標準軌の新しい線になり、特急「プロスペクター」が走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ajana to Galena (Gerardine Mine)": {
+"name": "アジャナ〜ガレナ線",
+"color": "#29598e",
+"text": "いまは使われていない線です。現地の名前は「Ajana to Galena (Gerardine Mine)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Alawoona -": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Alawoona - Barmera": {
+"name": "アラウーナ〜バーメラ線",
+"color": "#283b7a",
+"text": "いまは使われていない線です。現地の名前は「Alawoona - Barmera」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Alawoona - Barmera Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Alawoona - Bramera": {
+"name": "アラウーナ〜ブラメラ線",
+"color": "#602c76",
+"text": "いまは使われていない線です。現地の名前は「Alawoona - Bramera」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Aldinga Rail Extension (proposed)": {
+"name": "アルディンガ・レール・延長線",
+"color": "#71287a",
+"text": "計画の線です。現地の名前は「Aldinga Rail Extension (proposed)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Algebuckina Bridge": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ammunition siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Apamurra - Sedan Railway": {
+"name": "アパムラ〜セダン鉄道",
+"color": "#2d559e",
+"text": "いまは使われていない線です。現地の名前は「Apamurra - Sedan Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Avon Yard to Mullewa": {
+"name": "アーク・インフラストラクチャー エイヴォン・操車場〜ムールワ線",
+"color": "#76287a",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Avon Yard to Mullewa」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"B Line": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"BHP Yandi Spur": {
+"name": "BHPの鉄鉱石の鉄道（ポートヘッドランド〜ニューマン）",
+"color": "#8a3a1a",
+"text": "赤い大地のピルバラから、鉄鉱石を港へ運ぶ、1969年に開業した約426kmの鉄道です。2001年6月に、682両、長さ約7.3kmの、世界でいちばん長く重い列車を走らせました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"BP Rail Siding": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Balaklava-Moonta railway": {
+"name": "バラクラバ・ムーンタ・レールウェイ線",
+"color": "#924d24",
+"text": "いまは使われていない線です。現地の名前は「Balaklava-Moonta railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ballast Siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Base 4 East": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Base 4 West": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bassendean crossovers": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bauxite 1": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bell loop": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Belmont Railway line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bennett Brook Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Big Bell - Cue Railway": {
+"name": "ビッグ・ベル〜キュー鉄道",
+"color": "#a32874",
+"text": "いまは使われていない線です。現地の名前は「Big Bell - Cue Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Brookton to Corrigin": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Brookton-Kunjin Railway": {
+"name": "ブルークトン・クンジン鉄道",
+"color": "#7a9932",
+"text": "いまは使われていない線です。現地の名前は「Brookton-Kunjin Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Brown Hill Loop": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Brunswick Junction to Narrogin Line": {
+"name": "アーク・インフラストラクチャー ブランズウィック・ジャンクション〜ナロジン線",
+"color": "#812786",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Brunswick Junction to Narrogin Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Bunbury Port railway": {
+"name": "バンバリー・ポート・レールウェイ線",
+"color": "#722655",
+"text": "貨物の線です。現地の名前は「Bunbury Port railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Burakin to Bonnie Rock": {
+"name": "アーク・インフラストラクチャー ブラキン〜ボンニー・ロック線",
+"color": "#317a1e",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Burakin to Bonnie Rock」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Burra Line": {
+"name": "ブラ線",
+"color": "#168278",
+"text": "いまは使われていない線です。現地の名前は「Burra Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Burra line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Busselton Jetty Railway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"C Line": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"CBH Loop": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"CBH Siding": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Calcine Branch": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Carnarvon Tramway Walking Path": {
+"name": "線路跡の歩く道・自転車の道（オーストラリア）",
+"color": "#8a8078",
+"text": "使われなくなった鉄道の跡が、歩く道や自転車の道になった所です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cattle Yards branch": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Centaur Colliery spur": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Clackline-Toodyay railway": {
+"name": "クラックライン・ツーディー・レールウェイ線",
+"color": "#82207b",
+"text": "いまは使われていない線です。現地の名前は「Clackline-Toodyay railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Coal Road": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cockle Train": {
+"name": "スティームレンジャー鉄道（マウントバーカー〜ヴィクターハーバー・保存鉄道）",
+"color": "#8a5a3a",
+"text": "海岸を走る「コックル・トレイン」の区間は、1854年に馬が引いて開業した、オーストラリアで最初の公の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cummings - Buckleboo Railway": {
+"name": "エア半島の鉄道",
+"color": "#7a7a4a",
+"text": "1907年から造られた、ほかとつながらない狭軌の鉄道です。2019年に小麦を運ぶ列車が終わり、石こうを運ぶ線だけが残ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Cummins - Buckleboo Railway": {
+"name": "エア半島の鉄道",
+"color": "#7a7a4a",
+"text": "1907年から造られた、ほかとつながらない狭軌の鉄道です。2019年に小麦を運ぶ列車が終わり、石こうを運ぶ線だけが残ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Darlington Station": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Defect Siding": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dongara–Eneabba railway line": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Donnybrook - Katanning Railway": {
+"name": "ドニーブルック〜カタニング鉄道",
+"color": "#a41d81",
+"text": "いまは使われていない線です。現地の名前は「Donnybrook - Katanning Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Donnybrook-Katanning Railway": {
+"name": "ドニーブルック・カタニング鉄道",
+"color": "#28a362",
+"text": "いまは使われていない線です。現地の名前は「Donnybrook-Katanning Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Donnybrook-Northcliffe Railway": {
+"name": "ドニーブルック・ノースクリフ鉄道",
+"color": "#35648c",
+"text": "現地の名前は「Donnybrook-Northcliffe Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Down Loop": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Dual Guage": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Eastern Goldfields Railway (Abandoned Trackbed)": {
+"name": "イースタン・ゴールドフィールズ線（パース〜カルグーリー）",
+"color": "#d09a1a",
+"text": "金の町カルグーリーへ、1896年に開業した線です。1968年に標準軌の新しい線になり、特急「プロスペクター」が走ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Elleker-Nornalup Railway": {
+"name": "エレカー・ノーナルアルプ鉄道",
+"color": "#857432",
+"text": "いまは使われていない線です。現地の名前は「Elleker-Nornalup Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Engine shed": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Esperance Branch": {
+"name": "エスペランス支線",
+"color": "#772082",
+"text": "いまは使われていない線です。現地の名前は「Esperance Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"F41": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Factory spur": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Festival Plaza Tram": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Flinders Bay Branch": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Flinders Bay Branch Railway": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Former Midland Station": {
+"name": "パースの近郊電車",
+"color": "#2a8a4a",
+"text": "フリーマントル線は1881年に開業しました。2007年にマンジュラ線、2022年に空港線、2024年12月にエレンブルック線ができました。高速道路の真ん中を走る区間が多くあります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Former Northern Australia Railway (Narrow gauge;dismantled)": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Former SG Line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Former narrow gauge North Australia Railway Closed 1978": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"French's Bridge": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gawler-Angaston Line": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gawler-Kapunda Line": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Geraldton-Ajana Railway": {
+"name": "ジェラルトン・アジャナ鉄道",
+"color": "#2f892d",
+"text": "いまは使われていない線です。現地の名前は「Geraldton-Ajana Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gerardton-Yuna Railway": {
+"name": "ゲラードン・ユナ鉄道",
+"color": "#5b9b26",
+"text": "いまは使われていない線です。現地の名前は「Gerardton-Yuna Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gladstone-Balaklava Railway": {
+"name": "グラッドストン・バラクラバ鉄道",
+"color": "#388a22",
+"text": "いまは使われていない線です。現地の名前は「Gladstone-Balaklava Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Glanville Turnback": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Glencoe narrow gauge": {
+"name": "グレンコー・ナロー・ゲージ線",
+"color": "#6e322a",
+"text": "いまは使われていない線です。現地の名前は「Glencoe narrow gauge」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Glenelg Tram": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Goods Shed & stockyard siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Goods Yard": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Gorrie Loop": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Griffen Colliery Spur": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"H.M. Deakins Mine": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Hamelin Bay railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Hamley Bridge - Gladstone Line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Heywood - Mount Gambier Line": {
+"name": "ヘイウッド〜マウントガンビア線",
+"color": "#266c9b",
+"text": "いまは使われていない線です。現地の名前は「Heywood - Mount Gambier Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Hopetoun to Ravensthorpe Railway": {
+"name": "ホペタウン〜ラベンストープ鉄道",
+"color": "#8e6e29",
+"text": "いまは使われていない線です。現地の名前は「Hopetoun to Ravensthorpe Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Hotham Valley Branch": {
+"name": "保存鉄道・観光の鉄道（オーストラリア）",
+"color": "#a05a3a",
+"text": "昔の機関車や客車が走る、保存鉄道や観光の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Industrial siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Jimblebar Spur": {
+"name": "BHPの鉄鉱石の鉄道（ポートヘッドランド〜ニューマン）",
+"color": "#8a3a1a",
+"text": "赤い大地のピルバラから、鉄鉱石を港へ運ぶ、1969年に開業した約426kmの鉄道です。2001年6月に、682両、長さ約7.3kmの、世界でいちばん長く重い列車を走らせました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kamballie to White Hope line": {
+"name": "カンバリー〜ホワイト・ホープ線",
+"color": "#ad1e88",
+"text": "いまは使われていない線です。現地の名前は「Kamballie to White Hope line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kapunda Railway Line": {
+"name": "カプンダ線",
+"color": "#1e777a",
+"text": "いまは使われていない線です。現地の名前は「Kapunda Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Katanning-Pingrup Railway": {
+"name": "カタニング・ピングループ鉄道",
+"color": "#267232",
+"text": "いまは使われていない線です。現地の名前は「Katanning-Pingrup Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kewdale Goods Roads (North)": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Kewdale Goods Roads (West)": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Leigh Creek Coal Line": {
+"name": "リー・クリーク・コール線",
+"color": "#3b1a7e",
+"text": "いまは使われていない線です。現地の名前は「Leigh Creek Coal Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Loxton Line": {
+"name": "ロクストン線",
+"color": "#386993",
+"text": "いまは使われていない線です。現地の名前は「Loxton Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Malcolm-Laverton Railway": {
+"name": "マルコール・レーバートン鉄道",
+"color": "#5e7a1e",
+"text": "いまは使われていない線です。現地の名前は「Malcolm-Laverton Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mallala Grain Loop": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mangrove Street Loop": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Metro Grain Siding": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Millicent Railway": {
+"name": "ミリセント鉄道",
+"color": "#3e269b",
+"text": "いまは使われていない線です。現地の名前は「Millicent Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Millicent to Beachport Narrow Gauge railway": {
+"name": "ミリセント〜ビーチポート・ナロー・ゲージ・レールウェイ線",
+"color": "#9c28a3",
+"text": "いまは使われていない線です。現地の名前は「Millicent to Beachport Narrow Gauge railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Millicent to Beachport Narrow Gauge railway (closed 1956)": {
+"name": "ミリセント〜ビーチポート・ナロー・ゲージ・レールウェイ線",
+"color": "#9c28a3",
+"text": "いまは使われていない線です。現地の名前は「Millicent to Beachport Narrow Gauge railway (closed 1956)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mirambeena Spur": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Monarto Loop": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Monarto South - Apamurra Railway": {
+"name": "モナルト・サウス〜アパムラ鉄道",
+"color": "#2a6e31",
+"text": "いまは使われていない線です。現地の名前は「Monarto South - Apamurra Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Moonta - Hamley Flat Tramway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Moonta Bay Tramway": {
+"name": "ムーンタ・ベイ軌道",
+"color": "#168249",
+"text": "いまは使われていない線です。現地の名前は「Moonta Bay Tramway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Morgan Railway": {
+"name": "モルガン鉄道",
+"color": "#931a8a",
+"text": "いまは使われていない線です。現地の名前は「Morgan Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mount Gambier Line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mount Magnet-Sandstone Railway": {
+"name": "マウント・マグネット・サンドストーン鉄道",
+"color": "#23a883",
+"text": "いまは使われていない線です。現地の名前は「Mount Magnet-Sandstone Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mount Newman railway": {
+"name": "BHPの鉄鉱石の鉄道（ポートヘッドランド〜ニューマン）",
+"color": "#8a3a1a",
+"text": "赤い大地のピルバラから、鉄鉱石を港へ運ぶ、1969年に開業した約426kmの鉄道です。2001年6月に、682両、長さ約7.3kmの、世界でいちばん長く重い列車を走らせました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mount Pleasant Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mount Pleasant Railway.": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mullewa - Meekatharra Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mullewa - Meekatharra railway (closed 1978)": {
+"name": "ムールワ〜ミーカタラ・レールウェイ線",
+"color": "#682d89",
+"text": "いまは使われていない線です。現地の名前は「Mullewa - Meekatharra railway (closed 1978)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mullewa-Meekatharra Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mullewa-Meekatharra railway (closed 1978)": {
+"name": "ムールワ・ミーカタラ・レールウェイ線",
+"color": "#931a47",
+"text": "いまは使われていない線です。現地の名前は「Mullewa-Meekatharra railway (closed 1978)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mundijong - Jarrahdale Railway": {
+"name": "マンディジョン〜ジャラード鉄道",
+"color": "#632786",
+"text": "いまは使われていない線です。現地の名前は「Mundijong - Jarrahdale Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mundijong Loop": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Mundoora Tramway": {
+"name": "マンドゥーラ軌道",
+"color": "#1b909c",
+"text": "いまは使われていない線です。現地の名前は「Mundoora Tramway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"NG": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Narrow Gauge": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Narrow Gauge North Australia Railway": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Narrow Gauge North Australia Railway (Dismantled) WW2 Fort Hill Extension": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Narrow gauge North Australia Railway (dismantled)": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Narrow gauge North Australia Railway Meatworks Spur (dismantled)": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Narrow gauge North Australia Railway meatworks spur (dismantled)": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Narrow gauge North Australia Railway to Fort Hill wharf for www2": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Narrow gauge North Australia Railway to the old wharf": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Australia Railway Alignment": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Australian Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Quay Freight Spur": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"North Terrace Tram": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Northcliffe Branch Railway": {
+"name": "ノースクリフ支線鉄道",
+"color": "#a4601d",
+"text": "いまは使われていない線です。現地の名前は「Northcliffe Branch Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Oil company siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Oil siding 2": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Formation": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Ghan (NG)": {
+"name": "旧ガン鉄道（ポートオーガスタ〜ウードナダッタ〜アリススプリングス・廃線）",
+"color": "#a0622a",
+"text": "1878年から造られ、1929年にアリススプリングスへ届いた、線路の幅1,067mmの砂漠の鉄道です。ラクダを連れてきたアフガニスタンの人たちにちなんで「ザ・ガン」と呼ばれました。洪水で何度も流され、1980年に西の新しい線に代わりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Ghan (SG)": {
+"name": "旧ガン鉄道（ポートオーガスタ〜ウードナダッタ〜アリススプリングス・廃線）",
+"color": "#a0622a",
+"text": "1878年から造られ、1929年にアリススプリングスへ届いた、線路の幅1,067mmの砂漠の鉄道です。ラクダを連れてきたアフガニスタンの人たちにちなんで「ザ・ガン」と呼ばれました。洪水で何度も流され、1980年に西の新しい線に代わりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Ghan (SG) 1": {
+"name": "旧ガン鉄道（ポートオーガスタ〜ウードナダッタ〜アリススプリングス・廃線）",
+"color": "#a0622a",
+"text": "1878年から造られ、1929年にアリススプリングスへ届いた、線路の幅1,067mmの砂漠の鉄道です。ラクダを連れてきたアフガニスタンの人たちにちなんで「ザ・ガン」と呼ばれました。洪水で何度も流され、1980年に西の新しい線に代わりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Ghan Railway": {
+"name": "旧ガン鉄道（ポートオーガスタ〜ウードナダッタ〜アリススプリングス・廃線）",
+"color": "#a0622a",
+"text": "1878年から造られ、1929年にアリススプリングスへ届いた、線路の幅1,067mmの砂漠の鉄道です。ラクダを連れてきたアフガニスタンの人たちにちなんで「ザ・ガン」と呼ばれました。洪水で何度も流され、1980年に西の新しい線に代わりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Ghan Railway (NG)": {
+"name": "旧ガン鉄道（ポートオーガスタ〜ウードナダッタ〜アリススプリングス・廃線）",
+"color": "#a0622a",
+"text": "1878年から造られ、1929年にアリススプリングスへ届いた、線路の幅1,067mmの砂漠の鉄道です。ラクダを連れてきたアフガニスタンの人たちにちなんで「ザ・ガン」と呼ばれました。洪水で何度も流され、1980年に西の新しい線に代わりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Ghan Railway (SG)": {
+"name": "旧ガン鉄道（ポートオーガスタ〜ウードナダッタ〜アリススプリングス・廃線）",
+"color": "#a0622a",
+"text": "1878年から造られ、1929年にアリススプリングスへ届いた、線路の幅1,067mmの砂漠の鉄道です。ラクダを連れてきたアフガニスタンの人たちにちなんで「ザ・ガン」と呼ばれました。洪水で何度も流され、1980年に西の新しい線に代わりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Ghan Railway (ng)": {
+"name": "旧ガン鉄道（ポートオーガスタ〜ウードナダッタ〜アリススプリングス・廃線）",
+"color": "#a0622a",
+"text": "1878年から造られ、1929年にアリススプリングスへ届いた、線路の幅1,067mmの砂漠の鉄道です。ラクダを連れてきたアフガニスタンの人たちにちなんで「ザ・ガン」と呼ばれました。洪水で何度も流され、1980年に西の新しい線に代わりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Ghan Track": {
+"name": "旧ガン鉄道（ポートオーガスタ〜ウードナダッタ〜アリススプリングス・廃線）",
+"color": "#a0622a",
+"text": "1878年から造られ、1929年にアリススプリングスへ届いた、線路の幅1,067mmの砂漠の鉄道です。ラクダを連れてきたアフガニスタンの人たちにちなんで「ザ・ガン」と呼ばれました。洪水で何度も流され、1980年に西の新しい線に代わりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old North Australia Railway Alignment": {
+"name": "ノース・オーストラリア鉄道（ダーウィン〜バードゥム・廃線）",
+"color": "#7a6a5a",
+"text": "1889年から造られ、1976年に止まった狭軌の鉄道です。第二次世界大戦では、日本軍の空襲を受けるダーウィンへ、軍の荷物を運びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Northern Australia Railway Alignment": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Rail Crossing (Not Accessible)": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Railway Formation": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Railway to Ballast Pits (Position Approximate)": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Stockyards spur": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Surface Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old Tramway": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old ballast siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old formation": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Old tramway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Ongerup Branch Railway": {
+"name": "オンジェルップ支線鉄道",
+"color": "#7a1e62",
+"text": "いまは使われていない線です。現地の名前は「Ongerup Branch Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Original NG Track (1956)": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Outer Harbor Grain Terminal": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Panitya Line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Paraparap Railway Workshops": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Peebinga Branch": {
+"name": "ピービンガ支線",
+"color": "#29528e",
+"text": "いまは使われていない線です。現地の名前は「Peebinga Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Penong Railway (abandoned)": {
+"name": "エア半島の鉄道",
+"color": "#7a7a4a",
+"text": "1907年から造られた、ほかとつながらない狭軌の鉄道です。2019年に小麦を運ぶ列車が終わり、石こうを運ぶ線だけが残ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Penrice Line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Perth Electric Tramway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Peterborough Line": {
+"name": "ピーターバラ線",
+"color": "#324a99",
+"text": "いまは使われていない線です。現地の名前は「Peterborough Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Peterborough Railway Line": {
+"name": "ピーターバラ線",
+"color": "#324a99",
+"text": "いまは使われていない線です。現地の名前は「Peterborough Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Peterborough–Quorn Railway Line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Pichi Richi Historic Railway": {
+"name": "ピチ・リチ鉄道（ポートオーガスタ〜クォーン・保存鉄道）",
+"color": "#a05a3a",
+"text": "旧ガン鉄道の区間を、蒸気機関車が走る保存鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Picton Junction to Northcliffe": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Picton Junction to Picton East": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Pingarra Narrogin Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Pinjarra Loop": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Pinjarra Narrogin Railway": {
+"name": "ピンジャラ・ナロジン鉄道",
+"color": "#82203e",
+"text": "いまは使われていない線です。現地の名前は「Pinjarra Narrogin Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Pinjarra to Narrogin Railway": {
+"name": "ホタム・バレー鉄道 ピンジャラ〜ナロジン鉄道",
+"color": "#7a3a1e",
+"text": "ホタム・バレー鉄道の線です。現地の名前は「Pinjarra to Narrogin Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Pinjarra-Narrogin Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Platform 3 road": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Port Dock line": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Port Lincoln - Cummins Railway": {
+"name": "エア半島の鉄道",
+"color": "#7a7a4a",
+"text": "1907年から造られた、ほかとつながらない狭軌の鉄道です。2019年に小麦を運ぶ列車が終わり、石こうを運ぶ線だけが残ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Port Lincoln Cummins Railway": {
+"name": "エア半島の鉄道",
+"color": "#7a7a4a",
+"text": "1907年から造られた、ほかとつながらない狭軌の鉄道です。2019年に小麦を運ぶ列車が終わり、石こうを運ぶ線だけが残ります。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Port Pirie Line (pre-1982)": {
+"name": "ポートピリー線",
+"color": "#563091",
+"text": "いまは使われていない線です。現地の名前は「Port Pirie Line (pre-1982)」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Proposed Rockingham light rail": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Quarry siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Rail Plant East": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Rail Plant West": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Rail Shunter Mainline": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Railway Reserve (N)": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Railway Reserve (S)": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Redmine Branch": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Robertson Railway": {
+"name": "ロバートゥン鉄道",
+"color": "#892d2d",
+"text": "いまは使われていない線です。現地の名前は「Robertson Railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Roseworthy - Peterborough Line": {
+"name": "ローズワーシー〜ピーターバラ線",
+"color": "#28367a",
+"text": "いまは使われていない線です。現地の名前は「Roseworthy - Peterborough Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Roseworthy - Peterborough Railway Line": {
+"name": "ローズワーシー〜ピーターバラ線",
+"color": "#28367a",
+"text": "いまは使われていない線です。現地の名前は「Roseworthy - Peterborough Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Roseworthy Railway Club": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Roseworthy-Peterborough Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Roysalts Spur": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"SG": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Saddliers Sidings Road 3": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Saddlies Sidings Road 1": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Sandergrove-Milang railway": {
+"name": "サンダーグローブ・マイラン・レールウェイ線",
+"color": "#1e8f61",
+"text": "いまは使われていない線です。現地の名前は「Sandergrove-Milang railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Sawmill Siding - Augusta Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Siding 3": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Siding 4": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Silverton Tramway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Skeleton Bridge": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Spur Line to Port Flat Siding": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"St Kilda Heritage Tramway": {
+"name": "保存鉄道・観光の鉄道（オーストラリア）",
+"color": "#a05a3a",
+"text": "昔の機関車や客車が走る、保存鉄道や観光の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"St Kilda Tramway Museum Heritage Line": {
+"name": "保存鉄道・観光の鉄道（オーストラリア）",
+"color": "#a05a3a",
+"text": "昔の機関車や客車が走る、保存鉄道や観光の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"State Brick Works Siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Stirling North-Marree": {
+"name": "スターリング・ノース・マーリー線",
+"color": "#1e8f68",
+"text": "いまは使われていない線です。現地の名前は「Stirling North-Marree」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Stirling North-Marree (SG)": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Stockyard siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tailem Bend - Karoonda Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tailem Bend - Pinnaroo Line": {
+"name": "テーレム・ベンド〜ピナルー線",
+"color": "#2e1e8f",
+"text": "いまは使われていない線です。現地の名前は「Tailem Bend - Pinnaroo Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tanker Jetty": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Temporary 1982 sidings": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"The Old Ghan (SG)": {
+"name": "旧ガン鉄道（ポートオーガスタ〜ウードナダッタ〜アリススプリングス・廃線）",
+"color": "#a0622a",
+"text": "1878年から造られ、1929年にアリススプリングスへ届いた、線路の幅1,067mmの砂漠の鉄道です。ラクダを連れてきたアフガニスタンの人たちにちなんで「ザ・ガン」と呼ばれました。洪水で何度も流され、1980年に西の新しい線に代わりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"The Old Ghan Railway (Narrow Guage)": {
+"name": "旧ガン鉄道（ポートオーガスタ〜ウードナダッタ〜アリススプリングス・廃線）",
+"color": "#a0622a",
+"text": "1878年から造られ、1929年にアリススプリングスへ届いた、線路の幅1,067mmの砂漠の鉄道です。ラクダを連れてきたアフガニスタンの人たちにちなんで「ザ・ガン」と呼ばれました。洪水で何度も流され、1980年に西の新しい線に代わりました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Timber Mill Siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Timber Mill siding": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Timber Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Timber Railway to Rockingham": {
+"name": "ティンバー鉄道〜ロッキンガム線",
+"color": "#267237",
+"text": "いまは使われていない線です。現地の名前は「Timber Railway to Rockingham」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Timber railway to Rockingham": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"To old Shell depot opp Wills Tce": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Toodyay to Miling": {
+"name": "ツーディー〜マイリング線",
+"color": "#237ba8",
+"text": "現地の名前は「Toodyay to Miling」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tramway": {
+"name": "軌道",
+"color": "#243692",
+"text": "いまは使われていない線です。現地の名前は「Tramway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Truro Railway Line": {
+"name": "トゥルーロ線",
+"color": "#8a5622",
+"text": "いまは使われていない線です。現地の名前は「Truro Railway Line」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Tullis Bridge": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Victor Harbor Horse Drawn Tram": {
+"name": "スティームレンジャー鉄道（マウントバーカー〜ヴィクターハーバー・保存鉄道）",
+"color": "#8a5a3a",
+"text": "海岸を走る「コックル・トレイン」の区間は、1854年に馬が引いて開業した、オーストラリアで最初の公の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Victor Harbor Line": {
+"name": "スティームレンジャー鉄道（マウントバーカー〜ヴィクターハーバー・保存鉄道）",
+"color": "#8a5a3a",
+"text": "海岸を走る「コックル・トレイン」の区間は、1854年に馬が引いて開業した、オーストラリアで最初の公の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Victor Harbor Railway Line": {
+"name": "スティームレンジャー鉄道（マウントバーカー〜ヴィクターハーバー・保存鉄道）",
+"color": "#8a5a3a",
+"text": "海岸を走る「コックル・トレイン」の区間は、1854年に馬が引いて開業した、オーストラリアで最初の公の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Victor Harbor Tourist Railway": {
+"name": "スティームレンジャー鉄道（マウントバーカー〜ヴィクターハーバー・保存鉄道）",
+"color": "#8a5a3a",
+"text": "海岸を走る「コックル・トレイン」の区間は、1854年に馬が引いて開業した、オーストラリアで最初の公の鉄道です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Waikerie Branch": {
+"name": "ウェイクリー支線",
+"color": "#7b8532",
+"text": "いまは使われていない線です。現地の名前は「Waikerie Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wanbi - Yinkanie Branch": {
+"name": "ワンビ〜インカニー支線",
+"color": "#741c86",
+"text": "いまは使われていない線です。現地の名前は「Wanbi - Yinkanie Branch」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wash yards (abandoned)": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Westmine Line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Westmine railway": {
+"name": "ウェストミン・レールウェイ線",
+"color": "#2b861c",
+"text": "いまは使われていない線です。現地の名前は「Westmine railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wharf Spur": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Southern Flinders Rail Trail": {
+"name": "アデレードの近郊鉄道",
+"color": "#d0a01a",
+"text": "1856年に開業したポート・アデレードへの線など、アデレードの駅から出る近郊の線です。線路の幅は1,600mmです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wilmington Railway (abandoned)": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wiluna Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wirrida Rail Siding Loop": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wonuarra - Murtho": {
+"name": "ウォニュアラ〜マーソ線",
+"color": "#1ead47",
+"text": "いまは使われていない線です。現地の名前は「Wonuarra - Murtho」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wyalkatchem to Mukinbudin": {
+"name": "アーク・インフラストラクチャー ウィアルカッチ〜ムキンブジン線",
+"color": "#9e2d2d",
+"text": "アーク・インフラストラクチャーの線です。現地の名前は「Wyalkatchem to Mukinbudin」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Wyalkatchem-Mukinbudin-Southern Cross railway": {
+"name": "ウィアルカッチ・ムキンブジン・サザン・クロス・レールウェイ線",
+"color": "#82662b",
+"text": "いまは使われていない線です。現地の名前は「Wyalkatchem-Mukinbudin-Southern Cross railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Yalup Brook Branch": {
+"name": "短い線・近道の線（オーストラリア西部・中央部）",
+"color": "#8a96a0",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"York-Bruce Rock Railway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"Yornup-Donnelly River Village mill railway": {
+"name": "ヨーンアップ・ドネリー・リバー・ビレッジ・ミル・レールウェイ線",
+"color": "#7d2f73",
+"text": "いまは使われていない線です。現地の名前は「Yornup-Donnelly River Village mill railway」です。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"former line": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"hiking_scale:awtgs": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"old siding pre mine": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"sidings": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"timber tramway": {
+"name": "そのほかの廃線（オーストラリア西部・中央部）",
+"color": "#8a8078",
+"text": "短い区間や、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"アデレード|tram|BTANIC": {
+"name": "アデレード 路面電車 植物園方面",
+"color": "#FFA300",
+"text": "ボタニック・ガーデンズ〜エンターテイメント・センターを走ります。1929年に鉄道から直された、海辺のグレネルグへ走る路面電車です。2007年から街の中へ延びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"アデレード|tram|FESTVL": {
+"name": "アデレード 路面電車 フェスティバル・プラザ方面",
+"color": "#007CBA",
+"text": "モセリー・スクエア〜フェスティバル・プラザを走ります。1929年に鉄道から直された、海辺のグレネルグへ走る路面電車です。2007年から街の中へ延びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+},
+"アデレード|tram|GLNELG": {
+"name": "アデレード 路面電車 グレネルグ方面",
+"color": "#DB0032",
+"text": "モセリー・スクエア〜エンターテイメント・センターを走ります。1929年に鉄道から直された、海辺のグレネルグへ走る路面電車です。2007年から街の中へ延びました。",
+"src": [
+[
+"Rail transport in Australia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Australia"
+]
+]
+}
+},
+"stations": {
+"Mingenew": {
+"name": "ミンジニュー"
+},
+"Adelaide Parklands Terminal": {
+"name": "アデレード・パークランド・ターミナル"
+},
+"Chidda": {
+"name": "チッダ"
+},
+"Dry Creek": {
+"name": "ドライ・クリーク"
+},
+"Dudley Park": {
+"name": "ダドリー・パーク"
+},
+"Greenfields": {
+"name": "グリーンフィールド"
+},
+"Islington": {
+"name": "イズリントン"
+},
+"Kilburn": {
+"name": "キルバーン"
+},
+"Mawson Interchange": {
+"name": "モーソン・インターチェンジ"
+},
+"Mile End": {
+"name": "マイル・エンド"
+},
+"North Adelaide": {
+"name": "ノース・アデレード"
+},
+"Ovingham": {
+"name": "オービンガム"
+},
+"Parafield": {
+"name": "パラフィールド"
+},
+"Parafield Gardens": {
+"name": "パラフィールド・ガーデンズ"
+},
+"Salisbury Interchange": {
+"name": "ソールズベリー・インターチェンジ"
+},
+"City West": {
+"name": "シティ・ウェスト"
+},
+"Manguri": {
+"name": "マングリ"
+},
+"Chandler": {
+"name": "チャンドラー"
+},
+"Kulgera": {
+"name": "クルゲラ"
+},
+"Heavitree Gap": {
+"name": "ヘビトリー・ギャップ"
+},
+"Alice Springs": {
+"name": "アリススプリングス"
+},
+"Tennant Creek": {
+"name": "テナント・クリーク"
+},
+"Katherine": {
+"name": "キャサリン"
+},
+"Darwin": {
+"name": "ダーウィン"
+},
+"Airport Central": {
+"name": "空港・セントラル"
+},
+"Redcliffe": {
+"name": "レッドクリフ"
+},
+"Ejanding": {
+"name": "エジャンディング"
+},
+"Manmanning": {
+"name": "マンマニング"
+},
+"Cadoux": {
+"name": "カドウス"
+},
+"Kirwan": {
+"name": "キルワン"
+},
+"Burakin": {
+"name": "ブラキン"
+},
+"Bunketch": {
+"name": "バンケッチ"
+},
+"Kalannie": {
+"name": "カラニー"
+},
+"Beckenham": {
+"name": "ベッケナム"
+},
+"Burswood": {
+"name": "バースウッド"
+},
+"Cannington": {
+"name": "キャニントン"
+},
+"Carlisle": {
+"name": "カーライル"
+},
+"Claisebrook": {
+"name": "クレイズブルック"
+},
+"McIver": {
+"name": "ムシバー"
+},
+"Oats Street": {
+"name": "オーツ・ストリート"
+},
+"Perth": {
+"name": "パース"
+},
+"Perth Stadium": {
+"name": "パース・スタジアム"
+},
+"Queens Park": {
+"name": "クイーンズ・パーク"
+},
+"Victoria Park": {
+"name": "ヴィクトリア・パーク"
+},
+"Kenwick": {
+"name": "キンウィック"
+},
+"Maddington": {
+"name": "マディントン"
+},
+"Gosnells": {
+"name": "ゴスネルズ"
+},
+"Seaforth": {
+"name": "シーフォース"
+},
+"Kelmscott": {
+"name": "ケルムスコット"
+},
+"Challis": {
+"name": "チャリス"
+},
+"Sherwood": {
+"name": "シャーウッド"
+},
+"Byford": {
+"name": "バイフォード"
+},
+"Brookton": {
+"name": "ブルークトン"
+},
+"Blackwood": {
+"name": "ブラックウッド"
+},
+"Coromandel": {
+"name": "コロマンデル"
+},
+"Eden Hills": {
+"name": "イーデン・ヒルズ"
+},
+"Glenalta": {
+"name": "グレナルタ"
+},
+"Lynton": {
+"name": "リントン"
+},
+"Clapham": {
+"name": "クラパム"
+},
+"Pinera": {
+"name": "ピネラ"
+},
+"Adelaide Showground": {
+"name": "アデレード・ショーグラウンド"
+},
+"Goodwood": {
+"name": "グッドウッド"
+},
+"Hawthorn (closed)": {
+"name": "ホーソルン"
+},
+"Millswood": {
+"name": "ミルスウッド"
+},
+"Mitcham": {
+"name": "ミッチャム"
+},
+"Torrens Park": {
+"name": "トレンズ・パーク"
+},
+"Unley Park": {
+"name": "アンレー・パーク"
+},
+"Belair": {
+"name": "ビレア"
+},
+"Wagin": {
+"name": "ワジン"
+},
+"Peterborough": {
+"name": "ピーターバラ"
+},
+"Caltowie": {
+"name": "カルトウィー"
+},
+"Gladstone": {
+"name": "グラッドストン"
+},
+"Cardup": {
+"name": "カードアップ"
+},
+"Brunswick Junction": {
+"name": "ブランズウィック・ジャンクション"
+},
+"Kalgoorlie": {
+"name": "カルグーリー"
+},
+"Ellenbrook": {
+"name": "エレンブルック"
+},
+"Whiteman Park": {
+"name": "ホワイトマン・パーク"
+},
+"Whiteman Park Entrance Tram Stop": {
+"name": "ホワイトマン・パーク・エントランス・路面電車・ストップ"
+},
+"Ballajura": {
+"name": "バラジュラ"
+},
+"Noranda": {
+"name": "ノランダ"
+},
+"Morley": {
+"name": "モルー"
+},
+"Bayswater": {
+"name": "ベイスウォーター"
+},
+"Hampton Siding": {
+"name": "ハンプトン側線"
+},
+"Higginsville": {
+"name": "ヒギンスビル"
+},
+"Higginsville Siding": {
+"name": "ヒギンスビル側線"
+},
+"Pioneer": {
+"name": "ピオニア"
+},
+"Norseman": {
+"name": "ノースマン"
+},
+"Lake Kirk": {
+"name": "レイク・カーク"
+},
+"Goodia": {
+"name": "グッド"
+},
+"Bromus": {
+"name": "ブロムス"
+},
+"Daniell": {
+"name": "ダニール"
+},
+"Kumarl": {
+"name": "クマール"
+},
+"Dowak": {
+"name": "ドワーク"
+},
+"Salmon Gums": {
+"name": "サーモン・ガムズ"
+},
+"Circle Valley": {
+"name": "サークル・バレー"
+},
+"Red Lake": {
+"name": "レッド・レイク"
+},
+"Grass Patch": {
+"name": "グラス・パッチ"
+},
+"Scaddan": {
+"name": "スカッドダン"
+},
+"Speddingup": {
+"name": "スペディング"
+},
+"Flemming": {
+"name": "フレミング"
+},
+"Gisbon": {
+"name": "ジスボン"
+},
+"Gibson Siding": {
+"name": "ジボン側線"
+},
+"Caitup": {
+"name": "ケイトアップ"
+},
+"Shark Lake": {
+"name": "シャーク・レイク"
+},
+"Charra": {
+"name": "チャラ"
+},
+"Moule": {
+"name": "ムール"
+},
+"Ceduna": {
+"name": "セドナ"
+},
+"Thevenard": {
+"name": "テヴナード"
+},
+"Ascot Park": {
+"name": "アスコット・パーク"
+},
+"Mitchell Park": {
+"name": "ミッチェル・パーク"
+},
+"Tonsley": {
+"name": "トンスリー"
+},
+"Tonsley(Former)": {
+"name": "トンスリー"
+},
+"Flinders": {
+"name": "フラインダーズ"
+},
+"High Wycombe": {
+"name": "ハイ・ウィカム"
+},
+"Fremantle": {
+"name": "フリーマントル"
+},
+"North Fremantle": {
+"name": "ノース・フリーマントル"
+},
+"Victoria Street": {
+"name": "ヴィクトリア・ストリート"
+},
+"Mosman Park": {
+"name": "モスマン・パーク"
+},
+"Cottesloe": {
+"name": "コッテスロー"
+},
+"Grant Street": {
+"name": "グラント・ストリート"
+},
+"Swanbourne": {
+"name": "スワンボーン"
+},
+"Claremont": {
+"name": "クレアモント"
+},
+"Showgrounds": {
+"name": "ショーグラウンド"
+},
+"Loch Street": {
+"name": "ロッチ・ストリート"
+},
+"Karrakatta": {
+"name": "カラカッタ"
+},
+"Shenton Park": {
+"name": "シェントン・パーク"
+},
+"Daglish": {
+"name": "ダグリッシュ"
+},
+"Subiaco": {
+"name": "スビアコ"
+},
+"West Leederville": {
+"name": "ウェスト・リーダービル"
+},
+"Gawler Central": {
+"name": "ゴーラー・セントラル"
+},
+"Gawler Oval": {
+"name": "ゴーラー・オーヴァル"
+},
+"Gawler": {
+"name": "ゴーラー"
+},
+"Gawler Racecourse": {
+"name": "ゴーラー・競馬場"
+},
+"Evanston": {
+"name": "エバンストン"
+},
+"Tambelin": {
+"name": "タンベリン"
+},
+"Kudla": {
+"name": "クードラ"
+},
+"Munno Para": {
+"name": "マンノ・パラ"
+},
+"Smithfield": {
+"name": "スミスフィールド"
+},
+"Broadmeadows": {
+"name": "ブロードメダウス"
+},
+"Womma": {
+"name": "ウォンマ"
+},
+"Elizabeth Interchange": {
+"name": "エリザベス・インターチェンジ"
+},
+"Elizabeth South": {
+"name": "エリザベス・サウス"
+},
+"Nurlutta": {
+"name": "ナルラッタ"
+},
+"Goomalling": {
+"name": "グーマリング"
+},
+"Berring": {
+"name": "ベリング"
+},
+"Amery": {
+"name": "アメリー"
+},
+"Minnivale": {
+"name": "ミニバール"
+},
+"Benja2berring": {
+"name": "ベンジャーベリング"
+},
+"Wyalkatchem": {
+"name": "ウィアルカッチ"
+},
+"Woodville": {
+"name": "ウッドビル"
+},
+"Albert Park": {
+"name": "アルバート・パーク"
+},
+"Seaton Park": {
+"name": "シートン・パーク"
+},
+"East Grange": {
+"name": "イースト・グレンジ"
+},
+"Grange": {
+"name": "グレンジ"
+},
+"Beverley": {
+"name": "ベヴァリー"
+},
+"Boyerine": {
+"name": "ボイエリン"
+},
+"Broomehill": {
+"name": "ブルームヒル"
+},
+"Broomehill CBH": {
+"name": "ブルームヒル・CBH"
+},
+"Burlong": {
+"name": "バーロング"
+},
+"Cuballing": {
+"name": "キューバリング"
+},
+"Dale Bridge": {
+"name": "ダール・ブリッジ"
+},
+"Edwards Bridge": {
+"name": "エッドワーズ・ブリッジ"
+},
+"Gwambygine": {
+"name": "グワンビジン"
+},
+"Hamersley": {
+"name": "ハマースリー"
+},
+"Karping": {
+"name": "カーピング"
+},
+"Katanning": {
+"name": "カタニング"
+},
+"Kulyaling": {
+"name": "クリアリング"
+},
+"Lime Lake": {
+"name": "ライム・レイク"
+},
+"Moojebing": {
+"name": "ムージービング"
+},
+"Mount Kokeby": {
+"name": "マウント・コーケビー"
+},
+"Murdong": {
+"name": "マードング"
+},
+"Muresk": {
+"name": "ミューレスク"
+},
+"Peringillup": {
+"name": "ペリンギルプ"
+},
+"Piesseville": {
+"name": "ピエスビル"
+},
+"Pingelly": {
+"name": "ピンゼリー"
+},
+"Qualem": {
+"name": "クアレム"
+},
+"Spring Hill": {
+"name": "スプリング・ヒル"
+},
+"West Northam": {
+"name": "ウェスト・ノーサム"
+},
+"Woodanilling": {
+"name": "ウッダニリング"
+},
+"York CBH": {
+"name": "ヨーク・CBH"
+},
+"York Racecourse": {
+"name": "ヨーク・競馬場"
+},
+"Yornaning": {
+"name": "ヨーナニング"
+},
+"Youraling": {
+"name": "ユーレーリング"
+},
+"Wansbrough": {
+"name": "ウォンズブラフ"
+},
+"Pootenup": {
+"name": "プートヌープ"
+},
+"Kendenup": {
+"name": "ケンデンアップ"
+},
+"Mount Barker": {
+"name": "マウント・バーカー"
+},
+"Narrikup": {
+"name": "ナリクアップ"
+},
+"Chorkerup": {
+"name": "コーケルップ"
+},
+"Redmond": {
+"name": "リッドモンド"
+},
+"Marbellup": {
+"name": "マルベラップ"
+},
+"Elleker": {
+"name": "エレカー"
+},
+"Grasmere": {
+"name": "グラスミア"
+},
+"Albany": {
+"name": "オールバニー"
+},
+"Kuender": {
+"name": "クエンダー"
+},
+"Mordetta": {
+"name": "モルデッタ"
+},
+"Dornock": {
+"name": "ドルノック"
+},
+"Pingaring": {
+"name": "ピンゲン"
+},
+"Pederah": {
+"name": "ペデラー"
+},
+"Karlgarin": {
+"name": "カルガリン"
+},
+"Hyden CBH": {
+"name": "ハイデン・CBH"
+},
+"Hyden": {
+"name": "ハイデン"
+},
+"Newdegate": {
+"name": "ニューデゲート"
+},
+"Lancing": {
+"name": "ランシング"
+},
+"Lake Biddy": {
+"name": "レイク・ビディー"
+},
+"Buniche": {
+"name": "バニッシュ"
+},
+"Gidgi": {
+"name": "ギッジ"
+},
+"Paddington": {
+"name": "パディントン"
+},
+"Bardoc": {
+"name": "バードック"
+},
+"Vettersberg": {
+"name": "ベタースバーグ"
+},
+"Scotia": {
+"name": "スコーシャ"
+},
+"Canegrass": {
+"name": "カネグラス"
+},
+"Goongarrie": {
+"name": "グッグラーリー"
+},
+"Comet Vale": {
+"name": "コメット・ベール"
+},
+"Yunndaga": {
+"name": "ヤンダガ"
+},
+"Butterfly": {
+"name": "バタフライ"
+},
+"Gwalia": {
+"name": "グワリア"
+},
+"Jeedamya": {
+"name": "ジーダミア"
+},
+"Jessops Well": {
+"name": "ジェッソプス・ウェル"
+},
+"Kookynie": {
+"name": "クーカイニー"
+},
+"Leonora": {
+"name": "レオノーラ"
+},
+"Melita": {
+"name": "メリタ"
+},
+"Niagarra": {
+"name": "ニアガラ"
+},
+"Wilgareton": {
+"name": "ウィルガレトン"
+},
+"Perth Underground": {
+"name": "パース・アンダーグラウンド"
+},
+"Elizabeth Quay": {
+"name": "エリザベス・キー"
+},
+"Canning Bridge": {
+"name": "カニング・ブリッジ"
+},
+"Bull Creek": {
+"name": "ブル・クリーク"
+},
+"Murdoch": {
+"name": "マードック"
+},
+"Cockburn Central": {
+"name": "コックバーン・セントラル"
+},
+"Aubin Grove": {
+"name": "アウビン・グローブ"
+},
+"Kwinana": {
+"name": "クウィナナ"
+},
+"Wellard": {
+"name": "ウェラード"
+},
+"Rockingham": {
+"name": "ロッキンガム"
+},
+"Warnbro": {
+"name": "ウォーンブロ"
+},
+"Lakelands": {
+"name": "レーキランド"
+},
+"Lakelands Station": {
+"name": "レーキランド"
+},
+"Mandurah": {
+"name": "マンジュラ"
+},
+"Port Augusta Racetrack": {
+"name": "ポートオーガスタ・レーセトラック"
+},
+"Port Augusta": {
+"name": "ポートオーガスタ"
+},
+"Bordertown": {
+"name": "ボーダータウン"
+},
+"Cannawigara": {
+"name": "カンナーイガラ"
+},
+"Wirrega": {
+"name": "ウィレガ"
+},
+"Keith": {
+"name": "キース"
+},
+"Tintinara": {
+"name": "ティンティナラ"
+},
+"Coomandook": {
+"name": "クーマンドック"
+},
+"Tailem Bend": {
+"name": "テーレム・ベンド"
+},
+"Murray Bridge (SA)": {
+"name": "マレー・ブリッジ"
+},
+"Murray Bridge": {
+"name": "マレー・ブリッジ"
+},
+"Nairne": {
+"name": "ネアン"
+},
+"Aldgate": {
+"name": "オールドゲート"
+},
+"Long Gully": {
+"name": "ロング・ガリー"
+},
+"Mount Lofty": {
+"name": "マウント・ロフティー"
+},
+"National Park": {
+"name": "ナショナル・パーク"
+},
+"Ashfield": {
+"name": "アッシュフィールド"
+},
+"Bassendean": {
+"name": "バセンディーン"
+},
+"Success Hill": {
+"name": "サクセス・ヒル"
+},
+"Guildford": {
+"name": "ギルドフォード"
+},
+"East Guildford": {
+"name": "イースト・ギルドフォード"
+},
+"Woodbridge": {
+"name": "ウッドブリッジ"
+},
+"Midland": {
+"name": "ミッドランド"
+},
+"Maylands": {
+"name": "メイランド"
+},
+"Meltham": {
+"name": "メルタム"
+},
+"Mount Lawley": {
+"name": "マウント・ローレイ"
+},
+"East Perth Terminal": {
+"name": "イースト・パース・ターミナル"
+},
+"East Perth": {
+"name": "イースト・パース"
+},
+"Warbrook": {
+"name": "ウォーブルック"
+},
+"Muchea": {
+"name": "ムッチー"
+},
+"Chandala": {
+"name": "シャンダラ"
+},
+"Gingin": {
+"name": "ギンギン"
+},
+"Cullalla": {
+"name": "キュララ"
+},
+"Wannamal": {
+"name": "ワナマル"
+},
+"Mogumber": {
+"name": "モガンバー"
+},
+"Gillingarra": {
+"name": "ギリンガラ"
+},
+"Koojan": {
+"name": "クージャン"
+},
+"Barberton": {
+"name": "バーバートン"
+},
+"Moora Station": {
+"name": "モーラ"
+},
+"Dalaroo": {
+"name": "ダラルー"
+},
+"Simcoa Siding": {
+"name": "シムコー側線"
+},
+"Coomberdale": {
+"name": "クームバーダール"
+},
+"Namban": {
+"name": "ナンバン"
+},
+"Watheroo": {
+"name": "ウォーザー"
+},
+"Marchagee": {
+"name": "マーチェージ"
+},
+"Coorow": {
+"name": "クーロー"
+},
+"Touche": {
+"name": "タッチ"
+},
+"Winchester": {
+"name": "ウィンチェスター"
+},
+"Carnamah": {
+"name": "カルナマー"
+},
+"Prowaka": {
+"name": "プロワカ"
+},
+"Three Springs": {
+"name": "スリー・スプリングス"
+},
+"Pitfield": {
+"name": "ピットフィールド"
+},
+"Arrino": {
+"name": "アリノ"
+},
+"Yandanooka": {
+"name": "ヤンダヌカ"
+},
+"Bookara": {
+"name": "ブッカラ"
+},
+"Bootenal": {
+"name": "ブーテナル"
+},
+"Bradleys": {
+"name": "ブラドレーズ"
+},
+"Crampton": {
+"name": "クランプトン"
+},
+"Georgina": {
+"name": "ジョージナ"
+},
+"Irwin": {
+"name": "アーウィン"
+},
+"Lockier": {
+"name": "ロッキャー"
+},
+"Narngulu": {
+"name": "ナルヌル"
+},
+"Strawberry": {
+"name": "ストローベリー"
+},
+"Walkaway": {
+"name": "ウォルカウェイ"
+},
+"Yardarino": {
+"name": "ヤーダリノ"
+},
+"Mundijong": {
+"name": "マンディジョン"
+},
+"Mile 191": {
+"name": "マイル・191"
+},
+"Helling Siding": {
+"name": "ヘリング側線"
+},
+"Horseshoe Creek Siding": {
+"name": "ホーセシュー・クリーク側線"
+},
+"Fergusson River": {
+"name": "フェルガスン・リバー"
+},
+"Cullen Siding": {
+"name": "カレン側線"
+},
+"112 Mile": {
+"name": "112・マイル"
+},
+"88 Mile": {
+"name": "88・マイル"
+},
+"Brocks Creek": {
+"name": "ブロックス・クリーク"
+},
+"Burrundie Station": {
+"name": "バランディー"
+},
+"Fount Head Siding": {
+"name": "ファウント・ヘッド側線"
+},
+"Goodilla": {
+"name": "グッジラ"
+},
+"Grove Hill Siding": {
+"name": "グローブ・ヒル側線"
+},
+"Howley": {
+"name": "ハウリー"
+},
+"Oliver Hill": {
+"name": "オリバー・ヒル"
+},
+"Kingstown": {
+"name": "キングズタウン"
+},
+"Settlement": {
+"name": "セトルメント"
+},
+"Bowden": {
+"name": "ボウデン"
+},
+"Croydon": {
+"name": "クロイドン"
+},
+"West Croydon": {
+"name": "ウェスト・クロイドン"
+},
+"Kilkenny": {
+"name": "キルケニー"
+},
+"Woodville Park": {
+"name": "ウッドビル・パーク"
+},
+"St Clair": {
+"name": "セント・クレア"
+},
+"Cheltenham": {
+"name": "チェルトナム"
+},
+"Alberton": {
+"name": "アルバートン"
+},
+"Port Adelaide": {
+"name": "ポート・アデレード"
+},
+"Ethelton": {
+"name": "イーテルトン"
+},
+"Glanville": {
+"name": "グランビル"
+},
+"Peterhead": {
+"name": "ピーターヘッド"
+},
+"Largs": {
+"name": "ラーグス"
+},
+"Largs North": {
+"name": "ラーグス・ノース"
+},
+"Draper": {
+"name": "ドレーパー"
+},
+"Taperoo": {
+"name": "テープルー"
+},
+"Midlunga": {
+"name": "ミドランガ"
+},
+"North Haven": {
+"name": "ノース・ヘイブン"
+},
+"Osborne": {
+"name": "オスボーン"
+},
+"Outer Harbor": {
+"name": "アウター・ハーバー"
+},
+"Bellevue": {
+"name": "ベレビュー"
+},
+"Herne Hill": {
+"name": "ハーン・ヒル"
+},
+"Oakover": {
+"name": "オーコーバー"
+},
+"Moondyne": {
+"name": "ムーンダイン"
+},
+"Toodyay West": {
+"name": "ツーディー・ウェスト"
+},
+"Toodyay": {
+"name": "ツーディー"
+},
+"Avon Yard": {
+"name": "エイヴォン・操車場"
+},
+"Northam": {
+"name": "ノーサム"
+},
+"Grass Valley": {
+"name": "グラス・バレー"
+},
+"Meckering Siding": {
+"name": "メッカリング側線"
+},
+"Meckering": {
+"name": "メッカリング"
+},
+"Cunderdin": {
+"name": "カンダーディン"
+},
+"Tammin": {
+"name": "タミン"
+},
+"Bungulla": {
+"name": "ブングラ"
+},
+"Kellerberrin Town": {
+"name": "ケラーベリン・タウン"
+},
+"Kellerberrin": {
+"name": "ケラーベリン"
+},
+"Doodlakine": {
+"name": "ドッドラキン"
+},
+"Hines Hill": {
+"name": "ハインズ・ヒル"
+},
+"West Merredin": {
+"name": "ウェスト・メレディン"
+},
+"Merredin": {
+"name": "メレディン"
+},
+"Booraan": {
+"name": "ブーラン"
+},
+"Burracoppin": {
+"name": "バラコピン"
+},
+"Carrabin": {
+"name": "カラビン"
+},
+"Bodallin": {
+"name": "ボーダリン"
+},
+"Moorine Rock": {
+"name": "モアリン・ロック"
+},
+"Southern Cross (Grain only)": {
+"name": "サザン・クロス"
+},
+"Southern Cross": {
+"name": "サザン・クロス"
+},
+"Lake Julia": {
+"name": "レイク・ジュリア"
+},
+"Koolyanobbing": {
+"name": "クーリアノビング"
+},
+"Koolyanobbing East": {
+"name": "クーリアノビング・イースト"
+},
+"Beckwith": {
+"name": "ベックウィス"
+},
+"Darrine": {
+"name": "ダリン"
+},
+"Jaurdi": {
+"name": "ジャーディ"
+},
+"Mount Walton": {
+"name": "マウント・ウォルトン"
+},
+"Wallaroo": {
+"name": "ワラルー"
+},
+"Stewart": {
+"name": "ステワート"
+},
+"Bonnie Vale": {
+"name": "ボンニー・ベール"
+},
+"West Kalgoorlie": {
+"name": "ウェスト・カルグーリー"
+},
+"Seaford": {
+"name": "シーフォード"
+},
+"Seaford Meadows": {
+"name": "シーフォード・メドウズ"
+},
+"Noarlunga Centre": {
+"name": "ノールルンガ・センター"
+},
+"Christie Downs": {
+"name": "クリスティー・ダウンズ"
+},
+"Lonsdale": {
+"name": "ロンスダール"
+},
+"Hallett Cove Beach": {
+"name": "ハレット・カブ・ビーチ"
+},
+"Hallett Cove": {
+"name": "ハレット・カブ"
+},
+"Marino Rocks": {
+"name": "マリノ・ロックス"
+},
+"Marino": {
+"name": "マリノ"
+},
+"Seacliff": {
+"name": "シークリフ"
+},
+"Brighton": {
+"name": "ブライトン"
+},
+"Hove": {
+"name": "ホーヴ"
+},
+"Warradale": {
+"name": "ウォラダール"
+},
+"Oaklands": {
+"name": "オークランド"
+},
+"Marion": {
+"name": "マリオン"
+},
+"Woodlands Park": {
+"name": "ウッドランド・パーク"
+},
+"Edwardstown": {
+"name": "エドワードタウン"
+},
+"Emerson": {
+"name": "エマーソン"
+},
+"Clarence Park": {
+"name": "クレアレンス・パーク"
+},
+"Balgobin": {
+"name": "バルゴビン"
+},
+"North Dandalup": {
+"name": "ノース・ダンダルアップ"
+},
+"Venn": {
+"name": "ヴェン"
+},
+"Pinjarra": {
+"name": "ピンジャラ"
+},
+"Coolup": {
+"name": "クールアップ"
+},
+"Waroona": {
+"name": "ウォルーナ"
+},
+"Hamel": {
+"name": "ハメル"
+},
+"Wagerup": {
+"name": "ウェージャップ"
+},
+"Yarloop": {
+"name": "ヤーループ"
+},
+"Cookernup": {
+"name": "クッカーナップ"
+},
+"Warawarrup": {
+"name": "ワラウォール"
+},
+"Harvey": {
+"name": "ハーベイ"
+},
+"Wokalup": {
+"name": "ウォーカルップ"
+},
+"Benger": {
+"name": "ベンジャー"
+},
+"Thornlie": {
+"name": "ソーンリー"
+},
+"Nicholson Road": {
+"name": "ニコルソン・ロード"
+},
+"Ranford Road": {
+"name": "ランフォード・ロード"
+},
+"Malbooma": {
+"name": "マルブーマ"
+},
+"Cook": {
+"name": "クック"
+},
+"Deakin": {
+"name": "ディーキン"
+},
+"Reid": {
+"name": "レイド"
+},
+"Forrest": {
+"name": "フォレスト"
+},
+"Mundrabilla": {
+"name": "マンドラビラ"
+},
+"Loongana": {
+"name": "ルーンガナ"
+},
+"Nurina": {
+"name": "ヌリーナ"
+},
+"Haig": {
+"name": "ヘイグ"
+},
+"Wilban": {
+"name": "ウィルバン"
+},
+"Rawlinna": {
+"name": "ローリンナ"
+},
+"Naretha": {
+"name": "ナリタ"
+},
+"Boonderoo": {
+"name": "ブーンデルー"
+},
+"Kitchener": {
+"name": "キッチナー"
+},
+"Zanthus": {
+"name": "ザンサス"
+},
+"Coonana": {
+"name": "クーナナ"
+},
+"Chifley": {
+"name": "チフレー"
+},
+"Blamey": {
+"name": "ブレーメー"
+},
+"Randells": {
+"name": "ランデルズ"
+},
+"Curtin": {
+"name": "カーチン"
+},
+"Stoneville": {
+"name": "ストーンビル"
+},
+"Golden Ridge": {
+"name": "ゴールデン・リッジ"
+},
+"Parkeston": {
+"name": "パーケストン"
+},
+"Gundaring": {
+"name": "ガンダリング"
+},
+"Ballaying": {
+"name": "バレー"
+},
+"Nippering": {
+"name": "ニッパリング"
+},
+"Dumbleyung CBH": {
+"name": "ダンブルヤング・CBH"
+},
+"Dumbleyung": {
+"name": "ダンブルヤング"
+},
+"Wishbone": {
+"name": "ウィッシュボーン"
+},
+"Moulyinning": {
+"name": "ムーリニング"
+},
+"Candlelight": {
+"name": "キャンドルライト"
+},
+"Kukerin": {
+"name": "クークリン"
+},
+"Duggan": {
+"name": "ダッグガン"
+},
+"Tarin Rock": {
+"name": "タリン・ロック"
+},
+"Neendaling": {
+"name": "ニーンダーリング"
+},
+"Mablac": {
+"name": "マブラック"
+},
+"Lake Grace": {
+"name": "レイク・グレース"
+},
+"Beenong": {
+"name": "ビーノング"
+},
+"Burngup": {
+"name": "バーングープ"
+},
+"Elders Siding": {
+"name": "エルダーズ側線"
+},
+"Spearwood": {
+"name": "スピアウッド"
+},
+"Leederville": {
+"name": "リーダービル"
+},
+"Glendalough": {
+"name": "グレンダラー"
+},
+"Stirling": {
+"name": "スターリング"
+},
+"Warwick": {
+"name": "ウォリック"
+},
+"Greenwood": {
+"name": "グリーンウッド"
+},
+"Whitfords": {
+"name": "ホワイトフォーズ"
+},
+"Edgewater": {
+"name": "エッジウオーター"
+},
+"Joondalup": {
+"name": "ジュンダラップ"
+},
+"Currambine": {
+"name": "カランビン"
+},
+"Clarkson": {
+"name": "クラークソン"
+},
+"Butler": {
+"name": "バトラー"
+},
+"Alkimos": {
+"name": "アルキモス"
+},
+"Eglinton": {
+"name": "エグリントン"
+},
+"Yanchep": {
+"name": "ヤンチェップ"
+},
+"Boddington": {
+"name": "ボディントン"
+},
+"Farmers Crossing": {
+"name": "ファーマーズ・クロッシング"
+},
+"Plavins": {
+"name": "プラビンス"
+},
+"Tullis": {
+"name": "タリス"
+},
+"Westwood": {
+"name": "ウェストウッド"
+},
+"Korrelocking": {
+"name": "コレロック"
+},
+"Nembudding": {
+"name": "ネンブディング"
+},
+"Yelbeni": {
+"name": "イレンベニ"
+},
+"Trayning": {
+"name": "トレイニング"
+},
+"Kununoppin": {
+"name": "クヌノピン"
+},
+"Kwelkan": {
+"name": "クエルカン"
+},
+"Nungarin": {
+"name": "ナンガリン"
+},
+"Elabbin": {
+"name": "エラビン"
+},
+"Nukarni": {
+"name": "ヌカルニ"
+},
+"Nukarni CBH": {
+"name": "ヌカルニ・CBH"
+},
+"Bonnie Rock": {
+"name": "ボンニー・ロック"
+},
+"Moondon": {
+"name": "ムーンドン"
+},
+"Wialki": {
+"name": "ウィアルキー"
+},
+"Dalgouring": {
+"name": "ダルグアリング"
+},
+"Dardadine": {
+"name": "ダーダディン"
+},
+"Culbin": {
+"name": "カルビン"
+},
+"Josbury": {
+"name": "ジョスビュー"
+},
+"Dumberning": {
+"name": "ダンバーニング"
+},
+"Williams": {
+"name": "ウィリアムズ"
+},
+"Williams CBH": {
+"name": "ウィリアムズ・CBH"
+},
+"Warup": {
+"name": "ウォール"
+},
+"Gelena Mine": {
+"name": "ゲレナ・マイン"
+},
+"Noora": {
+"name": "ヌーラ"
+},
+"Taldra": {
+"name": "タルドラ"
+},
+"Yamba": {
+"name": "ヤンバ"
+},
+"Paringa": {
+"name": "パリンガ"
+},
+"Renmark": {
+"name": "レンマーク"
+},
+"Malpas": {
+"name": "マルパス"
+},
+"Paruna": {
+"name": "パルナ"
+},
+"Meribah": {
+"name": "メリバー"
+},
+"Nadda": {
+"name": "ナダ"
+},
+"Taplan": {
+"name": "タプラン"
+},
+"Nangari": {
+"name": "ナンガリ"
+},
+"Sanderston": {
+"name": "サンダーストン"
+},
+"Cambrai": {
+"name": "カンブライ"
+},
+"Sedan": {
+"name": "セダン"
+},
+"Kunine": {
+"name": "クニン"
+},
+"Noggojerring": {
+"name": "ノグゴジェリング"
+},
+"Chitibin": {
+"name": "チチビン"
+},
+"Yarramony": {
+"name": "ヤラモニー"
+},
+"Jennacubbine": {
+"name": "ジェナカビン"
+},
+"Rossmore": {
+"name": "ロスモア"
+},
+"Burabadji": {
+"name": "ブラバジュ"
+},
+"Botherling": {
+"name": "バザーリング"
+},
+"Konnongorring": {
+"name": "コノンゴリング"
+},
+"Kalguddering": {
+"name": "カルガダリング"
+},
+"Wongan Hills": {
+"name": "ワンガン・ヒルズ"
+},
+"Elphin": {
+"name": "エルフィン"
+},
+"Korraling": {
+"name": "コレーリング"
+},
+"Kondut": {
+"name": "コンダット"
+},
+"Ballidu": {
+"name": "バリジュ"
+},
+"Damboring": {
+"name": "ダンボリング"
+},
+"Marne": {
+"name": "マーネ"
+},
+"Pithara": {
+"name": "ピタラ"
+},
+"Courtlea": {
+"name": "コートリア"
+},
+"McLevie": {
+"name": "ムクレビー"
+},
+"Duranillin ballast siding": {
+"name": "デュラニリン・バラスト・サイディング"
+},
+"Belmont": {
+"name": "ベルモント"
+},
+"Mussel Pool": {
+"name": "ムッセル・プール"
+},
+"Village Junction": {
+"name": "ビレッジ・ジャンクション"
+},
+"Kangaroo Flats": {
+"name": "カンガルー・フラッツ"
+},
+"Zamia": {
+"name": "ザーミア"
+},
+"Big Bell": {
+"name": "ビッグ・ベル"
+},
+"Jubuk": {
+"name": "ジュブク"
+},
+"Lomos": {
+"name": "ロモス"
+},
+"Bulyee": {
+"name": "ビュリー"
+},
+"Kweda": {
+"name": "クエーダ"
+},
+"Mears": {
+"name": "ミアス"
+},
+"Nalya": {
+"name": "ナリヤ"
+},
+"Weam": {
+"name": "ウィーム"
+},
+"Hanbury Street": {
+"name": "ハンビューリー・ストリート"
+},
+"Williamstown": {
+"name": "ウィリアムスタウン"
+},
+"Croesus": {
+"name": "クローザス"
+},
+"Brown Hill": {
+"name": "ブラウン・ヒル"
+},
+"Boulder": {
+"name": "ボールダー"
+},
+"Golden Gate": {
+"name": "ゴールデン・ゲート"
+},
+"Hainault": {
+"name": "ヘイノールト"
+},
+"Hill End": {
+"name": "ヒル・エンド"
+},
+"Fimiston": {
+"name": "フィミストン"
+},
+"Trafalgar": {
+"name": "トラファルガー"
+},
+"Lakewood": {
+"name": "レイクウッド"
+},
+"Forrest Street": {
+"name": "フォレスト・ストリート"
+},
+"Golden Horseshoe": {
+"name": "ゴールデン・ホーセシュー"
+},
+"Ivanhoe Cross": {
+"name": "アイバンホー・クロス"
+},
+"Kamballie": {
+"name": "カンバリー"
+},
+"Premier Mine": {
+"name": "プレミア・マイン"
+},
+"Shotts": {
+"name": "ショットス"
+},
+"Stockton": {
+"name": "ストックトン"
+},
+"Collie": {
+"name": "コリー"
+},
+"Allanson": {
+"name": "アランソン"
+},
+"Moorehead": {
+"name": "ムアヘッド"
+},
+"Worsley Siding": {
+"name": "ワースリー側線"
+},
+"Harnetts": {
+"name": "ハーネットス"
+},
+"Beela": {
+"name": "ビーラ"
+},
+"Olive Hill": {
+"name": "オリーブ・ヒル"
+},
+"Picton Junction": {
+"name": "ピクトン・ジャンクション"
+},
+"Kulja": {
+"name": "クルジャ"
+},
+"Mollerin": {
+"name": "モレリン"
+},
+"Cleary": {
+"name": "クリアリー"
+},
+"Beacon": {
+"name": "ビーコン"
+},
+"Manoora": {
+"name": "マヌーラ"
+},
+"Saddleworth": {
+"name": "サドルワース"
+},
+"Riverton": {
+"name": "リバートン"
+},
+"Burra": {
+"name": "ブラ"
+},
+"Visitor Centre": {
+"name": "ビジター・センター"
+},
+"Roy Morris Platform": {
+"name": "ロイ・モリス・プラットフォーム"
+},
+"Bovell Platform": {
+"name": "ボベル・プラットフォーム"
+},
+"Racecourse siding": {
+"name": "競馬場・サイディング"
+},
+"Lloyds Crossing": {
+"name": "ロイズ・クロッシング"
+},
+"Key Farm": {
+"name": "キー・ファーム"
+},
+"Ringa": {
+"name": "リンガ"
+},
+"Hoddys Well": {
+"name": "ホディス・ウェル"
+},
+"Nanamoolan": {
+"name": "ナナムーラン"
+},
+"Lawnswood": {
+"name": "ローンスウッド"
+},
+"Clackline": {
+"name": "クラックライン"
+},
+"Goolwa": {
+"name": "グールウォ"
+},
+"Uranno": {
+"name": "ウラノ"
+},
+"Cockaleechie": {
+"name": "コッカリーチー"
+},
+"Moreenia": {
+"name": "モリニア"
+},
+"Moody": {
+"name": "ムーディー"
+},
+"Bukleboo": {
+"name": "バクルブー"
+},
+"Cortlinye": {
+"name": "コートリニー"
+},
+"Cunyarie": {
+"name": "カニアリー"
+},
+"Drekurmi": {
+"name": "ドレクルーミ"
+},
+"Nammuldi": {
+"name": "ナムムルディ"
+},
+"Mount Hill": {
+"name": "マウント・ヒル"
+},
+"Wharminda": {
+"name": "ホーミンダ"
+},
+"Verran": {
+"name": "ベラン"
+},
+"Taragoro": {
+"name": "タラゴロ"
+},
+"Rudall": {
+"name": "ルードール"
+},
+"Karkarook": {
+"name": "カーカルック"
+},
+"Kielpa": {
+"name": "キールパ"
+},
+"Konanda‎": {
+"name": "コナンダ"
+},
+"Caralue‎": {
+"name": "カラリュー"
+},
+"Bunora": {
+"name": "ブノーラ"
+},
+"Balumbah‎": {
+"name": "バルンバー"
+},
+"Toopoora": {
+"name": "ツープーラ"
+},
+"Darlington": {
+"name": "ダーリントン"
+},
+"Donnybrook": {
+"name": "ドニーブルック"
+},
+"Bellerup": {
+"name": "ベレーループ"
+},
+"Queenwood": {
+"name": "クインウッド"
+},
+"Katterup": {
+"name": "カッテロップ"
+},
+"Lowden": {
+"name": "ローデン"
+},
+"Yabberup": {
+"name": "ヤブラップ"
+},
+"Glen Mervyn": {
+"name": "グレン・マービン"
+},
+"Mumballup": {
+"name": "ムンボール"
+},
+"Yowungup": {
+"name": "ヤワングアップ"
+},
+"Noggerup": {
+"name": "ノグジャープ"
+},
+"Coomac": {
+"name": "クーマック"
+},
+"Wilga": {
+"name": "ウィルガ"
+},
+"Evans": {
+"name": "エバンズ"
+},
+"Benjinup": {
+"name": "ベンジンアップ"
+},
+"Eulin": {
+"name": "ユーリン"
+},
+"Muradup": {
+"name": "ムラダップ"
+},
+"Narlingup": {
+"name": "ナーリングアップ"
+},
+"Qualeup": {
+"name": "クアリアップ"
+},
+"Asplin": {
+"name": "アスプリン"
+},
+"Dinninup": {
+"name": "ディニナップ"
+},
+"Kulikup": {
+"name": "クリクアップ"
+},
+"Farrar": {
+"name": "ファラー"
+},
+"Carlecatup": {
+"name": "カールカットアップ"
+},
+"Nookanellup": {
+"name": "ヌーカネル"
+},
+"Punchmirup": {
+"name": "パンチミルップ"
+},
+"Holly": {
+"name": "ホリー"
+},
+"Pemberton": {
+"name": "ペンバートン"
+},
+"Cascades": {
+"name": "カスケード"
+},
+"Brockman": {
+"name": "ブロックマン"
+},
+"Seabrook": {
+"name": "シーブルック"
+},
+"Meenaar": {
+"name": "ミーナー"
+},
+"Meckering (narrow gauge)": {
+"name": "メッカリング"
+},
+"Waeel": {
+"name": "ウェイル"
+},
+"Wyola": {
+"name": "ワヨラ"
+},
+"Liveseys": {
+"name": "リベジーズ"
+},
+"Woolundra": {
+"name": "ウールンドラ"
+},
+"Baandee": {
+"name": "バンディ"
+},
+"Nangeenan": {
+"name": "ナンジナン"
+},
+"Walgoolan": {
+"name": "ウォルグーラン"
+},
+"Yerbillion": {
+"name": "ヤービリオン"
+},
+"Nulla Nulla": {
+"name": "ヌラ・ヌラ"
+},
+"Keane": {
+"name": "キーン"
+},
+"Doongin": {
+"name": "ドットギン"
+},
+"Golden Pig": {
+"name": "ゴールデン・ピッグ"
+},
+"Ghooli": {
+"name": "グーリ"
+},
+"301 3/4": {
+"name": "301・3〜4"
+},
+"Binduli": {
+"name": "ビンジュリ"
+},
+"Boondi": {
+"name": "ブーンディ"
+},
+"Boorabbin": {
+"name": "ブーラビン"
+},
+"Bronti": {
+"name": "ブロンティ"
+},
+"Bullabulling / Bulla Bulling": {
+"name": "バラブリング〜ブラ・バリング"
+},
+"Caldoli": {
+"name": "カルドリ"
+},
+"Coolgardie": {
+"name": "クールガーディー"
+},
+"Dedari / No. 8 Siding": {
+"name": "デダリ〜ノー・8側線"
+},
+"Duri": {
+"name": "デュリ"
+},
+"Karalee": {
+"name": "カラリー"
+},
+"Kellandi": {
+"name": "ケランディ"
+},
+"Koorarawalyee": {
+"name": "コーララワリー"
+},
+"Kurrawang": {
+"name": "クラウオーウォン"
+},
+"Lilliginni": {
+"name": "リリジニ"
+},
+"Minindi": {
+"name": "ミニンディ"
+},
+"Mungari": {
+"name": "マンガリ"
+},
+"No. 8 Pumping Station": {
+"name": "ノー・8・パンピング"
+},
+"Ubini": {
+"name": "ユビニ"
+},
+"Woolgangie": {
+"name": "ウールガンギー"
+},
+"Yellowdine": {
+"name": "イエロージン"
+},
+"Yerdi": {
+"name": "ヤーディ"
+},
+"Quarram": {
+"name": "クオラム"
+},
+"Kent River": {
+"name": "ケント・リバー"
+},
+"Widgiemooltha": {
+"name": "ウィジエムールタ"
+},
+"Logans Find": {
+"name": "ロガンズ・ファインド"
+},
+"Thomas' Siding": {
+"name": "トマス側線"
+},
+"Connolly": {
+"name": "コノリー"
+},
+"Yilmia": {
+"name": "イルミア"
+},
+"Londonderry": {
+"name": "ロンドンデリー"
+},
+"Burbanks": {
+"name": "バーバンクス"
+},
+"Wundowie": {
+"name": "ウンドウイ"
+},
+"Festival Plaza": {
+"name": "フェスティバル・プラザ"
+},
+"Marybrook": {
+"name": "マリブルック"
+},
+"Quindalup": {
+"name": "キンダルン"
+},
+"Vasse": {
+"name": "バス"
+},
+"Yallingyup": {
+"name": "ヤリンギャップ"
+},
+"Yelverton": {
+"name": "イエルバートン"
+},
+"Metricup": {
+"name": "メトリカップ"
+},
+"Walburra": {
+"name": "ウォルブラ"
+},
+"Harmans": {
+"name": "ハーマンズ"
+},
+"Arumvale": {
+"name": "アルムヴァール"
+},
+"Augusta": {
+"name": "オーガスタ"
+},
+"Cowaramup": {
+"name": "コワラムアップ"
+},
+"Dianella": {
+"name": "ダイアネラ"
+},
+"Flinders Bay": {
+"name": "フラインダーズ・ベイ"
+},
+"Forest Grove": {
+"name": "フォレスト・グローブ"
+},
+"Karridale": {
+"name": "カリダール"
+},
+"Kudardup": {
+"name": "クーダードープ"
+},
+"Kudarup": {
+"name": "クーダール"
+},
+"Margaret River": {
+"name": "マーガレット・リバー"
+},
+"Witchcliffe": {
+"name": "ウィッチクリフ"
+},
+"Trigwell": {
+"name": "トリグウェル"
+},
+"Former Darwin Railway Station": {
+"name": "フォーマー・ダーウィン"
+},
+"Stirling North": {
+"name": "スターリング・ノース"
+},
+"Tanunda": {
+"name": "タヌンダ"
+},
+"Nuriootpa": {
+"name": "ヌリーソットパ"
+},
+"Bluff Point": {
+"name": "ブラフ・ポイント"
+},
+"Chapman": {
+"name": "チャップマン"
+},
+"Waggrakine": {
+"name": "ワグラキン"
+},
+"Glenfield": {
+"name": "グレンフィールド"
+},
+"Wokarena": {
+"name": "ウォカレナ"
+},
+"Sione Siding": {
+"name": "ショーン側線"
+},
+"White Peak": {
+"name": "ホワイト・ピーク"
+},
+"Oakagee": {
+"name": "オーカージュ"
+},
+"Webbs": {
+"name": "ウェブス"
+},
+"Howatharra": {
+"name": "オワザラ"
+},
+"Taylors": {
+"name": "テイラーズ"
+},
+"Oakabella": {
+"name": "オーカベラ"
+},
+"McGuire": {
+"name": "ムクガイヤ"
+},
+"Isseka": {
+"name": "イセカ"
+},
+"Chally": {
+"name": "チャリー"
+},
+"Ryans": {
+"name": "リアンズ"
+},
+"Bowes": {
+"name": "バウェス"
+},
+"Gwalla": {
+"name": "グワラ"
+},
+"Northampton": {
+"name": "ノーサンプトン"
+},
+"Baddera": {
+"name": "バデラ"
+},
+"Weld": {
+"name": "ウェルド"
+},
+"Wells Siding": {
+"name": "ウェルズ側線"
+},
+"Ogilvie": {
+"name": "オージルビー"
+},
+"Ajana": {
+"name": "アジャナ"
+},
+"Binnu": {
+"name": "ビニュー"
+},
+"Hutt": {
+"name": "ハット"
+},
+"Wokatherra": {
+"name": "ウォカセラ"
+},
+"Yetna": {
+"name": "イエトナ"
+},
+"Carney": {
+"name": "カーニー"
+},
+"Nanson": {
+"name": "ナンソン"
+},
+"Nabawa": {
+"name": "ナバワ"
+},
+"Dindiloa": {
+"name": "ディンディロー"
+},
+"Naraling": {
+"name": "ナラリング"
+},
+"Nolba": {
+"name": "ノルバ"
+},
+"Rockwell": {
+"name": "ロックウェル"
+},
+"Whelarra": {
+"name": "ウェララ"
+},
+"Yuna": {
+"name": "ユナ"
+},
+"Moseley Square (Stop 17)": {
+"name": "モセリー・スクエア"
+},
+"Borrika": {
+"name": "ボリカ"
+},
+"Gorrie": {
+"name": "ゴリー"
+},
+"Griffen Colliery": {
+"name": "グリフェン・コリエリー"
+},
+"Kromelite": {
+"name": "クロムライト"
+},
+"Glenburnie": {
+"name": "グレンバーニー"
+},
+"Murrawa": {
+"name": "ムラワ"
+},
+"Kuliba": {
+"name": "クリバ"
+},
+"Jerdacuttup": {
+"name": "ジェルダカットアップ"
+},
+"Congelin": {
+"name": "コンジェリン"
+},
+"White Hope": {
+"name": "ホワイト・ホープ"
+},
+"Golden Hope": {
+"name": "ゴールデン・ホープ"
+},
+"48 Block": {
+"name": "48・ブロック"
+},
+"Celebration": {
+"name": "セレブレーション"
+},
+"Freeling": {
+"name": "フリーリング"
+},
+"Fords": {
+"name": "フォーズ"
+},
+"Kapunda": {
+"name": "カプンダ"
+},
+"Nyabing": {
+"name": "ニエービング"
+},
+"Mornaming": {
+"name": "モーネーミング"
+},
+"Kwobrup": {
+"name": "クーブラップ"
+},
+"Badgebup": {
+"name": "バッジブープ"
+},
+"Coyrecup": {
+"name": "コイアカップ"
+},
+"Kibbleup": {
+"name": "キブリアップ"
+},
+"Copley (Leigh Creek)": {
+"name": "コプリー"
+},
+"Leigh Creek (original)": {
+"name": "リー・クリーク"
+},
+"Pata": {
+"name": "パータ"
+},
+"Veitch": {
+"name": "ヴェイッチ"
+},
+"Cobera (closed)": {
+"name": "コベラ"
+},
+"Mindarie": {
+"name": "マインダリー"
+},
+"Halidon": {
+"name": "ハリドン"
+},
+"Sandalwood": {
+"name": "サンダルウッド"
+},
+"Lowaldie": {
+"name": "ローウンディー"
+},
+"Karoonda": {
+"name": "カルーンダ"
+},
+"Wynarka": {
+"name": "ワイナーカ"
+},
+"Kulde": {
+"name": "クルド"
+},
+"Naturi": {
+"name": "ナチュリ"
+},
+"Kowtah": {
+"name": "カウター"
+},
+"Murrin Murrin": {
+"name": "マリン・マリン"
+},
+"Burrungule": {
+"name": "バランギュル"
+},
+"Tantanoola": {
+"name": "タンタノーラ"
+},
+"Snuggery": {
+"name": "スナッグギェリー"
+},
+"Cellulose": {
+"name": "セルロース"
+},
+"Millicent": {
+"name": "ミリセント"
+},
+"Rendelsham": {
+"name": "レンデルシャム"
+},
+"Iluka": {
+"name": "イルカ"
+},
+"Apamurra": {
+"name": "アパムラ"
+},
+"Tepko": {
+"name": "テッポー"
+},
+"Pallamana": {
+"name": "パラマナ"
+},
+"Hampden Railway Station": {
+"name": "ハンプデン"
+},
+"Sutherlands": {
+"name": "サザーランド"
+},
+"Bower": {
+"name": "バワー"
+},
+"Mount Mary": {
+"name": "マウント・マリー"
+},
+"Warrambu": {
+"name": "ウォラム"
+},
+"Mount Ford": {
+"name": "マウント・フォード"
+},
+"Paynesville": {
+"name": "ペインズビル"
+},
+"Anketell Siding": {
+"name": "アンケテル側線"
+},
+"Jundoo": {
+"name": "ジャンドゥー"
+},
+"Sandstone": {
+"name": "サンドストーン"
+},
+"Woodside": {
+"name": "ウッドサイド"
+},
+"Oakbank": {
+"name": "オークバンク"
+},
+"Pindar": {
+"name": "ピンダー"
+},
+"Beatty": {
+"name": "ビーティー"
+},
+"Meekatharra": {
+"name": "ミーカタラ"
+},
+"Genga": {
+"name": "ゲンガ"
+},
+"Mount Magnet": {
+"name": "マウント・マグネット"
+},
+"Jarrahdale": {
+"name": "ジャラード"
+},
+"Knuckeys Lagoon": {
+"name": "ナッキーズ・ラグーン"
+},
+"Wishart": {
+"name": "ウィッシャート"
+},
+"Southport": {
+"name": "サウスポート"
+},
+"Union Reef Siding": {
+"name": "ユニオン・リーフ側線"
+},
+"Darwin River": {
+"name": "ダーウィン・リバー"
+},
+"Beetson": {
+"name": "ビートソン"
+},
+"Botanic Gardens": {
+"name": "ボタニック・ガーデンズ"
+},
+"Mullalyup": {
+"name": "ムラリアップ"
+},
+"Kirup": {
+"name": "キルップ"
+},
+"Newlands": {
+"name": "ニューランズ"
+},
+"Brookhampton": {
+"name": "ブルーカンプトン"
+},
+"Argyle": {
+"name": "アルジール"
+},
+"Gwindinup": {
+"name": "グウィンディナップ"
+},
+"Crooked Brook": {
+"name": "クルークド・ブルック"
+},
+"Dardanup": {
+"name": "ダーダンアップ"
+},
+"Wrights": {
+"name": "ライツ"
+},
+"Marree": {
+"name": "マーリー"
+},
+"Macdonnell": {
+"name": "マクドネル"
+},
+"Polhill Siding": {
+"name": "ポリル側線"
+},
+"Ooraminna": {
+"name": "オーラミナ"
+},
+"Mount Dutton": {
+"name": "マウント・ダットン"
+},
+"Farina": {
+"name": "ファリナ"
+},
+"Katherine Old Loco": {
+"name": "キャサリン・オールド・ロコ"
+},
+"Katherine South": {
+"name": "キャサリン・サウス"
+},
+"Ongerup": {
+"name": "オンジェルップ"
+},
+"Toompup Siding": {
+"name": "ツーンパップ側線"
+},
+"Laurier": {
+"name": "ローリア"
+},
+"Borden": {
+"name": "ボーデン"
+},
+"Kebaringup Siding": {
+"name": "ケバリング側線"
+},
+"Formby": {
+"name": "フォームビー"
+},
+"Gnowangerup": {
+"name": "グノウェンジャップ"
+},
+"Pallinup": {
+"name": "パリヌップ"
+},
+"Toolbrunup": {
+"name": "ツールブルナップ"
+},
+"Dartnall": {
+"name": "ダートノール"
+},
+"Nunkeri": {
+"name": "ナンケリ"
+},
+"Yurgo": {
+"name": "ユーゴ"
+},
+"Marama": {
+"name": "マラマ"
+},
+"Kulkami": {
+"name": "クルカミ"
+},
+"Mulpata": {
+"name": "マルパータ"
+},
+"Wirha": {
+"name": "ウィルハ"
+},
+"Gurrai": {
+"name": "グライ"
+},
+"Karte": {
+"name": "カルテ"
+},
+"Kringin": {
+"name": "クリンギン"
+},
+"Mootatunga": {
+"name": "ムータータンガ"
+},
+"Peebinga": {
+"name": "ピービンガ"
+},
+"Koonibba": {
+"name": "クーニバ"
+},
+"Kowulka": {
+"name": "コウルカ"
+},
+"Watraba": {
+"name": "ワトラバ"
+},
+"Wiabuna": {
+"name": "ウィアブナ"
+},
+"Kalanbi": {
+"name": "カランビ"
+},
+"Chinta": {
+"name": "チンタ"
+},
+"Wandana": {
+"name": "ワンダナ"
+},
+"Village Tram Stop": {
+"name": "ビレッジ・路面電車・ストップ"
+},
+"Pia's Place Tram Stop": {
+"name": "ピアズ・プレイス・路面電車・ストップ"
+},
+"Hamley Bridge": {
+"name": "ハムレー・ブリッジ"
+},
+"Stockport": {
+"name": "ストックポート"
+},
+"Tarlee": {
+"name": "ターリー"
+},
+"Saltia Siding": {
+"name": "サルチア側線"
+},
+"Saltia": {
+"name": "サルチア"
+},
+"Woolshed Flat": {
+"name": "ウールシェッド・フラット"
+},
+"Old Willows": {
+"name": "オールド・ウィローズ"
+},
+"Pichi Richi": {
+"name": "ピチャイ・リチャイ"
+},
+"Summit": {
+"name": "サミット"
+},
+"Yorlok": {
+"name": "ヨーロク"
+},
+"Contine": {
+"name": "コンチン"
+},
+"Crossman": {
+"name": "クロスマン"
+},
+"Dwarda": {
+"name": "ドワルダ"
+},
+"Minniging": {
+"name": "ミニジング"
+},
+"Mooliaman": {
+"name": "ムーリアマン"
+},
+"Mooterdine": {
+"name": "ムータージン"
+},
+"Etmilyn": {
+"name": "エトミリン"
+},
+"Holyoake": {
+"name": "ホリーオーク"
+},
+"Narrogin": {
+"name": "ナロジン"
+},
+"Dwellingup": {
+"name": "ドエリングアップ"
+},
+"Marrinup": {
+"name": "マリヌップ"
+},
+"Bergining": {
+"name": "ベルジニング"
+},
+"Brookdale": {
+"name": "ブルックダール"
+},
+"Isandra Siding": {
+"name": "イサンドラ側線"
+},
+"Meelon": {
+"name": "ミーロン"
+},
+"Port Dock": {
+"name": "ポート・ドック"
+},
+"Warunda": {
+"name": "ワルンダ"
+},
+"Wanilla": {
+"name": "ワニラ"
+},
+"Pearlah": {
+"name": "ピアラー"
+},
+"Coomunga": {
+"name": "クーマンガ"
+},
+"Duck ponds": {
+"name": "ダック・ポンズ"
+},
+"Wildeloo": {
+"name": "ウィルデロ"
+},
+"Greenmount": {
+"name": "グリーンマウント"
+},
+"Point Pass": {
+"name": "ポイント・パス"
+},
+"Terowie": {
+"name": "テロウイ"
+},
+"Mount Bryan": {
+"name": "マウント・ブリアン"
+},
+"Roysalts": {
+"name": "ローゼルツ"
+},
+"Nurragi": {
+"name": "ヌラジ"
+},
+"Sandergrove": {
+"name": "サンダーグローブ"
+},
+"Loxton": {
+"name": "ロクストン"
+},
+"Peake": {
+"name": "ピーク"
+},
+"Jabuk": {
+"name": "ジャブク"
+},
+"Lameroo": {
+"name": "ラメルー"
+},
+"Parilla": {
+"name": "パリラ"
+},
+"Pinnaroo": {
+"name": "ピナルー"
+},
+"Depot Creek": {
+"name": "デポット・クリーク"
+},
+"Wilkatana": {
+"name": "ウィルカタナ"
+},
+"Neuroodla": {
+"name": "ニュールードラ"
+},
+"Cotabena": {
+"name": "コタベナ"
+},
+"Moralana": {
+"name": "モララナ"
+},
+"Parachilna": {
+"name": "パラチルナ"
+},
+"Commodore": {
+"name": "コモドール"
+},
+"Beejoording": {
+"name": "ビージョーディング"
+},
+"Coondle": {
+"name": "クーンドル"
+},
+"Culham": {
+"name": "キュルハム"
+},
+"Dewars Pool": {
+"name": "デワーズ・プール"
+},
+"Lunns Landing": {
+"name": "ランンス・ランディング"
+},
+"Wattening": {
+"name": "ワットニング"
+},
+"Bolgart": {
+"name": "ボルガート"
+},
+"Wyening": {
+"name": "ワイニング"
+},
+"Calcarra": {
+"name": "カルカラ"
+},
+"Calingiri": {
+"name": "カリンジリ"
+},
+"Carani": {
+"name": "カラニ"
+},
+"Yerecoin": {
+"name": "イヤーコイン"
+},
+"Piawaning": {
+"name": "ピアウェーニング"
+},
+"Gabalong": {
+"name": "ガバロング"
+},
+"Bindi Bindi": {
+"name": "ビンディ・ビンディ"
+},
+"Lyons Camp": {
+"name": "ライオンズ・キャンプ"
+},
+"Miling": {
+"name": "マイリング"
+},
+"Stockwell": {
+"name": "ストックウェル"
+},
+"Truro": {
+"name": "トゥルーロ"
+},
+"Mount Barker Junction": {
+"name": "マウント・バーカー・ジャンクション"
+},
+"Victor Harbour": {
+"name": "ビクター・ハーバー"
+},
+"Port Elliot Station": {
+"name": "ポート・エリオット"
+},
+"Middleton": {
+"name": "ミドルトン"
+},
+"Bugle Ranges": {
+"name": "ビューグル・レンジ"
+},
+"Philcox Hill": {
+"name": "フィルコックス・ヒル"
+},
+"Mindiyarra": {
+"name": "ミンディアラ"
+},
+"Perponda": {
+"name": "パーポンダ"
+},
+"Goondooloo": {
+"name": "グーンドゥールー"
+},
+"Copeville": {
+"name": "コープビル"
+},
+"Kunlara": {
+"name": "クンララ"
+},
+"Galga": {
+"name": "ガルガ"
+},
+"Mercunda": {
+"name": "マーカンダ"
+},
+"Maggea": {
+"name": "マゲー"
+},
+"Boolgun": {
+"name": "ブールガン"
+},
+"Holder": {
+"name": "ホルダー"
+},
+"Kanni": {
+"name": "カニー"
+},
+"Waikerie": {
+"name": "ウェイクリー"
+},
+"Caliph": {
+"name": "カリフ"
+},
+"Wunkar": {
+"name": "ウンカー"
+},
+"Myrla": {
+"name": "マイル"
+},
+"Wappilka": {
+"name": "ワッピルカ"
+},
+"Yinkarnie": {
+"name": "インカーニー"
+},
+"Westmine": {
+"name": "ウェストミン"
+},
+"Stone Hut": {
+"name": "ストーン・ハット"
+},
+"Wirrabara (Closed)": {
+"name": "ウィラバラ"
+},
+"Gnuca": {
+"name": "ヌカ"
+},
+"Nalkain": {
+"name": "ナルケイン"
+},
+"Cowcowing": {
+"name": "カウカウイング"
+},
+"Dukin": {
+"name": "ドキン"
+},
+"Koorda": {
+"name": "コーダ"
+},
+"Narkal": {
+"name": "ナーカル"
+},
+"Gabbin": {
+"name": "ガビン"
+},
+"Mandiga": {
+"name": "マンディガ"
+},
+"Bencubbin": {
+"name": "ベンカビン"
+},
+"Marshal Rock": {
+"name": "マーシャル・ロック"
+},
+"Welbungin": {
+"name": "ウェルブンギン"
+},
+"Barbalin": {
+"name": "バーバリン"
+},
+"Mukinbudin": {
+"name": "ムキンブジン"
+},
+"Corrinthian": {
+"name": "コリンティアン"
+},
+"Perilya": {
+"name": "ペリリヤ"
+},
+"Campion": {
+"name": "キャンピオン"
+},
+"Warralakin": {
+"name": "ウォララキン"
+},
+"Weira": {
+"name": "ウェイラ"
+},
+"University Tram Stop": {
+"name": "大学・路面電車・ストップ"
+},
+"Art Gallery": {
+"name": "アート・ギャラリー"
+},
+"Adelaide Railway Station Tram Stop": {
+"name": "アデレード鉄道・路面電車・ストップ"
+},
+"Royal Adelaide Hospital": {
+"name": "ロイヤル・アデレード病院"
+},
+"Thebarton": {
+"name": "ザバートン"
+},
+"Bonython Park": {
+"name": "ボニソン・パーク"
+},
+"Entertainment Centre": {
+"name": "エンターテイメント・センター"
+},
+"Jetty Road (Stop 16)": {
+"name": "ジェティー・ロード"
+},
+"Brighton Road (Stop 15)": {
+"name": "ブライトン・ロード"
+},
+"Glenelg East (Stop 14)": {
+"name": "グレネルグ・イースト"
+},
+"Glengowrie": {
+"name": "グレンゴリー"
+},
+"Morphettville": {
+"name": "モルフェットビル"
+},
+"Plympton Park (Stop 11)": {
+"name": "プリンプトン・パーク"
+},
+"Marion Road": {
+"name": "マリオン・ロード"
+},
+"South Plympton (Stop 9)": {
+"name": "サウス・プリンプトン"
+},
+"Beckman Street (Stop 8)": {
+"name": "ベックマン・ストリート"
+},
+"Glandore (Stop 7)": {
+"name": "グランドア"
+},
+"South Road (Stop 6)": {
+"name": "サウス・ロード"
+},
+"Black Forest (Stop 5)": {
+"name": "ブラック・フォレスト"
+},
+"Forestville (Stop 4)": {
+"name": "フォレストビル"
+},
+"Goodwood Road (Stop 3)": {
+"name": "グッドウッド・ロード"
+},
+"Wayville (Stop 2)": {
+"name": "ウェービル"
+},
+"Greenhill Road (Stop 1)": {
+"name": "グリーンヒル・ロード"
+},
+"South Terrace": {
+"name": "サウス・テラス"
+},
+"City South": {
+"name": "シティ・サウス"
+},
+"Victoria Square /Tarndanyangga": {
+"name": "ヴィクトリア・スクエア〜ターンダニア"
+},
+"Pirie Street": {
+"name": "ピリー・ストリート"
+},
+"Rundle Mall Tram Stop": {
+"name": "ランドル・モール・路面電車・ストップ"
+},
+"Bunjil": {
+"name": "ブンジル"
+},
+"Buntine": {
+"name": "バンチン"
+},
+"Caron": {
+"name": "カロン"
+},
+"Curara": {
+"name": "キュララ"
+},
+"Dean": {
+"name": "ディーン"
+},
+"Dongara": {
+"name": "ドンガラ"
+},
+"Evaside": {
+"name": "エバサイド"
+},
+"Korbel": {
+"name": "コルベル"
+},
+"Korbelka": {
+"name": "コルベルカ"
+},
+"Latham": {
+"name": "ラタム"
+},
+"Maya": {
+"name": "マヤ"
+},
+"Meru": {
+"name": "メル"
+},
+"Nugadong": {
+"name": "ニュガドング"
+},
+"Old Geraldton railway station": {
+"name": "オールド・ジェラルトン・レールウェイ"
+},
+"Racecourse": {
+"name": "競馬場"
+},
+"Renison Goldfields Corporation": {
+"name": "レニゾン・ゴールドフィールズ・コーポレーション"
+},
+"Tomato loading zone": {
+"name": "トマト・ローディング・ゾーン"
+},
+"Ulva": {
+"name": "ウルバ"
+},
+"Utakarra Siding": {
+"name": "ユータカラ側線"
+},
+"Webberton": {
+"name": "ウェバートン"
+},
+"Wilroy": {
+"name": "ウィルロイ"
+},
+"Wolla Wolla": {
+"name": "ウォーラ・ウォーラ"
+},
+"Wonthella": {
+"name": "ウンセラ"
+},
+"Wubin": {
+"name": "ウビン"
+},
+"Wurarga": {
+"name": "ウラルガ"
+},
+"Yalgoo": {
+"name": "ヤルグー"
+},
+"Coongoo": {
+"name": "クーングー"
+},
+"Edah": {
+"name": "エダ"
+},
+"Munbinia": {
+"name": "マンビニア"
+},
+"Nokaning": {
+"name": "ノーカニング"
+},
+"Yoweragabbie": {
+"name": "ヤウェラガビー"
+},
+"Austin": {
+"name": "オースティン"
+},
+"Day Dawn": {
+"name": "デイ・ダウン"
+},
+"Lennonville": {
+"name": "レノンビル"
+},
+"Moyagee": {
+"name": "モヤジー"
+},
+"Nallan": {
+"name": "ナラン"
+},
+"Wandarrie": {
+"name": "ワンダリー"
+},
+"Carlindi": {
+"name": "カーリンディ"
+},
+"Nannine": {
+"name": "ナニン"
+},
+"Pippingarra": {
+"name": "ピピンガラ"
+},
+"Popes Hill": {
+"name": "ポープス・ヒル"
+},
+"Pundano": {
+"name": "パンダノ"
+},
+"Stake Well": {
+"name": "ステーク・ウェル"
+},
+"Strelley": {
+"name": "ストレリー"
+},
+"Tuckanarra": {
+"name": "タッカーラ"
+},
+"Yaloginda": {
+"name": "ヤロジンダ"
+},
+"Coongan": {
+"name": "クットガン"
+},
+"George Creek": {
+"name": "ジョージ・クリーク"
+},
+"Gnaweeda": {
+"name": "グナウィーダ"
+},
+"Lake Brown": {
+"name": "レイク・ブラウン"
+},
+"Pinpin": {
+"name": "ピンピン"
+},
+"Port Headland Road Board Siding": {
+"name": "ポート・ヘッドランド・ロード・ボード側線"
+},
+"Richardson": {
+"name": "リチャードン"
+},
+"Shaw River": {
+"name": "ショー・リバー"
+},
+"Warralong": {
+"name": "ウォラロング"
+},
+"Eginbah": {
+"name": "エジンバー"
+},
+"Marble Bar": {
+"name": "マーブル・バー"
+},
+"Yaganoo": {
+"name": "ヤガヌー"
+},
+"Paroo": {
+"name": "パルー"
+},
+"Warrachuppin": {
+"name": "ウォラチャッピン"
+},
+"Belka": {
+"name": "ベルカ"
+},
+"Jura": {
+"name": "ジュラ"
+},
+"Collgar": {
+"name": "コルガー"
+},
+"Norpa": {
+"name": "ノーパ"
+},
+"Koonadgin": {
+"name": "クーナジン"
+},
+"Boodarockin": {
+"name": "ブーダロッキン"
+},
+"58 Mile": {
+"name": "58・マイル"
+},
+"Abbartoir": {
+"name": "アブバルトワール"
+},
+"Adelaide River North": {
+"name": "アデレード・リバー・ノース"
+},
+"Baladjie": {
+"name": "バラッジ"
+},
+"Ballast Siding": {
+"name": "バラスト側線"
+},
+"Batchelor": {
+"name": "バッチェラー"
+},
+"Boomleera Siding": {
+"name": "ブームリアラ側線"
+},
+"Bridge Creek": {
+"name": "ブリッジ・クリーク"
+},
+"Firdan": {
+"name": "ファーダン"
+},
+"Kanyaka": {
+"name": "カニアカ"
+},
+"Miller Siding": {
+"name": "ミラー側線"
+},
+"Noonamah": {
+"name": "ヌーナマー"
+},
+"RAAF Siding": {
+"name": "RAAF側線"
+},
+"Rum Jungle Siding": {
+"name": "ラム・ジャングル側線"
+},
+"Snake Creek": {
+"name": "スネーク・クリーク"
+},
+"Stapleton": {
+"name": "スタプレトン"
+},
+"Winnellie siding": {
+"name": "ウィネリー・サイディング"
+},
+"Blain Siding": {
+"name": "ブレーン側線"
+},
+"Collins Siding": {
+"name": "コリンズ側線"
+},
+"Elsey": {
+"name": "エルセイ"
+},
+"Emungalan": {
+"name": "エマンガラン"
+},
+"Frances Creek": {
+"name": "フランス・クリーク"
+},
+"Lady Alice Camp": {
+"name": "レディー・アリス・キャンプ"
+},
+"Marranboy": {
+"name": "マランボーイ"
+},
+"Mataranka": {
+"name": "マタランカ"
+},
+"Narla": {
+"name": "ナルラ"
+},
+"Roney": {
+"name": "ロニー"
+},
+"Tindal": {
+"name": "チンダル"
+},
+"Bullfinch": {
+"name": "ブルフィンチ"
+},
+"Hobler": {
+"name": "ホブラー"
+},
+"Birdum": {
+"name": "バーダム"
+},
+"Larrimah": {
+"name": "ラリマー"
+},
+"WWII Goods Transfer": {
+"name": "WWII・グッズ・トランスファー"
+},
+"Hawks Nest": {
+"name": "ホークス・ネスト"
+},
+"Laverton": {
+"name": "レーバートン"
+},
+"Mount Morgans": {
+"name": "マウント・モルガンス"
+},
+"Myamin": {
+"name": "ミアミン"
+},
+"Abbortoirs Siding": {
+"name": "アブボルトワース側線"
+},
+"Broad Arrow": {
+"name": "ブロード・アロー"
+},
+"Bundooma": {
+"name": "バンドーマ"
+},
+"Deep Well": {
+"name": "ディープ・ウェル"
+},
+"Ewaninga": {
+"name": "イワニンガ"
+},
+"Maryvale": {
+"name": "マリバール"
+},
+"Mount Ertwa": {
+"name": "マウント・アートウォ"
+},
+"Rodinga": {
+"name": "ロディンガ"
+},
+"Crown Point": {
+"name": "クラウン・ポイント"
+},
+"Duffield": {
+"name": "ダフィールド"
+},
+"Engoordina": {
+"name": "エングーディナ"
+},
+"Finke Stockyards": {
+"name": "フィンキ・ストックヤーズ"
+},
+"Mount Squire": {
+"name": "マウント・スカイヤ"
+},
+"Musgrave": {
+"name": "マスグレーブ"
+},
+"Rumbalara": {
+"name": "ルンバララ"
+},
+"Abminga": {
+"name": "アブミンガ"
+},
+"Alberga": {
+"name": "アルベルガ"
+},
+"Algebuckina": {
+"name": "アルジブクイナ"
+},
+"Bloods Creek": {
+"name": "ブラッズ・クリーク"
+},
+"Ilbunga": {
+"name": "イルブンガ"
+},
+"Kanowna": {
+"name": "カノーナ"
+},
+"Kurramia": {
+"name": "クラミア"
+},
+"Macumba": {
+"name": "マクンバ"
+},
+"Mount Rebecca": {
+"name": "マウント・レベッカ"
+},
+"Mount Sarah": {
+"name": "マウント・サラー"
+},
+"North Creek": {
+"name": "ノース・クリーク"
+},
+"Oodnadatta": {
+"name": "ウドナダッタ"
+},
+"Pedirka": {
+"name": "ペディルカ"
+},
+"Todmorten": {
+"name": "トドモルテン"
+},
+"Wall Creek": {
+"name": "ウォール・クリーク"
+},
+"Wire Creek": {
+"name": "ワイヤー・クリーク"
+},
+"Anna Creek": {
+"name": "アンナ・クリーク"
+},
+"Beresford": {
+"name": "ベレスフォード"
+},
+"Boorthanna": {
+"name": "ブートハンナ"
+},
+"Box Creek": {
+"name": "ボックス・クリーク"
+},
+"Douglas": {
+"name": "ダグラス"
+},
+"Duff Creek": {
+"name": "ダフ・クリーク"
+},
+"Irrappatana": {
+"name": "イラパタナ"
+},
+"Karonie": {
+"name": "カロニー"
+},
+"Peake Creek": {
+"name": "ピーク・クリーク"
+},
+"Strangways Siding": {
+"name": "ストラングウェイズ側線"
+},
+"Warrina": {
+"name": "ウォリーナ"
+},
+"William Creek": {
+"name": "ウィリアム・クリーク"
+},
+"913 Mile Siding": {
+"name": "913・マイル側線"
+},
+"Alberrie Creek": {
+"name": "アルベリー・クリーク"
+},
+"Beltana": {
+"name": "ベルタナ"
+},
+"Bopeechee": {
+"name": "ボピーチー"
+},
+"Brachina": {
+"name": "ブラチーナ"
+},
+"Callanna Siding": {
+"name": "カランナ側線"
+},
+"Coward Springs Station": {
+"name": "カワード・スプリングス"
+},
+"Curdimurka": {
+"name": "カーディムーカ"
+},
+"Edeowie": {
+"name": "エデオウィー"
+},
+"Lake Eyre": {
+"name": "レイク・アイヤ"
+},
+"Lyndhurst": {
+"name": "リンダースト"
+},
+"Margaret": {
+"name": "マーガレット"
+},
+"Mern Merna": {
+"name": "マーン・メルナ"
+},
+"Mernmerna Fettlers Cottages": {
+"name": "マーンメルナ・フェトラーズ・コッテージ"
+},
+"Mundowdna": {
+"name": "マンダウドナ"
+},
+"Nilpena": {
+"name": "ニルペナ"
+},
+"Nilpena Station": {
+"name": "ニルペナ"
+},
+"Puttapa": {
+"name": "プッタパ"
+},
+"Telford": {
+"name": "テルフォード"
+},
+"Wangianna": {
+"name": "ウォンジャナ"
+},
+"Wirrawilla": {
+"name": "ウィラウイラ"
+},
+"Witchelina Siding": {
+"name": "ウィッチェリナ側線"
+},
+"Tandegin": {
+"name": "タンデジン"
+},
+"Boolcunda East": {
+"name": "ブールカンダ・イースト"
+},
+"Carrieton": {
+"name": "カリエトン"
+},
+"Chillundie": {
+"name": "チルンディー"
+},
+"Chinbingina": {
+"name": "チンビンギナ"
+},
+"Gordon": {
+"name": "ゴードン"
+},
+"Hawker": {
+"name": "ホーカー"
+},
+"Hookina": {
+"name": "フッキナ"
+},
+"Mudamuckla": {
+"name": "ムダマックラ"
+},
+"Pimnaacla": {
+"name": "ピムナークラ"
+},
+"Puntabie": {
+"name": "パンタビー"
+},
+"Willochra": {
+"name": "ウィロクラ"
+},
+"Wilson": {
+"name": "ウィルソン"
+},
+"Muntadgin CBH": {
+"name": "マンタジン・CBH"
+},
+"Muntadgin": {
+"name": "マンタジン"
+},
+"Andrews": {
+"name": "アンドリューズ"
+},
+"Auburn": {
+"name": "オーバーン"
+},
+"Bagot Well": {
+"name": "バゴット・ウェル"
+},
+"Barinia": {
+"name": "バリニア"
+},
+"Berri": {
+"name": "ベリー"
+},
+"Calperum Siding": {
+"name": "カルペラム側線"
+},
+"Capietha‎": {
+"name": "カピータ"
+},
+"Clare": {
+"name": "クレア"
+},
+"Cowan": {
+"name": "カワン"
+},
+"Eurelia": {
+"name": "ユーレリア"
+},
+"Farrell Flat": {
+"name": "ファレル・フラット"
+},
+"Glossop": {
+"name": "グロソップ"
+},
+"Hallett": {
+"name": "ハレット"
+},
+"Hansborough": {
+"name": "ハンズボラフ"
+},
+"Hilltown": {
+"name": "ヒルタウン"
+},
+"Karcultaby": {
+"name": "カルカルタビー"
+},
+"Kopi": {
+"name": "コピー"
+},
+"Leasingham": {
+"name": "リージンガム"
+},
+"McLachlan": {
+"name": "ムカチラン"
+},
+"Merildin": {
+"name": "メリルディン"
+},
+"Milkurri": {
+"name": "ミルクライ"
+},
+"Minnipa": {
+"name": "ミニパ"
+},
+"Morgan": {
+"name": "モルガン"
+},
+"Peachna": {
+"name": "ピークナ"
+},
+"Penwortham": {
+"name": "ペンワートハム"
+},
+"Pinbong": {
+"name": "ピンボン"
+},
+"Pygery": {
+"name": "パイガリー"
+},
+"Rhynie": {
+"name": "リニー"
+},
+"Riverland Siding": {
+"name": "リバーランド側線"
+},
+"Spalding": {
+"name": "スポルディング"
+},
+"Undalya": {
+"name": "アンダリヤ"
+},
+"Warrachie": {
+"name": "ウォラチー"
+},
+"Warramboo": {
+"name": "ウォラム"
+},
+"Watervale": {
+"name": "ウォーターバール"
+},
+"White Hut": {
+"name": "ホワイト・ハット"
+},
+"Yandiah": {
+"name": "ヤンディア"
+},
+"Yaninee": {
+"name": "ヤニニー"
+},
+"Yantanabie": {
+"name": "ヤンタナビー"
+},
+"Yongala": {
+"name": "ヨンガラ"
+},
+"Cramphorne": {
+"name": "クランフォーン"
+},
+"Angaston": {
+"name": "アンガストン"
+},
+"Balhannah": {
+"name": "バルハンナー"
+},
+"Beachport": {
+"name": "ビーチポート"
+},
+"Beete": {
+"name": "ビート"
+},
+"Binnum": {
+"name": "ビンナム"
+},
+"Birdwood": {
+"name": "バードウッド"
+},
+"Coomaba": {
+"name": "クーマバ"
+},
+"Coonawarra": {
+"name": "クーナウォラ"
+},
+"Crane Road Halt": {
+"name": "クレーン・ロード・停留所"
+},
+"Francis": {
+"name": "フランシス"
+},
+"Gemmells": {
+"name": "ゲンルズ"
+},
+"Hynam": {
+"name": "ヒナム"
+},
+"Kalangadoo": {
+"name": "カランガドゥ"
+},
+"Kaldow": {
+"name": "カルドー"
+},
+"Kapinnie": {
+"name": "カピニー"
+},
+"Karkoo": {
+"name": "カルクー"
+},
+"Kiana halt": {
+"name": "キャイアナ・ハルト"
+},
+"Kingston": {
+"name": "キングストン"
+},
+"Kybybolite": {
+"name": "キビイボライト"
+},
+"Lucindale": {
+"name": "ルシンダール"
+},
+"Milkappa Road Halt": {
+"name": "ミルカッパ・ロード・停留所"
+},
+"Mount Hope": {
+"name": "マウント・ホープ"
+},
+"Mount Pleasant": {
+"name": "マウント・プレザント"
+},
+"Mt Torrens": {
+"name": "マウント・トレンズ"
+},
+"Muralappie Halt": {
+"name": "ムララッピー・停留所"
+},
+"Murapena Sidings": {
+"name": "ムラペナ・サイディングス"
+},
+"Naracoorte": {
+"name": "ナラコート"
+},
+"Narcoonah halt": {
+"name": "ナルクーナ・ハルト"
+},
+"Ningana": {
+"name": "ニンガナ"
+},
+"Nonedia": {
+"name": "ノネディア"
+},
+"Penola": {
+"name": "ペノラ"
+},
+"Roseworthy": {
+"name": "ローズワーシー"
+},
+"Struan": {
+"name": "ストラン"
+},
+"Wandilo": {
+"name": "ワンディロ"
+},
+"Wasleys": {
+"name": "ウォスレイズ"
+},
+"Wolseley": {
+"name": "ウルセリー"
+},
+"Yeltukka‎": {
+"name": "イェルトッカ"
+},
+"Truslove": {
+"name": "トラスローブ"
+},
+"Wogarl": {
+"name": "ウォガール"
+},
+"Wadderin": {
+"name": "ワデリン"
+},
+"Bruce Rock": {
+"name": "ブルース・ロック"
+},
+"Narembeen": {
+"name": "ナレンビーン"
+},
+"Emu Hill": {
+"name": "エム・ヒル"
+},
+"Eujinyn": {
+"name": "ユージニン"
+},
+"Yalbarrin": {
+"name": "ヤルバリン"
+},
+"Yarding": {
+"name": "ヤーディング"
+},
+"Ardath": {
+"name": "アーダス"
+},
+"Erikin": {
+"name": "エリキン"
+},
+"Shackleton": {
+"name": "シャックレトン"
+},
+"Kwolyin": {
+"name": "クーリン"
+},
+"Pantapin": {
+"name": "パンタピン"
+},
+"Babakin": {
+"name": "バーバキン"
+},
+"Badjaling": {
+"name": "バッジャリング"
+},
+"Yoting": {
+"name": "ヨーティング"
+},
+"Hedges": {
+"name": "ヘジズ"
+},
+"Ainsworth": {
+"name": "エインソース"
+},
+"South Kumminin": {
+"name": "サウス・クミニン"
+},
+"Billaricay": {
+"name": "ビラリケイ"
+},
+"Bilbarin": {
+"name": "ビルバリン"
+},
+"Nornakin": {
+"name": "ノーナキン"
+},
+"Bendering": {
+"name": "ベンダリング"
+},
+"Notting": {
+"name": "ノッティング"
+},
+"Corrigin": {
+"name": "コリジン"
+},
+"Kondinin": {
+"name": "コンディニン"
+},
+"Collier": {
+"name": "コリア"
+},
+"Cordingup": {
+"name": "コーディングアップ"
+},
+"Desmond": {
+"name": "デスモンド"
+},
+"Kundip": {
+"name": "クンディップ"
+},
+"Ravensthorpe": {
+"name": "ラベンストープ"
+},
+"Gnarming": {
+"name": "グナミング"
+},
+"Hopetoun": {
+"name": "ホペタウン"
+},
+"Hopetoun Station": {
+"name": "ホペタウン"
+},
+"Kulin": {
+"name": "クリン"
+},
+"South Kulin": {
+"name": "サウス・クリン"
+},
+"Dilling": {
+"name": "ダイリング"
+},
+"Kunjin": {
+"name": "クンジン"
+},
+"Jitarning": {
+"name": "ジターニング"
+},
+"Bullaring": {
+"name": "バレーリング"
+},
+"Stretton": {
+"name": "ストレットン"
+},
+"Traysurin": {
+"name": "トライズリン"
+},
+"Dudinin": {
+"name": "ダイニニン"
+},
+"Chinocup": {
+"name": "チノカップ"
+},
+"Pingrup": {
+"name": "ピングループ"
+},
+"Pingrup (Historical)": {
+"name": "ピングループ"
+},
+"Harrismith": {
+"name": "ハリスミス"
+},
+"Kuringup": {
+"name": "クリングアップ"
+},
+"Tincurrin": {
+"name": "チンカリン"
+},
+"Cuthbert": {
+"name": "カスバート"
+},
+"Ewlyamartup": {
+"name": "イーリアマート"
+},
+"Gledhow": {
+"name": "グルドホー"
+},
+"Hortons": {
+"name": "ホートンズ"
+},
+"Kronkup": {
+"name": "クロンクアップ"
+},
+"Kwakkalup": {
+"name": "クワッカルップ"
+},
+"Kwiajup": {
+"name": "クイアジャップ"
+},
+"Lake Matilda": {
+"name": "レイク・マチルダ"
+},
+"Tennessee": {
+"name": "テネシー"
+},
+"Torbay": {
+"name": "ターベイ"
+},
+"Wilgie Hill": {
+"name": "ウィルギー・ヒル"
+},
+"Yonga": {
+"name": "ヨンガ"
+},
+"Youngs": {
+"name": "ヤングス"
+},
+"Cherryrup": {
+"name": "チェリアップ"
+},
+"Denmark": {
+"name": "デンマーク"
+},
+"Hallowell": {
+"name": "ハロウェル"
+},
+"Hay": {
+"name": "ヘイ"
+},
+"Mount Mcleod": {
+"name": "マウント・ムレオド"
+},
+"Rudgyard": {
+"name": "ラッジヤード"
+},
+"Springdale": {
+"name": "スプリングダール"
+},
+"Tudor": {
+"name": "チュードル"
+},
+"Kordabup": {
+"name": "コルダブ"
+},
+"William Bay": {
+"name": "ウィリアム・ベイ"
+},
+"Wedin": {
+"name": "ウェディン"
+},
+"Toolibin": {
+"name": "ツーリビン"
+},
+"Yealering": {
+"name": "イーラリング"
+},
+"Nomans Lake": {
+"name": "ノマンズ・レイク"
+},
+"Malyalling": {
+"name": "マリーリング"
+},
+"Wickepin": {
+"name": "ウィッケピン"
+},
+"Wickepin CBH": {
+"name": "ウィッケピン・CBH"
+},
+"Owingup": {
+"name": "オーイングープ"
+},
+"Ockley": {
+"name": "オクレイ"
+},
+"Dangin": {
+"name": "ダンジン"
+},
+"Dulbelling": {
+"name": "ダルベリング"
+},
+"Yilliminning": {
+"name": "イリミニング"
+},
+"Alco": {
+"name": "アルコ"
+},
+"Amherst Road": {
+"name": "アミュースト・ロード"
+},
+"Amphion": {
+"name": "アンフィオン"
+},
+"Bakers Hill": {
+"name": "ベーカーズ・ヒル"
+},
+"Balingup": {
+"name": "バリングアップ"
+},
+"Balkuling": {
+"name": "バルクリング"
+},
+"Barronhurst": {
+"name": "バロンハースト"
+},
+"Beechina": {
+"name": "ビーチナ"
+},
+"Bennelaking": {
+"name": "ベンネレーキング"
+},
+"Bibilup": {
+"name": "ビビルアップ"
+},
+"Bibra Lake": {
+"name": "バイブラ・レイク"
+},
+"Bokal": {
+"name": "ボーカル"
+},
+"Boolading": {
+"name": "ブーレーディング"
+},
+"Boundain": {
+"name": "バウンデイン"
+},
+"Boya": {
+"name": "ボヤ"
+},
+"Bramley": {
+"name": "ブラムレー"
+},
+"Bridgetown": {
+"name": "ブリッジタウン"
+},
+"Bullsbrook": {
+"name": "バルスブルック"
+},
+"Burges": {
+"name": "バージュ"
+},
+"Busselton": {
+"name": "ビュセルトン"
+},
+"Busselton Railway Yards": {
+"name": "ビュセルトン鉄道・ヤーズ"
+},
+"Cambay": {
+"name": "キャンベイ"
+},
+"Capel": {
+"name": "カペル"
+},
+"Capercup": {
+"name": "ケーパーカップ"
+},
+"Cardiff": {
+"name": "カーディフ"
+},
+"Carmel": {
+"name": "カルメル"
+},
+"Cattlerick": {
+"name": "カトルリック"
+},
+"Chadoora": {
+"name": "チャドーラ"
+},
+"Chandala junction": {
+"name": "シャンダラ・ジャンクション"
+},
+"Chidlow": {
+"name": "チッドロー"
+},
+"Claymore": {
+"name": "クレイモア"
+},
+"Coates": {
+"name": "コーツ"
+},
+"Collie Burn": {
+"name": "コリー・バーン"
+},
+"Collins": {
+"name": "コリンズ"
+},
+"Coogee": {
+"name": "クージー"
+},
+"Cordering": {
+"name": "コーダリング"
+},
+"Cordering ballast siding": {
+"name": "コーダリング・バラスト・サイディング"
+},
+"Cowcher": {
+"name": "カウチャー"
+},
+"Curtis": {
+"name": "カーティス"
+},
+"Dellerton": {
+"name": "デレルトン"
+},
+"Dellyanine": {
+"name": "デリアニン"
+},
+"Delta Mine": {
+"name": "デルタ・マイン"
+},
+"Diamond Tree": {
+"name": "ダイアモンド・ツリー"
+},
+"Doconing": {
+"name": "ドコニング"
+},
+"Dombakup": {
+"name": "ドンバックアップ"
+},
+"Duranillin": {
+"name": "デュラニリン"
+},
+"East Arthur": {
+"name": "イースト・アースアー"
+},
+"Eastbrook": {
+"name": "イーストブルック"
+},
+"Elgin": {
+"name": "エルギン"
+},
+"Fmr Barracks": {
+"name": "ファー・バラックス"
+},
+"Forrestdale": {
+"name": "フォレストダール"
+},
+"Geeralying": {
+"name": "ジェラリング"
+},
+"Gibbs": {
+"name": "ギブス"
+},
+"Gilgering": {
+"name": "ギルガリング"
+},
+"Glen Forrest": {
+"name": "グレン・フォレスト"
+},
+"Glenlynn": {
+"name": "グレンリン"
+},
+"Greenhills": {
+"name": "グリーンヒルス"
+},
+"Hakea": {
+"name": "ヘイクア"
+},
+"Hamelin Bay": {
+"name": "ハムリン・ベイ"
+},
+"Helena Vale Racecourse": {
+"name": "ヘレナ・ベール・競馬場"
+},
+"Hester": {
+"name": "ヘスター"
+},
+"Hillman": {
+"name": "ヒルマン"
+},
+"Hotham": {
+"name": "ホタム"
+},
+"Hovea": {
+"name": "ホビー"
+},
+"Inglehope": {
+"name": "イングルホープ"
+},
+"Jacobs Well": {
+"name": "ジャコブス・ウェル"
+},
+"James's Crossing (Closed)": {
+"name": "ジェームズズ・クロッシング"
+},
+"Jardee": {
+"name": "ジャーディー"
+},
+"Jarrahwood": {
+"name": "ジャラフード"
+},
+"Kardo Mordo": {
+"name": "カルド・モルド"
+},
+"Kauring": {
+"name": "コーリング"
+},
+"Koojedda": {
+"name": "クージェダ"
+},
+"Koongamia": {
+"name": "クーンガミア"
+},
+"Kylie": {
+"name": "カイリー"
+},
+"Lacey Siding": {
+"name": "レーシー側線"
+},
+"Lambert Siding": {
+"name": "ランバート側線"
+},
+"Ludlow": {
+"name": "ラドロー"
+},
+"Lyall": {
+"name": "リアル"
+},
+"Mackie": {
+"name": "マッキー"
+},
+"Mahogany Creek": {
+"name": "マホガニー・クリーク"
+},
+"Manjimup": {
+"name": "マンジムアップ"
+},
+"Marks": {
+"name": "マークス"
+},
+"Marley Pool": {
+"name": "マーレー・プール"
+},
+"Mawson": {
+"name": "モーソン"
+},
+"Middle Swan": {
+"name": "ミドル・スワン"
+},
+"Midland Junction": {
+"name": "ミッドランド・ジャンクション"
+},
+"Mokine": {
+"name": "モキン"
+},
+"Mooliabeenee": {
+"name": "ムーリアビーニー"
+},
+"Mount Harley": {
+"name": "マウント・ハーレー"
+},
+"Mt Helena": {
+"name": "マウント・ヘレナ"
+},
+"Muja": {
+"name": "ムジャ"
+},
+"Muja Power Station": {
+"name": "ムジャ・パワー"
+},
+"Mundaring": {
+"name": "マンダリング"
+},
+"Mundaring Weir": {
+"name": "マンダリング・ウェア"
+},
+"Nannup": {
+"name": "ナンナップ"
+},
+"Nannup Town": {
+"name": "ナンナップ・タウン"
+},
+"Narawara": {
+"name": "ナラワラ"
+},
+"No. 2 pumping station": {
+"name": "ノー・2・パンピング"
+},
+"Nornalup": {
+"name": "ノーナルアルプ"
+},
+"Northcliffe": {
+"name": "ノースクリフ"
+},
+"Nyaania": {
+"name": "ニアニア"
+},
+"Old Northam Railway Station": {
+"name": "オールド・ノーサム"
+},
+"Palgarup": {
+"name": "パルガルップ"
+},
+"Parkerville": {
+"name": "パーカービル"
+},
+"Penrith": {
+"name": "ペンリス"
+},
+"Pindalup": {
+"name": "ピンダル"
+},
+"Portagabra": {
+"name": "ポルタガブラ"
+},
+"Quangallin": {
+"name": "クォンガリン"
+},
+"Quilergup": {
+"name": "キラーグ"
+},
+"Ranford": {
+"name": "ランフォード"
+},
+"Rickeys": {
+"name": "リキーズ"
+},
+"Ruabon": {
+"name": "ルアボン"
+},
+"Sawyers Valley": {
+"name": "ソーヤーズ・バレー"
+},
+"Sextons Siding": {
+"name": "セクストン側線"
+},
+"Spencers Brook": {
+"name": "スペンサーズ・ブルック"
+},
+"Swan View": {
+"name": "スワン・ビュー"
+},
+"Taylors Crossing": {
+"name": "テイラーズ・クロッシング"
+},
+"Terry": {
+"name": "テリー"
+},
+"Tutunup": {
+"name": "トチュンアップ"
+},
+"Upper Swan": {
+"name": "アッパー・スワン"
+},
+"Upper Swan Standard Gauge Storage Depot": {
+"name": "アッパー・スワン・スタンダード・ゲージ・ストレージ・デポット"
+},
+"Warren Bridge": {
+"name": "ウォーレン・ブリッジ"
+},
+"Werribee": {
+"name": "ウェリビー"
+},
+"Western Mine Number 2": {
+"name": "ウェスタン・マイン・ナンバー・2"
+},
+"Westfield": {
+"name": "ウェストフィールド"
+},
+"Weston Road": {
+"name": "ウェストン・ロード"
+},
+"Wilgarrup": {
+"name": "ウィルガラップ"
+},
+"Wonnerup": {
+"name": "ワンネル"
+},
+"Wonyil": {
+"name": "ワニール"
+},
+"Wooroloo": {
+"name": "ウーロールー"
+},
+"Wuraming": {
+"name": "ウレーミング"
+},
+"Yeaferup": {
+"name": "イーファーン"
+},
+"Yoganup": {
+"name": "ヨガナップ"
+},
+"Yokain": {
+"name": "ヨーケイン"
+},
+"Yornup": {
+"name": "ヨーンアップ"
+},
+"Yornup ballast siding": {
+"name": "ヨーンアップ・バラスト・サイディング"
+},
+"Narngulu East": {
+"name": "ナルヌル・イースト"
+},
+"Morawa CBH": {
+"name": "モラワ・CBH"
+},
+"Perenjori": {
+"name": "ペレンジョリ"
+},
+"Adelaide": {
+"name": "アデレード"
+},
+"Black Swamp": {
+"name": "ブラック・スワンプ"
+},
+"Currency Creek": {
+"name": "カレンシー・クリーク"
+},
+"Strathalbyn": {
+"name": "ストラタルビン"
+},
+"Ambania": {
+"name": "アンバニア"
+},
+"Armadale": {
+"name": "アーマデール"
+},
+"Bowgada": {
+"name": "ボーガーダ"
+},
+"Bowgada North": {
+"name": "ボーガーダ・ノース"
+},
+"Boyanup": {
+"name": "ボヤンアップ"
+},
+"Bringo": {
+"name": "ブリンゴ"
+},
+"Bunbury Terminal": {
+"name": "バンバリー・ターミナル"
+},
+"Burekup": {
+"name": "ビューレクアップ"
+},
+"Canna": {
+"name": "カンナ"
+},
+"Eradu": {
+"name": "エラジュ"
+},
+"Grants": {
+"name": "グランツ"
+},
+"Gutha": {
+"name": "グータ"
+},
+"Indarra": {
+"name": "インダラ"
+},
+"Jumperkine": {
+"name": "ジャンパキン"
+},
+"Keysbrook": {
+"name": "キースブルック"
+},
+"Kojarena": {
+"name": "コジャレナ"
+},
+"Koolanooka": {
+"name": "クーラヌカ"
+},
+"Leda": {
+"name": "レダ"
+},
+"Mardella": {
+"name": "マーデラ"
+},
+"Moonyoonooka": {
+"name": "ムーニーウン"
+},
+"Morawa": {
+"name": "モラワ"
+},
+"Mullewa": {
+"name": "ムールワ"
+},
+"Nola": {
+"name": "ノーラ"
+},
+"Northern Gully": {
+"name": "ノーザン・ガリー"
+},
+"Pintharuka": {
+"name": "ピンタルカ"
+},
+"Serpentine": {
+"name": "セルペンチン"
+},
+"Success Harbour": {
+"name": "サクセス・ハーバー"
+},
+"Sullivan": {
+"name": "スリバン"
+},
+"Tardun": {
+"name": "ターダン"
+},
+"Tenindewa": {
+"name": "テニンドワ"
+},
+"The Esplanade": {
+"name": "ザ・エスプラネード"
+},
+"Waterloo": {
+"name": "ウォータールー"
+},
+"Wicherina": {
+"name": "ウィッケリナ"
+},
+"Wungong": {
+"name": "ワンゴン"
+}
+},
+"drop": [],
+"assign": [],
+"addRaw": []
+}
