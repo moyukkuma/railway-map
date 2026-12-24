@@ -1,0 +1,19 @@
+name: 島と小さな国の抜き出し（作業用）
+on:
+  push:
+    branches: [extract]
+    paths: ['.github/workflows/isl.yml']
+permissions:
+  contents: write
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: extract}
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq osmium-tool
+          mkdir -p extract; python3 -u tools_x/isl.py 2>&1 | tee extract/isl-log.txt
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f extract/isl*; git commit -m "島の抜き出し"; for i in 1 2 3 4; do git pull --rebase origin extract && git push origin HEAD:extract && break; sleep 5; done
+# 1
