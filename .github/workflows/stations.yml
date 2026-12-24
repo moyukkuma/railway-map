@@ -1,0 +1,19 @@
+name: 廃駅・計画駅の抜き出し（作業用）
+on:
+  push:
+    branches: [extract]
+    paths: ['.github/workflows/stations.yml']
+permissions:
+  contents: write
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, max-parallel: 2, matrix: {k: [osm, wd]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: extract}
+      - run: |
+          mkdir -p extract; python3 -u tools_x/st.py ${{ matrix.k }}
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f extract/st-*.json; git commit -m "駅の抜き出し ${{ matrix.k }}"; for i in 1 2 3 4; do git pull --rebase origin extract && git push origin HEAD:extract && break; sleep 5; done
+# 1
