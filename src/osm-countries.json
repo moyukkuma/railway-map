@@ -873,23 +873,20 @@
   "url": "https://download.geofabrik.de/south-america/guyana-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "areaStations": true,
-  "hold": true
+  "areaStations": true
  },
  "sr": {
   "name": "スリナム",
   "url": "https://download.geofabrik.de/south-america/suriname-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "areaStations": true,
-  "hold": true
+  "areaStations": true
  },
  "gf": {
   "name": "フランス領ギアナ",
   "url": "https://download.geofabrik.de/europe/france/guyane-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "areaStations": true,
-  "hold": true
+  "areaStations": true
  }
 }
