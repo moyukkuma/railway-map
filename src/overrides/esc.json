@@ -1,0 +1,176 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"L1": {
+"name": "テネリフェの新しい電車の計画",
+"color": "#b07a4a",
+"text": "テネリフェ島の路面電車を延ばす計画です。",
+"src": [
+[
+"Rail transport in Spain - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Spain"
+]
+]
+},
+"L2": {
+"name": "テネリフェの新しい電車の計画",
+"color": "#b07a4a",
+"text": "テネリフェ島の路面電車を延ばす計画です。",
+"src": [
+[
+"Rail transport in Spain - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Spain"
+]
+]
+},
+"L4": {
+"name": "テネリフェの新しい電車の計画",
+"color": "#b07a4a",
+"text": "テネリフェ島の路面電車を延ばす計画です。",
+"src": [
+[
+"Rail transport in Spain - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Spain"
+]
+]
+},
+"Linea 2": {
+"name": "テネリフェの新しい電車の計画",
+"color": "#b07a4a",
+"text": "テネリフェ島の路面電車を延ばす計画です。",
+"src": [
+[
+"Rail transport in Spain - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Spain"
+]
+]
+},
+"テネリフェ|tram|L1": {
+"name": "テネリフェ 路面電車 L1線",
+"color": "#915a30",
+"text": "乗りかえ〜ラ・トリニダドを走ります。2007年に開業した、カナリア諸島の路面電車です。サンタ・クルスとラ・ラグーナを結びます。",
+"src": [
+[
+"Rail transport in Spain - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Spain"
+]
+]
+},
+"テネリフェ|tram|T2": {
+"name": "テネリフェ 路面電車 T2線",
+"color": "#9c1b82",
+"text": "ティンセル〜ラ・クエスタを走ります。2007年に開業した、カナリア諸島の路面電車です。サンタ・クルスとラ・ラグーナを結びます。",
+"src": [
+[
+"Rail transport in Spain - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Spain"
+]
+]
+},
+"テネリフェ|tram|Tranvia Línea 2": {
+"name": "テネリフェ 路面電車 トランヴィア・リネア・2",
+"color": "#4e762c",
+"text": "ラ・クエスタ〜ティンセルを走ります。2007年に開業した、カナリア諸島の路面電車です。サンタ・クルスとラ・ラグーナを結びます。",
+"src": [
+[
+"Rail transport in Spain - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Spain"
+]
+]
+},
+"テネリフェ|tram|Tranvía Línea 1": {
+"name": "テネリフェ 路面電車 トランヴィア・リネア・1",
+"color": "#697e24",
+"text": "ラ・トリニダド〜乗りかえを走ります。2007年に開業した、カナリア諸島の路面電車です。サンタ・クルスとラ・ラグーナを結びます。",
+"src": [
+[
+"Rail transport in Spain - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Spain"
+]
+]
+}
+},
+"stations": {
+"Tíncer": {
+"name": "ティンセル"
+},
+"Intercambiador": {
+"name": "乗りかえ"
+},
+"Fundación": {
+"name": "フンダシオン"
+},
+"Teatro Guimerá": {
+"name": "テアトロ・ギメラ"
+},
+"Weyler": {
+"name": "ウエイレル"
+},
+"La Paz": {
+"name": "ラ・パス"
+},
+"Puente Zurita": {
+"name": "プエンテ・スリタ"
+},
+"Cruz del Señor": {
+"name": "クルス・デル・セニョル"
+},
+"Conservatorio": {
+"name": "コンセルバトリオ"
+},
+"Chimisay": {
+"name": "チミサイ"
+},
+"Príncipes de España": {
+"name": "プリンシペス・デ・エスパニャ"
+},
+"Hospital La Candelaria": {
+"name": "ラ・カンデラリア病院"
+},
+"Taco": {
+"name": "タコ"
+},
+"El Cardonal": {
+"name": "エル・カルドナル"
+},
+"Hospital Universitario": {
+"name": "ウニベルシタリオ病院"
+},
+"Las Mantecas": {
+"name": "ラス・マンテカス"
+},
+"Campus Guajara": {
+"name": "カンプス・グアハラ"
+},
+"Gracia": {
+"name": "グラシア"
+},
+"Museo de la Ciencia": {
+"name": "ムセオ・デ・ラ・シエンシア"
+},
+"Cruz de Piedra": {
+"name": "クルス・デ・ピエドラ"
+},
+"Padre Anchieta": {
+"name": "パドレ・アンチエタ"
+},
+"La Trinidad": {
+"name": "ラ・トリニダド"
+},
+"San Jerónimo": {
+"name": "サン・ヘロニモ"
+},
+"Ingenieros": {
+"name": "インヘニエロス"
+},
+"La Cuesta": {
+"name": "ラ・クエスタ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": []
+}

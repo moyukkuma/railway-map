@@ -355,6 +355,86 @@ def _ital1(q,ll):
         if re.search('(?i)ä|ö|ü|sch(?![ie])|ck|tz|ß|bach|berg$|dorf',c): o.append(de(c));continue
         c and o.append(it(c) if re.search('[A-Za-zà-ù]',c) else c)
     return _join(o)
+
+# ---- スペイン・ポルトガル・バルカンの国々（つづりから読む） ----
+def _k(w,R,lang='x',long=False):
+    for a,b in R: w=re.sub(a,b,w)
+    w=re.sub('L(?=[aeiou])','lj',w).replace('L','l').replace('$','s')
+    return syl([(c,0,0) if c in COL else c for c in w if c in COL or c in ROW],lang)
+_AC=[('[áàâä]','a'),('[éèêë]','e'),('[íìîï]','i'),('[óòôö]','o'),('[úùû]','u')]
+_ES=[('ü','w'),*_AC,('ñ','N'),('ch','C'),('sch','S'),('ll','L'),('qu(?=[ei])','k'),('gu(?=[ei])','G_'),('g(?=[ei])','h_'),('j','h_'),('c(?=[ei])','$'),('z','s'),('(?<!_)h(?!_)',''),('G_','g'),('h_','x'),('c','k'),('q','k'),('v','b'),('^x','s'),('x(?=[^aeiou]|$)','ks'),('gu(?=a)','gw'),('w(?=[ei])','u'),('y$','i'),('y(?=[^aeiou])','i'),('y','j'),('nb','mb'),('np','mp'),('(.)\\1',r'\1'),('^w(?=a)','w')]
+def esk(w):
+    w=w.lower();w=re.sub('(?<=[^x])x(?=[aeiou])','ks',w)
+    R=[r for r in _ES if r[0] not in('h_',)];
+    for a,b in R[:]: w=re.sub(a,b,w)
+    w=re.sub('h_','h',w);w=re.sub('_','',w);w=re.sub('L(?=[aeiou])','lj',w).replace('L','l').replace('$','s')
+    return syl([(c,0,0) if c in COL else c for c in w if c in COL or c in ROW],'es')
+_CA=[('l·l|l\\.l','l'),*_AC,('ç','$'),('ny','N'),('(?<=[aeiou])ig$','C'),('tx','C'),('t[gj](?=[eia])','Z'),('(?<=[aeou])ix','S'),('x','S'),('^ll|ll','L'),('qu(?=[ei])','k'),('gu(?=[ei])','Q'),('g(?=[ei])','Z'),('j','Z'),('c(?=[ei])','$'),('(?<=[aeiou])s(?=[aeiou])','z'),('ss','s'),('h',''),('ch$','k'),('c','k'),('Q','g'),('v','v'),('y','i'),('(.)\\1',r'\1'),('q','k')]
+_EU=[*_AC,('ñ','N'),('tx','C'),('tz|ts','c_'),('x','S'),('z','s'),('ll','L'),('c_','c'),('j(?=[aeou])','j'),('gi','gi'),('h',''),('y','i'),('v','b'),('rr','r')]
+_GL=[*_AC,('ñ','N'),('ch','C'),('nh','n'),('ll','L'),('x','S'),('qu(?=[ei])','k'),('gu(?=[ei])','Q'),('g(?=[ei])','S'),('j','h'),('c(?=[ei])','$'),('z','s'),('(?<!S)h',''),('c','k'),('Q','g'),('v','b'),('y','i'),('rr','r')]
+XS=_t("""Madrid=マドリード|Barcelona=バルセロナ|Sevilla=セビリア|València=バレンシア|Valencia=バレンシア|Bilbao=ビルバオ|Bilbo=ビルバオ|Zaragoza=サラゴサ|Málaga=マラガ|Córdoba=コルドバ|Granada=グラナダ|Valladolid=バリャドリード|Santander=サンタンデール|Donostia=ドノスティア|San Sebastián=サン・セバスティアン|Gijón=ヒホン|Xixón=ヒホン|Oviedo=オビエド|Uviéu=オビエド|Coruña=コルーニャ|Santiago=サンティアゴ|Compostela=コンポステーラ|Vigo=ビーゴ|Cádiz=カディス|Jerez=ヘレス|Algeciras=アルヘシラス|Almería=アルメリア|Cartagena=カルタヘナ|Murcia=ムルシア|Alicante=アリカンテ|Alacant=アリカンテ|Toledo=トレド|Ávila=アビラ|Segovia=セゴビア|León=レオン|Burgos=ブルゴス|Pamplona=パンプローナ|Iruña=イルーニャ|Lleida=リェイダ|Girona=ジローナ|Tarragona=タラゴナ|Figueres=フィゲラス|Palma=パルマ|Sants=サンツ|Francesa=フランス|Portuguesa=ポルトガル|frontera=国境|francesa=フランス|Gasteiz=ガステイス|Vitoria=ビトリア|Hendaya=エンダイア|Hendaia=エンダイア|Latour=ラトゥール|Carol=カロル|Perpignan=ペルピニャン|Marvão=マルヴァン|Beirã=ベイラン|Plaza=広場|Plaça=広場|plaza=広場|Praza=広場|Avenida=大通り|Avinguda=大通り|Calle=通り|Carrer=通り|Paseo=遊歩道|Passeig=遊歩道|Estación=駅|Estació=駅|estación=駅|Hospital=病院|Universidad=大学|Universitat=大学|Aeropuerto=空港|Aeroport=空港|Parque=公園|Parc=公園|Puerto=プエルト|Puente=プエンテ|Terminal=ターミナル|Norte=北|Sur=南|Nord=北|Sud=南|Est=東|Central=中央|Cercanías=近郊|Apeadero=停留所|apeadero=停留所|Antigua=旧|antigua=旧|Antiguo=旧|Antic=旧|antiguo=旧|Port=ポルト|Metro=メトロ|del=デル|de=デ|la=ラ|las=ラス|los=ロス|el=エル|L'=|y=|i=|e=|Este=エステ|Oeste=オエステ|C/=|Av=大通り|Avda=大通り|Pza=広場|Cotxeres=車庫|AV=AV|Renfe=|FGC=|FEVE=|Euskotren=|Joaquín=ホアキン|Sorolla=ソローリャ|Atocha=アトーチャ|Chamartín=チャマルティン|Sol=ソル|Clara=クララ|Campoamor=カンポアモール|María=マリア|Zambrano=サンブラーノ|Kasko=カスコ|Zaharra=サアラ|Goya=ゴヤ|Sagrada=サグラダ|Família=ファミリア|Diagonal=ディアゴナル|Bifurcación=分岐|Bif=分岐|Bifurcació=分岐|Cargadero=積み込み場|Intercambiador=乗りかえ|Mercancías=貨物|Mercaderies=貨物|San=サン|Sant=サン|Santa=サンタ|Santo=サント|Ferrol=フェロル|Marín=マリン|Badajoz=バダホス|Mérida=メリダ|Cáceres=カセレス|Huelva=ウエルバ|Cuenca=クエンカ|Teruel=テルエル|Huesca=ウエスカ|Canfranc=カンフランク|Soria=ソリア|Logroño=ログローニョ|Irún=イルン|Irun=イルン|Güell=グエル|Montjuïc=モンジュイック|Montserrat=モンセラート|Núria=ヌリア|Nuria=ヌリア|Sóller=ソリェル|Alcázar=アルカサル|Aranjuez=アランフエス|Guadalajara=グアダラハラ|Elche=エルチェ|Elx=エルチェ|Alcoy=アルコイ|Xàtiva=シャティバ|Gandia=ガンディア|Castelló=カステリョン|Castellón=カステリョン|Boella=ボエリャ|Portbou=ポルトボウ""")
+XP2=_t("""Lisboa=リスボン|Porto=ポルト|Coimbra=コインブラ|Aveiro=アヴェイロ|Braga=ブラガ|Guimarães=ギマランイス|Faro=ファーロ|Évora=エヴォラ|Sintra=シントラ|Cascais=カスカイス|Setúbal=セトゥーバル|Santarém=サンタレン|Guarda=グアルダ|Covilhã=コヴィリャン|Viana=ヴィアナ|Castelo=カステロ|Régua=レグア|Pinhão=ピニャン|Entroncamento=エントロンカメント|Pampilhosa=パンピリョーザ|Campanhã=カンパニャン|São=サン|Bento=ベント|Santa=サンタ|Apolónia=アポローニア|Oriente=オリエンテ|Rossio=ロシオ|Belém=ベレン|Cais=カイス|Sodré=ソドレ|Fátima=ファティマ|Lagos=ラゴス|Beja=ベージャ|Elvas=エルヴァス|Badajoz=バダホス|Marvão=マルヴァン|Beirã=ベイラン|Vigo=ビーゴ|Estação=駅|estação=駅|Apeadeiro=停留所|Rua=通り|Avenida=大通り|Av=大通り|Praça=広場|Largo=広場|Hospital=病院|Universidade=大学|Aeroporto=空港|Parque=公園|Estádio=スタジアム|Mercado=市場|Norte=北|Sul=スル|Madrid=マドリード|Terreiro=テレイロ|Paço=パソ|Gaia=ガイア|Vila=ヴィラ|Nova=ノヴァ|Antiga=旧|Antigo=旧|Terminal=ターミナル|Oeiras=オエイラス|Ponte=ポンテ|Mina=鉱山|Pocinho=ポシーニョ|Tua=トゥア|e=|Cemitério=墓地|(Lx)=""")
+_PT=[('ã[eo]s?$','aM'),('ões','oMis'),('õe','oMi'),('ão','aM'),('ã','aM'),('õ','oM'),*_AC,('ç','$'),('lh','L'),('nh','N'),('ch','S'),('qu(?=[ei])','k'),('gu(?=[ei])','Q'),('g(?=[ei])','Z'),('j','Z'),('c(?=[ei])','$'),('(?<=[aeiou])s(?=[aeiou])','z'),('ss','s'),('^ex(?=[aeiou])','ez'),('x','S'),('h',''),('c','k'),('Q','g'),('q','k'),('z$','s'),('y','i'),('m$','n'),('m(?=[^aeioupbM])','n'),('rr','r'),('M','n'),('(.)\\1',r'\1')]
+XJ=_t("""C.le=中央|Gorizia=ゴリツィア|Нови=ノヴィ|tovorna=貨物|Ljubljana=リュブリャナ|Maribor=マリボル|Zagreb=ザグレブ|Rijeka=リエカ|Split=スプリト|Zadar=ザダル|Šibenik=シベニク|Osijek=オシエク|Pula=プーラ|Sarajevo=サラエヴォ|Mostar=モスタル|Podgorica=ポドゴリツァ|Beograd=ベオグラード|Novi=ノヴィ|Sad=サド|Niš=ニシュ|Skopje=スコピエ|Skoplje=スコピエ|Priština=プリシュティナ|Koper=コペル|Capodistria=|Trieste=トリエステ|Wien=ウィーン|Kolodvor=駅|kolodvor=駅|Glavni=中央|glavni=中央|Glavna=中央|postaja=駅|Postaja=駅|stanica=駅|Stanica=駅|Stajalište=停留所|stajalište=停留所|stajal=停留所|mesto=メスト|Grad=グラード|Državna=国|državna=国|granica=境|meja=境|(H)=|rasputnica=分岐|Rasputnica=分岐|cepišče=分岐|odcep=分岐|Aerodrom=空港|aerodrom=空港|Trg=広場|trg=広場|ulica=通り|cesta=通り|bolnica=病院|Bolnica=病院|Žičnica=ロープウェイ|spodnja=ふもと|zgornja=山上|sever=北|jug=南|vzhod=東|zahod=西|zapad=西|istok=東|centar=中心|Centar=中心|center=中心|na=ナ|pri=プリ|v=ヴ|i=イ|kod=コド|Bar=バール|luka=港|Luka=ルカ|teretni=貨物|ranžirna=操車場|Ranžirni=操車場|Kvaternikov=クヴァテルニク|Jelačića=イェラチッチ|bana=バン|Budapest=ブダペスト|Republike=共和国|Zemun=ゼムン|Kosovo=コソヴォ|Polje=ポリェ|Bohinj=ボーヒン|Bohinjska=ボーヒンスカ|Bled=ブレッド""")
+_CY=dict(zip('абвгдђежзијклљмнњопрстћуфхцчџшѓѕќѐѝ','a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š đ dz ć e i'.split()))
+def cy2la(q): return ''.join((_CY[c.lower()].capitalize() if c.isupper() else _CY[c]) if c.lower() in _CY else c for c in q)
+_SL=[('dž','Z'),('[čć]','C'),('đ','Z'),('dj(?=[aeiou])','Z'),('š','S'),('ž','Z'),('nj','N'),('w','v'),('x','ks'),('y','i'),('q','k'),*_AC,('SC','SC')]
+def slk(w):
+    w=w.lower();w=_k(w,_SL,'sl');return re.sub('ニュ$','ニ',w).replace('リイェ','リェ').replace('ルユ','リュ')
+XQ=_t("""Tiranë=ティラナ|Tirana=ティラナ|Durrës=ドゥラス|Vlorë=ヴロラ|Shkodër=シュコドラ|Shkodra=シュコドラ|Elbasan=エルバサン|Fier=フィエル|Pogradec=ポグラデツ|Librazhd=リブラジュド|Lushnjë=ルシュニャ|Lushnje=ルシュニャ|Rrogozhinë=ロゴジナ|Vorë=ヴォラ|Milot=ミロト|Lezhë=レジャ|Ballsh=バルシュ|Prishtinë=プリシュティナ|Prishtina=プリシュティナ|Pejë=ペヤ|Peja=ペヤ|Prizren=プリズレン|Mitrovicë=ミトロヴィツァ|Fushë=フシェ|Kosovë=コソヴォ|Ferizaj=フェリザイ|Stacioni=駅|Stacion=駅|Trenit=|Hani=ハニ|Elezit=エレジト|Skopje=スコピエ|i=イ|e=エ|të=テ|Aeroporti=空港|Rinas=リナス""")
+_SQ=[('ç|q','C'),('gj|xh','Z'),('sh','S'),('zh','Z'),('th','s'),('dh','z'),('x','z'),('nj','N'),('ll','l'),('rr','r'),('ë$',''),('ë','e'),('y','j_'),('j_','ju'),('w','v')]
+XE=_t("""Αθήνα=アテネ|Αθήνας=アテネ|Αθηνών=アテネ|Πειραιάς=ピレウス|Πειραιά=ピレウス|Πειραιώς=ピレウス|Θεσσαλονίκη=テッサロニキ|Θεσσαλονίκης=テッサロニキ|Λάρισα=ラリサ|Λάρισας=ラリサ|Βόλος=ヴォロス|Βόλου=ヴォロス|Πάτρα=パトラ|Πάτρας=パトラ|Πατρών=パトラ|Κόρινθος=コリントス|Κορίνθου=コリントス|Καλαμάτα=カラマタ|Καλαμάτας=カラマタ|Τρίπολη=トリポリ|Τρίπολης=トリポリ|Άργος=アルゴス|Ναύπλιο=ナフプリオ|Ολυμπία=オリンピア|Ολυμπίας=オリンピア|Πύργος=ピルゴス|Πύργου=ピルゴス|Μυκήνες=ミケーネ|Αλεξανδρούπολη=アレクサンドルーポリ|Αλεξανδρούπολης=アレクサンドルーポリ|Λαμία=ラミア|Λιανοκλάδι=リアノクラディ|Καλαμπάκα=カランバカ|Κατάκολο=カタコロ|Σύνταγμα=シンタグマ|Ομόνοια=オモニア|Μοναστηράκι=モナスティラキ|Ακρόπολη=アクロポリ|Αεροδρόμιο=空港|Αεροδρόμιο.=空港|Αεροδρομίου=空港|Σταθμός=駅|Σ=駅|Σ.=駅|Σ.Σ=駅|Στάση=停留所|Στάση.=停留所|Πλατεία=広場|Πλ=広場|Λιμάνι=港|Λιμένας=港|Νοσοκομείο=病院|Πανεπιστήμιο=大学|Παλιός=旧|Παλαιός=旧|παλιός=旧|παλαιός=旧|Άγιος=アギオス|Αγίου=アギウ|Αγία=アギア|Αγίας=アギア|Άγιοι=アギイ|Αγίων=アギオン|Νέα=ネア|Νέο=ネオ|Νέος=ネオス|και=・|Οδοντωτός=オドンドトス（歯車鉄道）|Φλώρινα=フロリナ|Έδεσσα=エデッサ|Σέρρες=セレス|Δράμα=ドラマ|Ξάνθη=クサンティ|Κομοτηνή=コモティニ|Καβάλα=カヴァラ|Ειδομένη=イドメニ|Προμαχώνας=プロマホナス|Χαλκίδα=ハルキダ|Οινόη=イノイ|Θήβα=ティーヴァ|Λιβαδειά=リヴァディア|Κιάτο=キアト|Αίγιο=エギオ|Διακοπτό=ディアコフト|Καλάβρυτα=カラヴリタ|Ελευσίνα=エレフシナ|Μέγαρα=メガラ|Πλατύ=プラティ|Κατερίνη=カテリニ|Λιτόχωρο=リトホロ|Τέμπη=テンピ""")
+def elk(w):
+    w=w.lower().replace('ϊ','_ι').replace('ΐ','_ι').replace('ϋ','_ι');ac=lambda z:z.translate(str.maketrans('άέήίόύώ','αεηιουω'))
+    w=ac(w)
+    for a,b in(('αι','e'),('ει|οι|υι','i'),('ου','u'),('αυ(?=[θκξπστφχψ]|$)','af'),('αυ','av'),('ευ(?=[θκξπστφχψ]|$)','ef'),('ευ','ev'),('μπ','b' ),('ντ','d'),('γκ|γγ','g'),('γ(?=[ιηυei])','j'),('τσ','c'),('τζ','z'),('α','a'),('ε','e'),('[ιηυ]','i'),('[οω]','o'),('β','v'),('γ','g'),('δ','d'),('ζ','z'),('θ','t'),('κ','k'),('λ','l'),('μ','m'),('ν','n'),('ξ','ks'),('π','p'),('ρ','r'),('[σς]','s'),('τ','t'),('φ','f'),('χ','h'),('ψ','ps'),('_','')): w=re.sub(a,b,w)
+    w=re.sub('(?<=[aeiou])b','nb',w);w=re.sub('(?<=[aeiou])d(?=XX)','nd',w);w=re.sub(r'([bcdfghjklmprstvz])\1',r'\1',w)
+    return syl([(c,0,0) if c in COL else c for c in w if c in COL or c in ROW],'el')
+TL+=['遊歩道','貨物','乗りかえ','積み込み場','分岐','スタジアム','市場','港','鉱山'];
+RXL='[A-Za-zÀ-žḱǵ]'
+def _pre(q,ws):
+    """「Plaza de X」「Estación de X」のように前に来る言葉を後ろへ回す"""
+    m=re.match(r"(?:%s)\.? (?:de |del |de la |de las |de los |d[aeo]s? |de l'|d'|di )?(.+)$"%ws,q)
+    return m[1]+' '+q.split()[0].rstrip('.') if m and not re.fullmatch('[A-Z]{1,2}',m[1]) else q
+def spanish(q,ll=(0,40)):
+    m=re.match(r"(?i)(?:antigu[ao]|antic|antiga|vieja) (?:estaci[oó]n?|apeadero|baixador|parada)(?: de(?:l)? (?:tren|ferrocarril))?(?: de(?:l)?| d')?\s*(.*)$",q)
+    if m: return (spanish(m[1],ll) or '')+'（旧駅）'
+    x,y=ll;q=q.replace('’',"'");p=[z.strip() for z in re.split(r'\s*/\s*|\s+[|]\s+',q) if z.strip()]
+    if len(p)>1 and p[0]!='C': return '・'.join(dict.fromkeys(z for z in (spanish(w,ll) for w in p[:2]) if z)) or None
+    q=re.sub(r'\(.*?\)','',q);q=re.sub(r"\b[LlDd]'(?=[A-ZÀ-Ža-zà-ž])",lambda m:'d_' if m[0][0] in 'Dd' else 'l_',q)
+    q=_pre(q,"Plaza|Plaça|Praza|Avenida|Avinguda|Calle|Carrer|Paseo|Passeig|Estación|Estació|Apeadero|Parque|Parc|Hospital|Antigua [Ee]stación|Antiguo [Aa]peadero")
+    ca=x>.15 and y>40.45 or x>1.1 and y<40.3 or -.9<x<.6 and 38.2<y<40.7 and re.search("ny|ç|l·l|Platja|Estació|^El |^Sant |[àèò]",q);ga=x<-6.8 and y>41.8
+    def f(w):
+        n=re.match('[dl]_',w) and w[0];w=re.sub('^[dl]_','',w)
+        if w in('A','O') and x<-6.5 and y>41.8: return 'ア' if w=='A' else 'オ'
+        if re.fullmatch('[A-Z]{1,2}',w): return w
+        X=XS.get(w) or XS.get(w.capitalize())
+        if X: r=X
+        else: r=_k(w.lower(),_CA,'ca') if ca else _k(w.lower(),_EU,'eu') if -3.25<x<-1.6 and y>42.7 and (re.search('tz|tx|k|ts|^z|ai$|eta$',w.lower()) or not re.search('[cvñj]|ll|ción|á|é|í|ó|ú',w.lower())) else _k(w.lower(),_GL,'gl') if ga else esk(w)
+        if n and r: r={'d':dict(ア='ダ',イ='ディ',ウ='ドゥ',エ='デ',オ='ド'),'l':dict(ア='ラ',イ='リ',ウ='ル',エ='レ',オ='ロ')}[n].get(r[0],r[0])+r[1:]
+        return r and r.replace('グワ','グア').replace('クワ','クア')
+    q=re.sub(r"\b(de|del|la|las|los|el|les|els|d_el|do|da|dos|das|es|o|a)\b",lambda m:m[0],q)
+    return simple(q.replace('·','·'),{k:v for k,v in XS.items()},lambda w:f(w),'[A-Za-zÀ-ž·_]')
+def portug(q):
+    q=q.replace('’',"'");p=[z.strip() for z in re.split(r'\s*/\s*',q) if z.strip()]
+    if len(p)>1: return '・'.join(dict.fromkeys(z for z in (portug(w) for w in p[:2]) if z)) or None
+    q=re.sub(r'\(.*?\)','',q);q=re.sub(r"\b([dD])'(?=\w)",'',q)
+    q=_pre(q,"Rua|Avenida|Av|Praça|Largo|Estação|Apeadeiro|Parque|Hospital|Estádio")
+    return simple(q,XP2,lambda w:_k(w.lower(),_PT,'pt'),RXL)
+def sloven(q):
+    q=re.sub(r'^S\. Marof','Savski Marof',q).replace('C.le','').replace('Жељезничка пруга','').replace('Железничка пруга','')
+    if re.search('[Ѐ-ӿ]',q): q=cy2la(q)
+    p=[z.strip() for z in re.split(r'\s*/\s*',q) if z.strip()];q=p[0] if p else q
+    q=re.sub(r'\(.*?\)','',q);q=re.sub(r'(?i)\b(glavni kolodvor|glavni kol\.|gl\. kol\.|gl\.kol\.|glavna)\b','Glavni kolodvor' ,q);q=re.sub(r'Glavni kolodvor','中央駅',q)
+    return simple(q,{**XJ,'中央駅':'中央駅'},slk,RXL)
+def albanian(q): return simple(re.sub(r'\(.*?\)','',re.split(r'\s*/\s*',q)[0]),XQ,lambda w:_k(w.lower(),_SQ,'sq'),RXL)
+def greek(q):
+    q=re.split(r'\s+/\s+',q)[0];q=re.sub(r'\(.*?\)','',q)
+    if not re.search('[Ͱ-Ͽἀ-῾]',q): return albanian(q)
+    return simple(q,XE,elk,'[Ͱ-Ͽἀ-῾]')
+def balkan(q,ll=(20,42)):
+    """コソボ：アルバニア語とセルビア語の名前がまざっている"""
+    return sloven(q) if re.search('[Ѐ-ӿčćšžđ]',q) else albanian(q)
 if __name__=='__main__':
     import random,sys
     random.seed(int(sys.argv[2]) if len(sys.argv)>2 else 3);R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'

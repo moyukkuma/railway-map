@@ -1,0 +1,518 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Dracevo - Raspatnica \"B\" - Trubarevo Priemna railway line": {
+"name": "操車場と鉱山への貨物の線（北マケドニア）",
+"color": "#7a7a7a",
+"text": "スコピエの貨物の操車場のまわりの線と、鉄の鉱山や大理石の石切り場へ行く線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+},
+"Lisiče - Trubarevo Priemna railway line": {
+"name": "操車場と鉱山への貨物の線（北マケドニア）",
+"color": "#7a7a7a",
+"text": "スコピエの貨物の操車場のまわりの線と、鉄の鉱山や大理石の石切り場へ行く線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+},
+"Madzari - Skopje Jug railway line": {
+"name": "操車場と鉱山への貨物の線（北マケドニア）",
+"color": "#7a7a7a",
+"text": "スコピエの貨物の操車場のまわりの線と、鉄の鉱山や大理石の石切り場へ行く線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+},
+"Madzari - Skopje Tovarna railway line": {
+"name": "操車場と鉱山への貨物の線（北マケドニア）",
+"color": "#7a7a7a",
+"text": "スコピエの貨物の操車場のまわりの線と、鉄の鉱山や大理石の石切り場へ行く線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+},
+"Trubarevo Otpremna - Dračevo railway line": {
+"name": "操車場と鉱山への貨物の線（北マケドニア）",
+"color": "#7a7a7a",
+"text": "スコピエの貨物の操車場のまわりの線と、鉄の鉱山や大理石の石切り場へ行く線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+},
+"Trubarevo Otpremna - Ilinden railway line": {
+"name": "操車場と鉱山への貨物の線（北マケドニア）",
+"color": "#7a7a7a",
+"text": "スコピエの貨物の操車場のまわりの線と、鉄の鉱山や大理石の石切り場へ行く線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+},
+"Volkovo (border) – Skopje railway line": {
+"name": "タバノフツェ〜スコピエ〜ゲヴゲリヤ線（国の幹線）",
+"color": "#c03a3a",
+"text": "セルビアとギリシャを結ぶ、国でいちばん大事な線です。スコピエ〜テッサロニキは、オスマン帝国の時代の1873年に開業しました。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+],
+"future": "スコピエとギリシャのテッサロニキを、時速200kmで走る新しい線で結ぶ計画があります。"
+},
+"Железничката линија Велес - Кременица": {
+"name": "ヴェレス〜プリレプ〜ビトラ〜クレメニツァ線",
+"color": "#3a7a9a",
+"text": "ビトラからギリシャの国境までは1894年、ヴェレスからは1936年に開業した線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+},
+"Железничката линија Куманово - Крива Паланка": {
+"name": "クマノヴォ〜クリヴァ・パランカ〜ブルガリア国境線（一部工事中）",
+"color": "#8a5a9a",
+"text": "ブルガリアのソフィアへつなぐための線です。クマノヴォ〜ベリャコフツェは、古い線を直しました。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+],
+"future": "ブルガリアの国境まで、工事を進めています。"
+},
+"Табановци–Гевгелија": {
+"name": "タバノフツェ〜スコピエ〜ゲヴゲリヤ線（国の幹線）",
+"color": "#c03a3a",
+"text": "セルビアとギリシャを結ぶ、国でいちばん大事な線です。スコピエ〜テッサロニキは、オスマン帝国の時代の1873年に開業しました。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+],
+"future": "スコピエとギリシャのテッサロニキを、時速200kmで走る新しい線で結ぶ計画があります。"
+},
+"Gjorče Petrov–Kičevo railway line": {
+"name": "スコピエ〜テトヴォ〜キチェヴォ線",
+"color": "#5a8a4a",
+"text": "1952〜69年に開業した、西の山へ行く線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+],
+"future": "アルバニアの国境まで延ばす計画があります。"
+},
+"Gradsko - Šivec railway line": {
+"name": "操車場と鉱山への貨物の線（北マケドニア）",
+"color": "#7a7a7a",
+"text": "スコピエの貨物の操車場のまわりの線と、鉄の鉱山や大理石の石切り場へ行く線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+},
+"Железничката линија Велес - Кочани": {
+"name": "ヴェレス〜シュティプ〜コチャニ線",
+"color": "#a0803a",
+"text": "米づくりの町コチャニへ行く、1926年に開業した線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+},
+"Железничката линија Зајас - Тајмиште": {
+"name": "操車場と鉱山への貨物の線（北マケドニア）",
+"color": "#7a7a7a",
+"text": "スコピエの貨物の操車場のまわりの線と、鉄の鉱山や大理石の石切り場へ行く線です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+},
+"Прилеп - Градско": {
+"name": "プリレプ〜グラツコ線（廃止）",
+"color": "#8a8078",
+"text": "第一次世界大戦のころの、軍の小さな鉄道などの跡です。",
+"src": [
+[
+"Rail transport in North Macedonia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_North_Macedonia"
+]
+]
+}
+},
+"stations": {
+"Драчево": {
+"name": "ドラチェヴォ"
+},
+"Илинден": {
+"name": "イリンデン"
+},
+"Блаце": {
+"name": "ブラツェ"
+},
+"Волково": {
+"name": "ヴォルコヴォ"
+},
+"Ѓорче Петров": {
+"name": "ジョルチェ・ペトロヴ"
+},
+"Скопје Север": {
+"name": "スコピエ・セヴェル"
+},
+"Железарница": {
+"name": "ジェレザルニツァ"
+},
+"Скопје": {
+"name": "スコピエ"
+},
+"Жабени": {
+"name": "ジャベニ"
+},
+"Кравари": {
+"name": "クラヴァリ"
+},
+"Битола": {
+"name": "ビトラ"
+},
+"Никола Карев": {
+"name": "ニコラ・カレヴ"
+},
+"Дамјан (Даме) Груев": {
+"name": "ダミャン・グルエヴ"
+},
+"Вашарejца": {
+"name": "ヴァシャレイツァ"
+},
+"Лознани": {
+"name": "ロズナニ"
+},
+"Новоселани": {
+"name": "ノヴォセラニ"
+},
+"Тројкрсти": {
+"name": "トロイクルスティ"
+},
+"Пере Тошев (Затворена)": {
+"name": "ペレ・トシェヴ"
+},
+"Бакарно Гумно": {
+"name": "バカルノ・グムノ"
+},
+"Галичани": {
+"name": "ガリチャニ"
+},
+"Прилеп": {
+"name": "プリレプ"
+},
+"Мажучиште": {
+"name": "マジュチシュテ"
+},
+"Сенокос": {
+"name": "セノコス"
+},
+"Браилово": {
+"name": "ブライロヴォ"
+},
+"Слепче": {
+"name": "スレプチェ"
+},
+"Гостиражни": {
+"name": "ゴスティラジュニ"
+},
+"Ореше": {
+"name": "オレシェ"
+},
+"Богомила": {
+"name": "ボゴミラ"
+},
+"Бистрица": {
+"name": "ビストリツァ"
+},
+"Согле": {
+"name": "ソグレ"
+},
+"Теово": {
+"name": "テオヴォ"
+},
+"Васил Антевски-Дрен": {
+"name": "ヴァシル・アンテヴスキ・ドレン"
+},
+"Мартолци": {
+"name": "マルトルツィ"
+},
+"Стари Град": {
+"name": "スタリ・グラード"
+},
+"Чашка": {
+"name": "チャシュカ"
+},
+"Тополка": {
+"name": "トポルカ"
+},
+"Превалец": {
+"name": "プレヴァレツ"
+},
+"Куманово": {
+"name": "クマノヴォ"
+},
+"Ново Куманово": {
+"name": "ノヴォ・クマノヴォ"
+},
+"Шупљи Камен": {
+"name": "シュプリ・カメン"
+},
+"Бељаковце": {
+"name": "ベリャコヴツェ"
+},
+"Гевгелија": {
+"name": "ゲヴゲリヤ"
+},
+"Прдејци": {
+"name": "プルデイツィ"
+},
+"Смоквица": {
+"name": "スモクヴィツァ"
+},
+"Смоквица Нова": {
+"name": "スモクヴィツァ・ノヴァ"
+},
+"Милетиково": {
+"name": "ミレティコヴォ"
+},
+"Миравци": {
+"name": "ミラヴツィ"
+},
+"Клисура": {
+"name": "クリスラ"
+},
+"Демир Капија": {
+"name": "デミル・カピヤ"
+},
+"Дуброво": {
+"name": "ドゥブロヴォ"
+},
+"Неготино Вардар": {
+"name": "ネゴティノ・ヴァルダル"
+},
+"Криволак": {
+"name": "クリヴォラク"
+},
+"Црвени Брегови": {
+"name": "ツルヴェニ・ブレゴヴィ"
+},
+"Кукуричани": {
+"name": "ククリチャニ"
+},
+"Стоби": {
+"name": "ストビ"
+},
+"Градско": {
+"name": "グラドスコ"
+},
+"Виничани": {
+"name": "ヴィニチャニ"
+},
+"Ногаевци": {
+"name": "ノガエヴツィ"
+},
+"Згрополци": {
+"name": "ズグロポルツィ"
+},
+"Велес": {
+"name": "ヴェレス"
+},
+"Рајко Жинзифов": {
+"name": "ライコ・ジンジフォヴ"
+},
+"Пчиња": {
+"name": "プチニャ"
+},
+"Кадина Река": {
+"name": "カディナ・レカ"
+},
+"Смесница": {
+"name": "スメスニツァ"
+},
+"Зелениково": {
+"name": "ゼレニコヴォ"
+},
+"Зелениково Ново": {
+"name": "ゼレニコヴォ・ノヴォ"
+},
+"Орешани": {
+"name": "オレシャニ"
+},
+"Дељадровци": {
+"name": "デリャドロヴツィ"
+},
+"Миладиновци": {
+"name": "ミラディノヴツィ"
+},
+"Агино село": {
+"name": "アギノ・セロ"
+},
+"Јане Сандански": {
+"name": "ヤネ・サンダンスキ"
+},
+"Романовце": {
+"name": "ロマノヴツェ"
+},
+"Превој": {
+"name": "プレヴォイ"
+},
+"Карпош": {
+"name": "カルポシュ"
+},
+"Лисиче": {
+"name": "リシチェ"
+},
+"Маџари": {
+"name": "マジャリ"
+},
+"Табановце": {
+"name": "タバノヴツェ"
+},
+"Сарај": {
+"name": "サライ"
+},
+"Свиларе": {
+"name": "スヴィラレ"
+},
+"Радуша": {
+"name": "ラドゥシャ"
+},
+"Орашје": {
+"name": "オラシエ"
+},
+"Јегуновце": {
+"name": "イェグノヴツェ"
+},
+"Јегуновце Фабрика": {
+"name": "イェグノヴツェ・ファブリカ"
+},
+"Ратае": {
+"name": "ラタエ"
+},
+"Тетово": {
+"name": "テトヴォ"
+},
+"Брвеница": {
+"name": "ブルヴェニツァ"
+},
+"Жеровјане": {
+"name": "ジェロヴィアネ"
+},
+"Врановци": {
+"name": "ヴラノヴツィ"
+},
+"Гостивар": {
+"name": "ゴスティヴァル"
+},
+"Лакавица": {
+"name": "ラカヴィツァ"
+},
+"Падалиште": {
+"name": "パダリシュテ"
+},
+"Зајас": {
+"name": "ザヤス"
+},
+"Строгомиште": {
+"name": "ストロゴミシュテ"
+},
+"Длапкин Дол": {
+"name": "ドラプキン・ドル"
+},
+"Кичево": {
+"name": "キチェヴォ"
+},
+"Кочани": {
+"name": "コチャニ"
+},
+"Облешево": {
+"name": "オブレシェヴォ"
+},
+"Соколарци": {
+"name": "ソコラルツィ"
+},
+"Злетовица": {
+"name": "ズレトヴィツァ"
+},
+"Ванчо Пркев": {
+"name": "ヴァンチョ・プルケヴ"
+},
+"Балван": {
+"name": "バルヴァン"
+},
+"Штип": {
+"name": "シュティプ"
+},
+"Овче Поле": {
+"name": "オヴチェ・ポレ"
+},
+"Орце": {
+"name": "オルツェ"
+},
+"Тошо Арсов": {
+"name": "トショ・アルソヴ"
+},
+"Јазла": {
+"name": "ヤズラ"
+},
+"Кошулчеви": {
+"name": "コシュルチェヴィ"
+},
+"Воѓани": {
+"name": "ヴォジャニ"
+},
+"Прибилци": {
+"name": "プリビルツィ"
+},
+"Света": {
+"name": "スヴェタ"
+},
+"Сопотница": {
+"name": "ソポトニツァ"
+},
+"Кременица": {
+"name": "クレメニツァ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": []
+}

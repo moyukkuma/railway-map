@@ -1,0 +1,302 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Željeznička pruga M21": {
+"name": "ポドゴリツァ〜アルバニア国境線",
+"color": "#7a8a4a",
+"text": "アルバニアのシュコドラへ行く、1986年に開業した、貨物の列車の線です。",
+"src": [
+[
+"Rail transport in Montenegro - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Montenegro"
+]
+]
+},
+"Пруга Београд - Бар": {
+"name": "ベオグラード〜バール線（モンテネグロの区間）",
+"color": "#c0502a",
+"text": "アドリア海の港バールと、セルビアの首都ベオグラードを結ぶ、1976年に全部が開業した線です。深い谷にかかるマラ・リイェカ橋は高さ198mで、長い間、世界でいちばん高い鉄道の橋でした。",
+"src": [
+[
+"Rail transport in Montenegro - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Montenegro"
+]
+]
+},
+"Bar - Virpazar": {
+"name": "そのほかの廃線（モンテネグロ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Braće Pedišića": {
+"name": "なくなった狭軌の線（モンテネグロ）",
+"color": "#8a8078",
+"text": "ヘルツェグ・ノヴィやニクシチと、ボスニアのトレビニェを結んだ、線路の幅760mmの線の跡です。1908年には、バールから山をこえる国で最初の鉄道も開業しました。",
+"src": [
+[
+"Rail transport in Montenegro - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Montenegro"
+]
+]
+},
+"Nekadašnja željeznica uskog kolosijeka": {
+"name": "そのほかの廃線（モンテネグロ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Podgorica-Nikšić": {
+"name": "ポドゴリツァ〜ニクシチ線",
+"color": "#1c8641",
+"text": "ポドゴリツァとニクシチを結ぶ線です。",
+"src": [
+[
+"Rail transport in Montenegro - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Montenegro"
+]
+]
+},
+"Stari železnički most (Dalmatinerbahn)": {
+"name": "そのほかの廃線（モンテネグロ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"nekadašnja pruga uskog koloseka Bileća–Nikšić": {
+"name": "なくなった狭軌の線（モンテネグロ）",
+"color": "#8a8078",
+"text": "ヘルツェグ・ノヴィやニクシチと、ボスニアのトレビニェを結んだ、線路の幅760mmの線の跡です。1908年には、バールから山をこえる国で最初の鉄道も開業しました。",
+"src": [
+[
+"Rail transport in Montenegro - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Montenegro"
+]
+]
+},
+"nekadašnja pruga uskog koloseka Trebinje-Bileća": {
+"name": "なくなった狭軌の線（モンテネグロ）",
+"color": "#8a8078",
+"text": "ヘルツェグ・ノヴィやニクシチと、ボスニアのトレビニェを結んだ、線路の幅760mmの線の跡です。1908年には、バールから山をこえる国で最初の鉄道も開業しました。",
+"src": [
+[
+"Rail transport in Montenegro - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Montenegro"
+]
+]
+},
+"poranešnata Železnica so tesen kolosek": {
+"name": "そのほかの廃線（モンテネグロ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Željeznička pruga Nikšić–Podgoric": {
+"name": "ポドゴリツァ〜ニクシチ線",
+"color": "#3a7ab0",
+"text": "1948年に狭い線路で、1965年にいまの幅で開業した線です。2012年に電気の列車が走りはじめました。",
+"src": [
+[
+"Rail transport in Montenegro - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Montenegro"
+]
+]
+}
+},
+"stations": {
+"Podgorica": {
+"name": "ポドゴリツァ"
+},
+"Tuzi": {
+"name": "トゥジ"
+},
+"Bar": {
+"name": "バール"
+},
+"Šušanj": {
+"name": "シュシャニ"
+},
+"Sutomore": {
+"name": "ストモレ"
+},
+"Crmnica": {
+"name": "ツルムニツァ"
+},
+"Virpazar": {
+"name": "ヴィルパザル"
+},
+"Vranjina": {
+"name": "ヴラニナ"
+},
+"Zeta": {
+"name": "ゼタ"
+},
+"Morača": {
+"name": "モラチャ"
+},
+"Golubovci": {
+"name": "ゴルボヴツィ"
+},
+"Aerodrom": {
+"name": "空港"
+},
+"Zlatica": {
+"name": "ズラティツァ"
+},
+"Bioče": {
+"name": "ビオチェ"
+},
+"Podkrš": {
+"name": "ポドクルシュ"
+},
+"Bratonožići": {
+"name": "ブラトノジチ"
+},
+"Pelev Brijeg": {
+"name": "ペレヴ・ブリェグ"
+},
+"Lutovo": {
+"name": "ルトヴォ"
+},
+"Kruševački Potok": {
+"name": "クルシェヴァチキ・ポトク"
+},
+"Trebešica": {
+"name": "トレベシツァ"
+},
+"Selište": {
+"name": "セリシュテ"
+},
+"Kos": {
+"name": "コス"
+},
+"Mateševo": {
+"name": "マテシェヴォ"
+},
+"Padež": {
+"name": "パデジュ"
+},
+"Kolašin": {
+"name": "コラシン"
+},
+"Oblutak": {
+"name": "オブルタク"
+},
+"Trebaljevo": {
+"name": "トレバリエヴォ"
+},
+"Štitarička Rijeka": {
+"name": "シュティタリチカ・リエカ"
+},
+"Mojkovac": {
+"name": "モイコヴァツ"
+},
+"Žari": {
+"name": "ジャリ"
+},
+"Mijatovo Kolo": {
+"name": "ミヤトヴォ・コロ"
+},
+"Slijepač Most": {
+"name": "スリェパチ・モスト"
+},
+"Ravna Rijeka": {
+"name": "ラヴナ・リエカ"
+},
+"Kruševo": {
+"name": "クルシェヴォ"
+},
+"Bijelo Polje Lješnica": {
+"name": "ビイェロ・ポリェ・リエシュニツァ"
+},
+"Bijelo Polje": {
+"name": "ビイェロ・ポリェ"
+},
+"Sutorina": {
+"name": "ストリナ"
+},
+"Igalo": {
+"name": "イガロ"
+},
+"Herceg Novi": {
+"name": "ヘルツェグ・ノヴィ"
+},
+"Zelenika": {
+"name": "ゼレニカ"
+},
+"Ostrog": {
+"name": "オストログ"
+},
+"Petrovići": {
+"name": "ペトロヴィチ"
+},
+"Podbožur": {
+"name": "ポドボジュル"
+},
+"Riječani": {
+"name": "リェチャニ"
+},
+"Trubjela": {
+"name": "トルビエラ"
+},
+"[Ruštica]": {
+"name": "ルシュティツァ"
+},
+"Kuside": {
+"name": "クシデ"
+},
+"Dabovići": {
+"name": "ダボヴィチ"
+},
+"Nikšić": {
+"name": "ニクシチ"
+},
+"Stubica": {
+"name": "ストゥビツァ"
+},
+"Šobajići": {
+"name": "ショバイチ"
+},
+"Šumanovića Bare": {
+"name": "シュマノヴィチャ・バレ"
+},
+"Slap": {
+"name": "スラプ"
+},
+"Danilovgrad": {
+"name": "ダニロヴグラド"
+},
+"Ljutotuk": {
+"name": "リュトトゥク"
+},
+"Spuž": {
+"name": "スプジュ"
+},
+"Pričelje": {
+"name": "プリチェリエ"
+},
+"Bijele Rudine": {
+"name": "ビイェレ・ルディネ"
+},
+"Stuba": {
+"name": "ストゥバ"
+},
+"Crvena Stijena": {
+"name": "ツルヴェナ・スティイェナ"
+},
+"Koravlica": {
+"name": "コラヴリツァ"
+},
+"Rogačevići": {
+"name": "ロガチェヴィチ"
+},
+"Vidne": {
+"name": "ヴィドネ"
+},
+"Viluse": {
+"name": "ヴィルセ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": []
+}

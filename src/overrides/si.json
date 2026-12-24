@@ -1,0 +1,2152 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"50": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Cepišče Prešnica - Koper": {
+"name": "プレシュニツァ〜コペル線",
+"color": "#a03a3a",
+"text": "港の街コペルへ下る、1967年に開業した急な坂の線です。たくさんの貨物列車が通ります。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Cepišče Prešnica - Koper tovorna": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Divača – Koper (II. tir)": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Divača – Prešnica": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Dobova – Ljubljana": {
+"name": "リュブリャナ〜ジダニ・モスト〜ドボヴァ線",
+"color": "#3a7a5a",
+"text": "サヴァ川の谷を下って、クロアチアのザグレブへ向かう線です。リュブリャナ〜ジダニ・モストは1849年、その先は1862年に開業しました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Istarske pruge / Istrska železnica / Ferrovia Istriana": {
+"name": "イストリア線（ディヴァーチャ〜プーラ）のスロベニアの区間",
+"color": "#6a5a9a",
+"text": "1876年に開業した、いまのクロアチアのプーラの港へ行く線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ljubljana - Jesenice": {
+"name": "リュブリャナ〜クラーニ〜イェセニツェ線",
+"color": "#5a7ab0",
+"text": "アルプスのふもとを通って、カラヴァンケントンネルでオーストリアへぬける、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ljubljana - Jesenice državna meja": {
+"name": "リュブリャナ〜クラーニ〜イェセニツェ線",
+"color": "#5a7ab0",
+"text": "アルプスのふもとを通って、カラヴァンケントンネルでオーストリアへぬける、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ljubljana - Sežana": {
+"name": "リュブリャナ〜ポストイナ〜セジャーナ線（南部鉄道）",
+"color": "#2a6ab0",
+"text": "ウィーンとトリエステを結ぶ南部鉄道の一部として、1857年に開業した線です。大きな鍾乳洞のあるポストイナを通ります。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Lok Divača": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lok Pragersko": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lok Zidani Most": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"M101 (Dobova) – Državna granica – Savski Marof – Zagreb Glavni kolodvor": {
+"name": "リュブリャナ〜ジダニ・モスト〜ドボヴァ線",
+"color": "#3a7a5a",
+"text": "サヴァ川の谷を下って、クロアチアのザグレブへ向かう線です。リュブリャナ〜ジダニ・モストは1849年、その先は1862年に開業しました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"M203 Rijeka – Šapjane – Državna granica – (Ilirska Bistrica)": {
+"name": "ピウカ〜リエカ線",
+"color": "#4a6a9a",
+"text": "クロアチアの港リエカへ行く、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"M501 (Središče) – Državna granica – Čakovec – Kotoriba – Državna granica – (Murakeresztur)": {
+"name": "プラゲルスコ〜オルモジュ〜ホドシュ線",
+"color": "#8a6a3a",
+"text": "ハンガリーのブダペストへ向かう線です。ホドシュ〜ムルスカ・ソボタは、いちどなくなったあと、2001年に造り直されました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Opčine - Sežana - Divača": {
+"name": "リュブリャナ〜ポストイナ〜セジャーナ線（南部鉄道）",
+"color": "#2a6ab0",
+"text": "ウィーンとトリエステを結ぶ南部鉄道の一部として、1857年に開業した線です。大きな鍾乳洞のあるポストイナを通ります。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ormož – Hodoš": {
+"name": "プラゲルスコ〜オルモジュ〜ホドシュ線",
+"color": "#8a6a3a",
+"text": "ハンガリーのブダペストへ向かう線です。ホドシュ〜ムルスカ・ソボタは、いちどなくなったあと、2001年に造り直されました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ormož – Središče – d.m.": {
+"name": "プラゲルスコ〜オルモジュ〜ホドシュ線",
+"color": "#8a6a3a",
+"text": "ハンガリーのブダペストへ向かう線です。ホドシュ〜ムルスカ・ソボタは、いちどなくなったあと、2001年に造り直されました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Pivka – Ilirska Bistrica": {
+"name": "ピウカ〜リエカ線",
+"color": "#4a6a9a",
+"text": "クロアチアの港リエカへ行く、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Pragersko – Ormož": {
+"name": "プラゲルスコ〜オルモジュ〜ホドシュ線",
+"color": "#8a6a3a",
+"text": "ハンガリーのブダペストへ向かう線です。ホドシュ〜ムルスカ・ソボタは、いちどなくなったあと、2001年に造り直されました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Rosentalbahn": {
+"name": "リュブリャナ〜クラーニ〜イェセニツェ線",
+"color": "#5a7ab0",
+"text": "アルプスのふもとを通って、カラヴァンケントンネルでオーストリアへぬける、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Zidani Most – Šentilj": {
+"name": "ジダニ・モスト〜マリボル〜シェンティリ線",
+"color": "#a0502a",
+"text": "ウィーンからの南部鉄道が通る線です。1846年に、いまのスロベニアで最初の鉄道として、グラーツからツェリェまで来ました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Železnica Opčine-Sežana-Divača": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Železnica Prešnica-Koper": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"2TDK": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"2TDK  - T8L": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"2TDK - 1L (Most Glinščica)": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"2TDK - T1A": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"2TDK - T1L": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"2TDK - T2L": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"2TDK - T3-6L": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"2TDK - T7L": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"2TDK - V1L (Viadukt Gabrovica)": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"2TDK - V2L (Viadukt Vinjan)": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"423 01": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bohinjska proga": {
+"name": "ボーヒン線（イェセニツェ〜ブレッド湖〜ノヴァ・ゴリツァ〜セジャーナ）",
+"color": "#2a9a8a",
+"text": "オーストリアが、トリエステへの近道として1906年に開業した、山の景色が美しい線です。ソルカン橋の石のアーチは、長さ85mで、鉄道の石のアーチとして世界でいちばん長いものです。蒸気機関車の観光の列車も走ります。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Bohinjska proga / Transalpina / Wocheinerbahn": {
+"name": "ボーヒン線（イェセニツェ〜ブレッド湖〜ノヴァ・ゴリツァ〜セジャーナ）",
+"color": "#2a9a8a",
+"text": "オーストリアが、トリエステへの近道として1906年に開業した、山の景色が美しい線です。ソルカン橋の石のアーチは、長さ85mで、鉄道の石のアーチとして世界でいちばん長いものです。蒸気機関車の観光の列車も走ります。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Bohinjska železniška proga": {
+"name": "ボーヒン線（イェセニツェ〜ブレッド湖〜ノヴァ・ゴリツァ〜セジャーナ）",
+"color": "#2a9a8a",
+"text": "オーストリアが、トリエステへの近道として1906年に開業した、山の景色が美しい線です。ソルカン橋の石のアーチは、長さ85mで、鉄道の石のアーチとして世界でいちばん長いものです。蒸気機関車の観光の列車も走ります。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Borovniški viadukt": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Cepišče Prešnica - Podgorje - državna meja": {
+"name": "イストリア線（ディヴァーチャ〜プーラ）のスロベニアの区間",
+"color": "#6a5a9a",
+"text": "1876年に開業した、いまのクロアチアのプーラの港へ行く線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Deviacija ob gradnji podhoda": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Državna meja - Imeno - Stranje": {
+"name": "イメノ〜ストラニェ線",
+"color": "#372b82",
+"text": "イメノとストラニェを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Državna meja - Metlika - Ljubljana": {
+"name": "リュブリャナ〜ノヴォ・メスト〜メトリカ線（ドレンスカ線）",
+"color": "#7a8a3a",
+"text": "南東のぶどう畑の丘を通る、1893〜1914年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Državna meja - Rogatec - Grobelno": {
+"name": "ロガテツ〜グロベルノ線",
+"color": "#269224",
+"text": "ロガテツとグロベルノを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Državna meja – Lendava": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Galleria di Bretto": {
+"name": "なくなった線・小さな鉄道（スロベニア）",
+"color": "#8a8078",
+"text": "1890〜1960年代に走った、狭い線路の鉄道や、木を運んだ線、ピランの路面電車の跡などです。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Grosuplje – Kočevje": {
+"name": "グロスプリエ〜コチェヴィエ線",
+"color": "#5a8a3a",
+"text": "森の多い南の地方へ行く、1893年に開業した線です。旅客の列車は50年ほど止まっていましたが、線路を直して生き返りました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ind. tir \"Jata Emona\"": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ind. tir \"Trimo\"": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ind. tir »PANVITA, Proizvodnja krme d.o.o.«": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ind. tir »SGP POMGRAD d.d.«": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Industrijski tir \"SIA\"": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Jesenice - Hrušica": {
+"name": "リュブリャナ〜クラーニ〜イェセニツェ線",
+"color": "#5a7ab0",
+"text": "アルプスのふもとを通って、カラヴァンケントンネルでオーストリアへぬける、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Jesenice – Sežana": {
+"name": "ボーヒン線（イェセニツェ〜ブレッド湖〜ノヴァ・ゴリツァ〜セジャーナ）",
+"color": "#2a9a8a",
+"text": "オーストリアが、トリエステへの近道として1906年に開業した、山の景色が美しい線です。ソルカン橋の石のアーチは、長さ85mで、鉄道の石のアーチとして世界でいちばん長いものです。蒸気機関車の観光の列車も走ります。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Karawankentunnel": {
+"name": "リュブリャナ〜クラーニ〜イェセニツェ線",
+"color": "#5a7ab0",
+"text": "アルプスのふもとを通って、カラヴァンケントンネルでオーストリアへぬける、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Kranj – Naklo": {
+"name": "リュブリャナ〜クラーニ〜イェセニツェ線",
+"color": "#5a7ab0",
+"text": "アルプスのふもとを通って、カラヴァンケントンネルでオーストリアへぬける、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"L101 Čakovec – Mursko Središće – Državna granica – (Lendava)": {
+"name": "チャコヴェツ〜ムルスコ・スレディシュチェ線",
+"color": "#628c35",
+"text": "チャコヴェツとムルスコ・スレディシュチェを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"L102 Savski Marof – Kumrovec – Državna granica – (Imeno)": {
+"name": "サヴスキ・マロフ〜クムロヴェツ線",
+"color": "#a82365",
+"text": "サヴスキ・マロフとクムロヴェツを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"L103 Karlovac – Ozalj – Kamanje – Državna granica – (Metlika)": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Lavanttalbahn": {
+"name": "マリボル〜ドラヴォグラード〜プレヴァリエ線（コロシュカ線）",
+"color": "#6a8a5a",
+"text": "ドラヴァ川に沿って、オーストリアへ行く、1863年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ljubljana Zalog - Ljubljana (P4)": {
+"name": "リュブリャナ〜ジダニ・モスト〜ドボヴァ線",
+"color": "#3a7a5a",
+"text": "サヴァ川の谷を下って、クロアチアのザグレブへ向かう線です。リュブリャナ〜ジダニ・モストは1849年、その先は1862年に開業しました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ljubljana Zalog – Ljubljana": {
+"name": "リュブリャナ〜ジダニ・モスト〜ドボヴァ線",
+"color": "#3a7a5a",
+"text": "サヴァ川の谷を下って、クロアチアのザグレブへ向かう線です。リュブリャナ〜ジダニ・モストは1849年、その先は1862年に開業しました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ljubljana Zalog – cepišče Kajuhova": {
+"name": "リュブリャナ〜ジダニ・モスト〜ドボヴァ線",
+"color": "#3a7a5a",
+"text": "サヴァ川の谷を下って、クロアチアのザグレブへ向かう線です。リュブリャナ〜ジダニ・モストは1849年、その先は1862年に開業しました。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ljubljana Šiška – Kamnik Graben": {
+"name": "リュブリャナ・シシュカ〜カムニク・グラベン線",
+"color": "#46861c",
+"text": "リュブリャナ・シシュカとカムニク・グラベンを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ljutomer – Gornja Radgona": {
+"name": "リュトメル〜ゴルニャ・ラドゴナ線",
+"color": "#9b267d",
+"text": "リュトメルとゴルニャ・ラドゴナを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Lok Maribor Tezno – Maribor Studenci": {
+"name": "短い線・近道の線（スロベニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Maribor – Prevalje": {
+"name": "マリボル〜ドラヴォグラード〜プレヴァリエ線（コロシュカ線）",
+"color": "#6a8a5a",
+"text": "ドラヴァ川に沿って、オーストリアへ行く、1863年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Most Pivka": {
+"name": "計画・工事中の短い線（スロベニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Nakladalni tir vojaškega letališča Gabrk": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Nakladalnik tovarne Ilirija": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Nova Gorica - Gorizia C.le": {
+"name": "ノヴァ・ゴリツァ〜ゴリツィア線",
+"color": "#298e52",
+"text": "ノヴァ・ゴリツァとゴリツィアを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Novo mesto – Straža": {
+"name": "ノヴォ・メスト〜ストラジャ線",
+"color": "#342492",
+"text": "ノヴォ・メストとストラジャを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Odstranjen ozkotirna železnica Bohinjska Bistrica - Ukanc": {
+"name": "なくなった線・小さな鉄道（スロベニア）",
+"color": "#8a8078",
+"text": "1890〜1960年代に走った、狭い線路の鉄道や、木を運んだ線、ピランの路面電車の跡などです。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Ozkotirna železniška proga Poljčane - Slovenjske Konjice - Zreče": {
+"name": "なくなった線・小さな鉄道（スロベニア）",
+"color": "#8a8078",
+"text": "1890〜1960年代に走った、狭い線路の鉄道や、木を運んだ線、ピランの路面電車の跡などです。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Parenzana": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Pionirska proga": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Pokriti vkop Cerovec": {
+"name": "計画・工事中の短い線（スロベニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Pokriti vkop Cesta": {
+"name": "計画・工事中の短い線（スロベニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Pokriti vkop Goli Vrh": {
+"name": "計画・工事中の短い線（スロベニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Pokriti vkop Hudo": {
+"name": "計画・工事中の短い線（スロベニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Pokriti vkop Ravnik 1": {
+"name": "計画・工事中の短い線（スロベニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Pokriti vkop Ravnik 2": {
+"name": "計画・工事中の短い線（スロベニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Pokriti vkop Veliki Gaber": {
+"name": "計画・工事中の短い線（スロベニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Predor Blaževec": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Grmača": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Jelovica": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Košana": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Mali Gaber": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Mlečni Hrib": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Osojnica": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Pivka": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Posedovnik": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Poček": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Rakek": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Rakovški Grič": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Selce": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Stanjevci (stari)": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Sv. Ana": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Vremščica": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Vrhpolje": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Predor Šentlovrenc": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Prvačina - Ajdovščina": {
+"name": "プルヴァチナ〜アイドヴシュチナ線",
+"color": "#9a8a4a",
+"text": "ヴィパヴァの谷のぶどう畑を通る、1902年に開業した線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"R106 Zabok – Krapina – Đurmanec – Državna granica – (Rogatec)": {
+"name": "ザボク〜クラピナ〜ジュルマネツ線",
+"color": "#868527",
+"text": "ザボクとジュルマネツを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"S. Marof – Kumrovec – DG": {
+"name": "サヴスキ・マロフ〜クムロヴェツ線",
+"color": "#a82365",
+"text": "サヴスキ・マロフとクムロヴェツを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Sevnica - Trebnje": {
+"name": "セヴニツァ〜トレブニェ線",
+"color": "#45188a",
+"text": "セヴニツァとトレブニェを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Sevnica – Trebnje": {
+"name": "セヴニツァ〜トレブニェ線",
+"color": "#45188a",
+"text": "セヴニツァとトレブニェを結ぶ線です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Tranvia Pirano-Santa Lucia": {
+"name": "なくなった線・小さな鉄道（スロベニア）",
+"color": "#8a8078",
+"text": "1890〜1960年代に走った、狭い線路の鉄道や、木を運んだ線、ピランの路面電車の跡などです。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Trasa nekdanje železnice Trst - Kozina": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Viadukt Avtocesta A1": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Biška Vas": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Cerovec": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Merče": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Orlek 1": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Orlek 2": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Pako": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Postojna": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Rakek": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Rakov Škocjan": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Ravbarkomanda": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Ravni": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Slavina": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Stržen": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Vrhpeč": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Viadukt Čepno": {
+"name": "ディヴァーチャ〜コペル新線（2本目の線路）",
+"color": "#d04a4a",
+"text": "コペルの港とつなぐ、長さ27kmの新しい線です。7つのトンネルと3つの高い橋があり、2026年3月11日に、最初の試運転の列車が走りました。スロベニアが独立してから、はじめて新しい道に造った鉄道です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Vojaška železnica Dutovlje Skopo - Kostanjevica": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Vojaška železniška proga Britof (Povir) - Dutovlje": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Vrhniška železnica": {
+"name": "なくなった線・小さな鉄道（スロベニア）",
+"color": "#8a8078",
+"text": "1890〜1960年代に走った、狭い線路の鉄道や、木を運んだ線、ピランの路面電車の跡などです。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Vzpenjača": {
+"name": "ヴズペニャチャ（ケーブルカー）",
+"color": "#8a6d1f",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"otroški vlakec": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"predor Mali Raskovec": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"predor Raskovec": {
+"name": "リュブリャナ〜ディヴァーチャの新しい線のトンネル（計画）",
+"color": "#8a8aa8",
+"text": "カルスト台地を、速い列車で通りぬけるための計画です。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"trasa opuščene tržiške proge": {
+"name": "そのほかの廃線（スロベニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Železniška proga Jesenice–Sežana": {
+"name": "ボーヒン線（イェセニツェ〜ブレッド湖〜ノヴァ・ゴリツァ〜セジャーナ）",
+"color": "#2a9a8a",
+"text": "オーストリアが、トリエステへの近道として1906年に開業した、山の景色が美しい線です。ソルカン橋の石のアーチは、長さ85mで、鉄道の石のアーチとして世界でいちばん長いものです。蒸気機関車の観光の列車も走ります。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+},
+"Železniška proga Vižmarje–Črnuče–Laze": {
+"name": "なくなった線・小さな鉄道（スロベニア）",
+"color": "#8a8078",
+"text": "1890〜1960年代に走った、狭い線路の鉄道や、木を運んだ線、ピランの路面電車の跡などです。",
+"src": [
+[
+"Rail transport in Slovenia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Slovenia"
+]
+]
+}
+},
+"stations": {
+"Hrastovlje": {
+"name": "フラストヴリエ"
+},
+"Koper / Capodistria": {
+"name": "コペル"
+},
+"Divača": {
+"name": "ディヴァチャ"
+},
+"Brežice": {
+"name": "ブレジツェ"
+},
+"Libna": {
+"name": "リブナ"
+},
+"Krško": {
+"name": "クルシュコ"
+},
+"Brestanica": {
+"name": "ブレスタニツァ"
+},
+"Blanca": {
+"name": "ブランツァ"
+},
+"Sevnica": {
+"name": "セヴニツァ"
+},
+"Breg": {
+"name": "ブレグ"
+},
+"Loka": {
+"name": "ロカ"
+},
+"Radeče": {
+"name": "ラデチェ"
+},
+"Zidani Most": {
+"name": "ジダニ・モスト"
+},
+"Hrastnik": {
+"name": "フラストニク"
+},
+"Trbovlje": {
+"name": "トルボヴリエ"
+},
+"Zagorje": {
+"name": "ザゴリエ"
+},
+"Renke": {
+"name": "レンケ"
+},
+"Sava": {
+"name": "サヴァ"
+},
+"Litija": {
+"name": "リティヤ"
+},
+"Kresnice": {
+"name": "クレスニツェ"
+},
+"Železniška postaja Kresnice": {
+"name": "ジェレズニシュカ・駅・クレスニツェ"
+},
+"Jevnica": {
+"name": "イェヴニツァ"
+},
+"Laze": {
+"name": "ラゼ"
+},
+"Ljubljana Zalog": {
+"name": "リュブリャナ・ザログ"
+},
+"Ljubljana Polje": {
+"name": "リュブリャナ・ポリェ"
+},
+"Rodik": {
+"name": "ロディク"
+},
+"Hrpelje-Kozina": {
+"name": "フルペリエ・コジナ"
+},
+"Prešnica": {
+"name": "プレシュニツァ"
+},
+"Ljubljana Litostroj": {
+"name": "リュブリャナ・リトストロイ"
+},
+"Ljubljana Stegne": {
+"name": "リュブリャナ・ステグネ"
+},
+"Ljubljana Vižmarje": {
+"name": "リュブリャナ・ヴィジュマリエ"
+},
+"Ljubljana Šiška": {
+"name": "リュブリャナ・シシュカ"
+},
+"Medno": {
+"name": "メドノ"
+},
+"Reteče": {
+"name": "レテチェ"
+},
+"Škofja Loka": {
+"name": "シュコフィア・ロカ"
+},
+"Žabnica": {
+"name": "ジャブニツァ"
+},
+"Kranj": {
+"name": "クラニ"
+},
+"Jošt": {
+"name": "ヨシュト"
+},
+"Zgornja Besnica": {
+"name": "ズゴルニャ・ベスニツァ"
+},
+"Podnart": {
+"name": "ポドナルト"
+},
+"Otoče": {
+"name": "オトチェ"
+},
+"Globoko": {
+"name": "グロボコ"
+},
+"Radovljica": {
+"name": "ラドヴリツァ"
+},
+"Lesce-Bled": {
+"name": "レスツェ・ブレッド"
+},
+"Žirovnica": {
+"name": "ジロヴニツァ"
+},
+"Slovenski Javornik": {
+"name": "スロヴェンスキ・ヤヴォルニク"
+},
+"Jesenice": {
+"name": "イェセニツェ"
+},
+"Brezovica": {
+"name": "ブレゾヴィツァ"
+},
+"Ljubljana Dolgi most": {
+"name": "リュブリャナ・ドルギ・モスト"
+},
+"Ljubljana Tivoli": {
+"name": "リュブリャナ・ティヴォリ"
+},
+"Notranje Gorice": {
+"name": "ノトラニェ・ゴリツェ"
+},
+"Preserje": {
+"name": "プレセリエ"
+},
+"Borovnica": {
+"name": "ボロヴニツァ"
+},
+"Verd": {
+"name": "ヴェルド"
+},
+"Logatec": {
+"name": "ロガテツ"
+},
+"Planina": {
+"name": "プラニナ"
+},
+"Rakek": {
+"name": "ラケク"
+},
+"Postojna": {
+"name": "ポストイナ"
+},
+"Gornje Ležeče": {
+"name": "ゴルニェ・レジェチェ"
+},
+"Košana": {
+"name": "コシャナ"
+},
+"Pivka": {
+"name": "ピヴカ"
+},
+"Povir": {
+"name": "ポヴィル"
+},
+"Prestranek": {
+"name": "プレストラネク"
+},
+"Sežana": {
+"name": "セジャナ"
+},
+"Vreme": {
+"name": "ヴレメ"
+},
+"Dobova": {
+"name": "ドボヴァ"
+},
+"Ilirska Bistrica": {
+"name": "イリルスカ・ビストリツァ"
+},
+"Središče": {
+"name": "スレディシュチェ"
+},
+"Ormož": {
+"name": "オルモジュ"
+},
+"Pušenci": {
+"name": "プシェンツィ"
+},
+"Pavlovci": {
+"name": "パヴロヴツィ"
+},
+"Ivanjkovci": {
+"name": "イヴァニュコヴツィ"
+},
+"Mekotnjak": {
+"name": "メコトニャク"
+},
+"Ljutomer mesto": {
+"name": "リュトメル・メスト"
+},
+"Ljutomer": {
+"name": "リュトメル"
+},
+"Grlava": {
+"name": "グルラヴァ"
+},
+"Veržej": {
+"name": "ヴェルジェイ"
+},
+"Lipovci": {
+"name": "リポヴツィ"
+},
+"Murska Sobota": {
+"name": "ムルスカ・ソボタ"
+},
+"Puconci": {
+"name": "プツォンツィ"
+},
+"Mačkovci": {
+"name": "マチコヴツィ"
+},
+"Gornji Petrovci": {
+"name": "ゴルニ・ペトロヴツィ"
+},
+"Šalovci": {
+"name": "シャロヴツィ"
+},
+"Hodoš / Hodos": {
+"name": "ホドシュ"
+},
+"Frankovci": {
+"name": "フランコヴツィ"
+},
+"Obrež": {
+"name": "オブレジュ"
+},
+"Narin": {
+"name": "ナリン"
+},
+"Kilovče": {
+"name": "キロヴチェ"
+},
+"Pragersko": {
+"name": "プラゲルスコ"
+},
+"Šikole": {
+"name": "シコレ"
+},
+"Cirkovce": {
+"name": "ツィルコヴツェ"
+},
+"Strnišče": {
+"name": "ストルニシュチェ"
+},
+"Kidričevo": {
+"name": "キドリチェヴォ"
+},
+"Hajdina": {
+"name": "ハイディナ"
+},
+"Ptuj": {
+"name": "プトゥイ"
+},
+"Moškanjci": {
+"name": "モシュカニュツィ"
+},
+"Zamušani": {
+"name": "ザムシャニ"
+},
+"Osluševci": {
+"name": "オスルシェヴツィ"
+},
+"Velika Nedelja": {
+"name": "ヴェリカ・ネデリャ"
+},
+"Rimske Toplice": {
+"name": "リムスケ・トプリツェ"
+},
+"Laško": {
+"name": "ラシュコ"
+},
+"Celje": {
+"name": "ツェリエ"
+},
+"Štore": {
+"name": "シュトレ"
+},
+"Šentjur": {
+"name": "シェンティュル"
+},
+"Grobelno": {
+"name": "グロベルノ"
+},
+"Ponikva": {
+"name": "ポニクヴァ"
+},
+"Ostrožno": {
+"name": "オストロジュノ"
+},
+"Dolga Gora": {
+"name": "ドルガ・ゴラ"
+},
+"Poljčane": {
+"name": "ポルイチャネ"
+},
+"Slovenska Bistrica": {
+"name": "スロヴェンスカ・ビストリツァ"
+},
+"Rače": {
+"name": "ラチェ"
+},
+"Orehova vas": {
+"name": "オレホヴァ・ヴァス"
+},
+"Hoče": {
+"name": "ホチェ"
+},
+"Maribor Tezno": {
+"name": "マリボル・テズノ"
+},
+"Maribor": {
+"name": "マリボル"
+},
+"Cirknica": {
+"name": "ツィルクニツァ"
+},
+"Košaki": {
+"name": "コシャキ"
+},
+"Pesnica": {
+"name": "ペスニツァ"
+},
+"Šentilj": {
+"name": "シェンティルイ"
+},
+"Črnotiče": {
+"name": "チルノティチェ"
+},
+"Kočna": {
+"name": "コチナ"
+},
+"Vintgar": {
+"name": "ヴィントガル"
+},
+"Podhom": {
+"name": "ポドホム"
+},
+"Bled Jezero": {
+"name": "ブレッド・イェゼロ"
+},
+"Bohinjska Bela": {
+"name": "ボーヒンスカ・ベラ"
+},
+"Soteska": {
+"name": "ソテスカ"
+},
+"Nomenj": {
+"name": "ノメニ"
+},
+"Bohinjska Bistrica": {
+"name": "ボーヒンスカ・ビストリツァ"
+},
+"Podbrdo": {
+"name": "ポドブルド"
+},
+"Hudajužna": {
+"name": "フダユジュナ"
+},
+"Avče": {
+"name": "アヴチェ"
+},
+"Branik": {
+"name": "ブラニク"
+},
+"Dornberk": {
+"name": "ドルンベルク"
+},
+"Dutovlje": {
+"name": "ドゥトヴリエ"
+},
+"Kanal": {
+"name": "カナル"
+},
+"Kopriva": {
+"name": "コプリヴァ"
+},
+"Kreplje": {
+"name": "クレプリエ"
+},
+"Most na Soči": {
+"name": "モスト・ナ・ソチ"
+},
+"Nova Gorica": {
+"name": "ノヴァ・ゴリツァ"
+},
+"Okroglica": {
+"name": "オクログリツァ"
+},
+"Plave": {
+"name": "プラヴェ"
+},
+"Podmelec": {
+"name": "ポドメレツ"
+},
+"Prvačina": {
+"name": "プルヴァチナ"
+},
+"Solkan": {
+"name": "ソルカン"
+},
+"Steske": {
+"name": "ステスケ"
+},
+"Volčja Draga": {
+"name": "ヴォルチャ・ドラガ"
+},
+"Šempeter pri Gorici": {
+"name": "シェンペテル・プリ・ゴリツィ"
+},
+"Šmaver": {
+"name": "シュマヴェル"
+},
+"Štanjel": {
+"name": "シュタニェル"
+},
+"Podgorje": {
+"name": "ポドゴリエ"
+},
+"Zazid": {
+"name": "ザジド"
+},
+"Rakitovec": {
+"name": "ラキトヴェツ"
+},
+"Pristava": {
+"name": "プリスタヴァ"
+},
+"Sodna vas": {
+"name": "ソドナ・ヴァス"
+},
+"Podčetrtek Toplice": {
+"name": "ポドチェトルテク・トプリツェ"
+},
+"Atomske Toplice hotel": {
+"name": "アトムスケ・トプリツェ・ホテル"
+},
+"Podčetrtek": {
+"name": "ポドチェトルテク"
+},
+"Dobravice": {
+"name": "ドブラヴィツェ"
+},
+"Gradac": {
+"name": "グラダツ"
+},
+"Črnomelj": {
+"name": "チルノメルイ"
+},
+"Otovec": {
+"name": "オトヴェツ"
+},
+"Semič": {
+"name": "セミチ"
+},
+"Rožni Dol": {
+"name": "ロジュニ・ドル"
+},
+"Uršna sela": {
+"name": "ウルシュナ・セラ"
+},
+"Birčna vas": {
+"name": "ビルチナ・ヴァス"
+},
+"Novo mesto Šmihel": {
+"name": "ノヴォ・メスト・シュミヘル"
+},
+"Novo mesto Kandija": {
+"name": "ノヴォ・メスト・カンディヤ"
+},
+"Novo mesto Center": {
+"name": "ノヴォ・メスト・ツェンテル"
+},
+"Novo mesto": {
+"name": "ノヴォ・メスト"
+},
+"Hudo": {
+"name": "フド"
+},
+"Mirna Peč": {
+"name": "ミルナ・ペチ"
+},
+"Ponikve na Dolenjskem": {
+"name": "ポニクヴェ・ナ・ドレニュスケム"
+},
+"Trebnje": {
+"name": "トレブニェ"
+},
+"Štefan": {
+"name": "シュテファン"
+},
+"Velika Loka": {
+"name": "ヴェリカ・ロカ"
+},
+"Šentlovrenc": {
+"name": "シェントロヴレンツ"
+},
+"Gaber": {
+"name": "ガベル"
+},
+"Radohova vas": {
+"name": "ラドホヴァ・ヴァス"
+},
+"Šentvid pri Stični": {
+"name": "シェントヴィド・プリ・スティチニ"
+},
+"Ivančna Gorica": {
+"name": "イヴァンチナ・ゴリツァ"
+},
+"Polževo": {
+"name": "ポルジェヴォ"
+},
+"Višnja Gora": {
+"name": "ヴィシュニャ・ゴラ"
+},
+"Žalna": {
+"name": "ジャルナ"
+},
+"Mlačevo": {
+"name": "ムラチェヴォ"
+},
+"Grosuplje": {
+"name": "グロスプリエ"
+},
+"Šmarje-Sap": {
+"name": "シュマリエ・サプ"
+},
+"Škofljica": {
+"name": "シュコフリツァ"
+},
+"Lavrica": {
+"name": "ラヴリツァ"
+},
+"Ljubljana Rakovnik": {
+"name": "リュブリャナ・ラコヴニク"
+},
+"Ljubljana Vodmat": {
+"name": "リュブリャナ・ヴォドマト"
+},
+"Ljubljana": {
+"name": "リュブリャナ"
+},
+"Šentvid pri Grobelnem": {
+"name": "シェントヴィド・プリ・グロベルネム"
+},
+"Šmarje pri Jelšah": {
+"name": "シュマリエ・プリ・イェルシャフ"
+},
+"Stranje": {
+"name": "ストラニェ"
+},
+"Mestinje": {
+"name": "メスティニェ"
+},
+"Podplat": {
+"name": "ポドプラト"
+},
+"Tekačevo": {
+"name": "テカチェヴォ"
+},
+"Rogaška Slatina": {
+"name": "ロガシュカ・スラティナ"
+},
+"Rjavica": {
+"name": "リャヴィツァ"
+},
+"Rogatec": {
+"name": "ロガテツ"
+},
+"Lendava / Lendva": {
+"name": "レンダヴァ"
+},
+"Dobrepolje": {
+"name": "ドブレポリエ"
+},
+"Čušperk": {
+"name": "チュシュペルク"
+},
+"Spodnja Slivnica": {
+"name": "スポドニャ・スリヴニツァ"
+},
+"Velike Lašče": {
+"name": "ヴェリケ・ラシュチェ"
+},
+"Ortnek": {
+"name": "オルトネク"
+},
+"Žlebič": {
+"name": "ジュレビチ"
+},
+"Ribnica": {
+"name": "リブニツァ"
+},
+"Stara Cerkev": {
+"name": "スタラ・ツェルケヴ"
+},
+"Kočevje": {
+"name": "コチェヴィエ"
+},
+"Imeno": {
+"name": "イメノ"
+},
+"Rosalnice": {
+"name": "ロサルニツェ"
+},
+"Metlika": {
+"name": "メトリカ"
+},
+"Celje Lava": {
+"name": "ツェリエ・ラヴァ"
+},
+"Petrovče": {
+"name": "ペトロヴチェ"
+},
+"Žalec": {
+"name": "ジャレツ"
+},
+"Šempeter v Savinjski dolini": {
+"name": "シェンペテル・ヴ・サヴィニュスキ・ドリニ"
+},
+"Polzela": {
+"name": "ポルゼラ"
+},
+"Šmartno ob Paki": {
+"name": "シュマルトノ・オブ・パキ"
+},
+"Paška vas": {
+"name": "パシュカ・ヴァス"
+},
+"Florjan": {
+"name": "フロリャン"
+},
+"Dravograd": {
+"name": "ドラヴォグラド"
+},
+"Šoštanj": {
+"name": "ショシュタニ"
+},
+"Velenje Pesje": {
+"name": "ヴェレニェ・ペシエ"
+},
+"Velenje": {
+"name": "ヴェレニェ"
+},
+"Ljubljana Brinje": {
+"name": "リュブリャナ・ブリニェ"
+},
+"Ljubljana Ježica": {
+"name": "リュブリャナ・イェジツァ"
+},
+"Ljubljana Črnuče": {
+"name": "リュブリャナ・チルヌチェ"
+},
+"Trzin industrijska cona": {
+"name": "トルジン・インドゥストリイスカ・ツォナ"
+},
+"Trzin Mlake": {
+"name": "トルジン・ムラケ"
+},
+"Trzin": {
+"name": "トルジン"
+},
+"Domžale": {
+"name": "ドムジャレ"
+},
+"Rodica": {
+"name": "ロディツァ"
+},
+"Jarše-Mengeš": {
+"name": "ヤルシェ・メンゲシュ"
+},
+"Homec pri Kamniku": {
+"name": "ホメツ・プリ・カムニク"
+},
+"Šmarca": {
+"name": "シュマルツァ"
+},
+"Duplica-Bakovnik": {
+"name": "ドゥプリツァ・バコヴニク"
+},
+"Kamnik": {
+"name": "カムニク"
+},
+"Kamnik mesto": {
+"name": "カムニク・メスト"
+},
+"Kamnik Graben": {
+"name": "カムニク・グラベン"
+},
+"Maribor Tabor": {
+"name": "マリボル・タボル"
+},
+"Bistrica ob Dravi": {
+"name": "ビストリツァ・オブ・ドラヴィ"
+},
+"Fala": {
+"name": "ファラ"
+},
+"Limbuš": {
+"name": "リンブシュ"
+},
+"Maribor Sokolska": {
+"name": "マリボル・ソコルスカ"
+},
+"Maribor Studenci": {
+"name": "マリボル・ストゥデンツィ"
+},
+"Marles": {
+"name": "マルレス"
+},
+"Ruše": {
+"name": "ルシェ"
+},
+"Ruše tovarna": {
+"name": "ルシェ・トヴァルナ"
+},
+"Ruta": {
+"name": "ルタ"
+},
+"Ožbalt": {
+"name": "オジュバルト"
+},
+"Podvelka": {
+"name": "ポドヴェルカ"
+},
+"Vuhred elektrarna": {
+"name": "ヴフレド・エレクトラルナ"
+},
+"Vuhred": {
+"name": "ヴフレド"
+},
+"Sveti Vid": {
+"name": "スヴェティ・ヴィド"
+},
+"Vuzenica": {
+"name": "ヴゼニツァ"
+},
+"Trbonjsko jezero": {
+"name": "トルボニュスコ・イェゼロ"
+},
+"Trbonje": {
+"name": "トルボニェ"
+},
+"Sveti Danijel": {
+"name": "スヴェティ・ダニイェル"
+},
+"Dobrije": {
+"name": "ドブリェ"
+},
+"Holmec": {
+"name": "ホルメツ"
+},
+"Podklanc": {
+"name": "ポドクランツ"
+},
+"Prevalje": {
+"name": "プレヴァリエ"
+},
+"Ravne na Koroškem": {
+"name": "ラヴネ・ナ・コロシュケム"
+},
+"Sečovlje": {
+"name": "セチョヴリエ"
+},
+"Dornberk vas": {
+"name": "ドルンベルク・ヴァス"
+},
+"Batuje": {
+"name": "バトゥイェ"
+},
+"Kamnje": {
+"name": "カムニェ"
+},
+"Dobravlje": {
+"name": "ドブラヴリエ"
+},
+"Cesta": {
+"name": "ツェスタ"
+},
+"Ajdovščina": {
+"name": "アイドヴシュチナ"
+},
+"Vidina": {
+"name": "ヴィディナ"
+},
+"Dobovec": {
+"name": "ドボヴェツ"
+},
+"Sveti Rok ob Sotli": {
+"name": "スヴェティ・ロク・オブ・ソトリ"
+},
+"Boštanj": {
+"name": "ボシュタニ"
+},
+"Jelovec": {
+"name": "イェロヴェツ"
+},
+"Tržišče": {
+"name": "トルジシュチェ"
+},
+"Pijavice": {
+"name": "ピヤヴィツェ"
+},
+"Mokronog": {
+"name": "モクロノグ"
+},
+"Šentrupert": {
+"name": "シェントルペルト"
+},
+"Mirna": {
+"name": "ミルナ"
+},
+"Gomila": {
+"name": "ゴミラ"
+},
+"Trebnje Kamna Gora": {
+"name": "トレブニェ・カムナ・ゴラ"
+},
+"Krekov trg": {
+"name": "クレコヴ広場"
+},
+"Ljubljanski grad": {
+"name": "リュブリャンスキ・グラド"
+},
+"Grahovo": {
+"name": "グラホヴォ"
+},
+"Anhovo": {
+"name": "アンホヴォ"
+},
+"Otiški Vrh": {
+"name": "オティシュキ・ヴルフ"
+},
+"Železniška postaja Zreče": {
+"name": "ジェレズニシュカ・駅・ズレチェ"
+},
+"Medvode": {
+"name": "メドヴォデ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": []
+}

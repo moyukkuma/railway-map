@@ -1,0 +1,6296 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"RAVE Lisboa-Madrid": {
+"name": "高速線 リスボン〜エヴォラ〜マドリード（一部完成・計画）",
+"color": "#c85030",
+"text": "エヴォラ〜エルヴァス（カイア）の区間は、2026年1月に工事が終わりました。ポルトガルで最初の、高速の列車のために造られた線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "列車が走りはじめるのは、2026年の終わりか2027年のはじめの予定とされています。リスボン側の新しい線とテージョ川の橋は計画中で、マドリードまでを約3時間で結ぶのは2034年が目標です。"
+},
+"Concordância da Mealhada": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância das Beiras": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de Sete Rios": {
+"name": "シントラ線とリスボンの環状線",
+"color": "#3a6ab0",
+"text": "世界遺産の宮殿の町シントラへ行く、1887年に開業した近郊の線と、リスボンの街を回る線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de Verride": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância do Poceirão": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha Internacional Elvas - Badajoz": {
+"name": "高速線 リスボン〜エヴォラ〜マドリード（一部完成・計画）",
+"color": "#c85030",
+"text": "エヴォラ〜エルヴァス（カイア）の区間は、2026年1月に工事が終わりました。ポルトガルで最初の、高速の列車のために造られた線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "列車が走りはじめるのは、2026年の終わりか2027年のはじめの予定とされています。リスボン側の新しい線とテージョ川の橋は計画中で、マドリードまでを約3時間で結ぶのは2034年が目標です。"
+},
+"Linha Internacional Vilar Formoso - Fuentes de Oñoro": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Linha da Beira Alta": {
+"name": "ベイラ・アルタ線（パンピリョーザ〜グアルダ〜ヴィラール・フォルモーゾ）",
+"color": "#5a7a3a",
+"text": "スペインとフランスへ向かう、1882年に開業した大事な線です。速く走れるように、2022年から長く止めて造り直しました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha da Beira Baixa": {
+"name": "ベイラ・バイシャ線（エントロンカメント〜コヴィリャン〜グアルダ）",
+"color": "#7a8a3a",
+"text": "テージョ川の深い谷を走る、1891年に開業した線です。最後の区間は、2021年に生き返りました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Cascais": {
+"name": "カスカイス線",
+"color": "#2a9ac0",
+"text": "テージョ川の口の海岸を走る、1889年から開業した近郊の線です。1926年に、ポルトガルで最初の電気の幹線になりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Cintura": {
+"name": "シントラ線とリスボンの環状線",
+"color": "#3a6ab0",
+"text": "世界遺産の宮殿の町シントラへ行く、1887年に開業した近郊の線と、リスボンの街を回る線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Guimarães": {
+"name": "ギマランイス線",
+"color": "#2f327d",
+"text": "「Linha de Guimarães」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Sintra": {
+"name": "シントラ線とリスボンの環状線",
+"color": "#3a6ab0",
+"text": "世界遺産の宮殿の町シントラへ行く、1887年に開業した近郊の線と、リスボンの街を回る線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Sintra - Via Ascendente": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Linha de Évora": {
+"name": "エヴォラ線",
+"color": "#679338",
+"text": "「Linha de Évora」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Alentejo": {
+"name": "アレンテージョ線（バレイロ〜エヴォラの方〜ベージャ〜フンシェイラ）",
+"color": "#b08a3a",
+"text": "コルクの森と小麦畑の平らな土地を走る、1861年から開業した線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Algarve": {
+"name": "アルガルヴェ線（ラゴス〜ファーロ〜ヴィラ・レアル）",
+"color": "#d0902a",
+"text": "南の海岸のリゾートを結ぶ線です。1889年にファーロまで開業しました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Douro": {
+"name": "ドウロ線（ポルト〜レグア〜ポシーニョ）",
+"color": "#8a3a5a",
+"text": "世界遺産のぶどう畑の谷を、ドウロ川のすぐ横で走る、とても景色のよい線です。1887年にスペインまでつながりましたが、ポシーニョから先は1988年になくなりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "なくなった区間を、もう一度走らせる調べが進んでいます。"
+},
+"Linha do Douro - Via Descendente": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Linha do Leste": {
+"name": "東線（アブランテス〜ポルタレグレ〜エルヴァス）",
+"color": "#9a7a4a",
+"text": "スペインのバダホスへ行く、1863年に開業した、最初の国境の線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Minho": {
+"name": "ミーニョ線（ポルト〜ヴィアナ・ド・カステロ〜ヴァレンサ）",
+"color": "#3a8a5a",
+"text": "スペインのビーゴへ行く、1882年に全部が開業した線です。ポルトのサン・ベント駅は、青いタイルの絵で知られます。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Norte": {
+"name": "北線（リスボン〜コインブラ〜ポルト）",
+"color": "#c03030",
+"text": "リスボン〜カレガドは、1856年10月28日に開業した、ポルトガルで最初の鉄道です。ポルトの対岸のガイアまでは1864年、川を渡ってカンパニャンまでは1877年に、エッフェルの会社のマリア・ピア橋で全部がつながりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Oeste": {
+"name": "西線（リスボン〜カルダス・ダ・ライーニャ〜レイリア〜フィゲイラ）",
+"color": "#4a8a9a",
+"text": "大西洋の近くを走る、1887〜88年に開業した線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Sul": {
+"name": "南線（リスボン〜トゥネス）",
+"color": "#2a7aa0",
+"text": "テージョ川にかかる「4月25日橋」の下の段を、1999年から列車が渡ります。アルガルヴェの海岸へ行く線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal Internacional de Valença": {
+"name": "ミーニョ線（ポルト〜ヴィアナ・ド・カステロ〜ヴァレンサ）",
+"color": "#3a8a5a",
+"text": "スペインのビーゴへ行く、1882年に全部が開業した線です。ポルトのサン・ベント駅は、青いタイルの絵で知られます。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Alfarelos": {
+"name": "アルファレロス支線",
+"color": "#1da46e",
+"text": "「Ramal de Alfarelos」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Braga": {
+"name": "ブラガ支線",
+"color": "#23a89b",
+"text": "「Ramal de Braga」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Variante de Alcácer": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Acesso TTT": {
+"name": "計画・工事中の短い線（ポルトガル）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Acessos TTT": {
+"name": "テージョ川の3本目の橋（計画）",
+"color": "#8a5ac0",
+"text": "リスボンのシェラスと、向こう岸のバレイロを結ぶ、鉄道と道路の橋の計画です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Alameda dos Caminhos de Ferro": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Albufeira - Escarpão": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Antiga Linha de Guimarães": {
+"name": "ギマランイス線",
+"color": "#2f327d",
+"text": "「Antiga Linha de Guimarães」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Antiga Linha do Alentejo": {
+"name": "アレンテージョ線（バレイロ〜エヴォラの方〜ベージャ〜フンシェイラ）",
+"color": "#b08a3a",
+"text": "コルクの森と小麦畑の平らな土地を走る、1861年から開業した線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Antiga Linha do Vouga": {
+"name": "ヴォウガ線・ダン線（エスピニョ〜アゲダ〜アヴェイロ・ヴィゼウ）",
+"color": "#7a9a3a",
+"text": "いまも走る、ポルトガルでただ1つの線路の幅1,000mmの線です。ヴィゼウへ行った区間とダン線はなくなり、長い自転車の道になっています。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Antiga linha do combio de lata": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antigo Ramal da Petroquímica": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Antigo ou proposto traçado do Ramal de Tomar": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Antigo troço da Linha da Beira Alta": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ecopista Bezerra": {
+"name": "自転車の道や通りになった廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "線路の跡が「エコピスタ」と呼ばれる自転車の道や、通りになっている所です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Caminho de Ferro Mineiro do Pejão": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Caminho de Ferro da Mina dos Monges": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Comboio da Praia do Barril": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Complexo Ferroviário do Porto de Sines": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Complexo de Mercadorias da Bobadela": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Complexo de Mercadorias do Sado - Sapec": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância Norte do Setil": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância da Funcheira": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de Agualva": {
+"name": "シントラ線とリスボンの環状線",
+"color": "#3a6ab0",
+"text": "世界遺産の宮殿の町シントラへ行く、1887年に開業した近郊の線と、リスボンの街を回る線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de Bombel": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de Ermidas": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de Praias Sado": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de Praias-Sado": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de São Gemil": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de Tunes": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de Xabregas": {
+"name": "シントラ線とリスボンの環状線",
+"color": "#3a6ab0",
+"text": "世界遺産の宮殿の町シントラへ行く、1887年に開業した近郊の線と、リスボンの街を回る線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância de Águas de Moura": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância do Entroncamento": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Concordância do Poceirão - Via Descendente": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Desvio da Madalena": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Duplicação do Ramal de Alfarelos": {
+"name": "近道・連絡線（ポルトガル）",
+"color": "#8a96a0",
+"text": "線と線をつなぐ近道と、付けかえた新しい線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Elevador da Glória": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Elevador da Goldra": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Elevador da Nazaré: Sítio → Centro": {
+"name": "エレヴァドル・ダ・ナザレ・シティオ〜セントロのケーブルカー",
+"color": "#8a6d1f",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Elevador de Santa Luzia: Estação → Igreja": {
+"name": "エレヴァドル・デ・サンタ・ルジア駅〜イグレジャのケーブルカー",
+"color": "#8a6d1f",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Elevador de Santo André": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Elevador do Bom Jesus do Monte: Santuário → Tenões": {
+"name": "エレヴァドル・ド・ボン・ジェズス・ド・モンテ・サントゥアリオ〜テノニスのケーブルカー",
+"color": "#8a6d1f",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Elevador do Castelo 2": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Elevador do Mercado": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Elevevador da Calçada das Freiras": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Funicular: Feira de São Mateus → Sé": {
+"name": "フニクラル・フェイラ・デ・サン・マテウス〜セのケーブルカー",
+"color": "#FF0000",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Funicular 51E: Restauradores → São Pedro de Alcântara": {
+"name": "フニクラル・エ51・レスタウラドレス〜サン・ペドロ・デ・アルカンタラのケーブルカー",
+"color": "#FF7E00",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Funicular 52E: Largo da Anunciada → Rua Câmara Pestana": {
+"name": "フニクラル・エ52・広場・ダ・アヌンシアダ〜カマラ・ペスタナ通りのケーブルカー",
+"color": "#FF7E00",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Funicular 53E: Rua de São Paulo → Largo do Calhariz": {
+"name": "フニクラル・エ53・通り・デ・サン・パウロ〜カリャリス広場のケーブルカー",
+"color": "#FF7E00",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Funicular 55E: Rua dos Lagares → Miradouro da Graça": {
+"name": "フニクラル・エ55・通り・ドス・ラガレス〜ミラドウロ・ダ・グラサのケーブルカー",
+"color": "#FF7E00",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Funicular da Antiga Fábrica de Curtumes Aleu": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Funicular de São João: Largo de São João de Malta → Rua Mateus Fernandes": {
+"name": "フニクラル・デ・サン・ジョアン・広場・デ・サン・ジョアン・デ・マルタ〜マテウス・フェルナンデス通りのケーブルカー",
+"color": "#8a6d1f",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Funicular dos Guindais: Batalha → Ribeira": {
+"name": "フニクラル・ドス・ギンダイス・バタリャ〜リベイラのケーブルカー",
+"color": "#8a6d1f",
+"text": "坂を、つなで引かれて登るケーブルカーです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"LAV Porto - Lisboa Fase 1A": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"LAV Porto - Lisboa Fase 1A - Ligação Linha do Norte": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"LAV Porto - Lisboa Fase 1B": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"LAV Porto - Lisboa Fase 1B - Ligação Linha do Norte": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"LAV Porto - Lisboa Fase 2": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"LAV Porto - Lisboa Fase 2 - Ligação Linha do Oeste": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"LAV Porto - Lisboa Fase 3": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"LAV Porto - Vigo Fase 1": {
+"name": "高速線 ポルト〜ブラガ〜ビーゴ（計画）",
+"color": "#d06080",
+"text": "スペインのガリシアへ向かう高速線の計画です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"LAV Porto - Vigo Fase 2": {
+"name": "高速線 ポルト〜ブラガ〜ビーゴ（計画）",
+"color": "#d06080",
+"text": "スペインのガリシアへ向かう高速線の計画です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ligação à Linha do Norte": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"Linha Amarela": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Linha Azul": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Linha Boavista - Cadouços - Matosinhos": {
+"name": "ボアヴィスタ〜カドウソス〜マトジニョス線",
+"color": "#348220",
+"text": "ボアヴィスタとマトジニョスを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha Circular": {
+"name": "リスボンとポルトの地下鉄・電車の計画と工事",
+"color": "#b07a4a",
+"text": "リスボンの地下鉄を輪につなぐ「環状線」や赤線の延長、ポルトのピンク線やルビー線などです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha Ciruclar": {
+"name": "リスボンとポルトの地下鉄・電車の計画と工事",
+"color": "#b07a4a",
+"text": "リスボンの地下鉄を輪につなぐ「環状線」や赤線の延長、ポルトのピンク線やルビー線などです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha Entre os Rios - Penafiel - Lixa": {
+"name": "エントレ・オス・リオス〜ペナフィエル〜リシャ線",
+"color": "#933887",
+"text": "エントレ・オス・リオスとリシャを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha Mãe de Ramais - Via Ascendente": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha Mãe de Ramais - Via Descendente": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha Rosa": {
+"name": "リスボンとポルトの地下鉄・電車の計画と工事",
+"color": "#b07a4a",
+"text": "リスボンの地下鉄を輪につなぐ「環状線」や赤線の延長、ポルトのピンク線やルビー線などです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha Rubi": {
+"name": "リスボンとポルトの地下鉄・電車の計画と工事",
+"color": "#b07a4a",
+"text": "リスボンの地下鉄を輪につなぐ「環状線」や赤線の延長、ポルトのピンク線やルビー線などです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha Verde": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Linha Vermelha": {
+"name": "リスボンとポルトの地下鉄・電車の計画と工事",
+"color": "#b07a4a",
+"text": "リスボンの地下鉄を輪につなぐ「環状線」や赤線の延長、ポルトのピンク線やルビー線などです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha Violeta": {
+"name": "リスボンとポルトの地下鉄・電車の計画と工事",
+"color": "#b07a4a",
+"text": "リスボンの地下鉄を輪につなぐ「環状線」や赤線の延長、ポルトのピンク線やルビー線などです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha da Maia II": {
+"name": "リスボンとポルトの地下鉄・電車の計画と工事",
+"color": "#b07a4a",
+"text": "リスボンの地下鉄を輪につなぐ「環状線」や赤線の延長、ポルトのピンク線やルビー線などです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha da Matinha": {
+"name": "シントラ線とリスボンの環状線",
+"color": "#3a6ab0",
+"text": "世界遺産の宮殿の町シントラへ行く、1887年に開業した近郊の線と、リスボンの街を回る線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha da Trofa": {
+"name": "リスボンとポルトの地下鉄・電車の計画と工事",
+"color": "#b07a4a",
+"text": "リスボンの地下鉄を輪につなぐ「環状線」や赤線の延長、ポルトのピンク線やルビー線などです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Cintura - Via Ascendente Norte": {
+"name": "シントラ線とリスボンの環状線",
+"color": "#3a6ab0",
+"text": "世界遺産の宮殿の町シントラへ行く、1887年に開業した近郊の線と、リスボンの街を回る線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Cintura - Via Ascendente Sul": {
+"name": "シントラ線とリスボンの環状線",
+"color": "#3a6ab0",
+"text": "世界遺産の宮殿の町シントラへ行く、1887年に開業した近郊の線と、リスボンの街を回る線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Cintura - Via Descendente Norte": {
+"name": "シントラ線とリスボンの環状線",
+"color": "#3a6ab0",
+"text": "世界遺産の宮殿の町シントラへ行く、1887年に開業した近郊の線と、リスボンの街を回る線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Cintura - Via Descendente Sul": {
+"name": "シントラ線とリスボンの環状線",
+"color": "#3a6ab0",
+"text": "世界遺産の宮殿の町シントラへ行く、1887年に開業した近郊の線と、リスボンの街を回る線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Gondomar": {
+"name": "リスボンとポルトの地下鉄・電車の計画と工事",
+"color": "#b07a4a",
+"text": "リスボンの地下鉄を輪につなぐ「環状線」や赤線の延長、ポルトのピンク線やルビー線などです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Pista Cicloturismo Guimarães - Fafe": {
+"name": "自転車の道や通りになった廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "線路の跡が「エコピスタ」と呼ばれる自転車の道や、通りになっている所です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Leixões": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Midões": {
+"name": "ミドニス線",
+"color": "#82502b",
+"text": "「Linha de Midões」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Pedorido": {
+"name": "ペドリド線",
+"color": "#2c5d76",
+"text": "「Linha de Pedorido」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Sines": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de São Mamede": {
+"name": "リスボンとポルトの地下鉄・電車の計画と工事",
+"color": "#b07a4a",
+"text": "リスボンの地下鉄を輪につなぐ「環状線」や赤線の延長、ポルトのピンク線やルビー線などです。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha de Vendas Novas": {
+"name": "ヴェンダス・ノヴァス線",
+"color": "#869b26",
+"text": "「Linha de Vendas Novas」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Alentejo - Via Descendente": {
+"name": "アレンテージョ線（バレイロ〜エヴォラの方〜ベージャ〜フンシェイラ）",
+"color": "#b08a3a",
+"text": "コルクの森と小麦畑の平らな土地を走る、1861年から開業した線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Corgo": {
+"name": "ドウロ川の支流の狭軌の線（トゥア・コルゴ・サボール）",
+"color": "#9a5a3a",
+"text": "ドウロ線から北の山へ登った、線路の幅1,000mmの線です。トゥア線は、ダムができて谷の区間が水に沈みました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ecopista do Dão": {
+"name": "ヴォウガ線・ダン線（エスピニョ〜アゲダ〜アヴェイロ・ヴィゼウ）",
+"color": "#7a9a3a",
+"text": "いまも走る、ポルトガルでただ1つの線路の幅1,000mmの線です。ヴィゼウへ行った区間とダン線はなくなり、長い自転車の道になっています。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Alameda da Estação": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ecopista do Sabor": {
+"name": "ドウロ川の支流の狭軌の線（トゥア・コルゴ・サボール）",
+"color": "#9a5a3a",
+"text": "ドウロ線から北の山へ登った、線路の幅1,000mmの線です。トゥア線は、ダムができて谷の区間が水に沈みました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Sabor - Ecopista do Sabor - L Carril de l Praino": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Linha do Sul - Via Descendente": {
+"name": "南線（リスボン〜トゥネス）",
+"color": "#2a7aa0",
+"text": "テージョ川にかかる「4月25日橋」の下の段を、1999年から列車が渡ります。アルガルヴェの海岸へ行く線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Tua": {
+"name": "ドウロ川の支流の狭軌の線（トゥア・コルゴ・サボール）",
+"color": "#9a5a3a",
+"text": "ドウロ線から北の山へ登った、線路の幅1,000mmの線です。トゥア線は、ダムができて谷の区間が水に沈みました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Tâmega": {
+"name": "ドウロ川の支流の狭軌の線（トゥア・コルゴ・サボール）",
+"color": "#9a5a3a",
+"text": "ドウロ線から北の山へ登った、線路の幅1,000mmの線です。トゥア線は、ダムができて谷の区間が水に沈みました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Rua do Caminho de Ferro": {
+"name": "自転車の道や通りになった廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "線路の跡が「エコピスタ」と呼ばれる自転車の道や、通りになっている所です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Linha do Vouga": {
+"name": "ヴォウガ線・ダン線（エスピニョ〜アゲダ〜アヴェイロ・ヴィゼウ）",
+"color": "#7a9a3a",
+"text": "いまも走る、ポルトガルでただ1つの線路の幅1,000mmの線です。ヴィゼウへ行った区間とダン線はなくなり、長い自転車の道になっています。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Minicomboio da Caparica": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Molhe Norte de Leixões": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Nautilus": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"PUEC Catanhede": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"PUEC Taveiro": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"PUEC de Canelas": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"PUEC de Travanca": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"Ponte Dona Antónia Ferreira": {
+"name": "高速線 ポルト〜コインブラ〜リスボン（工事中・計画）",
+"color": "#d04060",
+"text": "時速300kmで、ポルトとリスボンを約1時間15分で結ぶ線です。最初の区間のポルト〜オイアン（約71km）は、2026年7月に工事が始まりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "2030年から順にでき、2032年にリスボンまで結ぶ予定です。"
+},
+"Ponte Rodoviária da Régua": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ponte Maria Pia": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ponte do Pocinho": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Puente Internacional del Río Águeda": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Quadruplicação da Linha do Norte": {
+"name": "北線（リスボン〜コインブラ〜ポルト）",
+"color": "#c03030",
+"text": "リスボン〜カレガドは、1856年10月28日に開業した、ポルトガルで最初の鉄道です。ポルトの対岸のガイアまでは1864年、川を渡ってカンパニャンまでは1877年に、エッフェルの会社のマリア・ピア橋で全部がつながりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"RAVE Lisboa - Madrid": {
+"name": "高速線 リスボン〜エヴォラ〜マドリード（一部完成・計画）",
+"color": "#c85030",
+"text": "エヴォラ〜エルヴァス（カイア）の区間は、2026年1月に工事が終わりました。ポルトガルで最初の、高速の列車のために造られた線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+],
+"future": "列車が走りはじめるのは、2026年の終わりか2027年のはじめの予定とされています。リスボン側の新しい線とテージョ川の橋は計画中で、マドリードまでを約3時間で結ぶのは2034年が目標です。"
+},
+"Ramal Alfredo Bolina": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ramal Celbi": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal Faro - Quimigal / Salgados": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal Internacional Marvão-Beirã - Valencia de Alcántara": {
+"name": "マルヴァン・ベイラン〜ヴァレンシア・デ・アルカンタラ線",
+"color": "#309152",
+"text": "マルヴァン・ベイランとヴァレンシア・デ・アルカンタラを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal Santa Vitória-Ervidel - Celeiros": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal Soporcel": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Alcont": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Rua da China": {
+"name": "自転車の道や通りになった廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "線路の跡が「エコピスタ」と呼ばれる自転車の道や、通りになっている所です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Amadora - Sorefame": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal da Autoeuropa": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Azambuja": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal da Base Aérea N.º 11": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Base Aérea da Maceda": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Caima - Pulp": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal da Ceres": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal da Cimpor": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Colpor": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal da Companhia de Mineração Transtagana": {
+"name": "コンパニア・デ・ミネラサン・トランスタガナ支線",
+"color": "#766c2c",
+"text": "「Ramal da Companhia de Mineração Transtagana」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da EDP-Cinzas": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Ferrovias": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Figueira da Foz": {
+"name": "フィゲイラ・ダ・フォス支線",
+"color": "#223a8a",
+"text": "「Ramal da Figueira da Foz」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Liscont": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Lousã": {
+"name": "ロウザン線（コインブラ〜セルピンス）",
+"color": "#6a8a8a",
+"text": "1906年に開業した線です。2010年に電車を通す工事のため止まり、そのあと、線路の跡を電気のバスが走る「メトロ・モンデゴ」に変わりました。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Maltibérica": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal da Metalsines": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Mina da Nogueirinha": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Moacir": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal da Palmetal": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal da Pampilhosa - Valouro": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal da Petrogal": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Petrogal - Asfaltos": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Petroquímica": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Plataforma de Cacia": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal da Provimi": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal da Quinta Grande - DAI": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal da Raquete": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Renault - Vale da Rosa": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal da Siderurgia Nacional": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Soda Póvoa": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal da Somafel": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal da Ter-Tir": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal da Trofa - Secil": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal da Ucanorte": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal das Minas de Alvito": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal das Oficinas EMEF - Barreiro": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal das Oficinas de Custóias": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal das Pirites Alentejanas": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Alcains - Lusitana": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Alferrarede - Azoto": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal de Alfândega": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal de Aljustrel": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Rua 4 de Outubro": {
+"name": "自転車の道や通りになった廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "線路の跡が「エコピスタ」と呼ばれる自転車の道や、通りになっている所です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Barcelos - Quimigal": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Belver-Barragem": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Rua Vale do Este": {
+"name": "自転車の道や通りになった廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "線路の跡が「エコピスタ」と呼ばれる自転車の道や、通りになっている所です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Cacia - Portucel": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Caldas da Rainha - Ceres": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal de Cáceres": {
+"name": "カセレス支線",
+"color": "#277d86",
+"text": "「Ramal de Cáceres」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Darque - Portucel": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Estarreja - Amoníaco": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ecopista do Ramal de Famalicão": {
+"name": "自転車の道や通りになった廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "線路の跡が「エコピスタ」と呼ばれる自転車の道や、通りになっている所です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Fornos de Algodres": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Lamarosa - Cimpor": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Leandro - Cimpor": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Leandro - Siderurgia": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Leça do Balio - Petroquímica": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Lidador": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Lousoareias": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Maceira - Secil": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Mangualde - SIAF": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Matosinhos": {
+"name": "マトジニョス支線",
+"color": "#2b7a1e",
+"text": "「Ramal de Matosinhos」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ecopista do Montado": {
+"name": "自転車の道や通りになった廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "線路の跡が「エコピスタ」と呼ばれる自転車の道や、通りになっている所です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ecopista do Minho": {
+"name": "ミーニョ線（ポルト〜ヴィアナ・ド・カステロ〜ヴァレンサ）",
+"color": "#3a8a5a",
+"text": "スペインのビーゴへ行く、1882年に全部が開業した線です。ポルトのサン・ベント駅は、青いタイルの絵で知られます。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Mora": {
+"name": "モラ支線",
+"color": "#265872",
+"text": "「Ramal de Mora」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Moura": {
+"name": "モウラ支線",
+"color": "#246b7e",
+"text": "「Ramal de Moura」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Nelas - Madibéria": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Neves Corvo": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Neves-Corvo": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Palmela - Megaço": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Palmela - Slem": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Pataias - Secil": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Pedreira do Sul - Monte das Flores": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Pegões - Neopul": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Portalegre": {
+"name": "東線（アブランテス〜ポルタレグレ〜エルヴァス）",
+"color": "#9a7a4a",
+"text": "スペインのバダホスへ行く、1863年に開業した、最初の国境の線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Praias Sado - EDP": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Praias Sado - Portucel": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Praias Sado - Sapec": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Praias Sado - Somincor": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Ramalhal - Valouro": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal de Reguengos": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Avenida Mário Soares": {
+"name": "自転車の道や通りになった廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "線路の跡が「エコピスタ」と呼ばれる自転車の道や、通りになっている所です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Ródão - Portucel": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Santiago do Cacém": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal de Sarnadas - Patrimart": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal de Serpa": {
+"name": "セルパ支線",
+"color": "#658220",
+"text": "「Ramal de Serpa」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Silves - Amorim": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal de Sines": {
+"name": "シネス支線",
+"color": "#32996f",
+"text": "「Ramal de Sines」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Souselas - Cimpor": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Tomar": {
+"name": "トマル支線",
+"color": "#2f1a7e",
+"text": "「Ramal de Tomar」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Tunes - EDP": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal de Vale de Figueira - EPAC": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal de Vila Viçosa": {
+"name": "ヴィラ・ヴィソザ支線",
+"color": "#569720",
+"text": "「Ramal de Vila Viçosa」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Barreiro - Quimigal": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Barreiro - Terra": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal do Canal de São Roque": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal do Estádio Nacional": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal do Louriçal": {
+"name": "ロウリサル支線",
+"color": "#673285",
+"text": "「Ramal do Louriçal」と呼ばれる線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ecopista do Ramal do Montijo": {
+"name": "自転車の道や通りになった廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "線路の跡が「エコピスタ」と呼ばれる自転車の道や、通りになっている所です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Pego": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Pocinho - Quimigal": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Porto da Figueira da Foz": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Porto de Aveiro": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Porto de Setúbal - Auto": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Seixal": {
+"name": "セイシャル支線",
+"color": "#7b2097",
+"text": "「Ramal do Seixal」と呼ばれる、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Terminal TMIP": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Terminal XXI": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Terminal de Loulé": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Terminal de Mercadorias IP - Bobadela": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Terminal de Mercadorias MSC": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Terminal de Mercadorias de Irivo": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Terminal de Mercadorias de Tadim": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Terminal de Mercadorias do Fundão": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Terminal de Mercadorias do Porto de Leixões": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Terminal de São Martinho do Campo": {
+"name": "港や工場への貨物の線（ポルトガル）",
+"color": "#7a7a7a",
+"text": "シーネスやレイションエスなどの港と、紙やセメントの工場、鉱山を結ぶ線です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Ramal do Tramagal - Somapre": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal dos Asfaltos": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Ramal dos Nitratos": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ramal dos Silos": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"SATUO": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"TTT Ligação ao PMO": {
+"name": "計画・工事中の短い線（ポルトガル）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"TTT Ligação à Quimiparque": {
+"name": "計画・工事中の短い線（ポルトガル）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Terceira Travessia do Tejo": {
+"name": "テージョ川の3本目の橋（計画）",
+"color": "#8a5ac0",
+"text": "リスボンのシェラスと、向こう岸のバレイロを結ぶ、鉄道と道路の橋の計画です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"Titã (molhe norte)": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Zoomarine Express": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"antigo trçado da linha do norte": {
+"name": "そのほかの廃線（ポルトガル）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"carril": {
+"name": "短い線・近道の線（ポルトガル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"アルマダ|light_rail|1": {
+"name": "アルマダ ライトレール 1号線",
+"color": "#01A3E1",
+"text": "カシリャス〜コロイオスを走ります。2007年に開業した、テージョ川の南の街の電車です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"アルマダ|light_rail|2": {
+"name": "アルマダ ライトレール 2号線",
+"color": "#FFCC01",
+"text": "プラガル〜コロイオスを走ります。2007年に開業した、テージョ川の南の街の電車です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"アルマダ|light_rail|3": {
+"name": "アルマダ ライトレール 3号線",
+"color": "#BCD019",
+"text": "カシリャス〜大学を走ります。2007年に開業した、テージョ川の南の街の電車です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"シントラ|tram|Elétrico de Sintra": {
+"name": "シントラ 路面電車 エレトリコ・デ・シントラ",
+"color": "#283ca3",
+"text": "シントラ〜プライア・ダス・マサンスを走ります。1904年に開業した、シントラの町から海岸のプライア・ダス・マサンスへ行く、古い路面電車です。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"ポルト|light_rail|A": {
+"name": "ポルト ライトレール A線",
+"color": "#3CAEEF",
+"text": "セニョル・デ・マトジニョス〜ドラガンスタジアムを走ります。2002年12月に開業した電車「メトロ・ド・ポルト」です。D線は、高い2階建てのドン・ルイス1世橋の上を渡ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"ポルト|light_rail|B": {
+"name": "ポルト ライトレール B線",
+"color": "#E62621",
+"text": "ポヴォア・デ・ヴァルジン〜ドラガンスタジアムを走ります。2002年12月に開業した電車「メトロ・ド・ポルト」です。D線は、高い2階建てのドン・ルイス1世橋の上を渡ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"ポルト|light_rail|C": {
+"name": "ポルト ライトレール C線",
+"color": "#8BC63E",
+"text": "イスマイ〜カンパニャンを走ります。2002年12月に開業した電車「メトロ・ド・ポルト」です。D線は、高い2階建てのドン・ルイス1世橋の上を渡ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"ポルト|light_rail|D": {
+"name": "ポルト ライトレール D線",
+"color": "#F9C212",
+"text": "ヴィラ・エステ〜サン・ジョアン病院を走ります。2002年12月に開業した電車「メトロ・ド・ポルト」です。D線は、高い2階建てのドン・ルイス1世橋の上を渡ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"ポルト|light_rail|E": {
+"name": "ポルト ライトレール E線",
+"color": "#937BB8",
+"text": "ドラガンスタジアム〜空港を走ります。2002年12月に開業した電車「メトロ・ド・ポルト」です。D線は、高い2階建てのドン・ルイス1世橋の上を渡ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"ポルト|light_rail|F": {
+"name": "ポルト ライトレール F線",
+"color": "#F68B1F",
+"text": "セニョル・デ・マトジニョス〜ファンゼレスを走ります。2002年12月に開業した電車「メトロ・ド・ポルト」です。D線は、高い2階建てのドン・ルイス1世橋の上を渡ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"ポルト|tram|1": {
+"name": "ポルト 路面電車 1号線",
+"color": "#4FA933",
+"text": "パセイオ・アレグレ〜インファンテを走ります。2002年12月に開業した電車「メトロ・ド・ポルト」です。D線は、高い2階建てのドン・ルイス1世橋の上を渡ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"ポルト|tram|18": {
+"name": "ポルト 路面電車 18号線",
+"color": "#FF5E9A",
+"text": "カルモ〜パセイオ・アレグレを走ります。2002年12月に開業した電車「メトロ・ド・ポルト」です。D線は、高い2階建てのドン・ルイス1世橋の上を渡ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"ポルト|tram|22": {
+"name": "ポルト 路面電車 22号線",
+"color": "#1237C7",
+"text": "カルモ〜ギリエルメ・ゴメス・フェルナンデスを走ります。2002年12月に開業した電車「メトロ・ド・ポルト」です。D線は、高い2階建てのドン・ルイス1世橋の上を渡ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"リスボン|subway|Amarela": {
+"name": "リスボン 地下鉄 アマレラ",
+"color": "#F4BC18",
+"text": "ラト〜オディヴェラスを走ります。1959年12月に開業した、ポルトガルで最初の地下鉄です。駅のタイルの絵が美しいことで知られます。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"リスボン|subway|Azul": {
+"name": "リスボン 地下鉄 アズル",
+"color": "#4E84C4",
+"text": "サンタ・アポローニア〜レボレイラを走ります。1959年12月に開業した、ポルトガルで最初の地下鉄です。駅のタイルの絵が美しいことで知られます。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"リスボン|subway|Verde": {
+"name": "リスボン 地下鉄 ヴェルデ",
+"color": "#00AAA6",
+"text": "カイス・ド・ソドレ〜テリエイラスを走ります。1959年12月に開業した、ポルトガルで最初の地下鉄です。駅のタイルの絵が美しいことで知られます。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"リスボン|subway|Vermelha": {
+"name": "リスボン 地下鉄 ヴェルメリャ",
+"color": "#DF096F",
+"text": "サン・セバスティアン〜空港を走ります。1959年12月に開業した、ポルトガルで最初の地下鉄です。駅のタイルの絵が美しいことで知られます。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"リスボン|tram|12E": {
+"name": "リスボン 路面電車 12E号線",
+"color": "#FF7E00",
+"text": "マルティン・モニス〜フィゲイラ広場を走ります。1873年に馬が引く軌道で始まり、1901年に電気になりました。28番の黄色い小さな電車が、急な坂の古い街を登ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"リスボン|tram|15E": {
+"name": "リスボン 路面電車 15E号線",
+"color": "#FF0077",
+"text": "コメルシオ広場〜アルジェスを走ります。1873年に馬が引く軌道で始まり、1901年に電気になりました。28番の黄色い小さな電車が、急な坂の古い街を登ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"リスボン|tram|18E": {
+"name": "リスボン 路面電車 18E号線",
+"color": "#FF0077",
+"text": "ダ・アジュダ墓地〜カイス・ド・ソドレを走ります。1873年に馬が引く軌道で始まり、1901年に電気になりました。28番の黄色い小さな電車が、急な坂の古い街を登ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"リスボン|tram|24E": {
+"name": "リスボン 路面電車 24E号線",
+"color": "#FF7E00",
+"text": "カンポリデ〜ルイス・デ・カモニス広場を走ります。1873年に馬が引く軌道で始まり、1901年に電気になりました。28番の黄色い小さな電車が、急な坂の古い街を登ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"リスボン|tram|25E": {
+"name": "リスボン 路面電車 25E号線",
+"color": "#FF7E00",
+"text": "コメルシオ広場〜カンポ・デ・オウリケを走ります。1873年に馬が引く軌道で始まり、1901年に電気になりました。28番の黄色い小さな電車が、急な坂の古い街を登ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+},
+"リスボン|tram|28E": {
+"name": "リスボン 路面電車 28E号線",
+"color": "#FF7E00",
+"text": "カンポ・デ・オウリケ〜マルティン・モニスを走ります。1873年に馬が引く軌道で始まり、1901年に電気になりました。28番の黄色い小さな電車が、急な坂の古い街を登ります。",
+"src": [
+[
+"Rail transport in Portugal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Portugal"
+]
+]
+}
+},
+"stations": {
+"Sete Rios": {
+"name": "セテ・リオス"
+},
+"Elvas": {
+"name": "エルヴァス"
+},
+"Vilar Formoso": {
+"name": "ヴィラル・フォルモゾ"
+},
+"Pampilhosa": {
+"name": "パンピリョーザ"
+},
+"Pego": {
+"name": "ペゴ"
+},
+"Quinta do Valongo - Vacariça": {
+"name": "キンタ・ド・ヴァロンゴ・ヴァカリサ"
+},
+"Luso - Buçaco": {
+"name": "ルゾ・ブサコ"
+},
+"Trezói": {
+"name": "トレゾイ"
+},
+"Soito": {
+"name": "ソイト"
+},
+"Monte dos Lobos": {
+"name": "モンテ・ドス・ロボス"
+},
+"Mortágua": {
+"name": "モルタグア"
+},
+"Santa Comba Dão": {
+"name": "サンタ・コンバ・ダン"
+},
+"Castelejo": {
+"name": "カステレジョ"
+},
+"Papízios": {
+"name": "パピジオス"
+},
+"Carregal do Sal": {
+"name": "カレガル・ド・サル"
+},
+"Oliveirinha - Cabanas": {
+"name": "オリヴェイリニャ・カバナス"
+},
+"Fiais da Telha": {
+"name": "フィアイス・ダ・テリャ"
+},
+"Lapa do Lobo": {
+"name": "ラパ・ド・ロボ"
+},
+"Canas - Felgueira": {
+"name": "カナス・フェルゲイラ"
+},
+"Urgeiriça": {
+"name": "ウルジェイリサ"
+},
+"Folhadal": {
+"name": "フォリャダル"
+},
+"Nelas": {
+"name": "ネラス"
+},
+"Vilar Seco": {
+"name": "ヴィラル・セコ"
+},
+"Moimenta - Alcafache": {
+"name": "モイメンタ・アルカファシェ"
+},
+"Mangualde": {
+"name": "マングアルデ"
+},
+"Gouveia": {
+"name": "ゴウヴェイア"
+},
+"Fornos de Algodres": {
+"name": "フォルノス・デ・アルゴドレス"
+},
+"Vila Boa do Mondego": {
+"name": "ヴィラ・ボア・ド・モンデゴ"
+},
+"Celorico da Beira": {
+"name": "セロリコ・ダ・ベイラ"
+},
+"Minhocal": {
+"name": "ミニョカル"
+},
+"Baraçal": {
+"name": "バラサル"
+},
+"Maçal do Chão": {
+"name": "マサル・ド・シャン"
+},
+"Vila Franca das Naves": {
+"name": "ヴィラ・フランカ・ダス・ナヴェス"
+},
+"Sobral": {
+"name": "ソブラル"
+},
+"Guarda": {
+"name": "グアルダ"
+},
+"Gata": {
+"name": "ガタ"
+},
+"Vila Garcia": {
+"name": "ヴィラ・ガルシア"
+},
+"Vila Fernando": {
+"name": "ヴィラ・フェルナンド"
+},
+"Rochoso": {
+"name": "ロショゾ"
+},
+"Cerdeira": {
+"name": "セルデイラ"
+},
+"Miuzela": {
+"name": "ミウゼラ"
+},
+"Castelo Mendo": {
+"name": "カステロ・メンド"
+},
+"Malhada Sorda": {
+"name": "マリャダ・ソルダ"
+},
+"Freineda": {
+"name": "フレイネダ"
+},
+"Aldeia": {
+"name": "アルデイア"
+},
+"Entroncamento": {
+"name": "エントロンカメント"
+},
+"Barquinha": {
+"name": "バルキニャ"
+},
+"Tancos": {
+"name": "タンコス"
+},
+"Almourol": {
+"name": "アルモウロル"
+},
+"Praia do Ribatejo": {
+"name": "プライア・ド・リバテジョ"
+},
+"Santa Margarida": {
+"name": "サンタ・マルガリダ"
+},
+"Tramagal": {
+"name": "トラマガル"
+},
+"Abrantes": {
+"name": "アブランテス"
+},
+"Alferrarede": {
+"name": "アルフェラレデ"
+},
+"Mouriscas-A": {
+"name": "モウリスカス・ア"
+},
+"Alvega - Ortiga": {
+"name": "アルヴェガ・オルティガ"
+},
+"Barragem de Belver": {
+"name": "バラジェン・デ・ベルヴェル"
+},
+"Belver": {
+"name": "ベルヴェル"
+},
+"Barca da Amieira - Envendos": {
+"name": "バルカ・ダ・アミエイラ・エンヴェンドス"
+},
+"Fratel": {
+"name": "フラテル"
+},
+"Ródão": {
+"name": "ロダン"
+},
+"Tojeirinha": {
+"name": "トジェイリニャ"
+},
+"Sarnadas": {
+"name": "サルナダス"
+},
+"Retaxo": {
+"name": "レタショ"
+},
+"Benquerenças": {
+"name": "ベンケレンサス"
+},
+"Castelo Branco": {
+"name": "カステロ・ブランコ"
+},
+"Alcains": {
+"name": "アルカインス"
+},
+"Lardosa": {
+"name": "ラルドザ"
+},
+"Soalheira": {
+"name": "ソアリエイラ"
+},
+"Castelo Novo": {
+"name": "カステロ・ノヴォ"
+},
+"Alpedrinha": {
+"name": "アルペドリニャ"
+},
+"Vale de Prazeres": {
+"name": "ヴァレ・デ・プラゼレス"
+},
+"Fatela - Penamacor": {
+"name": "ファテラ・ペナマコル"
+},
+"Alcaide": {
+"name": "アルカイデ"
+},
+"Donas": {
+"name": "ドナス"
+},
+"Fundão": {
+"name": "フンダン"
+},
+"Alcaria": {
+"name": "アルカリア"
+},
+"Tortosendo": {
+"name": "トルトゼンド"
+},
+"Covilhã": {
+"name": "コヴィリャン"
+},
+"Caria": {
+"name": "カリア"
+},
+"Belmonte - Manteigas": {
+"name": "ベルモンテ・マンテイガス"
+},
+"Maçainhas": {
+"name": "マサイニャス"
+},
+"Benespera": {
+"name": "ベネスペラ"
+},
+"Sabugal": {
+"name": "サブガル"
+},
+"Cascais": {
+"name": "カスカイス"
+},
+"Monte Estoril": {
+"name": "モンテ・エストリル"
+},
+"Estoril": {
+"name": "エストリル"
+},
+"São João do Estoril": {
+"name": "サン・ジョアン・ド・エストリル"
+},
+"São Pedro do Estoril": {
+"name": "サン・ペドロ・ド・エストリル"
+},
+"Parede": {
+"name": "パレデ"
+},
+"Carcavelos": {
+"name": "カルカヴェロス"
+},
+"Oeiras": {
+"name": "オエイラス"
+},
+"Santo Amaro": {
+"name": "サント・アマロ"
+},
+"Paço de Arcos": {
+"name": "パソ・デ・アルコス"
+},
+"Caxias": {
+"name": "カシアス"
+},
+"Cruz Quebrada": {
+"name": "クルス・ケブラダ"
+},
+"Algés": {
+"name": "アルジェス"
+},
+"Belém": {
+"name": "ベレン"
+},
+"Alcântara-Mar": {
+"name": "アルカンタラ・マル"
+},
+"Avenida Infante Santo": {
+"name": "インファンテ・サント大通り"
+},
+"Cais da Rocha (Museu Nacional de Arte Antiga)": {
+"name": "カイス・ダ・ロシャ"
+},
+"Santos": {
+"name": "サントス"
+},
+"Conde Barão - Avenida 24 de Julho": {
+"name": "コンデ・バラン・大通り・24・デ・ジュリョ"
+},
+"Cais do Sodré": {
+"name": "カイス・ド・ソドレ"
+},
+"Braço de Prata": {
+"name": "ブラソ・デ・プラタ"
+},
+"Chelas": {
+"name": "シェラス"
+},
+"Marvila": {
+"name": "マルヴィラ"
+},
+"Poço do Bispo": {
+"name": "ポソ・ド・ビスポ"
+},
+"Roma-Areeiro": {
+"name": "ロマ・アレイロ"
+},
+"Entrecampos": {
+"name": "エントレカンポス"
+},
+"Campolide": {
+"name": "カンポリデ"
+},
+"Campolide-A": {
+"name": "カンポリデ・ア"
+},
+"Alcântara - Avenida 24 de Julho": {
+"name": "アルカンタラ・大通り・24・デ・ジュリョ"
+},
+"Alcântara-Terra": {
+"name": "アルカンタラ・テラ"
+},
+"Lousado": {
+"name": "ロウザド"
+},
+"Santo Tirso": {
+"name": "サント・ティルソ"
+},
+"Caniços": {
+"name": "カニソス"
+},
+"Vila das Aves": {
+"name": "ヴィラ・ダス・アヴェス"
+},
+"Giesteira": {
+"name": "ジエステイラ"
+},
+"Lordelo": {
+"name": "ロルデロ"
+},
+"Cuca": {
+"name": "クカ"
+},
+"Pereirinhas": {
+"name": "ペレイリニャス"
+},
+"Vizela": {
+"name": "ヴィゼラ"
+},
+"Nespereira": {
+"name": "ネスペレイラ"
+},
+"Covas": {
+"name": "コヴァス"
+},
+"Guimarães": {
+"name": "ギマランイス"
+},
+"Sintra": {
+"name": "シントラ"
+},
+"Portela de Sintra": {
+"name": "ポルテラ・デ・シントラ"
+},
+"Algueirão-Mem Martins": {
+"name": "アルゲイラン・メン・マルティンス"
+},
+"Mercês": {
+"name": "メルセス"
+},
+"Rio de Mouro": {
+"name": "リオ・デ・モウロ"
+},
+"Agualva-Cacém": {
+"name": "アグアルヴァ・カセン"
+},
+"Massamá-Barcarena": {
+"name": "マサマ・バルカレナ"
+},
+"Monte Abraão": {
+"name": "モンテ・アブラン"
+},
+"Queluz-Belas": {
+"name": "ケルス・ベラス"
+},
+"Amadora": {
+"name": "アマドラ"
+},
+"Reboleira": {
+"name": "レボレイラ"
+},
+"Santa Cruz - Damaia": {
+"name": "サンタ・クルス・ダマイア"
+},
+"Benfica": {
+"name": "ベンフィカ"
+},
+"Campolide (Avenida Conselheiro Fernando Sousa)": {
+"name": "カンポリデ"
+},
+"Lisboa - Rossio": {
+"name": "リスボン・ロシオ"
+},
+"Casa Branca": {
+"name": "カザ・ブランカ"
+},
+"Tojal": {
+"name": "トジャル"
+},
+"Évora": {
+"name": "エヴォラ"
+},
+"Alhos Vedros": {
+"name": "アリョス・ヴェドロス"
+},
+"Baixa da Banheira": {
+"name": "バイシャ・ダ・バニェイラ"
+},
+"Barreiro": {
+"name": "バレイロ"
+},
+"Barreiro-A": {
+"name": "バレイロ・ア"
+},
+"Lagoa da Palha": {
+"name": "ラゴア・ダ・パリャ"
+},
+"Lavradio": {
+"name": "ラヴラディオ"
+},
+"Moita": {
+"name": "モイタ"
+},
+"Penteado": {
+"name": "ペンテアド"
+},
+"Pinhal Novo": {
+"name": "ピニャル・ノヴォ"
+},
+"Poceirão": {
+"name": "ポセイラン"
+},
+"Valdera": {
+"name": "ヴァルデラ"
+},
+"Fernando Pó": {
+"name": "フェルナンド・ポ"
+},
+"Fonte": {
+"name": "フォンテ"
+},
+"Pegões": {
+"name": "ペゴニス"
+},
+"São João das Craveiras": {
+"name": "サン・ジョアン・ダス・クラヴェイラス"
+},
+"Vendas Novas": {
+"name": "ヴェンダス・ノヴァス"
+},
+"Escoural": {
+"name": "エスコウラル"
+},
+"Alcáçovas": {
+"name": "アルカソヴァス"
+},
+"Viana": {
+"name": "ヴィアナ"
+},
+"Vila Nova da Baronia": {
+"name": "ヴィラ・ノヴァ・ダ・バロニア"
+},
+"Alvito": {
+"name": "アルヴィト"
+},
+"Cuba": {
+"name": "クバ"
+},
+"São Matias": {
+"name": "サン・マティアス"
+},
+"Funcheira": {
+"name": "フンシェイラ"
+},
+"Panoias": {
+"name": "パノイアス"
+},
+"Beja": {
+"name": "ベージャ"
+},
+"Lagos": {
+"name": "ラゴス"
+},
+"Meia Praia": {
+"name": "メイア・プライア"
+},
+"Odiáxere": {
+"name": "オディアシェレ"
+},
+"Mexilhoeira Grande": {
+"name": "メシリョエイラ・グランデ"
+},
+"Figueira": {
+"name": "フィゲイラ"
+},
+"Alvor": {
+"name": "アルヴォル"
+},
+"Portimão": {
+"name": "ポルティマン"
+},
+"Ferragudo": {
+"name": "フェラグド"
+},
+"Mexilhoeira": {
+"name": "メシリョエイラ"
+},
+"Estômbar - Lagoa": {
+"name": "エストンバル・ラゴア"
+},
+"Silves": {
+"name": "シルヴェス"
+},
+"Vale da Lama": {
+"name": "ヴァレ・ダ・ラマ"
+},
+"Vala": {
+"name": "ヴァラ"
+},
+"Poço Barreto": {
+"name": "ポソ・バレト"
+},
+"Lameira": {
+"name": "ラメイラ"
+},
+"Alcantarilha": {
+"name": "アルカンタリリャ"
+},
+"Sobrado": {
+"name": "ソブラド"
+},
+"Algoz": {
+"name": "アルゴス"
+},
+"Alvalede": {
+"name": "アルヴァレデ"
+},
+"Tunes": {
+"name": "トゥネス"
+},
+"Albufeira - Ferreiras": {
+"name": "アルブフェイラ・フェレイラス"
+},
+"Fontainhas": {
+"name": "フォンタイニャス"
+},
+"Patã": {
+"name": "パタン"
+},
+"Boliqueime": {
+"name": "ボリケイメ"
+},
+"Benfarras": {
+"name": "ベンファラス"
+},
+"Vale Judeu": {
+"name": "ヴァレ・ジュデウ"
+},
+"Várzea da Mão": {
+"name": "ヴァルゼア・ダ・マン"
+},
+"Loulé": {
+"name": "ロウレ"
+},
+"Vale de Éguas": {
+"name": "ヴァレ・デ・エグアス"
+},
+"Almancil": {
+"name": "アルマンシル"
+},
+"Almancil - Nexe": {
+"name": "アルマンシル・ネシェ"
+},
+"Parque das Cidades": {
+"name": "シダデス公園"
+},
+"São João da Venda": {
+"name": "サン・ジョアン・ダ・ヴェンダ"
+},
+"Diogal": {
+"name": "ディオガル"
+},
+"Borgal": {
+"name": "ボルガル"
+},
+"Patacão": {
+"name": "パタカン"
+},
+"Marchil": {
+"name": "マルシル"
+},
+"Faro": {
+"name": "ファーロ"
+},
+"São Francisco": {
+"name": "サン・フランシスコ"
+},
+"Bom João": {
+"name": "ボン・ジョアン"
+},
+"Rio Seco": {
+"name": "リオ・セコ"
+},
+"Meia Légua": {
+"name": "メイア・レグア"
+},
+"São Bartolomeu": {
+"name": "サン・バルトロメウ"
+},
+"Olhão": {
+"name": "オリャン"
+},
+"Marim": {
+"name": "マリン"
+},
+"Bias": {
+"name": "ビアス"
+},
+"Fuseta-A": {
+"name": "フゼタ・ア"
+},
+"Fuseta": {
+"name": "フゼタ"
+},
+"Livramento": {
+"name": "リヴラメント"
+},
+"Luz": {
+"name": "ルス"
+},
+"Pedras d'El-Rei": {
+"name": "ペドラス・エル・レイ"
+},
+"Varanda": {
+"name": "ヴァランダ"
+},
+"Tavira": {
+"name": "タヴィラ"
+},
+"Porta Nova": {
+"name": "ポルタ・ノヴァ"
+},
+"Conceição": {
+"name": "コンセイサン"
+},
+"Pinheiro": {
+"name": "ピニェイロ"
+},
+"Santa Rita": {
+"name": "サンタ・リタ"
+},
+"Nora": {
+"name": "ノラ"
+},
+"Cacela": {
+"name": "カセラ"
+},
+"Aroeira": {
+"name": "アロエイラ"
+},
+"Castro Marim": {
+"name": "カストロ・マリン"
+},
+"Monte Gordo": {
+"name": "モンテ・ゴルド"
+},
+"Vila Real de Santo António": {
+"name": "ヴィラ・レアル・デ・サント・アントニオ"
+},
+"Bustelo": {
+"name": "ブステロ"
+},
+"Cabeda": {
+"name": "カベダ"
+},
+"Caíde": {
+"name": "カイデ"
+},
+"Cête": {
+"name": "セテ"
+},
+"Ermesinde": {
+"name": "エルメジンデ"
+},
+"Ermesinde-A": {
+"name": "エルメジンデ・ア"
+},
+"Irivo": {
+"name": "イリヴォ"
+},
+"Meinedo": {
+"name": "メイネド"
+},
+"Oleiros": {
+"name": "オレイロス"
+},
+"Parada": {
+"name": "パラダ"
+},
+"Paredes": {
+"name": "パレデス"
+},
+"Penafiel": {
+"name": "ペナフィエル"
+},
+"Recarei-Sobreira": {
+"name": "レカレイ・ソブレイラ"
+},
+"Santiago": {
+"name": "サンティアゴ"
+},
+"Suzão": {
+"name": "スザン"
+},
+"São Martinho do Campo": {
+"name": "サン・マルティニョ・ド・カンポ"
+},
+"Terronhas": {
+"name": "テロニャス"
+},
+"Trancoso": {
+"name": "トランコゾ"
+},
+"Valongo": {
+"name": "ヴァロンゴ"
+},
+"Oliveira": {
+"name": "オリヴェイラ"
+},
+"Vila Meã": {
+"name": "ヴィラ・メアン"
+},
+"Recesinhos": {
+"name": "レセジニョス"
+},
+"Livração": {
+"name": "リヴラサン"
+},
+"Marco de Canaveses": {
+"name": "マルコ・デ・カナヴェゼス"
+},
+"Juncal": {
+"name": "ジュンカル"
+},
+"Pala": {
+"name": "パラ"
+},
+"Mosteirô": {
+"name": "モステイロ"
+},
+"Portuzelo": {
+"name": "ポルトゥゼロ"
+},
+"Aregos": {
+"name": "アレゴス"
+},
+"Mirão": {
+"name": "ミラン"
+},
+"Ermida": {
+"name": "エルミダ"
+},
+"Porto de Rei": {
+"name": "ポルト・デ・レイ"
+},
+"Barqueiros": {
+"name": "バルケイロス"
+},
+"Rede": {
+"name": "レデ"
+},
+"Caldas de Moledo": {
+"name": "カルダス・デ・モレド"
+},
+"Godim": {
+"name": "ゴディン"
+},
+"Régua": {
+"name": "レグア"
+},
+"Bagaúste": {
+"name": "バガウステ"
+},
+"Covelinhas": {
+"name": "コヴェリニャス"
+},
+"Gouvinhas": {
+"name": "ゴウヴィニャス"
+},
+"Ferrão": {
+"name": "フェラン"
+},
+"Chanceleiros": {
+"name": "シャンセレイロス"
+},
+"Pinhão": {
+"name": "ピニャン"
+},
+"Cotas": {
+"name": "コタス"
+},
+"Castedo": {
+"name": "カステド"
+},
+"São Mamede do Tua": {
+"name": "サン・マメデ・ド・トゥア"
+},
+"Tua": {
+"name": "トゥア"
+},
+"Alegria": {
+"name": "アレグリア"
+},
+"Ferradosa": {
+"name": "フェラドザ"
+},
+"Vargelas": {
+"name": "ヴァルジェラス"
+},
+"Vesúvio": {
+"name": "ヴェズヴィオ"
+},
+"Freixo de Numão - Mós do Douro": {
+"name": "フレイショ・デ・ヌマン・モス・ド・ドウロ"
+},
+"Pocinho": {
+"name": "ポシーニョ"
+},
+"Bemposta": {
+"name": "ベンポスタ"
+},
+"Ponte de Sor": {
+"name": "ポンテ・デ・ソル"
+},
+"Fazenda": {
+"name": "ファゼンダ"
+},
+"Torre das Vargens": {
+"name": "トレ・ダス・ヴァルジェンス"
+},
+"Chança": {
+"name": "シャンサ"
+},
+"Mata": {
+"name": "マタ"
+},
+"Crato": {
+"name": "クラト"
+},
+"Portalegre": {
+"name": "ポルタレグレ"
+},
+"Assumar": {
+"name": "アスマル"
+},
+"Arronches": {
+"name": "アロンシェス"
+},
+"Santa Eulália": {
+"name": "サンタ・エウラリア"
+},
+"Santa Eulália-A": {
+"name": "サンタ・エウラリア・ア"
+},
+"Barrimau": {
+"name": "バリマウ"
+},
+"Batalha": {
+"name": "バタリャ"
+},
+"Contumil": {
+"name": "コントゥミル"
+},
+"Esmeriz": {
+"name": "エスメリス"
+},
+"Estádio do Dragão": {
+"name": "ドラガンスタジアム"
+},
+"Famalicão": {
+"name": "ファマリカン"
+},
+"Leandro": {
+"name": "レアンドロ"
+},
+"Louro": {
+"name": "ロウロ"
+},
+"Mouquim": {
+"name": "モウキン"
+},
+"Nine": {
+"name": "ニネ"
+},
+"Palmilheira": {
+"name": "パルミリエイラ"
+},
+"Pisão": {
+"name": "ピザン"
+},
+"Portela": {
+"name": "ポルテラ"
+},
+"Porto - Campanhã": {
+"name": "ポルト・カンパニャン"
+},
+"Porto - São Bento": {
+"name": "ポルト・サン・ベント"
+},
+"Rio Tinto": {
+"name": "リオ・ティント"
+},
+"São Frutuoso": {
+"name": "サン・フルトゥオゾ"
+},
+"São Romão": {
+"name": "サン・ロマン"
+},
+"São Romão-A": {
+"name": "サン・ロマン・ア"
+},
+"Travagem": {
+"name": "トラヴァジェン"
+},
+"Trofa": {
+"name": "トロファ"
+},
+"Águas Santas": {
+"name": "アグアス・サンタス"
+},
+"Carreira": {
+"name": "カレイラ"
+},
+"Midões": {
+"name": "ミドニス"
+},
+"Barcelos": {
+"name": "バルセロス"
+},
+"Silva": {
+"name": "シルヴァ"
+},
+"Carapeços": {
+"name": "カラペソス"
+},
+"Tamel": {
+"name": "タメル"
+},
+"Durrães": {
+"name": "ドゥラン"
+},
+"Barroselas": {
+"name": "バロゼラス"
+},
+"Senhora das Neves": {
+"name": "セニョラ・ダス・ネヴェス"
+},
+"Alvarães": {
+"name": "アルヴァラン"
+},
+"Darque": {
+"name": "ダルケ"
+},
+"Areia - Darque": {
+"name": "アレイア・ダルケ"
+},
+"Estação": {
+"name": "駅"
+},
+"Viana do Castelo": {
+"name": "ヴィアナ・ド・カステロ"
+},
+"Povoença": {
+"name": "ポヴォエンサ"
+},
+"Areosa": {
+"name": "アレオザ"
+},
+"Troviscoso": {
+"name": "トロヴィスコゾ"
+},
+"Carreço-A": {
+"name": "カレソ・ア"
+},
+"Afife": {
+"name": "アフィフェ"
+},
+"Gelfa": {
+"name": "ジェルファ"
+},
+"Âncora-Praia": {
+"name": "アンコラ・プライア"
+},
+"Estação Ferroviária de Âncora": {
+"name": "フェロヴィアリア・デ・アンコラ駅"
+},
+"Moledo do Minho": {
+"name": "モレド・ド・ミニョ"
+},
+"Senhora da Agonia": {
+"name": "セニョラ・ダ・アゴニア"
+},
+"Caminha": {
+"name": "カミニャ"
+},
+"Coura": {
+"name": "コウラ"
+},
+"Seixas": {
+"name": "セイシャス"
+},
+"São Sebastião": {
+"name": "サン・セバスティアン"
+},
+"Lanhelas": {
+"name": "ラニェラス"
+},
+"Esqueiro": {
+"name": "エスケイロ"
+},
+"Gondarém": {
+"name": "ゴンダレン"
+},
+"Santa Marinha": {
+"name": "サンタ・マリニャ"
+},
+"Vila Nova de Cerveira": {
+"name": "ヴィラ・ノヴァ・デ・セルヴェイラ"
+},
+"Breia": {
+"name": "ブレイア"
+},
+"Carvalha-A": {
+"name": "カルヴァリャ・ア"
+},
+"São Pedro da Torre": {
+"name": "サン・ペドロ・ダ・トレ"
+},
+"Segadães": {
+"name": "セガダン"
+},
+"Valença": {
+"name": "ヴァレンサ"
+},
+"General Torres": {
+"name": "ジェネラル・トレス"
+},
+"Gaia": {
+"name": "ガイア"
+},
+"Devesas": {
+"name": "デヴェザス"
+},
+"Coimbrões": {
+"name": "コインブロニス"
+},
+"Madalena": {
+"name": "マダレナ"
+},
+"Valadares": {
+"name": "ヴァラダレス"
+},
+"Francelos": {
+"name": "フランセロス"
+},
+"Miramar": {
+"name": "ミラマル"
+},
+"Aguda": {
+"name": "アグダ"
+},
+"Granja": {
+"name": "グランジャ"
+},
+"Espinho": {
+"name": "エスピニョ"
+},
+"Espinho - Vouga": {
+"name": "エスピニョ・ヴォウガ"
+},
+"Silvalde": {
+"name": "シルヴァルデ"
+},
+"Sisto": {
+"name": "シスト"
+},
+"Paramos": {
+"name": "パラモス"
+},
+"Esmoriz": {
+"name": "エスモリス"
+},
+"Cortegaça": {
+"name": "コルテガサ"
+},
+"Carvalheira - Maceda": {
+"name": "カルヴァリエイラ・マセダ"
+},
+"Ovar": {
+"name": "オヴァル"
+},
+"Válega": {
+"name": "ヴァレガ"
+},
+"Avanca": {
+"name": "アヴァンカ"
+},
+"Samouqueiro": {
+"name": "サモウケイロ"
+},
+"Estarreja": {
+"name": "エスタレジャ"
+},
+"Salreu": {
+"name": "サルレウ"
+},
+"Canelas": {
+"name": "カネラス"
+},
+"Cacia": {
+"name": "カシア"
+},
+"Aveiro": {
+"name": "アヴェイロ"
+},
+"Quintans": {
+"name": "キンタンス"
+},
+"Oiã": {
+"name": "オイアン"
+},
+"Oliveira do Bairro": {
+"name": "オリヴェイラ・ド・バイロ"
+},
+"Paraimo": {
+"name": "パライモ"
+},
+"Mogofores": {
+"name": "モゴフォレス"
+},
+"Curia": {
+"name": "クリア"
+},
+"Aguim": {
+"name": "アギン"
+},
+"Mealhada": {
+"name": "メアリャダ"
+},
+"Estação de Mealhada": {
+"name": "メアリャダ駅"
+},
+"Souselas": {
+"name": "ソウゼラス"
+},
+"Vilela - Fornos": {
+"name": "ヴィレラ・フォルノス"
+},
+"Adémia": {
+"name": "アデミア"
+},
+"Coimbra-B": {
+"name": "コインブラ・ブ"
+},
+"Bencanta": {
+"name": "ベンカンタ"
+},
+"Espadaneira": {
+"name": "エスパダネイラ"
+},
+"Casais": {
+"name": "カザイス"
+},
+"Taveiro": {
+"name": "タヴェイロ"
+},
+"Vila Pouca do Campo": {
+"name": "ヴィラ・ポウカ・ド・カンポ"
+},
+"Ameal": {
+"name": "アメアル"
+},
+"Pereira": {
+"name": "ペレイラ"
+},
+"Formoselha - Santo Varão": {
+"name": "フォルモゼリャ・サント・ヴァラン"
+},
+"Granja do Ulmeiro - Alfarelos": {
+"name": "グランジャ・ド・ウルメイロ・アルファレロス"
+},
+"Vila Nova de Anços": {
+"name": "ヴィラ・ノヴァ・デ・アンソス"
+},
+"Soure": {
+"name": "ソウレ"
+},
+"Simões": {
+"name": "シモニス"
+},
+"Pelariga": {
+"name": "ペラリガ"
+},
+"Pombal": {
+"name": "ポンバル"
+},
+"Vermoil": {
+"name": "ヴェルモイル"
+},
+"Litém": {
+"name": "リテン"
+},
+"Albergaria dos Doze": {
+"name": "アルベルガリア・ドス・ドゼ"
+},
+"Caxarias": {
+"name": "カシャリアス"
+},
+"Seiça - Ourém": {
+"name": "セイサ・オウレン"
+},
+"Chão de Maçãs - Fátima": {
+"name": "シャン・デ・マサンス・ファティマ"
+},
+"Fungalvaz": {
+"name": "フンガルヴァス"
+},
+"Paialvo": {
+"name": "パイアルヴォ"
+},
+"Lamarosa": {
+"name": "ラマロザ"
+},
+"Riachos - Torres Novas - Golegã": {
+"name": "リアショス・トレス・ノヴァス・ゴレガン"
+},
+"Mato Miranda": {
+"name": "マト・ミランダ"
+},
+"Vale de Figueira": {
+"name": "ヴァレ・デ・フィゲイラ"
+},
+"Santarém": {
+"name": "サンタレン"
+},
+"Vale de Santarém": {
+"name": "ヴァレ・デ・サンタレン"
+},
+"Santana-Cartaxo": {
+"name": "サンタナ・カルタショ"
+},
+"Setil": {
+"name": "セティル"
+},
+"Reguengo - Vale da Pedra - Pontével": {
+"name": "レゲンゴ・ヴァレ・ダ・ペドラ・ポンテヴェル"
+},
+"Virtudes": {
+"name": "ヴィルトゥデス"
+},
+"Azambuja": {
+"name": "アザンブジャ"
+},
+"Espadanal da Azambuja": {
+"name": "エスパダナル・ダ・アザンブジャ"
+},
+"Vila Nova da Rainha": {
+"name": "ヴィラ・ノヴァ・ダ・ライニャ"
+},
+"Carregado": {
+"name": "カレガド"
+},
+"Castanheira do Ribatejo": {
+"name": "カスタニェイラ・ド・リバテジョ"
+},
+"Vila Franca de Xira": {
+"name": "ヴィラ・フランカ・デ・シラ"
+},
+"Quinta das Torres": {
+"name": "キンタ・ダス・トレス"
+},
+"Alhandra": {
+"name": "アリャンドラ"
+},
+"Alverca": {
+"name": "アルヴェルカ"
+},
+"Bobadela": {
+"name": "ボバデラ"
+},
+"Cabo Ruivo": {
+"name": "カボ・ルイヴォ"
+},
+"Lisboa - Oriente": {
+"name": "リスボン・オリエンテ"
+},
+"Lisboa - Santa Apolónia": {
+"name": "リスボン・サンタ・アポローニア"
+},
+"Moscavide": {
+"name": "モスカヴィデ"
+},
+"Olivais": {
+"name": "オリヴァイス"
+},
+"Oriente": {
+"name": "オリエンテ"
+},
+"Póvoa": {
+"name": "ポヴォア"
+},
+"Sacavém": {
+"name": "サカヴェン"
+},
+"Santa Apolónia": {
+"name": "サンタ・アポローニア"
+},
+"Santa Iria": {
+"name": "サンタ・イリア"
+},
+"Alcainça - Moinhos": {
+"name": "アルカインサ・モイニョス"
+},
+"Jerumelo": {
+"name": "ジェルメロ"
+},
+"Mafra": {
+"name": "マフラ"
+},
+"Malveira": {
+"name": "マルヴェイラ"
+},
+"Meleças": {
+"name": "メレサス"
+},
+"Mira Sintra-Meleças": {
+"name": "ミラ・シントラ・メレサス"
+},
+"Pedra Furada": {
+"name": "ペドラ・フラダ"
+},
+"Sabugo": {
+"name": "サブゴ"
+},
+"Sapataria": {
+"name": "サパタリア"
+},
+"Pero Negro": {
+"name": "ペロ・ネグロ"
+},
+"Zibreira": {
+"name": "ジブレイラ"
+},
+"Feliteira": {
+"name": "フェリテイラ"
+},
+"Dois Portos": {
+"name": "ドイス・ポルトス"
+},
+"Runa": {
+"name": "ルナ"
+},
+"Macheia": {
+"name": "マシェイア"
+},
+"Torres Vedras": {
+"name": "トレス・ヴェドラス"
+},
+"Ramalhal": {
+"name": "ラマリャル"
+},
+"Outeiro": {
+"name": "オウテイロ"
+},
+"Camarão": {
+"name": "カマラン"
+},
+"Bombarral": {
+"name": "ボンバラル"
+},
+"Paúl": {
+"name": "パウル"
+},
+"São Mamede": {
+"name": "サン・マメデ"
+},
+"Dagorda - Peniche": {
+"name": "ダゴルダ・ペニシェ"
+},
+"Óbidos": {
+"name": "オビドス"
+},
+"Caldas da Rainha": {
+"name": "カルダス・ダ・ライニャ"
+},
+"Campo - Serra": {
+"name": "カンポ・セラ"
+},
+"Bouro": {
+"name": "ボウロ"
+},
+"Salir do Porto": {
+"name": "サリル・ド・ポルト"
+},
+"São Martinho do Porto": {
+"name": "サン・マルティニョ・ド・ポルト"
+},
+"Famalicão da Nazaré": {
+"name": "ファマリカン・ダ・ナザレ"
+},
+"Cela": {
+"name": "セラ"
+},
+"Valado": {
+"name": "ヴァラド"
+},
+"Fanhais": {
+"name": "ファニャイス"
+},
+"Pataias": {
+"name": "パタイアス"
+},
+"Martingança": {
+"name": "マルティンガンサ"
+},
+"Marinha Grande": {
+"name": "マリニャ・グランデ"
+},
+"Leiria": {
+"name": "レイリア"
+},
+"Regueira de Pontes": {
+"name": "レゲイラ・デ・ポンテス"
+},
+"Monte Real": {
+"name": "モンテ・レアル"
+},
+"Monte Redondo": {
+"name": "モンテ・レドンド"
+},
+"Guia": {
+"name": "ギア"
+},
+"Carriço": {
+"name": "カリソ"
+},
+"Louriçal": {
+"name": "ロウリサル"
+},
+"Ribeira de Seiça": {
+"name": "リベイラ・デ・セイサ"
+},
+"Telhada": {
+"name": "テリャダ"
+},
+"Bicanho": {
+"name": "ビカニョ"
+},
+"Banhos de Amieira": {
+"name": "バニョス・デ・アミエイラ"
+},
+"Bifurcação de Lares": {
+"name": "ビフルカサン・デ・ラレス"
+},
+"Lares": {
+"name": "ラレス"
+},
+"Fontela": {
+"name": "フォンテラ"
+},
+"Fontela-A": {
+"name": "フォンテラ・ア"
+},
+"Figueira da Foz": {
+"name": "フィゲイラ・ダ・フォス"
+},
+"Algeruz": {
+"name": "アルジェルス"
+},
+"Alvalade": {
+"name": "アルヴァラデ"
+},
+"Cachofarra": {
+"name": "カショファラ"
+},
+"Calçada da Tapada": {
+"name": "カルサダ・ダ・タパダ"
+},
+"Coina": {
+"name": "コイナ"
+},
+"Corroios": {
+"name": "コロイオス"
+},
+"Ermidas-Sado": {
+"name": "エルミダス・サド"
+},
+"Estação de Santo Amaro": {
+"name": "サント・アマロ駅"
+},
+"Fogueteiro": {
+"name": "フォゲテイロ"
+},
+"Fontainhas - Sado": {
+"name": "フォンタイニャス・サド"
+},
+"Foros de Amora": {
+"name": "フォロス・デ・アモラ"
+},
+"Grândola": {
+"name": "グランドラ"
+},
+"Mourisca - Sado": {
+"name": "モウリスカ・サド"
+},
+"Palmela-A": {
+"name": "パルメラ・ア"
+},
+"Penalva": {
+"name": "ペナルヴァ"
+},
+"Pontes": {
+"name": "ポンテス"
+},
+"Pragal": {
+"name": "プラガル"
+},
+"Praias Sado A": {
+"name": "プライアス・サド・ア"
+},
+"Praça do Quebedo": {
+"name": "ケベド広場"
+},
+"Setúbal": {
+"name": "セトゥーバル"
+},
+"Venda do Alcaide": {
+"name": "ヴェンダ・ド・アルカイデ"
+},
+"Montenegro": {
+"name": "モンテネグロ"
+},
+"Garvão": {
+"name": "ガルヴァン"
+},
+"Amoreiras - Odemira": {
+"name": "アモレイラス・オデミラ"
+},
+"Vale da Isca": {
+"name": "ヴァレ・ダ・イスカ"
+},
+"Santa Clara - Sabóia": {
+"name": "サンタ・クララ・サボイア"
+},
+"Pereiras": {
+"name": "ペレイラス"
+},
+"Messines - Alte": {
+"name": "メシネス・アルテ"
+},
+"Reveles": {
+"name": "レヴェレス"
+},
+"Verride": {
+"name": "ヴェリデ"
+},
+"Marujal": {
+"name": "マルジャル"
+},
+"Montemor": {
+"name": "モンテモル"
+},
+"Braga": {
+"name": "ブラガ"
+},
+"Ferreiros": {
+"name": "フェレイロス"
+},
+"Mazagão": {
+"name": "マザガン"
+},
+"Aveleda": {
+"name": "アヴェレダ"
+},
+"Tadim": {
+"name": "タディン"
+},
+"Ruilhe": {
+"name": "ルイリエ"
+},
+"Arentim": {
+"name": "アレンティン"
+},
+"Couto de Cambeses": {
+"name": "コウト・デ・カンベゼス"
+},
+"Monção": {
+"name": "モンサン"
+},
+"Abraveses": {
+"name": "アブラヴェゼス"
+},
+"Oliveira de Frades": {
+"name": "オリヴェイラ・デ・フラデス"
+},
+"Termas de São Pedro do Sul": {
+"name": "テルマス・デ・サン・ペドロ・ド・スル"
+},
+"Vouzela": {
+"name": "ヴォウゼラ"
+},
+"Alvarelhos": {
+"name": "アルヴァレリョス"
+},
+"Pedras d'el Rei": {
+"name": "ペドラス・エル・レイ"
+},
+"Praia do Barril": {
+"name": "プライア・ド・バリル"
+},
+"São Gemil": {
+"name": "サン・ジェミル"
+},
+"Sítio": {
+"name": "シティオ"
+},
+"Centro": {
+"name": "セントロ"
+},
+"Igreja": {
+"name": "イグレジャ"
+},
+"Santuário": {
+"name": "サントゥアリオ"
+},
+"Tenões": {
+"name": "テノニス"
+},
+"Feira de São Mateus": {
+"name": "フェイラ・デ・サン・マテウス"
+},
+"Sé": {
+"name": "セ"
+},
+"Glória - Restauradores": {
+"name": "グロリア・レスタウラドレス"
+},
+"Glória - São Pedro de Alcântara": {
+"name": "グロリア・サン・ペドロ・デ・アルカンタラ"
+},
+"Lavra - Largo da Anunciada": {
+"name": "ラヴラ・広場・ダ・アヌンシアダ"
+},
+"Lavra - Rua Câmara Pestana": {
+"name": "ラヴラ・通り・カマラ・ペスタナ"
+},
+"Bica - Rua de São Paulo": {
+"name": "ビカ・通り・デ・サン・パウロ"
+},
+"Bica - Largo do Calhariz": {
+"name": "ビカ・広場・ド・カリャリス"
+},
+"Graça - Rua dos Lagares": {
+"name": "グラサ・通り・ドス・ラガレス"
+},
+"Graça - Miradouro": {
+"name": "グラサ・ミラドウロ"
+},
+"Largo de São João da Malta": {
+"name": "サン・ジョアン・ダ・マルタ広場"
+},
+"Rua Mateus Fernandes": {
+"name": "マテウス・フェルナンデス通り"
+},
+"Ribeira": {
+"name": "リベイラ"
+},
+"Santo Ovídio": {
+"name": "サント・オヴィディオ"
+},
+"Aeroporto": {
+"name": "空港"
+},
+"Odivelas": {
+"name": "オディヴェラス"
+},
+"Rato": {
+"name": "ラト"
+},
+"Prado": {
+"name": "プラド"
+},
+"Calçada da Estrela / Rua Doutor Teófilo Braga": {
+"name": "カルサダ・ダ・エストレラ・ドウトル・テオフィロ・ブラガ通り"
+},
+"Estrela": {
+"name": "エストレラ"
+},
+"Estrela (Basílica)": {
+"name": "エストレラ"
+},
+"Praça da Liberdade": {
+"name": "リベルダデ広場"
+},
+"Carmo": {
+"name": "カルモ"
+},
+"Hospital de Santo António": {
+"name": "サント・アントニオ病院"
+},
+"Galiza": {
+"name": "ガリザ"
+},
+"Casa da Música": {
+"name": "カザ・ダ・ムジカ"
+},
+"Soares dos Reis": {
+"name": "ソアレス・ドス・レイス"
+},
+"Campo Alegre": {
+"name": "カンポ・アレグレ"
+},
+"Telheiras": {
+"name": "テリエイラス"
+},
+"Alcântara": {
+"name": "アルカンタラ"
+},
+"Infante Santo": {
+"name": "インファンテ・サント"
+},
+"Campo de Ourique": {
+"name": "カンポ・デ・オウリケ"
+},
+"Rua das Amoreiras": {
+"name": "アモレイラス通り"
+},
+"Amoreiras": {
+"name": "アモレイラス"
+},
+"Campolide-Amoreiras": {
+"name": "カンポリデ・アモレイラス"
+},
+"Avenida Conselheiro Fernando Sousa": {
+"name": "コンセリエイロ・フェルナンド・ソウザ大通り"
+},
+"Várzea de Loures": {
+"name": "ヴァルゼア・デ・ロウレス"
+},
+"Loures": {
+"name": "ロウレス"
+},
+"Conventinho": {
+"name": "コンヴェンティニョ"
+},
+"Quinta do Almirante": {
+"name": "キンタ・ド・アルミランテ"
+},
+"Santo António dos Cavaleiros": {
+"name": "サント・アントニオ・ドス・カヴァレイロス"
+},
+"Flamenga": {
+"name": "フラメンガ"
+},
+"Póvoa de Santo Adrião": {
+"name": "ポヴォア・デ・サント・アドリアン"
+},
+"Chafariz d'El Rei": {
+"name": "シャファリス・エル・レイ"
+},
+"Heróis do Chaimite": {
+"name": "エロイス・ド・シャイミテ"
+},
+"Odivelas Estação": {
+"name": "オディヴェラス駅"
+},
+"Ribeirada": {
+"name": "リベイラダ"
+},
+"Ramada Escolas": {
+"name": "ラマダ・エスコラス"
+},
+"Jardim da Radial": {
+"name": "ジャルディン・ダ・ラディアル"
+},
+"Torres da Bela Vista": {
+"name": "トレス・ダ・ベラ・ヴィスタ"
+},
+"Planalto da Caldeira": {
+"name": "プラナルト・ダ・カルデイラ"
+},
+"Hospital Beatriz Ângelo": {
+"name": "ベアトリス・アンジェロ病院"
+},
+"Parque Maia": {
+"name": "マイア公園"
+},
+"Verdes II": {
+"name": "ヴェルデス・イ"
+},
+"Cepães": {
+"name": "セパン"
+},
+"Farreja": {
+"name": "ファレジャ"
+},
+"Paçô Vieira": {
+"name": "パソ・ヴィエイラ"
+},
+"Penha": {
+"name": "ペニャ"
+},
+"Aldão-São Torcato": {
+"name": "アルダン・サン・トルカト"
+},
+"Bougado": {
+"name": "ボウガド"
+},
+"Vila Cova": {
+"name": "ヴィラ・コヴァ"
+},
+"Triana": {
+"name": "トリアナ"
+},
+"Pedrouços da Maia": {
+"name": "ペドロウソス・ダ・マイア"
+},
+"Hospital São João": {
+"name": "サン・ジョアン病院"
+},
+"São Mamede de Infesta": {
+"name": "サン・マメデ・デ・インフェスタ"
+},
+"Arroteia": {
+"name": "アロテイア"
+},
+"Leça do Balio": {
+"name": "レサ・ド・バリオ"
+},
+"Custió-Araújo": {
+"name": "クスティオ・アラウジョ"
+},
+"Gondivinho": {
+"name": "ゴンディヴィニョ"
+},
+"Guifões": {
+"name": "ギフォニス"
+},
+"Ponte do Carro": {
+"name": "ポンテ・ド・カロ"
+},
+"Leixões": {
+"name": "レイショニス"
+},
+"Abela": {
+"name": "アベラ"
+},
+"Cumeadas": {
+"name": "クメアダス"
+},
+"Ortiga": {
+"name": "オルティガ"
+},
+"IPO": {
+"name": "イポ"
+},
+"Senhora da Hora": {
+"name": "セニョラ・ダ・オラ"
+},
+"Estádio do Mar": {
+"name": "マルスタジアム"
+},
+"Morgado": {
+"name": "モルガド"
+},
+"Lavre": {
+"name": "ラヴレ"
+},
+"Évoramonte": {
+"name": "エヴォラモンテ"
+},
+"Aranha (Apeadeiro)": {
+"name": "アラニャ"
+},
+"Vimieiro": {
+"name": "ヴィミエイロ"
+},
+"Vale do Pereiro": {
+"name": "ヴァレ・ド・ペレイロ"
+},
+"Comenda": {
+"name": "コメンダ"
+},
+"Penedo Gordo": {
+"name": "ペネド・ゴルド"
+},
+"Figueirinha": {
+"name": "フィゲイリニャ"
+},
+"Casével": {
+"name": "カゼヴェル"
+},
+"Vila Real de Santo António - Guadiana": {
+"name": "ヴィラ・レアル・デ・サント・アントニオ・グアディアナ"
+},
+"Abambres": {
+"name": "アバンブレス"
+},
+"Corgo": {
+"name": "コルゴ"
+},
+"Fortunho": {
+"name": "フォルトゥニョ"
+},
+"Tanha": {
+"name": "タニャ"
+},
+"Vidago": {
+"name": "ヴィダゴ"
+},
+"Vila Pouca de Aguiar": {
+"name": "ヴィラ・ポウカ・デ・アギアル"
+},
+"Vila Real": {
+"name": "ヴィラ・レアル"
+},
+"Tâmega": {
+"name": "タメガ"
+},
+"Fonte Nova": {
+"name": "フォンテ・ノヴァ"
+},
+"Chaves": {
+"name": "シャヴェス"
+},
+"Barca d'Alva": {
+"name": "バルカ・アルヴァ"
+},
+"Almendra": {
+"name": "アルメンドラ"
+},
+"Castelo Melhor": {
+"name": "カステロ・メリョル"
+},
+"Coa": {
+"name": "コア"
+},
+"Apeadeiro de Novais": {
+"name": "ノヴァイス停留所"
+},
+"Tondela": {
+"name": "トンデラ"
+},
+"Torredeita": {
+"name": "トレデイタ"
+},
+"Farminhão": {
+"name": "ファルミニャン"
+},
+"Estação Ferroviária de Figueiró": {
+"name": "フェロヴィアリア・デ・フィゲイロ駅"
+},
+"Parada de Gonta": {
+"name": "パラダ・デ・ゴンタ"
+},
+"Sabugosa": {
+"name": "サブゴザ"
+},
+"Tonda": {
+"name": "トンダ"
+},
+"Treixedo": {
+"name": "トレイシェド"
+},
+"Brunheda": {
+"name": "ブルニェダ"
+},
+"Codeçais": {
+"name": "コデサイス"
+},
+"Abreiro": {
+"name": "アブレイロ"
+},
+"Ribeirinha": {
+"name": "リベイリニャ"
+},
+"Vilarinho": {
+"name": "ヴィラリニョ"
+},
+"Cachão": {
+"name": "カシャン"
+},
+"Frechas": {
+"name": "フレシャス"
+},
+"Latadas": {
+"name": "ラタダス"
+},
+"Mirandela": {
+"name": "ミランデラ"
+},
+"Mirandela-Piaget": {
+"name": "ミランデラ・ピアジェト"
+},
+"Tarana": {
+"name": "タラナ"
+},
+"Jacques Delors-A": {
+"name": "ジャケス・デロルス・ア"
+},
+"São Sebastião-A": {
+"name": "サン・セバスティアン・ア"
+},
+"Jean Monnet": {
+"name": "ジェアン・モネト"
+},
+"Carvalhais": {
+"name": "カルヴァリャイス"
+},
+"Avantos": {
+"name": "アヴァントス"
+},
+"Azibo": {
+"name": "アジボ"
+},
+"Fermentãos": {
+"name": "フェルメンタン"
+},
+"Romeu": {
+"name": "ロメウ"
+},
+"Rossas": {
+"name": "ロサス"
+},
+"Salsas": {
+"name": "サルサス"
+},
+"Sendas": {
+"name": "センダス"
+},
+"Sortes": {
+"name": "ソルテス"
+},
+"Valdrez": {
+"name": "ヴァルドレス"
+},
+"Arco de Baúlhe": {
+"name": "アルコ・デ・バウリエ"
+},
+"Paradela": {
+"name": "パラデラ"
+},
+"Arcozelo das Maias": {
+"name": "アルコゼロ・ダス・マイアス"
+},
+"Bodiosa": {
+"name": "ボディオザ"
+},
+"Drizes": {
+"name": "ドリゼス"
+},
+"Fataunços": {
+"name": "ファタウンソス"
+},
+"Fojo": {
+"name": "フォジョ"
+},
+"Mozelos": {
+"name": "モゼロス"
+},
+"Moçâmedes": {
+"name": "モサメデス"
+},
+"Nespereira do Vouga": {
+"name": "ネスペレイラ・ド・ヴォウガ"
+},
+"Pinheiro de Lafões": {
+"name": "ピニェイロ・デ・ラフォニス"
+},
+"Real das Donas": {
+"name": "レアル・ダス・ドナス"
+},
+"Ribeiradio": {
+"name": "リベイラディオ"
+},
+"São Miguel do Mato": {
+"name": "サン・ミゲル・ド・マト"
+},
+"São Pedro do Sul": {
+"name": "サン・ペドロ・ド・スル"
+},
+"Silvalde - Vouga": {
+"name": "シルヴァルデ・ヴォウガ"
+},
+"Monte de Paramos": {
+"name": "モンテ・デ・パラモス"
+},
+"Gulhe": {
+"name": "グリエ"
+},
+"Lapa": {
+"name": "ラパ"
+},
+"Sampaio - Oleiros": {
+"name": "サンパイオ・オレイロス"
+},
+"Paços de Brandão": {
+"name": "パソス・デ・ブランダン"
+},
+"Rio Meão": {
+"name": "リオ・メアン"
+},
+"São João de Ver": {
+"name": "サン・ジョアン・デ・ヴェル"
+},
+"Cavaco": {
+"name": "カヴァコ"
+},
+"Sanfins": {
+"name": "サンフィンス"
+},
+"Vila da Feira": {
+"name": "ヴィラ・ダ・フェイラ"
+},
+"Escapães": {
+"name": "エスカパン"
+},
+"Arrifana": {
+"name": "アリファナ"
+},
+"São João da Madeira": {
+"name": "サン・ジョアン・ダ・マデイラ"
+},
+"Faria": {
+"name": "ファリア"
+},
+"Couto de Cucujães": {
+"name": "コウト・デ・ククジャン"
+},
+"Santiago de Riba-Ul": {
+"name": "サンティアゴ・デ・リバ・ウル"
+},
+"Oliveira de Azeméis": {
+"name": "オリヴェイラ・デ・アゼメイス"
+},
+"Ul": {
+"name": "ウル"
+},
+"Travanca-Macinhata": {
+"name": "トラヴァンカ・マシニャタ"
+},
+"Figueiredo": {
+"name": "フィゲイレド"
+},
+"Branca": {
+"name": "ブランカ"
+},
+"Albergaria-a-Nova": {
+"name": "アルベルガリア・ア・ノヴァ"
+},
+"Urgueiras": {
+"name": "ウルゲイラス"
+},
+"Azurva": {
+"name": "アズルヴァ"
+},
+"Esgueira": {
+"name": "エスゲイラ"
+},
+"Eixo": {
+"name": "エイショ"
+},
+"São João de Loure": {
+"name": "サン・ジョアン・デ・ロウレ"
+},
+"Eirol": {
+"name": "エイロル"
+},
+"Taipa-Requeixo": {
+"name": "タイパ・レケイショ"
+},
+"Travassô": {
+"name": "トラヴァソ"
+},
+"Cabanões": {
+"name": "カバノニス"
+},
+"Sernada do Vouga": {
+"name": "セルナダ・ド・ヴォウガ"
+},
+"Aguieira": {
+"name": "アギエイラ"
+},
+"Carvalhal da Portela": {
+"name": "カルヴァリャル・ダ・ポルテラ"
+},
+"Casal do Álvaro": {
+"name": "カザル・ド・アルヴァロ"
+},
+"Macinhata": {
+"name": "マシニャタ"
+},
+"Mourisca do Vouga": {
+"name": "モウリスカ・ド・ヴォウガ"
+},
+"Oronhe": {
+"name": "オロニェ"
+},
+"Valongo - Vouga": {
+"name": "ヴァロンゴ・ヴォウガ"
+},
+"Águeda": {
+"name": "アゲダ"
+},
+"Praia Nova - 01": {
+"name": "プライア・ノヴァ・01"
+},
+"Paragem 02": {
+"name": "パラジェン・02"
+},
+"Praia da Saúde - 03": {
+"name": "プライア・ダ・サウデ・03"
+},
+"O Golfinho - 04": {
+"name": "オ・ゴルフィニョ・04"
+},
+"Cornélia - 05": {
+"name": "コルネリア・05"
+},
+"Piedense - 06": {
+"name": "ピエデンセ・06"
+},
+"Praia da Mata / Bar da Ponte - 07": {
+"name": "プライア・ダ・マタ・バル・ダ・ポンテ・07"
+},
+"Praia do Forte - 08": {
+"name": "プライア・ド・フォルテ・08"
+},
+"Praia da Rivieira - 09": {
+"name": "プライア・ダ・リヴィエイラ・09"
+},
+"Praia da Rainha - 10": {
+"name": "プライア・ダ・ライニャ・10"
+},
+"Praia do Castelo - 11": {
+"name": "プライア・ド・カステロ・11"
+},
+"Cabana do Pescador - 12": {
+"name": "カバナ・ド・ペスカドル・12"
+},
+"Praia do Rei / Hula Hula- 13": {
+"name": "プライア・ド・レイ・ウラ・ウラ・13"
+},
+"Praia da Morena / Borda d'Água - 14": {
+"name": "プライア・ダ・モレナ・ボルダ・アグア・14"
+},
+"Praia da Sereia / Waikiki - 15": {
+"name": "プライア・ダ・セレイア・ワイキキ・15"
+},
+"Praia do Infante / Casablanca - S/N": {
+"name": "プライア・ド・インファンテ・カザブランカ・ス"
+},
+"Tartaruguinha / Praia da Nova Vaga - 16": {
+"name": "タルタルギニャ・プライア・ダ・ノヴァ・ヴァガ・16"
+},
+"Praia da Bela Vista / Casa da Praia - 17": {
+"name": "プライア・ダ・ベラ・ヴィスタ・カザ・ダ・プライア・17"
+},
+"Malvinas - 18": {
+"name": "マルヴィナス・18"
+},
+"Praia 19 - 19": {
+"name": "プライア・19・19"
+},
+"Praia Azul - 20": {
+"name": "プライア・アズル・20"
+},
+"Fonte da Telha - Terminal": {
+"name": "フォンテ・ダ・テリャ・ターミナル"
+},
+"Garganta": {
+"name": "ガルガンタ"
+},
+"Marvão-Beirã": {
+"name": "マルヴァン・ベイラン"
+},
+"Maiorca": {
+"name": "マイオルカ"
+},
+"Carvalhal": {
+"name": "カルヴァリャル"
+},
+"Alhadas": {
+"name": "アリャダス"
+},
+"Costeira": {
+"name": "コステイラ"
+},
+"Santana - Ferreira": {
+"name": "サンタナ・フェレイラ"
+},
+"Liceia": {
+"name": "リセイア"
+},
+"Bebedouro": {
+"name": "ベベドウロ"
+},
+"Arazede": {
+"name": "アラゼデ"
+},
+"Casal": {
+"name": "カザル"
+},
+"Cantanhede": {
+"name": "カンタニェデ"
+},
+"Cordinhã": {
+"name": "コルディニャン"
+},
+"Murtede": {
+"name": "ムルテデ"
+},
+"Enxofães": {
+"name": "エンショファン"
+},
+"Silvã - Feiteira": {
+"name": "シルヴァン・フェイテイラ"
+},
+"Mala": {
+"name": "マラ"
+},
+"Serpins": {
+"name": "セルピンス"
+},
+"Prilhão-Casais": {
+"name": "プリリャン・カザイス"
+},
+"Lousã": {
+"name": "ロウザン"
+},
+"Lousã-A": {
+"name": "ロウザン・ア"
+},
+"Meiral": {
+"name": "メイラル"
+},
+"Arneiro": {
+"name": "アルネイロ"
+},
+"Padrão": {
+"name": "パドラン"
+},
+"Miranda do Corvo": {
+"name": "ミランダ・ド・コルヴォ"
+},
+"Lobazes": {
+"name": "ロバゼス"
+},
+"Moinhos": {
+"name": "モイニョス"
+},
+"Trémoa": {
+"name": "トレモア"
+},
+"Vale de Açor": {
+"name": "ヴァレ・デ・アソル"
+},
+"Ceira": {
+"name": "セイラ"
+},
+"Conraria": {
+"name": "コンラリア"
+},
+"Quinta da Ponte": {
+"name": "キンタ・ダ・ポンテ"
+},
+"Carvalhosas": {
+"name": "カルヴァリョザス"
+},
+"Coimbra": {
+"name": "コインブラ"
+},
+"Aljustrel": {
+"name": "アルジュストレル"
+},
+"Estação Ferroviária de Porto - Alfândega": {
+"name": "フェロヴィアリア・デ・ポルト・アルファンデガ駅"
+},
+"Cunheira": {
+"name": "クニェイラ"
+},
+"Vale do Peso-A": {
+"name": "ヴァレ・ド・ペゾ・ア"
+},
+"Vale do Peso": {
+"name": "ヴァレ・ド・ペゾ"
+},
+"Castelo de Vide": {
+"name": "カステロ・デ・ヴィデ"
+},
+"Amorim": {
+"name": "アモリン"
+},
+"Laundos": {
+"name": "ラウンドス"
+},
+"Rates": {
+"name": "ラテス"
+},
+"São Félix": {
+"name": "サン・フェリシュ"
+},
+"Balazar": {
+"name": "バラザル"
+},
+"Gondifelos": {
+"name": "ゴンディフェロス"
+},
+"Cavalões": {
+"name": "カヴァロニス"
+},
+"Outiz": {
+"name": "オウティス"
+},
+"Barradas": {
+"name": "バラダス"
+},
+"Matosinhos": {
+"name": "マトジニョス"
+},
+"Vilarinha": {
+"name": "ヴィラリニャ"
+},
+"Real": {
+"name": "レアル"
+},
+"Ganfei": {
+"name": "ガンフェイ"
+},
+"Verdoejo": {
+"name": "ヴェルドエジョ"
+},
+"Friestas": {
+"name": "フリエスタス"
+},
+"Lapela": {
+"name": "ラペラ"
+},
+"Senhora da Cabeça": {
+"name": "セニョラ・ダ・カベサ"
+},
+"Mora": {
+"name": "モラ"
+},
+"Cabeção": {
+"name": "カベサン"
+},
+"Pavia": {
+"name": "パヴィア"
+},
+"Neves": {
+"name": "ネヴェス"
+},
+"Baleizão": {
+"name": "バレイザン"
+},
+"Quintos": {
+"name": "キントス"
+},
+"Serpa-Brinches": {
+"name": "セルパ・ブリンシェス"
+},
+"Pias": {
+"name": "ピアス"
+},
+"Machados": {
+"name": "マシャドス"
+},
+"Moura": {
+"name": "モウラ"
+},
+"Ribeiro do Freixo": {
+"name": "リベイロ・ド・フレイショ"
+},
+"Cabeço de Vide - Vaiamonte": {
+"name": "カベソ・デ・ヴィデ・ヴァイアモンテ"
+},
+"Coutos": {
+"name": "コウトス"
+},
+"Fronteira": {
+"name": "フロンテイラ"
+},
+"Santo Amaro - Veiros": {
+"name": "サント・アマロ・ヴェイロス"
+},
+"Sousel": {
+"name": "ソウゼル"
+},
+"Cardeais": {
+"name": "カルデアイス"
+},
+"Silveirona": {
+"name": "シルヴェイロナ"
+},
+"Santiago do Cacém": {
+"name": "サンティアゴ・ド・カセン"
+},
+"Soudos - Vila Nova": {
+"name": "ソウドス・ヴィラ・ノヴァ"
+},
+"Carrascal - Delongo": {
+"name": "カラスカル・デロンゴ"
+},
+"Curvaceiras": {
+"name": "クルヴァセイラス"
+},
+"Santa Cita": {
+"name": "サンタ・シタ"
+},
+"Carvalhos de Figueiredo": {
+"name": "カルヴァリョス・デ・フィゲイレド"
+},
+"Tomar": {
+"name": "トマル"
+},
+"Marinha das Ondas": {
+"name": "マリニャ・ダス・オンダス"
+},
+"Mercado": {
+"name": "市場"
+},
+"Forum": {
+"name": "フォルン"
+},
+"Tapada do Mocho": {
+"name": "タパダ・ド・モショ"
+},
+"Navegantes": {
+"name": "ナヴェガンテス"
+},
+"Cacilhas": {
+"name": "カシリャス"
+},
+"25 de Abril": {
+"name": "25・デ・アブリル"
+},
+"Gil Vicente": {
+"name": "ジル・ヴィセンテ"
+},
+"São João Baptista": {
+"name": "サン・ジョアン・バプティスタ"
+},
+"Almada": {
+"name": "アルマダ"
+},
+"Bento Gonçalves": {
+"name": "ベント・ゴンサルヴェス"
+},
+"Cova da Piedade": {
+"name": "コヴァ・ダ・ピエダデ"
+},
+"Parque da Paz": {
+"name": "パス公園"
+},
+"António Gedeão": {
+"name": "アントニオ・ジェデアン"
+},
+"Laranjeiro": {
+"name": "ラランジェイロ"
+},
+"Casa do Povo": {
+"name": "カザ・ド・ポヴォ"
+},
+"Ramalha": {
+"name": "ラマリャ"
+},
+"Boa Esperança": {
+"name": "ボア・エスペランサ"
+},
+"Fomega": {
+"name": "フォメガ"
+},
+"Monte de Caparica": {
+"name": "モンテ・デ・カパリカ"
+},
+"Universidade": {
+"name": "大学"
+},
+"Monte Santos": {
+"name": "モンテ・サントス"
+},
+"Ribeira de Sintra": {
+"name": "リベイラ・デ・シントラ"
+},
+"Galamares": {
+"name": "ガラマレス"
+},
+"Colares": {
+"name": "コラレス"
+},
+"Banzão": {
+"name": "バンザン"
+},
+"Pinhal": {
+"name": "ピニャル"
+},
+"Praia das Maçãs": {
+"name": "プライア・ダス・マサンス"
+},
+"Senhor de Matosinhos": {
+"name": "セニョル・デ・マトジニョス"
+},
+"Brito Capelo": {
+"name": "ブリト・カペロ"
+},
+"Matosinhos Sul": {
+"name": "マトジニョス・スル"
+},
+"Câmara de Matosinhos": {
+"name": "カマラ・デ・マトジニョス"
+},
+"Parque Real": {
+"name": "レアル公園"
+},
+"Pedro Hispano": {
+"name": "ペドロ・イスパノ"
+},
+"Vasco da Gama": {
+"name": "ヴァスコ・ダ・ガマ"
+},
+"NorteShopping / Sete Bicas": {
+"name": "ノルテソピング・セテ・ビカス"
+},
+"Viso": {
+"name": "ヴィゾ"
+},
+"Ramalde": {
+"name": "ラマルデ"
+},
+"Francos": {
+"name": "フランコス"
+},
+"Carolina Michaelis": {
+"name": "カロリナ・ミシャエリス"
+},
+"Trindade": {
+"name": "トリンダデ"
+},
+"Bolhão": {
+"name": "ボリャン"
+},
+"Campo 24 de Agosto": {
+"name": "カンポ・24・デ・アゴスト"
+},
+"Heroísmo": {
+"name": "エロイスモ"
+},
+"Campanhã": {
+"name": "カンパニャン"
+},
+"Póvoa de Varzim": {
+"name": "ポヴォア・デ・ヴァルジン"
+},
+"São Brás": {
+"name": "サン・ブラス"
+},
+"Portas Fronhas": {
+"name": "ポルタス・フロニャス"
+},
+"Alto de Pêga": {
+"name": "アルト・デ・ペガ"
+},
+"Vila do Conde": {
+"name": "ヴィラ・ド・コンデ"
+},
+"Santa Clara": {
+"name": "サンタ・クララ"
+},
+"Azurara": {
+"name": "アズララ"
+},
+"Árvore": {
+"name": "アルヴォレ"
+},
+"Varziela": {
+"name": "ヴァルジエラ"
+},
+"Espaço Natureza": {
+"name": "エスパソ・ナトゥレザ"
+},
+"Mindelo": {
+"name": "ミンデロ"
+},
+"VC Fashion Outlet / Modivas": {
+"name": "ヴク・ファシオン・オウトレト・モディヴァス"
+},
+"Modivas Centro": {
+"name": "モディヴァス・セントロ"
+},
+"Modivas Sul": {
+"name": "モディヴァス・スル"
+},
+"Vilar do Pinheiro": {
+"name": "ヴィラル・ド・ピニェイロ"
+},
+"Lidador": {
+"name": "リダドル"
+},
+"Pedras Rubras": {
+"name": "ペドラス・ルブラス"
+},
+"Verdes": {
+"name": "ヴェルデス"
+},
+"Crestins": {
+"name": "クレスティンス"
+},
+"Esposade": {
+"name": "エスポザデ"
+},
+"Custóias": {
+"name": "クストイアス"
+},
+"Fonte do Cuco": {
+"name": "フォンテ・ド・クコ"
+},
+"ISMAI": {
+"name": "イスマイ"
+},
+"Castêlo da Maia": {
+"name": "カステロ・ダ・マイア"
+},
+"Mandim": {
+"name": "マンディン"
+},
+"Zona Industrial": {
+"name": "ゾナ・インドゥストリアル"
+},
+"Fórum Maia": {
+"name": "フォルン・マイア"
+},
+"Custió": {
+"name": "クスティオ"
+},
+"Araújo": {
+"name": "アラウジョ"
+},
+"Cândido dos Reis": {
+"name": "カンディド・ドス・レイス"
+},
+"Vila D'Este": {
+"name": "ヴィラ・エステ"
+},
+"Hospital Santos Silva": {
+"name": "サントス・シルヴァ病院"
+},
+"Manuel Leão": {
+"name": "マヌエル・レアン"
+},
+"Dom João II": {
+"name": "ドン・ジョアン・イ"
+},
+"João de Deus": {
+"name": "ジョアン・デ・デウス"
+},
+"Câmara Gaia": {
+"name": "カマラ・ガイア"
+},
+"Jardim do Morro": {
+"name": "ジャルディン・ド・モロ"
+},
+"São Bento": {
+"name": "サン・ベント"
+},
+"Aliados": {
+"name": "アリアドス"
+},
+"Faria Guimarães": {
+"name": "ファリア・ギマランイス"
+},
+"Marquês": {
+"name": "マルケス"
+},
+"Combatentes": {
+"name": "コンバテンテス"
+},
+"Salgueiros": {
+"name": "サルゲイロス"
+},
+"Pólo Universitário": {
+"name": "ポロ・ウニヴェルシタリオ"
+},
+"Botica": {
+"name": "ボティカ"
+},
+"Nasoni": {
+"name": "ナゾニ"
+},
+"Nau Vitória": {
+"name": "ナウ・ヴィトリア"
+},
+"Levada": {
+"name": "レヴァダ"
+},
+"Campainha": {
+"name": "カンパイニャ"
+},
+"Baguim": {
+"name": "バギン"
+},
+"Venda Nova": {
+"name": "ヴェンダ・ノヴァ"
+},
+"Fânzeres": {
+"name": "ファンゼレス"
+},
+"Passeio Alegre": {
+"name": "パセイオ・アレグレ"
+},
+"Cantareira": {
+"name": "カンタレイラ"
+},
+"Dona Leonor": {
+"name": "ドナ・レオノル"
+},
+"Fluvial": {
+"name": "フルヴィアル"
+},
+"Ouro": {
+"name": "オウロ"
+},
+"Encosta da Arrábida": {
+"name": "エンコスタ・ダ・アラビダ"
+},
+"Ponte da Arrábida": {
+"name": "ポンテ・ダ・アラビダ"
+},
+"Bicalho": {
+"name": "ビカリョ"
+},
+"Museu do Carro Elétrico": {
+"name": "ムゼウ・ド・カロ・エレトリコ"
+},
+"Cais das Pedras": {
+"name": "カイス・ダス・ペドラス"
+},
+"Monchique": {
+"name": "モンシケ"
+},
+"Alfândega": {
+"name": "アルファンデガ"
+},
+"Infante": {
+"name": "インファンテ"
+},
+"Viriato": {
+"name": "ヴィリアト"
+},
+"Hospital Santo António": {
+"name": "サント・アントニオ病院"
+},
+"Palácio": {
+"name": "パラシオ"
+},
+"Entre Quintas": {
+"name": "エントレ・キンタス"
+},
+"Igreja de Massarelos": {
+"name": "イグレジャ・デ・マサレロス"
+},
+"Clérigos": {
+"name": "クレリゴス"
+},
+"Batalha-Guindais": {
+"name": "バタリャ・ギンダイス"
+},
+"Santa Catarina": {
+"name": "サンタ・カタリナ"
+},
+"Praça de Dom João I": {
+"name": "ドン・ジョアン・イ広場"
+},
+"Praça Filipa de Lencastre": {
+"name": "フィリパ・デ・レンカストレ広場"
+},
+"Guilherme Gomes Fernandes": {
+"name": "ギリエルメ・ゴメス・フェルナンデス"
+},
+"Marquês de Pombal": {
+"name": "マルケス・デ・ポンバル"
+},
+"Picoas": {
+"name": "ピコアス"
+},
+"Saldanha": {
+"name": "サルダニャ"
+},
+"Campo Pequeno": {
+"name": "カンポ・ペケノ"
+},
+"Cidade Universitária": {
+"name": "シダデ・ウニヴェルシタリア"
+},
+"Campo Grande": {
+"name": "カンポ・グランデ"
+},
+"Quinta das Conchas": {
+"name": "キンタ・ダス・コンシャス"
+},
+"Lumiar": {
+"name": "ルミアル"
+},
+"Ameixoeira": {
+"name": "アメイショエイラ"
+},
+"Senhor Roubado": {
+"name": "セニョル・ロウバド"
+},
+"Terreiro do Paço": {
+"name": "テレイロ・ド・パソ"
+},
+"Baixa-Chiado": {
+"name": "バイシャ・シアド"
+},
+"Restauradores": {
+"name": "レスタウラドレス"
+},
+"Avenida": {
+"name": "大通り"
+},
+"Parque": {
+"name": "公園"
+},
+"Praça de Espanha": {
+"name": "エスパニャ広場"
+},
+"Jardim Zoológico": {
+"name": "ジャルディン・ゾロジコ"
+},
+"Laranjeiras": {
+"name": "ラランジェイラス"
+},
+"Alto dos Moinhos": {
+"name": "アルト・ドス・モイニョス"
+},
+"Colégio Militar/Luz": {
+"name": "コレジオ・ミリタル・ルス"
+},
+"Carnide": {
+"name": "カルニデ"
+},
+"Pontinha": {
+"name": "ポンティニャ"
+},
+"Alfornelos": {
+"name": "アルフォルネロス"
+},
+"Amadora Este": {
+"name": "アマドラ・エステ"
+},
+"Rossio": {
+"name": "ロシオ"
+},
+"Martim Moniz": {
+"name": "マルティン・モニス"
+},
+"Intendente": {
+"name": "インテンデンテ"
+},
+"Anjos": {
+"name": "アンジョス"
+},
+"Arroios": {
+"name": "アロイオス"
+},
+"Alameda": {
+"name": "アラメダ"
+},
+"Areeiro": {
+"name": "アレイロ"
+},
+"Roma": {
+"name": "ロマ"
+},
+"Olaias": {
+"name": "オライアス"
+},
+"Bela Vista": {
+"name": "ベラ・ヴィスタ"
+},
+"Encarnação": {
+"name": "エンカルナサン"
+},
+"Socorro": {
+"name": "ソコロ"
+},
+"Largo do Terreirinho": {
+"name": "テレイリニョ広場"
+},
+"Rua dos Lagares": {
+"name": "ラガレス通り"
+},
+"São Tomé": {
+"name": "サン・トメ"
+},
+"Largo das Portas do Sol": {
+"name": "ポルタス・ド・ソル広場"
+},
+"Miradouro de Santa Luzia": {
+"name": "ミラドウロ・デ・サンタ・ルジア"
+},
+"Limoeiro": {
+"name": "リモエイロ"
+},
+"Rua da Conceição / Rua dos Fanqueiros": {
+"name": "コンセイサン通り・ファンケイロス通り"
+},
+"Praça da Figueira": {
+"name": "フィゲイラ広場"
+},
+"Praça do Comércio": {
+"name": "コメルシオ広場"
+},
+"Corpo Santo": {
+"name": "コルポ・サント"
+},
+"Calvário": {
+"name": "カルヴァリオ"
+},
+"Rua da Junqueira (Centro de Congressos)": {
+"name": "ジュンケイラ通り"
+},
+"Hospital de Egas Moniz": {
+"name": "エガス・モニス病院"
+},
+"Rua Pinto Ferreira": {
+"name": "ピント・フェレイラ通り"
+},
+"Altinho (MAAT)": {
+"name": "アルティニョ"
+},
+"Mosteiro dos Jerónimos": {
+"name": "モステイロ・ドス・ジェロニモス"
+},
+"Centro Cultural de Belém": {
+"name": "セントロ・クルトゥラル・デ・ベレン"
+},
+"Largo da Princesa": {
+"name": "プリンセザ広場"
+},
+"Pedrouços": {
+"name": "ペドロウソス"
+},
+"Rua Damião de Góis": {
+"name": "ダミアン・デ・ゴイス通り"
+},
+"Algés - Praça Dom Manuel I": {
+"name": "アルジェス・広場・ドン・マヌエル・イ"
+},
+"Algés (Jardim)": {
+"name": "アルジェス"
+},
+"Cemitério da Ajuda": {
+"name": "ダ・アジュダ墓地"
+},
+"Rua das Açucenas": {
+"name": "アスセナス通り"
+},
+"Calçada da Ajuda (Palácio)": {
+"name": "カルサダ・ダ・アジュダ"
+},
+"Calçada da Ajuda (GNR)": {
+"name": "カルサダ・ダ・アジュダ"
+},
+"Rua da Bica do Marquês": {
+"name": "ビカ・ド・マルケス通り"
+},
+"Rua de Dom Vasco": {
+"name": "ドン・ヴァスコ通り"
+},
+"Boa Hora": {
+"name": "ボア・オラ"
+},
+"Calçada da Boa Hora": {
+"name": "カルサダ・ダ・ボア・オラ"
+},
+"Rua Aliança Operária": {
+"name": "アリアンサ・オペラリア通り"
+},
+"Alto de Santo Amaro": {
+"name": "アルト・デ・サント・アマロ"
+},
+"Rua João de Barros": {
+"name": "ジョアン・デ・バロス通り"
+},
+"Pavilhão Desportivo da Ajuda": {
+"name": "パヴィリャン・デスポルティヴォ・ダ・アジュダ"
+},
+"Rua Leão de Oliveira": {
+"name": "レアン・デ・オリヴェイラ通り"
+},
+"Jardim das Amoreiras": {
+"name": "ジャルディン・ダス・アモレイラス"
+},
+"Rua da Escola Politécnica": {
+"name": "エスコラ・ポリテクニカ通り"
+},
+"Príncipe Real": {
+"name": "プリンシペ・レアル"
+},
+"São Pedro de Alcântara": {
+"name": "サン・ペドロ・デ・アルカンタラ"
+},
+"Ascensor da Glória": {
+"name": "アッセンソル・ダ・グロリア"
+},
+"Largo Trindade Coelho": {
+"name": "トリンダデ・コエリョ広場"
+},
+"Praça Luís de Camões (Bairro Alto)": {
+"name": "ルイス・デ・カモニス広場"
+},
+"Praça Luís de Camões": {
+"name": "ルイス・デ・カモニス広場"
+},
+"Rua de São Paulo": {
+"name": "サン・パウロ通り"
+},
+"Rua de São Paulo (Bica)": {
+"name": "サン・パウロ通り"
+},
+"Conde Barão": {
+"name": "コンデ・バラン"
+},
+"Largo Vitorino Damásio": {
+"name": "ヴィトリノ・ダマジオ広場"
+},
+"Santos-o-Velho": {
+"name": "サントス・オ・ヴェリョ"
+},
+"Rua de São João da Mata": {
+"name": "サン・ジョアン・ダ・マタ通り"
+},
+"Rua Garcia da Orta": {
+"name": "ガルシア・ダ・オルタ通り"
+},
+"Rua de São Domingos à Lapa": {
+"name": "サン・ドミンゴス・ア・ラパ通り"
+},
+"Rua de Santana à Lapa": {
+"name": "サンタナ・ア・ラパ通り"
+},
+"Rua de Buenos Aires": {
+"name": "ブエノス・アイレス通り"
+},
+"Rua João de Deus": {
+"name": "ジョアン・デ・デウス通り"
+},
+"Estrela - Rua Domingos Sequeira": {
+"name": "エストレラ・通り・ドミンゴス・セケイラ"
+},
+"Rua Domingos Sequeira": {
+"name": "ドミンゴス・セケイラ通り"
+},
+"Rua Saraiva de Carvalho": {
+"name": "サライヴァ・デ・カルヴァリョ通り"
+},
+"Igreja do Santo Condestável": {
+"name": "イグレジャ・ド・サント・コンデスタヴェル"
+},
+"Campo de Ourique (Prazeres)": {
+"name": "カンポ・デ・オウリケ"
+},
+"Calçada da Estrela/Rua Borges Carneiro": {
+"name": "カルサダ・ダ・エストレラ・ボルジェス・カルネイロ通り"
+},
+"Calçada da Estrela": {
+"name": "カルサダ・ダ・エストレラ"
+},
+"Rua de São Bento / Calçada da Estrela": {
+"name": "サン・ベント通り・カルサダ・ダ・エストレラ"
+},
+"Rua do Poço dos Negros": {
+"name": "ポソ・ドス・ネグロス通り"
+},
+"Calçada do Combro": {
+"name": "カルサダ・ド・コンブロ"
+},
+"Calhariz (Bica)": {
+"name": "カリャリス"
+},
+"Chiado": {
+"name": "シアド"
+},
+"Rua Vitor Cordon/Rua Serpa Pinto": {
+"name": "ヴィトル・コルドン通り・セルパ・ピント通り"
+},
+"Rua Vítor Cordon": {
+"name": "ヴィトル・コルドン通り"
+},
+"Rua Vítor Cordon / Rua Serpa Pinto": {
+"name": "ヴィトル・コルドン通り・セルパ・ピント通り"
+},
+"Largo da Academia Nacional das Belas Artes": {
+"name": "アカデミア・ナシオナル・ダス・ベラス・アルテス広場"
+},
+"Rua da Conceição": {
+"name": "コンセイサン通り"
+},
+"Igreja de Santa Maria Madalena": {
+"name": "イグレジャ・デ・サンタ・マリア・マダレナ"
+},
+"Rua das Escolas Gerais": {
+"name": "エスコラス・ジェライス通り"
+},
+"Calçada de São Vicente": {
+"name": "カルサダ・デ・サン・ヴィセンテ"
+},
+"Voz do Operário": {
+"name": "ヴォス・ド・オペラリオ"
+},
+"Graça": {
+"name": "グラサ"
+},
+"Rua da Graça": {
+"name": "グラサ通り"
+},
+"Sapadores": {
+"name": "サパドレス"
+},
+"Rua Angelina Vidal": {
+"name": "アンジェリナ・ヴィダル通り"
+},
+"Rua Maria da Fonte": {
+"name": "マリア・ダ・フォンテ通り"
+},
+"Rua do Forno do Tijolo": {
+"name": "フォルノ・ド・ティジョロ通り"
+},
+"Rua Maria": {
+"name": "マリア通り"
+},
+"Rua Maria Andrade": {
+"name": "マリア・アンドラデ通り"
+},
+"Igreja dos Anjos": {
+"name": "イグレジャ・ドス・アンジョス"
+},
+"Rua da Palma": {
+"name": "パルマ通り"
+},
+"Rua dos Poiais de São Bento": {
+"name": "ポイアイス・デ・サン・ベント通り"
+},
+"Rua de São Bento/Calçada da Estrela": {
+"name": "サン・ベント通り・カルサダ・ダ・エストレラ"
+},
+"Calçada da Estrela / Rua Borges Carneiro": {
+"name": "カルサダ・ダ・エストレラ・ボルジェス・カルネイロ通り"
+},
+"Bragança": {
+"name": "ブラガンサ"
+},
+"Campilho": {
+"name": "カンピリョ"
+},
+"Loivos": {
+"name": "ロイヴォス"
+},
+"Mosca": {
+"name": "モスカ"
+},
+"Oura": {
+"name": "オウラ"
+},
+"Paranheiras": {
+"name": "パラニェイラス"
+},
+"Peneda": {
+"name": "ペネダ"
+},
+"Rebordãos": {
+"name": "レボルダン"
+},
+"Remisquedo": {
+"name": "レミスケド"
+},
+"Sabroso": {
+"name": "サブロゾ"
+},
+"Sálus": {
+"name": "サルス"
+},
+"Vilela do Tâmega": {
+"name": "ヴィレラ・ド・タメガ"
+},
+"Castelãos": {
+"name": "カステラン"
+},
+"Chãos": {
+"name": "シャン"
+},
+"Cortiços": {
+"name": "コルティソス"
+},
+"Macedo de Cavaleiros": {
+"name": "マセド・デ・カヴァレイロス"
+},
+"Nuzedo": {
+"name": "ヌゼド"
+},
+"Pedras Salgadas": {
+"name": "ペドラス・サルガダス"
+},
+"Salselas": {
+"name": "サルセラス"
+},
+"Vila Franca": {
+"name": "ヴィラ・フランカ"
+},
+"Vilar da Ledra": {
+"name": "ヴィラル・ダ・レドラ"
+},
+"Grijó": {
+"name": "グリジョ"
+},
+"Parada de Aguiar": {
+"name": "パラダ・デ・アギアル"
+},
+"Tourencinho": {
+"name": "トウレンシニョ"
+},
+"Tralhão": {
+"name": "トラリャン"
+},
+"Zimão": {
+"name": "ジマン"
+},
+"Castanheiro": {
+"name": "カスタニェイロ"
+},
+"Samardã": {
+"name": "サマルダン"
+},
+"Santa Luzia": {
+"name": "サンタ・ルジア"
+},
+"São Lourenço": {
+"name": "サン・ロウレンソ"
+},
+"Vila Nune": {
+"name": "ヴィラ・ヌネ"
+},
+"Canedo": {
+"name": "カネド"
+},
+"Padredo": {
+"name": "パドレド"
+},
+"Cigarrosa": {
+"name": "シガロザ"
+},
+"Tralhariz": {
+"name": "トラリャリス"
+},
+"Mondim de Basto": {
+"name": "モンディン・デ・バスト"
+},
+"Britelo": {
+"name": "ブリテロ"
+},
+"Celorico de Basto": {
+"name": "セロリコ・デ・バスト"
+},
+"Carrazedo": {
+"name": "カラゼド"
+},
+"Cruzeiro": {
+"name": "クルゼイロ"
+},
+"Povoação": {
+"name": "ポヴォアサン"
+},
+"Alvações": {
+"name": "アルヴァソニス"
+},
+"Cerejo": {
+"name": "セレジョ"
+},
+"Maçal da Ribeira": {
+"name": "マサル・ダ・リベイラ"
+},
+"Trajinha": {
+"name": "トラジニャ"
+},
+"Lourido": {
+"name": "ロウリド"
+},
+"Codeçoso": {
+"name": "コデソゾ"
+},
+"Chapa": {
+"name": "シャパ"
+},
+"Gatão": {
+"name": "ガタン"
+},
+"Amarante": {
+"name": "アマランテ"
+},
+"Fregim": {
+"name": "フレジン"
+},
+"Fregim-A": {
+"name": "フレジン・ア"
+},
+"Passinhos": {
+"name": "パシニョス"
+},
+"Vila Caiz": {
+"name": "ヴィラ・カイス"
+},
+"Valbom": {
+"name": "ヴァルボン"
+},
+"Abrunhosa": {
+"name": "アブルニョザ"
+},
+"Santo Isidoro": {
+"name": "サント・イジドロ"
+},
+"Arraiolos": {
+"name": "アライオロス"
+},
+"Leões": {
+"name": "レオニス"
+},
+"Louredo": {
+"name": "ロウレド"
+},
+"Reprezas": {
+"name": "レプレザス"
+},
+"Senhor dos Aflitos": {
+"name": "セニョル・ドス・アフリトス"
+},
+"Senhora da Graça": {
+"name": "セニョラ・ダ・グラサ"
+},
+"Vale de Paio": {
+"name": "ヴァレ・デ・パイオ"
+},
+"Viseu": {
+"name": "ヴィゼウ"
+},
+"Azinheira dos Barros - A": {
+"name": "アジニェイラ・ドス・バロス・ア"
+},
+"Telhal": {
+"name": "テリャル"
+},
+"Espinho - Praia": {
+"name": "エスピニョ・プライア"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": []
+}

@@ -7,11 +7,14 @@ from in_ways import d
 from make_in_overrides import col
 from make_sea_overrides import WP
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'
-Z=dict(fr='フランス',ch='スイス',ua='ウクライナ',tr='トルコ',be='ベルギー',nl='オランダ',pl='ポーランド',by='ベラルーシ',dn='ドイツ北部',dw='ドイツ西部',dm='ドイツ中部',ds='ドイツ南部',do='ドイツ東部',at='オーストリア',cz='チェコ',it='イタリア')
+Z=dict(fr='フランス',ch='スイス',ua='ウクライナ',tr='トルコ',be='ベルギー',nl='オランダ',pl='ポーランド',by='ベラルーシ',dn='ドイツ北部',dw='ドイツ西部',dm='ドイツ中部',ds='ドイツ南部',do='ドイツ東部',at='オーストリア',cz='チェコ',it='イタリア',es='スペイン',esc='カナリア諸島',pt='ポルトガル',si='スロベニア',hr='クロアチア',ba='ボスニア・ヘルツェゴビナ',me='モンテネグロ',al='アルバニア',gr='ギリシャ',xk='コソボ',mk='北マケドニア',rs='セルビア',gl='グリーンランド')
+GEN=('cz','it','es','esc','pt','si','hr','ba','me','al','gr','xk','mk','rs','gl')
 DE=('dn','dw','dm','ds','do')
 SRC=dict(fr=[WP('Rail transport in France','Rail_transport_in_France')],ch=[WP('Rail transport in Switzerland','Rail_transport_in_Switzerland')],ua=[WP('Ukrainian Railways','Ukrainian_Railways')],tr=[WP('Rail transport in Turkey','Rail_transport_in_Turkey')])
 SRC.update(be=[WP('Rail transport in Belgium','Rail_transport_in_Belgium')],nl=[WP('Rail transport in the Netherlands','Rail_transport_in_the_Netherlands')],pl=[WP('Rail transport in Poland','Rail_transport_in_Poland')],by=[WP('Rail transport in Belarus','Rail_transport_in_Belarus')])
 SRC.update(at=[WP('Rail transport in Austria','Rail_transport_in_Austria')],cz=[WP('Rail transport in the Czech Republic','Rail_transport_in_the_Czech_Republic')],it=[WP('Rail transport in Italy','Rail_transport_in_Italy')])
+for _k,_e in dict(es='Spain',esc='Spain',pt='Portugal',si='Slovenia',hr='Croatia',ba='Bosnia_and_Herzegovina',me='Montenegro',al='Albania',gr='Greece',xk='Kosovo',mk='North_Macedonia',rs='Serbia').items(): SRC[_k]=[WP('Rail transport in '+_e.replace('_',' '),'Rail_transport_in_'+_e)]
+SRC['gl']=[WP('Transport in Greenland','Transport_in_Greenland')]
 for _ in DE: SRC[_]=[WP('Rail transport in Germany','Rail_transport_in_Germany')]
 MD=dict(subway='地下鉄',tram='路面電車',light_rail='ライトレール',monorail='モノレール')
 WAR='戦争のため、いまは走っていない区間や、地図と実際がちがう所があります。'
@@ -191,7 +194,30 @@ CITY={x.split('=')[0]:x.split('=')[1].split('/') for x in '''パリ=1900年7月1
 ベルガモ=/2009年に、昔の谷の鉄道の跡に開業した電車です。
 トリエステ=/1902年に開業した、急な坂をケーブルカーのように押されて登る、オピチーナへの電車です。事故で2016年から止まっていましたが、2025年2月に走りはじめ、また直すために止まったあと、2026年7月に走りはじめました。
 ペルージャ=2008年に開業した「ミニメトロ」です。小さな箱の車が、つなで引かれて、丘の上の街へ登ります。/
-ボローニャ=2020年11月に開業した、中央駅と空港を結ぶモノレール「マルコーニ・エクスプレス」です。/新しい路面電車の線を造っていて、2026年9月に最初の車両が公開されました。'''.split('\n')}
+ボローニャ=2020年11月に開業した、中央駅と空港を結ぶモノレール「マルコーニ・エクスプレス」です。/新しい路面電車の線を造っていて、2026年9月に最初の車両が公開されました。
+マドリード=1919年10月に、国王が開業を祝った地下鉄です。長さ約290kmの、ヨーロッパでもとくに長い網です。12号線は、南の5つの街を輪のように結びます。/2007年に開業した電車「メトロ・リヘロ」です。
+バルセロナ=1924年に開業した地下鉄です。L9・L10線は、つながると約48kmの、運転士のいない長い線になります。/2004年に復活した路面電車です。「トラムバイシュ」と「トラムベソス」の2つの網を、ディアゴナル通りでつなぐ工事をしています。
+バレンシア=1988年に、昔の狭い線路の鉄道を街の地下でつないで開業した地下鉄です。/1994年に、スペインで最初に復活した路面電車です。
+ビルバオ=1995年11月に開業した地下鉄です。建築家ノーマン・フォスターの、ガラスの入口「フォステリート」で知られます。/2002年に開業した、グッゲンハイム美術館の横を走る路面電車です。
+セビリア=2009年に開業した地下鉄です。3号線を造っています。/2007年に開業した路面電車です。大聖堂の前では、架線なしで走ります。
+マラガ=2014年に開業した地下鉄です。/2014年に開業した電車です。
+グラナダ=/2017年9月に開業した、街の中心は地下を走る電車です。
+アリカンテ=/1999年に始まった、海の岸を走ってベニドルムやデニアへ行く電車です。
+サラゴサ=/2011年に開業した路面電車です。古い街では架線なしで走ります。
+ビトリア・ガステイス=/2008年に開業した、芝生の上を走る路面電車です。
+ムルシア=/2011年に全部が開業した路面電車です。
+パルマ=/2007年に開業した、大学へ行く地下鉄の線です。
+カディス=/2022年10月に開業した、カディス湾の街を結ぶ「トラムバイーア」です。ふつうの鉄道の線路にも入ります。
+パルラ=/2007年に開業した、街をぐるりと回る路面電車です。
+テネリフェ=/2007年に開業した、カナリア諸島の路面電車です。サンタ・クルスとラ・ラグーナを結びます。
+リスボン=1959年12月に開業した、ポルトガルで最初の地下鉄です。駅のタイルの絵が美しいことで知られます。/1873年に馬が引く軌道で始まり、1901年に電気になりました。28番の黄色い小さな電車が、急な坂の古い街を登ります。
+ポルト=/2002年12月に開業した電車「メトロ・ド・ポルト」です。D線は、高い2階建てのドン・ルイス1世橋の上を渡ります。/
+アルマダ=/2007年に開業した、テージョ川の南の街の電車です。
+シントラ=/1904年に開業した、シントラの町から海岸のプライア・ダス・マサンスへ行く、古い路面電車です。
+ザグレブ=/1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。
+オシエク=/1884年に馬が引く軌道で始まった、東の街の路面電車です。
+サラエヴォ=/1885年に馬が引く軌道で始まり、1895年に電気になりました。ヨーロッパでも早く、1日じゅう走る路面電車の1つでした。戦争で止まり、1994年に再び走りました。
+リュブリャナ=/'''.split('\n')}
 PM={k:v for k,v in (x.split('=') for x in '''1=1900年に開業した、パリで最初の地下鉄です。凱旋門、ルーヴル美術館、バスティーユを通ります。いまは運転士がいません。|2=北側の高架を走り、モンマルトルのふもとを通ります。|3=オペラ座の前を通ります。|3bis=1971年に3号線から分かれた、4駅だけの短い線です。|4=街の真ん中を南北に走り、シテ島の下をくぐります。|5=オステルリッツ駅では、駅の建物の中をつらぬいて、セーヌ川を渡ります。|6=南側の高架を走り、ビル・アケム橋からエッフェル塔が見えます。|7=ルーヴル美術館とオペラ座を通ります。|7bis=1967年に7号線から分かれた短い線です。|8=バスティーユを通り、パリの外のクレテイユへ延びています。|9=シャンゼリゼの近くを通って、東のモントルイユへ走ります。|10=大学の街カルチェ・ラタンを通ります。|11=2024年6月に、東のロニーまで延びました。工芸の駅は、潜水艦のような銅の壁です。|12=モンマルトルの丘の下の、深い所を通ります。|13=南北に走る、とても混む線です。|14=1998年に開業した、はじめから運転士のいない線です。2024年6月に、北のサン・ドニから南のオルリー空港まで延びました。'''.split('|'))}
 norm=lambda s:re.sub(r'\s+',' ',re.sub(r'\(.*?\)|«|»|"','',s).lower().replace('’',"'").replace('–','-')).strip()
 SUF=dict(ua=['-пасажирський','-пасажирська','-головний','-головна',' i',' 1','-1','-і',' і','-центральний'],ch=['',' (bahnhof)',' sob',' sbb',' cff',', bahnhof',' stadt'],fr=[],tr=[],at=['',' hauptbahnhof',' hbf',' bahnhof',' bf'],cz=['',' hlavní nádraží',' zastávka'],it=['',' centrale',' fs'])
@@ -247,7 +273,7 @@ def xy(k):
     return a.strip(),b.strip()
 def main(rs):
     for r in rs:
-        X=json.load(open(R+f'regions/{r}.osm.json'));L={};S={};ng=set();PL=lambda q:eu_kana.polish(re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|[Rr]\d+|R\.?\d+|za T\d+)$','',re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|R\d+)$','',q)));K={'cz':lambda s:eu_kana.czech(s['q']),'it':lambda s:eu_kana.italian(s['q'],s['ll']),'at':lambda s:eu_kana.austrian(s['q']),'be':lambda s:eu_kana.belgian(s['q'],s['ll']),'nl':lambda s:eu_kana.nl(s['q']),'pl':lambda s:eu_kana.polish(s['q']),'by':lambda s:eu_kana.belarus(s['q']) if re.search('[А-я]',s['q']) else eu_kana.polish(s['q']),**{x:lambda s:eu_kana.german(s['q']) for x in DE},'fr':lambda s:eu_kana.fr(s['q']),'ch':lambda s:eu_kana.swiss(s['q'],s['ll']),'tr':lambda s:eu_kana.turkish(s['q']),'ua':lambda s:eu_kana.ukr(s['q'])}[r];kn=lambda q,ll=(7.6,46.9):K(dict(q=q,ll=ll))
+        X=json.load(open(R+f'regions/{r}.osm.json'));L={};S={};ng=set();PL=lambda q:eu_kana.polish(re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|[Rr]\d+|R\.?\d+|za T\d+)$','',re.sub(r'(?<=[a-ząćęłńóśźż]) (?:[A-Z]{1,3}\d*[a-z]?|T ?\w{1,3}|R\d+)$','',q)));K={**{x:lambda s:eu_kana.spanish(s['q'],s['ll']) for x in('es','esc')},'pt':lambda s:eu_kana.portug(s['q']),**{x:lambda s:eu_kana.sloven(s['q']) for x in('si','hr','ba','me','mk','rs')},'al':lambda s:eu_kana.albanian(s['q']),'xk':lambda s:eu_kana.balkan(s['q']),'gr':lambda s:eu_kana.greek(s['q']),'gl':lambda s:s['q'],'cz':lambda s:eu_kana.czech(s['q']),'it':lambda s:eu_kana.italian(s['q'],s['ll']),'at':lambda s:eu_kana.austrian(s['q']),'be':lambda s:eu_kana.belgian(s['q'],s['ll']),'nl':lambda s:eu_kana.nl(s['q']),'pl':lambda s:eu_kana.polish(s['q']),'by':lambda s:eu_kana.belarus(s['q']) if re.search('[А-я]',s['q']) else eu_kana.polish(s['q']),**{x:lambda s:eu_kana.german(s['q']) for x in DE},'fr':lambda s:eu_kana.fr(s['q']),'ch':lambda s:eu_kana.swiss(s['q'],s['ll']),'tr':lambda s:eu_kana.turkish(s['q']),'ua':lambda s:eu_kana.ukr(s['q'])}[r];kn=lambda q,ll=(7.6,46.9):K(dict(q=q,ll=ll))
         if r in('fr','ch'):
             w={y for l in X for b in l['branches'] for s in b['stations'] for y in re.split(r"[\s\-–—/_,.:;()\[\]]+",(s.get('native') or s['name']).replace('’',"'")) if y}|({y for l in X for y in re.split(r"[\s\-–—/_,.:;()\[\]]+",fkey(l.get('native') or l['name'])) if y} if r=='fr' else set());w={x.capitalize() if x.isupper() else x for x in w}
             eu_kana.preload(w,'fr');r=='ch' and eu_kana.preload(w,'de')
@@ -272,11 +298,11 @@ def main(rs):
         for l in X:
             k=l.get('native') or l['name'];q=fkey(k) if r=='fr' else k
             for _,m,n,c,t,f,s in NT:
-                if '|' in k: continue
+                if k.count('|')==2: continue
                 if re.fullmatch(m,k) or re.fullmatch(m,q):
                     L[k]=dict(L.get(n) or HD.get(n) or print('!! 行き先なし',n) or {},name=n) if not c else {a:b for a,b in dict(name=n,color=c,text=t,src=SRC[r],future=f,status=s if l['status'] in('active','freight') or s=='dead' else '').items() if b};(T and r not in('ch','ua','by') and re.search('昔|新しい|付けかえ|結んだ',n)) or sp.add(k);break
             else:
-                if '|' in k:
+                if k.count('|')==2:
                     c,m,ref=k.split('|');v=CITY.get(c,['','']);t=v[0] if m=='subway' else v[1] or v[0]
                     if c=='パリ' and m=='subway' and ref in PM: t=PM[ref]+v[0]
                     st=[s for b in l['branches'][:1] for s in b['stations']];e=''
@@ -299,19 +325,22 @@ def main(rs):
                     z=[kn(re.sub(r'\(.*?\)','',x),l['branches'][0]['stations'][0]['ll'] if l['branches'] else (7.6,46.9)) for x in re.split(r'\s*(?:→|=>|⇒)\s*',n)][:2]
                     L[k]=dict(name='〜'.join(x for x in z if x)+'のケーブルカー' if len(z)>1 else (z[0] or k)+('（ケーブルカー）'),color=l['color'],text='坂を、つなで引かれて登るケーブルカーです。',src=SRC[r]);sp.add(k);continue
                 if '登録がない' in l['name'] or k in L: continue
-                if r in('cz','it'):
+                if r in GEN:
                     dead=l['status']=='abolished';q=re.sub(r'\(.*?\)','',k);w=''
                     if r=='cz':
                         m=re.match(r'\s*(\d{3})(?: \d\d)?:?\s*([-–]?)\s*(.*)$',q);no=m and m[1];q=m[3] if m else q
                         if m: sp.add(k)
+                    elif r!='it':
+                        no=None;q=re.sub(r"(?i)^\s*(?:(?:l[ií]nea|l[ií]nia|liña|línea|ffcc|ff\.cc\.|f\.?c\.?|ferrocarril|antiguo?a?|antic|abandonat|directo|trazado|traçat|del?|proyecto|lav|alta|velocidad|linha|ramal|antiga|d[oae]s?|internacional|caminho|ferro|železniška|železnička|proga|pruga|bivša|[MRL]\d{3}|магистрална|регионална|локална|пруга|железничката?|жељезничка|линија|\d{3}|hekurudha|herkurudha|railway|σιδηροδρομική|γραμμή|παλαιά|νέα|κλάδος|\d{3} -)\b[ .:-]*)+",'',q);q=re.sub(r'(?i)railway line|railway|trenbidea|\bDG\b|\bHR\b|\bSRB\b|\bдг\b|d\.m\.|državna (?:meja|granica)|државна граница|\bкрак\b','',q)
+                        if r in('es','esc','pt'): q=re.sub(r'(?<=[a-zà-ž]) a (?=[A-ZÀ-Ž])',' - ',q)
                     else:
                         no=None;t=re.search(r'(?i)\b(tran?m?via|tramvia|tranvie|tram)\b',q);w='路面電車' if t else ''
                         q=re.sub(r"(?i)^\s*(?:(?:vecchi[ao]|antica|ex|nuova|sedime|tracciato|raddoppio|tratta|prolungamento|progetto|greenway|variante|linea|ferroviaria|ferrovia|ferrovie|tranvia|tramvia|tranvie|rete|tranviaria|collegamento|canale|strada|abbandonata|incompiuta|di|del|della|originario|RFI L\.\d+|ferroviario|S\.F\.M\.)\b[ -]*)+",'',q);q=re.sub(r'\bC\.(?:le)?(?!\w)|\bA\.G\.|(?i:railway|vecchio tracciato)','',q);q=re.sub(r'(?<=\w)/(?=\w)',' - ',q)
                     p=[x.strip(' .,;:') for x in re.split(r'\s*(?:=>|→|–|—)\s*|\s+-+\s*|\s*-+\s+',q) if x.strip(' .,;:-')]
                     if len(p)==1 and '-' in q: p=[x.strip() for x in q.split('-')]
                     p=[x for x in p if x]
-                    if len(p)>1 and all(re.match(r"[A-ZÁ-Ž]",x) and len(x)<34 for x in p[:1]+p[-1:]):
-                        z=[re.sub('（旧駅）|・?(中央駅|停留所|国境|・国・境)$','',kn(x,(9,44)) or '') for x in p];z=list(dict.fromkeys(x for x in z if x))
+                    if len(p)>1 and all(x[:1].isupper() and len(x)<34 for x in p[:1]+p[-1:]):
+                        z=[re.sub('（旧駅）|・?(中央駅|停留所|国境|・国・境)$','',kn(x,l['paths'][0]['coords'][0] if r!='it' else (9,44)) or '') for x in p];z=list(dict.fromkeys(x for x in z if x))
                         if len(z)>3: z=[z[0],z[len(z)//2],z[-1]]
                         if len(z)>1:
                             z=PA.setdefault((w,tuple(sorted((z[0],z[-1])))),z);n='〜'.join(z)+(w and 'の'+w or '線');a,b=z[0],z[-1]
@@ -319,6 +348,9 @@ def main(rs):
                             if no and re.match(r'\s*\d{3}(?!\d)(?: \d\d)?\s*[-–]',k) and l['status'] in('active','freight'): t+=f'チェコの時刻表の{no}番です。'
                             if w and dead: t+='イタリアの北の地方では、19世紀の終わりから、道の上を走る蒸気や電気の軌道がたくさんありました。'
                             L[k]=dict(name=n,color=col(n),text=t,src=SRC[r]);auto.append((k,n));continue
+                    m=re.fullmatch(r"(?:Antig[ao] )?(Linha|Ramal) d[aeo]s? ([A-ZÀ-Ž][\w'’ -]+)",k) if r=='pt' else None
+                    if m:
+                        n=kn(m[2])+('線' if m[1]=='Linha' else '支線');L[k]=dict(name=n,color=col(n),text=f'「{k}」と呼ばれる'+('、いまはなくなった線です。' if dead else '線です。'),src=SRC[r]);auto.append((k,n));continue
                     L[k]=dict(name=f'そのほかの廃線（{Z[r]}）',color='#8a8078',text='短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。') if dead else dict(name=f'計画・工事中の短い線（{Z[r]}）',color='#8a8aa8',text='線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。') if l['status'] in('planned','construction') else dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。')
                     auto.append((k,'短'));continue
                 if r in('pl','do','by'):
@@ -371,7 +403,7 @@ def main(rs):
         for x in localize.apply(R+'..',r,json.load(open(R+f'regions/{r}.osm.json'))): Q[x['name'].replace('（廃止区間）','')]=Q.get(x['name'].replace('（廃止区間）',''),0)+sum(map(km,x['paths']))
         kp=[]
         for k,n in auto:
-            if n!='短' and Q.get(n,0)<(3 if r in('cz','it') else 12 if T else 6): L[k]=dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='短い区間や、駅を通らない近道をまとめたものです。') if L[k].get('text','')[-9:]!='なくなった線です。' else dict(name=f'そのほかの廃線（{Z[r]}）',color='#8a8078',text='短い廃線をまとめたものです。')
+            if n!='短' and Q.get(n,0)<(3 if r in GEN else 12 if T else 6): L[k]=dict(name=f'短い線・近道の線（{Z[r]}）',color='#8a96a0',text='短い区間や、駅を通らない近道をまとめたものです。') if L[k].get('text','')[-9:]!='なくなった線です。' else dict(name=f'そのほかの廃線（{Z[r]}）',color='#8a8078',text='短い廃線をまとめたものです。')
             elif n!='短': kp.append((k,n,round(Q.get(n,0))))
-        wr();print('##',r,'駅',len(S),'読めない',sorted(ng)[:20],'\n 自動',len(kp),kp[:60],'\n 短い',[f"{n}:{z}" for z,n in sorted(((round(sum(km(p) for p in l['paths'])),l.get('native') or l['name']) for l in X if (l.get('native') or l['name']) in dict(auto) and L[l.get('native') or l['name']]['name'][:3] in('短い線','そのほ')),reverse=True)[:90]] if r in DE or r in('pl','cz','it') else [k for k,n in auto if n=='短'][:80])
+        wr();print('##',r,'駅',len(S),'読めない',sorted(ng)[:20],'\n 自動',len(kp),kp[:60],'\n 短い',[f"{n}:{z}" for z,n in sorted(((round(sum(km(p) for p in l['paths'])),l.get('native') or l['name']) for l in X if (l.get('native') or l['name']) in dict(auto) and L[l.get('native') or l['name']]['name'][:3] in('短い線','そのほ')),reverse=True)[:90]] if r in DE or r in('pl',)+GEN else [k for k,n in auto if n=='短'][:80])
 if __name__=='__main__': main(sys.argv[1:] or list(Z))

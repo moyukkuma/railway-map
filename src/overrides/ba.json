@@ -1,0 +1,1715 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Bosanski Šamac/Šamac – Doboj (Maglaj) – Sarajevo": {
+"name": "シャマツ〜ドボイ〜サラエヴォ線",
+"color": "#2a7a4a",
+"text": "「若者の鉄道」として、国じゅうからの若い人たちが働いて1947年に開業した、ボスニアを南北に走る線です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"M303 Strizivojna-Vrpolje – Slavonski Šamac – Državna granica – (Bosanski Šamac)": {
+"name": "シャマツ〜ドボイ〜サラエヴォ線",
+"color": "#2a7a4a",
+"text": "「若者の鉄道」として、国じゅうからの若い人たちが働いて1947年に開業した、ボスニアを南北に走る線です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"M304 (Čapljina) – Državna granica – Metković – Ploče": {
+"name": "サラエヴォ〜モスタル〜チャプリナ線",
+"color": "#2a8aa0",
+"text": "ネレトヴァ川の深い谷と、らせんのようなトンネルを通って、アドリア海の方へ下る、1966年に開業した線です。とても景色のよい線です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Novi Grad - Banja Luka - Doboj - Tuzla": {
+"name": "ノヴィ・グラード〜バニャ・ルカ〜ドボイ〜トゥズラ線",
+"color": "#8a5a3a",
+"text": "国の北を東西に走る線です。1872年に、いまのボスニアで最初の鉄道として、バニャ・ルカへの線が開業しました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Pruga Živnice - Zvornik - SRB": {
+"name": "ジヴィニツェ〜ズヴォルニク線",
+"color": "#6a7a8a",
+"text": "セルビアへ向かう、1990年代のはじめにできた線です。おもに貨物の列車が走ります。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Sarajevo – Čapljina (drž.granica sa Hrvatskom)": {
+"name": "サラエヴォ〜モスタル〜チャプリナ線",
+"color": "#2a8aa0",
+"text": "ネレトヴァ川の深い谷と、らせんのようなトンネルを通って、アドリア海の方へ下る、1966年に開業した線です。とても景色のよい線です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"nekadašnja uskotračna Pruga Brod-Sarajevo": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"tunel Jardan": {
+"name": "短い線・近道の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Пруга Београд - Бар": {
+"name": "ベオグラード〜バール線（ボスニアの区間）",
+"color": "#c0502a",
+"text": "セルビアからモンテネグロへ行く線が、9kmほどだけボスニア・ヘルツェゴビナを通りぬけます。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Banovići - Brčko - HR": {
+"name": "バノヴィチ〜トゥズラ〜ブルチュコ線",
+"color": "#7a6a5a",
+"text": "炭鉱の町と、サヴァ川の港を結ぶ、1946年に開業した「若者の鉄道」の最初の線です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Bijeljina - Šid": {
+"name": "ビイェリナ〜シド線",
+"color": "#8a7a6a",
+"text": "1919年ごろに開業した、セルビアとの間の線です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Put Mladih Muslimana": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Donja Vogošća": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Trebinjskih brigada": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"HR - Novi Grad - Bihać - HR - Kulen Vakuf - HR - Bosanski Osredci - HR - Bosanski Drenovac - HR": {
+"name": "ウナ線（スニャ〜ビハチ〜クニン）",
+"color": "#a05a5a",
+"text": "ウナ川の谷を通って、ザグレブとスプリトを結んだ、1948年に開業した線です。国境を何度もまたぐため、1990年代の戦争のあと、通しの列車がなくなりました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Kosi lift": {
+"name": "短い線・近道の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Krivajatalbahn": {
+"name": "そのほかの廃線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Loskunski most": {
+"name": "そのほかの廃線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Samira Ćatovića Kobre": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Planirana trasa pruge Nedžarići - Dobrinja": {
+"name": "サラエヴォの路面電車の計画",
+"color": "#b07a4a",
+"text": "路面電車を、空港に近いフラスニツァの方へ延ばす計画です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Planirana trasa spajanja na prugu Nedžarići - Dobrinja": {
+"name": "サラエヴォの路面電車の計画",
+"color": "#b07a4a",
+"text": "路面電車を、空港に近いフラスニツァの方へ延ばす計画です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Pruga Ljublja - Brezičani, Omarska - Tomašica": {
+"name": "鉄の鉱山と工場の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a4a3a",
+"text": "リュビヤの鉄の鉱山や、ヴァレシュの製鉄所へ行く線です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Pruga Podlugovi - Draškovac": {
+"name": "鉄の鉱山と工場の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a4a3a",
+"text": "リュビヤの鉄の鉱山や、ヴァレシュの製鉄所へ行く線です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Pruge nekadašnja Steinbeis–Šipadove željeznica": {
+"name": "シュタインバイスの鉄道（プリイェドル〜ドルヴァル〜クニン）",
+"color": "#7a6a4a",
+"text": "木を運ぶために1902年ごろから造られた、線路の幅760mmの、長さ400kmほどもあった森の鉄道です。1978年までになくなりました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"R102 Sunja – Volinja – Državna granica – (Dobrljin)": {
+"name": "ノヴィ・グラード〜バニャ・ルカ〜ドボイ〜トゥズラ線",
+"color": "#8a5a3a",
+"text": "国の北を東西に走る線です。1872年に、いまのボスニアで最初の鉄道として、バニャ・ルカへの線が開業しました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"R105 Vinkovci – Drenovci – Državna granica – (Brčko)": {
+"name": "バノヴィチ〜トゥズラ〜ブルチュコ線",
+"color": "#7a6a5a",
+"text": "炭鉱の町と、サヴァ川の港を結ぶ、1946年に開業した「若者の鉄道」の最初の線です。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Spalatobahn": {
+"name": "スパラト鉄道（ラシュヴァ〜トラヴニク〜ヤイツェ）",
+"color": "#8a7a4a",
+"text": "スプリト（イタリア語でスパラト）まで行くつもりで造られた、1893〜95年に開業した、線路の幅760mmの鉄道です。歯車で登る区間がありました。海までは届かず、1970年代になくなりました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Steinbeisova pruga": {
+"name": "シュタインバイスの鉄道（プリイェドル〜ドルヴァル〜クニン）",
+"color": "#7a6a4a",
+"text": "木を運ぶために1902年ごろから造られた、線路の幅760mmの、長さ400kmほどもあった森の鉄道です。1978年までになくなりました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Ukinuta trasa tramvajske pruge prema Željezničkoj stanici (linija 1)": {
+"name": "そのほかの廃線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Unska pruga": {
+"name": "ウナ線（スニャ〜ビハチ〜クニン）",
+"color": "#a05a5a",
+"text": "ウナ川の谷を通って、ザグレブとスプリトを結んだ、1948年に開業した線です。国境を何度もまたぐため、1990年代の戦争のあと、通しの列車がなくなりました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Uskotračna teretna poštanska stanica": {
+"name": "そのほかの廃線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Viadukt Dobrik": {
+"name": "そのほかの廃線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"nekadašnja industrijska železnica Podlugovi-Vareš": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"nekadašnja pruga uskog koloseka Bileća–Nikšić": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Istočna obilaznica": {
+"name": "そのほかの廃線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Obala Mića Ljubibratića": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"nekadašnja uskotračna pruga": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"nekadašnja uskotračna pruga Bila Nova-Trenica": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"nekadašnja uskotračna pruga Bugojno–Gornji Vakuf": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Dževada Omerhodžića": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"nekadašnja uskotračna pruga Vitez-Kruščica": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"325 Brdska Brigada": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"Tisovačka cesta": {
+"name": "なくなった狭軌の線（ボスニア・ヘルツェゴビナ）",
+"color": "#8a8078",
+"text": "オーストリア・ハンガリーの時代の1880年代から、国じゅうにめぐらされた、線路の幅760mmの「ボスニア軌間」の線の跡です。サラエヴォからブロドやドゥブロヴニクへ行きました。いまは多くが道になっています。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"пруга уског колосека Вишеград - Мокра Гора": {
+"name": "ボスニア東鉄道（サラエヴォ〜ヴィシェグラード〜モクラ・ゴラ）",
+"color": "#a0702a",
+"text": "1906年に開業した、99のトンネルがある、線路の幅760mmの山の鉄道です。1978年までになくなりましたが、ヴィシェグラード〜モクラ・ゴラは2010年に観光の鉄道として生き返りました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"サラエヴォ|tram|1": {
+"name": "サラエヴォ 路面電車 1号線",
+"color": "#541682",
+"text": "ジェリエズニチカ駅〜バシュチャルシヤを走ります。1885年に馬が引く軌道で始まり、1895年に電気になりました。ヨーロッパでも早く、1日じゅう走る路面電車の1つでした。戦争で止まり、1994年に再び走りました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"サラエヴォ|tram|2": {
+"name": "サラエヴォ 路面電車 2号線",
+"color": "#26329b",
+"text": "チェンギチ・ヴィラ・テルミヌス〜バシュチャルシヤを走ります。1885年に馬が引く軌道で始まり、1895年に電気になりました。ヨーロッパでも早く、1日じゅう走る路面電車の1つでした。戦争で止まり、1994年に再び走りました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"サラエヴォ|tram|3": {
+"name": "サラエヴォ 路面電車 3号線",
+"color": "#972071",
+"text": "イリジャ〜バシュチャルシヤを走ります。1885年に馬が引く軌道で始まり、1895年に電気になりました。ヨーロッパでも早く、1日じゅう走る路面電車の1つでした。戦争で止まり、1994年に再び走りました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"サラエヴォ|tram|4": {
+"name": "サラエヴォ 路面電車 4号線",
+"color": "#421e7a",
+"text": "イリジャ〜ジェリエズニチカ駅を走ります。1885年に馬が引く軌道で始まり、1895年に電気になりました。ヨーロッパでも早く、1日じゅう走る路面電車の1つでした。戦争で止まり、1994年に再び走りました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"サラエヴォ|tram|5": {
+"name": "サラエヴォ 路面電車 5号線",
+"color": "#8a2256",
+"text": "ネジャリチ〜バシュチャルシヤを走ります。1885年に馬が引く軌道で始まり、1895年に電気になりました。ヨーロッパでも早く、1日じゅう走る路面電車の1つでした。戦争で止まり、1994年に再び走りました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+},
+"サラエヴォ|tram|6": {
+"name": "サラエヴォ 路面電車 6号線",
+"color": "#2b9643",
+"text": "マリイン・ドヴォル〜イリジャを走ります。1885年に馬が引く軌道で始まり、1895年に電気になりました。ヨーロッパでも早く、1日じゅう走る路面電車の1つでした。戦争で止まり、1994年に再び走りました。",
+"src": [
+[
+"Rail transport in Bosnia and Herzegovina - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bosnia_and_Herzegovina"
+]
+]
+}
+},
+"stations": {
+"Drivuša": {
+"name": "ドリヴシャ"
+},
+"Gora": {
+"name": "ゴラ"
+},
+"Janjići": {
+"name": "ヤニチ"
+},
+"Jelina": {
+"name": "イェリナ"
+},
+"Lašva": {
+"name": "ラシュヴァ"
+},
+"Nemila": {
+"name": "ネミラ"
+},
+"Zenica": {
+"name": "ゼニツァ"
+},
+"Bistričak": {
+"name": "ビストリチャク"
+},
+"Modrinje": {
+"name": "モドリニェ"
+},
+"Buzići": {
+"name": "ブジチ"
+},
+"Dobrinje": {
+"name": "ドブリニェ"
+},
+"Roščevina": {
+"name": "ロシュチェヴィナ"
+},
+"Kakanj": {
+"name": "カカニ"
+},
+"Porječani": {
+"name": "ポリエチャニ"
+},
+"Visoko": {
+"name": "ヴィソコ"
+},
+"Čatići": {
+"name": "チャティチ"
+},
+"Lješevo": {
+"name": "リエシェヴォ"
+},
+"Rajlovac": {
+"name": "ライロヴァツ"
+},
+"Briješće": {
+"name": "ブリェシュチェ"
+},
+"Ilijaš": {
+"name": "イリヤシュ"
+},
+"Ilijaš Grad": {
+"name": "イリヤシュ・グラード"
+},
+"Podlugovi": {
+"name": "ポドルゴヴィ"
+},
+"Begov Han": {
+"name": "ベゴヴ・ハン"
+},
+"Mračaj": {
+"name": "ムラチャイ"
+},
+"Želeće": {
+"name": "ジェレチェ"
+},
+"Žepče": {
+"name": "ジェプチェ"
+},
+"Vinište": {
+"name": "ヴィニシュテ"
+},
+"Alipašin most": {
+"name": "アリパシン・モスト"
+},
+"Reljevo": {
+"name": "レリエヴォ"
+},
+"Semizovac": {
+"name": "セミゾヴァツ"
+},
+"Vogošća": {
+"name": "ヴォゴシュチャ"
+},
+"Buća Potok": {
+"name": "ブチャ・ポトク"
+},
+"Sarajevo": {
+"name": "サラエヴォ"
+},
+"Zavidovići": {
+"name": "ザヴィドヴィチ"
+},
+"Alići": {
+"name": "アリチ"
+},
+"Dolina": {
+"name": "ドリナ"
+},
+"[Dolina]": {
+"name": "ドリナ"
+},
+"Globarica": {
+"name": "グロバリツァ"
+},
+"Bradići": {
+"name": "ブラディチ"
+},
+"Tomići": {
+"name": "トミチ"
+},
+"Fojnica": {
+"name": "フォイニツァ"
+},
+"Natron": {
+"name": "ナトロン"
+},
+"Maglaj": {
+"name": "マグライ"
+},
+"Paklenica (Donja Paklenica)": {
+"name": "パクレニツァ"
+},
+"Doboj": {
+"name": "ドボイ"
+},
+"Kostajnica Gornja": {
+"name": "コスタイニツァ・ゴルニャ"
+},
+"Srpska Kostajnica": {
+"name": "スルプスカ・コスタイニツァ"
+},
+"Kostajnica Donja": {
+"name": "コスタイニツァ・ドニャ"
+},
+"Bušletić": {
+"name": "ブシュレティチ"
+},
+"Vasiljevići": {
+"name": "ヴァシリエヴィチ"
+},
+"Modriča": {
+"name": "モドリチャ"
+},
+"Garevac": {
+"name": "ガレヴァツ"
+},
+"Čapljina": {
+"name": "チャプリナ"
+},
+"Novi Grad": {
+"name": "ノヴィ・グラード"
+},
+"Blagaj": {
+"name": "ブラガイ"
+},
+"Petkovac": {
+"name": "ペトコヴァツ"
+},
+"Donja Svodna": {
+"name": "ドニャ・スヴォドナ"
+},
+"Svodna": {
+"name": "スヴォドナ"
+},
+"Dragotinja Donja": {
+"name": "ドラゴティニャ・ドニャ"
+},
+"Brezičani": {
+"name": "ブレジチャニ"
+},
+"Prijedor": {
+"name": "プリェドル"
+},
+"Donji Garevci": {
+"name": "ドニ・ガレヴツィ"
+},
+"Kozarac": {
+"name": "コザラツ"
+},
+"Petrov Gaj": {
+"name": "ペトロヴ・ガイ"
+},
+"Donja Lamovita": {
+"name": "ドニャ・ラモヴィタ"
+},
+"Omarska": {
+"name": "オマルスカ"
+},
+"Niševići": {
+"name": "ニシェヴィチ"
+},
+"Piskavica": {
+"name": "ピスカヴィツァ"
+},
+"Miloševići": {
+"name": "ミロシェヴィチ"
+},
+"Potkozarje": {
+"name": "ポトコザリエ"
+},
+"Mišin Han": {
+"name": "ミシン・ハン"
+},
+"Prijakovci": {
+"name": "プリヤコヴツィ"
+},
+"Ramići": {
+"name": "ラミチ"
+},
+"Zalužani": {
+"name": "ザルジャニ"
+},
+"Banja Luka": {
+"name": "バニャ・ルカ"
+},
+"Incel": {
+"name": "インツェル"
+},
+"Vrbanja": {
+"name": "ヴルバニャ"
+},
+"Čelinac": {
+"name": "チェリナツ"
+},
+"Bojići": {
+"name": "ボイチ"
+},
+"Jošavka": {
+"name": "ヨシャヴカ"
+},
+"Mlinska Rijeka": {
+"name": "ムリンスカ・リエカ"
+},
+"Šnjegotina": {
+"name": "シュニェゴティナ"
+},
+"Umka": {
+"name": "ウムカ"
+},
+"Bistarac": {
+"name": "ビスタラツ"
+},
+"Boljanić": {
+"name": "ボリャニチ"
+},
+"Boljanić Novi": {
+"name": "ボリャニチ・ノヴィ"
+},
+"Bosanska Poljana": {
+"name": "ボサンスカ・ポリャナ"
+},
+"Dobošnica": {
+"name": "ドボシュニツァ"
+},
+"Dragalovci": {
+"name": "ドラガロヴツィ"
+},
+"Grabovica": {
+"name": "グラボヴィツァ"
+},
+"Jošava": {
+"name": "ヨシャヴァ"
+},
+"Kakmuž": {
+"name": "カクムジュ"
+},
+"Karanovac": {
+"name": "カラノヴァツ"
+},
+"Koksara": {
+"name": "コクサラ"
+},
+"Kreka": {
+"name": "クレカ"
+},
+"Kulaši": {
+"name": "クラシ"
+},
+"Ljeskove Vode": {
+"name": "リエスコヴェ・ヴォデ"
+},
+"Lukavac": {
+"name": "ルカヴァツ"
+},
+"Lukavac Tvornica": {
+"name": "ルカヴァツ・トヴォルニツァ"
+},
+"Miričina": {
+"name": "ミリチナ"
+},
+"Ostružnja": {
+"name": "オストルジュニャ"
+},
+"Petrovo": {
+"name": "ペトロヴォ"
+},
+"Petrovo Novo": {
+"name": "ペトロヴォ・ノヴォ"
+},
+"Peulići": {
+"name": "ペウリチ"
+},
+"Popovići": {
+"name": "ポポヴィチ"
+},
+"Prisoje": {
+"name": "プリソイェ"
+},
+"Rakovac": {
+"name": "ラコヴァツ"
+},
+"Sočkovac": {
+"name": "ソチコヴァツ"
+},
+"Stanari": {
+"name": "スタナリ"
+},
+"Stanovi": {
+"name": "スタノヴィ"
+},
+"Suho Polje": {
+"name": "スホ・ポリェ"
+},
+"Tekućica": {
+"name": "テクチツァ"
+},
+"Tuzla": {
+"name": "トゥズラ"
+},
+"Vijačani": {
+"name": "ヴィヤチャニ"
+},
+"Љеб": {
+"name": "リエブ"
+},
+"Руданка": {
+"name": "ルダンカ"
+},
+"Krivača": {
+"name": "クリヴァチャ"
+},
+"Kalesija": {
+"name": "カレシヤ"
+},
+"Oraovac": {
+"name": "オラオヴァツ"
+},
+"Plješevac": {
+"name": "プリエシェヴァツ"
+},
+"Raštelica": {
+"name": "ラシュテリツァ"
+},
+"Tarčin": {
+"name": "タルチン"
+},
+"Pazarić": {
+"name": "パザリチ"
+},
+"Binježevo": {
+"name": "ビニェジェヴォ"
+},
+"Blažuj": {
+"name": "ブラジュイ"
+},
+"Hadžići": {
+"name": "ハジチ"
+},
+"Ilidža": {
+"name": "イリジャ"
+},
+"Zovik": {
+"name": "ゾヴィク"
+},
+"Ovčari": {
+"name": "オヴチャリ"
+},
+"Bradina": {
+"name": "ブラディナ"
+},
+"Konjic": {
+"name": "コニツ"
+},
+"Čelebići": {
+"name": "チェレビチ"
+},
+"Ostrožac": {
+"name": "オストロジャツ"
+},
+"Jablanica Grad": {
+"name": "ヤブラニツァ・グラード"
+},
+"Jablanica": {
+"name": "ヤブラニツァ"
+},
+"Drežnica Stara": {
+"name": "ドレジュニツァ・スタラ"
+},
+"Kručevići": {
+"name": "クルチェヴィチ"
+},
+"Mostar": {
+"name": "モスタル"
+},
+"Raška Gora": {
+"name": "ラシュカ・ゴラ"
+},
+"Raštani": {
+"name": "ラシュタニ"
+},
+"Šurmanci": {
+"name": "シュルマンツィ"
+},
+"Žitomislići": {
+"name": "ジトミスリチ"
+},
+"Štrpci": {
+"name": "シュトルプツィ"
+},
+"Goleš": {
+"name": "ゴレシュ"
+},
+"Brčko": {
+"name": "ブルチコ"
+},
+"Bukovac": {
+"name": "ブコヴァツ"
+},
+"Bukvik": {
+"name": "ブクヴィク"
+},
+"Bosanska Bijela": {
+"name": "ボサンスカ・ビイェラ"
+},
+"Špionica": {
+"name": "シュピオニツァ"
+},
+"Srebrenik": {
+"name": "スレブレニク"
+},
+"Duboki Potok": {
+"name": "ドゥボキ・ポトク"
+},
+"Tinja": {
+"name": "ティニャ"
+},
+"Mramor": {
+"name": "ムラモル"
+},
+"Šićki Brod, Odv.": {
+"name": "シチキ・ブロド・オドヴ"
+},
+"Živinice": {
+"name": "ジヴィニツェ"
+},
+"Banovići": {
+"name": "バノヴィチ"
+},
+"Ljubače": {
+"name": "リュバチェ"
+},
+"Višća Donja": {
+"name": "ヴィシュチャ・ドニャ"
+},
+"Dvorovi": {
+"name": "ドヴォロヴィ"
+},
+"Bijeljina": {
+"name": "ビイェリナ"
+},
+"[Rudo]": {
+"name": "ルド"
+},
+"[Uvac]": {
+"name": "ウヴァツ"
+},
+"[Setihovo]": {
+"name": "セティホヴォ"
+},
+"[Šip]": {
+"name": "シプ"
+},
+"[Strmica]": {
+"name": "ストルミツァ"
+},
+"[Ljučevo]": {
+"name": "リュチェヴォ"
+},
+"[Ustiprača]": {
+"name": "ウスティプラチャ"
+},
+"[Koran]": {
+"name": "コラン"
+},
+"[Mesići]": {
+"name": "メシチ"
+},
+"[Pale]": {
+"name": "パレ"
+},
+"[Prača]": {
+"name": "プラチャ"
+},
+"[Renovica]": {
+"name": "レノヴィツァ"
+},
+"[Stambulčić]": {
+"name": "スタンブルチチ"
+},
+"[Međeđa]": {
+"name": "メジェジャ"
+},
+"[Bistrik]": {
+"name": "ビストリク"
+},
+"[Donja Bišnja]": {
+"name": "ドニャ・ビシュニャ"
+},
+"[Vrhovi]": {
+"name": "ヴルホヴィ"
+},
+"[Derventa]": {
+"name": "デルヴェンタ"
+},
+"[Bos. Brod]": {
+"name": "ボス・ブロド"
+},
+"[Lužani]": {
+"name": "ルジャニ"
+},
+"[Sijekovac]": {
+"name": "シイェコヴァツ"
+},
+"[Lupljanica]": {
+"name": "ルプリャニツァ"
+},
+"[Begov Han]": {
+"name": "ベゴヴ・ハン"
+},
+"[Janjići]": {
+"name": "ヤニチ"
+},
+"[Nemila]": {
+"name": "ネミラ"
+},
+"[Raspotočje]": {
+"name": "ラスポトチエ"
+},
+"[Vraca]": {
+"name": "ヴラツァ"
+},
+"[Vranduk]": {
+"name": "ヴランドゥク"
+},
+"[Zenica]": {
+"name": "ゼニツァ"
+},
+"[Želeće]": {
+"name": "ジェレチェ"
+},
+"[Dobrinje (stara)]": {
+"name": "ドブリニェ"
+},
+"[Ilijaš]": {
+"name": "イリヤシュ"
+},
+"[Porječani]": {
+"name": "ポリエチャニ"
+},
+"[Vinište]": {
+"name": "ヴィニシュテ"
+},
+"[Ćatići]": {
+"name": "チャティチ"
+},
+"[Semizovac (stara)]": {
+"name": "セミゾヴァツ"
+},
+"[Vogošća]": {
+"name": "ヴォゴシュチャ"
+},
+"[Dažnica]": {
+"name": "ダジュニツァ"
+},
+"Pridjel": {
+"name": "プリジェル"
+},
+"Rječica": {
+"name": "リエチツァ"
+},
+"Trbuk": {
+"name": "トルブク"
+},
+"[Alipašin Most]": {
+"name": "アリパシン・モスト"
+},
+"[Doboj]": {
+"name": "ドボイ"
+},
+"[Fojnica]": {
+"name": "フォイニツァ"
+},
+"[Globarica]": {
+"name": "グロバリツァ"
+},
+"[Johovac]": {
+"name": "ヨホヴァツ"
+},
+"[Rječica]": {
+"name": "リエチツァ"
+},
+"[Rudanka]": {
+"name": "ルダンカ"
+},
+"[Sarajevo Novo]": {
+"name": "サライェヴォ・ノヴォ"
+},
+"[Sarajevo]": {
+"name": "サライェヴォ"
+},
+"[Trbuk]": {
+"name": "トルブク"
+},
+"[Usora]": {
+"name": "ウソラ"
+},
+"[Hutovo]": {
+"name": "フトヴォ"
+},
+"[Ravno]": {
+"name": "ラヴノ"
+},
+"[Trnčina]": {
+"name": "トルンチナ"
+},
+"[Turkovići]": {
+"name": "トゥルコヴィチ"
+},
+"[Velja Međa]": {
+"name": "ヴェリャ・メジャ"
+},
+"[Zavala]": {
+"name": "ザヴァラ"
+},
+"[Poljice]": {
+"name": "ポリツェ"
+},
+"[Jasenica-Lug]": {
+"name": "ヤセニツァ・ルグ"
+},
+"[Hum]": {
+"name": "フム"
+},
+"[Glavska]": {
+"name": "グラヴスカ"
+},
+"[Ljubovo-Duži]": {
+"name": "リュボヴォ・ドゥジ"
+},
+"[Trebinje (stara)]": {
+"name": "トレビニェ"
+},
+"[Uskoplje]": {
+"name": "ウスコプリエ"
+},
+"Bihać": {
+"name": "ビハチ"
+},
+"Cazin-Srbljani": {
+"name": "ツァジン・スルブリャニ"
+},
+"Grmuša": {
+"name": "グルムシャ"
+},
+"Bosanska Krupa": {
+"name": "ボサンスカ・クルパ"
+},
+"Podvran": {
+"name": "ポドヴラン"
+},
+"Drenova Glavica": {
+"name": "ドレノヴァ・グラヴィツァ"
+},
+"Bosanska Otoka": {
+"name": "ボサンスカ・オトカ"
+},
+"Blatna": {
+"name": "ブラトナ"
+},
+"Rakani": {
+"name": "ラカニ"
+},
+"Rudice": {
+"name": "ルディツェ"
+},
+"Poljavnice": {
+"name": "ポリャヴニツェ"
+},
+"Ravnice": {
+"name": "ラヴニツェ"
+},
+"Vodičevo": {
+"name": "ヴォディチェヴォ"
+},
+"Dobrljin": {
+"name": "ドブルリン"
+},
+"Hakije Kulenovića": {
+"name": "ハキイェ・クレノヴィチャ"
+},
+"Avde Hume": {
+"name": "アヴデ・フメ"
+},
+"Husrefa Redžića": {
+"name": "フスレファ・レジチャ"
+},
+"[Bačevići]": {
+"name": "バチェヴィチ"
+},
+"[Buna]": {
+"name": "ブナ"
+},
+"[Ilidža Banja]": {
+"name": "イリジャ・バニャ"
+},
+"[Ilidža]": {
+"name": "イリジャ"
+},
+"[Osenik]": {
+"name": "オセニク"
+},
+"[Raštani]": {
+"name": "ラシュタニ"
+},
+"[Rodoč]": {
+"name": "ロドチ"
+},
+"[Vojno]": {
+"name": "ヴォイノ"
+},
+"[Brđani pod Ivanom]": {
+"name": "ブルジャニ・ポド・イヴァノム"
+},
+"[Ivan]": {
+"name": "イヴァン"
+},
+"[Podorašac]": {
+"name": "ポドラシャツ"
+},
+"[Tarčin]": {
+"name": "タルチン"
+},
+"[Gornja Raštelica]": {
+"name": "ゴルニャ・ラシュテリツァ"
+},
+"[Raštelica]": {
+"name": "ラシュテリツァ"
+},
+"[Lisičići ]": {
+"name": "リシチチ"
+},
+"[Ostrožac]": {
+"name": "オストロジャツ"
+},
+"[Raška Gora]": {
+"name": "ラシュカ・ゴラ"
+},
+"[Mostar]": {
+"name": "モスタル"
+},
+"[Žuglići]": {
+"name": "ジュグリチ"
+},
+"[Zaružje]": {
+"name": "ザルジエ"
+},
+"[Jablanica (stara)]": {
+"name": "ヤブラニツァ"
+},
+"[Jablanica]": {
+"name": "ヤブラニツァ"
+},
+"[Prenj]": {
+"name": "プレニ"
+},
+"[Rama]": {
+"name": "ラマ"
+},
+"[Copi]": {
+"name": "ツォピ"
+},
+"[Dretelj]": {
+"name": "ドレテルイ"
+},
+"[Drežnica]": {
+"name": "ドレジュニツァ"
+},
+"[Gabela]": {
+"name": "ガベラ"
+},
+"[Grabovica]": {
+"name": "グラボヴィツァ"
+},
+"[Struge]": {
+"name": "ストルゲ"
+},
+"[Čapljina]": {
+"name": "チャプリナ"
+},
+"Avaz": {
+"name": "アヴァズ"
+},
+"Vareš (Vareš Majdan)": {
+"name": "ヴァレシュ"
+},
+"[Oštrica]": {
+"name": "オシュトリツァ"
+},
+"[Pasjak]": {
+"name": "パシャク"
+},
+"[Cvrljivica]": {
+"name": "ツヴルリヴィツァ"
+},
+"[Oštrelj]": {
+"name": "オシュトレルイ"
+},
+"[Lisina]": {
+"name": "リシナ"
+},
+"[Mlinište]": {
+"name": "ムリニシュテ"
+},
+"[Ovčara]": {
+"name": "オヴチャラ"
+},
+"[Potoci]": {
+"name": "ポトツィ"
+},
+"[Srnetica]": {
+"name": "スルネティツァ"
+},
+"[Babino Selo]": {
+"name": "バビノ・セロ"
+},
+"[Bila]": {
+"name": "ビラ"
+},
+"[Bugojno]": {
+"name": "ブゴイノ"
+},
+"[Busovača]": {
+"name": "ブソヴァチャ"
+},
+"[Dolac na Lašvi]": {
+"name": "ドラツ・ナ・ラシュヴィ"
+},
+"[Donji Vakuf]": {
+"name": "ドニ・ヴァクフ"
+},
+"[Goleš]": {
+"name": "ゴレシュ"
+},
+"[Oborci]": {
+"name": "オボルツィ"
+},
+"[Travnik]": {
+"name": "トラヴニク"
+},
+"[Turbe]": {
+"name": "トゥルベ"
+},
+"[Vitez]": {
+"name": "ヴィテズ"
+},
+"[Doganovci]": {
+"name": "ドガノヴツィ"
+},
+"[Vinac]": {
+"name": "ヴィナツ"
+},
+"[Jajce]": {
+"name": "ヤイツェ"
+},
+"Vaganj": {
+"name": "ヴァガニ"
+},
+"[Tiškovac]": {
+"name": "ティシュコヴァツ"
+},
+"Hrnjadi": {
+"name": "フルニャディ"
+},
+"[Bosanska Kamenica]": {
+"name": "ボサンスカ・カメニツァ"
+},
+"Bosanska Kamenica": {
+"name": "ボサンスカ・カメニツァ"
+},
+"[Drvar]": {
+"name": "ドルヴァル"
+},
+"[Jezero]": {
+"name": "イェゼロ"
+},
+"[Pliva]": {
+"name": "プリヴァ"
+},
+"[Podovi]": {
+"name": "ポドヴィ"
+},
+"[Šipovo]": {
+"name": "シポヴォ"
+},
+"Bosanski Drenovac": {
+"name": "ボサンスキ・ドレノヴァツ"
+},
+"Bosanski Osredci Srb": {
+"name": "ボサンスキ・オスレドツィ・スルブ"
+},
+"Una": {
+"name": "ウナ"
+},
+"Martin Brod": {
+"name": "マルティン・ブロド"
+},
+"Palučci": {
+"name": "パルチツィ"
+},
+"Kulen Vakuf": {
+"name": "クレン・ヴァクフ"
+},
+"Račić": {
+"name": "ラチチ"
+},
+"Ripač": {
+"name": "リパチ"
+},
+"[Trebinje]": {
+"name": "トレビニェ"
+},
+"[Lastva (stara)]": {
+"name": "ラストヴァ"
+},
+"[Bileća]": {
+"name": "ビレチャ"
+},
+"[Gornji Vakuf]": {
+"name": "ゴルニ・ヴァクフ"
+},
+"[Ustikolina]": {
+"name": "ウスティコリナ"
+},
+"[Goražde]": {
+"name": "ゴラジュデ"
+},
+"[Kopači]": {
+"name": "コパチ"
+},
+"[Osanica]": {
+"name": "オサニツァ"
+},
+"[Mravinjac]": {
+"name": "ムラヴィニャツ"
+},
+"[Foča]": {
+"name": "フォチャ"
+},
+"[Avdagića Luka]": {
+"name": "アヴダギチャ・ルカ"
+},
+"[Miljevina]": {
+"name": "ミリエヴィナ"
+},
+"[Kruščica]": {
+"name": "クルシュチツァ"
+},
+"[Vitez Grad]": {
+"name": "ヴィテズ・グラド"
+},
+"Višegrad": {
+"name": "ヴィシェグラド"
+},
+"Dobrun": {
+"name": "ドブルン"
+},
+"Vardište": {
+"name": "ヴァルディシュテ"
+},
+"Željeznička stanica": {
+"name": "ジェリエズニチカ駅"
+},
+"Tehnička škola": {
+"name": "テフニチカ・シュコラ"
+},
+"Muzeji": {
+"name": "ムゼイ"
+},
+"Marijin Dvor": {
+"name": "マリイン・ドヴォル"
+},
+"Skenderija": {
+"name": "スケンデリヤ"
+},
+"Pošta": {
+"name": "ポシュタ"
+},
+"Drvenija": {
+"name": "ドルヴェニヤ"
+},
+"Latinska ćuprija": {
+"name": "ラティンスカ・チュプリヤ"
+},
+"Vijećnica": {
+"name": "ヴィイェチニツァ"
+},
+"Baščaršija": {
+"name": "バシュチャルシヤ"
+},
+"Katedrala": {
+"name": "カテドララ"
+},
+"Banka": {
+"name": "バンカ"
+},
+"Park": {
+"name": "パルク"
+},
+"Čengić vila Terminus": {
+"name": "チェンギチ・ヴィラ・テルミヌス"
+},
+"Čengić vila": {
+"name": "チェンギチ・ヴィラ"
+},
+"Dolac Malta": {
+"name": "ドラツ・マルタ"
+},
+"Socijalno": {
+"name": "ソツィヤルノ"
+},
+"Pofalići": {
+"name": "ポファリチ"
+},
+"Univerzitet": {
+"name": "ウニヴェルジテト"
+},
+"Kasindolska": {
+"name": "カシンドルスカ"
+},
+"Energoinvest": {
+"name": "エネルゴインヴェスト"
+},
+"Stup": {
+"name": "ストゥプ"
+},
+"Nedžarići": {
+"name": "ネジャリチ"
+},
+"Alipašino Polje": {
+"name": "アリパシノ・ポリェ"
+},
+"RTV": {
+"name": "ルトヴ"
+},
+"Alipašin Most": {
+"name": "アリパシン・モスト"
+},
+"Otoka": {
+"name": "オトカ"
+},
+"[Komarica]": {
+"name": "コマリツァ"
+},
+"[Korače]": {
+"name": "コラチェ"
+},
+"[Kotorsko]": {
+"name": "コトルスコ"
+},
+"Šamac": {
+"name": "シャマツ"
+},
+"[Banja Stijena]": {
+"name": "バニャ・スティイェナ"
+},
+"[Bila Nova]": {
+"name": "ビラ・ノヴァ"
+},
+"[Dovlići]": {
+"name": "ドヴリチ"
+},
+"[Dub]": {
+"name": "ドゥブ"
+},
+"[Komar]": {
+"name": "コマル"
+},
+"[Podgrab]": {
+"name": "ポドグラブ"
+},
+"[Sjetlina]": {
+"name": "シエトリナ"
+},
+"[Sudići]": {
+"name": "スディチ"
+},
+"Miruše": {
+"name": "ミルシェ"
+},
+"[Podgora]": {
+"name": "ポドゴラ"
+},
+"[Dubravica]": {
+"name": "ドゥブラヴィツァ"
+},
+"[Grančarevo]": {
+"name": "グランチャレヴォ"
+},
+"[Hrasno]": {
+"name": "フラスノ"
+},
+"[Lastva]": {
+"name": "ラストヴァ"
+},
+"[Sjekose]": {
+"name": "シエコセ"
+},
+"[Uvala]": {
+"name": "ウヴァラ"
+},
+"[Vrletina]": {
+"name": "ヴルレティナ"
+},
+"[Brizgač]": {
+"name": "ブリズガチ"
+},
+"[Ivanica]": {
+"name": "イヴァニツァ"
+},
+"Škola": {
+"name": "シュコラ"
+},
+"Butmir": {
+"name": "ブトミル"
+},
+"Dom kulture": {
+"name": "ドム・クルトゥレ"
+},
+"Hrasnica (okretnica)": {
+"name": "フラスニツァ"
+},
+"Stadion Famos": {
+"name": "スタディオン・ファモス"
+},
+"Rasadnik": {
+"name": "ラサドニク"
+},
+"Sokolović kolonija": {
+"name": "ソコロヴィチ・コロニヤ"
+},
+"Stadion Igman": {
+"name": "スタディオン・イグマン"
+},
+"Okretnica Čengić Vila (privremena)": {
+"name": "オクレトニツァ・チェンギチ・ヴィラ"
+},
+"Nedžarići - okretnica": {
+"name": "ネジャリチ・オクレトニツァ"
+},
+"Hills": {
+"name": "ヒルス"
+},
+"Ilidža (Hrasnica)": {
+"name": "イリジャ"
+},
+"Ukrina": {
+"name": "ウクリナ"
+},
+"Zenica Teretna": {
+"name": "ゼニツァ・テレトナ"
+},
+"Zvornik Novi": {
+"name": "ズヴォルニク・ノヴィ"
+},
+"Drežnica": {
+"name": "ドレジュニツァ"
+},
+"Grad": {
+"name": "グラード"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": []
+}

@@ -1,0 +1,3368 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Koridor RH1": {
+"name": "ドボヴァ〜ザグレブ〜ヴィンコヴツィ〜トヴァルニク線（ザグレブ〜ベオグラードの幹線）",
+"color": "#c03a3a",
+"text": "昔のオリエント急行も通った、西ヨーロッパとバルカン半島を結ぶ大事な線です。1862年にザグレブへ最初の列車が来ました。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Koridor RH2": {
+"name": "ドゥゴ・セロ〜コプリヴニツァ〜ボトヴォ線",
+"color": "#7a5a9a",
+"text": "ハンガリーのブダペストへ向かう、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+],
+"future": "2本の線路にする工事をしています。"
+},
+"M101 (Dobova) – Državna granica – Savski Marof – Zagreb Glavni kolodvor": {
+"name": "ドボヴァ〜ザグレブ〜ヴィンコヴツィ〜トヴァルニク線（ザグレブ〜ベオグラードの幹線）",
+"color": "#c03a3a",
+"text": "昔のオリエント急行も通った、西ヨーロッパとバルカン半島を結ぶ大事な線です。1862年にザグレブへ最初の列車が来ました。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M103 Dugo Selo – Novska": {
+"name": "ドボヴァ〜ザグレブ〜ヴィンコヴツィ〜トヴァルニク線（ザグレブ〜ベオグラードの幹線）",
+"color": "#c03a3a",
+"text": "昔のオリエント急行も通った、西ヨーロッパとバルカン半島を結ぶ大事な線です。1862年にザグレブへ最初の列車が来ました。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M201 (Gyekenyes) – Državna granica – Botovo – Koprivnica – Dugo Selo": {
+"name": "ドゥゴ・セロ〜コプリヴニツァ〜ボトヴォ線",
+"color": "#7a5a9a",
+"text": "ハンガリーのブダペストへ向かう、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+],
+"future": "2本の線路にする工事をしています。"
+},
+"M202 Zagreb Glavni kolodvor – Karlovac – Rijeka": {
+"name": "ザグレブ〜カルロヴァツ〜リエカ線",
+"color": "#2a6a9a",
+"text": "山をこえて、クロアチアでいちばん大きな港リエカへ下る、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+],
+"future": "2本の線路の、新しい線に造り直す計画が進んでいます。"
+},
+"M203 Rijeka – Šapjane – Državna granica – (Ilirska Bistrica)": {
+"name": "ザグレブ〜カルロヴァツ〜リエカ線",
+"color": "#2a6a9a",
+"text": "山をこえて、クロアチアでいちばん大きな港リエカへ下る、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+],
+"future": "2本の線路の、新しい線に造り直す計画が進んでいます。"
+},
+"M301 (Magyarbóly) – Državna granica – Beli Manastir – Osijek": {
+"name": "ベリ・マナスティル〜オシエク線",
+"color": "#7d5b2f",
+"text": "ベリ・マナスティルとオシエクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M302 Osijek – Đakovo – Strizivojna-Vrpolje": {
+"name": "オシエク〜ジャコヴォ〜ストリジヴォイナ・ヴルポリエ線",
+"color": "#297e1a",
+"text": "オシエクとストリジヴォイナ・ヴルポリエを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M303 Strizivojna-Vrpolje – Slavonski Šamac – Državna granica – (Bosanski Šamac)": {
+"name": "ストリジヴォイナ・ヴルポリエ〜スラヴォンスキ・シャマツ線",
+"color": "#1c8627",
+"text": "ストリジヴォイナ・ヴルポリエとスラヴォンスキ・シャマツを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M304 (Čapljina) – Državna granica – Metković – Ploče": {
+"name": "メトコヴィチ〜プロチェ線",
+"color": "#4a8a9a",
+"text": "ボスニアのサラエヴォから、プロチェの港へ出る線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M401 Sesvete – Sava rasputnica": {
+"name": "セスヴェテ〜サヴァ分岐線",
+"color": "#931a21",
+"text": "セスヴェテとサヴァ分岐を結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M402 Sava rasputnica – Zagreb Ranžirni kolodvor – Zagreb Klara": {
+"name": "サヴァ分岐〜ザグレブ・操車場駅〜ザグレブ・クララ線",
+"color": "#1a4493",
+"text": "サヴァ分岐とザグレブ・クララを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M403 Zagreb Ranžirni kolodvor (Prijamna skupina) – Zagreb Klara (Karlovački kolosijek)": {
+"name": "短い線・近道の線（クロアチア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"M404 Zagreb Klara – Delta rasputnica": {
+"name": "ザグレブ・クララ〜デルタ分岐線",
+"color": "#219f4e",
+"text": "ザグレブ・クララとデルタ分岐を結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M405 Zagreb Zapadni kolodvor – Trešnjevka rasputnica": {
+"name": "短い線・近道の線（クロアチア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"M406 Zagreb Borongaj – Zagreb Resnik": {
+"name": "短い線・近道の線（クロアチア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"M407 Sava rasputnica – Velika Gorica": {
+"name": "ザグレブ〜シサク〜ノヴスカ線",
+"color": "#5a8a4a",
+"text": "1862年に、いまのクロアチアの首都へ来た最初の鉄道の一部です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M408 Zagreb Ranžirni kolodvor (Otpremna skupina) – Mićevac rasputnica": {
+"name": "短い線・近道の線（クロアチア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"M409 Zagreb Klara (Mlaka) – Zagreb Ranžirni kolodvor (Prijamna skupina) (Sisački kolosijek)": {
+"name": "短い線・近道の線（クロアチア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"M410 Zagreb Ranžirni kolodvor (Otpremna skupina) – Zagreb Ranžirni kolodvor (Prijamna skupina) (IV. obilazni kolosijek)": {
+"name": "短い線・近道の線（クロアチア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"M501 (Središče) – Državna granica – Čakovec – Kotoriba – Državna granica – (Murakeresztur)": {
+"name": "チャコヴェツ〜コトリバ線",
+"color": "#5f23a8",
+"text": "チャコヴェツとコトリバを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M502 Zagreb Glavni kolodvor – Velika Gorica – Sisak – Novska": {
+"name": "ザグレブ〜シサク〜ノヴスカ線",
+"color": "#5a8a4a",
+"text": "1862年に、いまのクロアチアの首都へ来た最初の鉄道の一部です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M601 Vinkovci – Vukovar-Borovo naselje – Vukovar": {
+"name": "ヴィンコヴツィ〜ヴコヴァル・ボロヴォ・ナセリエ〜ヴコヴァル線",
+"color": "#2897a3",
+"text": "ヴィンコヴツィとヴコヴァルを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M602 Škrljevo – Bakar": {
+"name": "ザグレブ〜カルロヴァツ〜リエカ線",
+"color": "#2a6a9a",
+"text": "山をこえて、クロアチアでいちばん大きな港リエカへ下る、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+],
+"future": "2本の線路の、新しい線に造り直す計画が進んでいます。"
+},
+"M603 Sušak-Pećine – Rijeka Brajdica": {
+"name": "ザグレブ〜カルロヴァツ〜リエカ線",
+"color": "#2a6a9a",
+"text": "山をこえて、クロアチアでいちばん大きな港リエカへ下る、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+],
+"future": "2本の線路の、新しい線に造り直す計画が進んでいます。"
+},
+"M604 Oštarije – Gospić – Knin – Split": {
+"name": "オシュタリェ〜ゴスピチ〜クニン〜スプリト線（リカ線）",
+"color": "#a0522a",
+"text": "石灰岩の高原を通って、アドリア海のスプリトへ行く、1925年に全部がつながった線です。車体を傾ける特急が走ります。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M605 Ogulin – Krpelj rasputnica": {
+"name": "ザグレブ〜カルロヴァツ〜リエカ線",
+"color": "#2a6a9a",
+"text": "山をこえて、クロアチアでいちばん大きな港リエカへ下る、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+],
+"future": "2本の線路の、新しい線に造り直す計画が進んでいます。"
+},
+"M606 Knin – Zadar": {
+"name": "クニン〜ザダル線",
+"color": "#9a6a3a",
+"text": "1966年に開業した、海の街ザダルへの線です。旅客の列車は止まっています。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"M607 Perković – Šibenik": {
+"name": "ペルコヴィチ〜シベニク線とダルマチアの昔の線",
+"color": "#6a8aa0",
+"text": "1877年に、シベニクとスプリトから山の方へ開業した、ダルマチア地方で最初の線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Perković – Šibenik": {
+"name": "短い線・近道の線（クロアチア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Beli Manastir-Batina": {
+"name": "ベリ・マナスティル〜バティナ線",
+"color": "#273686",
+"text": "ベリ・マナスティルとバティナを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Bivše tramvajsko okretište Črnomerec": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Botovo – Dugo Selo": {
+"name": "ドゥゴ・セロ〜コプリヴニツァ〜ボトヴォ線",
+"color": "#7a5a9a",
+"text": "ハンガリーのブダペストへ向かう、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+],
+"future": "2本の線路にする工事をしています。"
+},
+"DG – Botovo – Dugo Selo": {
+"name": "ドゥゴ・セロ〜コプリヴニツァ〜ボトヴォ線",
+"color": "#7a5a9a",
+"text": "ハンガリーのブダペストへ向かう、1870年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+],
+"future": "2本の線路にする工事をしています。"
+},
+"Dalmatinerbahn": {
+"name": "ペルコヴィチ〜シベニク線とダルマチアの昔の線",
+"color": "#6a8aa0",
+"text": "1877年に、シベニクとスプリトから山の方へ開業した、ダルマチア地方で最初の線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Dubrava - Slanovec": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Industrijski kolosjek Bjelovar Mlin": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Jabuka - Drniš": {
+"name": "ペルコヴィチ〜シベニク線とダルマチアの昔の線",
+"color": "#6a8aa0",
+"text": "1877年に、シベニクとスプリトから山の方へ開業した、ダルマチア地方で最初の線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Jabuka - Drniš - Velušić": {
+"name": "ペルコヴィチ〜シベニク線とダルマチアの昔の線",
+"color": "#6a8aa0",
+"text": "1877年に、シベニクとスプリトから山の方へ開業した、ダルマチア地方で最初の線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Knin - Zadar": {
+"name": "クニン〜ザダル線",
+"color": "#9a6a3a",
+"text": "1966年に開業した、海の街ザダルへの線です。旅客の列車は止まっています。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Kolosijek za Velesajam": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Križevci – Kloštar": {
+"name": "クリジェヴツィ〜クロシュタル線",
+"color": "#42822b",
+"text": "クリジェヴツィとクロシュタルを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L101 Čakovec – Mursko Središće – Državna granica – (Lendava)": {
+"name": "チャコヴェツ〜ムルスコ・スレディシュチェ線",
+"color": "#628c35",
+"text": "チャコヴェツとムルスコ・スレディシュチェを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L102 Savski Marof – Kumrovec – Državna granica – (Imeno)": {
+"name": "サヴスキ・マロフ〜クムロヴェツ線",
+"color": "#a82365",
+"text": "サヴスキ・マロフとクムロヴェツを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L103 Karlovac – Ozalj – Kamanje – Državna granica – (Metlika)": {
+"name": "カルロヴァツ〜オザルイ〜カマニェ線",
+"color": "#9f2158",
+"text": "カルロヴァツとカマニェを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L201 Varaždin – Ivanec – Golubovec": {
+"name": "ヴァラジュディン〜イヴァネツ〜ゴルボヴェツ線",
+"color": "#7e6c24",
+"text": "ヴァラジュディンとゴルボヴェツを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L202 Hum-Lug rasputnica – Gornja Stubica": {
+"name": "フム・ルグ分岐〜ゴルニャ・ストゥビツァ線",
+"color": "#226e76",
+"text": "フム・ルグ分岐とゴルニャ・ストゥビツァを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L203 Križevci – Bjelovar – Kloštar": {
+"name": "クリジェヴツィ〜クロシュタル線",
+"color": "#42822b",
+"text": "クリジェヴツィとクロシュタルを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L204 Banova Jaruga – Daruvar – Pčelić rasputnica": {
+"name": "バノヴァ・ヤルガ〜ダルヴァル〜プチェリチ分岐線",
+"color": "#9f7721",
+"text": "バノヴァ・ヤルガとプチェリチ分岐を結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L205 Nova Kapela-Batrina – Pleternica – Našice": {
+"name": "ノヴァ・カペラ・バトリナ〜プレテルニツァ〜ナシツェ線",
+"color": "#8e294e",
+"text": "ノヴァ・カペラ・バトリナとナシツェを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L206 Pleternica – Požega – Velika": {
+"name": "プレテルニツァ〜ポジェガ〜ヴェリカ線",
+"color": "#8a2222",
+"text": "プレテルニツァとヴェリカを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L207 Bizovac – Belišće": {
+"name": "ビゾヴァツ〜ベリシュチェ線",
+"color": "#1ead7c",
+"text": "ビゾヴァツとベリシュチェを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L208 Vinkovci – Gaboš – Osijek": {
+"name": "ヴィンコヴツィ〜ガボシュ〜オシエク線",
+"color": "#2a1ead",
+"text": "ヴィンコヴツィとオシエクを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L209 Vinkovci – Županja": {
+"name": "ヴィンコヴツィ〜ジュパニャ線",
+"color": "#9b6e26",
+"text": "ヴィンコヴツィとジュパニャを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L211 Ražine – Šibenik Luka": {
+"name": "ペルコヴィチ〜シベニク線とダルマチアの昔の線",
+"color": "#6a8aa0",
+"text": "1877年に、シベニクとスプリトから山の方へ開業した、ダルマチア地方で最初の線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L212 Rijeka Brajdica – Rijeka": {
+"name": "ザグレブ〜カルロヴァツ〜リエカ線",
+"color": "#2a6a9a",
+"text": "山をこえて、クロアチアでいちばん大きな港リエカへ下る、1873年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+],
+"future": "2本の線路の、新しい線に造り直す計画が進んでいます。"
+},
+"L213 Lupoglav – Raša": {
+"name": "イストリア線（ブゼト〜パジン〜プーラ）",
+"color": "#6a5a9a",
+"text": "1876年に、軍の港プーラへ行くために開業した線です。いまはクロアチアのほかの線とつながっておらず、スロベニアを通らないと行けません。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"L214 Gradec – Sveti Ivan Žabno": {
+"name": "グラデツ〜スヴェティ・イヴァン・ジャブノ線",
+"color": "#8f7f1e",
+"text": "グラデツとスヴェティ・イヴァン・ジャブノを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Lupoglav – Raša": {
+"name": "イストリア線（ブゼト〜パジン〜プーラ）",
+"color": "#6a5a9a",
+"text": "1876年に、軍の港プーラへ行くために開業した線です。いまはクロアチアのほかの線とつながっておらず、スロベニアを通らないと行けません。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Mirkovci – Vrapčana": {
+"name": "ミルコヴツィ〜ヴラプチャナ線",
+"color": "#41a41d",
+"text": "ミルコヴツィとヴラプチャナを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Mirogojska pruga": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Mišulinovac-Josipov rov": {
+"name": "ミシュリノヴァツ〜ヨシポヴ・ロヴ線",
+"color": "#492f7d",
+"text": "ミシュリノヴァツとヨシポヴ・ロヴを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Most Brođani": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Most pruge Garešnica/Grubišno Polje": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Narentabahn": {
+"name": "ネレトヴァ鉄道（メトコヴィチ〜モスタル〜サラエヴォ）",
+"color": "#7a7a4a",
+"text": "1885〜91年に開業した、線路の幅760mmの鉄道です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Nova Kapela – Našice": {
+"name": "ノヴァ・カペラ〜ナシツェ線",
+"color": "#35538c",
+"text": "ノヴァ・カペラとナシツェを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Okretište Držićeva": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Paromlinska pruga": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Pruga Barča - Virovitica": {
+"name": "バルチャ〜ヴィロヴィティツァ線",
+"color": "#972080",
+"text": "バルチャとヴィロヴィティツァを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Pruga Saboč-Donji Miholjac": {
+"name": "サボチ〜ドニ・ミホリャツ線",
+"color": "#7a1e57",
+"text": "サボチとドニ・ミホリャツを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"R101 (Podgorje) – Državna granica – Buzet – Pazin – Pula": {
+"name": "イストリア線（ブゼト〜パジン〜プーラ）",
+"color": "#6a5a9a",
+"text": "1876年に、軍の港プーラへ行くために開業した線です。いまはクロアチアのほかの線とつながっておらず、スロベニアを通らないと行けません。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"R102 Sunja – Volinja – Državna granica – (Dobrljin)": {
+"name": "スニャ〜ヴォリニャ線",
+"color": "#361b9c",
+"text": "スニャとヴォリニャを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"R104 Vukovar-Borovo naselje – Dalj – Erdut – Državna granica – (Bogojevo)": {
+"name": "ヴァラジュディン〜コプリヴニツァ〜オシエク〜ダリ線（ポドラヴィナ線）",
+"color": "#3a8a7a",
+"text": "ドラヴァ川に沿って東西に走る、長さ約250kmの線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"R105 Vinkovci – Drenovci – Državna granica – (Brčko)": {
+"name": "ヴィンコヴツィ〜ドレノヴツィ線",
+"color": "#2f327d",
+"text": "ヴィンコヴツィとドレノヴツィを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"R106 Zabok – Krapina – Đurmanec – Državna granica – (Rogatec)": {
+"name": "ザボク〜クラピナ〜ジュルマネツ線",
+"color": "#868527",
+"text": "ザボクとジュルマネツを結ぶ線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"R201 Zaprešić – Zabok – Varaždin – Čakovec": {
+"name": "ザプレシチ〜ヴァラジュディン〜チャコヴェツ線（ザゴリエ線）",
+"color": "#8a7a3a",
+"text": "北の丘の城の多い地方を通る、1886年に開業した線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"R202 Varaždin – Koprivnica – Virovitica – Osijek – Dalj": {
+"name": "ヴァラジュディン〜コプリヴニツァ〜オシエク〜ダリ線（ポドラヴィナ線）",
+"color": "#3a8a7a",
+"text": "ドラヴァ川に沿って東西に走る、長さ約250kmの線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Régi vasút Drávaszabolcs-Alsómiholjác": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"S. Marof – Kumrovec – DG": {
+"name": "サヴスキ・マロフ〜クムロヴェツ線",
+"color": "#a82365",
+"text": "サヴスキ・マロフとクムロヴェツを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Dračevac": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sisak Caprag – Karlovac": {
+"name": "シサク・ツァプラグ〜カルロヴァツ線",
+"color": "#57358c",
+"text": "シサク・ツァプラグとカルロヴァツを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Sisak Caprag – Petrinja": {
+"name": "シサク・ツァプラグ〜ペトリニャ線",
+"color": "#7e521a",
+"text": "シサク・ツァプラグとペトリニャを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Steinbeisova pruga": {
+"name": "シュタインバイスの鉄道（プリイェドル〜ドルヴァル〜クニン）",
+"color": "#7a6a4a",
+"text": "木を運ぶために1902年ごろから造られた、線路の幅760mmの、長さ400kmほどもあった森の鉄道です。1978年までになくなりました。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Ulica Nikole Tesle": {
+"name": "そのほかの廃線（クロアチア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Unska pruga": {
+"name": "ウナ線（スニャ〜ビハチ〜クニン）",
+"color": "#a05a5a",
+"text": "ウナ川の谷を通って、ザグレブとスプリトを結んだ、1948年に開業した線です。国境を何度もまたぐため、1990年代の戦争のあと、通しの列車がなくなりました。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Uspinjača": {
+"name": "短い線・近道の線（クロアチア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vukovar - Stari Vukovar": {
+"name": "ヴコヴァル〜スタリ・ヴコヴァル線",
+"color": "#2b965e",
+"text": "ヴコヴァルとスタリ・ヴコヴァルを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"Vukovar – Ilača": {
+"name": "ヴコヴァル〜イラチャ線",
+"color": "#266b72",
+"text": "ヴコヴァルとイラチャを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"オシエク|tram|1": {
+"name": "オシエク 路面電車 1号線",
+"color": "#000000",
+"text": "ウル・ゼレノ・ポリエ〜ザパドナ・オビラズニツァを走ります。1884年に馬が引く軌道で始まった、東の街の路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"オシエク|tram|2": {
+"name": "オシエク 路面電車 2号線",
+"color": "#666666",
+"text": "ユグ・イイ〜ア・スタルチェヴィチャ広場を走ります。1884年に馬が引く軌道で始まった、東の街の路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|1": {
+"name": "ザグレブ 路面電車 1号線",
+"color": "#7e3a24",
+"text": "ボロンガイ〜ザパドニ駅を走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|11": {
+"name": "ザグレブ 路面電車 11号線",
+"color": "#1da45d",
+"text": "チルノメレツ〜ドゥベツを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|12": {
+"name": "ザグレブ 路面電車 12号線",
+"color": "#93921a",
+"text": "リュブリャニツァ〜ドゥブラヴァを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|13": {
+"name": "ザグレブ 路面電車 13号線",
+"color": "#2b5482",
+"text": "ジトニャク〜クヴァテルニク広場を走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|14": {
+"name": "ザグレブ 路面電車 14号線",
+"color": "#207982",
+"text": "ザプルジェ〜ミハリエヴァツを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|15": {
+"name": "ザグレブ 路面電車 15号線",
+"color": "#5c287a",
+"text": "ミハリエヴァツ〜グラチャンスコ・ドリエを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|17": {
+"name": "ザグレブ 路面電車 17号線",
+"color": "#a82344",
+"text": "プレチコ〜ボロンガイを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|2": {
+"name": "ザグレブ 路面電車 2号線",
+"color": "#263272",
+"text": "チルノメレツ〜サヴィシュチェを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|3": {
+"name": "ザグレブ 路面電車 3号線",
+"color": "#22338a",
+"text": "リュブリャニツァ〜サヴィシュチェを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|31": {
+"name": "ザグレブ 路面電車 31号線",
+"color": "#68822b",
+"text": "チルノメレツ〜サヴスキ・モストを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|32": {
+"name": "ザグレブ 路面電車 32号線",
+"color": "#682d89",
+"text": "ボロンガイ〜プレチコを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|33": {
+"name": "ザグレブ 路面電車 33号線",
+"color": "#326385",
+"text": "ミハリエヴァツ〜サヴィシュチェを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|34": {
+"name": "ザグレブ 路面電車 34号線",
+"color": "#7f2d89",
+"text": "リュブリャニツァ〜ドゥベツを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|35": {
+"name": "ザグレブ 路面電車 35号線",
+"color": "#7a2874",
+"text": "カメナルカ〜クヴァテルニク広場を走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|4": {
+"name": "ザグレブ 路面電車 4号線",
+"color": "#1a7e50",
+"text": "サヴスキ・モスト・ウラズ・4・東〜ドゥベツを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|5": {
+"name": "ザグレブ 路面電車 5号線",
+"color": "#4d7622",
+"text": "プレチコ〜パルク・マクシミルを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|6": {
+"name": "ザグレブ 路面電車 6号線",
+"color": "#915430",
+"text": "チルノメレツ〜ソポトを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|7": {
+"name": "ザグレブ 路面電車 7号線",
+"color": "#1c862e",
+"text": "ドゥブラヴァ〜サヴスキ・モストを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|8": {
+"name": "ザグレブ 路面電車 8号線",
+"color": "#219f6d",
+"text": "カメナルカ〜ミハリエヴァツを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+},
+"ザグレブ|tram|9": {
+"name": "ザグレブ 路面電車 9号線",
+"color": "#8a6f22",
+"text": "リュブリャニツァ〜ボロンガイを走ります。1891年に馬が引く軌道で始まり、1910年に電気になった、線路の幅1,000mmの青い路面電車です。",
+"src": [
+[
+"Rail transport in Croatia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Croatia"
+]
+]
+}
+},
+"stations": {
+"Tovarnik": {
+"name": "トヴァルニク"
+},
+"Ilača": {
+"name": "イラチャ"
+},
+"Šidski Banovci": {
+"name": "シドスキ・バノヴツィ"
+},
+"Vinkovački Banovci": {
+"name": "ヴィンコヴァチキ・バノヴツィ"
+},
+"Đeletovci stajalište": {
+"name": "ジェレトヴツィ停留所"
+},
+"Orolik": {
+"name": "オロリク"
+},
+"Slakovci": {
+"name": "スラコヴツィ"
+},
+"Sremske Laze": {
+"name": "スレムスケ・ラゼ"
+},
+"Novi Jankovci": {
+"name": "ノヴィ・ヤンコヴツィ"
+},
+"Mirkovci": {
+"name": "ミルコヴツィ"
+},
+"Vinkovci": {
+"name": "ヴィンコヴツィ"
+},
+"Ivankovo": {
+"name": "イヴァンコヴォ"
+},
+"Vođinci": {
+"name": "ヴォジンツィ"
+},
+"Stari Mikanovci": {
+"name": "スタリ・ミカノヴツィ"
+},
+"Strizivojna-Vrpolje": {
+"name": "ストリジヴォイナ・ヴルポリエ"
+},
+"Perkovci": {
+"name": "ペルコヴツィ"
+},
+"Andrijevci": {
+"name": "アンドリェヴツィ"
+},
+"Staro Topolje": {
+"name": "スタロ・トポリエ"
+},
+"Garčin": {
+"name": "ガルチン"
+},
+"Zadubravlje": {
+"name": "ザドゥブラヴリエ"
+},
+"Donja Vrba": {
+"name": "ドニャ・ヴルバ"
+},
+"Slavonski Brod": {
+"name": "スラヴォンスキ・ブロド"
+},
+"Slobodnica": {
+"name": "スロボドニツァ"
+},
+"Sibinj": {
+"name": "シビニ"
+},
+"Stari Slatinik": {
+"name": "スタリ・スラティニク"
+},
+"Kuti": {
+"name": "クティ"
+},
+"Brodski Stupnik": {
+"name": "ブロドスキ・ストゥプニク"
+},
+"Oriovac": {
+"name": "オリオヴァツ"
+},
+"Lužani-Malino": {
+"name": "ルジャニ・マリノ"
+},
+"Nova Kapela-Batrina": {
+"name": "ノヴァ・カペラ・バトリナ"
+},
+"Vrbova": {
+"name": "ヴルボヴァ"
+},
+"Staro Petrovo Selo": {
+"name": "スタロ・ペトロヴォ・セロ"
+},
+"Zapolje": {
+"name": "ザポリエ"
+},
+"Nova Gradiška": {
+"name": "ノヴァ・グラディシュカ"
+},
+"Dragalić": {
+"name": "ドラガリチ"
+},
+"Okučani": {
+"name": "オクチャニ"
+},
+"Lađevac": {
+"name": "ラジェヴァツ"
+},
+"Rajić": {
+"name": "ライチ"
+},
+"Novska": {
+"name": "ノヴスカ"
+},
+"Stara Subocka": {
+"name": "スタラ・スボツカ"
+},
+"Lipovljani": {
+"name": "リポヴリャニ"
+},
+"Banova Jaruga": {
+"name": "バノヴァ・ヤルガ"
+},
+"Deanovec": {
+"name": "デアノヴェツ"
+},
+"Dugo Selo": {
+"name": "ドゥゴ・セロ"
+},
+"Ilova": {
+"name": "イロヴァ"
+},
+"Ivanić Grad": {
+"name": "イヴァニチ・グラード"
+},
+"Kutina": {
+"name": "クティナ"
+},
+"Ludina": {
+"name": "ルディナ"
+},
+"Moslavačka Gračenica": {
+"name": "モスラヴァチカ・グラチェニツァ"
+},
+"Novoselec": {
+"name": "ノヴォセレツ"
+},
+"Ostrna": {
+"name": "オストルナ"
+},
+"Popovača": {
+"name": "ポポヴァチャ"
+},
+"Prečec stajalište": {
+"name": "プレチェツ停留所"
+},
+"Repušnica": {
+"name": "レプシュニツァ"
+},
+"Voloder": {
+"name": "ヴォロデル"
+},
+"Širinec": {
+"name": "シリネツ"
+},
+"Zagreb Glavni kolodvor": {
+"name": "ザグレブ中央駅"
+},
+"Branimirova tržnica": {
+"name": "ブラニミロヴァ・トルジュニツァ"
+},
+"Maksimir": {
+"name": "マクシミル"
+},
+"Trnava": {
+"name": "トルナヴァ"
+},
+"Čulinec": {
+"name": "チュリネツ"
+},
+"Sesvetska Sopnica": {
+"name": "セスヴェトスカ・ソプニツァ"
+},
+"Sesvete": {
+"name": "セスヴェテ"
+},
+"Sesvetski Kraljevec": {
+"name": "セスヴェトスキ・クラリエヴェツ"
+},
+"Jukićeva": {
+"name": "ユキチェヴァ"
+},
+"HNK 2-Adžijina": {
+"name": "フンク・2・アジイナ"
+},
+"Jagićeva": {
+"name": "ヤギチェヴァ"
+},
+"Zapadni kolodvor": {
+"name": "ザパドニ駅"
+},
+"Zagreb Zapadni kolodvor": {
+"name": "ザグレブ・ザパドニ駅"
+},
+"Kustošija": {
+"name": "クストシヤ"
+},
+"Vrapče": {
+"name": "ヴラプチェ"
+},
+"Gajnice": {
+"name": "ガイニツェ"
+},
+"Podsused Stajalište": {
+"name": "ポドスセド停留所"
+},
+"Zaprešić": {
+"name": "ザプレシチ"
+},
+"Zaprešić-Savska": {
+"name": "ザプレシチ・サヴスカ"
+},
+"Brdovec": {
+"name": "ブルドヴェツ"
+},
+"Savski Marof": {
+"name": "サヴスキ・マロフ"
+},
+"Laduč": {
+"name": "ラドゥチ"
+},
+"Sutla": {
+"name": "ストラ"
+},
+"Botovo": {
+"name": "ボトヴォ"
+},
+"Novo Drnje": {
+"name": "ノヴォ・ドルニェ"
+},
+"Drnje": {
+"name": "ドルニェ"
+},
+"Peteranec": {
+"name": "ペテラネツ"
+},
+"Koprivnica": {
+"name": "コプリヴニツァ"
+},
+"Mučna Reka": {
+"name": "ムチナ・レカ"
+},
+"Sokolovac": {
+"name": "ソコロヴァツ"
+},
+"Lepavina": {
+"name": "レパヴィナ"
+},
+"Carevdar": {
+"name": "ツァレヴダル"
+},
+"Vojakovački Kloštar": {
+"name": "ヴォヤコヴァチキ・クロシュタル"
+},
+"Majurec": {
+"name": "マユレツ"
+},
+"Križevci": {
+"name": "クリジェヴツィ"
+},
+"Repinec": {
+"name": "レピネツ"
+},
+"Gradec Stajalište": {
+"name": "グラデツ停留所"
+},
+"Vrbovec": {
+"name": "ヴルボヴェツ"
+},
+"Božjakovina": {
+"name": "ボジャコヴィナ"
+},
+"Studentski centar": {
+"name": "ストゥデントスキ・中心"
+},
+"Veslačka": {
+"name": "ヴェスラチカ"
+},
+"Remetinec": {
+"name": "レメティネツ"
+},
+"Hrvatski Leskovac": {
+"name": "フルヴァトスキ・レスコヴァツ"
+},
+"Horvati": {
+"name": "ホルヴァティ"
+},
+"Mavračići": {
+"name": "マヴラチチ"
+},
+"Zdenčina": {
+"name": "ズデンチナ"
+},
+"Desinec": {
+"name": "デシネツ"
+},
+"Jastrebarsko": {
+"name": "ヤストレバルスコ"
+},
+"Domagović": {
+"name": "ドマゴヴィチ"
+},
+"Lazina": {
+"name": "ラジナ"
+},
+"Draganići": {
+"name": "ドラガニチ"
+},
+"Karlovac": {
+"name": "カルロヴァツ"
+},
+"Karlovac Centar": {
+"name": "カルロヴァツ・中心"
+},
+"Mrzlo Polje": {
+"name": "ムルズロ・ポリェ"
+},
+"Duga Resa": {
+"name": "ドゥガ・レサ"
+},
+"Belavići": {
+"name": "ベラヴィチ"
+},
+"Zvečaj": {
+"name": "ズヴェチャイ"
+},
+"Gornji Zvečaj": {
+"name": "ゴルニ・ズヴェチャイ"
+},
+"Generalski Stol": {
+"name": "ゲネラルスキ・ストル"
+},
+"Donje Dubrave": {
+"name": "ドニェ・ドゥブラヴェ"
+},
+"Gornje Dubrave": {
+"name": "ゴルニェ・ドゥブラヴェ"
+},
+"Tounj": {
+"name": "トウニ"
+},
+"Kukača": {
+"name": "クカチャ"
+},
+"Košare": {
+"name": "コシャレ"
+},
+"Oštarije": {
+"name": "オシュタリェ"
+},
+"Ogulin": {
+"name": "オグリン"
+},
+"Ogulinski Hreljin": {
+"name": "オグリンスキ・フレリン"
+},
+"Ljubošina": {
+"name": "リュボシナ"
+},
+"Gomirje": {
+"name": "ゴミリエ"
+},
+"Vrbovsko": {
+"name": "ヴルボヴスコ"
+},
+"Moravice": {
+"name": "モラヴィツェ"
+},
+"Brod Moravice": {
+"name": "ブロド・モラヴィツェ"
+},
+"Žrnovac": {
+"name": "ジュルノヴァツ"
+},
+"Skrad": {
+"name": "スクラド"
+},
+"Kupjak": {
+"name": "クピャク"
+},
+"Zalesina": {
+"name": "ザレシナ"
+},
+"Delnice": {
+"name": "デルニツェ"
+},
+"Lokve": {
+"name": "ロクヴェ"
+},
+"Vrata": {
+"name": "ヴラタ"
+},
+"Fužine": {
+"name": "フジネ"
+},
+"Lič": {
+"name": "リチ"
+},
+"Drivenik": {
+"name": "ドリヴェニク"
+},
+"Zlobin": {
+"name": "ズロビン"
+},
+"Plase": {
+"name": "プラセ"
+},
+"Meja": {
+"name": "メヤ"
+},
+"Škrljevo": {
+"name": "シュクルリエヴォ"
+},
+"Sušak-Pećine": {
+"name": "スシャク・ペチネ"
+},
+"Rijeka": {
+"name": "リエカ"
+},
+"Krnjevo": {
+"name": "クルニェヴォ"
+},
+"Opatija-Matulji": {
+"name": "オパティヤ・マトゥリ"
+},
+"Rukavac": {
+"name": "ルカヴァツ"
+},
+"Jušići": {
+"name": "ユシチ"
+},
+"Jurdani": {
+"name": "ユルダニ"
+},
+"Permani": {
+"name": "ペルマニ"
+},
+"Brgud": {
+"name": "ブルグド"
+},
+"Šapjane": {
+"name": "シャピャネ"
+},
+"Beli Manastir": {
+"name": "ベリ・マナスティル"
+},
+"Čeminac": {
+"name": "チェミナツ"
+},
+"Darda": {
+"name": "ダルダ"
+},
+"Remiza": {
+"name": "レミザ"
+},
+"Osijek Dravski Most": {
+"name": "オシエク・ドラヴスキ・モスト"
+},
+"Osijek": {
+"name": "オシエク"
+},
+"Budrovci": {
+"name": "ブドロヴツィ"
+},
+"Đakovo": {
+"name": "ジャコヴォ"
+},
+"Viškovci": {
+"name": "ヴィシュコヴツィ"
+},
+"Semeljci - Široko Polje": {
+"name": "セメルイツィ・シロコ・ポリェ"
+},
+"Lipovac-Koritna": {
+"name": "リポヴァツ・コリトナ"
+},
+"Hrastovac Vučki": {
+"name": "フラストヴァツ・ヴチキ"
+},
+"Dopsin": {
+"name": "ドプシン"
+},
+"Vladislavci": {
+"name": "ヴラディスラヴツィ"
+},
+"Čepin": {
+"name": "チェピン"
+},
+"Slavonski Šamac": {
+"name": "スラヴォンスキ・シャマツ"
+},
+"Sikirevci": {
+"name": "シキレヴツィ"
+},
+"Kopanica-Beravci": {
+"name": "コパニツァ・ベラヴツィ"
+},
+"Metković": {
+"name": "メトコヴィチ"
+},
+"Kula Norinska": {
+"name": "クラ・ノリンスカ"
+},
+"Krvavac": {
+"name": "クルヴァヴァツ"
+},
+"Opuzen": {
+"name": "オプゼン"
+},
+"Komin": {
+"name": "コミン"
+},
+"Rogotin": {
+"name": "ロゴティン"
+},
+"Ploče": {
+"name": "プロチェ"
+},
+"Zagreb Klara": {
+"name": "ザグレブ・クララ"
+},
+"Tehnički muzej": {
+"name": "テフニチキ・ムゼイ"
+},
+"Velika Gorica": {
+"name": "ヴェリカ・ゴリツァ"
+},
+"Macinec": {
+"name": "マツィネツ"
+},
+"Dunjkovec": {
+"name": "ドゥニュコヴェツ"
+},
+"Čakovec": {
+"name": "チャコヴェツ"
+},
+"Čakovec-Buzovec": {
+"name": "チャコヴェツ・ブゾヴェツ"
+},
+"Mala Subotica": {
+"name": "マラ・スボティツァ"
+},
+"Čehovec": {
+"name": "チェホヴェツ"
+},
+"Donji Kraljevec": {
+"name": "ドニ・クラリエヴェツ"
+},
+"Goričan": {
+"name": "ゴリチャン"
+},
+"Donji Mihaljevec": {
+"name": "ドニ・ミハリエヴェツ"
+},
+"Kotoriba": {
+"name": "コトリバ"
+},
+"Jasenovac": {
+"name": "ヤセノヴァツ"
+},
+"Višnjica": {
+"name": "ヴィシュニツァ"
+},
+"Hrvatska Dubica": {
+"name": "フルヴァトスカ・ドゥビツァ"
+},
+"Cerovljani": {
+"name": "ツェロヴリャニ"
+},
+"Živaja": {
+"name": "ジヴァヤ"
+},
+"Šaš": {
+"name": "シャシュ"
+},
+"Papići": {
+"name": "パピチ"
+},
+"Staza": {
+"name": "スタザ"
+},
+"Sunja": {
+"name": "スニャ"
+},
+"Brđani Krajiški": {
+"name": "ブルジャニ・クライシュキ"
+},
+"Blinjski Kut": {
+"name": "ブリニュスキ・クト"
+},
+"Sisak Caprag": {
+"name": "シサク・ツァプラグ"
+},
+"Sisak": {
+"name": "シサク"
+},
+"Stupno": {
+"name": "ストゥプノ"
+},
+"Greda": {
+"name": "グレダ"
+},
+"Lekenik": {
+"name": "レケニク"
+},
+"Pešćenica": {
+"name": "ペシュチェニツァ"
+},
+"Turopolje": {
+"name": "トゥロポリエ"
+},
+"Mraclin": {
+"name": "ムラツリン"
+},
+"Odra": {
+"name": "オドラ"
+},
+"Buzin": {
+"name": "ブジン"
+},
+"Nuštar": {
+"name": "ヌシュタル"
+},
+"Bršadin": {
+"name": "ブルシャディン"
+},
+"Bršadin-Lipovača": {
+"name": "ブルシャディン・リポヴァチャ"
+},
+"Vukovar-Borovo Naselje": {
+"name": "ヴコヴァル・ボロヴォ・ナセリエ"
+},
+"Vukovar": {
+"name": "ヴコヴァル"
+},
+"Oštarije Ravnice": {
+"name": "オシュタリェ・ラヴニツェ"
+},
+"Šušnjevo Selo": {
+"name": "シュシュニェヴォ・セロ"
+},
+"Josipdol": {
+"name": "ヨシプドル"
+},
+"Vojnovac": {
+"name": "ヴォイノヴァツ"
+},
+"Lički Podhum": {
+"name": "リチキ・ポドフム"
+},
+"Latin": {
+"name": "ラティン"
+},
+"Plaški": {
+"name": "プラシュキ"
+},
+"Plavča Draga": {
+"name": "プラヴチャ・ドラガ"
+},
+"Blata": {
+"name": "ブラタ"
+},
+"Javornik": {
+"name": "ヤヴォルニク"
+},
+"Vrhovine": {
+"name": "ヴルホヴィネ"
+},
+"Sinac": {
+"name": "シナツ"
+},
+"Ramljani": {
+"name": "ラムリャニ"
+},
+"Ličko Lešće": {
+"name": "リチコ・レシュチェ"
+},
+"Janjče": {
+"name": "ヤニュチェ"
+},
+"Studenci": {
+"name": "ストゥデンツィ"
+},
+"Perušić": {
+"name": "ペルシチ"
+},
+"Lički Osik": {
+"name": "リチキ・オシク"
+},
+"Gospić": {
+"name": "ゴスピチ"
+},
+"Bilaj-Ribnik": {
+"name": "ビライ・リブニク"
+},
+"Lovinac": {
+"name": "ロヴィナツ"
+},
+"Ličko Cerje": {
+"name": "リチコ・ツェリエ"
+},
+"Ričice": {
+"name": "リチツェ"
+},
+"Štikada": {
+"name": "シュティカダ"
+},
+"Gračac": {
+"name": "グラチャツ"
+},
+"Cerovac": {
+"name": "ツェロヴァツ"
+},
+"Malovan": {
+"name": "マロヴァン"
+},
+"Prljevo": {
+"name": "プルリエヴォ"
+},
+"Plavno": {
+"name": "プラヴノ"
+},
+"Oton": {
+"name": "オトン"
+},
+"Stara Straža": {
+"name": "スタラ・ストラジャ"
+},
+"Knin": {
+"name": "クニン"
+},
+"Kaldrma": {
+"name": "カルドルマ"
+},
+"Kosovo": {
+"name": "コソヴォ"
+},
+"Tepljuh": {
+"name": "テプリュフ"
+},
+"Siverić": {
+"name": "シヴェリチ"
+},
+"Drniš": {
+"name": "ドルニシュ"
+},
+"Žitnić": {
+"name": "ジトニチ"
+},
+"Sedramić": {
+"name": "セドラミチ"
+},
+"Planjane": {
+"name": "プラニャネ"
+},
+"Unešić": {
+"name": "ウネシチ"
+},
+"Cera": {
+"name": "ツェラ"
+},
+"Koprno": {
+"name": "コプルノ"
+},
+"Perković": {
+"name": "ペルコヴィチ"
+},
+"Donji Dolac": {
+"name": "ドニ・ドラツ"
+},
+"Primorski Dolac": {
+"name": "プリモルスキ・ドラツ"
+},
+"Bakovići": {
+"name": "バコヴィチ"
+},
+"Brdašce": {
+"name": "ブルダシュツェ"
+},
+"Preslo": {
+"name": "プレスロ"
+},
+"Prgomet": {
+"name": "プルゴメト"
+},
+"Labin Dalmatinski": {
+"name": "ラビン・ダルマティンスキ"
+},
+"Sadine": {
+"name": "サディネ"
+},
+"Kaštel Stari": {
+"name": "カシュテル・スタリ"
+},
+"Kaštel Kambelovac": {
+"name": "カシュテル・カンベロヴァツ"
+},
+"Kaštel Gomilica": {
+"name": "カシュテル・ゴミリツァ"
+},
+"Kaštel Sućurac": {
+"name": "カシュテル・スチュラツ"
+},
+"Sveti Kajo": {
+"name": "スヴェティ・カヨ"
+},
+"Solin": {
+"name": "ソリン"
+},
+"Solin Širina": {
+"name": "ソリン・シリナ"
+},
+"Dujmovača": {
+"name": "ドゥイモヴァチャ"
+},
+"Split": {
+"name": "スプリト"
+},
+"Split Predgrađe": {
+"name": "スプリト・プレドグラジェ"
+},
+"Oćestovo": {
+"name": "オチェストヴォ"
+},
+"Radučić": {
+"name": "ラドゥチチ"
+},
+"Vujasinovići": {
+"name": "ヴヤシノヴィチ"
+},
+"Ivoševci": {
+"name": "イヴォシェヴツィ"
+},
+"Kistanje": {
+"name": "キスタニェ"
+},
+"Đevrske": {
+"name": "ジェヴルスケ"
+},
+"Dalmatinska Ostrovica": {
+"name": "ダルマティンスカ・オストロヴィツァ"
+},
+"Bulići": {
+"name": "ブリチ"
+},
+"Lepuri": {
+"name": "レプリ"
+},
+"Kožlovac": {
+"name": "コジュロヴァツ"
+},
+"Benkovac": {
+"name": "ベンコヴァツ"
+},
+"Šopot": {
+"name": "ショポト"
+},
+"Raštević": {
+"name": "ラシュテヴィチ"
+},
+"Nadin": {
+"name": "ナディン"
+},
+"Škabrnje": {
+"name": "シュカブルニェ"
+},
+"Prkos": {
+"name": "プルコス"
+},
+"Galovci": {
+"name": "ガロヴツィ"
+},
+"Debeljak": {
+"name": "デベリャク"
+},
+"Sukošan": {
+"name": "スコシャン"
+},
+"Zadar": {
+"name": "ザダル"
+},
+"Ripište": {
+"name": "リピシュテ"
+},
+"Dabar": {
+"name": "ダバル"
+},
+"Primorsko Vrpolje": {
+"name": "プリモルスコ・ヴルポリエ"
+},
+"Primorski Sveti Juraj": {
+"name": "プリモルスキ・スヴェティ・ユライ"
+},
+"Ražine": {
+"name": "ラジネ"
+},
+"Mandalina": {
+"name": "マンダリナ"
+},
+"Šibenik": {
+"name": "シベニク"
+},
+"[Gruda]": {
+"name": "グルダ"
+},
+"[Mihanići]": {
+"name": "ミハニチ"
+},
+"[Čilipi]": {
+"name": "チリピ"
+},
+"[Vojski Dol]": {
+"name": "ヴォイスキ・ドル"
+},
+"[Brgat]": {
+"name": "ブルガト"
+},
+"[Cavtat]": {
+"name": "ツァヴタト"
+},
+"[Dubrovnik]": {
+"name": "ドゥブロヴニク"
+},
+"Novo Selo Rok": {
+"name": "ノヴォ・セロ・ロク"
+},
+"Vratišinec": {
+"name": "ヴラティシネツ"
+},
+"Mursko Središće": {
+"name": "ムルスコ・スレディシュチェ"
+},
+"Harmica": {
+"name": "ハルミツァ"
+},
+"Bubnjarci": {
+"name": "ブブニャルツィ"
+},
+"Brlog Grad": {
+"name": "ブルログ・グラード"
+},
+"Kamanje": {
+"name": "カマニェ"
+},
+"Zaluka": {
+"name": "ザルカ"
+},
+"Ozalj": {
+"name": "オザルイ"
+},
+"Zorkovac": {
+"name": "ゾルコヴァツ"
+},
+"Mahićno": {
+"name": "マヒチノ"
+},
+"Golubovec": {
+"name": "ゴルボヴェツ"
+},
+"Lepoglava": {
+"name": "レポグラヴァ"
+},
+"Kuljevčica": {
+"name": "クリエヴチツァ"
+},
+"Ivanec": {
+"name": "イヴァネツ"
+},
+"Stažnjevec": {
+"name": "スタジュニェヴェツ"
+},
+"Cerje Tužno": {
+"name": "ツェリエ・トゥジュノ"
+},
+"Vidovec": {
+"name": "ヴィドヴェツ"
+},
+"Varaždin": {
+"name": "ヴァラジュディン"
+},
+"Hum Lug": {
+"name": "フム・ルグ"
+},
+"Oroslavje": {
+"name": "オロスラヴィエ"
+},
+"Stubičke Toplice": {
+"name": "ストゥビチケ・トプリツェ"
+},
+"Donja Stubica": {
+"name": "ドニャ・ストゥビツァ"
+},
+"Gornja Stubica": {
+"name": "ゴルニャ・ストゥビツァ"
+},
+"Poljanka": {
+"name": "ポリャンカ"
+},
+"Brezovljani": {
+"name": "ブレゾヴリャニ"
+},
+"Škrinjari": {
+"name": "シュクリニャリ"
+},
+"Sveti Ivan Žabno": {
+"name": "スヴェティ・イヴァン・ジャブノ"
+},
+"Cirkvena": {
+"name": "ツィルクヴェナ"
+},
+"Hrsovo": {
+"name": "フルソヴォ"
+},
+"Rovišće": {
+"name": "ロヴィシュチェ"
+},
+"Žabjak": {
+"name": "ジャビャク"
+},
+"Klokočevac": {
+"name": "クロコチェヴァツ"
+},
+"Stare Plavnice": {
+"name": "スタレ・プラヴニツェ"
+},
+"Bjelovar": {
+"name": "ビエロヴァル"
+},
+"Grginac": {
+"name": "グルギナツ"
+},
+"Grginac Novi": {
+"name": "グルギナツ・ノヴィ"
+},
+"Veliko Trojstvo": {
+"name": "ヴェリコ・トロイストヴォ"
+},
+"Mišulinovac": {
+"name": "ミシュリノヴァツ"
+},
+"Paulovac": {
+"name": "パウロヴァツ"
+},
+"Zid Katalena": {
+"name": "ジド・カタレナ"
+},
+"Sirova Katalena": {
+"name": "シロヴァ・カタレナ"
+},
+"Kloštar": {
+"name": "クロシュタル"
+},
+"Međurić": {
+"name": "メジュリチ"
+},
+"Poljana": {
+"name": "ポリャナ"
+},
+"Brezine-Bujavica": {
+"name": "ブレジネ・ブヤヴィツァ"
+},
+"Kukunjevac": {
+"name": "ククニェヴァツ"
+},
+"Dobrovac": {
+"name": "ドブロヴァツ"
+},
+"Lipik": {
+"name": "リピク"
+},
+"Pakrac Grad": {
+"name": "パクラツ・グラード"
+},
+"Pakrac": {
+"name": "パクラツ"
+},
+"Badljevina": {
+"name": "バドリエヴィナ"
+},
+"Sirač": {
+"name": "シラチ"
+},
+"Bijela": {
+"name": "ビイェラ"
+},
+"Daruvar": {
+"name": "ダルヴァル"
+},
+"Donja Vrijeska": {
+"name": "ドニャ・ヴリェスカ"
+},
+"Maslenjača": {
+"name": "マスレニャチャ"
+},
+"Škodinovac": {
+"name": "シュコディノヴァツ"
+},
+"Koreničani": {
+"name": "コレニチャニ"
+},
+"Potočani-Katinac": {
+"name": "ポトチャニ・カティナツ"
+},
+"Đulovac": {
+"name": "ジュロヴァツ"
+},
+"Pivnica": {
+"name": "ピヴニツァ"
+},
+"Pepelana": {
+"name": "ペペラナ"
+},
+"Pčelić": {
+"name": "プチェリチ"
+},
+"Dragovci": {
+"name": "ドラゴヴツィ"
+},
+"Ratkovica": {
+"name": "ラトコヴィツァ"
+},
+"Bučje-Koprivnica": {
+"name": "ブチエ・コプリヴニツァ"
+},
+"Sulkovci": {
+"name": "スルコヴツィ"
+},
+"Pleternica": {
+"name": "プレテルニツァ"
+},
+"Zarilac": {
+"name": "ザリラツ"
+},
+"Knežci": {
+"name": "クネジュツィ"
+},
+"Ciglenik": {
+"name": "ツィグレニク"
+},
+"Latinovac": {
+"name": "ラティノヴァツ"
+},
+"Čaglin": {
+"name": "チャグリン"
+},
+"Našice Grad": {
+"name": "ナシツェ・グラード"
+},
+"Novoselci": {
+"name": "ノヴォセルツィ"
+},
+"Blacko-Jakšić": {
+"name": "ブラツコ・ヤクシチ"
+},
+"Požega": {
+"name": "ポジェガ"
+},
+"Mihaljevci": {
+"name": "ミハリエヴツィ"
+},
+"Trenkovo": {
+"name": "トレンコヴォ"
+},
+"Velika": {
+"name": "ヴェリカ"
+},
+"Belišće": {
+"name": "ベリシュチェ"
+},
+"Valpovo": {
+"name": "ヴァルポヴォ"
+},
+"Ostrovo": {
+"name": "オストロヴォ"
+},
+"Gaboš": {
+"name": "ガボシュ"
+},
+"Markušica-Antin": {
+"name": "マルクシツァ・アンティン"
+},
+"Laslovo-Korođ": {
+"name": "ラスロヴォ・コロジュ"
+},
+"Ernestinovo": {
+"name": "エルネスティノヴォ"
+},
+"Antunovac": {
+"name": "アントゥノヴァツ"
+},
+"Brijest": {
+"name": "ブリェスト"
+},
+"Vinkovačko Novo Selo": {
+"name": "ヴィンコヴァチコ・ノヴォ・セロ"
+},
+"Rokovci": {
+"name": "ロコヴツィ"
+},
+"Andrijaševci": {
+"name": "アンドリヤシェヴツィ"
+},
+"Cerna": {
+"name": "ツェルナ"
+},
+"Gradište": {
+"name": "グラディシュテ"
+},
+"Županja": {
+"name": "ジュパニャ"
+},
+"Lupoglav": {
+"name": "ルポグラヴ"
+},
+"Učka": {
+"name": "ウチカ"
+},
+"Lubena": {
+"name": "ルベナ"
+},
+"Remetinec Križevački": {
+"name": "レメティネツ・クリジェヴァチキ"
+},
+"Haganj": {
+"name": "ハガニ"
+},
+"Kožljak": {
+"name": "コジュリャク"
+},
+"Kršan": {
+"name": "クルシャン"
+},
+"Raša": {
+"name": "ラシャ"
+},
+"Raša luka": {
+"name": "ラシャ港"
+},
+"Josipov rov": {
+"name": "ヨシポヴ・ロヴ"
+},
+"[Ploče]": {
+"name": "プロチェ"
+},
+"Zoljan": {
+"name": "ゾリャン"
+},
+"Londžica": {
+"name": "ロンジツァ"
+},
+"Ljeskovica": {
+"name": "リエスコヴィツァ"
+},
+"Buzet": {
+"name": "ブゼト"
+},
+"Nugla": {
+"name": "ヌグラ"
+},
+"Roč": {
+"name": "ロチ"
+},
+"Ročko Polje": {
+"name": "ロチコ・ポリェ"
+},
+"Hum u Istri": {
+"name": "フム・ウ・イストリ"
+},
+"Borut": {
+"name": "ボルト"
+},
+"Cerovlje": {
+"name": "ツェロヴリエ"
+},
+"Novaki": {
+"name": "ノヴァキ"
+},
+"Pazin": {
+"name": "パジン"
+},
+"Heki": {
+"name": "ヘキ"
+},
+"Heki Stajalište": {
+"name": "ヘキ停留所"
+},
+"Sveti Petar u Šumi": {
+"name": "スヴェティ・ペタル・ウ・シュミ"
+},
+"Krajcar Brijeg": {
+"name": "クライツァル・ブリェグ"
+},
+"Žminj": {
+"name": "ジュミニ"
+},
+"Kanfanar": {
+"name": "カンファナル"
+},
+"Smoljanci": {
+"name": "スモリャンツィ"
+},
+"Savičenta": {
+"name": "サヴィチェンタ"
+},
+"Čabrunići": {
+"name": "チャブルニチ"
+},
+"Čabrunići Selo": {
+"name": "チャブルニチ・セロ"
+},
+"Juršići": {
+"name": "ユルシチ"
+},
+"Vodnjan": {
+"name": "ヴォドニャン"
+},
+"Vodnjan stajalište": {
+"name": "ヴォドニャン停留所"
+},
+"Galižana": {
+"name": "ガリジャナ"
+},
+"Šijana": {
+"name": "シヤナ"
+},
+"Pula": {
+"name": "プーラ"
+},
+"Hrastovac": {
+"name": "フラストヴァツ"
+},
+"Graboštani": {
+"name": "グラボシュタニ"
+},
+"Majur": {
+"name": "マユル"
+},
+"Hrvatska Kostajnica": {
+"name": "フルヴァトスカ・コスタイニツァ"
+},
+"Volinja": {
+"name": "ヴォリニャ"
+},
+"Borovo-Trpinja": {
+"name": "ボロヴォ・トルピニャ"
+},
+"Novi Dalj": {
+"name": "ノヴィ・ダルイ"
+},
+"Dalj": {
+"name": "ダルイ"
+},
+"Erdut": {
+"name": "エルドゥト"
+},
+"Gunja": {
+"name": "グニャ"
+},
+"Drenovci": {
+"name": "ドレノヴツィ"
+},
+"Vrbanja": {
+"name": "ヴルバニャ"
+},
+"Spačva": {
+"name": "スパチヴァ"
+},
+"Otok": {
+"name": "オトク"
+},
+"Privlaka": {
+"name": "プリヴラカ"
+},
+"Vinkovci Bolnica": {
+"name": "ヴィンコヴツィ病院"
+},
+"Hromec": {
+"name": "フロメツ"
+},
+"Đurmanec": {
+"name": "ジュルマネツ"
+},
+"Žutnica": {
+"name": "ジュトニツァ"
+},
+"Doliće": {
+"name": "ドリチェ"
+},
+"Krapina": {
+"name": "クラピナ"
+},
+"Pristava Krapinska": {
+"name": "プリスタヴァ・クラピンスカ"
+},
+"Velika Ves": {
+"name": "ヴェリカ・ヴェス"
+},
+"Dukovec": {
+"name": "ドゥコヴェツ"
+},
+"Sveti Križ Začretje": {
+"name": "スヴェティ・クリジュ・ザチレティエ"
+},
+"Štrucljevo": {
+"name": "シュトルツリエヴォ"
+},
+"Novi Dvori": {
+"name": "ノヴィ・ドヴォリ"
+},
+"Pojatno": {
+"name": "ポヤトノ"
+},
+"Kupljenovo": {
+"name": "クプリエノヴォ"
+},
+"Luka": {
+"name": "ルカ"
+},
+"Žeinci": {
+"name": "ジェインツィ"
+},
+"Veliko Trgovišće": {
+"name": "ヴェリコ・トルゴヴィシュチェ"
+},
+"Zabok": {
+"name": "ザボク"
+},
+"Dubrava Zabočka": {
+"name": "ドゥブラヴァ・ザボチカ"
+},
+"Špičkovina": {
+"name": "シュピチコヴィナ"
+},
+"Bedekovčina": {
+"name": "ベデコヴチナ"
+},
+"Poznanovec": {
+"name": "ポズナノヴェツ"
+},
+"Zlatar Bistrica": {
+"name": "ズラタル・ビストリツァ"
+},
+"Donji Lipovec": {
+"name": "ドニ・リポヴェツ"
+},
+"Konjščina": {
+"name": "コニュシュチナ"
+},
+"Hrašćina Trgovišće": {
+"name": "フラシュチナ・トルゴヴィシュチェ"
+},
+"Budinšćina": {
+"name": "ブディンシュチナ"
+},
+"Podrute": {
+"name": "ポドルテ"
+},
+"Mađarevo": {
+"name": "マジャレヴォ"
+},
+"Novi Marof": {
+"name": "ノヴィ・マロフ"
+},
+"Krušljevec": {
+"name": "クルシュリエヴェツ"
+},
+"Doljan": {
+"name": "ドリャン"
+},
+"Turčin": {
+"name": "トゥルチン"
+},
+"Bijelo Brdo": {
+"name": "ビイェロ・ブルド"
+},
+"Sarvaš": {
+"name": "サルヴァシュ"
+},
+"Nemetin": {
+"name": "ネメティン"
+},
+"Osijek Luka": {
+"name": "オシエク・ルカ"
+},
+"Standard": {
+"name": "スタンダルド"
+},
+"Osijek Donji Grad": {
+"name": "オシエク・ドニ・グラード"
+},
+"Osijek OLT": {
+"name": "オシエク・オルト"
+},
+"Vodovod": {
+"name": "ヴォドヴォド"
+},
+"Petrove Gore": {
+"name": "ペトロヴェ・ゴレ"
+},
+"Frigis - Osijek": {
+"name": "フリギス・オシエク"
+},
+"Višnjevac": {
+"name": "ヴィシュニェヴァツ"
+},
+"Višnjevac IPK": {
+"name": "ヴィシュニェヴァツ・イプク"
+},
+"Josipovac": {
+"name": "ヨシポヴァツ"
+},
+"Samatovci": {
+"name": "サマトヴツィ"
+},
+"Bizovac": {
+"name": "ビゾヴァツ"
+},
+"Cret": {
+"name": "ツレト"
+},
+"Normanci": {
+"name": "ノルマンツィ"
+},
+"Koška": {
+"name": "コシュカ"
+},
+"Niza": {
+"name": "ニザ"
+},
+"Našička Breznica": {
+"name": "ナシチカ・ブレズニツァ"
+},
+"Jelisavac": {
+"name": "イェリサヴァツ"
+},
+"Našice": {
+"name": "ナシツェ"
+},
+"Velimirovac": {
+"name": "ヴェリミロヴァツ"
+},
+"Đurđenovac": {
+"name": "ジュルジェノヴァツ"
+},
+"Feričanci": {
+"name": "フェリチャンツィ"
+},
+"Zdenci-Orahovica": {
+"name": "ズデンツィ・オラホヴィツァ"
+},
+"Čačinci": {
+"name": "チャチンツィ"
+},
+"Mikleuš": {
+"name": "ミクレウシュ"
+},
+"Nova Bukovica": {
+"name": "ノヴァ・ブコヴィツァ"
+},
+"Slatina": {
+"name": "スラティナ"
+},
+"Sladojevci": {
+"name": "スラドイェヴツィ"
+},
+"Podravska Bistrica": {
+"name": "ポドラヴスカ・ビストリツァ"
+},
+"Cabuna": {
+"name": "ツァブナ"
+},
+"Suhopolje": {
+"name": "スホポリエ"
+},
+"Virovitica": {
+"name": "ヴィロヴィティツァ"
+},
+"Virovitica Grad": {
+"name": "ヴィロヴィティツァ・グラード"
+},
+"Špišić Bukovica": {
+"name": "シュピシチ・ブコヴィツァ"
+},
+"Vukosavljevica": {
+"name": "ヴコサヴリエヴィツァ"
+},
+"Pitomača": {
+"name": "ピトマチャ"
+},
+"Kalinovac": {
+"name": "カリノヴァツ"
+},
+"Đurđevac": {
+"name": "ジュルジェヴァツ"
+},
+"Virje": {
+"name": "ヴィリエ"
+},
+"Novigrad Podravski": {
+"name": "ノヴィグラド・ポドラヴスキ"
+},
+"Bregi": {
+"name": "ブレギ"
+},
+"Jalžabet": {
+"name": "ヤルジャベト"
+},
+"Zbelava": {
+"name": "ズベラヴァ"
+},
+"Martijanec": {
+"name": "マルティヤネツ"
+},
+"Novakovec": {
+"name": "ノヴァコヴェツ"
+},
+"Kunovec-Subotica": {
+"name": "クノヴェツ・スボティツァ"
+},
+"Ludbreg": {
+"name": "ルドブレグ"
+},
+"Rasinja": {
+"name": "ラシニャ"
+},
+"Čukovec": {
+"name": "チュコヴェツ"
+},
+"Kumrovec": {
+"name": "クムロヴェツ"
+},
+"[Klis]": {
+"name": "クリス"
+},
+"[Vranjic]": {
+"name": "ヴラニツ"
+},
+"[Dugopolje]": {
+"name": "ドゥゴポリエ"
+},
+"[Sinj]": {
+"name": "シニ"
+},
+"Petrinja": {
+"name": "ペトリニャ"
+},
+"Mošćenica": {
+"name": "モシュチェニツァ"
+},
+"Lička Kaldrma": {
+"name": "リチカ・カルドルマ"
+},
+"[Lička Kaldrma]": {
+"name": "リチカ・カルドルマ"
+},
+"Kestenovac": {
+"name": "ケステノヴァツ"
+},
+"Lički Tiškovac": {
+"name": "リチキ・ティシュコヴァツ"
+},
+"Ličko Dugo Polje": {
+"name": "リチコ・ドゥゴ・ポリェ"
+},
+"Loskun": {
+"name": "ロスクン"
+},
+"Strmica": {
+"name": "ストルミツァ"
+},
+"Golubić": {
+"name": "ゴルビチ"
+},
+"Stari Vukovar": {
+"name": "スタリ・ヴコヴァル"
+},
+"Ilača-Banovci": {
+"name": "イラチャ・バノヴツィ"
+},
+"Bokšić": {
+"name": "ボクシチ"
+},
+"Sremski Čakovci": {
+"name": "スレムスキ・チャコヴツィ"
+},
+"Ul. Zeleno polje": {
+"name": "ウル・ゼレノ・ポリエ"
+},
+"Ul. sv. Petka": {
+"name": "ウル・スヴ・ペトカ"
+},
+"Trg bana J. Jelačića": {
+"name": "バン・イ・イェラチッチ広場"
+},
+"Ul. B. Radičevića": {
+"name": "ウル・ブ・ラディチェヴィチャ"
+},
+"Bolnica": {
+"name": "病院"
+},
+"Ul. cara Hadrijana": {
+"name": "ウル・ツァラ・ハドリヤナ"
+},
+"Most dr. F. Tuđmana": {
+"name": "モスト・ドル・フ・トゥジュマナ"
+},
+"Dom zdravlja": {
+"name": "ドム・ズドラヴリャ"
+},
+"Ul. kardinala A. Stepinca": {
+"name": "ウル・カルディナラ・ア・ステピンツァ"
+},
+"Ul. S. Radića": {
+"name": "ウル・ス・ラディチャ"
+},
+"Trg A. Starčevića": {
+"name": "ア・スタルチェヴィチャ広場"
+},
+"Crkva sv. Roka": {
+"name": "ツルクヴァ・スヴ・ロカ"
+},
+"Retfalačko groblje": {
+"name": "レトファラチコ・グロブリエ"
+},
+"Ul. Lj. Posavskog": {
+"name": "ウル・ルイ・ポサヴスコグ"
+},
+"Ul. Š. Petefija": {
+"name": "ウル・シュ・ペテフィヤ"
+},
+"Kolodvorska ul.": {
+"name": "コロドヴォルスカ・ウル"
+},
+"Mlinska ul.": {
+"name": "ムリンスカ・ウル"
+},
+"Ćićarijska ul.": {
+"name": "チチャリイスカ・ウル"
+},
+"Pampas": {
+"name": "パンパス"
+},
+"Svilajska ul.": {
+"name": "スヴィライスカ・ウル"
+},
+"Ul. kralja Tomislava": {
+"name": "ウル・クラリャ・トミスラヴァ"
+},
+"Ul. N. Š. Zrinskog": {
+"name": "ウル・ン・シュ・ズリンスコグ"
+},
+"Okretište Ul. bana J. Jelačića": {
+"name": "オクレティシュテ・ウル・バン・イ・イェラチッチ"
+},
+"Podgrađe": {
+"name": "ポドグラジェ"
+},
+"Tvrđa": {
+"name": "トヴルジャ"
+},
+"Zapadna obilaznica": {
+"name": "ザパドナ・オビラズニツァ"
+},
+"Ul. P. Preradovića": {
+"name": "ウル・プ・プレラドヴィチャ"
+},
+"Jug II / okretište Bikara": {
+"name": "ユグ・イイ"
+},
+"Umaška ul.": {
+"name": "ウマシュカ・ウル"
+},
+"Ul. Ledine": {
+"name": "ウル・レディネ"
+},
+"Srijemska ul.": {
+"name": "スリェムスカ・ウル"
+},
+"Ul. J. Reihl-Kira": {
+"name": "ウル・イ・レイフル・キラ"
+},
+"Crkva sv. Ćirila i Metoda": {
+"name": "ツルクヴァ・スヴ・チリラ・イ・メトダ"
+},
+"Vatrogasna": {
+"name": "ヴァトロガスナ"
+},
+"Gradski vrt": {
+"name": "グラドスキ・ヴルト"
+},
+"Krbavska ul.": {
+"name": "クルバヴスカ・ウル"
+},
+"Ul. 3. gardijske brigade „Kune“": {
+"name": "ウル・3・ガルディイスケ・ブリガデ・クネ"
+},
+"Mačkamama": {
+"name": "マチカママ"
+},
+"Dunavska ul.": {
+"name": "ドゥナヴスカ・ウル"
+},
+"Đakovština": {
+"name": "ジャコヴシュティナ"
+},
+"Autobusni kolodvor": {
+"name": "アウトブスニ駅"
+},
+"Željeznički kolodvor": {
+"name": "ジェリエズニチキ駅"
+},
+"Trg Lj. Gaja": {
+"name": "ルイ・ガヤ広場"
+},
+"Županijska ul.": {
+"name": "ジュパニイスカ・ウル"
+},
+"Borongaj": {
+"name": "ボロンガイ"
+},
+"Svetice": {
+"name": "スヴェティツェ"
+},
+"Harambašićeva": {
+"name": "ハランバシチェヴァ"
+},
+"Šulekova": {
+"name": "シュレコヴァ"
+},
+"Heinzelova - sjever": {
+"name": "ヘインゼロヴァ・シエヴェル"
+},
+"Tuškanova": {
+"name": "トゥシュカノヴァ"
+},
+"Šubićeva": {
+"name": "シュビチェヴァ"
+},
+"Trg žrtava fašizma": {
+"name": "ジュルタヴァ・ファシズマ広場"
+},
+"Trg hrvatskih velikana": {
+"name": "フルヴァトスキフ・ヴェリカナ広場"
+},
+"Trg bana Josipa Jelačića": {
+"name": "バン・ヨシパ・イェラチッチ広場"
+},
+"Frankopanska": {
+"name": "フランコパンスカ"
+},
+"Britanski trg": {
+"name": "ブリタンスキ広場"
+},
+"Trg dr. Franje Tuđmana": {
+"name": "ドル・フラニェ・トゥジュマナ広場"
+},
+"Talovčeva": {
+"name": "タロヴチェヴァ"
+},
+"Črnomerec": {
+"name": "チルノメレツ"
+},
+"Sveti Duh": {
+"name": "スヴェティ・ドゥフ"
+},
+"Mandaličina": {
+"name": "マンダリチナ"
+},
+"Slovenska": {
+"name": "スロヴェンスカ"
+},
+"Draškovićeva": {
+"name": "ドラシュコヴィチェヴァ"
+},
+"Vončinina": {
+"name": "ヴォンチニナ"
+},
+"Petrova": {
+"name": "ペトロヴァ"
+},
+"Kvaternikov trg": {
+"name": "クヴァテルニク広場"
+},
+"Mašićeva": {
+"name": "マシチェヴァ"
+},
+"Jordanovac": {
+"name": "ヨルダノヴァツ"
+},
+"Park Maksimir": {
+"name": "パルク・マクシミル"
+},
+"Hondlova": {
+"name": "ホンドロヴァ"
+},
+"Ravnice": {
+"name": "ラヴニツェ"
+},
+"Dubrava": {
+"name": "ドゥブラヴァ"
+},
+"Ljubijska": {
+"name": "リュビイスカ"
+},
+"Kapucinska": {
+"name": "カプツィンスカ"
+},
+"Grižanska": {
+"name": "グリジャンスカ"
+},
+"Dankovečka": {
+"name": "ダンコヴェチカ"
+},
+"Čulinečka": {
+"name": "チュリネチカ"
+},
+"Aleja javora": {
+"name": "アレヤ・ヤヴォラ"
+},
+"Poljanice IV.": {
+"name": "ポリャニツェ・イヴ"
+},
+"Dubec": {
+"name": "ドゥベツ"
+},
+"Ljubljanica": {
+"name": "リュブリャニツァ"
+},
+"Selska": {
+"name": "セルスカ"
+},
+"Nehajska": {
+"name": "ネハイスカ"
+},
+"Trešnjevački trg": {
+"name": "トレシュニェヴァチキ広場"
+},
+"Badalićeva": {
+"name": "バダリチェヴァ"
+},
+"Vodnikova": {
+"name": "ヴォドニコヴァ"
+},
+"Trg Republike Hrvatske": {
+"name": "共和国・フルヴァトスケ広場"
+},
+"Žitnjak": {
+"name": "ジトニャク"
+},
+"Čavićeva": {
+"name": "チャヴィチェヴァ"
+},
+"Getaldićeva": {
+"name": "ゲタルディチェヴァ"
+},
+"Ferenščica": {
+"name": "フェレンシュチツァ"
+},
+"Ivanićgradska": {
+"name": "イヴァニチグラドスカ"
+},
+"Donje Svetice": {
+"name": "ドニェ・スヴェティツェ"
+},
+"Heinzelova": {
+"name": "ヘインゼロヴァ"
+},
+"Radnička": {
+"name": "ラドニチカ"
+},
+"Olipska": {
+"name": "オリプスカ"
+},
+"Držićeva": {
+"name": "ドルジチェヴァ"
+},
+"Strojarska": {
+"name": "ストロヤルスカ"
+},
+"Kruge": {
+"name": "クルゲ"
+},
+"Lisinski": {
+"name": "リシンスキ"
+},
+"Miramarska": {
+"name": "ミラマルスカ"
+},
+"Sveučilišna aleja": {
+"name": "スヴェウチリシュナ・アレヤ"
+},
+"Vrbik": {
+"name": "ヴルビク"
+},
+"Zagrepčanka": {
+"name": "ザグレプチャンカ"
+},
+"Zrinjevac": {
+"name": "ズリニェヴァツ"
+},
+"Glavni kolodvor": {
+"name": "中央駅"
+},
+"Branimir Centar": {
+"name": "ブラニミル・中心"
+},
+"Sheraton": {
+"name": "スヘラトン"
+},
+"Tržnica Kvatrić": {
+"name": "トルジュニツァ・クヴァトリチ"
+},
+"Zapruđe": {
+"name": "ザプルジェ"
+},
+"Utrina": {
+"name": "ウトリナ"
+},
+"Središće": {
+"name": "スレディシュチェ"
+},
+"Sopot": {
+"name": "ソポト"
+},
+"Muzej suvremene umjetnosti": {
+"name": "ムゼイ・スヴレメネ・ウミエトノスティ"
+},
+"Velesajam": {
+"name": "ヴェレサヤム"
+},
+"Trnsko": {
+"name": "トルンスコ"
+},
+"Savski gaj": {
+"name": "サヴスキ・ガイ"
+},
+"Savski gaj - rotor": {
+"name": "サヴスキ・ガイ・ロトル"
+},
+"Studentski dom Stjepan Radić": {
+"name": "ストゥデントスキ・ドム・スティエパン・ラディチ"
+},
+"Prisavlje": {
+"name": "プリサヴリエ"
+},
+"Vjesnik": {
+"name": "ヴィエスニク"
+},
+"Učiteljski fakultet": {
+"name": "ウチテルイスキ・ファクルテト"
+},
+"Grškovićeva": {
+"name": "グルシュコヴィチェヴァ"
+},
+"Belostenčeva": {
+"name": "ベロステンチェヴァ"
+},
+"Gupčeva zvijezda": {
+"name": "グプチェヴァ・ズヴィイェズダ"
+},
+"Radićevo šetalište": {
+"name": "ラディチェヴォ・シェタリシュテ"
+},
+"Jandrićeva": {
+"name": "ヤンドリチェヴァ"
+},
+"Mihaljevac": {
+"name": "ミハリエヴァツ"
+},
+"Gračanske stube": {
+"name": "グラチャンスケ・ストゥベ"
+},
+"Gračanski Mihaljevac": {
+"name": "グラチャンスキ・ミハリエヴァツ"
+},
+"Gračani": {
+"name": "グラチャニ"
+},
+"Gračansko dolje": {
+"name": "グラチャンスコ・ドリエ"
+},
+"Prečko": {
+"name": "プレチコ"
+},
+"Slavenskoga - jug": {
+"name": "スラヴェンスコガ・南"
+},
+"Marijane Radev": {
+"name": "マリヤネ・ラデヴ"
+},
+"Petrovaradinska": {
+"name": "ペトロヴァラディンスカ"
+},
+"Vrbani": {
+"name": "ヴルバニ"
+},
+"Jarun - zapad": {
+"name": "ヤルン・西"
+},
+"Hrgovići": {
+"name": "フルゴヴィチ"
+},
+"Srednjaci": {
+"name": "スレドニャツィ"
+},
+"Knežija": {
+"name": "クネジヤ"
+},
+"Botanički vrt": {
+"name": "ボタニチキ・ヴルト"
+},
+"Elka": {
+"name": "エルカ"
+},
+"Munja": {
+"name": "ムニャ"
+},
+"Koledovčina": {
+"name": "コレドヴチナ"
+},
+"Savišće": {
+"name": "サヴィシュチェ"
+},
+"Držićeva - petlja": {
+"name": "ドルジチェヴァ・ペトリャ"
+},
+"Folnegovićevo naselje": {
+"name": "フォルネゴヴィチェヴォ・ナセリエ"
+},
+"Borovje": {
+"name": "ボロヴィエ"
+},
+"Most mladosti": {
+"name": "モスト・ムラドスティ"
+},
+"Savski most": {
+"name": "サヴスキ・モスト"
+},
+"Savski most ulaz 7 - istok": {
+"name": "サヴスキ・モスト・ウラズ・7・東"
+},
+"Traumatologija": {
+"name": "トラウマトロギヤ"
+},
+"Kamenarka": {
+"name": "カメナルカ"
+},
+"Murati": {
+"name": "ムラティ"
+},
+"Ukrajinska": {
+"name": "ウクラインスカ"
+},
+"Trg kralja Petra Krešimira IV.": {
+"name": "クラリャ・ペトラ・クレシミラ・イヴ広場"
+},
+"Savski most ulaz 4 - istok": {
+"name": "サヴスキ・モスト・ウラズ・4・東"
+},
+"Bulinac": {
+"name": "ブリナツ"
+},
+"Galovac": {
+"name": "ガロヴァツ"
+},
+"Grabovo": {
+"name": "グラボヴォ"
+},
+"Hercegovac-Trnovitica": {
+"name": "ヘルツェゴヴァツ・トルノヴィティツァ"
+},
+"Ivanovo Selo": {
+"name": "イヴァノヴォ・セロ"
+},
+"Kokinac": {
+"name": "コキナツ"
+},
+"Končanica": {
+"name": "コンチャニツァ"
+},
+"Lička Jesenica": {
+"name": "リチカ・イェセニツァ"
+},
+"Pađene": {
+"name": "パジェネ"
+},
+"Petlovac": {
+"name": "ペトロヴァツ"
+},
+"Pribudić": {
+"name": "プリブディチ"
+},
+"Raduč": {
+"name": "ラドゥチ"
+},
+"Severin": {
+"name": "セヴェリン"
+},
+"Velika Pisanica": {
+"name": "ヴェリカ・ピサニツァ"
+},
+"Zagreb Istočni kolodvor": {
+"name": "ザグレブ・イストチニ駅"
+},
+"[Dicmo]": {
+"name": "ディツモ"
+},
+"[Šumet]": {
+"name": "シュメト"
+},
+"Širine": {
+"name": "シリネ"
+},
+"Višnjan": {
+"name": "ヴィシュニャン"
+},
+"Buje": {
+"name": "ブイェ"
+},
+"Grožnjan": {
+"name": "グロジュニャン"
+},
+"Triban": {
+"name": "トリバン"
+},
+"Triban / Tribiano": {
+"name": "トリバン"
+},
+"Sesvetska Sela": {
+"name": "セスヴェトスカ・セラ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": []
+}

@@ -1,0 +1,34 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Calamiteselv": {
+"name": "メスタースヴィグの鉱山の近くの線の跡（東グリーンランド）",
+"color": "#7a6a5a",
+"text": "北緯72度の、鉛と亜鉛の鉱山があったメスタースヴィグの近くに、OpenStreetMapで線路の跡として登録されている線です。鉱山は1956〜63年に動いていました。",
+"src": [
+[
+"Transport in Greenland - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_Greenland"
+]
+]
+},
+"Qoornoq X-press": {
+"name": "コールノク・エクスプレス（グリーンランド・コールノク）",
+"color": "#a05a2a",
+"text": "首都ヌークのフィヨルドの奥の村コールノクで、とれた魚を港から干し場へ運んだ、線路の幅600mmの小さな鉄道です。1955年に造られ、機関車はなく、人が台車を押しました。1971年ごろ、村がなくなるころに使われなくなりました。グリーンランドには、いま列車の走る鉄道はありません。",
+"src": [
+[
+"Transport in Greenland - Wikipedia",
+"https://en.wikipedia.org/wiki/Transport_in_Greenland"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": []
+}

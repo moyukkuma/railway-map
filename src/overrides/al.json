@@ -1,0 +1,256 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Hekurudha Durrës-Vlorë": {
+"name": "ドゥラス〜ロゴジナ線",
+"color": "#3a8a7a",
+"text": "港の街ドゥラスから南へ行く、1947年に開業した、アルバニアで最初のふつうの幅の鉄道の一部です。",
+"src": [
+[
+"Rail transport in Albania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Albania"
+]
+]
+},
+"Hekurudha Rrogozhinë-Fier": {
+"name": "ロゴジナ〜フィエル〜ヴロラ線",
+"color": "#3a8a5a",
+"text": "南の港の街ヴロラへ行く、1985年に全部が開業した線です。いまは旅客の列車が走っていません。",
+"src": [
+[
+"Rail transport in Albania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Albania"
+]
+]
+},
+"Hekurudha e Shkodrës": {
+"name": "短い線・近道の線（アルバニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Podgorica–Shkodër railway": {
+"name": "シュコドラ〜ハニ・イ・ホティト線（モンテネグロ国境）",
+"color": "#7a8a4a",
+"text": "1986年に、モンテネグロ（当時のユーゴスラビア）とつながった、アルバニアでただ1つの、外国へ行く線です。",
+"src": [
+[
+"Rail transport in Albania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Albania"
+]
+]
+},
+"Hekurudha Fier - Ballsh": {
+"name": "フィエル〜バルシュ線",
+"color": "#8a6a4a",
+"text": "石油の町へ行く線です。",
+"src": [
+[
+"Rail transport in Albania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Albania"
+]
+]
+},
+"Hekurudha Fier-Vlorë": {
+"name": "ロゴジナ〜フィエル〜ヴロラ線",
+"color": "#3a8a5a",
+"text": "南の港の街ヴロラへ行く、1985年に全部が開業した線です。いまは旅客の列車が走っていません。",
+"src": [
+[
+"Rail transport in Albania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Albania"
+]
+]
+},
+"Hekurudha Rrogozhinë-Pogradec": {
+"name": "ロゴジナ〜エルバサン〜ポグラデツ線",
+"color": "#2a7a9a",
+"text": "山の谷を登ってオフリド湖へ行く線です。エルバサンまでは1950年に開業しました。いまは旅客の列車が走っていません。",
+"src": [
+[
+"Rail transport in Albania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Albania"
+]
+]
+},
+"Hekurudha Shqiptare": {
+"name": "短い線・近道の線（アルバニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Milot - Thirrë": {
+"name": "ミロト〜ルブリクの鉱山の線など",
+"color": "#8a7a5a",
+"text": "銅の鉱山へ行く線です。",
+"src": [
+[
+"Rail transport in Albania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Albania"
+]
+]
+},
+"Ura e Tarazhit": {
+"name": "そのほかの廃線（アルバニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"ish-Dekovili Vlorë–Selenicë": {
+"name": "そのほかの廃線（アルバニア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"proposed railway Sukth - Porto Romano port": {
+"name": "スクス〜ポルト・ロマーノ港線（計画）",
+"color": "#8a8aa8",
+"text": "新しい港へ行く線の計画です。",
+"src": [
+[
+"Rail transport in Albania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Albania"
+]
+]
+}
+},
+"stations": {
+"Lekaj": {
+"name": "レカイ"
+},
+"Rrogozhinë": {
+"name": "ロゴジナ"
+},
+"Dushk": {
+"name": "ドゥシュク"
+},
+"Lushnjë": {
+"name": "ルシュニャ"
+},
+"Gradishtë": {
+"name": "グラディシュト"
+},
+"Libofshë": {
+"name": "リボフシュ"
+},
+"Shkodër": {
+"name": "シュコドラ"
+},
+"Bajza": {
+"name": "バイザ"
+},
+"Ballsh": {
+"name": "バルシュ"
+},
+"Fier": {
+"name": "フィエル"
+},
+"Levan": {
+"name": "レヴァン"
+},
+"Novoselë": {
+"name": "ノヴォセル"
+},
+"Nartë": {
+"name": "ナルト"
+},
+"Vlorë": {
+"name": "ヴロラ"
+},
+"Bishqem": {
+"name": "ビシュチェム"
+},
+"Elbasan": {
+"name": "エルバサン"
+},
+"Mirakë": {
+"name": "ミラク"
+},
+"Papër": {
+"name": "パペル"
+},
+"Peqin": {
+"name": "ペチン"
+},
+"Librazhd": {
+"name": "リブラジュド"
+},
+"Xhyrë": {
+"name": "ジュル"
+},
+"Qukës": {
+"name": "チュケス"
+},
+"Prrenjas": {
+"name": "プレニャス"
+},
+"Lin": {
+"name": "リン"
+},
+"Pogradec": {
+"name": "ポグラデツ"
+},
+"Kavajë": {
+"name": "カヴァイ"
+},
+"Durrës Plazh": {
+"name": "ドゥラス・プラジュ"
+},
+"Golem": {
+"name": "ゴレム"
+},
+"Durrës": {
+"name": "ドゥラス"
+},
+"Shkozet": {
+"name": "シュコゼト"
+},
+"Sukth": {
+"name": "スクス"
+},
+"Vorë": {
+"name": "ヴォラ"
+},
+"Aeroporti Ndërkombëtar i Tiranës": {
+"name": "ンデルコンベタル・イ・ティラネス空港"
+},
+"Kashar": {
+"name": "カシャル"
+},
+"Terminali i Transportit Publik Tiranë": {
+"name": "テルミナリ・イ・トランスポルティト・プブリク・ティラナ"
+},
+"Budull": {
+"name": "ブドゥル"
+},
+"Ishëm": {
+"name": "イシェム"
+},
+"Mamurras": {
+"name": "マムラス"
+},
+"Gjorm": {
+"name": "ジョルム"
+},
+"Laç": {
+"name": "ラチ"
+},
+"Milot": {
+"name": "ミロト"
+},
+"Lezhë": {
+"name": "レジャ"
+},
+"Baqël": {
+"name": "バチェル"
+},
+"Hajmel": {
+"name": "ハイメル"
+},
+"Mjedë": {
+"name": "ミエド"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": []
+}
