@@ -1,0 +1,2375 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"アルジェ〜セティフ〜コンスタンティーヌ〜アンナバ線": {
+"name": "アルジェ〜セティフ〜コンスタンティーヌ〜アンナバ線",
+"color": "#1a5aa0",
+"text": "首都から東へ、山と高原の街を通って行く線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"アルジェ〜シュレフ〜オラン線": {
+"name": "アルジェ〜シュレフ〜オラン線",
+"color": "#c0392b",
+"text": "1871年に全部がつながった、国でいちばん大事な線です。アルジェ〜ブリダは、1862年に開業した国で最初の鉄道です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"アンナバ〜テベッサ〜ジェベル・オンク線（鉱山の線）": {
+"name": "アンナバ〜テベッサ〜ジェベル・オンク線（鉱山の線）",
+"color": "#8a5a3a",
+"text": "鉄の石とりん鉱石を、アンナバの製鉄所と港へ運ぶ線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"オラン〜サイダ〜ベシャール線": {
+"name": "オラン〜サイダ〜ベシャール線",
+"color": "#7a8a4a",
+"text": "海から、砂漠の入口のベシャールへ行く線です。昔は線路の幅1055mmでした。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"オラン〜トレムセン〜マグニア線（モロッコ方面）": {
+"name": "オラン〜トレムセン〜マグニア線（モロッコ方面）",
+"color": "#3a8a8a",
+"text": "モロッコのウジダへつながっていた線です。国境が閉じられて、いまは直通の列車がありません。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"高原を東西に走る線（ムシラ〜ティアレット・サイダほか）": {
+"name": "高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+"color": "#6a6ab0",
+"text": "海岸から離れた高原を東西につなぐために、新しく造られてきた線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Ligne Boughezoul - Laghouat": {
+"name": "ブゲズール〜ジェルファ〜ラグアト線",
+"color": "#8a7a2a",
+"text": "高原を南へ下って、砂漠の入口のラグアトへ行く新しい線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Oued Tlélat-Sidi Bel-Abbès-Tlemcen HSR": {
+"name": "オラン〜トレムセン新線（工事中）",
+"color": "#6a9ac0",
+"text": "モロッコの方へ向かう、速い列車のための新しい線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Oued Tlélat-Sidi Bel-Abbès-Tlemcen Railway": {
+"name": "オラン〜トレムセン新線（工事中）",
+"color": "#6a9ac0",
+"text": "モロッコの方へ向かう、速い列車のための新しい線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Ain M'lila - El Aouinet": {
+"name": "高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+"color": "#6a6ab0",
+"text": "海岸から離れた高原を東西につなぐために、新しく造られてきた線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Ain Touta - Biskra - Touggourt": {
+"name": "アイン・トゥータ〜ビスクラ〜トゥグルト線",
+"color": "#a08a3a",
+"text": "山から砂漠のオアシスの町へ下りる線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Bejaia - Ath Mansour Line": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Chemin de fer Méditerranée-Niger": {
+"name": "地中海・ニジェール鉄道（ウジダ〜ブーアルファ〜ベシャール）",
+"color": "#9a6a4a",
+"text": "地中海からサハラ砂漠をこえて、ニジェール川まで行こうとした鉄道です。1941年に、つかまった人たちなどを働かせて造りはじめましたが、ベシャールの少し先で終わりました。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Chemin de fer Méditerranée-Niger; سكة حديد البحر الأبيض المتوسط - النيجر": {
+"name": "地中海・ニジェール鉄道（ウジダ〜ブーアルファ〜ベシャール）",
+"color": "#9a6a4a",
+"text": "地中海からサハラ砂漠をこえて、ニジェール川まで行こうとした鉄道です。1941年に、つかまった人たちなどを働かせて造りはじめましたが、ベシャールの少し先で終わりました。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Ifri n tmacint Tunnel": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Oued Tlelat - Béchar Railway Line": {
+"name": "オラン〜サイダ〜ベシャール線",
+"color": "#7a8a4a",
+"text": "海から、砂漠の入口のベシャールへ行く線です。昔は線路の幅1055mmでした。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Oued Tlelat - Tabia railway": {
+"name": "オラン〜サイダ〜ベシャール線",
+"color": "#7a8a4a",
+"text": "海から、砂漠の入口のベシャールへ行く線です。昔は線路の幅1055mmでした。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Oum El Bouaghi": {
+"name": "高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+"color": "#6a6ab0",
+"text": "海岸から離れた高原を東西につなぐために、新しく造られてきた線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Pont Eiffel": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Rocade des Hauts Plateaux": {
+"name": "高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+"color": "#6a6ab0",
+"text": "海岸から離れた高原を東西につなぐために、新しく造られてきた線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Rocade ferroviaire": {
+"name": "高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+"color": "#6a6ab0",
+"text": "海岸から離れた高原を東西につなぐために、新しく造られてきた線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Sans titre - Trajet": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Tiziouzou - Oued Aissi": {
+"name": "アルジェ〜ティジ・ウズ線",
+"color": "#4a9a7a",
+"text": "カビリー地方の街へ行く電車の線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Voie Ain Beida - Khenchela": {
+"name": "アイン・ベイダ〜ヘンシュラ線",
+"color": "#7a8a9a",
+"text": "東の高原の町へ行く線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Western Algeria Railway Mining Line": {
+"name": "ベシャール〜ティンドゥフ〜ガラ・ジェビレット線（鉄鉱石の線）",
+"color": "#b0502a",
+"text": "サハラ砂漠を横切って、大きな鉄の鉱山へ行く、約950kmの新しい線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"أم البواقي": {
+"name": "高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+"color": "#6a6ab0",
+"text": "海岸から離れた高原を東西につなぐために、新しく造られてきた線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"التجنب السكك الحديدية": {
+"name": "高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+"color": "#6a6ab0",
+"text": "海岸から離れた高原を東西につなぐために、新しく造られてきた線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"تجاوز السكك الحديدية": {
+"name": "計画・工事中の短い線（アルジェリア）",
+"color": "#8a8aa8",
+"text": "新しい線や近道、工場への線の工事です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"خط سكة الحديد بوغزول - الأغواط": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"سكة حديد البحر الأبيض المتوسط - النيجر": {
+"name": "地中海・ニジェール鉄道（ウジダ〜ブーアルファ〜ベシャール）",
+"color": "#9a6a4a",
+"text": "地中海からサハラ砂漠をこえて、ニジェール川まで行こうとした鉄道です。1941年に、つかまった人たちなどを働かせて造りはじめましたが、ベシャールの少し先で終わりました。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"سكة حديد الجزائر - وهران": {
+"name": "アルジェ〜シュレフ〜オラン線",
+"color": "#c0392b",
+"text": "1871年に全部がつながった、国でいちばん大事な線です。アルジェ〜ブリダは、1862年に開業した国で最初の鉄道です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"محاذاة جديدة الجزائر - وهران": {
+"name": "アルジェ〜オラン線の新しい線路",
+"color": "#7a8ac0",
+"text": "アルジェ〜オラン線を、速く走れるようにまっすぐにした新しい線路です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"وهران - سعيدة": {
+"name": "オラン〜サイダ〜ベシャール線",
+"color": "#7a8a4a",
+"text": "海から、砂漠の入口のベシャールへ行く線です。昔は線路の幅1055mmでした。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"ٌRocade ferroviaire": {
+"name": "高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+"color": "#6a6ab0",
+"text": "海岸から離れた高原を東西につなぐために、新しく造られてきた線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Ligne 1": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ligne Est": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ligne Relizane-Tiaret": {
+"name": "レリザンヌ〜ティアレット線（工事中）",
+"color": "#7a9a7a",
+"text": "海の近くと高原をつなぐ新しい線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Ligne cimenterie de Meftah": {
+"name": "短い線（アルジェリア）",
+"color": "#8a96a0",
+"text": "工場への線など、短い線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Ligne de Sidi-Mabrouk à Oued-Athmania خط السكة الحديدية من سيدي مبروك إلى وادي العثمانية": {
+"name": "コンスタンティーヌの昔の線路",
+"color": "#8a7a7a",
+"text": "付けかえで使われなくなった線路です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Ligne ferroviaire Bab Ezzouar - Aéroport d'Alger": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ligne ferroviaire Oran - Arzew": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Ligne ferroviaire Touggourt - Hassi Messaoud": {
+"name": "トゥグルト〜ハシ・メサウド線（工事中）",
+"color": "#8a9a5a",
+"text": "石油の街ハシ・メサウドへ行く新しい線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Nouvelle ligne ferroviaire en construction;خط جديد في طريق الإنجاز": {
+"name": "計画・工事中の短い線（アルジェリア）",
+"color": "#8a8aa8",
+"text": "新しい線や近道、工場への線の工事です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Projet de Tramway de Mostaganem": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Rue 8 mai شارع 8 ماي 1945": {
+"name": "短い線（アルジェリア）",
+"color": "#8a96a0",
+"text": "工場への線など、短い線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"Rue de train": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tramway de Mostaganem": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tunnel Ramdane": {
+"name": "計画・工事中の短い線（アルジェリア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Voie ferrée Aïn Témouchent Béni-Saf": {
+"name": "アイン・テムシェント〜ベニ・サフ線",
+"color": "#5a8a9a",
+"text": "海の港ベニ・サフへ行く線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"encien voie ferree": {
+"name": "短い線（アルジェリア）",
+"color": "#8a96a0",
+"text": "工場への線など、短い線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"mohamed": {
+"name": "短い線・近道の線（アルジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"rail Hotchkiss-Brandt 3": {
+"name": "そのほかの廃線（アルジェリア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"|tram|1": {
+"name": "アルジェの路面電車など",
+"color": "#2a8ac0",
+"text": "アルジェの路面電車は2011年に開業しました。ほかの街でも、新しい路面電車が次々に造られました。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"|tram|2": {
+"name": "そのほかの街の路面電車（アルジェリア）",
+"color": "#6a8a9a",
+"text": "モスタガネムなどの路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"الطريق الواصل لمصنع أسمنت سيلاس منبع الغزلان": {
+"name": "計画・工事中の短い線（アルジェリア）",
+"color": "#8a8aa8",
+"text": "新しい線や近道、工場への線の工事です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"ترامواي قسنطينة (مقترح)": {
+"name": "計画・工事中の短い線（アルジェリア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"خط جديد في طريق الإنجاز": {
+"name": "計画・工事中の短い線（アルジェリア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"سكة حديدية عين تموشنت - بني صاف": {
+"name": "アイン・テムシェント〜ベニ・サフ線",
+"color": "#5a8a9a",
+"text": "海の港ベニ・サフへ行く線です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"مترو الحراش - المطار": {
+"name": "アルジェ地下鉄の延長（エル・ハラッシュ〜空港・工事中）",
+"color": "#c07a9a",
+"text": "空港まで地下鉄を延ばす工事です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"アルジェ|subway|L1": {
+"name": "アルジェ地下鉄 1号線",
+"color": "#d0302a",
+"text": "2011年11月に開業した、アフリカで2番目の地下鉄です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"アルジェ|tram|T1 A": {
+"name": "アルジェの路面電車など",
+"color": "#2a8ac0",
+"text": "アルジェの路面電車は2011年に開業しました。ほかの街でも、新しい路面電車が次々に造られました。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"アルジェ|tram|T1 R": {
+"name": "アルジェの路面電車など",
+"color": "#2a8ac0",
+"text": "アルジェの路面電車は2011年に開業しました。ほかの街でも、新しい路面電車が次々に造られました。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"オラン|tram|Tramway d'Oran Aller": {
+"name": "オランの路面電車",
+"color": "#e07a2a",
+"text": "2013年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"オラン|tram|Tramway d'Oran Retour": {
+"name": "オランの路面電車",
+"color": "#e07a2a",
+"text": "2013年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"コンスタンティーヌ|tram|Tramway de Constantine ↑": {
+"name": "コンスタンティーヌの路面電車",
+"color": "#8a4a9a",
+"text": "深い谷の街を走る、2013年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"コンスタンティーヌ|tram|Tramway de Constantine ↓": {
+"name": "コンスタンティーヌの路面電車",
+"color": "#8a4a9a",
+"text": "深い谷の街を走る、2013年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"シディ・ベル・アッベス|tram|Tramway de Sidi Bel Abbès": {
+"name": "シディ・ベル・アッベスの路面電車",
+"color": "#c04a6a",
+"text": "2017年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"シディ・ベル・アッベス|tram|Tramway de Sidi Bel Abbès ←": {
+"name": "シディ・ベル・アッベスの路面電車",
+"color": "#c04a6a",
+"text": "2017年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"セティフ|tram|Setif Tramway": {
+"name": "セティフの路面電車",
+"color": "#3a9a5a",
+"text": "2018年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"セティフ|tram|Setif Tramway ←": {
+"name": "セティフの路面電車",
+"color": "#3a9a5a",
+"text": "2018年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"ワルグラ|tram|Tramway d'Ouargla": {
+"name": "ワルグラの路面電車",
+"color": "#d0a02a",
+"text": "サハラ砂漠のオアシスの街を走る、2018年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+},
+"ワルグラ|tram|Tramway d'Ouargla retour": {
+"name": "ワルグラの路面電車",
+"color": "#d0a02a",
+"text": "サハラ砂漠のオアシスの街を走る、2018年に開業した路面電車です。",
+"src": [
+[
+"Rail transport in Algeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Algeria"
+]
+]
+}
+},
+"stations": {
+"Laghouat ⵍⴰⴴⵡⴰⵟ الأغواط": {
+"name": "ラグワト"
+},
+"Sidi Makhlouf": {
+"name": "シディ・マフルフ"
+},
+"Djelfa": {
+"name": "ジェルファ"
+},
+"Hassi Bahbah": {
+"name": "ハシ・バフバ"
+},
+"Aïn Oussera": {
+"name": "アイン・ウセラ"
+},
+"Boughezoul": {
+"name": "ブゲズル"
+},
+"محطة القطار سيدي لحسن": {
+"name": "シディ・ラフセン・トレン駅"
+},
+"Touggourt": {
+"name": "トゥグルト"
+},
+"Djemâa": {
+"name": "ジェマア"
+},
+"El M'Ghair": {
+"name": "エル・ムゲル"
+},
+"N'Sigha": {
+"name": "ンシガ"
+},
+"Biskra": {
+"name": "ビスクラ"
+},
+"El Outaya": {
+"name": "エル・ウタヤ"
+},
+"El Kantara": {
+"name": "エル・カンタラ"
+},
+"Béjaïa": {
+"name": "ベジャイア"
+},
+"Gare de Nedroma": {
+"name": "ネドロマ駅"
+},
+"Béchar": {
+"name": "ベシャル"
+},
+"حاسي الهواري": {
+"name": "ハシ・エル・ハウワーリ"
+},
+"Béni Ounif": {
+"name": "ベニ・ウニフ"
+},
+"Oued Tlelat": {
+"name": "ウェド・トレラト"
+},
+"Sidi Bel Abbès": {
+"name": "シディ・ベル・アベス"
+},
+"Boukhanafis": {
+"name": "ブハナフィス"
+},
+"محطة القطار طابية": {
+"name": "タビア・トレン駅"
+},
+"Tabia": {
+"name": "タビア"
+},
+"طابية": {
+"name": "タビア"
+},
+"Aïn Fakroun": {
+"name": "アイン・ファクルン"
+},
+"Tissemsilt": {
+"name": "ティセムシルト"
+},
+"Sidi Ladjel": {
+"name": "シディ・ラジェル"
+},
+"الشهبونية": {
+"name": "シャーブーニア"
+},
+"Bouti Sayah": {
+"name": "ブティ・サヤ"
+},
+"Aïn El Hadjel": {
+"name": "アイン・エル・ハジェル"
+},
+"Birine": {
+"name": "ビリン"
+},
+"M'Sila": {
+"name": "ムシラ"
+},
+"Thénia": {
+"name": "テニア"
+},
+"Si Mustapha": {
+"name": "シ・ムスタファ"
+},
+"Isser": {
+"name": "イセル"
+},
+"Bordj Menaiel": {
+"name": "ボルジュ・メナイエル"
+},
+"Naciria": {
+"name": "ナシリア"
+},
+"Tadmait": {
+"name": "タドメト"
+},
+"Draâ Ben Khedda": {
+"name": "ドラア・ベン・ヘダ"
+},
+"Boukhalfa": {
+"name": "ブハルファ"
+},
+"Tizi Ouzou": {
+"name": "ティジ・ウズ"
+},
+"Kef Naâdja": {
+"name": "ケフ・ナアジャ"
+},
+"وادي عيسي - الجامعة": {
+"name": "ウェド・エシ大学"
+},
+"Oued Aïssi": {
+"name": "ウェド・アイシ"
+},
+"Ain El Beida": {
+"name": "アイン・エル・ベイダ"
+},
+"F'Kirina": {
+"name": "フキリナ"
+},
+"M'Toussa": {
+"name": "ムトゥサ"
+},
+"Baghaï": {
+"name": "バガイ"
+},
+"Khenchela": {
+"name": "ヘンシェラ"
+},
+"Gara Djebilet": {
+"name": "ガラ・ジェビレト"
+},
+"Tindouf": {
+"name": "ティンドゥフ"
+},
+"Oum El Assel": {
+"name": "ウム・エル・アセル"
+},
+"Hassi Khebi": {
+"name": "ハシ・ヘビ"
+},
+"Tabelbala": {
+"name": "タベルバラ"
+},
+"Hammaguir": {
+"name": "ハマギル"
+},
+"Abadla": {
+"name": "アバドラ"
+},
+"أم البواقي": {
+"name": "ウム・エル・ブワギ"
+},
+"Tilatou": {
+"name": "ティラトゥ"
+},
+"Seggana": {
+"name": "セガナ"
+},
+"Barika": {
+"name": "バリカ"
+},
+"Berhoum": {
+"name": "ベルフム"
+},
+"Magra": {
+"name": "マグラ"
+},
+"Youb": {
+"name": "ユブ"
+},
+"محطة القطار يوب": {
+"name": "ユブ・トレン駅"
+},
+"Saïda": {
+"name": "サイダ"
+},
+"Souani": {
+"name": "スワニ"
+},
+"Boukadir": {
+"name": "ブカディル"
+},
+"Es Senia": {
+"name": "エス・セニア"
+},
+"La gare de Oued El djemeaa": {
+"name": "ラ・駅・ド・ウェド・エル・ジェメアア"
+},
+"Mohammadia": {
+"name": "モハマディア"
+},
+"Oued Rhiou": {
+"name": "ウェド・ルヒウ"
+},
+"Relizane": {
+"name": "レリザン"
+},
+"Sig": {
+"name": "シグ"
+},
+"Yellel": {
+"name": "イェレル"
+},
+"جديوية": {
+"name": "ジュディウイア"
+},
+"Chlef": {
+"name": "シュレフ"
+},
+"Oued Fodda": {
+"name": "ウェド・フォダ"
+},
+"بئر صفصاف": {
+"name": "ビル・サフサフ"
+},
+"El Attaf": {
+"name": "エル・アタフ"
+},
+"Sidi Bouabida": {
+"name": "シディ・ブワビダ"
+},
+"Cheikh Ben Yahia": {
+"name": "シェイ・ベン・ヤヒア"
+},
+"Rouina": {
+"name": "ルイナ"
+},
+"Sidi Hamou": {
+"name": "シディ・ハム"
+},
+"Aïn Defla": {
+"name": "アイン・デフラ"
+},
+"Arib": {
+"name": "アリブ"
+},
+"Sidi Lakhdar": {
+"name": "シディ・ラフダル"
+},
+"Hoceinia": {
+"name": "ホセイニア"
+},
+"Boumedfaa": {
+"name": "ブメドファア"
+},
+"Oued Djer": {
+"name": "ウェド・ジェル"
+},
+"El Affroun": {
+"name": "エル・アフルン"
+},
+"Mouzaïa": {
+"name": "ムザイア"
+},
+"Chiffa": {
+"name": "シファ"
+},
+"Blida": {
+"name": "ブリダ"
+},
+"Beni Mered": {
+"name": "ベニ・メレド"
+},
+"Boufarik": {
+"name": "ブファリク"
+},
+"Birtouta": {
+"name": "ビルトゥタ"
+},
+"Baba Ali": {
+"name": "ババ・アリ"
+},
+"Aïn Naâdja": {
+"name": "アイン・ナアジャ"
+},
+"محطّة مترو عين النعجة – المحطة": {
+"name": "アイン・ナアジャ駅"
+},
+"Gué de Constantine": {
+"name": "グエ・ド・コンスタンティーヌ"
+},
+"الحراش": {
+"name": "エル・ハラシュ"
+},
+"محطّة سكة حديد الحراش": {
+"name": "エル・ハラッシュ鉄道駅"
+},
+"El Harrach Gare": {
+"name": "エル・ハラシュ駅"
+},
+"Telagh": {
+"name": "テラグ"
+},
+"Moulay Slissen": {
+"name": "ムライ・スリセン"
+},
+"محطة القطار مولاي سليسن": {
+"name": "ムレイ・スリセン・トレン駅"
+},
+"Sidi Ali Benyoub": {
+"name": "シディ・アリ・ベニュブ"
+},
+"Gare d'Oran": {
+"name": "オラン駅"
+},
+"Ouled Ammar": {
+"name": "ウレド・アマル"
+},
+"Ouled Derradj": {
+"name": "ウレド・デラジュ"
+},
+"Haï El Badr": {
+"name": "地区・エル・バドル"
+},
+"محطة طالب عبد الرحمن": {
+"name": "ターレブ・アブデルラフマン駅"
+},
+"محطة الساعات الثلاث": {
+"name": "三つの時計駅"
+},
+"محطة تريولي": {
+"name": "トリオレ駅"
+},
+"ميموني محمود": {
+"name": "ミムニ・マフムド"
+},
+"Aéroport Houari Boumédiène": {
+"name": "ウアリ・ブーメディエン空港"
+},
+"Tlemcen": {
+"name": "トレムセン"
+},
+"La Salamandre": {
+"name": "ラ・サラマンドル"
+},
+"Karouba": {
+"name": "カルバ"
+},
+"Nouvelle Gare Routière": {
+"name": "新・駅バスターミナル"
+},
+"11 December 1960": {
+"name": "11・デセンベル・1960"
+},
+"Gare de Mostaganem SNTF (L1)": {
+"name": "モスタガネム・SNTF駅"
+},
+"Institut d'Éducation Physique et Sportive": {
+"name": "研究所・デドゥカティオン・物理・・スポーツ"
+},
+"Cité Universitaire Karouba": {
+"name": "シテ・大学・カルバ"
+},
+"Haï Es Salam": {
+"name": "地区・エス・サラム"
+},
+"Faculté de Médecine": {
+"name": "学部・ド・医学部"
+},
+"École de Protection Civile": {
+"name": "ド・防災・市民学校"
+},
+"Cité Universitaire Benyahia Belkacem 2": {
+"name": "シテ・大学・ベニャヒア・ベルカセム・2"
+},
+"Cité Universitaire Benyahia Belkacem 1": {
+"name": "シテ・大学・ベニャヒア・ベルカセム・1"
+},
+"Tijditt": {
+"name": "ティジュディト"
+},
+"Hôpital de Tijditt": {
+"name": "ティジュディト病院"
+},
+"Armée de Libération Nationale": {
+"name": "軍・ド・解放・国立"
+},
+"Cité El Arsa": {
+"name": "シテ・エル・アルサ"
+},
+"Cité Khemisti": {
+"name": "シテ・ヘミスティ"
+},
+"Cité Cheikh Hamada": {
+"name": "シテ・シェイ・ハマダ"
+},
+"Cité Gouaich Charef": {
+"name": "シテ・グウェシュ・シャレフ"
+},
+"Cité Ben Djlidjel Kaddour": {
+"name": "シテ・ベン・ジュリジェル・カドゥル"
+},
+"Route du port": {
+"name": "ルト・デュ港"
+},
+"Cité Administrative": {
+"name": "シテ・行政"
+},
+"Cité 5 juillet 1962": {
+"name": "シテ・5・7月・1962"
+},
+"Cité Abane Ramdane": {
+"name": "シテ・アバン・ラムダン"
+},
+"Gare de Mostaganem SNTF (L2)": {
+"name": "モスタガネム・SNTF駅"
+},
+"Béni Saf": {
+"name": "ベニ・サフ"
+},
+"El-Harrach Centre": {
+"name": "エル・ハラシュ・中心"
+},
+"محطة حسان بادي": {
+"name": "ハッサン・バディ駅"
+},
+"محطة القطب الجامعي": {
+"name": "大学地区駅"
+},
+"محطّة المنظر الجميل": {
+"name": "ベルヴュー駅"
+},
+"محطة المترو وادي السمار": {
+"name": "ウェド・スマル"
+},
+"محطة جامعة هواري بومدين": {
+"name": "ウアリ・ブーメディエン大学駅"
+},
+"رابية الطاهر": {
+"name": "ラビア・タハル"
+},
+"محطة اسماعيل يفصح": {
+"name": "スメル・イェフサ"
+},
+"محطة حي الأعمال": {
+"name": "ビジネス地区駅"
+},
+"محطة مطار هواري بومدين": {
+"name": "アルジェ空港"
+},
+"Place des Martyrs ساحة الشهداء": {
+"name": "殉難者広場"
+},
+"علي بومنجل Ali Boumendjel": {
+"name": "アリ・ブメンジェル"
+},
+"تافورة - البريد المركزي Tafourah - La Grande Poste": {
+"name": "タフラ・ラ・グランド・郵便局"
+},
+"خليفة بوخالفة Khelifa Boukhalfa": {
+"name": "ヘリファ・ブハルファ"
+},
+"1er Mai أول ماي": {
+"name": "エル1・5月"
+},
+"Aïssat Idir عيسات إدير": {
+"name": "アイサト・イディル"
+},
+"Hamma الحامة": {
+"name": "ハマ"
+},
+"Jardin d'essai": {
+"name": "庭園・デス"
+},
+"Les fusillés": {
+"name": "フシレス"
+},
+"Cité Amirouche": {
+"name": "シテ・アミルシュ"
+},
+"Mer et Soleil": {
+"name": "海・・太陽"
+},
+"Bachdjarah - Tennis": {
+"name": "バシュジャラ・テニス"
+},
+"باش جراح - تنس": {
+"name": "バシュジャラ・テニス"
+},
+"باش جراح": {
+"name": "バシュジェラ"
+},
+"الحراش-محطة": {
+"name": "エル・ハラシュ駅"
+},
+"الحراش وسط": {
+"name": "エル・ハラシュ・センテル"
+},
+"Station des Ateliers": {
+"name": "アトリエ駅"
+},
+"جسر قسنطينة": {
+"name": "グエ・ド・コンスタンティーヌ"
+},
+"عين النعجة": {
+"name": "アイン・ナアジャ"
+},
+"العناصر": {
+"name": "エル・アナセル"
+},
+"المعدومين": {
+"name": "処刑された人たち"
+},
+"طرابلس- الثعالبية": {
+"name": "トリポリ通り・タアリビア"
+},
+"طرابلس - المسجد": {
+"name": "トリポリ通り・モスク"
+},
+"طرابلس - حمداش": {
+"name": "トリポリ通り・ハンマダーシュ"
+},
+"طرابلس - المقرية": {
+"name": "トリポリ通り・エル・マグリア"
+},
+"الخروبة": {
+"name": "カルビエル"
+},
+"الهواء الجميل": {
+"name": "ベレール"
+},
+"جسر الحراش": {
+"name": "エル・ハラッシュ橋"
+},
+"Bellevue": {
+"name": "ベレヴエ"
+},
+"بكري بوقرة": {
+"name": "ベクリ・ブゲラ"
+},
+"الديار الخمس": {
+"name": "五軒家"
+},
+"قصر المعارض": {
+"name": "展示場"
+},
+"الصنوبر": {
+"name": "松"
+},
+"حي المندرين": {
+"name": "マンダリン地区"
+},
+"حي مختار زرهوني": {
+"name": "モフタール・ゼルフーニ地区"
+},
+"حي رابية": {
+"name": "ラビア地区"
+},
+"جامعة باب الزوار": {
+"name": "バーブ・エッズワール大学"
+},
+"حي 5 جويلية": {
+"name": "7月5日地区"
+},
+"باب الزوار - الجسر": {
+"name": "バーブ・エッズワール橋"
+},
+"الإقامة الجامعية - ح ج ب 1": {
+"name": "大学寮HJB1"
+},
+"حي 8 ماي 1945": {
+"name": "1945年5月8日地区"
+},
+"حي الصباح": {
+"name": "エッサバーフ地区"
+},
+"برج الكيفان - الثانوية": {
+"name": "ボルジュ・エル・キファン高校"
+},
+"برج الكيفان - وسط": {
+"name": "ボルジュ・エル・キファン中央"
+},
+"برج الكيفان - العيادة": {
+"name": "ボルジュ・エル・キファン診療所"
+},
+"موحوس": {
+"name": "ムフス"
+},
+"بن مرابط": {
+"name": "ベン・ムラベト"
+},
+"بن رضوان": {
+"name": "ベン・レドワン"
+},
+"بن مراد": {
+"name": "ベン・メレド"
+},
+"سيدي ادريس": {
+"name": "シディ・ドリス"
+},
+"بن زرقة": {
+"name": "ベンゼルガ"
+},
+"مقهى شرقي": {
+"name": "シャルギ喫茶店"
+},
+"جامعة درقانة": {
+"name": "デルガーナ大学"
+},
+"الحي الدبلوماسي": {
+"name": "外交地区"
+},
+"درڨانة وسط": {
+"name": "デルガナ・センテル"
+},
+"سيدي دريس": {
+"name": "シディ・ドリス"
+},
+"طرابلس-حمداش": {
+"name": "トリポリ通り・ハンマダーシュ"
+},
+"Senia Université": {
+"name": "セニア大学"
+},
+"Senia Sud": {
+"name": "セニア・南"
+},
+"Senia Centre": {
+"name": "セニア・中心"
+},
+"Moulay Abdelkader": {
+"name": "ムライ・アブデルカーデル"
+},
+"Université Docteur Taleb": {
+"name": "博士・タレブ大学"
+},
+"Cité Volontaire ENSET": {
+"name": "シテ・ヴォロンテール・エンセト"
+},
+"Lycée Les Palmiers": {
+"name": "高校・やし"
+},
+"Jardin Othmania": {
+"name": "庭園・オトマニア"
+},
+"Cité Universitaire Haï El Badr": {
+"name": "シテ・大学・地区・エル・バドル"
+},
+"Sûreté de Wilaya": {
+"name": "警察・ド・県庁"
+},
+"Palais Des Sports": {
+"name": "宮殿・デス・スポーツ"
+},
+"Ghaouti": {
+"name": "ゴティ"
+},
+"M'dina El Djadida": {
+"name": "ムディナ・エル・ジャディダ"
+},
+"Houha Tlemcen": {
+"name": "フハ・トレムセン"
+},
+"Place Mokrani": {
+"name": "モクラニ広場"
+},
+"Place 1er Novembre": {
+"name": "エル1・11月広場"
+},
+"Emir Abdelkader": {
+"name": "エミル・アブデルカーデル"
+},
+"Gare SNTF": {
+"name": "SNTF駅"
+},
+"Bd Colonel Ahmed Ben Abderrezak": {
+"name": "大佐・アハメド・ベン・アブデレザク大通り"
+},
+"Les Frères Moulay": {
+"name": "兄弟・ムライ"
+},
+"Maâlem Bentayeb": {
+"name": "マアレム・ベンタイェブ"
+},
+"Les Castors": {
+"name": "カストル"
+},
+"Mosquée Ibn Badis": {
+"name": "モスク・イブン・バディス"
+},
+"Palais De Justice": {
+"name": "宮殿・ド・司法"
+},
+"Trois Cliniques": {
+"name": "3病院"
+},
+"Cité USTO": {
+"name": "シテ・USTO"
+},
+"Hôpital 1er Novembre": {
+"name": "エル1・11月病院"
+},
+"Université USTO": {
+"name": "USTO大学"
+},
+"Bd Pépinière": {
+"name": "苗園大通り"
+},
+"Hai El Yasmine": {
+"name": "地区・エル・ヤスミン"
+},
+"Hai Sabah": {
+"name": "地区・サバ"
+},
+"Gare Routière Sidi Maâ rouf": {
+"name": "シディ・マア・ルフ・駅バスターミナル"
+},
+"Université Docteur TALEB": {
+"name": "博士・タレブ大学"
+},
+"El Chahid Kadri Brahim": {
+"name": "エル・シャヒド・カドリ・ブラヒム"
+},
+"08 Mai 1945": {
+"name": "08・5月・1945"
+},
+"19 Mai 1956": {
+"name": "19・5月・1956"
+},
+"Université Salah Boubnider": {
+"name": "サラ・ブブニデル大学"
+},
+"Laifour": {
+"name": "レフル"
+},
+"Zouaghi": {
+"name": "ズワギ"
+},
+"Cité Kheznadar": {
+"name": "シテ・ヘズナダル"
+},
+"Résidence Universitaire Mentouri": {
+"name": "住宅・大学・メントゥリ"
+},
+"Université Mentouri": {
+"name": "メントゥリ大学"
+},
+"Zone Industrielle Palma": {
+"name": "地区・工業・パルマ"
+},
+"Fadhila saadane": {
+"name": "ファジラ・サアダン"
+},
+"Kadour Bouedous": {
+"name": "カドゥル・ブウェドゥス"
+},
+"Belle vue": {
+"name": "ベル・ヴュ"
+},
+"Ben Abdelmalek Ramdane": {
+"name": "ベン・アブデルマレク・ラムダン"
+},
+"Gare routière Sud": {
+"name": "南・駅バスターミナル"
+},
+"Jardin": {
+"name": "庭園"
+},
+"4 Horloges": {
+"name": "4・時計"
+},
+"الأمير عبد القادر": {
+"name": "エミール・アブデルカーデル"
+},
+"Stade Adda Boudjelal": {
+"name": "アダ・ブジェラルスタジアム"
+},
+"Station Maternité": {
+"name": "産院駅"
+},
+"الإذاعة": {
+"name": "ラ・ラディオ駅"
+},
+"Houari Boumediene": {
+"name": "ウアリ・ブーメディエン"
+},
+"الدائرة": {
+"name": "ラ・デラ"
+},
+"El Wiam": {
+"name": "エル・ウィアム"
+},
+"Sidi Djilali": {
+"name": "シディ・ジラリ"
+},
+"AADL Benhamouda": {
+"name": "AADL・ベンハムダ"
+},
+"Gare routière Nord": {
+"name": "北・駅バスターミナル"
+},
+"Campus": {
+"name": "キャンパス"
+},
+"مركز النعمة": {
+"name": "中心・ニアマ"
+},
+"Faculté de Droit": {
+"name": "学部・ド・法学部"
+},
+"L'environnement": {
+"name": "レンヴィロネメント"
+},
+"Benhammouda": {
+"name": "ベンハムダ"
+},
+"Les frères Adnane": {
+"name": "兄弟・アドナン"
+},
+"Gare Routière Est": {
+"name": "東・駅バスターミナル"
+},
+"Cascade": {
+"name": "滝"
+},
+"Benchekribou Abdelaziz": {
+"name": "ベンシェクリブ・アブデルアジズ"
+},
+"Fatima Djaballah": {
+"name": "ファーティマ・ジャバラ"
+},
+"Scipion Tombeau numidien": {
+"name": "シピオン・墓・ヌミディエン"
+},
+"Campus Saïd Boukhrissa": {
+"name": "キャンパス・サイド・ブフリサ"
+},
+"SAID BOUKHRISSA": {
+"name": "サイド・ブフリサ"
+},
+"Stade du 8-Mai-1945": {
+"name": "デュ・8・5月・1945スタジアム"
+},
+"Frères Martyrs Djemli": {
+"name": "兄弟・殉難者・ジェムリ"
+},
+"LES CINQ FUSILLES": {
+"name": "5・フシレス"
+},
+"BOUZID SAAL": {
+"name": "ブジド・サール"
+},
+"MOSTAFA BENBOULAID": {
+"name": "モスタファ・ベンブレド"
+},
+"DJEBEL BOUTALEB": {
+"name": "ジェベル・ブタレブ"
+},
+"Belil Abdallah": {
+"name": "ベリル・アブダラ"
+},
+"Berarma Abdellah": {
+"name": "ベラルマ・アブデラ"
+},
+"MOHAMED BOUDIAF": {
+"name": "モハメド・ブディアフ"
+},
+"KRIM BELKACEM": {
+"name": "クリム・ベルカセム"
+},
+"RABAH BITAT": {
+"name": "ラバ・ビタト"
+},
+"DIDOUCHE MOURAD": {
+"name": "ディドゥシュ・ムラド"
+},
+"MED-LARBI BEN MHIDI": {
+"name": "モハメド・ラルビ・ベン・ムヒディ"
+},
+"DJEBEL MOKRESSE AIN ABESSA": {
+"name": "ジェベル・モクレス・アイン・アベサ"
+},
+"Bataille Helia Bousselam": {
+"name": "バタイユ・ヘリア・ブセラム"
+},
+"Bataille Guedil Ouled Tebben": {
+"name": "バタイユ・ゲディル・ウレド・テベン"
+},
+"Djebel Megris": {
+"name": "ジェベル・メグリス"
+},
+"Didouche Mourad": {
+"name": "ディドゥシュ・ムラド"
+},
+"Krim Belkacem": {
+"name": "クリム・ベルカセム"
+},
+"Mohamed Boudiaf": {
+"name": "モハメド・ブディアフ"
+},
+"Djebel Boutaleb": {
+"name": "ジェベル・ブタレブ"
+},
+"Les Frères Martyrs Djemli": {
+"name": "兄弟・殉難者・ジェムリ"
+},
+"سيد روحو": {
+"name": "シディ・ルーフ"
+},
+"الكولونيل صديقي العربي": {
+"name": "セディーキー・ラルビ大佐"
+},
+"بن عباس حمادي": {
+"name": "ベン・アッベス・ハンマディ"
+},
+"زوبيدي عبد القادر": {
+"name": "ズビーディ・アブデルカーデル"
+},
+"حساني الطيب": {
+"name": "ハッサーニ・タイエブ"
+},
+"المخادمة": {
+"name": "メハドマ"
+},
+"الشطي الوكال": {
+"name": "シャッティ・エル・ウッカール"
+},
+"الشيخ بن عطية جلول": {
+"name": "シェイフ・ベン・アティーヤ・ジェルール"
+},
+"العلامة محمد بن حاج عيسى": {
+"name": "モハメド・ベン・ハッジ・アイッサ"
+},
+"تمام أحمد": {
+"name": "テンマーム・アハメド"
+},
+"القطب الجامعي الجديد": {
+"name": "新大学地区"
+},
+"المحطة متعددة الخدمات": {
+"name": "総合駅"
+},
+"27 فيفري 1962": {
+"name": "1962年2月27日"
+},
+"صفراني عبد القادر": {
+"name": "セフラーニ・アブデルカーデル"
+},
+"خليل عبد القادر": {
+"name": "ハリール・アブデルカーデル"
+},
+"شنين قدور": {
+"name": "シュニーヌ・カッドゥール"
+},
+"محطة شنين قدور": {
+"name": "シェニネ・カドゥル駅"
+},
+"Bounouara": {
+"name": "ブノワラ"
+},
+"قالمة": {
+"name": "ゲルマ"
+},
+"Ghriss": {
+"name": "グリス"
+},
+"Oued Taria": {
+"name": "ウェド・タリア"
+},
+"Sidi Boubekeur": {
+"name": "シディ・ブベクル"
+},
+"Tizi": {
+"name": "ティジ"
+},
+"Bourached": {
+"name": "ブラシェド"
+},
+"Ancien gare": {
+"name": "旧駅"
+},
+"Ksar El Boukhari": {
+"name": "クサール・エル・ブハリ"
+},
+"سيدي احمد": {
+"name": "シディ・アハメド"
+},
+"مصباح": {
+"name": "メスバフ"
+},
+"Tin Brahim": {
+"name": "ティン・ブラヒム"
+},
+"Mecheria": {
+"name": "メシェリア"
+},
+"Aïn Témouchent": {
+"name": "アイン・テムシェント"
+},
+"Aïn Yagout": {
+"name": "アイン・ヤグト"
+},
+"Batna": {
+"name": "バトナ"
+},
+"El Amria": {
+"name": "エル・アムリア"
+},
+"Ghazaouet": {
+"name": "ガザウェト"
+},
+"Maghnia": {
+"name": "マグニア"
+},
+"Ahnif": {
+"name": "アフニフ"
+},
+"Aomar": {
+"name": "アオマル"
+},
+"Beni Mansour": {
+"name": "ベニ・マンスル"
+},
+"Bouira": {
+"name": "ブウィラ"
+},
+"El Adjiba": {
+"name": "エル・アジバ"
+},
+"El Mehir": {
+"name": "エル・メヒル"
+},
+"Ouled Sidi Brahim": {
+"name": "ウレド・シディ・ブラヒム"
+},
+"Sebbakh": {
+"name": "セバ"
+},
+"Sétif": {
+"name": "セティフ"
+},
+"Tadjenant": {
+"name": "タジェナント"
+},
+"Akbou": {
+"name": "アクブ"
+},
+"El Kseur - Amizour": {
+"name": "エル・クスル・アミズル"
+},
+"Hussein Dey": {
+"name": "フセイン・デイ"
+},
+"Ighzer Amokrane": {
+"name": "イグゼル・アモクラン"
+},
+"Kadiria": {
+"name": "カディリア"
+},
+"La Glacière": {
+"name": "ラ・グラシエール"
+},
+"Lakhdaria": {
+"name": "ラフダリア"
+},
+"Rouiba SNVI": {
+"name": "ルイバ・SNVI"
+},
+"Sidi Aïch": {
+"name": "シディ・アイシュ"
+},
+"ZI Rouiba": {
+"name": "ZI・ルイバ"
+},
+"El Aouinet": {
+"name": "エル・アウィネト"
+},
+"Aïn Kechra": {
+"name": "アイン・ケシュラ"
+},
+"Oued Keberit": {
+"name": "ウェド・ケベリト"
+},
+"Sidi Mezghiche": {
+"name": "シディ・メズギシュ"
+},
+"Tahouna": {
+"name": "タフナ"
+},
+"Tamalous": {
+"name": "タマルス"
+},
+"El Ouenza": {
+"name": "エル・ウェンザ"
+},
+"Sidi El Hemissi": {
+"name": "シディ・エル・ヘミシ"
+},
+"Oued Mougras": {
+"name": "ウェド・ムグラス"
+},
+"Boukhamouza": {
+"name": "ブハムザ"
+},
+"Chihani": {
+"name": "シハニ"
+},
+"Dréan": {
+"name": "ドレアン"
+},
+"M'daourouch": {
+"name": "ムドルシュ"
+},
+"Mechroha": {
+"name": "メシュロハ"
+},
+"Medjez Sfa": {
+"name": "メジェズ・スファ"
+},
+"Skikda": {
+"name": "スキクダ"
+},
+"Souk Ahras": {
+"name": "スーク・アフラス"
+},
+"Zarouria": {
+"name": "ザルリア"
+},
+"Sidi Amar": {
+"name": "シディ・アマル"
+},
+"Bekouche Lakhdar": {
+"name": "ベクシュ・ラフダル"
+},
+"Gdyel": {
+"name": "グディエル"
+},
+"Khemis Miliana Station": {
+"name": "ヘミス・ミリアナ駅"
+},
+"سيدي عبد العزيز": {
+"name": "シディ・アブデルアジズ"
+},
+"عزابة": {
+"name": "アッザバ"
+},
+"محطة الحديقة": {
+"name": "庭園駅"
+},
+"محطة محمد بلعربي": {
+"name": "モハメド・ベララビ駅"
+},
+"محطة المنتزه الحضري": {
+"name": "市民公園駅"
+},
+"محطّة محمد بوضياف": {
+"name": "モハメド・ブーディアフ駅"
+},
+"OUCISSA LAID": {
+"name": "ウシサ・ライド"
+},
+"BOURAHLA HOCINE": {
+"name": "ブラフラ・ホシン"
+},
+"DJEBEL ANINI AIN ROUA": {
+"name": "ジェベル・アニニ・アイン・ROUA"
+},
+"Annaba": {
+"name": "アンナバ"
+},
+"لخضارة": {
+"name": "ラハダラ"
+},
+"مشتت طاكوكا": {
+"name": "ムシュテット・タクーカ"
+},
+"سيدي بادر ⵙⵉⴷⵉ ⴱⴰⴷⴻⵔ": {
+"name": "シディ・バーデル"
+},
+"الإقامة الجامعية مداقين محمد (ذكور)": {
+"name": "メダギーヌ・モハメド大学寮"
+},
+"Tébessa": {
+"name": "テベサ"
+},
+"Aïn Affra": {
+"name": "アイン・アフラ"
+},
+"Aïn Tahmimine": {
+"name": "アイン・タフミミン"
+},
+"Dréa": {
+"name": "ドレア"
+},
+"Morsott": {
+"name": "モルソト"
+},
+"Chebaita Mokhtar": {
+"name": "シェベタ・モフタル"
+},
+"Boucheghouf": {
+"name": "ブシェグフ"
+},
+"El Hadjar": {
+"name": "エル・ハジャル"
+},
+"وادي فراغة": {
+"name": "ウェド・フラガ"
+},
+"El Bouni Zi": {
+"name": "エル・ブニ・ジ"
+},
+"Boukhadra": {
+"name": "ブハドラ"
+},
+"Sidi Achour": {
+"name": "シディ・アシュル"
+},
+"Oued Zied": {
+"name": "ウェド・ジエド"
+},
+"Azzaba": {
+"name": "アザバ"
+},
+"Djouad Tahar": {
+"name": "ジュワド・タハル"
+},
+"Ramdane Djamel": {
+"name": "ラムダン・ジャメル"
+},
+"Salah Bouchaour": {
+"name": "サラ・ブショル"
+},
+"El Harrouche": {
+"name": "エル・ハルシュ"
+},
+"Emdjez Edchich": {
+"name": "エムジェズ・エドシシュ"
+},
+"Ain Bouziane": {
+"name": "アイン・ブジアン"
+},
+"Zighoud Youcef": {
+"name": "ジグド・ユセフ"
+},
+"El Milia": {
+"name": "エル・ミリア"
+},
+"العنصر": {
+"name": "エル・アンセル"
+},
+"جيجل": {
+"name": "ジジェル"
+},
+"Bekira": {
+"name": "ベキラ"
+},
+"Constantine": {
+"name": "コンスタンティーヌ"
+},
+"Chalet des Pins": {
+"name": "シャレト・デ・松"
+},
+"Sidi Mabrouk": {
+"name": "シディ・マブルク"
+},
+"Oued Hammime;وادي حميم": {
+"name": "ウェド・ハミム"
+},
+"El Khroub": {
+"name": "エル・フルブ"
+},
+"Ouled Rahmoun": {
+"name": "ウレド・ラフムン"
+},
+"El Guerrah": {
+"name": "エル・ゲラ"
+},
+"Aïn M'lila": {
+"name": "アイン・ムリラ"
+},
+"Teleghma": {
+"name": "テレグマ"
+},
+"شلغوم العيد": {
+"name": "シェルグーム・エル・アイド"
+},
+"Djerma": {
+"name": "ジェルマ"
+},
+"Université Mostefa Ben Boulaïd": {
+"name": "モステファ・ベン・ブライド大学"
+},
+"Bir El Arch": {
+"name": "ビル・エル・アルシュ"
+},
+"Université Hadj Lakhdar": {
+"name": "ハジュ・ラフダル大学"
+},
+"Aïn Touta": {
+"name": "アイン・トゥタ"
+},
+"Agha": {
+"name": "アガ"
+},
+"Ain Douz": {
+"name": "アイン・ドゥズ"
+},
+"Ain Tassera": {
+"name": "アイン・タセラ"
+},
+"Allaghane": {
+"name": "アラガン"
+},
+"Arzew": {
+"name": "アルゼウ"
+},
+"Aïn El Hadjadi": {
+"name": "アイン・エル・ハジャディ"
+},
+"Aïn Séfra": {
+"name": "アイン・セフラ"
+},
+"Aïn Tallout": {
+"name": "アイン・タルト"
+},
+"Bab Ezzouar": {
+"name": "バブ・エズワル"
+},
+"Bordj Bou Arreridj": {
+"name": "ボルジュ・ブー・アレリジュ"
+},
+"Boudouaou": {
+"name": "ブドゥウォ"
+},
+"Boumerdès": {
+"name": "ブーメルデス"
+},
+"Chaabat El Leham": {
+"name": "シャアバト・エル・レハム"
+},
+"Corso": {
+"name": "コルソ"
+},
+"Dar El Beida": {
+"name": "ダル・エル・ベイダ"
+},
+"Debrousseville": {
+"name": "ドゥブルスヴィル"
+},
+"Douar El Ayayda": {
+"name": "ドワル・エル・アヤイダ"
+},
+"El Achir": {
+"name": "エル・アシル"
+},
+"El Anasser": {
+"name": "エル・アナセル"
+},
+"El Biodh": {
+"name": "エル・ビオズ"
+},
+"El Hassaiba": {
+"name": "エル・ハセバ"
+},
+"El Malah": {
+"name": "エル・マラ"
+},
+"El Mohgoun": {
+"name": "エル・モフグン"
+},
+"Frenda": {
+"name": "フレンダ"
+},
+"Gare d'Adélia": {
+"name": "アデリア駅"
+},
+"Guemmour": {
+"name": "ゲムル"
+},
+"Hammam Ouled Yelles": {
+"name": "ハマム・ウレド・イェレス"
+},
+"Hassi Ameur;حاسي عامر": {
+"name": "ハシ・アムル"
+},
+"Hassi Ben Okba": {
+"name": "ハシ・ベン・オクバ"
+},
+"Hassi Bounif;حاسي بونيف": {
+"name": "ハシ・ブニフ"
+},
+"Hassi Mefssoukh": {
+"name": "ハシ・メフス"
+},
+"Haï El Sabah": {
+"name": "地区・エル・サバ"
+},
+"Les Ateliers الورشات": {
+"name": "アトリエ"
+},
+"Mansourah": {
+"name": "マンスラ"
+},
+"Marsat El Hadjadj": {
+"name": "マルサト・エル・ハジャジュ"
+},
+"Medjez": {
+"name": "メジェズ"
+},
+"Mers El Hadjadj": {
+"name": "メル・エル・ハジャジュ"
+},
+"Mezloug": {
+"name": "メズルグ"
+},
+"Misserghine": {
+"name": "ミセルギン"
+},
+"Mostaganem": {
+"name": "モスタガネム"
+},
+"Nâama": {
+"name": "ナアマ"
+},
+"Oued Smar": {
+"name": "ウェド・スマル"
+},
+"Ouled Mimoun": {
+"name": "ウレド・ミムン"
+},
+"Pôle universitaire Sidi Abdellah": {
+"name": "ポル・大学・シディ・アブデラ"
+},
+"Ras El Ma رأس الماء": {
+"name": "ラース・エル・マ"
+},
+"Redjem Demouche": {
+"name": "レジェム・デムシュ"
+},
+"Reghaïa": {
+"name": "レガイア"
+},
+"Rouiba": {
+"name": "ルイバ"
+},
+"Sabra": {
+"name": "サブラ"
+},
+"Sidi Abdellah": {
+"name": "シディ・アブデラ"
+},
+"Sidi Maarouf,سيدي معروف": {
+"name": "シディ・マアルフ"
+},
+"Sidi Medjahed": {
+"name": "シディ・メジャヘド"
+},
+"Souk el Had": {
+"name": "スーク・エル・ハド"
+},
+"Takrietz": {
+"name": "タクリエトズ"
+},
+"Tazmalt": {
+"name": "タズマルト"
+},
+"Tidjellabine": {
+"name": "ティジェラビン"
+},
+"Timezrit - Semaoun": {
+"name": "ティメズリト・セモン"
+},
+"Tixter": {
+"name": "ティクステル"
+},
+"Tralimet": {
+"name": "トラリメト"
+},
+"Zalboun": {
+"name": "ザルブン"
+},
+"Zéralda": {
+"name": "ゼラルダ"
+},
+"بوتليليس": {
+"name": "ブートレリス"
+},
+"تسالة المرجة": {
+"name": "テッサラ・エル・メルジャ"
+},
+"تيوت": {
+"name": "ティウート"
+},
+"جنيان بورزق": {
+"name": "ジェニエン・ブー・レズグ"
+},
+"عمال": {
+"name": "アンマル"
+},
+"عين كرمس": {
+"name": "アイン・ケルメス"
+},
+"مغرار": {
+"name": "モグラール"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（アルジェリア）",
+"radius": 1.6,
+"other": "名前の登録がない鉄道（アルジェリア）",
+"cities": [
+[
+"アルジェ〜セティフ〜コンスタンティーヌ〜アンナバ線",
+3.6,
+36.5
+],
+[
+"アルジェ〜セティフ〜コンスタンティーヌ〜アンナバ線",
+4.5,
+36.1
+],
+[
+"アルジェ〜セティフ〜コンスタンティーヌ〜アンナバ線",
+5.4,
+36.15
+],
+[
+"アルジェ〜セティフ〜コンスタンティーヌ〜アンナバ線",
+6.4,
+36.3
+],
+[
+"アルジェ〜セティフ〜コンスタンティーヌ〜アンナバ線",
+7.0,
+36.5
+],
+[
+"アルジェ〜セティフ〜コンスタンティーヌ〜アンナバ線",
+7.6,
+36.8
+],
+[
+"アルジェ〜セティフ〜コンスタンティーヌ〜アンナバ線",
+4.0,
+36.35
+],
+[
+"アルジェ〜シュレフ〜オラン線",
+2.5,
+36.4
+],
+[
+"アルジェ〜シュレフ〜オラン線",
+1.5,
+36.2
+],
+[
+"アルジェ〜シュレフ〜オラン線",
+0.5,
+35.8
+],
+[
+"アルジェ〜シュレフ〜オラン線",
+-0.4,
+35.7
+],
+[
+"アルジェ〜シュレフ〜オラン線",
+2.8,
+36.5
+],
+[
+"アンナバ〜テベッサ〜ジェベル・オンク線（鉱山の線）",
+7.9,
+36.2
+],
+[
+"アンナバ〜テベッサ〜ジェベル・オンク線（鉱山の線）",
+8.1,
+35.5
+],
+[
+"アンナバ〜テベッサ〜ジェベル・オンク線（鉱山の線）",
+8.0,
+34.9
+],
+[
+"オラン〜サイダ〜ベシャール線",
+-0.5,
+34.5
+],
+[
+"オラン〜サイダ〜ベシャール線",
+-0.8,
+33.3
+],
+[
+"オラン〜サイダ〜ベシャール線",
+-1.8,
+32.0
+],
+[
+"オラン〜サイダ〜ベシャール線",
+0.0,
+35.0
+],
+[
+"オラン〜サイダ〜ベシャール線",
+-0.6,
+32.7
+],
+[
+"オラン〜トレムセン〜マグニア線（モロッコ方面）",
+-1.0,
+35.0
+],
+[
+"オラン〜トレムセン〜マグニア線（モロッコ方面）",
+-1.4,
+34.9
+],
+[
+"オラン〜トレムセン〜マグニア線（モロッコ方面）",
+-1.7,
+34.8
+],
+[
+"オラン〜トレムセン〜マグニア線（モロッコ方面）",
+-0.7,
+35.3
+],
+[
+"高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+4.5,
+35.6
+],
+[
+"高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+3.0,
+35.5
+],
+[
+"高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+2.0,
+35.5
+],
+[
+"高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+1.3,
+35.3
+],
+[
+"高原を東西に走る線（ムシラ〜ティアレット・サイダほか）",
+5.5,
+35.6
+]
+]
+}
+]
+}

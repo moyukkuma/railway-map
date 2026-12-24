@@ -1,0 +1,199 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"マラウイの線（ンサンジェ〜ブランタイヤ〜リロングウェ〜ムチンジ）": {
+"name": "マラウイの線（ンサンジェ〜ブランタイヤ〜リロングウェ〜ムチンジ）",
+"color": "#2a7a4a",
+"text": "国を南北につらぬく線です。南のンサンジェまでの区間は、1908年からの古い線です。モザンビークのナカラの港へつながります。",
+"src": [
+[
+"Rail transport in Malawi - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malawi"
+]
+]
+},
+"Tete–Nacala": {
+"name": "ナカラ回廊線（モアティーゼ〜マラウイ〜ナカラ）",
+"color": "#7a4a8a",
+"text": "モザンビークの石炭を、マラウイを通って、深い港のナカラへ運ぶ線です。2017年に全部が開業しました。",
+"src": [
+[
+"Rail transport in Malawi - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malawi"
+]
+]
+},
+"Sena railway": {
+"name": "マラウイの線（ンサンジェ〜ブランタイヤ〜リロングウェ〜ムチンジ）",
+"color": "#2a7a4a",
+"text": "国を南北につらぬく線です。南のンサンジェまでの区間は、1908年からの古い線です。モザンビークのナカラの港へつながります。",
+"src": [
+[
+"Rail transport in Malawi - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Malawi"
+]
+]
+}
+},
+"stations": {
+"Mululu": {
+"name": "ムルル"
+},
+"Liwonde": {
+"name": "リウォンデ"
+},
+"Nansama": {
+"name": "ナンサマ"
+},
+"Namanja": {
+"name": "ナマンジャ"
+},
+"Likhonyowa": {
+"name": "リコニョワ"
+},
+"Nayuchi": {
+"name": "ナユチ"
+},
+"Marka": {
+"name": "マルカ"
+},
+"Bangula": {
+"name": "バングラ"
+},
+"Nsanje": {
+"name": "ンサンジェ"
+},
+"Blantyre": {
+"name": "ブランタイヤ"
+},
+"Balaka": {
+"name": "バラカ"
+},
+"Chipoka": {
+"name": "チポカ"
+},
+"Balangombe": {
+"name": "バランゴンベ"
+},
+"Mankhanga": {
+"name": "マンカンガ"
+},
+"Mchacha": {
+"name": "ムチャチャ"
+},
+"Karonga": {
+"name": "カロンガ"
+},
+"Sankulani": {
+"name": "サンクラニ"
+},
+"Tekerani": {
+"name": "テケラニ"
+},
+"Sandama": {
+"name": "サンダマ"
+},
+"Khonjeni": {
+"name": "コンジェニ"
+},
+"Luchenza": {
+"name": "ルチェンザ"
+},
+"Makande": {
+"name": "マカンデ"
+},
+"Nansadi": {
+"name": "ナンサディ"
+},
+"Limbe": {
+"name": "リンベ"
+},
+"Maleule": {
+"name": "マレウレ"
+},
+"Lirangwe": {
+"name": "リラングウェ"
+},
+"Namatunu": {
+"name": "ナマトゥヌ"
+},
+"Shire North": {
+"name": "シャイヤ・北"
+},
+"Farringdon": {
+"name": "ファリンドン"
+},
+"Golomoti": {
+"name": "ゴロモティ"
+},
+"Kanengo": {
+"name": "カネンゴ"
+},
+"Katundu": {
+"name": "カトゥンドゥ"
+},
+"Kawula": {
+"name": "カウラ"
+},
+"Mtakataka": {
+"name": "ムタカタカ"
+},
+"Musunga": {
+"name": "ムスンガ"
+},
+"Nkaya": {
+"name": "ンカヤ"
+},
+"Salima": {
+"name": "サリマ"
+},
+"Sharpevalle": {
+"name": "シャルペヴァレ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（マラウイ）",
+"radius": 2.0,
+"other": "名前の登録がない鉄道（マラウイ）",
+"cities": [
+[
+"マラウイの線（ンサンジェ〜ブランタイヤ〜リロングウェ〜ムチンジ）",
+35.0,
+-15.8
+],
+[
+"マラウイの線（ンサンジェ〜ブランタイヤ〜リロングウェ〜ムチンジ）",
+35.1,
+-16.5
+],
+[
+"マラウイの線（ンサンジェ〜ブランタイヤ〜リロングウェ〜ムチンジ）",
+34.6,
+-14.3
+],
+[
+"マラウイの線（ンサンジェ〜ブランタイヤ〜リロングウェ〜ムチンジ）",
+33.8,
+-13.9
+],
+[
+"マラウイの線（ンサンジェ〜ブランタイヤ〜リロングウェ〜ムチンジ）",
+33.0,
+-13.8
+],
+[
+"マラウイの線（ンサンジェ〜ブランタイヤ〜リロングウェ〜ムチンジ）",
+35.3,
+-15.0
+]
+]
+}
+]
+}

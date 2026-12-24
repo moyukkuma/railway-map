@@ -1,0 +1,10985 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Gautrain": {
+"name": "ハウトレイン（ヨハネスブルク〜プレトリア・空港）",
+"color": "#c0a020",
+"text": "2010年6月、サッカーのワールドカップの直前に開業した、時速160kmの新しい電車です。ヨハネスブルクとプレトリア、空港を結びます。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+],
+"future": "ソウェトなどへ延ばす計画があります。"
+},
+"Bloemfontein–Kimberley": {
+"name": "ブルームフォンテーン〜キンバリー線",
+"color": "#1e6c7a",
+"text": "ブルームフォンテーンとキンバリーを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Bonteheuwel–Mitchell's Plain": {
+"name": "ボンテヒューエル〜ミッチェルズ・プレーン線",
+"color": "#5a7ac0",
+"text": "ケープタウンの東の、大きな住宅地へ行く通勤の線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Broodsnyersplaas–Wonderfontein": {
+"name": "ブロードスニエルスプラース〜ウォンデルフォンテイン線",
+"color": "#725a26",
+"text": "ブロードスニエルスプラースとウォンデルフォンテインを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Cape Main Line": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Cape Midland Line": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Cape Town–Bellville (Old Main)": {
+"name": "ケープタウン〜ベルヴィル線",
+"color": "#3a6ac0",
+"text": "1862年に工事が進み、1863年にウェリントンまで開業した、ケープでいちばん古い鉄道の区間です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Cape Town–De Aar": {
+"name": "ケープタウン〜ウスター〜デ・アール線（ケープの本線）",
+"color": "#1a5aa0",
+"text": "1863年に、ケープタウン〜ウェリントンで始まった線です。豪華列車「ブルートレイン」や「ロボス・レイル」が、ヘックス川の谷をのぼって、カルーの乾いた高原を走ります。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Central Line": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Clairwood–Wests": {
+"name": "クレアウッド〜ウェスツ線",
+"color": "#a3285d",
+"text": "クレアウッドとウェスツを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Coal Link Line 1": {
+"name": "石炭の線（エルメロ〜リチャーズ・ベイ）",
+"color": "#5a5a5a",
+"text": "1976年に開業した、内陸の炭鉱の石炭を、世界でもとくに大きな石炭の港リチャーズ・ベイへ運ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Coal Link Line 2": {
+"name": "石炭の線（エルメロ〜リチャーズ・ベイ）",
+"color": "#5a5a5a",
+"text": "1976年に開業した、内陸の炭鉱の石炭を、世界でもとくに大きな石炭の港リチャーズ・ベイへ運ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Connecting Line 1": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Daveyton Branch Line": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"De Aar–Ariamsvlei": {
+"name": "デ・アール〜アピントン〜アリアムスフレイ線（ナミビア方面）",
+"color": "#b07a3a",
+"text": "第一次世界大戦のときに、急いで造られたナミビアへの線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"De Aar–Fourteen Streams": {
+"name": "デ・アール〜キンバリー〜ヨハネスブルク線",
+"color": "#2a7ab0",
+"text": "ダイヤモンドの街キンバリーへ1885年に着いた線の続きで、金の街ヨハネスブルクへ行きます。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Driehoek–New Canada": {
+"name": "ドリフック〜ニュー・カナダ線",
+"color": "#a07a5a",
+"text": "ヨハネスブルクの南を通る線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Durban–Golela": {
+"name": "ダーバン〜ゴレラ線",
+"color": "#8f1e78",
+"text": "ダーバンとゴレラを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Durban–Ladysmith": {
+"name": "ダーバン〜レディスミス〜ヨハネスブルク線（ナタール本線）",
+"color": "#c0392b",
+"text": "海の港ダーバンと、金の街ヨハネスブルクを結ぶ、国でいちばん列車の多い線の1つです。ダーバン〜ポイントは、1860年6月26日に開業した、南アフリカで最初の鉄道です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Durban–Port Shepstone": {
+"name": "ダーバン〜ポート・シェプストン線（南海岸線）",
+"color": "#3a9ab0",
+"text": "インド洋の海岸の町をつなぐ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"East London–Springfontein": {
+"name": "イースト・ロンドン〜スプリングフォンテイン線",
+"color": "#5a8a6a",
+"text": "東ケープの港イースト・ロンドンから、高原へ登る線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Eerste River–Muldersvlei": {
+"name": "イールステ・リバー〜ムルデルスフレイ線",
+"color": "#762232",
+"text": "イールステ・リバーとムルデルスフレイを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Elsburg–Kwesine": {
+"name": "エルスブルフ〜クウェシネ線",
+"color": "#51228a",
+"text": "エルスブルフとクウェシネを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Etwatwa - Skansdam": {
+"name": "エトワトワ〜スカンスダム線",
+"color": "#377e24",
+"text": "エトワトワとスカンスダムを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Etwatwa - Sundra": {
+"name": "エトワトワ〜スンドラ線",
+"color": "#1a932e",
+"text": "エトワトワとスンドラを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Fourteen Streams–Germiston": {
+"name": "デ・アール〜キンバリー〜ヨハネスブルク線",
+"color": "#2a7ab0",
+"text": "ダイヤモンドの街キンバリーへ1885年に着いた線の続きで、金の街ヨハネスブルクへ行きます。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Fourteen Streams–Mafikeng": {
+"name": "フォーティーン・ストリームズ〜マフィケン線",
+"color": "#228a5a",
+"text": "フォーティーン・ストリームズとマフィケンを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Germiston–Ermelo": {
+"name": "ジャーミストン〜エルメロ線",
+"color": "#1e8f53",
+"text": "ジャーミストンとエルメロを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Germiston–Pretoria": {
+"name": "ジャーミストン〜プレトリア線",
+"color": "#60a328",
+"text": "ジャーミストンとプレトリアを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Glencoe–Vryheid": {
+"name": "グレンコー〜フリヘイト線",
+"color": "#2c247e",
+"text": "グレンコーとフリヘイトを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Golela–Komatipoort": {
+"name": "ゴレラ〜コーマーティポールト線",
+"color": "#722642",
+"text": "ゴレラとコーマーティポールトを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Hercules–Koedoespoort": {
+"name": "ハーキュリーズ〜クドゥスポールト線",
+"color": "#76672c",
+"text": "ハーキュリーズとクドゥスポールトを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Kaapmuiden–Soekmekaar": {
+"name": "カープマイデン〜スクメカール線",
+"color": "#1e7a28",
+"text": "カープマイデンとスクメカールを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Kimberley–Hotazel": {
+"name": "キンバリー〜ホタゼル線（マンガンの線）",
+"color": "#7a5a7a",
+"text": "世界でもとくに大きなマンガンの鉱山へ行く線です。ホタゼルは「地獄のように暑い（hot as hell）」という言葉からついた名前です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Knights - Setrarand": {
+"name": "ナイツ〜セトラーラント線",
+"color": "#962b45",
+"text": "ナイツとセトラーラントを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Krugersdorp–Mafikeng": {
+"name": "クルーガーズドープ〜マフィケン線",
+"color": "#539f21",
+"text": "クルーガーズドープとマフィケンを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Ladysmith–Germiston": {
+"name": "ダーバン〜レディスミス〜ヨハネスブルク線（ナタール本線）",
+"color": "#c0392b",
+"text": "海の港ダーバンと、金の街ヨハネスブルクを結ぶ、国でいちばん列車の多い線の1つです。ダーバン〜ポイントは、1860年6月26日に開業した、南アフリカで最初の鉄道です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Ladysmith–Kroonstad": {
+"name": "レディスミス〜クローンスタト線",
+"color": "#853241",
+"text": "レディスミスとクローンスタトを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Langlaagte–Vereeniging": {
+"name": "ラングラーフテ〜フェリーニヒング線",
+"color": "#207382",
+"text": "ラングラーフテとフェリーニヒングを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Machadodorp–Breyten": {
+"name": "マハードードルプ〜ブレイテン線",
+"color": "#6f28a3",
+"text": "マハードードルプとブレイテンを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Mahikeng–Bulawayo": {
+"name": "マヒケン〜ブラワヨ線",
+"color": "#861c51",
+"text": "マヒケンとブラワヨを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Maitland–Retreat": {
+"name": "メイトランド〜リトリート線",
+"color": "#912097",
+"text": "メイトランドとリトリートを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Metro": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Midway–Bank": {
+"name": "ミッドウェー〜バンク線",
+"color": "#82205d",
+"text": "ミッドウェーとバンクを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Natal Main Line": {
+"name": "ダーバン〜レディスミス〜ヨハネスブルク線（ナタール本線）",
+"color": "#c0392b",
+"text": "海の港ダーバンと、金の街ヨハネスブルクを結ぶ、国でいちばん列車の多い線の1つです。ダーバン〜ポイントは、1860年6月26日に開業した、南アフリカで最初の鉄道です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Natal Main Line 1": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Natal New Main Line": {
+"name": "ダーバン〜レディスミス〜ヨハネスブルク線（ナタール本線）",
+"color": "#c0392b",
+"text": "海の港ダーバンと、金の街ヨハネスブルクを結ぶ、国でいちばん列車の多い線の1つです。ダーバン〜ポイントは、1860年6月26日に開業した、南アフリカで最初の鉄道です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Natal South Coast Line": {
+"name": "ダーバン〜ポート・シェプストン線（南海岸線）",
+"color": "#3a9ab0",
+"text": "インド洋の海岸の町をつなぐ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Natalspuit - Roolkop": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"New Canada–Naledi": {
+"name": "ニュー・カナダ〜ナレディ線（ソウェト）",
+"color": "#c07a3a",
+"text": "アパルトヘイト（人種のへだて）の時代に、黒人の人たちが住まわされた街ソウェトへ行く通勤の線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Northern Line": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Noupoort–Germiston": {
+"name": "ノーポールト〜ブルームフォンテーン〜ヨハネスブルク線",
+"color": "#8a5a2a",
+"text": "国の真ん中の高原を南北に走る、長い線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Ogies–Ermelo": {
+"name": "オギエス〜エルメロ線",
+"color": "#922476",
+"text": "オギエスとエルメロを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Olifantsfontein–Sentrarand": {
+"name": "オーリファンツフォンテイン〜セントラーラント線",
+"color": "#4d287a",
+"text": "オーリファンツフォンテインとセントラーラントを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Oudtshoorn–Calitzdorp": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Philippi–Khayelitsha": {
+"name": "フィリッピ〜カエリチャ線",
+"color": "#5a9ac0",
+"text": "ケープタウンの東の、大きな住宅地カエリチャへ行く通勤の線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Pienaarspoort-Pretoria": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Pinelands–Bellville": {
+"name": "パインランズ〜ベルヴィル線",
+"color": "#219f6d",
+"text": "パインランズとベルヴィルを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Port Elizabeth–De Aar": {
+"name": "ポート・エリザベス〜デ・アール線",
+"color": "#4a7a9a",
+"text": "東ケープの港ポート・エリザベス（ケベハ）から内陸へ行く線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Potchefstroom–Vereeniging": {
+"name": "ポトヘフストローム〜フェリーニヒング線",
+"color": "#822057",
+"text": "ポトヘフストロームとフェリーニヒングを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Pretoria-Pienaarspoort": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Pretoria–Beit Bridge": {
+"name": "プレトリア〜ポロクワネ〜ベイトブリッジ線（ジンバブエ方面）",
+"color": "#7a5a9a",
+"text": "北のリンポポ川の国境へ行く線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Pretoria–De Wildt": {
+"name": "プレトリア〜デ・ワイルド線",
+"color": "#235aa8",
+"text": "プレトリアとデ・ワイルドを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Pretoria–Komatipoort": {
+"name": "プレトリア〜コマティポールト線（モザンビーク方面）",
+"color": "#2a8a4a",
+"text": "1895年に開業した、モザンビークの港マプトへ行く線です。昔のトランスヴァール共和国が、イギリスの土地を通らずに海へ出るために造りました。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Pretoria–Saulsville": {
+"name": "プレトリア〜ソールスビル線",
+"color": "#861c51",
+"text": "プレトリアとソールスビルを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Pyramid–Sentrarand": {
+"name": "ピラミッド〜セントラーラント線",
+"color": "#99328b",
+"text": "ピラミッドとセントラーラントを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Rand-Natal Line": {
+"name": "ダーバン〜レディスミス〜ヨハネスブルク線（ナタール本線）",
+"color": "#c0392b",
+"text": "海の港ダーバンと、金の街ヨハネスブルクを結ぶ、国でいちばん列車の多い線の1つです。ダーバン〜ポイントは、1860年6月26日に開業した、南アフリカで最初の鉄道です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Rooikop–Springs": {
+"name": "ローイコプ〜スプリングス線",
+"color": "#52762c",
+"text": "ローイコプとスプリングスを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Salt River–Simon's Town": {
+"name": "ケープタウン〜サイモンズタウン線（南の線）",
+"color": "#2a9ab0",
+"text": "海のすぐそばを走る、景色のよい通勤の線です。フォールス湾の海岸を通って、海軍の町サイモンズタウンへ行きます。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Sentrarand Ring": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Simon's Town Line": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Sishen–Saldanha railway line": {
+"name": "シシェン〜サルダナ線（鉄鉱石の線）",
+"color": "#a0402a",
+"text": "内陸の鉄の鉱山と、大西洋の港を結ぶ、1976年に開業した861kmの線です。300両をこえる、長さ約4kmの、世界でもとくに長い貨物列車が毎日走ります。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Skansdam–Sentrarand": {
+"name": "スカンスダム〜セントラーラント線",
+"color": "#472b82",
+"text": "スカンスダムとセントラーラントを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Springs - Nigel": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Springs - Sallies Village": {
+"name": "スプリングス〜サリーズ・ヴィレッジ線",
+"color": "#298e39",
+"text": "スプリングスとサリーズ・ヴィレッジを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Springs–Kaydale": {
+"name": "スプリングス〜カイデール線",
+"color": "#1c6286",
+"text": "スプリングスとカイデールを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Springs–Witbank": {
+"name": "スプリングス〜ウィトバンク線",
+"color": "#ada31e",
+"text": "スプリングスとウィトバンクを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Van der Stel–Strand": {
+"name": "ファン・ダー・ステル〜ストラント線",
+"color": "#569720",
+"text": "ファン・ダー・ステルとストラントを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Welverdiend–Lichtenburg": {
+"name": "ウェルフェルディント〜リフテンブルフ線",
+"color": "#ad1e1e",
+"text": "ウェルフェルディントとリフテンブルフを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Ysterplaat–Langa": {
+"name": "イステルプラート〜ランガ線",
+"color": "#822416",
+"text": "イステルプラートとランガを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"1": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Addo–Kirkwood": {
+"name": "アド〜カークウッド線",
+"color": "#717a28",
+"text": "アドとカークウッドを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"African Explosives & Chemical Industries Railway": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Afrisam to Ulco": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Alberton Branch Line": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Alfred County Railway": {
+"name": "アルフレッド・カウンティ鉄道（ポート・シェプストン〜ハーディング・廃止）",
+"color": "#8a6a3a",
+"text": "木とさとうきびを運んだ、線路の幅610mmの鉄道です。2004年ごろまで走りました。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Amabele–Mthatha": {
+"name": "アマベレ〜ムタタ線",
+"color": "#7a8a4a",
+"text": "東ケープの丘を通って、ムタタへ行く線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Anglo-Alpha Cement Works siding": {
+"name": "アングロ・アルファのセメント工場の線",
+"color": "#7a7a7a",
+"text": "セメント工場への線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Apple Express": {
+"name": "アップル・エクスプレス（ポート・エリザベス〜アフォントゥール）",
+"color": "#c0402a",
+"text": "りんごを運んだ、線路の幅610mm、長さ約285kmの、世界でもとくに長い小さな鉄道です。ファン・スターデンス川の橋は、高さ約77mあります。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Apple Express (Avontuur Branch Line)": {
+"name": "アップル・エクスプレス（ポート・エリザベス〜アフォントゥール）",
+"color": "#c0402a",
+"text": "りんごを運んだ、線路の幅610mm、長さ約285kmの、世界でもとくに長い小さな鉄道です。ファン・スターデンス川の橋は、高さ約77mあります。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Arlington–Marquard": {
+"name": "アーリントン〜マーカード線",
+"color": "#308a18",
+"text": "アーリントンとマーカードを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Avontuur Branch Line": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Avontuur Branch Line - Patensie": {
+"name": "アーフォンテュル〜パテンシエ線",
+"color": "#7d422f",
+"text": "アーフォンテュルとパテンシエを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Avontuur Railway": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Barkly East Branch Line": {
+"name": "バークリー・イースト線（廃止）",
+"color": "#8a5a8a",
+"text": "けわしい山の中を、行ったり来たりのジグザグ（スイッチバック）で登った線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Barkly East Branch Line (1st Reverse)": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Barkly East Branch Line (2nd Reverse)": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Barkly East Branch Line (3rd Reverse)": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Barkly East Branch Line (4th Reverse)": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Barkly East Branch Line (5th Reverse)": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Barkly East Branch Line (6th Reverse)": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Barkly East Branch Line (8th Reverse)": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Barkly East Branch Line (9th Reverse)": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Belfast–Steelpoort": {
+"name": "ベルファスト〜ステールポールト線",
+"color": "#32995d",
+"text": "ベルファストとステールポールトを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Bellville–Protem": {
+"name": "ベルヴィル〜プロテム線",
+"color": "#8e295b",
+"text": "ベルヴィルとプロテムを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Belmont–Douglas": {
+"name": "ベルモント〜ダグラス線",
+"color": "#7d4c2f",
+"text": "ベルモントとダグラスを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Bethlehem–Balfour": {
+"name": "ベスレヘム〜バルフォー線",
+"color": "#62822b",
+"text": "ベスレヘムとバルフォーを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Bloemfontein–Bethlehem": {
+"name": "ブルームフォンテーン〜ベスレヘム線",
+"color": "#7a8a3a",
+"text": "「自由州」の広い畑の中を走る線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Bloukrans Bridge": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Blue Downs rail line": {
+"name": "計画・工事中の短い線（南アフリカ）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Boscobello Tunnel": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Brits–Atlanta": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Buffalo Bridge": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Buxton - Taung": {
+"name": "バクストン〜タウング線",
+"color": "#1b9c58",
+"text": "バクストンとタウングを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Cape Point Funicular": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Cape-Natal Line": {
+"name": "ピーターマリッツバーグ〜ウムタタ方面の線（ケープ・ナタール線・昔の区間）",
+"color": "#8a7a5a",
+"text": "ナタールの山と谷をぬけて、南西へのびた線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Coligny–Pudimoe": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Cookhouse–Blaney": {
+"name": "クックハウス〜ブレイニー線",
+"color": "#7a8a6a",
+"text": "東ケープの山をこえる線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Crossmoor Branch": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Dalton-Jagbaan-Glenside Branch Line": {
+"name": "ダルトン〜ヤフバーン〜グレンサイド線",
+"color": "#4d3285",
+"text": "ダルトンとグレンサイドを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Dalton–Glenside": {
+"name": "ダルトン〜ヤフバーン〜グレンサイド線",
+"color": "#4d3285",
+"text": "ダルトンとグレンサイドを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Delmas–Hawerklip": {
+"name": "デルマス〜ハーウェルクリプ線",
+"color": "#522786",
+"text": "デルマスとハーウェルクリプを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Donnybrook–Underberg": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Duff's Road–KwaMashu": {
+"name": "ドゥフス通り〜クワマシュ線",
+"color": "#a3285d",
+"text": "ドゥフス通りとクワマシュを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Dunswart–Daveyton": {
+"name": "ドゥンスワルト〜ダバイトン線",
+"color": "#278683",
+"text": "ドゥンスワルトとダバイトンを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"EPPC Branch": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"East Bank Tunnel": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Eikeboom": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Empangeni–Nkwalini": {
+"name": "エンパンゲニ〜ンクワリニ線",
+"color": "#2d4889",
+"text": "エンパンゲニとンクワリニを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Ermelo–Lothair": {
+"name": "エルメロ〜ロタイル線",
+"color": "#2623a8",
+"text": "エルメロとロタイルを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Estcourt–Weenen Narrow Gauge Line": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Expo Centrek": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Forfar–Ekandustria": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Frere Bridge": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"George & Knysna Railway": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"George and Knysna Railway (Under Restoration)": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"George and Knysna Railway": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Greytown–Mount Alida": {
+"name": "グレータウン〜マウント・アリダ線",
+"color": "#8c3586",
+"text": "グレータウンとマウント・アリダを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Grootdraai": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Harrismith–Warden": {
+"name": "ハリスミス〜ウォーデン線",
+"color": "#569224",
+"text": "ハリスミスとウォーデンを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Hely Hutchinson Bridge": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Hermon–Porterville": {
+"name": "ハーモン〜ポータービル線",
+"color": "#32857d",
+"text": "ハーモンとポータービルを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Hexpas Express": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hilton Road Tunnel": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Historic Sea Point Tram Rails": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Hoedspruit–Phalaborwa": {
+"name": "フドスプライト〜パラボロワ線",
+"color": "#9c231b",
+"text": "フドスプライトとパラボロワを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Ingogo Tunnel": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kaalfontein–Leralla": {
+"name": "カールフォンテイン〜レララ線",
+"color": "#7e1a52",
+"text": "カールフォンテインとレララを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Kakamas Branch Line": {
+"name": "カカマス支線（廃止）",
+"color": "#8a8a5a",
+"text": "オレンジ川のぶどう畑の町へ行った線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Kalbaskraal–Saldanha": {
+"name": "カルバスクラール〜サルダンハ線",
+"color": "#1b9c98",
+"text": "カルバスクラールとサルダンハを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Klipdale–Bredasdorp": {
+"name": "クリプダーレ〜ブレーダスドルプ線",
+"color": "#2d939e",
+"text": "クリプダーレとブレーダスドルプを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Kluitjieskraal Forest Branch": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Kolomela Mine Branch Line": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kraaifontein–Malmesbury": {
+"name": "クラーイフォンテイン〜マームズベリー線",
+"color": "#24447e",
+"text": "クラーイフォンテインとマームズベリーを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Ladismith Branch Line": {
+"name": "レディスミス（ケープ）支線（廃止）",
+"color": "#9a7a6a",
+"text": "1981年の大きな洪水でこわれて、なくなった線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Main Line 1": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Main Line 2": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Majuba Rail": {
+"name": "マジュバ発電所の線",
+"color": "#6a6a7a",
+"text": "大きな石炭の火力発電所へ石炭を運ぶ、新しい線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Majuba Rail Connecting Line 1": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Majuba Rail Connecting Line 2": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Majuba Rail Project": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Malmesbury–Bitterfontein": {
+"name": "マームズベリー〜ビッテルフォンテイン線",
+"color": "#9f219e",
+"text": "マームズベリーとビッテルフォンテインを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Marseilles–Maseru": {
+"name": "マルセイユ〜マセル線",
+"color": "#729338",
+"text": "マルセイユとマセルを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Maseru Branch Line": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Merebank–Crossmoor": {
+"name": "メレバンク〜クロスモール線",
+"color": "#2b8244",
+"text": "メレバンクとクロスモールを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Mmamabula-Lephalale Railway": {
+"name": "ボツワナ〜レパラーレの石炭の線（計画）",
+"color": "#8a8ab0",
+"text": "ボツワナの石炭を、南アフリカの線につなぐ計画です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Modderpoort–Ladybrand": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Mossel Bay–Klipplaat": {
+"name": "モッセル・ベイ〜ジョージ〜オウツフールン線（モンタギュー峠）",
+"color": "#3a8a7a",
+"text": "「ガーデン・ルート」の海の近くから、モンタギュー峠をこえる線です。クナイスナへの支線を走った蒸気の「オウテニカ・チュー・チョー」は、2006年の大雨で止まりました。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Mount Prospect Tunnel": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Mthatha - Amabele Branch Line": {
+"name": "アマベレ〜ムタタ線",
+"color": "#7a8a4a",
+"text": "東ケープの丘を通って、ムタタへ行く線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"NGR": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Natal Old Main Line": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Nelspruit–Graskop": {
+"name": "ネルスプライト〜フラスコプ線",
+"color": "#38228a",
+"text": "ネルスプライトとフラスコプを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Nelspruit–Plaston": {
+"name": "ネルスプライト〜プラストン線",
+"color": "#924624",
+"text": "ネルスプライトとプラストンを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Northam–Schoongezicht": {
+"name": "ノーサム〜スクーンゲジチト線",
+"color": "#38228a",
+"text": "ノーサムとスクーンゲジチトを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Old Cape Midland Line": {
+"name": "ケープ内陸線の昔の線路",
+"color": "#8a8a7a",
+"text": "ポート・エリザベスからの線の、付けかえで使われなくなった線路です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Old Laingsnek Railway Tunnel": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Old Natal Main Line": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Original Alignment of North Coast Line": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Original Vryheid - Paulpietersburg Alignment": {
+"name": "オリジナル・フリヘイト〜パウルピテルスブルフ・アライメント線",
+"color": "#3e9130",
+"text": "オリジナル・フリヘイトとパウルピテルスブルフ・アライメントを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Orkney–Westleigh": {
+"name": "オークニー〜ウェストル線",
+"color": "#317226",
+"text": "オークニーとウェストルを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Outeniqua Railway (Disused)": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Outenuqua Railway (Disused)": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Paarl–Franschhoek": {
+"name": "パール〜フランスフフク線",
+"color": "#9f2160",
+"text": "パールとフランスフフクを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Pienaarsrivier–Marble Hall": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Pietermaritzburg-Greytown-Kranskop Branch Line": {
+"name": "ピーターマリッツバーグ〜グレータウン〜クランスコプ線",
+"color": "#7a681e",
+"text": "ピーターマリッツバーグとクランスコプを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Pietermaritzburg–Kokstad": {
+"name": "ピーターマリッツバーグ〜コクスタト線",
+"color": "#249252",
+"text": "ピーターマリッツバーグとコクスタトを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Pietermaritzburg–Kranskop": {
+"name": "ピーターマリッツバーグ〜グレータウン〜クランスコプ線",
+"color": "#7a681e",
+"text": "ピーターマリッツバーグとクランスコプを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Port Alfred Railway Line": {
+"name": "ポート・アルフレッド線（廃止）",
+"color": "#5a8a9a",
+"text": "海の町ポート・アルフレッドへ行った線です。1911年に、高い橋から列車が落ちる大きな事故がありました。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Port Shepstone–Harding": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Powervan Mosselbay siding": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pretoria North–Ellisras": {
+"name": "プレトリア・北〜エリスラス線",
+"color": "#2d8959",
+"text": "プレトリア・北とエリスラスを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Pretoria–Magaliesburg": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Queenstown–Tarkastad": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Reunion–Umlazi": {
+"name": "レユニオン〜ウムラジ線",
+"color": "#1c3486",
+"text": "レユニオンとウムラジを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Rossburgh–Cato Ridge (Old Main)": {
+"name": "ロスブルグ〜カト・リッジ線",
+"color": "#1e7a4f",
+"text": "ロスブルグとカト・リッジを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Sandstone Estates Railway": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Schroeders-Bruyns Hill Branch Line": {
+"name": "スフルデルス〜ブルインス・ヒル線",
+"color": "#a82354",
+"text": "スフルデルスとブルインス・ヒルを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Seb's Children's Railway": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Secunda Steamers": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Selati Railway Bridge": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Seymour - Fort Beauford Branch Line": {
+"name": "セイモール〜フォート・ビューフォード線",
+"color": "#9c631b",
+"text": "セイモールとフォート・ビューフォードを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Siding 442704": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Silver Streams-Daniëlskuil (Branch)": {
+"name": "シルバー・ストリームズ〜ダーニエルスカイル線",
+"color": "#a4571d",
+"text": "シルバー・ストリームズとダーニエルスカイルを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Sishen-Saldanha Railway": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Somerset East - Cookhouse Branch Line": {
+"name": "サマセット・イースト〜クックハウス線",
+"color": "#8a8a6a",
+"text": "東ケープの町へ行く支線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"South Western Railway": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Sun City Sky Train": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Swartkops–Klipplaat": {
+"name": "スワルトコプス〜クリプラート線",
+"color": "#8f411e",
+"text": "スワルトコプスとクリプラートを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Town Hill Deviation": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Transnet School of Rail": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Umgeni–Duff's Road": {
+"name": "ウムゲニ〜ドゥフス通り線",
+"color": "#3cad1e",
+"text": "ウムゲニとドゥフス通りを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Umlazi Branch": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Umtentweni–Simuma": {
+"name": "ウムテントゥウェニ〜シムマ線",
+"color": "#6e2a47",
+"text": "ウムテントゥウェニとシムマを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Vaal Reefs Operation Line 5": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vall Reef Operation West Track": {
+"name": "短い線・近道の線（南アフリカ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Vall Reefs Operations Imodi Track": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Vierfontein–Bultfontein": {
+"name": "フィルフォンテイン〜ブルトフォンテイン線",
+"color": "#209776",
+"text": "フィルフォンテインとブルトフォンテインを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Weenen - Estcourt Narrow Gauge Branch Line (\"Cabbage Express\")": {
+"name": "ウィーネン〜エストコート線（キャベツ急行・廃止）",
+"color": "#6a9a4a",
+"text": "野菜を運んだので「キャベツ急行」と呼ばれた、線路の幅610mmの小さな鉄道です。1983年までに終わりました。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Whites–Ancona": {
+"name": "ホワイツ〜アンコナ線",
+"color": "#8a7a4a",
+"text": "自由州の金の鉱山の地方を通る線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Winburg - Theunissen Branch Line": {
+"name": "ウィンブルフ〜テウニセン線",
+"color": "#72265a",
+"text": "ウィンブルフとテウニセンを結んでいた、いまはなくなった線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Windermere–Atlantis": {
+"name": "ウィンダミア〜アトランティス線",
+"color": "#69269b",
+"text": "ウィンダミアとアトランティスを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Winternest–Mabopane": {
+"name": "ウィンテルネスト〜マボパネ線",
+"color": "#32857d",
+"text": "ウィンテルネストとマボパネを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Wolseley–Prince Alfred Hamlet": {
+"name": "ウォルセレイ〜プリンス・アルフレッド・ハムレット線",
+"color": "#a41d57",
+"text": "ウォルセレイとプリンス・アルフレッド・ハムレットを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Wolwehoek–Arlington": {
+"name": "ウォルウェフク〜アーリントン線",
+"color": "#207382",
+"text": "ウォルウェフクとアーリントンを結ぶ線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"Worcester–Mossel Bay": {
+"name": "ウスター〜モッセル・ベイ線",
+"color": "#6a8a3a",
+"text": "海岸の山と小麦畑の間を走る線です。",
+"src": [
+[
+"Rail transport in South Africa - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Africa"
+]
+]
+},
+"old Natal Main Line": {
+"name": "そのほかの廃線（南アフリカ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+}
+},
+"stations": {
+"Pretoria Gautrain Station": {
+"name": "プレトリア・ガウトライン駅"
+},
+"Devenish Street": {
+"name": "デヴェニシュ通り"
+},
+"Hatfield": {
+"name": "ハットフィールド"
+},
+"Loftus Versveldpark": {
+"name": "ロフタス・ヴェルスヴェルドパルク"
+},
+"Rissik": {
+"name": "リシク"
+},
+"Mears Street": {
+"name": "ミアス通り"
+},
+"Walker Street": {
+"name": "ウォーカー通り"
+},
+"Centurion": {
+"name": "センチュリオン"
+},
+"Midrand": {
+"name": "ミッドランド"
+},
+"Kelvin": {
+"name": "ケルヴィン"
+},
+"O.R. Tambo International Airport": {
+"name": "O.R・タンボ・インターナショナル空港"
+},
+"Rhodesfield": {
+"name": "ローデスフィールド"
+},
+"Marlboro": {
+"name": "マルルボロ"
+},
+"Park Station": {
+"name": "パーク駅"
+},
+"Rosebank": {
+"name": "ローズバンク"
+},
+"Sandton": {
+"name": "サントン"
+},
+"Benoudheid": {
+"name": "ベヌデイド"
+},
+"Olifantskop": {
+"name": "オーリファンツコプ"
+},
+"Bosvark": {
+"name": "ボスヴァルク"
+},
+"Perdeberg": {
+"name": "ペルデベルフ"
+},
+"Emmaus": {
+"name": "エマウス"
+},
+"Petrusburg": {
+"name": "ペトルスブルフ"
+},
+"Immigrant": {
+"name": "イミグラント"
+},
+"Vispan": {
+"name": "フィスパン"
+},
+"De Brug": {
+"name": "デ橋"
+},
+"Driekloof": {
+"name": "ドリクローフ"
+},
+"Olienhoutplaat": {
+"name": "オーリンハウトプラート"
+},
+"Kloofeind": {
+"name": "クローフェイント"
+},
+"Kelly's View": {
+"name": "ケリス・ビュー"
+},
+"Haldon": {
+"name": "ハルドン"
+},
+"Sleepdam": {
+"name": "スリープダム"
+},
+"Hamilton": {
+"name": "ハミルトン"
+},
+"Langa": {
+"name": "ランガ"
+},
+"Bonteheuwel": {
+"name": "ボンテヘーウェル"
+},
+"Netreg": {
+"name": "ネトレグ"
+},
+"Heideveld": {
+"name": "ヘイデヴェルド"
+},
+"Kapteinsklip Station": {
+"name": "カプテインスクリプ駅"
+},
+"Lentegeur": {
+"name": "レンテゲウル"
+},
+"Mitchell's Plain": {
+"name": "ミチェルス・プレーン"
+},
+"Nyanga": {
+"name": "ニャンガ"
+},
+"Philippi": {
+"name": "ピリピ"
+},
+"Driefontein": {
+"name": "ドリフォンテイン"
+},
+"Pullenshope": {
+"name": "プレンショペ"
+},
+"Rietkuil": {
+"name": "リトカイル"
+},
+"Britsville": {
+"name": "ブリッツビル"
+},
+"Beaufort West": {
+"name": "ボーフォート・西"
+},
+"Hugo": {
+"name": "フゴ"
+},
+"Lemoen": {
+"name": "レームン"
+},
+"Oloff": {
+"name": "オロフ"
+},
+"Stapelia": {
+"name": "スタペリア"
+},
+"Touwsrivier": {
+"name": "タウスリフィル"
+},
+"Carlton": {
+"name": "カールトン"
+},
+"Conway": {
+"name": "コンウェイ"
+},
+"Drennan": {
+"name": "ドレンナン"
+},
+"Genoegsaam": {
+"name": "ヘヌフサーム"
+},
+"Mortimer": {
+"name": "モルティマー"
+},
+"New Brighton": {
+"name": "ニュー・ブライトン"
+},
+"Nxuba": {
+"name": "ンクスバ"
+},
+"Rosmead": {
+"name": "ロスミード"
+},
+"Swartkops": {
+"name": "スワルトコプス"
+},
+"Sydenham": {
+"name": "シデナム"
+},
+"North End": {
+"name": "北・エンド"
+},
+"Gqeberha": {
+"name": "ケベハ"
+},
+"Cape Town Station": {
+"name": "ケープ・タウン駅"
+},
+"Koeberg Road": {
+"name": "クベルフ通り"
+},
+"Maitland": {
+"name": "メイトランド"
+},
+"Maitland Station": {
+"name": "メイトランド駅"
+},
+"Salt River": {
+"name": "ソルト・リバー"
+},
+"Woodstock": {
+"name": "ウッドストック"
+},
+"Woltemade": {
+"name": "ウォルテマデ"
+},
+"Thornton": {
+"name": "ソーントン"
+},
+"Goodwood Station": {
+"name": "グッドウッド駅"
+},
+"Goodwood": {
+"name": "グッドウッド"
+},
+"Vasco": {
+"name": "ヴァスコ"
+},
+"Elsies River": {
+"name": "エルシエス・リバー"
+},
+"Parow": {
+"name": "パロウ"
+},
+"Tygerberg": {
+"name": "ティヘルベルフ"
+},
+"Bellville": {
+"name": "ベルヴィル"
+},
+"Acacia Park": {
+"name": "アカシア・パーク"
+},
+"Avondale": {
+"name": "アボンデール"
+},
+"Brackenfell": {
+"name": "ブラケンフェル"
+},
+"Century City": {
+"name": "センチュリー・シティ"
+},
+"Dal Josafat": {
+"name": "ダル・ジョサファト"
+},
+"De Grendel": {
+"name": "デ・グレンデル"
+},
+"Eikenfontein": {
+"name": "エイケンフォンテイン"
+},
+"Esplanade": {
+"name": "エスプラネード"
+},
+"Hermon": {
+"name": "ハーモン"
+},
+"Huguenot": {
+"name": "ヒューゲノット"
+},
+"Kentemade": {
+"name": "ケンテマデ"
+},
+"Klapmuts": {
+"name": "クラプムツ"
+},
+"Kraaifontein": {
+"name": "クラーイフォンテイン"
+},
+"Malan": {
+"name": "マラン"
+},
+"Mbekweni": {
+"name": "ンベクウェニ"
+},
+"Monte Vista": {
+"name": "モンテ・ヴィスタ"
+},
+"Muldersvlei": {
+"name": "ムルデルスフレイ"
+},
+"Oosterzee": {
+"name": "ウーステルジー"
+},
+"Paarden Eiland": {
+"name": "パールデン・アイランド"
+},
+"Paarl": {
+"name": "パール"
+},
+"Soetendal": {
+"name": "ステンダル"
+},
+"Stikland": {
+"name": "スティクランド"
+},
+"Wellington": {
+"name": "ウェリントン"
+},
+"Ysterplaat": {
+"name": "イステルプラート"
+},
+"Voëlvlei": {
+"name": "フォーエルフレイ"
+},
+"Gouda": {
+"name": "グダ"
+},
+"Tulbach Road": {
+"name": "トゥルバチ通り"
+},
+"Artois": {
+"name": "アルトイズ"
+},
+"Wolseley": {
+"name": "ウォルセレイ"
+},
+"La Plaisante": {
+"name": "ラ・プライサンテ"
+},
+"Romans Rivier": {
+"name": "ロマンズ・リフィル"
+},
+"Breëriver": {
+"name": "ブリーリヴェル"
+},
+"Botha": {
+"name": "ボータ"
+},
+"Goudini Road": {
+"name": "グディニ通り"
+},
+"Chavonnes": {
+"name": "チャヴォネス"
+},
+"Worcester": {
+"name": "ウスター"
+},
+"De Doorns": {
+"name": "デ・ドールンス"
+},
+"Draai": {
+"name": "ドラーイ"
+},
+"Jan de Boers": {
+"name": "ジャン・ド・ブルス"
+},
+"Quarry": {
+"name": "クワリー"
+},
+"Konstabel": {
+"name": "コンスタベル"
+},
+"Tweedside": {
+"name": "ツイードサイド"
+},
+"Pieter Meintjes": {
+"name": "ピーター・メインチェス"
+},
+"Memorial": {
+"name": "メモリアル"
+},
+"Bantams": {
+"name": "バンタムズ"
+},
+"Skeiding": {
+"name": "スケイディング"
+},
+"Baviaan": {
+"name": "バーフィアーン"
+},
+"Viskuil": {
+"name": "フィスカイル"
+},
+"Laingsburg": {
+"name": "ライングスブルフ"
+},
+"Geelbek": {
+"name": "ギールベク"
+},
+"Vleifontein": {
+"name": "フレイフォンテイン"
+},
+"Ruiterskop": {
+"name": "ライテルスコプ"
+},
+"Wyke": {
+"name": "ワイク"
+},
+"Koup": {
+"name": "クプ"
+},
+"Gemsbok": {
+"name": "ゲムズボック"
+},
+"Antjieskraal": {
+"name": "アンティスクラール"
+},
+"Dwyka": {
+"name": "ドゥイカ"
+},
+"Botesland": {
+"name": "ボーテスランド"
+},
+"Prince Albert Road": {
+"name": "プリンス・アルバート通り"
+},
+"Weltevrede": {
+"name": "ウェルテヴレデ"
+},
+"Zwarts": {
+"name": "ズワルツ"
+},
+"Palmiet": {
+"name": "パルミエト"
+},
+"Kruidfontein": {
+"name": "クライドフォンテイン"
+},
+"Leeu-Gamka": {
+"name": "レーユ・ガムカ"
+},
+"Luttig": {
+"name": "ルティグ"
+},
+"Viviers": {
+"name": "ヴィヴィエルス"
+},
+"Letjiesbos": {
+"name": "レティズボス"
+},
+"Steins": {
+"name": "ステインス"
+},
+"Klipbank": {
+"name": "クリプバングク"
+},
+"Droërivier": {
+"name": "ドローイーリフィル"
+},
+"Acacia": {
+"name": "アカシア"
+},
+"Barnard": {
+"name": "バーナード"
+},
+"Biesiespoort": {
+"name": "ビジスポールト"
+},
+"Brakpoort": {
+"name": "ブラクポールト"
+},
+"De Aar": {
+"name": "デ・アール"
+},
+"De Klerk": {
+"name": "デ・クラーク"
+},
+"Deelfontein": {
+"name": "デールフォンテイン"
+},
+"Die Put": {
+"name": "ディー・プト"
+},
+"Eggoklip": {
+"name": "エホクリプ"
+},
+"Fortrug": {
+"name": "フォートラグ"
+},
+"Ganna": {
+"name": "ガナ"
+},
+"Hazel": {
+"name": "ヘイゼル"
+},
+"Hutchinson": {
+"name": "ハッチンソン"
+},
+"Joen": {
+"name": "ユン"
+},
+"Juk": {
+"name": "ジュク"
+},
+"Kromrivier": {
+"name": "クロムリフィル"
+},
+"Laken": {
+"name": "ラケン"
+},
+"Merriman": {
+"name": "メリマン"
+},
+"Mynfontein": {
+"name": "ミンフォンテイン"
+},
+"Nelspoort": {
+"name": "ネルスポールト"
+},
+"Noblesfontein": {
+"name": "ノブレスフォンテイン"
+},
+"Plaatfontein": {
+"name": "プラートフォンテイン"
+},
+"Renosterkop": {
+"name": "レーノステルコプ"
+},
+"Riem": {
+"name": "リエム"
+},
+"Sterkaar": {
+"name": "ステルカール"
+},
+"Three Sisters": {
+"name": "スリー・シスターズ"
+},
+"Travalia": {
+"name": "トラヴァリア"
+},
+"Verster": {
+"name": "ヴェルステル"
+},
+"Wildebeeste": {
+"name": "ウィルデビーステ"
+},
+"Ysterrante": {
+"name": "イステランテ"
+},
+"Ndabeni": {
+"name": "ンダベニ"
+},
+"Pinelands": {
+"name": "パインランズ"
+},
+"Lavistown": {
+"name": "ラビスタウン"
+},
+"Belhar": {
+"name": "ベルハル"
+},
+"Unibell": {
+"name": "ウニベル"
+},
+"Pentech": {
+"name": "ペンテック"
+},
+"Sarepta": {
+"name": "サレプタ"
+},
+"Wests": {
+"name": "ウェスツ"
+},
+"Island View": {
+"name": "アイランド・ビュー"
+},
+"Fynnlands": {
+"name": "ファインランド"
+},
+"King's Rest": {
+"name": "キングズ・レスト"
+},
+"Wentworth": {
+"name": "ウェントワース"
+},
+"Jacobs": {
+"name": "ジャコブス"
+},
+"Clairwood": {
+"name": "クレアウッド"
+},
+"Camden": {
+"name": "カムデン"
+},
+"Confidence": {
+"name": "コンフィデンス"
+},
+"Ermelo-Suid": {
+"name": "エルメロ・サイト"
+},
+"Kemp": {
+"name": "ケンプ"
+},
+"Mahalumbe": {
+"name": "マハルンベ"
+},
+"Maviristad": {
+"name": "マーフィリスタト"
+},
+"Mkondo": {
+"name": "ムコンド"
+},
+"Ngwempisi": {
+"name": "ングウェンピシ"
+},
+"Panbult": {
+"name": "パンブルト"
+},
+"Piet Retief": {
+"name": "ピート・レティエフ"
+},
+"Sheepmoor": {
+"name": "シェープモール"
+},
+"Wildrand": {
+"name": "ウィルドラント"
+},
+"Witpuntspruit": {
+"name": "ウィトプンツプライト"
+},
+"Dassieshoogte": {
+"name": "ダシスホーフテ"
+},
+"Lenjanedrif": {
+"name": "レニャーネドリフ"
+},
+"Ngogweni": {
+"name": "ンゴグウェニ"
+},
+"Komvoorhoogte": {
+"name": "コムフォールホーフテ"
+},
+"Bloubank": {
+"name": "ブラウバングク"
+},
+"Nhlazatshe": {
+"name": "ンシュラザチェ"
+},
+"Izolof": {
+"name": "イゾロフ"
+},
+"eQwasha": {
+"name": "エクワシャ"
+},
+"uLoliwe": {
+"name": "ウロリウェ"
+},
+"Ulundi": {
+"name": "ウルンディ"
+},
+"iLangakazi": {
+"name": "イランガカジ"
+},
+"iNtshamanzi": {
+"name": "インチャマンジ"
+},
+"eNgolothi": {
+"name": "エンゴロティ"
+},
+"Munywana": {
+"name": "ムニワナ"
+},
+"eMakwazini": {
+"name": "エマクワジニ"
+},
+"iDondotha": {
+"name": "イドンドタ"
+},
+"Cwaka": {
+"name": "クワカ"
+},
+"Kruisplek": {
+"name": "クライスプレク"
+},
+"eLubana": {
+"name": "エルバナ"
+},
+"iSangeyana": {
+"name": "イサンゲヤナ"
+},
+"Zungwini": {
+"name": "ズングイニ"
+},
+"Paulpietersburg": {
+"name": "パウルピテルスブルフ"
+},
+"Moolman": {
+"name": "ムールマン"
+},
+"Dunswart": {
+"name": "ドゥンスワルト"
+},
+"Avenue": {
+"name": "大通り"
+},
+"Northmead": {
+"name": "ノースメッド"
+},
+"Van Ryn": {
+"name": "ファン・リン"
+},
+"Alliance": {
+"name": "アリアンス"
+},
+"Daveyton": {
+"name": "ダバイトン"
+},
+"Brand": {
+"name": "ブラント"
+},
+"Kwaggafontein": {
+"name": "クワハーフォンテイン"
+},
+"Sweetfontein": {
+"name": "スウェートフォンテイン"
+},
+"Van Heerden": {
+"name": "ファン・ヒールデン"
+},
+"Britstown": {
+"name": "ブリットスタウン"
+},
+"Broken Dam": {
+"name": "ブロークン・ダム"
+},
+"Voëlgeraas": {
+"name": "フォーエルヒーラース"
+},
+"Houwater": {
+"name": "ハウアーテル"
+},
+"Minnieskloof": {
+"name": "ミンニスクローフ"
+},
+"Ongers": {
+"name": "オンゲルス"
+},
+"Westway": {
+"name": "ウェストワイ"
+},
+"Sodium": {
+"name": "ソジウム"
+},
+"Omdraaisvlei": {
+"name": "オムドラーイスフレイ"
+},
+"Grootdoring": {
+"name": "フロートーリング"
+},
+"Redlands": {
+"name": "レッドランズ"
+},
+"Karabee": {
+"name": "カラビー"
+},
+"Prieska": {
+"name": "プリスカー"
+},
+"Grovèput": {
+"name": "フローフェプト"
+},
+"Uitspanberg": {
+"name": "アイツパンベルフ"
+},
+"Diklipspoort": {
+"name": "ディクリプスポールト"
+},
+"Fransenhof": {
+"name": "フランセンホフ"
+},
+"Shamley's Farm": {
+"name": "シャムレイス・ファーム"
+},
+"Uitvlug": {
+"name": "アイトフルフ"
+},
+"Draghoender": {
+"name": "ドラフフンデル"
+},
+"Brulpoort": {
+"name": "ブルルポールト"
+},
+"Brakbos": {
+"name": "ブラクボス"
+},
+"Putsonderwater": {
+"name": "プツォンデロワーテル"
+},
+"Sonderpan": {
+"name": "ソンデルパン"
+},
+"Koegrabie": {
+"name": "クフラービ"
+},
+"Boksputs": {
+"name": "ボクスプツ"
+},
+"Oorkruis": {
+"name": "オールクライス"
+},
+"Kleinbegin": {
+"name": "クレインベヒン"
+},
+"Josling": {
+"name": "ジョスリング"
+},
+"Trooilapspan": {
+"name": "トローイラプスパン"
+},
+"Sprigg": {
+"name": "スプリッグ"
+},
+"Louisville Road": {
+"name": "ルイビル通り"
+},
+"Upington": {
+"name": "ウピントン"
+},
+"Hondejag": {
+"name": "ホンデヤフ"
+},
+"Kalksloot": {
+"name": "カルクスルート"
+},
+"Colston": {
+"name": "コルストン"
+},
+"Lutzputs": {
+"name": "ルトズプツ"
+},
+"Toeslaan": {
+"name": "トゥスラーン"
+},
+"Langklip": {
+"name": "ラングクリプ"
+},
+"Naroegas": {
+"name": "ナールハス"
+},
+"Houtkraal": {
+"name": "ハウトクラール"
+},
+"Perdevlei": {
+"name": "ペルデフレイ"
+},
+"Baartman": {
+"name": "バールトマン"
+},
+"Potfontein": {
+"name": "ポトフォンテイン"
+},
+"Kalkbult": {
+"name": "カルクブルト"
+},
+"Poupan": {
+"name": "パウパン"
+},
+"Kraankuil": {
+"name": "クラーングカイル"
+},
+"Wickham": {
+"name": "ウィッカム"
+},
+"Orange River": {
+"name": "オレンジ・リバー"
+},
+"Witput": {
+"name": "ウィトプト"
+},
+"Belmont": {
+"name": "ベルモント"
+},
+"Graspan": {
+"name": "フラスパン"
+},
+"Heuningsneskloof": {
+"name": "ヘーニングスネスクローフ"
+},
+"Klokfontein": {
+"name": "クロクフォンテイン"
+},
+"Modderrivier": {
+"name": "モデリフィル"
+},
+"Spytfontein": {
+"name": "スピトフォンテイン"
+},
+"Beaconsfield": {
+"name": "ビーコンズフィールド"
+},
+"Content": {
+"name": "コンテント"
+},
+"Dronfield": {
+"name": "ドロンフィールド"
+},
+"Kamfersdam": {
+"name": "カムフェルスダム"
+},
+"Kimberley": {
+"name": "キンバリー"
+},
+"Koedoe": {
+"name": "クドゥ"
+},
+"Macfarlane": {
+"name": "マッカーレーン"
+},
+"Riverton": {
+"name": "リバートン"
+},
+"Slypklip": {
+"name": "スリプクリプ"
+},
+"Veertien Strome": {
+"name": "ヴィールティエン・ストローム"
+},
+"Warrenton": {
+"name": "ウォレントン"
+},
+"Windsorton Road": {
+"name": "ウィンソートン通り"
+},
+"Jupiter": {
+"name": "ジュピター"
+},
+"Amatikulu": {
+"name": "アマティクル"
+},
+"Canelands": {
+"name": "キャンランド"
+},
+"Charlottedale": {
+"name": "チャロテデール"
+},
+"Compensation": {
+"name": "コンペンセーション"
+},
+"Darnall": {
+"name": "ダーノーノール"
+},
+"Duff's Road": {
+"name": "ドゥフス通り"
+},
+"Effingham": {
+"name": "エフィンガム"
+},
+"Fairbreeze": {
+"name": "ファイルブリーゼ"
+},
+"Flamingo Heights": {
+"name": "フラミンゴ・ハイツ"
+},
+"Fort Napoleon": {
+"name": "フォート・ナポレオン"
+},
+"Fraser": {
+"name": "フレーザー"
+},
+"Gingindlovu": {
+"name": "ギンギンドロヴ"
+},
+"Gledhow": {
+"name": "グレドウ"
+},
+"Groutville": {
+"name": "グラウトビル"
+},
+"Hudley": {
+"name": "フドレイ"
+},
+"Isithebe": {
+"name": "イシテベ"
+},
+"Kenville": {
+"name": "ケンビル"
+},
+"KwaDukuza": {
+"name": "クワドゥクザ"
+},
+"Magnolia": {
+"name": "マグノリア"
+},
+"Mount Edgecombe": {
+"name": "マウント・エディコンベ"
+},
+"Mtunzini": {
+"name": "ムトゥンジニ"
+},
+"Mzingwenya": {
+"name": "ムジングウェニャ"
+},
+"New Guelderland": {
+"name": "ニュー・ゲルダーランド"
+},
+"Newark": {
+"name": "ニューアーク"
+},
+"Nyaninga": {
+"name": "ニャニンガ"
+},
+"Nyezane": {
+"name": "ニェザネ"
+},
+"Ottawa": {
+"name": "オタワ"
+},
+"Phoenix": {
+"name": "フェニックス"
+},
+"Port Durnford": {
+"name": "ダーンフォード港"
+},
+"Shakaskraal": {
+"name": "シャーカスクラール"
+},
+"Sundumbili": {
+"name": "スンドゥンビリ"
+},
+"Temple": {
+"name": "テンプル"
+},
+"Tinley Manor": {
+"name": "チンレー・マナー"
+},
+"Tongaat": {
+"name": "トンガート"
+},
+"Tongaat Central": {
+"name": "トンガート・中央"
+},
+"Tugela": {
+"name": "トゥゲラ"
+},
+"Umgeni": {
+"name": "ウムゲニ"
+},
+"Umhlali": {
+"name": "ウムシュラリ"
+},
+"Verulam": {
+"name": "ヴェルラム"
+},
+"eNyoni": {
+"name": "エニョニ"
+},
+"Felixton": {
+"name": "フェリクトン"
+},
+"Ninians": {
+"name": "ニニアンス"
+},
+"Empangeni": {
+"name": "エンパンゲニ"
+},
+"Nseleni": {
+"name": "ンセレニ"
+},
+"Mposa": {
+"name": "ンポサ"
+},
+"KwaMbonambi": {
+"name": "クワンボナンビ"
+},
+"Penicuik": {
+"name": "ペニクイク"
+},
+"eSitheza": {
+"name": "エシテザ"
+},
+"Lakeview": {
+"name": "レークビュー"
+},
+"Haig": {
+"name": "ヘイグ"
+},
+"Mtubatuba": {
+"name": "ムトゥバトゥバ"
+},
+"Dukuduku": {
+"name": "ドゥクドゥク"
+},
+"Fernwood": {
+"name": "フェルンウッド"
+},
+"Nyalazi River": {
+"name": "ニャラジ・リバー"
+},
+"Mfekayi": {
+"name": "ムフェカイ"
+},
+"Bushlands": {
+"name": "ブッシュランズ"
+},
+"Ncemane": {
+"name": "ンセマネ"
+},
+"Hluhluwe": {
+"name": "シュルシュルウェ"
+},
+"Ngweni": {
+"name": "ングウェニ"
+},
+"Mhlosinga": {
+"name": "ムシュロシンガ"
+},
+"Bayala": {
+"name": "バヤラ"
+},
+"Sihlepa": {
+"name": "シシュレパ"
+},
+"Mkuze": {
+"name": "ムクゼ"
+},
+"Nkonkoni": {
+"name": "ンコンコニ"
+},
+"Candover": {
+"name": "カンドヴェル"
+},
+"Kingholm": {
+"name": "キンゴルム"
+},
+"Leeuspoor": {
+"name": "レーウスポール"
+},
+"Golela": {
+"name": "ゴレラ"
+},
+"Berea Road": {
+"name": "ベレア通り"
+},
+"Burlington": {
+"name": "バーリントン"
+},
+"Camperdown": {
+"name": "カンペルドウン"
+},
+"Cato Ridge": {
+"name": "カト・リッジ"
+},
+"Cavendish": {
+"name": "カベンディッシュ"
+},
+"Congella": {
+"name": "コンゲラ"
+},
+"Dalbridge": {
+"name": "ダルブリッジ"
+},
+"Dassenhoek": {
+"name": "ダセンフク"
+},
+"Delville Wood": {
+"name": "デルビル・ウッド"
+},
+"Durban": {
+"name": "ダーバン"
+},
+"Georgedale": {
+"name": "ジョージーデール"
+},
+"Hammarsdale": {
+"name": "ハンマースデール"
+},
+"Klaarwater": {
+"name": "クラーロワーテル"
+},
+"Mariannhill": {
+"name": "マリアンニル"
+},
+"Moses Mabhida": {
+"name": "モーゼ・マビダ"
+},
+"Mount Vernon": {
+"name": "マウント・ベルノン"
+},
+"Nshongweni": {
+"name": "ンショングウェニ"
+},
+"Rossburgh": {
+"name": "ロスブルグ"
+},
+"Shallcross": {
+"name": "シャルクロス"
+},
+"Situndu Hills": {
+"name": "シトゥンドゥ・ヒルズ"
+},
+"Thornwood": {
+"name": "ソーンウッド"
+},
+"Umbilo": {
+"name": "ウンビロ"
+},
+"Umlaas Road": {
+"name": "ウムラース通り"
+},
+"kwaNdengezi": {
+"name": "クワンデンゲジ"
+},
+"kwaTandaza": {
+"name": "クワタンダザ"
+},
+"Ashburton": {
+"name": "アッシュバートン"
+},
+"Pentrich": {
+"name": "ペントリチ"
+},
+"Pietermaritzburg": {
+"name": "ピーターマリッツバーグ"
+},
+"Camp": {
+"name": "キャンプ"
+},
+"Rushbrook": {
+"name": "ラッシュブルック"
+},
+"Boughton": {
+"name": "ブートン"
+},
+"Cedara": {
+"name": "セダラ"
+},
+"Merrivale": {
+"name": "メリヴェール"
+},
+"Quail": {
+"name": "クェイル"
+},
+"Fernhill": {
+"name": "ファーンヒル"
+},
+"Tweedie": {
+"name": "ツイーディー"
+},
+"Lions River": {
+"name": "ライオンズ・リバー"
+},
+"Dargle": {
+"name": "ダルグレ"
+},
+"Lidgetton": {
+"name": "リジェットン"
+},
+"Balgowan": {
+"name": "バルゴワン"
+},
+"Holly": {
+"name": "ホリー"
+},
+"Nottingham Road": {
+"name": "ノッティンガム通り"
+},
+"Rosetta": {
+"name": "ロセタ"
+},
+"Mooirivier": {
+"name": "モーイリフィル"
+},
+"New Leigh": {
+"name": "ニュー・リー"
+},
+"Hidcote": {
+"name": "ヒドコテ"
+},
+"Beacon Hill": {
+"name": "ビーコン・ヒル"
+},
+"Chieveley": {
+"name": "チエヴェレイ"
+},
+"Colenso": {
+"name": "コレンソ"
+},
+"Ennersdale": {
+"name": "エナースデール"
+},
+"Estcourt": {
+"name": "エストクルト"
+},
+"Frere": {
+"name": "フリア"
+},
+"Grenford": {
+"name": "グレンフォード"
+},
+"Heavitree": {
+"name": "ヘアヴィトリー"
+},
+"Lowlands": {
+"name": "ローランド"
+},
+"Naval Hill": {
+"name": "ナバル・ヒル"
+},
+"Pieter's": {
+"name": "ピーターズ"
+},
+"Umbulwana": {
+"name": "ウンブロワナ"
+},
+"uMnambithi": {
+"name": "ウムナンビティ"
+},
+"Montclair": {
+"name": "モントクレア"
+},
+"Merebank": {
+"name": "メレバンク"
+},
+"Reunion": {
+"name": "レユニオン"
+},
+"Pelgrim": {
+"name": "ペルグリム"
+},
+"Isipingo": {
+"name": "イシピンゴ"
+},
+"Umbogintwini": {
+"name": "ウンボギントゥイニ"
+},
+"Pahla": {
+"name": "パシュラ"
+},
+"Amanzimtoti": {
+"name": "アマンジムトティ"
+},
+"Doonside": {
+"name": "ドゥンサイド"
+},
+"Warner Beach": {
+"name": "ウォーナー・ビーチ"
+},
+"Winkelspruit": {
+"name": "ウィングケルスプライト"
+},
+"KuGompo City": {
+"name": "クゴンポ・シティ"
+},
+"Southernwood": {
+"name": "サザンウッド"
+},
+"Panmure": {
+"name": "パンムール"
+},
+"Chiselhurst": {
+"name": "チセルハースト"
+},
+"Vincent": {
+"name": "ビンセント"
+},
+"Cambridge": {
+"name": "ケンブリッジ"
+},
+"Highgate": {
+"name": "ハイゲート"
+},
+"Horseshoe": {
+"name": "ホースシュー"
+},
+"Dawn": {
+"name": "ダウン"
+},
+"Wilsonia": {
+"name": "ウィルソニア"
+},
+"Arnoldton": {
+"name": "アーノルドトン"
+},
+"Mtsotso": {
+"name": "ムツォツォ"
+},
+"Mdantsane": {
+"name": "ムダンツァネ"
+},
+"Mount Ruth": {
+"name": "マウント・ルース"
+},
+"Egerton": {
+"name": "エガートン"
+},
+"Fort Jackson": {
+"name": "フォート・ジャクソン"
+},
+"Lonetree": {
+"name": "ロネツリー"
+},
+"Ntabozuko": {
+"name": "ンタボズコ"
+},
+"Blaney": {
+"name": "ブラネー"
+},
+"Merino Vale": {
+"name": "メリノ・ヴェール"
+},
+"Peelton": {
+"name": "ピールトン"
+},
+"Southdown": {
+"name": "サウスダウン"
+},
+"Kei Road": {
+"name": "ケイ通り"
+},
+"Amabele": {
+"name": "アマベレ"
+},
+"Gasela": {
+"name": "ガセラ"
+},
+"Stutterheim": {
+"name": "ストゥテルヘイム"
+},
+"Dohne": {
+"name": "ドフネ"
+},
+"Fort Cunynghame": {
+"name": "フォート・クニンガメ"
+},
+"Toise": {
+"name": "トイセ"
+},
+"Thomas River": {
+"name": "トマス・リバー"
+},
+"Surbiton": {
+"name": "サービトン"
+},
+"Gaika": {
+"name": "ガイカ"
+},
+"Cathcart": {
+"name": "カスカート"
+},
+"Goshen": {
+"name": "ゴシェン"
+},
+"Waqu": {
+"name": "ワクウ"
+},
+"Tylden": {
+"name": "ティルデン"
+},
+"Imvani": {
+"name": "イムヴァニ"
+},
+"Essex": {
+"name": "エセックス"
+},
+"Birch": {
+"name": "バーチ"
+},
+"Komani": {
+"name": "コマニ"
+},
+"Berry Park": {
+"name": "ベリー・パーク"
+},
+"Amberdale": {
+"name": "アンベルデール"
+},
+"Flowers": {
+"name": "フラワーズ"
+},
+"Bowker's Park": {
+"name": "ボウケルス・パーク"
+},
+"Lesseyton": {
+"name": "レッセートン"
+},
+"Bailey": {
+"name": "ベイレー"
+},
+"Bombani": {
+"name": "ボンバニ"
+},
+"Skietfontein": {
+"name": "スキトフォンテイン"
+},
+"Putterskraal": {
+"name": "プッテルスクラール"
+},
+"Sterkstroom": {
+"name": "ステルクストローム"
+},
+"Lower Incline": {
+"name": "ロウアー・インクライン"
+},
+"Syfergat": {
+"name": "シフェルガト"
+},
+"Molteno": {
+"name": "モルテノ"
+},
+"Onverwag": {
+"name": "オンフェロワフ"
+},
+"Stormberg": {
+"name": "ストルムベルフ"
+},
+"Lushof": {
+"name": "ルスホフ"
+},
+"Lower Adamson": {
+"name": "ロウアー・アダムソン"
+},
+"Lalisa": {
+"name": "ラリサ"
+},
+"Burgersdorp": {
+"name": "ブルヘルスドルプ"
+},
+"Dreunberg": {
+"name": "ドレーンベルフ"
+},
+"Osfontein": {
+"name": "オスフォンテイン"
+},
+"Strydom": {
+"name": "ストリドム"
+},
+"Ontspringen": {
+"name": "オンツプリンゲン"
+},
+"Rockleigh": {
+"name": "ロックルー"
+},
+"Knapdaar": {
+"name": "クナプダール"
+},
+"Swaartrek": {
+"name": "スワールトレク"
+},
+"Oudag": {
+"name": "ウダグ"
+},
+"Olive": {
+"name": "オリーブ"
+},
+"Bethulie": {
+"name": "ベトゥリエ"
+},
+"Zwaluw": {
+"name": "ズワルウ"
+},
+"Providence": {
+"name": "プロビデンス"
+},
+"Kirkham": {
+"name": "カーカム"
+},
+"Valley-Dora": {
+"name": "バレー・ドラ"
+},
+"Lynedoch": {
+"name": "リネドチ"
+},
+"Spier": {
+"name": "スピア"
+},
+"Vlottenburg": {
+"name": "フロッテンブルフ"
+},
+"Stellenbosch": {
+"name": "ステレンボッシュ"
+},
+"Du Toit": {
+"name": "ドゥ・トイト"
+},
+"Koelenhof": {
+"name": "クレンホフ"
+},
+"Elsburg": {
+"name": "エルスブルフ"
+},
+"Wadeville": {
+"name": "ウェードヴィル"
+},
+"Katlehong": {
+"name": "カトレホング"
+},
+"Lindela": {
+"name": "リンデラ"
+},
+"Pilot": {
+"name": "パイロット"
+},
+"Kwesine": {
+"name": "クウェシネ"
+},
+"Zonkizizwe": {
+"name": "ゾンキジズウェ"
+},
+"Honesty": {
+"name": "ホーネスティー"
+},
+"Camelford": {
+"name": "カメルフォード"
+},
+"Fendyke": {
+"name": "フェンディケ"
+},
+"Christiana": {
+"name": "チリスティアナ"
+},
+"Kromellenboog": {
+"name": "クローメレンボーフ"
+},
+"Britten": {
+"name": "ブリテン"
+},
+"Maidi": {
+"name": "マイディ"
+},
+"Ferndale": {
+"name": "フェルンデール"
+},
+"Wildhoen": {
+"name": "ウィルドフン"
+},
+"Bloemhof": {
+"name": "ブルムホフ"
+},
+"Grasslands": {
+"name": "グラスランズ"
+},
+"Kingswood": {
+"name": "キングスウッド"
+},
+"Boskuil": {
+"name": "ボスカイル"
+},
+"Makwassie": {
+"name": "マクワシエ"
+},
+"Eersteling": {
+"name": "イールステリング"
+},
+"Stonegate": {
+"name": "ストネガテ"
+},
+"Leeudoringstad": {
+"name": "レーユドーリングスタト"
+},
+"Leeubos": {
+"name": "レーユボス"
+},
+"Harrisburg": {
+"name": "ハリスバーグ"
+},
+"Regina": {
+"name": "レジャイナ"
+},
+"Dean": {
+"name": "ディーン"
+},
+"Lava": {
+"name": "ラヴァ"
+},
+"Ariston": {
+"name": "アリストン"
+},
+"Klerksdorp": {
+"name": "クラークスドープ"
+},
+"Stilfontein": {
+"name": "スティルフォンテイン"
+},
+"Koekemoer": {
+"name": "クケムル"
+},
+"New Machavie": {
+"name": "ニュー・マチャヴィエ"
+},
+"Crescent": {
+"name": "クレセント"
+},
+"Potchefstroom": {
+"name": "ポトヘフストローム"
+},
+"Cachet": {
+"name": "キャッシェ"
+},
+"Safarcamp": {
+"name": "サファルカンプ"
+},
+"Boskop": {
+"name": "ボスコプ"
+},
+"Frederikstad": {
+"name": "フレーディーリクスタト"
+},
+"Gatsrand": {
+"name": "ハツラント"
+},
+"Welverdiend": {
+"name": "ウェルフェルディント"
+},
+"Bank": {
+"name": "バンク"
+},
+"Bosmont": {
+"name": "ボスモント"
+},
+"Braamfontein": {
+"name": "ブラームフォンテイン"
+},
+"Central": {
+"name": "中央"
+},
+"Cleveland": {
+"name": "クリーヴランド"
+},
+"Denver": {
+"name": "デンヴァー"
+},
+"Doornfontein": {
+"name": "ドールンフォンテイン"
+},
+"Driehoek": {
+"name": "ドリフク"
+},
+"Florida": {
+"name": "フロリダ"
+},
+"Geldenhuis": {
+"name": "ヘルデンハイス"
+},
+"Georgina": {
+"name": "ゲオルギナ"
+},
+"Germiston": {
+"name": "ジャーミストン"
+},
+"Hamberg": {
+"name": "ハムベルフ"
+},
+"Homelake": {
+"name": "ホメラケ"
+},
+"Horison": {
+"name": "ホリソン"
+},
+"Industria": {
+"name": "インドゥストリア"
+},
+"Johannesburg Park Station": {
+"name": "ヨハネスブルク・パーク駅"
+},
+"Lanwen": {
+"name": "ラヌウェン"
+},
+"Luipaardsvlei": {
+"name": "ライパールツフレイ"
+},
+"Maizelands": {
+"name": "メイズランド"
+},
+"Maraisburg": {
+"name": "マーライスブルフ"
+},
+"Middelvlei": {
+"name": "ミデルフレイ"
+},
+"Millsite": {
+"name": "ミルシテ"
+},
+"Newclare": {
+"name": "ネウクラレ"
+},
+"Oberholzer": {
+"name": "オベルホルゼル"
+},
+"President": {
+"name": "プレジデント"
+},
+"Princess": {
+"name": "プリンセス"
+},
+"Randfontein": {
+"name": "ランドフォンテイン"
+},
+"Robinson": {
+"name": "ロビンソン"
+},
+"Roodepoort": {
+"name": "ローデポールト"
+},
+"Tooronga": {
+"name": "トゥーロンガ"
+},
+"Unified": {
+"name": "ユニファイド"
+},
+"Vleikop": {
+"name": "フレイコプ"
+},
+"Wes-Rand": {
+"name": "ウェス・ラント"
+},
+"Westbury": {
+"name": "ウェストベリー"
+},
+"Windsor Mine": {
+"name": "ウィンザー鉱山"
+},
+"Witpoortjie": {
+"name": "ウィトポールティ"
+},
+"Dowlish": {
+"name": "ドウリシュ"
+},
+"Jan Kempdorp": {
+"name": "ジャン・ケンプドルプ"
+},
+"Tadcaster": {
+"name": "タドカスター"
+},
+"Hartswater": {
+"name": "ハルツワーテル"
+},
+"Magogong": {
+"name": "マゴゴング"
+},
+"Taung": {
+"name": "タウング"
+},
+"Magopela": {
+"name": "マゴペラ"
+},
+"Pudimoe": {
+"name": "ピュディム"
+},
+"Dry Harts": {
+"name": "ドライ・ハーツ"
+},
+"De Beers": {
+"name": "デ・ビールス"
+},
+"Brussels": {
+"name": "ブラッセルス"
+},
+"Tierkloof": {
+"name": "ティルクローフ"
+},
+"Vryburg": {
+"name": "フリブルフ"
+},
+"Paradise": {
+"name": "パラダイズ"
+},
+"Devondale": {
+"name": "デボンデール"
+},
+"Mnyani": {
+"name": "ムニャニ"
+},
+"Curnow": {
+"name": "カーノー"
+},
+"Kameel": {
+"name": "カーメール"
+},
+"Doornbult": {
+"name": "ドールンブルト"
+},
+"Wirsing": {
+"name": "ワーシング"
+},
+"Rabatho": {
+"name": "ラバト"
+},
+"Madibogo": {
+"name": "マディボゴ"
+},
+"Kraaipan": {
+"name": "クラーイパン"
+},
+"Badibua": {
+"name": "バディブア"
+},
+"Mareetsane": {
+"name": "マリーツァネ"
+},
+"Vryhof": {
+"name": "フリホフ"
+},
+"Madibe": {
+"name": "マディベ"
+},
+"Setlopo": {
+"name": "セトロポ"
+},
+"Angelo": {
+"name": "アンゲロ"
+},
+"Boksburg": {
+"name": "ボクスブルフ"
+},
+"Delmore": {
+"name": "デルモール"
+},
+"East Rand": {
+"name": "東・ラント"
+},
+"Boksburg-Oos": {
+"name": "ボクスブルフ・ウース"
+},
+"Benoni": {
+"name": "ベノニ"
+},
+"New Kleinfontein": {
+"name": "ニュー・クレインフォンテイン"
+},
+"Apex": {
+"name": "アペックス"
+},
+"Anzac": {
+"name": "アンザック"
+},
+"Brakpan": {
+"name": "ブラクパン"
+},
+"Schapenrust": {
+"name": "スカペンルスト"
+},
+"New Era": {
+"name": "ニュー・エラ"
+},
+"Pollak Park": {
+"name": "ポラク・パーク"
+},
+"Springs": {
+"name": "スプリングス"
+},
+"Strubenvale": {
+"name": "ストルベンヴェール"
+},
+"Largo": {
+"name": "ラーゴ"
+},
+"Endicott": {
+"name": "エンディコット"
+},
+"Toevlug": {
+"name": "トゥフルフ"
+},
+"Devon": {
+"name": "デヴォン"
+},
+"Kelty": {
+"name": "ケルティー"
+},
+"Eendrag": {
+"name": "イーンドラグ"
+},
+"Leslie": {
+"name": "レスリー"
+},
+"Oban": {
+"name": "オーバン"
+},
+"Baanbreker": {
+"name": "バーンブレケル"
+},
+"Bethal": {
+"name": "ベタル"
+},
+"Buhrmanskop": {
+"name": "ブッフルマンスコプ"
+},
+"Davel": {
+"name": "ダヴェル"
+},
+"Eerstegeluk": {
+"name": "イールステヘールク"
+},
+"Emma's View": {
+"name": "エマス・ビュー"
+},
+"Frans du Toit": {
+"name": "フランズ・デュ・トイト"
+},
+"Granary": {
+"name": "グラナリ"
+},
+"Kinross": {
+"name": "キンロス"
+},
+"Kippen": {
+"name": "キペン"
+},
+"Klipstapel": {
+"name": "クリプスターペル"
+},
+"Leven": {
+"name": "レーヴェン"
+},
+"Mooisand": {
+"name": "ムーイサンド"
+},
+"Torbanite": {
+"name": "トルバニテ"
+},
+"Trichart": {
+"name": "トリチャルト"
+},
+"Voorslag": {
+"name": "ヴールスラグ"
+},
+"Fonteine": {
+"name": "フォンテイネ"
+},
+"Irene": {
+"name": "イレーネ"
+},
+"Kloofsig": {
+"name": "クローフセフ"
+},
+"Olifantsfontein": {
+"name": "オーリファンツフォンテイン"
+},
+"Pinedene": {
+"name": "ピネデネ"
+},
+"Sportpark": {
+"name": "スポルトパルク"
+},
+"Oakmoor": {
+"name": "オーアクモール"
+},
+"Kaalfontein": {
+"name": "カールフォンテイン"
+},
+"Birchleigh": {
+"name": "バーチレー"
+},
+"Van Riebeeckpark": {
+"name": "ファン・リエビークパルク"
+},
+"Kempton Park": {
+"name": "ケンプトン・パーク"
+},
+"Isando": {
+"name": "イサンド"
+},
+"Elandsfontein": {
+"name": "エーランドスフォンテイン"
+},
+"Ravensklip": {
+"name": "ラーフェンスクリプ"
+},
+"Knights": {
+"name": "ナイツ"
+},
+"Dundee": {
+"name": "ダンディー"
+},
+"Extremity": {
+"name": "エクストレミティー"
+},
+"Malonjeni": {
+"name": "マロンジェニ"
+},
+"Tayside": {
+"name": "テーサイド"
+},
+"Dejagersdrif": {
+"name": "デーヤーヘルズドリフ"
+},
+"Doringberg": {
+"name": "ドーリングベルフ"
+},
+"Kingsley": {
+"name": "キングスレイ"
+},
+"Bloedrivier": {
+"name": "ブルドリフィル"
+},
+"Strathcona": {
+"name": "ストラトコナ"
+},
+"Scheepersnek": {
+"name": "スヘーペルスネク"
+},
+"Stilwater": {
+"name": "スティロワーテル"
+},
+"Tendeka": {
+"name": "テンデカ"
+},
+"Boomlaer": {
+"name": "ブームラエル"
+},
+"Hlobane": {
+"name": "シュロバネ"
+},
+"Hercules": {
+"name": "ハーキュリーズ"
+},
+"Capital Park": {
+"name": "キャピタル・パーク"
+},
+"Deerness": {
+"name": "ディールネス"
+},
+"Gezina": {
+"name": "ゲジナ"
+},
+"Pierneefsrus": {
+"name": "ピルネーフスルス"
+},
+"Queenswood": {
+"name": "クインスウッド"
+},
+"Villieria": {
+"name": "ヴィリエリア"
+},
+"Goudplaas": {
+"name": "ハウドプラース"
+},
+"Baskloof": {
+"name": "バスクローフ"
+},
+"Cordier": {
+"name": "コーディア"
+},
+"Mooketsi": {
+"name": "ムーケツィ"
+},
+"Brandboontjies": {
+"name": "ブランドボーンティス"
+},
+"Witkrans": {
+"name": "ウィトクランス"
+},
+"Duiwelkloof": {
+"name": "ダイウェルクローフ"
+},
+"Westfalia": {
+"name": "ウェストファリア"
+},
+"Politsi": {
+"name": "ポリツィ"
+},
+"Estate": {
+"name": "エステート"
+},
+"Tzaneen": {
+"name": "トザーネーン"
+},
+"Letsie": {
+"name": "レツィエ"
+},
+"Letaba": {
+"name": "レタバ"
+},
+"Orangedene": {
+"name": "オランゲデネ"
+},
+"Mariveni": {
+"name": "マリヴェニ"
+},
+"Lesitele Tank": {
+"name": "レシテレ・タンク"
+},
+"Letsitele": {
+"name": "レツィテレ"
+},
+"Rubbervale": {
+"name": "ラバーヴェール"
+},
+"Gravelotte": {
+"name": "グラヴェロテ"
+},
+"Selatirivier": {
+"name": "セーラーティリフィル"
+},
+"Corundum": {
+"name": "コランダム"
+},
+"Mica": {
+"name": "ミカ"
+},
+"Olifantstenk": {
+"name": "オリファンツテンク"
+},
+"Hoedspruit": {
+"name": "フドスプライト"
+},
+"Drakensig": {
+"name": "ドラーケンセフ"
+},
+"Kapama": {
+"name": "カパマ"
+},
+"Klaserie": {
+"name": "クラセリエ"
+},
+"Acornhoek": {
+"name": "アーコルンフク"
+},
+"Cottondale": {
+"name": "コットンデール"
+},
+"Mbumba": {
+"name": "ンブンバ"
+},
+"Rolle": {
+"name": "ロール"
+},
+"Matshaye": {
+"name": "マチャイェ"
+},
+"Ireagh": {
+"name": "イレアグ"
+},
+"Gutshwa": {
+"name": "グチョワ"
+},
+"Hazyview": {
+"name": "ハザイビュー"
+},
+"Legogote": {
+"name": "レゴゴテ"
+},
+"Mkhuhlu": {
+"name": "ムクシュル"
+},
+"Numbi": {
+"name": "ヌンビ"
+},
+"Hotazel": {
+"name": "ホタゼル"
+},
+"Witloop": {
+"name": "ウィトロープ"
+},
+"Mamathwane": {
+"name": "ママトワネ"
+},
+"Vlermuislaagte": {
+"name": "フレルマイスラーフテ"
+},
+"Wincanton": {
+"name": "ウィンカントン"
+},
+"Mookaneng": {
+"name": "ムーカネング"
+},
+"Lohatlha": {
+"name": "ロハトルハ"
+},
+"Ertsrand": {
+"name": "エルツラント"
+},
+"Glosam": {
+"name": "グロサム"
+},
+"Palingpan": {
+"name": "パーリングパン"
+},
+"Bokkoppie": {
+"name": "ボコピエ"
+},
+"Tsantasabane": {
+"name": "ツァンタサバネ"
+},
+"Blinkklip": {
+"name": "ブリングクリプ"
+},
+"Groenwater": {
+"name": "フルノワーテル"
+},
+"Clifton": {
+"name": "クリフトン"
+},
+"Lime Acres": {
+"name": "ライム・アクレス"
+},
+"Silver Streams": {
+"name": "シルバー・ストリームズ"
+},
+"Trewil": {
+"name": "トレウィル"
+},
+"Ariesfontein": {
+"name": "アーリスフォンテイン"
+},
+"Plateau": {
+"name": "プラテアウ"
+},
+"Koopmansfontein": {
+"name": "コープマンスフォンテイン"
+},
+"Nooibos": {
+"name": "ノーイボス"
+},
+"Olea": {
+"name": "オレア"
+},
+"Kneukel": {
+"name": "クネウケル"
+},
+"Ghaap": {
+"name": "フハープ"
+},
+"Ulco": {
+"name": "ウルコ"
+},
+"Borrelskop": {
+"name": "ボレルスコプ"
+},
+"Gong-Gong": {
+"name": "ゴング・ゴング"
+},
+"Badhope": {
+"name": "バドペ"
+},
+"Diamantoord": {
+"name": "ディアーマントールト"
+},
+"Weir": {
+"name": "ウェア"
+},
+"Rivermead": {
+"name": "リバメッド"
+},
+"Fieldsview": {
+"name": "フィールドズビュー"
+},
+"MacMullins": {
+"name": "マクムリンス"
+},
+"Cowan's Post": {
+"name": "カワンス・ポスト"
+},
+"Buhrmannsdrif": {
+"name": "ブッフルマンズドリフ"
+},
+"Slurry": {
+"name": "スラリー"
+},
+"Seekoei": {
+"name": "セークイ"
+},
+"Ottoshoop": {
+"name": "オトシュープ"
+},
+"Windheuwel": {
+"name": "ウィンドヘーウェル"
+},
+"Buffelshoek": {
+"name": "ブフェルスフク"
+},
+"Sendelingspos": {
+"name": "センデリングスポス"
+},
+"Lucerne": {
+"name": "ルーサン"
+},
+"Zeerust": {
+"name": "ジールスト"
+},
+"Renbaan": {
+"name": "レンバーン"
+},
+"Woodbine": {
+"name": "ウードビネ"
+},
+"Vaalkop": {
+"name": "ファールコプ"
+},
+"Wilgeboomspruit": {
+"name": "ウィルヘボームスプライト"
+},
+"Marico-Wes": {
+"name": "マリコ・ウェス"
+},
+"Groot Marico": {
+"name": "フロート・マリコ"
+},
+"Mangope": {
+"name": "マンゴープ"
+},
+"Vleidraai": {
+"name": "フレイドラーイ"
+},
+"Swartruggens": {
+"name": "スワルトルヘンス"
+},
+"Klipbankfontein": {
+"name": "クリプバングクフォンテイン"
+},
+"Chidima": {
+"name": "チディマ"
+},
+"Koster": {
+"name": "コスター"
+},
+"Skermutseling": {
+"name": "スケルムツェーリング"
+},
+"Dessing": {
+"name": "デシング"
+},
+"Derby": {
+"name": "ダービー"
+},
+"Metz": {
+"name": "メッツ"
+},
+"Syferbult": {
+"name": "シフェルブルト"
+},
+"Vlakdrif": {
+"name": "フラグドリフ"
+},
+"Watershed": {
+"name": "ウォーターシェッド"
+},
+"Seekmore": {
+"name": "シークモレ"
+},
+"Magaliesburg": {
+"name": "マーハーリスブルフ"
+},
+"Moloney": {
+"name": "モロネー"
+},
+"Orient": {
+"name": "オリエント"
+},
+"Tarlton": {
+"name": "タールトン"
+},
+"Battery": {
+"name": "バッテリー"
+},
+"Balfour North": {
+"name": "バルフォー・北"
+},
+"Cedarmont": {
+"name": "セダルモント"
+},
+"Driemanskap": {
+"name": "ドリマンスカプ"
+},
+"Fortuna": {
+"name": "フォルトゥナ"
+},
+"Glenroy": {
+"name": "グレンロイ"
+},
+"Greylingstad": {
+"name": "フレーイリングスタト"
+},
+"Heidelberg": {
+"name": "ヘイデルベルフ"
+},
+"Holmdene": {
+"name": "ホルムデネ"
+},
+"Kaydale": {
+"name": "カイデール"
+},
+"Kraal": {
+"name": "クラール"
+},
+"Mapleton": {
+"name": "マプレトン"
+},
+"Rooikop": {
+"name": "ローイコプ"
+},
+"Sprucewell": {
+"name": "スプルセウェル"
+},
+"Spruytsrus": {
+"name": "スプリュイツルス"
+},
+"Teakworth": {
+"name": "ティークワース"
+},
+"Val": {
+"name": "バル"
+},
+"Elmtree": {
+"name": "エルムトリー"
+},
+"Standerton": {
+"name": "スタンダートン"
+},
+"Firham": {
+"name": "フィルハム"
+},
+"Kromdraai": {
+"name": "クロムドラーイ"
+},
+"Platrand": {
+"name": "プラトラント"
+},
+"Rusthof": {
+"name": "ルストホフ"
+},
+"Koppie Alleen": {
+"name": "コピエ・アレーン"
+},
+"Perdekop": {
+"name": "ペルデコプ"
+},
+"Elandspoort": {
+"name": "エーランドスポールト"
+},
+"Palmford": {
+"name": "パルムフォード"
+},
+"Beechwick": {
+"name": "ビーチュイク"
+},
+"Sandspruit": {
+"name": "サンドスプライト"
+},
+"Alcockspruit": {
+"name": "アルコクスプライト"
+},
+"Ballengeich": {
+"name": "バレンゲイチ"
+},
+"Clontarf": {
+"name": "クロンタルフ"
+},
+"Dannhauser": {
+"name": "ダンハウセル"
+},
+"Danskraal": {
+"name": "ダンスクラール"
+},
+"Elandslaagte": {
+"name": "エーランドスラーフテ"
+},
+"Glencoe": {
+"name": "グレンコー"
+},
+"Hattingsspruit": {
+"name": "ハッティングスプライト"
+},
+"Milnedale": {
+"name": "ミルネデール"
+},
+"Newcastle": {
+"name": "ニューカッスル"
+},
+"Ngagane": {
+"name": "ンガガネ"
+},
+"Pepworth": {
+"name": "ペプワース"
+},
+"Signal Hill": {
+"name": "シグナル・ヒル"
+},
+"Uithoek": {
+"name": "アイトフク"
+},
+"Wallsend": {
+"name": "ウォーセンド"
+},
+"Wasbank": {
+"name": "ワスバンク"
+},
+"Wesselsnek": {
+"name": "ウェセルスネク"
+},
+"Wykom": {
+"name": "ウィコム"
+},
+"Smith's Crossing": {
+"name": "スミス・クロッシング"
+},
+"Walkershoek": {
+"name": "ワルケルスフク"
+},
+"Besters": {
+"name": "ベステルス"
+},
+"Colworth": {
+"name": "コルワース"
+},
+"Brakwal": {
+"name": "ブラクワル"
+},
+"Clove": {
+"name": "クローブ"
+},
+"Van Reenen": {
+"name": "ファン・リーネン"
+},
+"Swinburne": {
+"name": "スインブルネ"
+},
+"Walton": {
+"name": "ウォルトン"
+},
+"Sunnymede": {
+"name": "スニメデ"
+},
+"Harrismith": {
+"name": "ハリスミス"
+},
+"Rivierdraai": {
+"name": "リフィルドラーイ"
+},
+"Breëdal": {
+"name": "ブレーエダル"
+},
+"Aberfeldy": {
+"name": "アベルフェルディ"
+},
+"Chivelston": {
+"name": "チベルストン"
+},
+"Afrikaskop": {
+"name": "アーフリカスコプ"
+},
+"Kersslag": {
+"name": "ケルスラグ"
+},
+"Kransfontein": {
+"name": "クランスフォンテイン"
+},
+"Sherbrooke": {
+"name": "シェルブルーケ"
+},
+"Annandale": {
+"name": "アナンデール"
+},
+"Bethlehem": {
+"name": "ベスレヘム"
+},
+"Langspruit": {
+"name": "ラングスプライト"
+},
+"Meets": {
+"name": "ミーツ"
+},
+"Kriekdraai": {
+"name": "クリグドラーイ"
+},
+"Valsrivier": {
+"name": "ファルスリフィル"
+},
+"Kaallaagte": {
+"name": "カーラーフテ"
+},
+"Ooreenkoms": {
+"name": "ウーリーンコムス"
+},
+"Arlington": {
+"name": "アーリントン"
+},
+"Komspruit": {
+"name": "コムスプライト"
+},
+"Lovat": {
+"name": "ロヴァト"
+},
+"Steynsrus": {
+"name": "ステーインスルス"
+},
+"Oosthuizen": {
+"name": "東ハイゼン"
+},
+"Wonderkop": {
+"name": "ウォンデルコプ"
+},
+"Patrysdraai": {
+"name": "パトリズドラーイ"
+},
+"Featherstone": {
+"name": "フェザーストーン"
+},
+"Gunhill South Yard": {
+"name": "グンヒル・南・操車場"
+},
+"Gunhill": {
+"name": "グンヒル"
+},
+"Vereeniging": {
+"name": "フェリーニヒング"
+},
+"Duncanville": {
+"name": "ダンキャンビル"
+},
+"Leeuhof": {
+"name": "レーユホフ"
+},
+"Kleigrond": {
+"name": "クレイグロンド"
+},
+"Houtkop": {
+"name": "ハウトコプ"
+},
+"Croesus": {
+"name": "クルズス"
+},
+"Kliptown": {
+"name": "クリップタウン"
+},
+"Lenasia": {
+"name": "レナシア"
+},
+"Longdale": {
+"name": "ロングデール"
+},
+"Midway": {
+"name": "ミッドウェー"
+},
+"Mlamlankunzi": {
+"name": "ムラムランクンジ"
+},
+"Nancefield": {
+"name": "ナンスフィールド"
+},
+"New Canada": {
+"name": "ニュー・カナダ"
+},
+"Orlando": {
+"name": "オーランド"
+},
+"Tshiawelo": {
+"name": "チアウェロ"
+},
+"Koringland": {
+"name": "コアリングランド"
+},
+"Sewefontein": {
+"name": "セーウェフォンテイン"
+},
+"Prairie": {
+"name": "プレーリー"
+},
+"Moedig": {
+"name": "ムデフ"
+},
+"Ambleside": {
+"name": "アンブルサイド"
+},
+"Hawerfontein": {
+"name": "ハーウェルフォンテイン"
+},
+"Carolina": {
+"name": "カロライナ"
+},
+"Witrand": {
+"name": "ウィトラント"
+},
+"Albion": {
+"name": "アルビオン"
+},
+"Carlchew": {
+"name": "カルルチェウ"
+},
+"Breyten (BTN)": {
+"name": "ブレイテン"
+},
+"Mahikeng": {
+"name": "マヒケン"
+},
+"Mogosane": {
+"name": "モゴサネ"
+},
+"Ramatlabama": {
+"name": "ラマトラバマ"
+},
+"Hazendal": {
+"name": "ハーゼンダル"
+},
+"Athlone": {
+"name": "アスローン"
+},
+"Crawford": {
+"name": "クローフォード"
+},
+"Lansdowne": {
+"name": "ランスドーン"
+},
+"Wetton": {
+"name": "ウェットン"
+},
+"Ottery": {
+"name": "オテリ"
+},
+"Southfield": {
+"name": "サウスフィールド"
+},
+"Hartbeesspruit": {
+"name": "ハルトベースプライト"
+},
+"Goudryk": {
+"name": "ハウドリク"
+},
+"Westonaria": {
+"name": "ウェストナリア"
+},
+"Suurbekom": {
+"name": "シュルベコム"
+},
+"Goudeon": {
+"name": "グデオン"
+},
+"Waterworks": {
+"name": "ウォーターワークス"
+},
+"Cliffdale": {
+"name": "クリフデール"
+},
+"Naledi": {
+"name": "ナレディ"
+},
+"Merafe": {
+"name": "メラフェ"
+},
+"Inhlazane": {
+"name": "インシュラザネ"
+},
+"Ikwezi": {
+"name": "イクウェジ"
+},
+"Dube": {
+"name": "デューブ"
+},
+"Phefeni": {
+"name": "ペフェニ"
+},
+"Phomolong": {
+"name": "ポモロング"
+},
+"Mzimhlope": {
+"name": "ムジムシュロペ"
+},
+"Agtertang": {
+"name": "アグテルタング"
+},
+"Arundel": {
+"name": "アルンデル"
+},
+"Bekkersfontein": {
+"name": "ベッケルスフォンテイン"
+},
+"Besembos": {
+"name": "ベセンボス"
+},
+"Colesberg": {
+"name": "コーレスベルフ"
+},
+"Donkerpoort": {
+"name": "ドングケルポールト"
+},
+"Driekuil": {
+"name": "ドリカイル"
+},
+"Edenburg": {
+"name": "エーデンブルフ"
+},
+"Elstow": {
+"name": "エルストウ"
+},
+"Ferreira": {
+"name": "フェレイラ"
+},
+"Haredale": {
+"name": "ハーデーデール"
+},
+"Hertzberg": {
+"name": "ヘルツベルフ"
+},
+"Hugoslaagte": {
+"name": "ヒュホスラーフテ"
+},
+"Joubert": {
+"name": "ジューバート"
+},
+"Kaalspruit": {
+"name": "カールスプライト"
+},
+"Krugers": {
+"name": "クルゲルス"
+},
+"Landmeter": {
+"name": "ランドメテル"
+},
+"Lofter": {
+"name": "ロフテル"
+},
+"Merinorant": {
+"name": "メリノラント"
+},
+"Norvalspont": {
+"name": "ノルヴァルスポント"
+},
+"Pauling": {
+"name": "ポーリング"
+},
+"Plewman": {
+"name": "プレウマン"
+},
+"Pompie": {
+"name": "ポンピエ"
+},
+"Priors": {
+"name": "プライオース"
+},
+"Rietwater": {
+"name": "リトワーテル"
+},
+"Springfontein": {
+"name": "スプリングフォンテイン"
+},
+"Tierpoort": {
+"name": "ティルポールト"
+},
+"Trompsburg": {
+"name": "トロンプスブルフ"
+},
+"Verligtinh": {
+"name": "ヴェルリグティンフ"
+},
+"Waterplas": {
+"name": "ワテルプラス"
+},
+"Wurasoord": {
+"name": "ウュラーゾールト"
+},
+"Bloemfontein": {
+"name": "ブルームフォンテーン"
+},
+"De Bloem": {
+"name": "デ・ブルム"
+},
+"Van Tonder": {
+"name": "ファン・トンデル"
+},
+"Glen": {
+"name": "グレン"
+},
+"Alleman": {
+"name": "アルマン"
+},
+"Brandfort": {
+"name": "ブランドフォルト"
+},
+"Houtenbeck": {
+"name": "ハウテンベク"
+},
+"Eensgevonden": {
+"name": "イーンスゲヴォンデン"
+},
+"Vetrivier": {
+"name": "フェトリフィル"
+},
+"Theunissen": {
+"name": "テウニセン"
+},
+"Theron": {
+"name": "セロン"
+},
+"Welgeleë": {
+"name": "ウェルヘレーエ"
+},
+"Cronnel": {
+"name": "クロネル"
+},
+"Virginia": {
+"name": "バージニア"
+},
+"Kalkvlakte": {
+"name": "カルクフラクテ"
+},
+"Whites": {
+"name": "ホワイトス"
+},
+"Hennenman": {
+"name": "ヘネンマン"
+},
+"Holfontein": {
+"name": "ホルフォンテイン"
+},
+"Geneva": {
+"name": "ゲネヴァ"
+},
+"Bosrand": {
+"name": "ボスラント"
+},
+"Kroonstad": {
+"name": "クローンスタト"
+},
+"Jordaan": {
+"name": "ヨルダーン"
+},
+"Westleigh": {
+"name": "ウェストル"
+},
+"Amerika": {
+"name": "アメリカ"
+},
+"Verbetering": {
+"name": "ヴェルベテリング"
+},
+"Heuningspruit": {
+"name": "ヘーニングスプライト"
+},
+"Serfontein": {
+"name": "セルフォンテイン"
+},
+"Rooiwal": {
+"name": "ローヨワル"
+},
+"Koppies": {
+"name": "コピエス"
+},
+"Leeustroom": {
+"name": "レーウストローム"
+},
+"Greenlands": {
+"name": "グリーンランズ"
+},
+"Dover": {
+"name": "ドーバー"
+},
+"Ywer": {
+"name": "イウェル"
+},
+"Wolwehoek": {
+"name": "ウォルウェフク"
+},
+"Sasolburg": {
+"name": "サーゾルブルフ"
+},
+"Viljoensdrif": {
+"name": "フィリュンズドリフ"
+},
+"Alloy": {
+"name": "アロイ"
+},
+"Redan": {
+"name": "レダン"
+},
+"Kookrus": {
+"name": "コークルス"
+},
+"Meyerton": {
+"name": "マイヤートン"
+},
+"Henley on Klip": {
+"name": "ヘンリー・オン・クリプ"
+},
+"Daleside": {
+"name": "ダレサイド"
+},
+"Skansdam": {
+"name": "スカンスダム"
+},
+"Kliprivier": {
+"name": "クリプリフィル"
+},
+"Randwater": {
+"name": "ランドワーテル"
+},
+"Angus": {
+"name": "アングス"
+},
+"Mpilisweni": {
+"name": "ンピリスウェニ"
+},
+"Natalspruit": {
+"name": "ナータルスプライト"
+},
+"Union": {
+"name": "ユニオン"
+},
+"Wattles": {
+"name": "ワトルズ"
+},
+"Dallas": {
+"name": "ダラス"
+},
+"Rietvleirus": {
+"name": "リトフレイルス"
+},
+"Hamelfontein": {
+"name": "ハーメルフォンテイン"
+},
+"Halfgewonnen": {
+"name": "ハルフゲウォネン"
+},
+"Halfgewonnen (HWN)": {
+"name": "ハルフゲウォネン"
+},
+"Blinkpan": {
+"name": "ブリングクパン"
+},
+"Broodsnyersplaas": {
+"name": "ブロードスニエルスプラース"
+},
+"Kromklip": {
+"name": "クロムクリプ"
+},
+"Saaiwater": {
+"name": "サーヨワーテル"
+},
+"Stock Road": {
+"name": "ストック通り"
+},
+"Mandalay": {
+"name": "マンダレイ"
+},
+"Nolungile": {
+"name": "ノルンギレ"
+},
+"Chris Hani": {
+"name": "クリス・ハニ"
+},
+"Khayelitsha": {
+"name": "カエリチャ"
+},
+"Kuyasa": {
+"name": "クヤサ"
+},
+"Nonkqubela": {
+"name": "ノンクウベラ"
+},
+"Eagle's Crag": {
+"name": "イーグルズ・クラグ"
+},
+"Boesmanspoort": {
+"name": "ブスマンスポールト"
+},
+"Verby": {
+"name": "ヴェルビ"
+},
+"Paterson": {
+"name": "パターソン"
+},
+"Aloes": {
+"name": "アールス"
+},
+"Grassridge": {
+"name": "グラスリッジ"
+},
+"Tankatara": {
+"name": "タンカタラ"
+},
+"Doringkom": {
+"name": "ドリングコム"
+},
+"Barkly Bridge": {
+"name": "バルクリ橋"
+},
+"Mimosa": {
+"name": "ミモサ"
+},
+"Groenheuwels": {
+"name": "フルンヘーウェルス"
+},
+"Addo": {
+"name": "アド"
+},
+"Woodlands": {
+"name": "ウッドランド"
+},
+"Coerney": {
+"name": "クルネイ"
+},
+"Lendlovu": {
+"name": "レンドロヴ"
+},
+"Saltaire": {
+"name": "ソルテア"
+},
+"Aalwynpoort": {
+"name": "アールインポールト"
+},
+"Kommadagga": {
+"name": "コマダガ"
+},
+"Ripon": {
+"name": "リポン"
+},
+"Klein-Vis": {
+"name": "クレイン・ビス"
+},
+"Sheldon": {
+"name": "シェルドン"
+},
+"Middleton": {
+"name": "ミドルトン"
+},
+"Harefield": {
+"name": "ヘアフィールド"
+},
+"Long Hope": {
+"name": "ロング・ホープ"
+},
+"Golden Valley": {
+"name": "ゴールデン・バレー"
+},
+"Cookhouse": {
+"name": "クークセ"
+},
+"Slagtersnek": {
+"name": "スラフテルスネク"
+},
+"Thorngrove": {
+"name": "ソーングローブ"
+},
+"Klipfontein": {
+"name": "クリプフォンテイン"
+},
+"Witmos": {
+"name": "ウィトモス"
+},
+"Nelland": {
+"name": "ネランド"
+},
+"Limebank": {
+"name": "リメバンク"
+},
+"Halesowen": {
+"name": "ヘイルズオーウェン"
+},
+"Scanlen": {
+"name": "スカンレン"
+},
+"Marlow": {
+"name": "マーロウ"
+},
+"Kaptein": {
+"name": "カプテイン"
+},
+"Baroda": {
+"name": "バロダ"
+},
+"Knutsford": {
+"name": "ナッツフォード"
+},
+"Visrivier": {
+"name": "フィスリフィル"
+},
+"Cypress Grove": {
+"name": "サイプレス・グローヴ"
+},
+"Glenheath": {
+"name": "グレンヘス"
+},
+"Tafelberg": {
+"name": "ターフェルベルフ"
+},
+"Collett": {
+"name": "コレット"
+},
+"Evendowns": {
+"name": "エヴェンドウンス"
+},
+"Bangor": {
+"name": "バンガー"
+},
+"Flonker": {
+"name": "フロンケル"
+},
+"Sherborne": {
+"name": "シャーボーン"
+},
+"Ludlow": {
+"name": "ラドロー"
+},
+"Barredeel": {
+"name": "バレデール"
+},
+"Noupoort": {
+"name": "ナウポールト"
+},
+"Carolus": {
+"name": "カロラス"
+},
+"Wildfontein": {
+"name": "ウィルドフォンテイン"
+},
+"Dwaal": {
+"name": "ドワール"
+},
+"Linde": {
+"name": "ラインド"
+},
+"Hanover Road": {
+"name": "ハノーバー通り"
+},
+"Frans": {
+"name": "フランズ"
+},
+"Taaibos": {
+"name": "ターイボス"
+},
+"Burgervilleweg": {
+"name": "ブルヘルフィレウェフ"
+},
+"Riet": {
+"name": "リエト"
+},
+"Bletterman": {
+"name": "ブレテルマン"
+},
+"Tarentaal": {
+"name": "ターレンタール"
+},
+"Klipdrif": {
+"name": "クリプドリフ"
+},
+"Loopspruit": {
+"name": "ロープスプライト"
+},
+"Enselspruit": {
+"name": "エンセルスプライト"
+},
+"Fochville": {
+"name": "フォッチビル"
+},
+"Raathsvlei": {
+"name": "ラーツフレイ"
+},
+"Van der Bijl": {
+"name": "ファン・ダー・ベイル"
+},
+"Bon Accord": {
+"name": "ボン・アコード"
+},
+"Pretoria-Noord": {
+"name": "プレトリア・北"
+},
+"Pyramid": {
+"name": "ピラミッド"
+},
+"Hammanskraal": {
+"name": "ハンマンスクラール"
+},
+"Bosplaas": {
+"name": "ボスプラース"
+},
+"Maubane": {
+"name": "マウバネ"
+},
+"Pienaarsrivier": {
+"name": "ピナールスリフィル"
+},
+"Tokomane": {
+"name": "トコマネ"
+},
+"Radium": {
+"name": "ラジウム"
+},
+"Codrington": {
+"name": "コドリントン"
+},
+"Willem": {
+"name": "ウィレム"
+},
+"Bela Bela": {
+"name": "ベラ・ベラ"
+},
+"Buyskop": {
+"name": "ビュイスコプ"
+},
+"Eersbewoond": {
+"name": "イールズベウォーント"
+},
+"Jantingh": {
+"name": "ジャンティング"
+},
+"Keespoort": {
+"name": "ケースポールト"
+},
+"Nylstroom": {
+"name": "ニルストローム"
+},
+"Jasper": {
+"name": "ジャスパー"
+},
+"Middelfontein": {
+"name": "ミデルフォンテイン"
+},
+"Boekenhout": {
+"name": "ブケンハウト"
+},
+"Ypres": {
+"name": "イプレス"
+},
+"Naboomspruit": {
+"name": "ナーボームスプライト"
+},
+"Tobias": {
+"name": "トビアス"
+},
+"Haakdoring": {
+"name": "ハーグドーリング"
+},
+"Drummondlea": {
+"name": "ドルモンドレア"
+},
+"Mokopane": {
+"name": "モコパネ"
+},
+"Uitloop": {
+"name": "アイトロープ"
+},
+"Opblaas": {
+"name": "オプブラース"
+},
+"Lunsklip": {
+"name": "ルンスクリプ"
+},
+"Geyser": {
+"name": "ギーザー"
+},
+"Sandrivier": {
+"name": "サンドリフィル"
+},
+"Eerstegoud": {
+"name": "イールステハウト"
+},
+"Polokwane Train Station": {
+"name": "ポロクワネ・トレイン駅"
+},
+"Ladanna": {
+"name": "ラダナ"
+},
+"Nico": {
+"name": "ニコ"
+},
+"Matiaalla": {
+"name": "マーシャーラー"
+},
+"Andique": {
+"name": "アンディクウェ"
+},
+"Cottage": {
+"name": "コッテージ"
+},
+"Matsusa": {
+"name": "マツサ"
+},
+"Solomondale": {
+"name": "ソロモンデール"
+},
+"Bosbult": {
+"name": "ボスブルト"
+},
+"Dikgale": {
+"name": "ディクガレ"
+},
+"Ramothola": {
+"name": "ラモトラ"
+},
+"Koper": {
+"name": "コーパー"
+},
+"Munnik": {
+"name": "ムニク"
+},
+"Radikofi": {
+"name": "ラディコフィ"
+},
+"Groenbult": {
+"name": "フルンブルト"
+},
+"Soekmekaar": {
+"name": "スクメカール"
+},
+"Groot-Spelonke": {
+"name": "フロート・スペロンケ"
+},
+"Mannamead": {
+"name": "マナメッド"
+},
+"Bandelierkop": {
+"name": "バンデリルコプ"
+},
+"Granite": {
+"name": "グラニット"
+},
+"Madombidzha": {
+"name": "マドンビズハ"
+},
+"Louis Trichardt": {
+"name": "ラウイス・トリチャルドト"
+},
+"Schoemansdal": {
+"name": "スフマンズダル"
+},
+"Cilliersrus": {
+"name": "シリルスルス"
+},
+"Mara": {
+"name": "マラ"
+},
+"Phareng": {
+"name": "パレング"
+},
+"Waterpoort": {
+"name": "ワーテルポールト"
+},
+"Baobab": {
+"name": "バオバブ"
+},
+"Hardepad": {
+"name": "ハルデパド"
+},
+"Pylkop": {
+"name": "ピルコプ"
+},
+"Huntleigh": {
+"name": "ハントル"
+},
+"Mopane": {
+"name": "モパネ"
+},
+"Lilliput": {
+"name": "リリプト"
+},
+"Skelmwater": {
+"name": "スケルモワーテル"
+},
+"Kamkusi": {
+"name": "カムクシ"
+},
+"Beit Bridge": {
+"name": "ベイト橋"
+},
+"Pretoria": {
+"name": "プレトリア"
+},
+"Barracks": {
+"name": "バラックス"
+},
+"Pretoria-Wes": {
+"name": "プレトリア・ウェス"
+},
+"Schuttestraat": {
+"name": "スフッテストラート"
+},
+"Golf": {
+"name": "ゴルフ"
+},
+"Bantule": {
+"name": "バントゥレ"
+},
+"Technikon Rant": {
+"name": "テチニコン・ラント"
+},
+"Daspoort": {
+"name": "ダスポールト"
+},
+"Mountain View": {
+"name": "マウンテン・ビュー"
+},
+"Wonderboom": {
+"name": "ウォンデルブーム"
+},
+"Ga-Rankuwa": {
+"name": "ガ・ランクワ"
+},
+"Hornsnek": {
+"name": "ホルンスネク"
+},
+"Lynross": {
+"name": "リンロス"
+},
+"Medunsa": {
+"name": "メドゥンサ"
+},
+"Rosslyn": {
+"name": "ロスリン"
+},
+"Taillardshoop": {
+"name": "タイラルドシュープ"
+},
+"Wildebeesthoek": {
+"name": "ウィルデベーストゥク"
+},
+"Winternest": {
+"name": "ウィンテルネスト"
+},
+"Wolmerton": {
+"name": "ウルマートン"
+},
+"Airlie": {
+"name": "エアリー"
+},
+"Alkmaar": {
+"name": "アルクマール"
+},
+"Althorpe": {
+"name": "アルトルペ"
+},
+"Bergendal": {
+"name": "ベルヘンダル"
+},
+"Boulders": {
+"name": "ボルダーズ"
+},
+"Broham": {
+"name": "ブロハム"
+},
+"Dalmanutha": {
+"name": "ダルマヌタ"
+},
+"Elandshoek": {
+"name": "エーランドスフク"
+},
+"Fairview": {
+"name": "フェアビュー"
+},
+"Goedgeluk": {
+"name": "フドヘルク"
+},
+"Gorge": {
+"name": "ゴージ"
+},
+"Hectorspruit": {
+"name": "ヘクトルスプライト"
+},
+"Hemlock": {
+"name": "ヘムロック"
+},
+"Heysford": {
+"name": "ヘイスフォード"
+},
+"Kaapmuiden": {
+"name": "カープマイデン"
+},
+"Karino": {
+"name": "カリノ"
+},
+"Krokodilpoort": {
+"name": "クローコーディルポールト"
+},
+"Machadodorp": {
+"name": "マハードードルプ"
+},
+"Magnesite": {
+"name": "マグネサイト"
+},
+"Malalane": {
+"name": "マララネ"
+},
+"Mataffin": {
+"name": "マタフィン"
+},
+"Mayfern": {
+"name": "マイフェルン"
+},
+"Mbombela": {
+"name": "ンボンベラ"
+},
+"Ngodwana": {
+"name": "ンゴドワナ"
+},
+"Ondervalle": {
+"name": "オンデルヴァレ"
+},
+"Reception": {
+"name": "レセプション"
+},
+"Rivulets": {
+"name": "リヴレツ"
+},
+"Rockvale": {
+"name": "ロックヴェール"
+},
+"Schagen": {
+"name": "スカゲン"
+},
+"Sycamore": {
+"name": "シカモール"
+},
+"Waterval Boven": {
+"name": "ワテルヴァル・ボブン"
+},
+"Waterval-Onder": {
+"name": "ワテルヴァル・オンダー"
+},
+"West Taffin": {
+"name": "西・タフィン"
+},
+"eMakhazeni": {
+"name": "エマカゼニ"
+},
+"Sunbury": {
+"name": "スンブリ"
+},
+"Spoelpan": {
+"name": "スプルパン"
+},
+"Arnot": {
+"name": "アーノット"
+},
+"Casshome": {
+"name": "カスショメ"
+},
+"Pan": {
+"name": "パン"
+},
+"Derwent": {
+"name": "ダーウェント"
+},
+"Middelburg": {
+"name": "ミデルブルフ"
+},
+"Uitkyk": {
+"name": "アイトキク"
+},
+"Hillside": {
+"name": "ヒルサイド"
+},
+"Olifantsrivier": {
+"name": "オーリファンツリフィル"
+},
+"Emalahleni": {
+"name": "エマラシュレニ"
+},
+"Skoongesig": {
+"name": "スコーンヘーゼフ"
+},
+"Clewer": {
+"name": "クレウェル"
+},
+"Wakefield": {
+"name": "ウェイクフィールド"
+},
+"Balmoral": {
+"name": "バルモラル"
+},
+"Crown Douglas": {
+"name": "クラウン・ダグラス"
+},
+"Bronkhorstspruit": {
+"name": "ブロングクホルスツプライト"
+},
+"Elandsrivier": {
+"name": "エーランドスリフィル"
+},
+"Rayton": {
+"name": "レイトン"
+},
+"Van der Merwe": {
+"name": "ファン・ダー・マーウ"
+},
+"Panpoort": {
+"name": "パンポールト"
+},
+"Pienaarspoort": {
+"name": "ピナールスポールト"
+},
+"Greenview": {
+"name": "グリーンビュー"
+},
+"Mamelodi Gardens": {
+"name": "マメロディ・ガーデンズ"
+},
+"Denneboom": {
+"name": "デネブーム"
+},
+"Eersterust": {
+"name": "イールスティールスト"
+},
+"Koedoespoort": {
+"name": "クドゥスポールト"
+},
+"Silverton": {
+"name": "シルバートン"
+},
+"Waltloo": {
+"name": "ワルトルー"
+},
+"Saulsville": {
+"name": "ソールスビル"
+},
+"Atteridgeville": {
+"name": "アテリジュービル"
+},
+"Kalafong": {
+"name": "カラフォング"
+},
+"Cor Delfos": {
+"name": "コー・デルフォス"
+},
+"Elektro": {
+"name": "エレクトロ"
+},
+"Rebecca": {
+"name": "レベカ"
+},
+"Onderstepoort": {
+"name": "オンデルステーポールト"
+},
+"Dam": {
+"name": "ダム"
+},
+"Pyramid South": {
+"name": "ピラミッド・南"
+},
+"Voëlfontein": {
+"name": "フォーエルフォンテイン"
+},
+"Glencairn": {
+"name": "グレンケアン"
+},
+"Sunny Cove": {
+"name": "サニー・カブ"
+},
+"Fish Hoek": {
+"name": "フィッシュ・フク"
+},
+"Kalk Bay": {
+"name": "コーク・ベイ"
+},
+"St James": {
+"name": "セント・ジェームズ"
+},
+"Muizenberg": {
+"name": "マイゼンベルフ"
+},
+"False Bay": {
+"name": "ファルス・ベイ"
+},
+"Lakeside": {
+"name": "レイクサイド"
+},
+"Steenberg": {
+"name": "ステーンベルフ"
+},
+"Retreat": {
+"name": "リトリート"
+},
+"Heathfield": {
+"name": "ヒースフィールド"
+},
+"Diep River": {
+"name": "ディープ・リバー"
+},
+"Steurhof": {
+"name": "ステールホフ"
+},
+"Plumstead": {
+"name": "プルムステアド"
+},
+"Wittebome": {
+"name": "ウィッテボーメ"
+},
+"Wynberg": {
+"name": "ウィンベルフ"
+},
+"Kenilworth": {
+"name": "ケニルワース"
+},
+"Harfield Road": {
+"name": "ハーフィールド通り"
+},
+"Claremont": {
+"name": "クレアモント"
+},
+"Newlands": {
+"name": "ニューランズ"
+},
+"Rondebosch": {
+"name": "ロンデボス"
+},
+"Mowbray": {
+"name": "モーブレー"
+},
+"Observatory": {
+"name": "オブザーバトリー"
+},
+"Erts": {
+"name": "エルツ"
+},
+"Vrolik": {
+"name": "ヴロリク"
+},
+"Witpan": {
+"name": "ウィトパン"
+},
+"Rooilyf": {
+"name": "ローイリフ"
+},
+"Rugseer": {
+"name": "ルグシール"
+},
+"Kenhardt": {
+"name": "ケンハルドト"
+},
+"Kolke": {
+"name": "コルケ"
+},
+"Dagab": {
+"name": "ダガブ"
+},
+"Halfweg": {
+"name": "ハルフウェフ"
+},
+"Commissioner's Pan": {
+"name": "コミッショナーズ・パン"
+},
+"Sous": {
+"name": "サウス"
+},
+"De Kop": {
+"name": "デ・コプ"
+},
+"Kanakies": {
+"name": "カナキエス"
+},
+"Saggiesberg": {
+"name": "サヒスベルフ"
+},
+"Knersvlakte": {
+"name": "クネルスフラクテ"
+},
+"Bamboesbaai": {
+"name": "バンブズバーイ"
+},
+"Kreefbaai": {
+"name": "クレーフバーイ"
+},
+"Dwarskersbos": {
+"name": "ドワルスケルズボス"
+},
+"Salkor": {
+"name": "サルコル"
+},
+"Nigel": {
+"name": "ニゲル"
+},
+"Servaas": {
+"name": "セルファース"
+},
+"Sub-Nigel": {
+"name": "サブ・ニゲル"
+},
+"Dunnottar": {
+"name": "ドゥノタル"
+},
+"Road bend": {
+"name": "ベンド通り"
+},
+"Struisbult": {
+"name": "ストライズブルト"
+},
+"Daggafontein": {
+"name": "ダハーフォンテイン"
+},
+"Selpark": {
+"name": "セルパルク"
+},
+"Blackhill": {
+"name": "ブラックヒル"
+},
+"Aarville": {
+"name": "アールフィレ"
+},
+"Ogies": {
+"name": "オギエス"
+},
+"Arbor": {
+"name": "アーバー"
+},
+"Argent": {
+"name": "アージェント"
+},
+"Delmas": {
+"name": "デルマス"
+},
+"Sundra": {
+"name": "スンドラ"
+},
+"Welgedag": {
+"name": "ウェルヘダフ"
+},
+"Strand": {
+"name": "ストラント"
+},
+"Rysmierbult": {
+"name": "リスミエルブルト"
+},
+"Buckingham": {
+"name": "バッキンガム"
+},
+"Gromofont": {
+"name": "グロモフォント"
+},
+"Nolte": {
+"name": "ノルト"
+},
+"Ventersdorp": {
+"name": "フェンテルスドルプ"
+},
+"Ratsagae": {
+"name": "ラツァガエ"
+},
+"Makokskraal": {
+"name": "マーコクスクラール"
+},
+"Gatiep": {
+"name": "ガティエプ"
+},
+"Bodenstein": {
+"name": "ボデンステイン"
+},
+"Tatodi": {
+"name": "タトディ"
+},
+"Coligny": {
+"name": "コリグニ"
+},
+"Syferpan": {
+"name": "シフェルパン"
+},
+"Halfpad": {
+"name": "ハルフパド"
+},
+"Rietgat": {
+"name": "リエトガト"
+},
+"Anglo Alpha": {
+"name": "アングロ・アルファ"
+},
+"Lottie": {
+"name": "ロッティ"
+},
+"Lichtenburg": {
+"name": "リフテンブルフ"
+},
+"Mutual": {
+"name": "ミュチュアル"
+},
+"Hermitage": {
+"name": "ハーミテージ"
+},
+"Selborne": {
+"name": "セルボルネ"
+},
+"Aranmor": {
+"name": "アランモル"
+},
+"Sunland": {
+"name": "サンランド"
+},
+"Summerville": {
+"name": "サマービル"
+},
+"Dunbrody": {
+"name": "ドゥンブロディ"
+},
+"Marshgrove": {
+"name": "マーシグローブ"
+},
+"Strathsomers": {
+"name": "ストラツォメルス"
+},
+"Lindores": {
+"name": "リンドレス"
+},
+"Sunnybank": {
+"name": "スニバンク"
+},
+"Nqweba": {
+"name": "クウェバ"
+},
+"Gosforth Park": {
+"name": "ゴスフォルト・パーク"
+},
+"Alberton": {
+"name": "アルバートン"
+},
+"Renken": {
+"name": "レンケン"
+},
+"Beach Terminus": {
+"name": "ビーチ・ターミナル"
+},
+"Bomela": {
+"name": "ボメラ"
+},
+"Izotsha": {
+"name": "イゾチャ"
+},
+"Mangqula": {
+"name": "マングクウラ"
+},
+"Oslo Beach": {
+"name": "オスロ・ビーチ"
+},
+"Port Shepstone": {
+"name": "シェプストーン港"
+},
+"Success": {
+"name": "サクセス"
+},
+"Plains": {
+"name": "プレーンズ"
+},
+"Paddock": {
+"name": "パドック"
+},
+"Kulwana": {
+"name": "クロワナ"
+},
+"Mbeni": {
+"name": "ンベニ"
+},
+"Otterburn": {
+"name": "オッターバーン"
+},
+"Cenam": {
+"name": "セナム"
+},
+"Izingolweni": {
+"name": "イジンゴルウェニ"
+},
+"Ridge": {
+"name": "リッジ"
+},
+"Booker": {
+"name": "ブッカー"
+},
+"Nqabeni": {
+"name": "カベニ"
+},
+"Gindrah": {
+"name": "ギンドラ"
+},
+"Celebeni": {
+"name": "セレベニ"
+},
+"Hughenden": {
+"name": "ヒューエンデン"
+},
+"Bongwana": {
+"name": "ボングワナ"
+},
+"Fingal": {
+"name": "フィンガル"
+},
+"Shores": {
+"name": "ショアーズ"
+},
+"Harding": {
+"name": "ハーディング"
+},
+"Hluku": {
+"name": "シュルク"
+},
+"Kwapa": {
+"name": "クワパ"
+},
+"Wetherby": {
+"name": "ウェザビー"
+},
+"Ross": {
+"name": "ロス"
+},
+"Stockton": {
+"name": "ストックトン"
+},
+"Grays": {
+"name": "グレーズ"
+},
+"Bleakmoor": {
+"name": "ブレーアクモール"
+},
+"Prospect": {
+"name": "プロスペクト"
+},
+"Komga": {
+"name": "コムガ"
+},
+"Tanga": {
+"name": "タンガ"
+},
+"Spiral": {
+"name": "スパイラル"
+},
+"Sihota": {
+"name": "シホタ"
+},
+"Eagle": {
+"name": "イーグル"
+},
+"Toleni": {
+"name": "トレニ"
+},
+"Ndabakazi": {
+"name": "ンダバカジ"
+},
+"KwaNofodosi": {
+"name": "クワノフォドシ"
+},
+"Butterworth": {
+"name": "バターワース"
+},
+"Ibika": {
+"name": "イビカ"
+},
+"Manyano": {
+"name": "マニャノ"
+},
+"Gamtoos": {
+"name": "ガムトゥース"
+},
+"Melon": {
+"name": "メロン"
+},
+"Loerie": {
+"name": "ルリ"
+},
+"Summit": {
+"name": "サミット"
+},
+"Sunnyside": {
+"name": "サンニサイド"
+},
+"Thornhill": {
+"name": "ソーンヒル"
+},
+"Van Stadens": {
+"name": "ファン・スタデンス"
+},
+"Bog Farm": {
+"name": "ボッグ・ファーム"
+},
+"Emerald Hill": {
+"name": "エメラルド・ヒル"
+},
+"Geduldrivier": {
+"name": "ヘドゥルドリフィル"
+},
+"Greenbushes": {
+"name": "グリーンブシェス"
+},
+"Lorraine": {
+"name": "ロレイン"
+},
+"St. Albans": {
+"name": "セント・オールバンズ"
+},
+"Theescombe": {
+"name": "シースコンベ"
+},
+"Witteklip": {
+"name": "ウィッテクリプ"
+},
+"Mondplaas": {
+"name": "モンドプラース"
+},
+"Kabeljousrivier": {
+"name": "カーベリャウスリフィル"
+},
+"Jeffreys Bay": {
+"name": "ジェフレーズ・ベイ"
+},
+"The Burns": {
+"name": "ザ・バーンズ"
+},
+"Drie Werwe": {
+"name": "ドリ・ウェルウェ"
+},
+"Humansdorp": {
+"name": "ヒュマンスドルプ"
+},
+"Kruisfontein": {
+"name": "クライスフォンテイン"
+},
+"Kerkplaas": {
+"name": "ケルクプラース"
+},
+"Billson": {
+"name": "ビルソン"
+},
+"Howley": {
+"name": "ハウリー"
+},
+"Salielaagte": {
+"name": "サーリラーフテ"
+},
+"Two Streams": {
+"name": "トゥウォ・ストリームズ"
+},
+"Essenbos": {
+"name": "エセンボス"
+},
+"Majoorskraal": {
+"name": "マーヨールスクラール"
+},
+"Melkhoutkraal": {
+"name": "メルクハウトクラール"
+},
+"Jagersbos": {
+"name": "ヤーヘルズボス"
+},
+"Kammiebos": {
+"name": "カンミボス"
+},
+"Kompaniesdrif": {
+"name": "コンパーニズドリフ"
+},
+"Heights": {
+"name": "ハイツ"
+},
+"Twee Riviere": {
+"name": "トゥイー・リフィレ"
+},
+"Joubertina": {
+"name": "ジュベルティナ"
+},
+"Krakeelrivier": {
+"name": "クラーケールリフィル"
+},
+"Louterwater": {
+"name": "ラウテロワーテル"
+},
+"Bruinklip": {
+"name": "ブライングクリプ"
+},
+"Nuweplaas": {
+"name": "ニュウェプラース"
+},
+"Misgund": {
+"name": "ミスグンド"
+},
+"Gaviota": {
+"name": "ガヴィオタ"
+},
+"Ongelegen": {
+"name": "オンゲレゲン"
+},
+"Haarlem": {
+"name": "ハールレム"
+},
+"Marquard": {
+"name": "マーカード"
+},
+"Middel": {
+"name": "ミデル"
+},
+"Saaibult": {
+"name": "サーイブルト"
+},
+"Montevideo": {
+"name": "モンテヴィデオ"
+},
+"Vlakspruit": {
+"name": "フラクスプライト"
+},
+"Veepos": {
+"name": "ヴィーポス"
+},
+"Senekal": {
+"name": "セネカル"
+},
+"Biddulph": {
+"name": "ビダルフ"
+},
+"Libertas": {
+"name": "リベルタス"
+},
+"Bobbert": {
+"name": "ボベルト"
+},
+"Siesta": {
+"name": "シエスタ"
+},
+"Avontuur": {
+"name": "アーフォンテュル"
+},
+"Patensie": {
+"name": "パテンシエ"
+},
+"Gonnakop": {
+"name": "ホンナーコプ"
+},
+"Centerton": {
+"name": "センタートン"
+},
+"Hankey": {
+"name": "ハンキー"
+},
+"Duplex": {
+"name": "ドップレックス"
+},
+"Wagon Drift": {
+"name": "ワゴン・ドリフト"
+},
+"Bodker": {
+"name": "ボドケル"
+},
+"Togo": {
+"name": "トゴ"
+},
+"Valley": {
+"name": "バレー"
+},
+"Valley Junction (Old)": {
+"name": "バレー・ジャンクション"
+},
+"Humewood Road": {
+"name": "ヒュームウッド通り"
+},
+"Maletswai": {
+"name": "マレツワイ"
+},
+"Maynier": {
+"name": "マイニエル"
+},
+"Pollie": {
+"name": "ポリエ"
+},
+"Braamspruit": {
+"name": "ブラームスプライト"
+},
+"Kraaibrug": {
+"name": "クラーイブルフ"
+},
+"Cambwell": {
+"name": "カンブウェル"
+},
+"Beerley": {
+"name": "ビールレイ"
+},
+"Mtini": {
+"name": "ムティニ"
+},
+"Amandel": {
+"name": "アマンデル"
+},
+"Lady Grey": {
+"name": "レディー・グレー"
+},
+"Bamboeskloof": {
+"name": "バンブスクローフ"
+},
+"Melk": {
+"name": "メルク"
+},
+"Motkop": {
+"name": "モトコプ"
+},
+"Drizzly": {
+"name": "ドリズリー"
+},
+"Ulrie": {
+"name": "ウルリエ"
+},
+"Vickers": {
+"name": "ビッカーズ"
+},
+"Orpendale": {
+"name": "オーペンデール"
+},
+"Delta": {
+"name": "デルタ"
+},
+"New England": {
+"name": "ニュー・イングランド"
+},
+"Lynndale": {
+"name": "ラインデール"
+},
+"Tierkrans": {
+"name": "ティエルクランス"
+},
+"Barkly East": {
+"name": "バルクリ・東"
+},
+"Fourth Reverse": {
+"name": "フォース・リバース"
+},
+"Morone": {
+"name": "モロネ"
+},
+"Witgat": {
+"name": "ウィトハト"
+},
+"Burgersfort": {
+"name": "ブルゲルスフォルト"
+},
+"Spekboom": {
+"name": "スペクブーム"
+},
+"Apiesdoring": {
+"name": "アピエスドリング"
+},
+"Kromkloof": {
+"name": "クロムクローフ"
+},
+"Longsight": {
+"name": "ロングシグト"
+},
+"Voortrekkers": {
+"name": "ヴールトレケルス"
+},
+"Ohrigstad": {
+"name": "オッホリフスタト"
+},
+"Grootboom": {
+"name": "フロートボーム"
+},
+"Mantsibi": {
+"name": "マンツィビ"
+},
+"Rusplaas": {
+"name": "ルスプラース"
+},
+"Bergpunt": {
+"name": "ベルグプント"
+},
+"Kroonkop": {
+"name": "クローンコプ"
+},
+"Schalksrus": {
+"name": "スハルクスルス"
+},
+"Graan": {
+"name": "フラーン"
+},
+"Vosloosnek": {
+"name": "フォスロースネク"
+},
+"Potloodspruit": {
+"name": "ポトロードスプライト"
+},
+"Asbes": {
+"name": "アスベス"
+},
+"Bosoord": {
+"name": "ボーゾールト"
+},
+"Bultkop": {
+"name": "ブルトコプ"
+},
+"Driesprong": {
+"name": "ドリスプロング"
+},
+"Dullstroom": {
+"name": "ドゥルストローム"
+},
+"Gesukkel": {
+"name": "ゲスケル"
+},
+"Izaak": {
+"name": "イザーク"
+},
+"Klipsteen": {
+"name": "クリプステーン"
+},
+"Long Tom": {
+"name": "ロング・トム"
+},
+"Marmerkop": {
+"name": "マルメルコプ"
+},
+"Nederhorst": {
+"name": "ネデルホルスト"
+},
+"Palmer": {
+"name": "パーマー"
+},
+"Santa": {
+"name": "サンタ"
+},
+"Steilte": {
+"name": "ステイルテ"
+},
+"Tuisbly": {
+"name": "タイズブリ"
+},
+"Vermont": {
+"name": "バーモント"
+},
+"Voetpad": {
+"name": "フトパト"
+},
+"Kuils River": {
+"name": "カイルス・リバー"
+},
+"Blackheath": {
+"name": "ブラックヘス"
+},
+"Melton Rose": {
+"name": "メルトン・ローズ"
+},
+"Eerste River": {
+"name": "イールステ・リバー"
+},
+"Faure": {
+"name": "フォール"
+},
+"Firgrove": {
+"name": "ファーグローブ"
+},
+"Somerset West": {
+"name": "サマセット・西"
+},
+"Van der Stel": {
+"name": "ファン・ダー・ステル"
+},
+"Sir Lowry's Pass Railway Station": {
+"name": "サー・ロウリス・パス・鉄道駅"
+},
+"Steenbras": {
+"name": "スティーンブラス"
+},
+"Elgin": {
+"name": "エルギン"
+},
+"Patryslaagte": {
+"name": "パトリスラーフテ"
+},
+"Groenrug": {
+"name": "フルンルフ"
+},
+"Houhoek": {
+"name": "ハウフク"
+},
+"Botrivier": {
+"name": "ボトリフィル"
+},
+"Caledon": {
+"name": "カレドン"
+},
+"Drayton": {
+"name": "ドレイトン"
+},
+"Krige": {
+"name": "クリゲ"
+},
+"Jongensklip": {
+"name": "ヨンゲンスクリプ"
+},
+"Skildskloof": {
+"name": "スキルドスクローフ"
+},
+"Rietpoel": {
+"name": "リトプル"
+},
+"Langkuil": {
+"name": "ラングカイル"
+},
+"Halfaampieskraal": {
+"name": "ハルファーンピスクラール"
+},
+"Klipdale": {
+"name": "クリプダーレ"
+},
+"Sheephouse": {
+"name": "シープセ"
+},
+"Glen Frere": {
+"name": "グレン・フリア"
+},
+"Skietbaan": {
+"name": "スキトバーン"
+},
+"Hayfield": {
+"name": "ヘイフィールド"
+},
+"Cook's Pride": {
+"name": "クックス・プライド"
+},
+"Salt Lake": {
+"name": "ソルト・湖"
+},
+"Rooipan": {
+"name": "ローイパン"
+},
+"Bakenskop": {
+"name": "バーケンスコプ"
+},
+"Broadwaters": {
+"name": "ブロアドワテルス"
+},
+"St.Clair": {
+"name": "ストクライル"
+},
+"Douglas": {
+"name": "ダグラス"
+},
+"Trentham": {
+"name": "トレンタム"
+},
+"Rondehoek": {
+"name": "ロンデフク"
+},
+"Daniëlsrus": {
+"name": "ダーニエルスルス"
+},
+"Haaks": {
+"name": "ハークス"
+},
+"Bolivia": {
+"name": "ボリヴィア"
+},
+"Reitz": {
+"name": "リッツ"
+},
+"Heuweltop": {
+"name": "ヘーウェルトプ"
+},
+"Blydskap": {
+"name": "ブリドスカプ"
+},
+"Tweeling": {
+"name": "トゥイーリング"
+},
+"Marsala": {
+"name": "マルサラ"
+},
+"Zara": {
+"name": "ザラ"
+},
+"Makoupan": {
+"name": "マーカウパン"
+},
+"Frankfort": {
+"name": "フランクフォート"
+},
+"Grootvlei": {
+"name": "フロートフレイ"
+},
+"Vaalrand": {
+"name": "ファールラント"
+},
+"Shannon": {
+"name": "シャノン"
+},
+"Bloemspruit": {
+"name": "ブルムスプライト"
+},
+"Kerelaw": {
+"name": "ケレラウ"
+},
+"Lynchfield": {
+"name": "リンチフィールド"
+},
+"Melorane": {
+"name": "メロラネ"
+},
+"Vercoe": {
+"name": "フェルク"
+},
+"Sannaspos": {
+"name": "サナスポス"
+},
+"Likhatlhong": {
+"name": "リカトルホング"
+},
+"Sepane": {
+"name": "セパネ"
+},
+"Thaba Nchu": {
+"name": "タバ・ンチュ"
+},
+"Waghorn": {
+"name": "ワゴルン"
+},
+"Tweespruit": {
+"name": "トゥウェースプライト"
+},
+"Halkyn": {
+"name": "ハルキン"
+},
+"Westminister": {
+"name": "ウェストミニステル"
+},
+"Marseilles": {
+"name": "マルセイユ"
+},
+"Hoogfontein": {
+"name": "ホーッフォンテイン"
+},
+"Modderpoort": {
+"name": "モデルポールト"
+},
+"Kilmarnock": {
+"name": "キルマーノック"
+},
+"Eerstekamp": {
+"name": "イールステカンプ"
+},
+"Clocolan": {
+"name": "クロコラン"
+},
+"Gumtree": {
+"name": "グムトリー"
+},
+"Owanty": {
+"name": "オワンティ"
+},
+"Ficksburg": {
+"name": "フィクスブルフ"
+},
+"Sekonyela": {
+"name": "セコニェラ"
+},
+"Vailima": {
+"name": "ヴァイリマ"
+},
+"Kommandonek": {
+"name": "コンマンドーネク"
+},
+"Ionia": {
+"name": "イオニア"
+},
+"Generaalsnek": {
+"name": "ヘーネラールスネク"
+},
+"Mount Morkel": {
+"name": "マウント・モルケル"
+},
+"Meynell": {
+"name": "メイネル"
+},
+"Fouriesburg": {
+"name": "ファウリスブルフ"
+},
+"Sheridan": {
+"name": "シェリダン"
+},
+"Brandlaagte": {
+"name": "ブランドラーフテ"
+},
+"Slabberts": {
+"name": "スラベルツ"
+},
+"Retiefsnek": {
+"name": "レーティフスネク"
+},
+"Barnea": {
+"name": "バルネア"
+},
+"Mfuleni": {
+"name": "ムフレニ"
+},
+"Blue Downs": {
+"name": "ブルー・ダウンズ"
+},
+"Wimbledon": {
+"name": "ウィンブルドン"
+},
+"Cape Point Funicular (Lower)": {
+"name": "ケープ・ポイント・フニクラル"
+},
+"Cape Point Funicular (Upper)": {
+"name": "ケープ・ポイント・フニクラル"
+},
+"Gezubuso": {
+"name": "ゲズブソ"
+},
+"Sinadini": {
+"name": "シナディニ"
+},
+"Dlaba": {
+"name": "ドラバ"
+},
+"Edendale": {
+"name": "エデンデール"
+},
+"Plessislaer": {
+"name": "プレシスラエル"
+},
+"Sikoleni": {
+"name": "シコレニ"
+},
+"Sitebisi": {
+"name": "シテビシ"
+},
+"Henley": {
+"name": "ヘンリー"
+},
+"KwaDlozi": {
+"name": "クワドロジ"
+},
+"Minimzolo": {
+"name": "ミニムゾロ"
+},
+"KwaGuzu": {
+"name": "クワグズ"
+},
+"Taylor's": {
+"name": "テイラーズ"
+},
+"Mbongweni": {
+"name": "ンボングウェニ"
+},
+"Munywini": {
+"name": "ムニウィニ"
+},
+"Songonzima": {
+"name": "ソンゴンジマ"
+},
+"Hemuhemu": {
+"name": "ヘムヘム"
+},
+"Mafunze": {
+"name": "マフンゼ"
+},
+"Elandskop": {
+"name": "エーランドスコプ"
+},
+"Umhlongonek": {
+"name": "ウムロンゴーネク"
+},
+"Ncwadi": {
+"name": "ンクワディ"
+},
+"Mdutshini": {
+"name": "ムドゥチニ"
+},
+"Deepdale": {
+"name": "ディープデール"
+},
+"Butu": {
+"name": "ブトゥ"
+},
+"Mnyamana": {
+"name": "ムニャマナ"
+},
+"Voyizana": {
+"name": "ヴォイザナ"
+},
+"Sizanenjana": {
+"name": "シザネンジャナ"
+},
+"Kwa Thoba": {
+"name": "クワ・トバ"
+},
+"Inglenook": {
+"name": "イングルンック"
+},
+"Comrie": {
+"name": "コモー"
+},
+"Donnybrook": {
+"name": "ドニーブルック"
+},
+"Mjila": {
+"name": "ムジラ"
+},
+"Nkonzo": {
+"name": "ンコンゾ"
+},
+"Eastpoort": {
+"name": "エーアストポールト"
+},
+"Request": {
+"name": "リクエスト"
+},
+"Bedford": {
+"name": "ベッドフォード"
+},
+"Primeston": {
+"name": "プライムストン"
+},
+"Adelaide": {
+"name": "アデレード"
+},
+"Kroomie": {
+"name": "クルーミエ"
+},
+"Xuxuwa": {
+"name": "クスクスワ"
+},
+"Ilkley": {
+"name": "イルクリー"
+},
+"KwaMaqoma": {
+"name": "クワマコマ"
+},
+"Mdala": {
+"name": "ムダラ"
+},
+"eMxhelo": {
+"name": "エムクスヘロ"
+},
+"Kwezana": {
+"name": "クウェザナ"
+},
+"Alice": {
+"name": "アリス"
+},
+"Igudu": {
+"name": "イグドゥ"
+},
+"Ngwenya": {
+"name": "ングウェニャ"
+},
+"Middledrift": {
+"name": "ミドレドリフト"
+},
+"Gowana": {
+"name": "ゴワナ"
+},
+"Qanda": {
+"name": "カンダ"
+},
+"Willmerton": {
+"name": "ウィルマートン"
+},
+"Debe Nek": {
+"name": "デベ・ネク"
+},
+"Dimbaza": {
+"name": "ディンバザ"
+},
+"Pirie": {
+"name": "ピリー"
+},
+"Mzantsi": {
+"name": "ムザンツィ"
+},
+"Liefeldt": {
+"name": "リエフェルドト"
+},
+"Qonce": {
+"name": "コンセ"
+},
+"Belstone": {
+"name": "ベルストーン"
+},
+"Plumbago": {
+"name": "プルンバゴ"
+},
+"Yellowwoods": {
+"name": "イェロウーードス"
+},
+"King's Cross": {
+"name": "キングズ・クロス"
+},
+"Crossmoor": {
+"name": "クロスモール"
+},
+"Chatsglen": {
+"name": "チャットスグレン"
+},
+"Westcliff": {
+"name": "ウェストクリフ"
+},
+"Bayview": {
+"name": "ベイビュー"
+},
+"Havenside": {
+"name": "ハベンサイド"
+},
+"Noodsberg": {
+"name": "ノーツベルフ"
+},
+"Glenside": {
+"name": "グレンサイド"
+},
+"Jagbaan": {
+"name": "ヤフバーン"
+},
+"Fawn Leas": {
+"name": "フォウン・リアス"
+},
+"Silica": {
+"name": "シリカ"
+},
+"Hawerklip": {
+"name": "ハーウェルクリプ"
+},
+"Tembalihle": {
+"name": "テンバリシュレ"
+},
+"kwaMashu": {
+"name": "クワマシュ"
+},
+"Maguzula": {
+"name": "マグズラ"
+},
+"Siding 2043": {
+"name": "側線・2043"
+},
+"Ngqwatayl": {
+"name": "ングクワタイル"
+},
+"Mevamhlope": {
+"name": "メヴァムシュロペ"
+},
+"Nyoka": {
+"name": "ニョカ"
+},
+"Ngogodo": {
+"name": "ンゴゴド"
+},
+"Nkomboshe": {
+"name": "ンコンボシェ"
+},
+"Heatonville": {
+"name": "ヘトンビル"
+},
+"Manyela": {
+"name": "マニェラ"
+},
+"Dumezweni": {
+"name": "ドゥメズウェニ"
+},
+"Mtimona": {
+"name": "ムティモナ"
+},
+"Kwa Yaya": {
+"name": "クワ・ヤヤ"
+},
+"Nsimbakazi": {
+"name": "ンシンバカジ"
+},
+"eNkwenkwe": {
+"name": "エンクウェンクウェ"
+},
+"Dukaneni": {
+"name": "ドゥカネニ"
+},
+"Bedlane": {
+"name": "ベドラネ"
+},
+"Mganu": {
+"name": "ムガヌ"
+},
+"Meppel": {
+"name": "メペル"
+},
+"Burgerspan": {
+"name": "ブルヘルスパン"
+},
+"Koolbank": {
+"name": "クールバンク"
+},
+"Liefgekozen": {
+"name": "リエフゲコゼン"
+},
+"Lothair": {
+"name": "ロタイル"
+},
+"Serpentine": {
+"name": "セルペンチン"
+},
+"Sedgefield": {
+"name": "セッジフィールド"
+},
+"Ruigtevlei": {
+"name": "ライフテフレイ"
+},
+"Mielierug": {
+"name": "ミエリエルグ"
+},
+"Goukamma": {
+"name": "グカマ"
+},
+"Keytersnek": {
+"name": "ケーイテルスネク"
+},
+"Belvedere": {
+"name": "ベルベディア"
+},
+"Brenton": {
+"name": "ブレントン"
+},
+"Knysna": {
+"name": "クニスナ"
+},
+"Fairy Knowe": {
+"name": "フェアリー・クノウェ"
+},
+"Wilderness": {
+"name": "ウィルダーネス"
+},
+"Kaaimansrivier": {
+"name": "カーイマンスリフィル"
+},
+"Victoria Bay": {
+"name": "ヴィクトリア・ベイ"
+},
+"Bleshoender": {
+"name": "ブレスフンデル"
+},
+"Swartvlei": {
+"name": "スワルトフレイ"
+},
+"Dennebos": {
+"name": "デンネボス"
+},
+"Rondevlei": {
+"name": "ロンデフレイ"
+},
+"Duiwerivier": {
+"name": "ダイウィーリフィル"
+},
+"Mount Alida": {
+"name": "マウント・アリダ"
+},
+"Kleinveld": {
+"name": "クレインフェルト"
+},
+"Voorkeur": {
+"name": "ヴールケウル"
+},
+"Gaywood": {
+"name": "ゲイウッド"
+},
+"Woolstone": {
+"name": "ウールストーン"
+},
+"Mollissima": {
+"name": "モリシマ"
+},
+"Angikatali": {
+"name": "アンギカタリ"
+},
+"Chailey": {
+"name": "チャイレイ"
+},
+"Sarclet": {
+"name": "サルクレト"
+},
+"Eindig": {
+"name": "エインディグ"
+},
+"Eeram": {
+"name": "イーラム"
+},
+"Meulrivier": {
+"name": "メールリフィル"
+},
+"Korus": {
+"name": "コールス"
+},
+"Toppunt": {
+"name": "トプント"
+},
+"Warden": {
+"name": "ウォーデン"
+},
+"Riebeek-Kasteel": {
+"name": "リエビーク・城"
+},
+"Riebeek-Wes": {
+"name": "リエビーク・ウェス"
+},
+"Matroosberg": {
+"name": "マトロースベルフ"
+},
+"Tunnel": {
+"name": "トンネル"
+},
+"Osplaas": {
+"name": "オスプラース"
+},
+"Hexpas": {
+"name": "ヘクスパス"
+},
+"Phalaborwa": {
+"name": "パラボロワ"
+},
+"Palmloop": {
+"name": "パルムループ"
+},
+"Brakspruitbrug": {
+"name": "ブラクスプライトブルフ"
+},
+"Tembisa": {
+"name": "テンビサ"
+},
+"Limindlela": {
+"name": "リミンドレラ"
+},
+"Leralla": {
+"name": "レララ"
+},
+"Klippunt": {
+"name": "クリップント"
+},
+"Dyasonsklip": {
+"name": "ディアーゾンスクリプ"
+},
+"Kanoneilandweg": {
+"name": "カーノーネイラントウェフ"
+},
+"Geelkop": {
+"name": "ヘールコプ"
+},
+"Currie's Camp": {
+"name": "カリーズ・キャンプ"
+},
+"Rooisand": {
+"name": "ローイザント"
+},
+"Keimoes": {
+"name": "ケイムス"
+},
+"Kabies": {
+"name": "カビエス"
+},
+"Eenduin": {
+"name": "エーンダイン"
+},
+"Friesdale": {
+"name": "フリーズデール"
+},
+"Warmsand": {
+"name": "ワルムサンド"
+},
+"Neushek": {
+"name": "ネウシェク"
+},
+"Noordvoor": {
+"name": "ノールドフォール"
+},
+"Kakamas": {
+"name": "カカマス"
+},
+"Groenrivier": {
+"name": "フルンリフィル"
+},
+"Dassenberg": {
+"name": "ダセンベルフ"
+},
+"Mamreweg": {
+"name": "マムレウェフ"
+},
+"Januarieskraal": {
+"name": "ヤーニュアーリスクラール"
+},
+"Darling": {
+"name": "ダーリング"
+},
+"Platteklip": {
+"name": "プラッテクリプ"
+},
+"Kiekoesvlei": {
+"name": "キクスフレイ"
+},
+"Uilkraal": {
+"name": "アイルクラール"
+},
+"Ganskraal": {
+"name": "ハンスクラール"
+},
+"Koperfontein": {
+"name": "コーペルフォンテイン"
+},
+"Hopefield": {
+"name": "ホープフィールド"
+},
+"Portugees": {
+"name": "ポルトゥギース"
+},
+"Bergrivier": {
+"name": "ベルフリフィル"
+},
+"Kotze": {
+"name": "コトゼ"
+},
+"Spanjaard": {
+"name": "スパニャールト"
+},
+"Langebaanweg": {
+"name": "ランゲバーンウェフ"
+},
+"Langeenheid": {
+"name": "ランギーンヘイド"
+},
+"Saldanha": {
+"name": "サルダンハ"
+},
+"Napier": {
+"name": "ネーピア"
+},
+"Kars": {
+"name": "カルス"
+},
+"Bredasdorp": {
+"name": "ブレーダスドルプ"
+},
+"Fisantkraal": {
+"name": "フィザントクラール"
+},
+"Mellish": {
+"name": "メリッシュ"
+},
+"Mikpunt": {
+"name": "ミクプント"
+},
+"Klipheuwel": {
+"name": "クリプヘーウェル"
+},
+"Wintervogel": {
+"name": "ウィンテルヴォゲル"
+},
+"Kalbaskraal": {
+"name": "カルバスクラール"
+},
+"Abbotsdale": {
+"name": "アブボットデール"
+},
+"Nauga": {
+"name": "ナウガ"
+},
+"Avondrust": {
+"name": "アヴォンドルスト"
+},
+"Kraggasrivier": {
+"name": "クラハスリフィル"
+},
+"Bloutoring": {
+"name": "ブラウトーリング"
+},
+"Allemorgens": {
+"name": "アレモルゲンス"
+},
+"Hondewater": {
+"name": "ホンデワーテル"
+},
+"Vensterkrans": {
+"name": "ヴェンステルクランス"
+},
+"Ladismith": {
+"name": "ラディスミト"
+},
+"Malmesbury": {
+"name": "マームズベリー"
+},
+"Kanonkop": {
+"name": "カーノングコプ"
+},
+"Rust": {
+"name": "ルスト"
+},
+"Moorreesburg": {
+"name": "モーレースブルフ"
+},
+"Koringberg": {
+"name": "コーリングベルフ"
+},
+"Moravia": {
+"name": "モラヴィア"
+},
+"De Hoek": {
+"name": "デ・フク"
+},
+"Piketberg": {
+"name": "ピケトベルフ"
+},
+"Burgers": {
+"name": "バーガーズ"
+},
+"Pools": {
+"name": "プールズ"
+},
+"Eendekuil": {
+"name": "エーンデカイル"
+},
+"Droëryskloof": {
+"name": "ドローイーリスクローフ"
+},
+"Het Kruis": {
+"name": "ヘト・クライス"
+},
+"Paleisheuwel": {
+"name": "パーレイスヘーウェル"
+},
+"Sandberg": {
+"name": "サントベルフ"
+},
+"Brandenburg": {
+"name": "ブランデンブルフ"
+},
+"Graafwater": {
+"name": "フラーフォワーテル"
+},
+"Ratelfontein": {
+"name": "ラーテルフォンテイン"
+},
+"Skurfkop": {
+"name": "スクルフコプ"
+},
+"Kleipan": {
+"name": "クレイパン"
+},
+"Klawer": {
+"name": "クラウェル"
+},
+"Troe-Troe": {
+"name": "トル・トル"
+},
+"Vredendal": {
+"name": "フレーデンダル"
+},
+"Holrivier": {
+"name": "ホルリフィル"
+},
+"Lutzville": {
+"name": "ラッツビル"
+},
+"Koekenaap": {
+"name": "クケナープ"
+},
+"Kliphoek": {
+"name": "クリプフク"
+},
+"Landplaas": {
+"name": "ランドプラース"
+},
+"Waterklip": {
+"name": "ワテルクリプ"
+},
+"Komkans": {
+"name": "コムカンス"
+},
+"Paddagat": {
+"name": "パダガト"
+},
+"Bitterfontein": {
+"name": "ビッテルフォンテイン"
+},
+"Vinies": {
+"name": "ヴィニエス"
+},
+"Cabriere": {
+"name": "カブリエレ"
+},
+"De Bruyn": {
+"name": "デ・ブルイン"
+},
+"Maseru": {
+"name": "マセル"
+},
+"Voorbaai": {
+"name": "フォールバーイ"
+},
+"Hartenbos": {
+"name": "ハルテンボス"
+},
+"Klein-Brakrivier": {
+"name": "クレイン・ブラクリフィル"
+},
+"Reebok (abandoned)": {
+"name": "リーボック"
+},
+"Tergniet": {
+"name": "テルグニエト"
+},
+"Groot-Brakrivier": {
+"name": "フロート・ブラクリフィル"
+},
+"Outeniqua": {
+"name": "ウテニクワ"
+},
+"Skimmelkrans": {
+"name": "スキンメルクランス"
+},
+"Gwaing": {
+"name": "グワイング"
+},
+"George Station": {
+"name": "ジョージ駅"
+},
+"George": {
+"name": "ジョージ"
+},
+"Power Van Station": {
+"name": "パワー・ファン駅"
+},
+"Power": {
+"name": "パワー"
+},
+"Topping": {
+"name": "トッピング"
+},
+"Oupad": {
+"name": "ウパド"
+},
+"Camfer": {
+"name": "カムフェル"
+},
+"Holgate": {
+"name": "ホルゲート"
+},
+"Zebra": {
+"name": "ゼブラ"
+},
+"Blossoms": {
+"name": "ブロッソム"
+},
+"Kandelaars": {
+"name": "カンデラールス"
+},
+"Friesland": {
+"name": "フリーズランド"
+},
+"Oudtshoorn": {
+"name": "ウドチュールン"
+},
+"Stolsvlakte": {
+"name": "ストルスフラクテ"
+},
+"Hazenjacht": {
+"name": "ハゼンジャチト"
+},
+"Le Roux": {
+"name": "ル・ルー"
+},
+"Delport": {
+"name": "デルポルト"
+},
+"Middelplaas": {
+"name": "ミデルプラース"
+},
+"Marevlakte": {
+"name": "マーレフラクテ"
+},
+"Stompdrift": {
+"name": "ストンプドリフト"
+},
+"Vlakteplaas": {
+"name": "フラクテプラース"
+},
+"Rooiloop": {
+"name": "ローイロープ"
+},
+"Scholtz": {
+"name": "ショルツ"
+},
+"Snyberg": {
+"name": "スニベルフ"
+},
+"Struisvogel": {
+"name": "ストライスフォーヘル"
+},
+"Barandas": {
+"name": "バランダス"
+},
+"Toorwater": {
+"name": "トーロワーテル"
+},
+"Vondeling": {
+"name": "ヴォンデリング"
+},
+"Antonie": {
+"name": "アントニエ"
+},
+"Willowmore": {
+"name": "ウィロウモレ"
+},
+"Skerpkop": {
+"name": "スケルプコプ"
+},
+"Oven": {
+"name": "オーブン"
+},
+"Solitree": {
+"name": "ソリトリー"
+},
+"Knoetze": {
+"name": "クヌトゼ"
+},
+"Fullarton": {
+"name": "フラルトン"
+},
+"Draaiberg": {
+"name": "ドラーイベルフ"
+},
+"Eensaam": {
+"name": "エーンサーム"
+},
+"Miller": {
+"name": "ミラー"
+},
+"Fern": {
+"name": "フェルン"
+},
+"Humefield": {
+"name": "ヒュームフィールド"
+},
+"Emgcwe": {
+"name": "エムクウェ"
+},
+"KuLeleyo": {
+"name": "クレレヨ"
+},
+"Ntisana": {
+"name": "ンティサナ"
+},
+"Idutywa": {
+"name": "イドゥティワ"
+},
+"Mputi": {
+"name": "ンプティ"
+},
+"Munyu": {
+"name": "ムニ"
+},
+"Mamba": {
+"name": "マンバ"
+},
+"Bashee": {
+"name": "バシー"
+},
+"Ndyebo": {
+"name": "ンディエボ"
+},
+"Bityi": {
+"name": "ビティ"
+},
+"Madontsi": {
+"name": "マドンツィ"
+},
+"Qunu": {
+"name": "クウヌ"
+},
+"Viedgesville": {
+"name": "ビエジスビル"
+},
+"Zimbane": {
+"name": "ジンバネ"
+},
+"Mthatha": {
+"name": "ムタタ"
+},
+"New Formosa": {
+"name": "ニュー・フォルモサ"
+},
+"Formosa": {
+"name": "フォルモサ"
+},
+"New Beacon Hill": {
+"name": "ニュー・ビーコン・ヒル"
+},
+"Willow Grange": {
+"name": "ウィロー・グレンジ"
+},
+"Willbrook": {
+"name": "ウィルブルック"
+},
+"Brynbella": {
+"name": "ブリンベラ"
+},
+"New Dell": {
+"name": "ニュー・デル"
+},
+"Dell": {
+"name": "デル"
+},
+"Heighlands": {
+"name": "ハイランド"
+},
+"Leigh": {
+"name": "リー"
+},
+"Wyebank": {
+"name": "ウィエバンク"
+},
+"Sea View": {
+"name": "シー・ビュー"
+},
+"Bellair": {
+"name": "ベライル"
+},
+"Malvern": {
+"name": "モールヴァン"
+},
+"Northdene": {
+"name": "ノルトデネ"
+},
+"Illovo Beach": {
+"name": "イロヴォ・ビーチ"
+},
+"Karridene": {
+"name": "カリデネ"
+},
+"Umgababa": {
+"name": "ウムガババ"
+},
+"Ilfracombe": {
+"name": "イルフラクーム"
+},
+"Umkomaas": {
+"name": "ウムコーマース"
+},
+"Clansthal": {
+"name": "クランスタル"
+},
+"Renishaw": {
+"name": "レニシャウ"
+},
+"Scottburgh": {
+"name": "スコトブルグ"
+},
+"Park Rynie": {
+"name": "パーク・リニエ"
+},
+"Kelso": {
+"name": "ケルソ"
+},
+"Pennington": {
+"name": "ペニントン"
+},
+"Umdoni Park": {
+"name": "ウムドニ・パーク"
+},
+"Sezela": {
+"name": "セゼラ"
+},
+"Bazley": {
+"name": "バズレイ"
+},
+"Ifafa Beach": {
+"name": "イファファ・ビーチ"
+},
+"Elysium": {
+"name": "エリジウム"
+},
+"Mtwalume": {
+"name": "ムトワルメ"
+},
+"Hibberdene": {
+"name": "ヒベルデネ"
+},
+"Melville": {
+"name": "メルビル"
+},
+"Mfazazana": {
+"name": "ムファザザナ"
+},
+"Southport": {
+"name": "サウスポート"
+},
+"Sunwich Port": {
+"name": "スヌイチ港"
+},
+"Turton": {
+"name": "タートン"
+},
+"Umtentweni": {
+"name": "ウムテントゥウェニ"
+},
+"uMzumbe": {
+"name": "ウムズンベ"
+},
+"Sierlik": {
+"name": "シエルリク"
+},
+"Citrus": {
+"name": "シトルス"
+},
+"Marathon": {
+"name": "マラソン"
+},
+"Rocky Drift": {
+"name": "ロッキー・ドリフト"
+},
+"Kilkenny": {
+"name": "キルケニー"
+},
+"Bierspruit": {
+"name": "ビルスプライト"
+},
+"Pony": {
+"name": "ポニー"
+},
+"Middelwit": {
+"name": "ミデルイト"
+},
+"Klipplaat": {
+"name": "クリプラート"
+},
+"Saxony": {
+"name": "サキソニー"
+},
+"Oatlands": {
+"name": "オートランド"
+},
+"Aberdeen Road": {
+"name": "アバディーン通り"
+},
+"Marais": {
+"name": "マレ"
+},
+"Kendrew": {
+"name": "ケンドレウ"
+},
+"Charlwood": {
+"name": "チャールウッド"
+},
+"Rynheath": {
+"name": "リンヘス"
+},
+"Adendorp": {
+"name": "アーデンドルプ"
+},
+"Graaf-Reinet": {
+"name": "フラーフ・レイネト"
+},
+"Murray": {
+"name": "マレー"
+},
+"Pretoruiskloof": {
+"name": "プレートーライスクローフ"
+},
+"Willow Slopes": {
+"name": "ウィロー・スロープス"
+},
+"Glen Harry": {
+"name": "グレン・ハリー"
+},
+"Elandskloof": {
+"name": "エーランドスクローフ"
+},
+"Letskraal": {
+"name": "レツクラール"
+},
+"Koloniesplaas": {
+"name": "コーローニスプラース"
+},
+"Mymer": {
+"name": "ミメル"
+},
+"Bethesdaweg": {
+"name": "ベテズダーウェフ"
+},
+"Blouwater": {
+"name": "ブラウアーテル"
+},
+"Lootsberg": {
+"name": "ローツベルフ"
+},
+"Barendskraal": {
+"name": "バーレンドスクラール"
+},
+"Blywend": {
+"name": "ブリウェント"
+},
+"Dwarsvlei": {
+"name": "ドワルスフレイ"
+},
+"Erin": {
+"name": "エリン"
+},
+"Jagpoort": {
+"name": "ヤフポールト"
+},
+"Rooihoogte": {
+"name": "ローイホーフテ"
+},
+"Perseverance": {
+"name": "パーシベランス"
+},
+"Broomfield": {
+"name": "ブルームフィールド"
+},
+"Blackridge": {
+"name": "ブラックリッジ"
+},
+"Sweet Waters": {
+"name": "スイート・ウォーターズ"
+},
+"Winterskloof": {
+"name": "ウィンテルスクローフ"
+},
+"Boshoffweg": {
+"name": "ボスホフウェフ"
+},
+"Bernica": {
+"name": "ベルニカ"
+},
+"Mqwabe": {
+"name": "ムクワベ"
+},
+"Bivane": {
+"name": "ビヴァネ"
+},
+"Milner Bridge": {
+"name": "ミルナー橋"
+},
+"Vaalbrug": {
+"name": "ファールブルフ"
+},
+"Arabian": {
+"name": "アラビアン"
+},
+"Oasis": {
+"name": "オアシス"
+},
+"Viljoenskroon": {
+"name": "フィリュンスクローン"
+},
+"Tweekuil": {
+"name": "トゥウェーカイル"
+},
+"Groenebloem": {
+"name": "フルネブルム"
+},
+"Passie": {
+"name": "パシエ"
+},
+"Rustig": {
+"name": "ルスティグ"
+},
+"Voorspoed": {
+"name": "フォールスプト"
+},
+"Franschhoek": {
+"name": "フランスフフク"
+},
+"Franschhoek Cellar": {
+"name": "フランスフフク・セラー"
+},
+"Grande Provence": {
+"name": "グランド・プロベンス"
+},
+"La Provence": {
+"name": "ラ・プロベンス"
+},
+"Rickety Bridge": {
+"name": "リケティー橋"
+},
+"Groot-Drakenstein": {
+"name": "フロート・ドラケンステイン"
+},
+"Simondium": {
+"name": "シモンディウム"
+},
+"Cillié": {
+"name": "シリエ"
+},
+"Kranskop": {
+"name": "クランスコプ"
+},
+"Potspruit": {
+"name": "ポツプライト"
+},
+"Creighton": {
+"name": "クレートン"
+},
+"Mondi": {
+"name": "モンディ"
+},
+"Centocow": {
+"name": "セントコウ"
+},
+"Riverside": {
+"name": "リバーサイド"
+},
+"Tutu": {
+"name": "トゥトゥ"
+},
+"Gongolula": {
+"name": "ゴンゴルラ"
+},
+"Malenge": {
+"name": "マレンゲ"
+},
+"Dulini": {
+"name": "ドゥリニ"
+},
+"Singisi": {
+"name": "シンギシ"
+},
+"Liewellyn": {
+"name": "リエウェリン"
+},
+"Victoria": {
+"name": "ヴィクトリア"
+},
+"Mountain Rise": {
+"name": "マウンテン・ライズ"
+},
+"Belfort": {
+"name": "ベルフォルト"
+},
+"City View": {
+"name": "シティ・ビュー"
+},
+"Claridge": {
+"name": "クラリッジ"
+},
+"Hardingsdale": {
+"name": "ハーディングスデール"
+},
+"Otto's Buff": {
+"name": "オトス・バッフ"
+},
+"Notuli": {
+"name": "ノトゥリ"
+},
+"Albert Falls": {
+"name": "アルバート・フォールズ"
+},
+"Cramond": {
+"name": "クラモンド"
+},
+"Mpolweni": {
+"name": "ンポルウェニ"
+},
+"Mersey": {
+"name": "マージー"
+},
+"New Hanover": {
+"name": "ニュー・ハノーバー"
+},
+"Schroeders": {
+"name": "スフルデルス"
+},
+"Longhill": {
+"name": "ロングヒル"
+},
+"Dalton": {
+"name": "ダルトン"
+},
+"Ravensworth": {
+"name": "レーブンスワース"
+},
+"Harden Heights": {
+"name": "ハーデン・ハイツ"
+},
+"Sevenoaks": {
+"name": "セヴンオークス"
+},
+"Crowe's Place": {
+"name": "クロウェス広場"
+},
+"Umvoti River": {
+"name": "ウムヴォティ・リバー"
+},
+"Mizpah": {
+"name": "ミズパ"
+},
+"Zitendeni": {
+"name": "ジテンデニ"
+},
+"Greytown": {
+"name": "グレータウン"
+},
+"Menne": {
+"name": "メンネ"
+},
+"Mvozana": {
+"name": "ムヴォザナ"
+},
+"Mshiki": {
+"name": "ムシキ"
+},
+"Welgegund": {
+"name": "ウェルヘフント"
+},
+"Ahrens": {
+"name": "アーレンズ"
+},
+"Hermannsburg": {
+"name": "ヘルマンスブルフ"
+},
+"Stonehaven": {
+"name": "ストーンヘイヴン"
+},
+"Highlands": {
+"name": "ハイランズ"
+},
+"Atherstone": {
+"name": "アザーストーン"
+},
+"Cold Spring": {
+"name": "コールド・スプリング"
+},
+"New Cemetery": {
+"name": "ニュー・セメテリー"
+},
+"West Hill": {
+"name": "西・ヒル"
+},
+"Makhanda": {
+"name": "マカンダ"
+},
+"Oak Valley": {
+"name": "オーク・バレー"
+},
+"Harper": {
+"name": "ハーパー"
+},
+"Manley Flats": {
+"name": "マンレー・フラッツ"
+},
+"Bloukrans": {
+"name": "ブラウクランス"
+},
+"Bathurst": {
+"name": "バサースト"
+},
+"Clumber": {
+"name": "クルンベル"
+},
+"Forestdale": {
+"name": "フォレストデール"
+},
+"Hayes": {
+"name": "ヘイズ"
+},
+"Martindale": {
+"name": "マーチンデール"
+},
+"Port Alfred": {
+"name": "アルフレッド港"
+},
+"Purdonton": {
+"name": "パードントン"
+},
+"Timms": {
+"name": "ティムズ"
+},
+"Trappe's Valley": {
+"name": "トラペス・バレー"
+},
+"Ferrogate": {
+"name": "フェロガテ"
+},
+"Chromedale": {
+"name": "クロムデール"
+},
+"Tussenin": {
+"name": "トゥセニン"
+},
+"Northam": {
+"name": "ノーサム"
+},
+"Groblersvlyt": {
+"name": "グロブレルスヴリト"
+},
+"Arthur's View": {
+"name": "アーサーズ・ビュー"
+},
+"Heystekrand": {
+"name": "ヘーイステクラント"
+},
+"Kgetleng": {
+"name": "クゲトレング"
+},
+"Sun City": {
+"name": "サン・シティ"
+},
+"Paul": {
+"name": "ポール"
+},
+"Steildrif": {
+"name": "ステイルドリフ"
+},
+"Boshoek": {
+"name": "ボスフク"
+},
+"Phokeng": {
+"name": "ポケング"
+},
+"Kgalestad": {
+"name": "クハーレスタト"
+},
+"Burgerreg": {
+"name": "ブルゲレグ"
+},
+"Rustenburg": {
+"name": "ルステンブルフ"
+},
+"Tabak": {
+"name": "タバク"
+},
+"Colombia": {
+"name": "コロンビア"
+},
+"Bleskop": {
+"name": "ブレスコプ"
+},
+"Norite": {
+"name": "ノリテ"
+},
+"Marikana": {
+"name": "マリカナ"
+},
+"Turfgrond": {
+"name": "トゥルフグロンド"
+},
+"Maroelakop": {
+"name": "マールラーコプ"
+},
+"Wolhuterskop": {
+"name": "ウォルヒュテルスコプ"
+},
+"Uitval": {
+"name": "アイトファル"
+},
+"Brits": {
+"name": "ブリッツ"
+},
+"Pendoring": {
+"name": "ペンドリング"
+},
+"Stephanus": {
+"name": "ステパヌス"
+},
+"De Wildt": {
+"name": "デ・ワイルド"
+},
+"Umlazi": {
+"name": "ウムラジ"
+},
+"Lindokuhle": {
+"name": "リンドクシュレ"
+},
+"kwaMnyandu": {
+"name": "クワムニャンドゥ"
+},
+"Zwelethu": {
+"name": "ズウェレトゥ"
+},
+"Escombe": {
+"name": "エスコンベ"
+},
+"Glen Park": {
+"name": "グレン・パーク"
+},
+"Hillary": {
+"name": "ヒラリー"
+},
+"Moseley": {
+"name": "モセリー"
+},
+"Pinetown": {
+"name": "パインタウン"
+},
+"Poet's Corner": {
+"name": "プツ・コーナー"
+},
+"Sarnia": {
+"name": "サーニア"
+},
+"Kloof": {
+"name": "クローフ"
+},
+"Gillitts Station": {
+"name": "ギリトツ駅"
+},
+"Gillitts Train Station": {
+"name": "ギリトツ・トレイン駅"
+},
+"Emberton": {
+"name": "エンバートン"
+},
+"Hillcrest": {
+"name": "ヒルクレスト"
+},
+"Botha's Hill": {
+"name": "ボータズ・ヒル"
+},
+"Alverstone": {
+"name": "アルバーストーン"
+},
+"Drummond": {
+"name": "ドラモンド"
+},
+"Inchanga": {
+"name": "インチャンガ"
+},
+"Kingshill": {
+"name": "キングスヒル"
+},
+"Wartburg": {
+"name": "ワルトブルフ"
+},
+"Mkabela": {
+"name": "ムカベラ"
+},
+"Bruyns Hill": {
+"name": "ブルインス・ヒル"
+},
+"Outyd": {
+"name": "ウティド"
+},
+"Millbank": {
+"name": "ミルバンク"
+},
+"Baddaford": {
+"name": "バッダフォード"
+},
+"Lower Blinkwater": {
+"name": "ロウアー・ブリングクワーテル"
+},
+"Gonzana": {
+"name": "ゴンザナ"
+},
+"Tidbury's Toll": {
+"name": "ティドブリス・トール"
+},
+"Amherst": {
+"name": "アミュースト"
+},
+"Deelkraal": {
+"name": "デールクラール"
+},
+"Upsher": {
+"name": "ウプシェル"
+},
+"Katberg": {
+"name": "カトベルフ"
+},
+"Fairbairn": {
+"name": "フェアベアン"
+},
+"Seymour": {
+"name": "セイモール"
+},
+"Elliot": {
+"name": "エリオット"
+},
+"Dirko": {
+"name": "ディルコ"
+},
+"Farrgate": {
+"name": "ファルガテ"
+},
+"Nelson": {
+"name": "ネルソン"
+},
+"Glen Seaman": {
+"name": "グレン・シーマン"
+},
+"Bosberg": {
+"name": "ボスベルフ"
+},
+"Langford": {
+"name": "ラングフォード"
+},
+"Clevedon": {
+"name": "クリーヴドン"
+},
+"KwaNojoli": {
+"name": "クワノジョリ"
+},
+"Redhouse": {
+"name": "レドゥセ"
+},
+"Despatch": {
+"name": "デスパチ"
+},
+"Cuyler Manor": {
+"name": "カイラー・マナー"
+},
+"De Mist": {
+"name": "デ・ミスト"
+},
+"Fitzpatrick's Valley": {
+"name": "フィトズパトリクス・バレー"
+},
+"Centlivres": {
+"name": "セントリヴレス"
+},
+"Bluecliff": {
+"name": "ブルークリフ"
+},
+"Steenbokvlakte": {
+"name": "ステーンボクフラクテ"
+},
+"Kariega": {
+"name": "カリエガ"
+},
+"Glenconnor": {
+"name": "グレンコンナー"
+},
+"Sapkamma": {
+"name": "サプカマ"
+},
+"Cockscomb": {
+"name": "コクスコンブ"
+},
+"Kleinpoort": {
+"name": "クレインポールト"
+},
+"Wolwefontein": {
+"name": "ウォルウェフォンテイン"
+},
+"Haasfontein": {
+"name": "ハースフォンテイン"
+},
+"Baroe": {
+"name": "バール"
+},
+"Mount Stewart": {
+"name": "マウント・ステワート"
+},
+"Hardwood": {
+"name": "ハードウッド"
+},
+"Teteluku": {
+"name": "テテルク"
+},
+"Briardene": {
+"name": "ブリアルデネ"
+},
+"Greenwood Park": {
+"name": "グリーンウッド・パーク"
+},
+"Red Hill": {
+"name": "レッド・ヒル"
+},
+"Avoca": {
+"name": "アヴォカ"
+},
+"Vierfontein": {
+"name": "フィルフォンテイン"
+},
+"Manna": {
+"name": "マナ"
+},
+"Karookom": {
+"name": "カルーコム"
+},
+"Mirage": {
+"name": "ミレージ"
+},
+"Bothaville": {
+"name": "ボタビル"
+},
+"Golden Fleece": {
+"name": "ゴールデン・フリース"
+},
+"Skoonspruit": {
+"name": "スコーンスプライト"
+},
+"Ancona": {
+"name": "アンコナ"
+},
+"Besempan": {
+"name": "ベセンパン"
+},
+"Bultfontein": {
+"name": "ブルトフォンテイン"
+},
+"Erfdeel": {
+"name": "エルフデール"
+},
+"Losdorings": {
+"name": "ロスドリングス"
+},
+"Protespan": {
+"name": "プローテスパン"
+},
+"Stillerus": {
+"name": "スティリールス"
+},
+"Tierfontein": {
+"name": "ティルフォンテイン"
+},
+"Wesselbron": {
+"name": "ウェセルブロン"
+},
+"Willemsrus": {
+"name": "ウィレムスルス"
+},
+"Broomcliffe": {
+"name": "ブルームクリフ"
+},
+"Peniston": {
+"name": "ペニストン"
+},
+"Scheepersfontein": {
+"name": "スヘーペルスフォンテイン"
+},
+"Haviland": {
+"name": "ハビランド"
+},
+"Wondergeluk": {
+"name": "ウォンデルヘールク"
+},
+"Stanley": {
+"name": "スタンリー"
+},
+"Mielietuin": {
+"name": "ミリタイン"
+},
+"New Furrow": {
+"name": "ニュー・フロー"
+},
+"Weenen": {
+"name": "ウィーネン"
+},
+"Kaalvlei": {
+"name": "カールフレイ"
+},
+"Mooiveld": {
+"name": "ムーイヴェルド"
+},
+"Friedesheim": {
+"name": "フリエデシェイム"
+},
+"Odendaalrus": {
+"name": "オーデンダールルス"
+},
+"Chrisbouw": {
+"name": "チリスブウ"
+},
+"Allanridge": {
+"name": "アランリッジ"
+},
+"Rooiblom": {
+"name": "ローイブロム"
+},
+"Winburg": {
+"name": "ウィンブルフ"
+},
+"Deelspruit": {
+"name": "デールスプライト"
+},
+"Kareefontein": {
+"name": "カーレーフォンテイン"
+},
+"Meyers": {
+"name": "マイヤーズ"
+},
+"Chempet": {
+"name": "チェンペト"
+},
+"Mabopane": {
+"name": "マボパネ"
+},
+"Soshanguve": {
+"name": "ソシャングヴェ"
+},
+"Kopanong": {
+"name": "コパノング"
+},
+"Akasiaboom": {
+"name": "アカシアブーム"
+},
+"Waveren": {
+"name": "ワヴェレン"
+},
+"Demeter Station": {
+"name": "デメーター駅"
+},
+"Ceres": {
+"name": "セレス"
+},
+"Skoonvlei": {
+"name": "スコーンフレイ"
+},
+"Prince Alfred Hamlet": {
+"name": "プリンス・アルフレッド・ハムレット"
+},
+"Brandhoek": {
+"name": "ブランドフク"
+},
+"Lindley": {
+"name": "ラインドリー"
+},
+"Mooigeleë": {
+"name": "ムーイゲリー"
+},
+"Middenin": {
+"name": "ミデニン"
+},
+"Riemland": {
+"name": "リームランド"
+},
+"Petrus Steyn Railway Station": {
+"name": "ペトルス・ステイン・鉄道駅"
+},
+"Bettiesrus": {
+"name": "ベッティスルス"
+},
+"Rachan": {
+"name": "ラチャン"
+},
+"Golwend": {
+"name": "ホルウェント"
+},
+"Hoogte": {
+"name": "ホーフテ"
+},
+"Skoonroos": {
+"name": "スコーンロース"
+},
+"Syferkuil": {
+"name": "シフェルカイル"
+},
+"Heilbron": {
+"name": "ヘイルブロン"
+},
+"Overhex": {
+"name": "オヴェルヘクス"
+},
+"Nuy": {
+"name": "ヌイ"
+},
+"Mower's Heights": {
+"name": "マワーズ・ハイツ"
+},
+"Langvlei": {
+"name": "ラングフレイ"
+},
+"Vink": {
+"name": "ビンク"
+},
+"Robertson": {
+"name": "ロバートソン"
+},
+"Klaas Voogdsrivier": {
+"name": "クラース・フォーフドスリフィル"
+},
+"Sandvleit": {
+"name": "サンドヴレイト"
+},
+"Ashton": {
+"name": "アシュトン"
+},
+"Bonnievale": {
+"name": "ボンニーヴェール"
+},
+"Merwespont": {
+"name": "メルウェスポント"
+},
+"Drew": {
+"name": "ドリュー"
+},
+"Jubilee": {
+"name": "ジュビリー"
+},
+"Leeurivier": {
+"name": "レーユリフィル"
+},
+"Voorhuis": {
+"name": "フォールハイス"
+},
+"Swellendam": {
+"name": "スウェレンダム"
+},
+"Buffeljagsrivier": {
+"name": "ブフェリャフスリフィル"
+},
+"Bontbokskloof": {
+"name": "ボントボクスクローフ"
+},
+"Niekerkshek": {
+"name": "ニエケルクシェク"
+},
+"Renier": {
+"name": "レニア"
+},
+"Karringmelk": {
+"name": "カリングメルク"
+},
+"Vleidam": {
+"name": "ヴレイダム"
+},
+"Krombek": {
+"name": "クロンベク"
+},
+"Badenhorst": {
+"name": "バデンホルスト"
+},
+"Groot-Kragga": {
+"name": "フロート・クラガ"
+},
+"Sonrug": {
+"name": "ソンルグ"
+},
+"Van Wyk": {
+"name": "ファン・ウィク"
+},
+"Riversdale": {
+"name": "リバースデール"
+},
+"Soetmelkrivier": {
+"name": "ストメルクリフィル"
+},
+"Reisiesbaan": {
+"name": "レイジズバーン"
+},
+"Dekriet": {
+"name": "デクリエト"
+},
+"Albertinia": {
+"name": "アルベルティニア"
+},
+"Keurfontein": {
+"name": "ケールフォンテイン"
+},
+"Lodewyktenk": {
+"name": "ロデウィクテンク"
+},
+"Gourits": {
+"name": "グリツ"
+},
+"Cooper": {
+"name": "クーパー"
+},
+"Kleinberg": {
+"name": "クレインベルフ"
+},
+"Bartlesfontein": {
+"name": "バルトレスフォンテイン"
+},
+"Fountain Hall": {
+"name": "ファウンテン・ホール"
+},
+"Advance": {
+"name": "アドバンス"
+},
+"Alandale": {
+"name": "アランデール"
+},
+"Alexandria": {
+"name": "アレクサンドリア"
+},
+"Armoed": {
+"name": "アルムト"
+},
+"Atlantis": {
+"name": "アトランティス"
+},
+"Baarboon": {
+"name": "バールボーン"
+},
+"Badshoogte": {
+"name": "バドスホーフテ"
+},
+"Bakenklip": {
+"name": "バーケングクリプ"
+},
+"Bellevue": {
+"name": "ベレビュー"
+},
+"Beyersburg": {
+"name": "ベイェルスブルフ"
+},
+"Biesieslaagte": {
+"name": "ビジスラーフテ"
+},
+"Blikhuis": {
+"name": "ブリクハイス"
+},
+"Bloubos": {
+"name": "ブラウボス"
+},
+"Blousyfer": {
+"name": "ブラウジフェル"
+},
+"Bodam": {
+"name": "ボダム"
+},
+"Bowens": {
+"name": "ボウンス"
+},
+"Brine": {
+"name": "ブリン"
+},
+"Calitzdorp": {
+"name": "カーリツドルプ"
+},
+"Calvinia Station": {
+"name": "カルヴィニア駅"
+},
+"Carlsrus": {
+"name": "カルルスルス"
+},
+"Carnarvon": {
+"name": "カルナルヴォン"
+},
+"Cocopan": {
+"name": "コーコーパン"
+},
+"Colchester": {
+"name": "コルチェスター"
+},
+"Congoskraal": {
+"name": "コンゴスクラール"
+},
+"Cornville": {
+"name": "コーンビル"
+},
+"Dassiedeur": {
+"name": "ダシエデウル"
+},
+"De Kol": {
+"name": "デ・コル"
+},
+"De Mond": {
+"name": "デ・モンド"
+},
+"Die Vlei": {
+"name": "ディー・フレイ"
+},
+"Dongas": {
+"name": "ドンガス"
+},
+"Downes": {
+"name": "ダウンス"
+},
+"Droëputs": {
+"name": "ドローエプツ"
+},
+"Ficks": {
+"name": "フィクス"
+},
+"Goraas": {
+"name": "ホーラース"
+},
+"Grundell": {
+"name": "グルンデル"
+},
+"Halfmanshof": {
+"name": "ハルフマンスホフ"
+},
+"Heuwels": {
+"name": "ヘーウェルス"
+},
+"Hoedjies": {
+"name": "フティス"
+},
+"Hofmeyr": {
+"name": "ホフメイル"
+},
+"Holland": {
+"name": "ホランド"
+},
+"Hoopval": {
+"name": "フープヴァル"
+},
+"Kansa": {
+"name": "カンサ"
+},
+"Kerkrand": {
+"name": "ケルクラント"
+},
+"Ketting": {
+"name": "ケティング"
+},
+"Kinkelbos": {
+"name": "キングケルボス"
+},
+"Kleindrif": {
+"name": "クレインドリフ"
+},
+"Klipkolk": {
+"name": "クリプコルク"
+},
+"Koosdrif": {
+"name": "コーズドリフ"
+},
+"Kootjieskolk": {
+"name": "コーティスコルク"
+},
+"Kruisrivier": {
+"name": "クライスリフィル"
+},
+"Kweekwa": {
+"name": "クイークワ"
+},
+"Kykoedie": {
+"name": "キクディ"
+},
+"La Motte": {
+"name": "ラ・モット"
+},
+"Lake Eric": {
+"name": "湖・エリック"
+},
+"Lategan": {
+"name": "ラテガン"
+},
+"Lehmansdrif": {
+"name": "レッヘマンズドリフ"
+},
+"Leliedam": {
+"name": "レリエダム"
+},
+"Louwsplaas": {
+"name": "ラウスプラース"
+},
+"Luttigshoop": {
+"name": "ルティグシュープ"
+},
+"Marthasput": {
+"name": "マルタスプト"
+},
+"Mbaleki": {
+"name": "ンバレキ"
+},
+"Middelpad": {
+"name": "ミデルパド"
+},
+"Morning Sun": {
+"name": "モーニング・サン"
+},
+"Mosterts Hoek": {
+"name": "モステルツ・フク"
+},
+"Muthill": {
+"name": "ムットヒル"
+},
+"Oakhill": {
+"name": "オークヒル"
+},
+"Oumuur": {
+"name": "アウミュル"
+},
+"Pampoenpoort": {
+"name": "パンプンポールト"
+},
+"Peerboom": {
+"name": "ピールブーム"
+},
+"Platkop": {
+"name": "プラトコプ"
+},
+"Platrug": {
+"name": "プラトルグ"
+},
+"Porterville": {
+"name": "ポータービル"
+},
+"Protem": {
+"name": "プロテム"
+},
+"Remhoogte": {
+"name": "レムホーフテ"
+},
+"Rooispruit": {
+"name": "ローイスプライト"
+},
+"Sakrivier": {
+"name": "サクリフィル"
+},
+"Sandflats": {
+"name": "サンドフラツ"
+},
+"Sandkop": {
+"name": "サンドコプ"
+},
+"Schoombee": {
+"name": "スクーンビー"
+},
+"Snykolk": {
+"name": "スニコルク"
+},
+"Soutbosvlei": {
+"name": "サウトボスフレイ"
+},
+"Southall": {
+"name": "サウソール"
+},
+"Soutkloof": {
+"name": "サウトクローフ"
+},
+"Springmount": {
+"name": "スプリングムント"
+},
+"Stuurman": {
+"name": "ステュルマン"
+},
+"Swawel": {
+"name": "スワウェル"
+},
+"Tarkastad": {
+"name": "タルカスタト"
+},
+"Teebus": {
+"name": "ティーブス"
+},
+"Teviot": {
+"name": "テヴィオト"
+},
+"Tontelbos": {
+"name": "トンテルボス"
+},
+"Trollip": {
+"name": "トロリプ"
+},
+"Van Amstel": {
+"name": "ファン・アムステル"
+},
+"Varsvlei": {
+"name": "ファルスフレイ"
+},
+"Victoria West": {
+"name": "ヴィクトリア・西"
+},
+"Vleirivier": {
+"name": "フレイリフィル"
+},
+"Vleitjies": {
+"name": "フレイティス"
+},
+"Vredenburg": {
+"name": "フレーデンブルフ"
+},
+"Waaipunt": {
+"name": "ワーイプント"
+},
+"Walkraal": {
+"name": "ワルクラール"
+},
+"Waverley": {
+"name": "ウェイヴァリー"
+},
+"Welvanpas": {
+"name": "ウェルファンパス"
+},
+"Wemmershoek": {
+"name": "ウェンメルスフク"
+},
+"Whitehill": {
+"name": "ホワイトヒル"
+},
+"Williston": {
+"name": "ウィリストン"
+},
+"Wynandsrivier": {
+"name": "ウィナンドスリフィル"
+},
+"Zuney": {
+"name": "ズネイ"
+},
+"Altever": {
+"name": "アルテヴェル"
+},
+"Lovane": {
+"name": "ロヴァネ"
+},
+"Tweeddale": {
+"name": "ツイードデール"
+},
+"Copperton": {
+"name": "カッパートン"
+},
+"Lenton Grove": {
+"name": "レントン・グローヴ"
+},
+"Shanks": {
+"name": "シャンクス"
+},
+"Steynsburg": {
+"name": "ステーインスブルフ"
+},
+"Blesbok": {
+"name": "ブレズボク"
+},
+"Kromhoogte": {
+"name": "クロムホーフテ"
+},
+"Achtertang": {
+"name": "アチテルタング"
+},
+"Carrickmore": {
+"name": "カリクモレ"
+},
+"Contat": {
+"name": "コンタト"
+},
+"Henning": {
+"name": "ヘンニング"
+},
+"Van Zyl": {
+"name": "ファン・ジル"
+},
+"Bamboes": {
+"name": "バンブス"
+},
+"Emil": {
+"name": "エミル"
+},
+"Manganore": {
+"name": "マンガノレ"
+},
+"Sishen": {
+"name": "シシェン"
+},
+"Allep": {
+"name": "アレプ"
+},
+"Bellum": {
+"name": "ベラム"
+},
+"Brakfontein Halt": {
+"name": "ブラクフォンテイン停留所"
+},
+"Carbon": {
+"name": "カーボン"
+},
+"Driebad": {
+"name": "ドリバト"
+},
+"Fauresmith": {
+"name": "ファウレスミト"
+},
+"Grobler Halt": {
+"name": "グロブラー停留所"
+},
+"Hookhaai Halt": {
+"name": "ホークハーイ停留所"
+},
+"Jagersfontein": {
+"name": "ヤーヘルスフォンテイン"
+},
+"Koffiefontein": {
+"name": "コフィフォンテイン"
+},
+"Philippolis Road": {
+"name": "ピリポリス通り"
+},
+"Sleutelspoort Halt": {
+"name": "スレーテルスポールト停留所"
+},
+"Smartryk Halt": {
+"name": "スマルトリク停留所"
+},
+"Uitdraai": {
+"name": "アイトドラーイ"
+},
+"Winter's Rush": {
+"name": "ウィンターズ・ラッシュ"
+},
+"Aprilskraal": {
+"name": "アプリルスクラール"
+},
+"Holmsgrove": {
+"name": "ホームスグローブ"
+},
+"Old Bethulie Train Station": {
+"name": "旧・ベトゥリエ・トレイン駅"
+},
+"Amalia": {
+"name": "アマリア"
+},
+"Bakata": {
+"name": "バカタ"
+},
+"Gouwsvlakte": {
+"name": "ハウスフラクテ"
+},
+"Hester": {
+"name": "ヘスター"
+},
+"Kortaf": {
+"name": "コルタフ"
+},
+"Lekkerdraai": {
+"name": "レッケルドラーイ"
+},
+"Matjiesspruit": {
+"name": "マティスプライト"
+},
+"Myra": {
+"name": "ミラ"
+},
+"Rama": {
+"name": "ラマ"
+},
+"Sigidimi": {
+"name": "シギディミ"
+},
+"Siloam": {
+"name": "シロアム"
+},
+"Sonskyn": {
+"name": "ソンスキン"
+},
+"Uitvalskop": {
+"name": "アイトファルスコプ"
+},
+"Welgeplaas": {
+"name": "ウェルヘプラース"
+},
+"Kleinskuur": {
+"name": "クレインスキュル"
+},
+"Brosterlea": {
+"name": "ブロステルレア"
+},
+"Canfield": {
+"name": "キャンフィールド"
+},
+"Penhoek": {
+"name": "ペンフク"
+},
+"Hazelmere": {
+"name": "ハゼルメール"
+},
+"Van Aardt": {
+"name": "ファン・アールト"
+},
+"Halseton": {
+"name": "ハルセトン"
+},
+"Gryskoppan": {
+"name": "フリスコッパン"
+},
+"Kramberg": {
+"name": "クラムベルフ"
+},
+"Laggende Water": {
+"name": "ラゲンデ・ウォーター"
+},
+"Predikantskop": {
+"name": "プレーディカンツコプ"
+},
+"Glen Wallace": {
+"name": "グレン・ウォーレース"
+},
+"Birds River": {
+"name": "バーズ・リバー"
+},
+"Koupsleegte": {
+"name": "クプスリーグテ"
+},
+"Dempsey": {
+"name": "デンプジー"
+},
+"Jamestown": {
+"name": "ジェームズタウン"
+},
+"Skilderkrans": {
+"name": "スキルデルクランス"
+},
+"Withoogte": {
+"name": "ウィトーフテ"
+},
+"Masango": {
+"name": "マサンゴ"
+},
+"Aliwal North": {
+"name": "アリワル・北"
+},
+"Bamboesspruit": {
+"name": "バンブスプライト"
+},
+"Barberspan": {
+"name": "バルベルスパン"
+},
+"Beestekraalnek": {
+"name": "ベーステクラールネク"
+},
+"Beesteput": {
+"name": "ベーステプト"
+},
+"Berseba": {
+"name": "ベルセバ"
+},
+"Bildemar": {
+"name": "ビルデマル"
+},
+"Bossies": {
+"name": "ボシエス"
+},
+"Brughalte": {
+"name": "ブルガルテ"
+},
+"Delareyville": {
+"name": "デラレイビル"
+},
+"Europafric": {
+"name": "エウロパフリク"
+},
+"Gestoptefontein": {
+"name": "ヘストプテフォンテイン"
+},
+"Grootdam": {
+"name": "フロートダム"
+},
+"Hallatt's Hope": {
+"name": "ハラトツ・ホープ"
+},
+"Karee": {
+"name": "カリー"
+},
+"Lakensvlei": {
+"name": "ラーケンスフレイ"
+},
+"Magneet": {
+"name": "マグニート"
+},
+"Mieliebelt": {
+"name": "ミエリエベルト"
+},
+"Migdol": {
+"name": "ミグドル"
+},
+"Ottosdal": {
+"name": "オットズダル"
+},
+"Rietpan": {
+"name": "リトパン"
+},
+"Sannieshof": {
+"name": "サンニスホフ"
+},
+"Sooihuis": {
+"name": "ソーイハイス"
+},
+"Strydpoort": {
+"name": "ストリドポールト"
+},
+"Wanganella": {
+"name": "ワンガネラ"
+},
+"Wolmaransstad": {
+"name": "ウォルマーランスタト"
+},
+"Dewetsdorp": {
+"name": "デーウェツドルプ"
+},
+"Gerdau": {
+"name": "ゲルダウ"
+},
+"Kraanvoël": {
+"name": "クラーンフォーエル"
+},
+"Meadows": {
+"name": "メドウズ"
+},
+"Melliodora": {
+"name": "メリオドラ"
+},
+"Oppaslaagte": {
+"name": "オッパスラーフテ"
+},
+"Platlaagte": {
+"name": "プラトラーフテ"
+},
+"Rouxville": {
+"name": "ルーヴィル"
+},
+"Rusfontein": {
+"name": "ルスフォンテイン"
+},
+"Uitsig": {
+"name": "アイツェフ"
+},
+"Uysklip": {
+"name": "ユイスクリプ"
+},
+"Vermaas": {
+"name": "フェルマース"
+},
+"Werda": {
+"name": "ウェルダ"
+},
+"Afrikaner": {
+"name": "アフリカーナー"
+},
+"Bonanza": {
+"name": "ボナンザ"
+},
+"Castor": {
+"name": "キャスター"
+},
+"Dansters": {
+"name": "ダンステルス"
+},
+"Dereham": {
+"name": "デレハム"
+},
+"Durand": {
+"name": "デュラント"
+},
+"Erfenis": {
+"name": "エルフェニス"
+},
+"Glen Harmony": {
+"name": "グレン・ハーモニー"
+},
+"Hartbeesfontein": {
+"name": "ハルトベースフォンテイン"
+},
+"Jammerdrif": {
+"name": "ヤンメルドリフ"
+},
+"Korhaan": {
+"name": "コルハーン"
+},
+"Leeubank": {
+"name": "レーユバングク"
+},
+"Mothusi": {
+"name": "モトゥシ"
+},
+"Nevada": {
+"name": "ネバダ"
+},
+"Oorbietjiesfontein": {
+"name": "オールビティスフォンテイン"
+},
+"Pamir": {
+"name": "パミル"
+},
+"Populier": {
+"name": "ポプリエル"
+},
+"Rokeby": {
+"name": "ロケビ"
+},
+"Schuttesdraai": {
+"name": "スフッテズドラーイ"
+},
+"Wepener": {
+"name": "ウェペネル"
+},
+"Winnaars": {
+"name": "ウィンナールス"
+},
+"Boesmanskop": {
+"name": "ブスマンスコプ"
+},
+"Genadeberg": {
+"name": "ヘナーデベルフ"
+},
+"Masham": {
+"name": "マシャム"
+},
+"Rubida": {
+"name": "ルビダ"
+},
+"Zastron": {
+"name": "ザストロン"
+},
+"Dordrecht": {
+"name": "ドルドレチト"
+},
+"Clarks": {
+"name": "クラークス"
+},
+"Tafile": {
+"name": "タフィレ"
+},
+"Braamnek": {
+"name": "ブラームネク"
+},
+"Bolotwa": {
+"name": "ボロトワ"
+},
+"Umhlanga": {
+"name": "ウムシュランガ"
+},
+"Indwe": {
+"name": "インドゥウェ"
+},
+"Malangazana": {
+"name": "マランガザナ"
+},
+"Oathay": {
+"name": "オアタイ"
+},
+"Thomas River Station": {
+"name": "トマス・リバー駅"
+},
+"Qamata": {
+"name": "カマタ"
+},
+"St. Mark's": {
+"name": "セント・マークス"
+},
+"Lichfield": {
+"name": "リッチフィールド"
+},
+"Zinja": {
+"name": "ジンジャ"
+},
+"Mbokotwe": {
+"name": "ンボコトゥウェ"
+},
+"Ida": {
+"name": "イダ"
+},
+"Ella": {
+"name": "エラ"
+},
+"Ulin": {
+"name": "ユリン"
+},
+"Xalanga": {
+"name": "クサランガ"
+},
+"Cala Road": {
+"name": "カラ通り"
+},
+"Crimora": {
+"name": "クリモラ"
+},
+"Navar": {
+"name": "ナバー"
+},
+"Picnic": {
+"name": "ピクニック"
+},
+"Ryno": {
+"name": "リノ"
+},
+"Ulva": {
+"name": "ウルヴァ"
+},
+"Xuka Drift": {
+"name": "クスカ・ドリフト"
+},
+"eNtwanazana": {
+"name": "エントワナザナ"
+},
+"Gatberg": {
+"name": "ハトベルフ"
+},
+"Ugie": {
+"name": "ウギエ"
+},
+"Mnyolo": {
+"name": "ムニョロ"
+},
+"Kincardine": {
+"name": "キンカーディン"
+},
+"Inxu": {
+"name": "インクス"
+},
+"Moffieskloof": {
+"name": "モフィスクローフ"
+},
+"Ludano": {
+"name": "ルダノ"
+},
+"Maclear": {
+"name": "マクレアル"
+},
+"Alfriston": {
+"name": "アルフリストン"
+},
+"Allwoodburn": {
+"name": "オールウッドバーン"
+},
+"Alma": {
+"name": "アルマ"
+},
+"Amersfoort": {
+"name": "アメルスフールト"
+},
+"Anthra": {
+"name": "アントラ"
+},
+"Aradec": {
+"name": "アラデク"
+},
+"Ardeer": {
+"name": "アルディール"
+},
+"Arnold's Hill": {
+"name": "アーノールズ・ヒル"
+},
+"Ascent": {
+"name": "アセント"
+},
+"Atlanta": {
+"name": "アトランタ"
+},
+"Attie": {
+"name": "アティー"
+},
+"Bafac": {
+"name": "バファク"
+},
+"Bailden": {
+"name": "バイルデン"
+},
+"Balloon": {
+"name": "バルーン"
+},
+"Barberton": {
+"name": "バーバートン"
+},
+"Barberton Noord": {
+"name": "バーバートン・北"
+},
+"Baynesfield": {
+"name": "ベインスフィールド"
+},
+"Beestekraal": {
+"name": "ベーステクラール"
+},
+"Benrose": {
+"name": "ベンロセ"
+},
+"Bergsig": {
+"name": "ベルフセフ"
+},
+"Bergville": {
+"name": "バーグビル"
+},
+"Berou": {
+"name": "ベル"
+},
+"Bezuidenhoutsrus": {
+"name": "ベザイテンハウツルス"
+},
+"Bingley": {
+"name": "ビングリー"
+},
+"Bisley": {
+"name": "ビスレイ"
+},
+"Blackburn": {
+"name": "ブラックバーン"
+},
+"Bloukop": {
+"name": "ブラウコプ"
+},
+"Boons": {
+"name": "ブーンズ"
+},
+"Boord": {
+"name": "ボールト"
+},
+"Booysens": {
+"name": "ブーイセンス"
+},
+"Boscobello": {
+"name": "ボスコベロ"
+},
+"Bosrivier": {
+"name": "ボスリフィル"
+},
+"Bourke": {
+"name": "ボーク"
+},
+"Braemar": {
+"name": "ブラエマル"
+},
+"Breitenstein": {
+"name": "ブレイテンスタイン"
+},
+"Brondal": {
+"name": "ブロンダル"
+},
+"Brooklands": {
+"name": "ブルークランド"
+},
+"Buitenzorg": {
+"name": "バイテンゾルフ"
+},
+"Bulwer": {
+"name": "ブルウェル"
+},
+"Bumba": {
+"name": "ブンバ"
+},
+"Bume": {
+"name": "ブメ"
+},
+"Burttholm": {
+"name": "ブルトルム"
+},
+"Calais": {
+"name": "カレーズ"
+},
+"Caledonian": {
+"name": "カレドニアン"
+},
+"Carisbrook": {
+"name": "カリスブルック"
+},
+"Carthill": {
+"name": "カートヒル"
+},
+"Cavan": {
+"name": "キャヴァン"
+},
+"Cedarville": {
+"name": "セダービル"
+},
+"Charlestown": {
+"name": "チャールスタウン"
+},
+"Chester": {
+"name": "チェスター"
+},
+"Clutha": {
+"name": "クルタ"
+},
+"Commondale": {
+"name": "コモンデール"
+},
+"Connaught": {
+"name": "コノート"
+},
+"Corona": {
+"name": "コロナ"
+},
+"Craigend": {
+"name": "クライゲンド"
+},
+"Crecy": {
+"name": "クレシ"
+},
+"Crown": {
+"name": "クラウン"
+},
+"Crystal Manor": {
+"name": "クリスタル・マナー"
+},
+"Cullinan Station": {
+"name": "カリナン駅"
+},
+"Curlews": {
+"name": "クルレウス"
+},
+"Daeraad": {
+"name": "ダーラート"
+},
+"Daggakraal": {
+"name": "ダハクラール"
+},
+"Damsig": {
+"name": "ダムセフ"
+},
+"Dandaloo": {
+"name": "ダンダルー"
+},
+"Dasklip": {
+"name": "ダスクリプ"
+},
+"DeKuilen": {
+"name": "デカイレン"
+},
+"Deholm": {
+"name": "デホルム"
+},
+"Dersley": {
+"name": "デルスレイ"
+},
+"Dicks": {
+"name": "ディックス"
+},
+"Die Moot": {
+"name": "ディー・ムート"
+},
+"Dikinyane": {
+"name": "ディキニャネ"
+},
+"Doringspruit": {
+"name": "ドーリングスプライト"
+},
+"Draycott": {
+"name": "ドライコト"
+},
+"Droëbult": {
+"name": "ドロエブルト"
+},
+"Dumisa": {
+"name": "ドゥミサ"
+},
+"Durban Road": {
+"name": "ダーバン通り"
+},
+"Eastwolds": {
+"name": "エアストゥウォルドス"
+},
+"Eatonside": {
+"name": "イートンサイド"
+},
+"Edgehill": {
+"name": "エッジヒル"
+},
+"Edinglassie": {
+"name": "エディングラシエ"
+},
+"Elberta": {
+"name": "エルベルタ"
+},
+"Elchienell": {
+"name": "エルチエネル"
+},
+"Eshowe": {
+"name": "エショウェ"
+},
+"Esperanza": {
+"name": "エスペランザ"
+},
+"Estancia": {
+"name": "エスタンシア"
+},
+"Eston": {
+"name": "エストン"
+},
+"Etterby": {
+"name": "エテルビ"
+},
+"Ettrick": {
+"name": "エトリク"
+},
+"Eureka": {
+"name": "エウレカ"
+},
+"Eversholt": {
+"name": "エヴェルショルト"
+},
+"Experiment": {
+"name": "エクスペリメント"
+},
+"Faraday": {
+"name": "ファラデイ"
+},
+"Fickland": {
+"name": "フィックランド"
+},
+"Flats End": {
+"name": "フラッツ・エンド"
+},
+"Fortsig": {
+"name": "フォルツェフ"
+},
+"Foxhill": {
+"name": "フォックスヒル"
+},
+"Gersomslus": {
+"name": "ゲルソムスルス"
+},
+"Glen Beulah": {
+"name": "グレン・ビューラー"
+},
+"Glenrosa": {
+"name": "グレンロサ"
+},
+"Goedbeloon": {
+"name": "フドベローン"
+},
+"Goeiehoek": {
+"name": "フイェフク"
+},
+"Gomsand": {
+"name": "ゴムサンド"
+},
+"Gottenburg": {
+"name": "ホッテンブルフ"
+},
+"Grasmere (Old)": {
+"name": "グラスミア"
+},
+"Grass Valley": {
+"name": "グラス・バレー"
+},
+"Green Hill": {
+"name": "グリーン・ヒル"
+},
+"Greenstone": {
+"name": "グリーンストーン"
+},
+"Hanmien": {
+"name": "ハンミエン"
+},
+"Harrison": {
+"name": "ハリソン"
+},
+"Hart's Hill": {
+"name": "ハーツ・ヒル"
+},
+"Harvard": {
+"name": "ハーバード"
+},
+"Hekpoort": {
+"name": "ヘクポールト"
+},
+"Hekpoort-Wes": {
+"name": "ヘクポールト・ウェス"
+},
+"Hendriksdal": {
+"name": "ヘンドリクズダル"
+},
+"Highflats": {
+"name": "ヒグフラツ"
+},
+"Hlungwana": {
+"name": "シュルングワナ"
+},
+"Hlutankungu": {
+"name": "シュルタンクング"
+},
+"Hokwe": {
+"name": "ホクウェ"
+},
+"Home Rule": {
+"name": "ホーム・ルール"
+},
+"Honeybird": {
+"name": "ホネイビルド"
+},
+"Houston's Hope": {
+"name": "フストンス・ホープ"
+},
+"Houtheuwel": {
+"name": "ハウテーウェル"
+},
+"Houtpoort": {
+"name": "ハウトポールト"
+},
+"Howick": {
+"name": "ホウィク"
+},
+"Hoëwal": {
+"name": "ホエワル"
+},
+"Idalia": {
+"name": "イダリア"
+},
+"Immerpan": {
+"name": "インメルパン"
+},
+"Inverugie": {
+"name": "インヴェルギエ"
+},
+"Iswin": {
+"name": "イスイン"
+},
+"Ixopo": {
+"name": "イクソポ"
+},
+"Jakkalspan": {
+"name": "ヤッカルスパン"
+},
+"Jameson Park": {
+"name": "ジャムソン・パーク"
+},
+"Joe's Luck": {
+"name": "ジョース・ラック"
+},
+"Johannesrus": {
+"name": "ヨーハンネスルス"
+},
+"Jolivet": {
+"name": "ジョリヴェト"
+},
+"Jozua": {
+"name": "ジョズア"
+},
+"Kampstraat": {
+"name": "カンプストラート"
+},
+"Karelshoop": {
+"name": "カレルシュープ"
+},
+"Karg's Post": {
+"name": "カルグス・ポスト"
+},
+"Kaserne West": {
+"name": "カセルネ・西"
+},
+"Katnael": {
+"name": "カトナエル"
+},
+"Kenterton": {
+"name": "ケンタートン"
+},
+"Ketelfontein": {
+"name": "ケーテルフォンテイン"
+},
+"Killarney Road": {
+"name": "キラーニー通り"
+},
+"Klein-Sabie": {
+"name": "クレイン・サビエ"
+},
+"Kleindam": {
+"name": "クレインダム"
+},
+"Kleinoord": {
+"name": "クレイノールト"
+},
+"Kliprug": {
+"name": "クリプルフ"
+},
+"Knightgale": {
+"name": "クニグトガレ"
+},
+"Knockagh": {
+"name": "クノカグ"
+},
+"Kokstad": {
+"name": "コクスタト"
+},
+"Koringkraal": {
+"name": "コーリングクラール"
+},
+"Koufontein": {
+"name": "カウフォンテイン"
+},
+"Kroonstad Locomotive Depot": {
+"name": "クローンスタト・ロコモティブ・デポット"
+},
+"Kunatha": {
+"name": "クナタ"
+},
+"Kwaggastroom": {
+"name": "クワハストローム"
+},
+"La Trappe": {
+"name": "ラ・トラップ"
+},
+"Ladybrand": {
+"name": "ラーディブラント"
+},
+"Lang's Nek": {
+"name": "ラングス・ネク"
+},
+"Languitsig": {
+"name": "ランガイツェフ"
+},
+"Leeuspruit": {
+"name": "レーウスプライト"
+},
+"Leeuwkraal": {
+"name": "レウクラール"
+},
+"Lehau": {
+"name": "レハウ"
+},
+"Leonard": {
+"name": "レオナード"
+},
+"Levels": {
+"name": "レベルズ"
+},
+"Loch Buidhe": {
+"name": "ロッチ・バイドヘ"
+},
+"Lodge": {
+"name": "ロッジ"
+},
+"Loenie": {
+"name": "ルニ"
+},
+"Longmeadow": {
+"name": "ロングメアドウ"
+},
+"Losberg": {
+"name": "ロスベルフ"
+},
+"Loskop": {
+"name": "ロスコプ"
+},
+"Loubad": {
+"name": "ルバド"
+},
+"Louw's Creek": {
+"name": "ルウス・クリーク"
+},
+"Lufafa Road": {
+"name": "ルファファ通り"
+},
+"Lynkloof": {
+"name": "リングクローフ"
+},
+"Mabedlena": {
+"name": "マベドレナ"
+},
+"Mac-Mac": {
+"name": "マック・マック"
+},
+"Mackenzie": {
+"name": "マッケンジー"
+},
+"Madonela": {
+"name": "マドネラ"
+},
+"Maggsleigh": {
+"name": "マッグスレー"
+},
+"Maizefield": {
+"name": "マイズフィールド"
+},
+"Majuba": {
+"name": "マジュバ"
+},
+"Malebitsa": {
+"name": "マレビツァ"
+},
+"Malieveld": {
+"name": "マリエヴェルド"
+},
+"Malta": {
+"name": "マルタ"
+},
+"Manderston": {
+"name": "マンダーストン"
+},
+"Marble Hall": {
+"name": "マーブル・ホール"
+},
+"Martina": {
+"name": "マルティナ"
+},
+"Matatiele": {
+"name": "マタティエレ"
+},
+"Matts": {
+"name": "マットス"
+},
+"Matukuza": {
+"name": "マトゥクザ"
+},
+"Mawuleni": {
+"name": "マウレニ"
+},
+"Maxwell": {
+"name": "マクスウェル"
+},
+"Mbulula": {
+"name": "ンブルラ"
+},
+"Mc Cabe's Vlei": {
+"name": "ムク・カベス・フレイ"
+},
+"Meadowbank": {
+"name": "メアドウバンク"
+},
+"Meerhof": {
+"name": "ミールホフ"
+},
+"Metsi": {
+"name": "メツィ"
+},
+"Meyershoop": {
+"name": "メイェルシュープ"
+},
+"Mid Illovo": {
+"name": "ミッド・イロヴォ"
+},
+"Midgley": {
+"name": "ミッドグリー"
+},
+"Milcol": {
+"name": "ミルコル"
+},
+"Milford": {
+"name": "ミルフォード"
+},
+"Minera": {
+"name": "ミネラ"
+},
+"Mkhondo": {
+"name": "ムコンド"
+},
+"Mkondeni": {
+"name": "ムコンデニ"
+},
+"Modrea": {
+"name": "モドレア"
+},
+"Mona": {
+"name": "モナ"
+},
+"Montrose": {
+"name": "モントローズ"
+},
+"Mooispruit": {
+"name": "モーイスプライト"
+},
+"Mooivlei": {
+"name": "モーイフレイ"
+},
+"Mooka": {
+"name": "ムーカ"
+},
+"Moorleigh": {
+"name": "ムーレイ"
+},
+"Morgenzon": {
+"name": "モルゲンゾン"
+},
+"Mount Prospect": {
+"name": "マウント・プロスペクト"
+},
+"Murotso": {
+"name": "ムロツォ"
+},
+"Nahala": {
+"name": "ナハラ"
+},
+"Nasrec": {
+"name": "ナスレク"
+},
+"Naudesfontein": {
+"name": "ナウデスフォンテイン"
+},
+"Ncalu": {
+"name": "ンカル"
+},
+"Nelthorpe": {
+"name": "ネルトルペ"
+},
+"New Amalfi": {
+"name": "ニュー・アマルフィ"
+},
+"Newcastle Station (1980)": {
+"name": "ニューカッスル駅"
+},
+"Newington": {
+"name": "ニューイントン"
+},
+"Newmarket": {
+"name": "ニューマーケット"
+},
+"Nitens": {
+"name": "ニテンス"
+},
+"Njane": {
+"name": "ンジャネ"
+},
+"Nkwifa": {
+"name": "ンクイファ"
+},
+"Noodhulp": {
+"name": "ヌードゥルプ"
+},
+"Noordkaap": {
+"name": "ノールドカープ"
+},
+"North Shaft": {
+"name": "北・シャフト"
+},
+"Ntimbankulu": {
+"name": "ンティンバンクル"
+},
+"Nutfield": {
+"name": "ナットフィールド"
+},
+"Okhalweni": {
+"name": "オカルウェニ"
+},
+"Omsingel": {
+"name": "オムシンゲル"
+},
+"Ontgin": {
+"name": "オントギン"
+},
+"Onversaag": {
+"name": "オンフェルサーフ"
+},
+"Oopveld": {
+"name": "ウープヴェルド"
+},
+"Oribi Camp": {
+"name": "オリビ・キャンプ"
+},
+"Over-Vaal": {
+"name": "オーバー・ファール"
+},
+"Overdene": {
+"name": "オヴェルデネ"
+},
+"Pankop": {
+"name": "パングコプ"
+},
+"Parys": {
+"name": "パリス"
+},
+"Pevensey": {
+"name": "ペヴェンセイ"
+},
+"Plaston": {
+"name": "プラストン"
+},
+"Pynbos": {
+"name": "ピンボス"
+},
+"Range View": {
+"name": "レンジ・ビュー"
+},
+"Rashoop": {
+"name": "ラシュープ"
+},
+"Recreation": {
+"name": "レクリエーション"
+},
+"Reserve": {
+"name": "リザーブ"
+},
+"Revolver Creek": {
+"name": "リボルバー・クリーク"
+},
+"Richmond": {
+"name": "リッチモンド"
+},
+"Riekert": {
+"name": "リエケルト"
+},
+"Ripley": {
+"name": "リプリー"
+},
+"Roedtan": {
+"name": "ルタン"
+},
+"Rooiskag": {
+"name": "ローイスカフ"
+},
+"Rooiuitsig": {
+"name": "ローヤイツェフ"
+},
+"Roossenekal": {
+"name": "ルーセネカル"
+},
+"Rosedale": {
+"name": "ローズデール"
+},
+"Rosehaugh": {
+"name": "ロセハウグ"
+},
+"Rothman": {
+"name": "ロスマン"
+},
+"Rufus": {
+"name": "ルフス"
+},
+"Rusdal": {
+"name": "ルズダル"
+},
+"Rutland": {
+"name": "ラトランド"
+},
+"Rydal": {
+"name": "リダル"
+},
+"Ryeford": {
+"name": "リーフォード"
+},
+"Saamloop": {
+"name": "サームロープ"
+},
+"Saartjiesnek": {
+"name": "サールティスネク"
+},
+"Sabie": {
+"name": "サビエ"
+},
+"Sandpits": {
+"name": "サンドピツ"
+},
+"Sawoti": {
+"name": "サウォティ"
+},
+"Seaford": {
+"name": "シーフォード"
+},
+"Seekoeihoek": {
+"name": "セークイフク"
+},
+"Settlers": {
+"name": "セトラーズ"
+},
+"Sheba": {
+"name": "シェバ"
+},
+"Shirley": {
+"name": "シャーリー"
+},
+"Sibi": {
+"name": "シビ"
+},
+"Sibthorpe": {
+"name": "シブトルペ"
+},
+"Siding 493": {
+"name": "側線・493"
+},
+"Siding 499": {
+"name": "側線・499"
+},
+"Siding 517": {
+"name": "側線・517"
+},
+"Siding 578": {
+"name": "側線・578"
+},
+"Siding B": {
+"name": "側線・ブ"
+},
+"Siding C": {
+"name": "側線・ク"
+},
+"Siding D": {
+"name": "側線・ド"
+},
+"Siding E": {
+"name": "側線・エ"
+},
+"Singlewood": {
+"name": "シングルウッド"
+},
+"Skaapplaas": {
+"name": "スカープラース"
+},
+"Skeerpoort": {
+"name": "スキールポールト"
+},
+"Skukuza": {
+"name": "スキュキュザー"
+},
+"Smalhof": {
+"name": "スマルホフ"
+},
+"Small Dikinyana": {
+"name": "スモール・ディキニャナ"
+},
+"Sonder": {
+"name": "ソンデル"
+},
+"Spiesdal": {
+"name": "スピズダル"
+},
+"Spoedwel": {
+"name": "スプドゥウェル"
+},
+"Sterkloop": {
+"name": "ステルクループ"
+},
+"Stoffberg": {
+"name": "ストフベルフ"
+},
+"Sugden": {
+"name": "サグデン"
+},
+"Suidvaal": {
+"name": "サイドファール"
+},
+"Sukkelaar": {
+"name": "スッケラール"
+},
+"Sunset View": {
+"name": "サンセット・ビュー"
+},
+"Suurlaer": {
+"name": "シュルラール"
+},
+"Swartberg": {
+"name": "スワルトベルフ"
+},
+"Swartspruit": {
+"name": "スワルツプライト"
+},
+"Tala": {
+"name": "タラ"
+},
+"Teaksend": {
+"name": "テアクセンド"
+},
+"Teku": {
+"name": "テク"
+},
+"Thornville": {
+"name": "ソーンヴィル"
+},
+"Tonetti": {
+"name": "トネティ"
+},
+"Toulon": {
+"name": "トゥロン"
+},
+"Trafford": {
+"name": "トラフォード"
+},
+"Truro": {
+"name": "トゥルーロ"
+},
+"Tuinplaas": {
+"name": "タインプラース"
+},
+"Turfbult": {
+"name": "トゥルフブルト"
+},
+"Twee Koppies": {
+"name": "トゥイー・コピエス"
+},
+"Tweestroom": {
+"name": "トゥウェーストローム"
+},
+"Umzinto": {
+"name": "ウムジント"
+},
+"Underberg": {
+"name": "ウンデルベルフ"
+},
+"Utrechtaansluiting": {
+"name": "ウトレフターンスライティング"
+},
+"Vaaldraai": {
+"name": "ファールドラーイ"
+},
+"Vaalwater": {
+"name": "ファーロワーテル"
+},
+"Vanadiumkop": {
+"name": "ファナーディウムコプ"
+},
+"Varkensvlei": {
+"name": "ファルケンスフレイ"
+},
+"Vause": {
+"name": "ボーズ"
+},
+"Veldslag": {
+"name": "ヴェルドスラグ"
+},
+"Verest": {
+"name": "ヴェレスト"
+},
+"Versien": {
+"name": "ヴェルシエン"
+},
+"Village Main": {
+"name": "ヴィレッジ・メイン"
+},
+"Villiers": {
+"name": "ビリアーズ"
+},
+"Vlakpoort": {
+"name": "フラクポールト"
+},
+"Vlakte": {
+"name": "フラクテ"
+},
+"Volksrus": {
+"name": "フォルクスルス"
+},
+"Voorreg": {
+"name": "ヴーレグ"
+},
+"Voortrekkerhoogte": {
+"name": "フォールトレッケルホーフテ"
+},
+"Vrede": {
+"name": "ヴレデ"
+},
+"Wakkerstroom": {
+"name": "ワッケルストローム"
+},
+"Wanstead": {
+"name": "ワンステアド"
+},
+"Wapadskloof": {
+"name": "ワーパドスクローフ"
+},
+"Weilbach": {
+"name": "ウェイルバチ"
+},
+"Weiveld": {
+"name": "ウェイヴェルド"
+},
+"Wembley": {
+"name": "ウェンブリー"
+},
+"Werf": {
+"name": "ウェルフ"
+},
+"Werkmetlus": {
+"name": "ウェルクメトルス"
+},
+"Westgate": {
+"name": "ウェストゲート"
+},
+"Weybridge": {
+"name": "ウェイブリッジ"
+},
+"White River": {
+"name": "ホワイト・リバー"
+},
+"Willowford": {
+"name": "ウィローフォード"
+},
+"Windfield": {
+"name": "ウィンドフィールド"
+},
+"Winterton": {
+"name": "ウィンタートン"
+},
+"Woodford": {
+"name": "ウッドフォード"
+},
+"Worthing": {
+"name": "ワージング"
+},
+"Wynvale": {
+"name": "ワインヴェール"
+},
+"Xanadu": {
+"name": "クサナドゥ"
+},
+"Yaverland": {
+"name": "イヤバーランド"
+},
+"Zebediela": {
+"name": "ゼベディエラ"
+},
+"Zinkwazi": {
+"name": "ジンクワジ"
+},
+"Market Square": {
+"name": "広場市場"
+},
+"Open Mine Museum": {
+"name": "オープン・鉱山・博物館"
+},
+"Beeshoek": {
+"name": "ベースフク"
+},
+"Barkly West": {
+"name": "バルクリ・西"
+},
+"Franklin": {
+"name": "フランクリン"
+},
+"Geduld": {
+"name": "ヘドゥルト"
+},
+"Klein-Harts": {
+"name": "クレイン・ハーツ"
+},
+"Komatipoort": {
+"name": "コーマーティポールト"
+},
+"Modderfontein": {
+"name": "モデルフォンテイン"
+},
+"Talana": {
+"name": "タラナ"
+},
+"Welkom Train Station": {
+"name": "ウェルコム・トレイン駅"
+},
+"Rovos Rail": {
+"name": "ロヴォス・レール"
+},
+"King's Beach": {
+"name": "キングズ・ビーチ"
+},
+"Assegaaibos": {
+"name": "アセハーイボス"
+},
+"Midlands": {
+"name": "ミッドランズ"
+},
+"Residensia": {
+"name": "レシデンシア"
+},
+"Stretford": {
+"name": "ストレットフォード"
+},
+"Grasmere": {
+"name": "グラスミア"
+},
+"Midannadale": {
+"name": "ミダンナデール"
+},
+"Anglers": {
+"name": "アングラーズ"
+},
+"Lawley": {
+"name": "ローレイ"
+},
+"Bay View": {
+"name": "ベイ・ビュー"
+},
+"Belle Ombre": {
+"name": "ベル・オンブレ"
+},
+"Bosmanstraat": {
+"name": "ボスマンストラート"
+},
+"Eerste Fabrieke": {
+"name": "イールステ・ファブリエケ"
+},
+"Ellis Park Station": {
+"name": "エリス・パーク駅"
+},
+"George Goch": {
+"name": "ジョージ・ゴチ"
+},
+"Germiston Lake": {
+"name": "ジャーミストン・湖"
+},
+"Germiston South": {
+"name": "ジャーミストン・南"
+},
+"Germiston West": {
+"name": "ジャーミストン・西"
+},
+"Grosvenor": {
+"name": "グロスベナー"
+},
+"Hillview": {
+"name": "ヒルビュー"
+},
+"India": {
+"name": "インディア"
+},
+"Jeppe": {
+"name": "ジェペ"
+},
+"Krugersdorp": {
+"name": "クルーガーズドープ"
+},
+"Kutalo": {
+"name": "クタロ"
+},
+"Langlaagte": {
+"name": "ラングラーフテ"
+},
+"Mayfair": {
+"name": "メイフェア"
+},
+"Musina": {
+"name": "ムシナ"
+},
+"Nkwalini": {
+"name": "ンクワリニ"
+},
+"Park Hill": {
+"name": "パーク・ヒル"
+},
+"Refinery": {
+"name": "レフィネリー"
+},
+"Simpany": {
+"name": "シンパニ"
+},
+"Thabazimbi": {
+"name": "タバジンビ"
+},
+"Tutuka": {
+"name": "トゥトゥカ"
+},
+"Vandyksdrif": {
+"name": "ファンディクズドリフ"
+},
+"Vooruitsig": {
+"name": "フォーライツェフ"
+},
+"Webber": {
+"name": "ウェバー"
+},
+"Ferguson": {
+"name": "フェルゴスン"
+},
+"Schweizer-Reneke": {
+"name": "シュワイザー・レネケ"
+},
+"Alicedale": {
+"name": "アリスデール"
+},
+"Bridge City Station": {
+"name": "シティ・駅橋"
+},
+"Mansons Mill": {
+"name": "マンソンス・ミル"
+},
+"Port Rex": {
+"name": "レックス港"
+},
+"Simon's Town": {
+"name": "サイモンズ・タウン"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（南アフリカ）",
+"radius": 99.0,
+"other": "名前の登録がない廃線（南アフリカ）",
+"cities": [
+[
+"名前の登録がない廃線（南アフリカ・西ケープ州）",
+19.5,
+-33.5
+],
+[
+"名前の登録がない廃線（南アフリカ・南ケープ・リトルカルー）",
+22.0,
+-33.8
+],
+[
+"名前の登録がない廃線（南アフリカ・東ケープ州）",
+26.5,
+-32.5
+],
+[
+"名前の登録がない廃線（南アフリカ・ムタタ・コクスタッド）",
+29.0,
+-31.0
+],
+[
+"名前の登録がない廃線（南アフリカ・北ケープ州）",
+22.0,
+-29.5
+],
+[
+"名前の登録がない廃線（南アフリカ・ナマクワランド）",
+18.0,
+-30.0
+],
+[
+"名前の登録がない廃線（南アフリカ・自由州）",
+27.0,
+-28.5
+],
+[
+"名前の登録がない廃線（南アフリカ・クワズール・ナタール州）",
+30.7,
+-29.2
+],
+[
+"名前の登録がない廃線（南アフリカ・ズールーランド）",
+32.0,
+-27.9
+],
+[
+"名前の登録がない廃線（南アフリカ・ハウテン州）",
+28.1,
+-26.1
+],
+[
+"名前の登録がない廃線（南アフリカ・ムプマランガ州）",
+30.0,
+-26.0
+],
+[
+"名前の登録がない廃線（南アフリカ・リンポポ州）",
+29.5,
+-24.0
+],
+[
+"名前の登録がない廃線（南アフリカ・北西州）",
+25.8,
+-26.3
+]
+]
+},
+{
+"match": "名前の登録がない鉄道（南アフリカ）",
+"radius": 99.0,
+"other": "名前の登録がない鉄道（南アフリカ）",
+"cities": [
+[
+"名前の登録がない鉄道（南アフリカ・西ケープ州）",
+19.5,
+-33.5
+],
+[
+"名前の登録がない鉄道（南アフリカ・南ケープ・リトルカルー）",
+22.0,
+-33.8
+],
+[
+"名前の登録がない鉄道（南アフリカ・東ケープ州）",
+26.5,
+-32.5
+],
+[
+"名前の登録がない鉄道（南アフリカ・ムタタ・コクスタッド）",
+29.0,
+-31.0
+],
+[
+"名前の登録がない鉄道（南アフリカ・北ケープ州）",
+22.0,
+-29.5
+],
+[
+"名前の登録がない鉄道（南アフリカ・ナマクワランド）",
+18.0,
+-30.0
+],
+[
+"名前の登録がない鉄道（南アフリカ・自由州）",
+27.0,
+-28.5
+],
+[
+"名前の登録がない鉄道（南アフリカ・クワズール・ナタール州）",
+30.7,
+-29.2
+],
+[
+"名前の登録がない鉄道（南アフリカ・ズールーランド）",
+32.0,
+-27.9
+],
+[
+"名前の登録がない鉄道（南アフリカ・ハウテン州）",
+28.1,
+-26.1
+],
+[
+"名前の登録がない鉄道（南アフリカ・ムプマランガ州）",
+30.0,
+-26.0
+],
+[
+"名前の登録がない鉄道（南アフリカ・リンポポ州）",
+29.5,
+-24.0
+],
+[
+"名前の登録がない鉄道（南アフリカ・北西州）",
+25.8,
+-26.3
+]
+]
+}
+]
+}

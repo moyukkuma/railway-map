@@ -1,0 +1,113 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Mahikeng–Bulawayo": {
+"name": "ロバツェ〜ハボローネ〜フランシスタウン線（ボツワナの本線）",
+"color": "#2a7ab0",
+"text": "1897年に開業した、国を南北につらぬく線です。夜行列車は、2009年に止まったあと、2016年にもどり、2020年からまた止まっています。",
+"src": [
+[
+"Rail transport in Botswana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Botswana"
+]
+]
+},
+"Mosetse–Kazungula–Livingstone": {
+"name": "短い線・近道の線（ボツワナ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Francistown–Sua Pan": {
+"name": "フランシスタウン〜スア・パン線",
+"color": "#9a8a5a",
+"text": "大きな塩の湖のソーダ灰を運ぶ、1991年に開業した線です。",
+"src": [
+[
+"Rail transport in Botswana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Botswana"
+]
+]
+},
+"Palapye–Morupule": {
+"name": "パラピエ〜モルプレ線",
+"color": "#6a6a6a",
+"text": "炭鉱と発電所へ行く線です。",
+"src": [
+[
+"Rail transport in Botswana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Botswana"
+]
+]
+},
+"Serule–Selebi-Phikwe": {
+"name": "セルレ〜セレビ・ピクウェ線",
+"color": "#8a5a3a",
+"text": "銅とニッケルの鉱山へ行く線です。",
+"src": [
+[
+"Rail transport in Botswana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Botswana"
+]
+]
+},
+"名前の登録がない計画・建設中の線（ボツワナ）": {
+"name": "新しい線の計画（ボツワナ）",
+"color": "#8a8ab0",
+"text": "石炭を運ぶ線や、となりの国へつなぐ線の計画です。",
+"src": [
+[
+"Rail transport in Botswana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Botswana"
+]
+]
+}
+},
+"stations": {
+"Rakhuna": {
+"name": "ラクナ"
+},
+"Lobatse": {
+"name": "ロバツェ"
+},
+"Otse": {
+"name": "オツェ"
+},
+"Ramotswa": {
+"name": "ラモツワ"
+},
+"Gaborone": {
+"name": "ハボローネ"
+},
+"Pilane": {
+"name": "ピラネ"
+},
+"Malotwana": {
+"name": "マロトワナ"
+},
+"Artesia": {
+"name": "アルテシア"
+},
+"Mahalapye": {
+"name": "マハラピエ"
+},
+"Palapye": {
+"name": "パラピエ"
+},
+"Tonotha": {
+"name": "トノタ"
+},
+"Francistown": {
+"name": "フランシスタウン"
+},
+"Tshesebe": {
+"name": "チェセベ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

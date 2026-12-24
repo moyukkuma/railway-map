@@ -1,0 +1,298 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Ligne de Chemin de Fer Congo-Océan": {
+"name": "コンゴ・オセアン鉄道（ポワント・ノワール〜ブラザヴィル）",
+"color": "#b0402a",
+"text": "1921年から1934年に造られた、海の港と首都を結ぶ約510kmの線です。造るときに、無理に働かされた、1万7千人以上の人が亡くなったといわれます。",
+"src": [
+[
+"Rail transport in the Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Republic_of_the_Congo"
+]
+]
+},
+"Ligne de la COMILOG": {
+"name": "コミログ線（モン・ベロ〜ンビンダ）",
+"color": "#7a5a7a",
+"text": "ガボンのマンガンを運ぶために、1962年に開業した線です。",
+"src": [
+[
+"Rail transport in the Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Republic_of_the_Congo"
+]
+]
+},
+"Réalignement Chemin de Fer Congo-Océan": {
+"name": "コンゴ・オセアン鉄道の新しい線路（マヨンベの山）",
+"color": "#d0803a",
+"text": "けわしい山の区間をよける、1985年に開業した新しい線路です。",
+"src": [
+[
+"Rail transport in the Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Republic_of_the_Congo"
+]
+]
+},
+"Congo - Océan": {
+"name": "コンゴ・オセアン鉄道（ポワント・ノワール〜ブラザヴィル）",
+"color": "#b0402a",
+"text": "1921年から1934年に造られた、海の港と首都を結ぶ約510kmの線です。造るときに、無理に働かされた、1万7千人以上の人が亡くなったといわれます。",
+"src": [
+[
+"Rail transport in the Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Republic_of_the_Congo"
+]
+]
+}
+},
+"stations": {
+"Pointe-Noire": {
+"name": "ポワント・ノワール"
+},
+"TiéTié": {
+"name": "ティエティエ"
+},
+"Ngondji": {
+"name": "ンゴンジ"
+},
+"Ntombo": {
+"name": "ントンボ"
+},
+"Hinda": {
+"name": "ヒンダ"
+},
+"Mboukou": {
+"name": "ンブク"
+},
+"Tchitondi": {
+"name": "チトンディ"
+},
+"Yanga": {
+"name": "ヤンガ"
+},
+"Bilala": {
+"name": "ビララ"
+},
+"Bilinga": {
+"name": "ビリンガ"
+},
+"M'foubou": {
+"name": "ムフブ"
+},
+"Les Saras": {
+"name": "サラス"
+},
+"Malemba": {
+"name": "マレンバ"
+},
+"Mpounga": {
+"name": "ンプンガ"
+},
+"Mvouti": {
+"name": "ムヴティ"
+},
+"Gare Les Bandas": {
+"name": "バンダス駅"
+},
+"Moukondo": {
+"name": "ムコンド"
+},
+"Dolisie": {
+"name": "ドリシエ"
+},
+"Tao-Tao": {
+"name": "タオ・タオ"
+},
+"Moumbotsi": {
+"name": "ムンボツィ"
+},
+"Mont-Belo": {
+"name": "モント・ベロ"
+},
+"Ditadi": {
+"name": "ディタディ"
+},
+"Loudima": {
+"name": "ルディマ"
+},
+"Moutela": {
+"name": "ムテラ"
+},
+"La Gare de Nkayi": {
+"name": "ラ・駅・ド・ンカイ"
+},
+"Nkayi": {
+"name": "ンカイ"
+},
+"Bodissa": {
+"name": "ボディサ"
+},
+"Kimbaouka": {
+"name": "キンボカ"
+},
+"Madingou": {
+"name": "マディング"
+},
+"Kipambou-Kayes": {
+"name": "キパンブ・カイェス"
+},
+"Bouansa": {
+"name": "ブワンサ"
+},
+"Loutété": {
+"name": "ルテテ"
+},
+"Kimbedi": {
+"name": "キンベディ"
+},
+"Loulombo": {
+"name": "ルロンボ"
+},
+"Kikembo": {
+"name": "キケンボ"
+},
+"Kingoyi": {
+"name": "キンゴイ"
+},
+"Mindouli": {
+"name": "ミンドゥリ"
+},
+"Missafou": {
+"name": "ミサフ"
+},
+"Massembo - Loubaki": {
+"name": "マセンボ・ルバキ"
+},
+"Matoumbou": {
+"name": "マトゥンブ"
+},
+"Madzia": {
+"name": "マジア"
+},
+"Kibouende": {
+"name": "キブウェンド"
+},
+"Mayogongo": {
+"name": "マヨゴンゴ"
+},
+"Kibossi": {
+"name": "キボシ"
+},
+"Ngoma-Tse-Tse": {
+"name": "ンゴマ・ツ・ツ"
+},
+"Gare de Mfilou": {
+"name": "ムフィル駅"
+},
+"Gare de Brazzaville": {
+"name": "ブラザヴィル駅"
+},
+"Kibouba": {
+"name": "キブバ"
+},
+"Sinda": {
+"name": "シンダ"
+},
+"Dihesse": {
+"name": "ディヘス"
+},
+"Moukanga": {
+"name": "ムカンガ"
+},
+"Makabana": {
+"name": "マカバナ"
+},
+"Pont du Niari": {
+"name": "デュ・ニアリ橋"
+},
+"Boudianga": {
+"name": "ブディアンガ"
+},
+"Boundji": {
+"name": "ブンジ"
+},
+"Mahitoula": {
+"name": "マヒトゥラ"
+},
+"Mabafi": {
+"name": "マバフィ"
+},
+"Titi": {
+"name": "ティティ"
+},
+"Itsotsou": {
+"name": "イツォツ"
+},
+"Tsimba": {
+"name": "ツィンバ"
+},
+"Nianga": {
+"name": "ニアンガ"
+},
+"N'Gouelet": {
+"name": "ングウェレト"
+},
+"Mossendjo": {
+"name": "モセンジョ"
+},
+"Moutebe": {
+"name": "ムテブ"
+},
+"Moungoundou": {
+"name": "ムングンドゥ"
+},
+"Nzima": {
+"name": "ンジマ"
+},
+"Vouka": {
+"name": "ヴカ"
+},
+"M'Baka": {
+"name": "ンバカ"
+},
+"Tsinguidi": {
+"name": "ツィンギディ"
+},
+"Mayoko Halte": {
+"name": "マヨコ停留所"
+},
+"Mayoko Gare": {
+"name": "マヨコ駅"
+},
+"Ngongo": {
+"name": "ンゴンゴ"
+},
+"Mbinda": {
+"name": "ンビンダ"
+},
+"Nzoungo Kibangou": {
+"name": "ンズンゴ・キバング"
+},
+"Mvoungouti": {
+"name": "ムヴングティ"
+},
+"Nzombo": {
+"name": "ンゾンボ"
+},
+"Tsessi": {
+"name": "ツェシ"
+},
+"TSoumbou": {
+"name": "ツンブ"
+},
+"Nemba": {
+"name": "ネンバ"
+},
+"Nkoungi": {
+"name": "ンクンジ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

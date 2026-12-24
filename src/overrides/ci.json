@@ -1,0 +1,199 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Chemins de fer Abidjan-Niger": {
+"name": "アビジャン〜ブアケ〜ワガドゥグー線（アビジャン・ニジェール鉄道）",
+"color": "#c06a2a",
+"text": "1904年に造りはじめ、1954年に、いまのブルキナファソのワガドゥグーへ着いた、約1,150kmの線です。",
+"src": [
+[
+"Rail transport in Ivory Coast - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ivory_Coast"
+]
+]
+},
+"Ligne de Métro en Construction": {
+"name": "アビジャン・メトロ 1号線（工事中）",
+"color": "#e07a2a",
+"text": "街を南北に走る、約37kmの新しい電車です。",
+"src": [
+[
+"Rail transport in Ivory Coast - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ivory_Coast"
+]
+]
+},
+"Pont du Métro d'Abidjan": {
+"name": "計画・工事中の短い線（コートジボワール）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"chemin de fer": {
+"name": "短い線・近道の線（コートジボワール）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+}
+},
+"stations": {
+"Abidjan-Lagune": {
+"name": "アビジャン・ラグン"
+},
+"Abobo": {
+"name": "アボボ"
+},
+"Adjamé": {
+"name": "アジャメ"
+},
+"Agboville": {
+"name": "アグボヴィル"
+},
+"Anyama": {
+"name": "アニャマ"
+},
+"Bamoro": {
+"name": "バモロ"
+},
+"Boli": {
+"name": "ボリ"
+},
+"Bouaké": {
+"name": "ブアケ"
+},
+"Gare Abidjan-Lagune": {
+"name": "アビジャン・ラグン駅"
+},
+"Gare d'Azaguié": {
+"name": "アザギエ駅"
+},
+"Gare de Anoumaba": {
+"name": "アヌマバ駅"
+},
+"Gare de Bamoro": {
+"name": "バモロ駅"
+},
+"Gare de Boli": {
+"name": "ボリ駅"
+},
+"Gare de Bouaké": {
+"name": "ブアケ駅"
+},
+"Gare de Céchi": {
+"name": "セシ駅"
+},
+"Gare de Dimbokro": {
+"name": "ディンボクロ駅"
+},
+"Gare de Kan": {
+"name": "カン駅"
+},
+"Gare de Kiohan": {
+"name": "キオハン駅"
+},
+"Gare de Loho": {
+"name": "ロホ駅"
+},
+"Gare de Niangbo": {
+"name": "ニアングボ駅"
+},
+"Gare de Nofou": {
+"name": "ノフ駅"
+},
+"Gare de Raviart": {
+"name": "ラヴィアルト駅"
+},
+"Gare de Tafiré": {
+"name": "タフィレ駅"
+},
+"Gare de Tiémélékro": {
+"name": "ティエメレクロ駅"
+},
+"Gare de Touro": {
+"name": "トゥロ駅"
+},
+"Gare de Treichville": {
+"name": "トレイシュヴィル駅"
+},
+"Gare de Yapo": {
+"name": "ヤポ駅"
+},
+"Gare d’Adjamé": {
+"name": "ダジャメ駅"
+},
+"Kan": {
+"name": "カン"
+},
+"Katiola": {
+"name": "カティオラ"
+},
+"Kiohan": {
+"name": "キオハン"
+},
+"Loho": {
+"name": "ロホ"
+},
+"N'Dokoissikro": {
+"name": "ンドコイシクロ"
+},
+"N'Dokouassikro": {
+"name": "ンドクワシクロ"
+},
+"Niédiékaha": {
+"name": "ニエディエカハ"
+},
+"Nofou": {
+"name": "ノフ"
+},
+"Raviart": {
+"name": "ラヴィアルト"
+},
+"Rubino": {
+"name": "ルビノ"
+},
+"Tafiré": {
+"name": "タフィレ"
+},
+"Tiengala": {
+"name": "ティエンガラ"
+},
+"Tiémélékro": {
+"name": "ティエメレクロ"
+},
+"Touro": {
+"name": "トゥロ"
+},
+"Treichville": {
+"name": "トレシュヴィル"
+},
+"Yapo": {
+"name": "ヤポ"
+},
+"Badikaha": {
+"name": "バディカハ"
+},
+"Kouroukouna": {
+"name": "クルクナ"
+},
+"Ferkéssédougou": {
+"name": "フェルケセドゥグ"
+},
+"Gare de Ferkéssédougou": {
+"name": "フェルケセドゥグ駅"
+},
+"Gare de Ouangolodougou": {
+"name": "ワンゴロドゥグ駅"
+},
+"Gare du Plateau": {
+"name": "デュ・プラト駅"
+},
+"Plateau": {
+"name": "プラト"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

@@ -1,0 +1,184 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"トリポリのまわりの、イタリア時代の鉄道": {
+"name": "トリポリのまわりの、イタリア時代の鉄道",
+"color": "#9a7a4a",
+"text": "イタリアがリビアを治めていた時代に造った、線路の幅950mmの鉄道です。1912年から開業し、1965年までになくなりました。",
+"src": [
+[
+"Rail transport in Libya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Libya"
+]
+]
+},
+"ベンガジのまわりの鉄道と、戦争の時の線": {
+"name": "ベンガジのまわりの鉄道と、戦争の時の線",
+"color": "#8a8a5a",
+"text": "イタリアが造ったベンガジの鉄道と、第二次世界大戦の時にエジプトからトブルクへのびた線の跡です。",
+"src": [
+[
+"Rail transport in Libya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Libya"
+]
+]
+},
+"Ferrovia Tripoli-Vertice 31": {
+"name": "トリポリのまわりの、イタリア時代の鉄道",
+"color": "#9a7a4a",
+"text": "イタリアがリビアを治めていた時代に造った、線路の幅950mmの鉄道です。1912年から開業し、1965年までになくなりました。",
+"src": [
+[
+"Rail transport in Libya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Libya"
+]
+]
+},
+"Misrata–Sabha Railroad": {
+"name": "リビアの新しい鉄道（スルト〜ベンガジ・海岸の線ほか・造りかけ）",
+"color": "#8a8ab0",
+"text": "地中海の海岸に、東西の長い鉄道を造る計画です。中国やロシアの会社が工事を始めましたが、2011年の戦争で止まりました。",
+"src": [
+[
+"Rail transport in Libya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Libya"
+]
+]
+},
+"الطريق الحديدي": {
+"name": "リビアの新しい鉄道（スルト〜ベンガジ・海岸の線ほか・造りかけ）",
+"color": "#8a8ab0",
+"text": "地中海の海岸に、東西の長い鉄道を造る計画です。中国やロシアの会社が工事を始めましたが、2011年の戦争で止まりました。",
+"src": [
+[
+"Rail transport in Libya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Libya"
+]
+]
+},
+"شارع القيروان": {
+"name": "トリポリのまわりの、イタリア時代の鉄道",
+"color": "#9a7a4a",
+"text": "イタリアがリビアを治めていた時代に造った、線路の幅950mmの鉄道です。1912年から開業し、1965年までになくなりました。",
+"src": [
+[
+"Rail transport in Libya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Libya"
+]
+]
+},
+"طريق السكة": {
+"name": "リビアの新しい鉄道（スルト〜ベンガジ・海岸の線ほか・造りかけ）",
+"color": "#8a8ab0",
+"text": "地中海の海岸に、東西の長い鉄道を造る計画です。中国やロシアの会社が工事を始めましたが、2011年の戦争で止まりました。",
+"src": [
+[
+"Rail transport in Libya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Libya"
+]
+],
+"status": "construction"
+},
+"طريق محمية القيادة العامة": {
+"name": "短い線・近道の線（リビア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+}
+},
+"stations": {
+"Henscir el-Abiat": {
+"name": "ヘンシル・エル・アビアト"
+},
+"el-Azizia": {
+"name": "エル・アジジア"
+},
+"Sabotinia": {
+"name": "サボティニア"
+},
+"Umm el Adem": {
+"name": "ウム・エル・アデム"
+},
+"محطة القطار- الخمس ( قيد الإنشاء)": {
+"name": "ホムス・トリアン駅"
+},
+"Barce": {
+"name": "バルセ"
+},
+"Bengasi Centrale": {
+"name": "ベンガシ・中央"
+},
+"En-Ngila": {
+"name": "エン・ンジラ"
+},
+"Suadi Ben Adem": {
+"name": "スアディ・ベン・アデム"
+},
+"Vertice 31": {
+"name": "ヴェルティセ・31"
+},
+"el-Misciasta": {
+"name": "エル・ミシアスタ"
+},
+"محطة القطارات (قيد الانشاء)": {
+"name": "トレン駅"
+},
+"سكة الحديد جنوب طرابلس": {
+"name": "トリポリ南鉄道"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（リビア）",
+"radius": 1.2,
+"other": "名前の登録がない廃線（リビア）",
+"cities": [
+[
+"トリポリのまわりの、イタリア時代の鉄道",
+13.0,
+32.8
+],
+[
+"トリポリのまわりの、イタリア時代の鉄道",
+12.4,
+32.85
+],
+[
+"トリポリのまわりの、イタリア時代の鉄道",
+13.0,
+32.2
+],
+[
+"トリポリのまわりの、イタリア時代の鉄道",
+13.2,
+32.4
+],
+[
+"ベンガジのまわりの鉄道と、戦争の時の線",
+20.2,
+32.1
+],
+[
+"ベンガジのまわりの鉄道と、戦争の時の線",
+20.8,
+32.4
+],
+[
+"ベンガジのまわりの鉄道と、戦争の時の線",
+24.0,
+32.0
+],
+[
+"ベンガジのまわりの鉄道と、戦争の時の線",
+24.9,
+31.7
+]
+]
+}
+]
+}

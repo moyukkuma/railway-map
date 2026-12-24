@@ -1,0 +1,103 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"エスワティニの昔の線（ングウェニャ鉱山〜マツァパ）": {
+"name": "エスワティニの昔の線（ングウェニャ鉱山〜マツァパ）",
+"color": "#8a6a4a",
+"text": "1964年に、鉄の石を運ぶために造られた線の、いまは使われていない区間です。",
+"src": [
+[
+"Rail transport in Eswatini - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Eswatini"
+]
+]
+},
+"Goba–Mpaka": {
+"name": "マツァパ〜ムパカ〜ゴバ線（モザンビーク方面）",
+"color": "#8a5a3a",
+"text": "1964年に、鉄の石をマプトの港へ運ぶために開業した、国で最初の線です。",
+"src": [
+[
+"Rail transport in Eswatini - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Eswatini"
+]
+]
+},
+"Golela–Komatipoort": {
+"name": "ゴレラ〜ムパカ〜コマティポールト線",
+"color": "#3a7aa0",
+"text": "南アフリカの石炭などを港へ運ぶ、国を南北に通りぬける線です。1980年代に全部がつながりました。",
+"src": [
+[
+"Rail transport in Eswatini - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Eswatini"
+]
+]
+},
+"Phuzumoya–Matsapha": {
+"name": "マツァパ〜ムパカ〜ゴバ線（モザンビーク方面）",
+"color": "#8a5a3a",
+"text": "1964年に、鉄の石をマプトの港へ運ぶために開業した、国で最初の線です。",
+"src": [
+[
+"Rail transport in Eswatini - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Eswatini"
+]
+]
+}
+},
+"stations": {
+"Lusoti Station": {
+"name": "ルソティ駅"
+},
+"Mlawula": {
+"name": "ムラウラ"
+},
+"Hlane": {
+"name": "シュラネ"
+},
+"Mpaka": {
+"name": "ンパカ"
+},
+"Phuzamoya": {
+"name": "プザモヤ"
+},
+"Big Bend Station": {
+"name": "ビッグ・ベンド駅"
+},
+"Nsoko": {
+"name": "ンソコ"
+},
+"Matstapha Coal Terminal": {
+"name": "マツタパ・コール・ターミナル"
+},
+"Sidvokodvo Coal Terminal": {
+"name": "シドヴォコドヴォ・コール・ターミナル"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（エスワティニ）",
+"radius": 1.0,
+"other": "名前の登録がない廃線（エスワティニ）",
+"cities": [
+[
+"エスワティニの昔の線（ングウェニャ鉱山〜マツァパ）",
+31.1,
+-26.3
+],
+[
+"エスワティニの昔の線（ングウェニャ鉱山〜マツァパ）",
+31.3,
+-26.4
+]
+]
+}
+]
+}

@@ -1,0 +1,799 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"アブジャ〜カドゥナ線（標準の幅の新しい線）": {
+"name": "アブジャ〜カドゥナ線（標準の幅の新しい線）",
+"color": "#2a9a8a",
+"text": "2016年に開業した、国で最初の、線路の幅1435mmの新しい線です。中国の会社が造りました。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）": {
+"name": "ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）",
+"color": "#8a6a2a",
+"text": "1916年から造られた、線路の幅1067mmの長い線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+],
+"future": "線路を直す工事が進められています。"
+},
+"ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）": {
+"name": "ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+"color": "#c0502a",
+"text": "1898年に造りはじめ、1912年にカノまでつながった、線路の幅1067mmの線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"Eastern Rail Line": {
+"name": "ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）",
+"color": "#8a6a2a",
+"text": "1916年から造られた、線路の幅1067mmの長い線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+],
+"future": "線路を直す工事が進められています。"
+},
+"Eastern Rail line": {
+"name": "ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）",
+"color": "#8a6a2a",
+"text": "1916年から造られた、線路の幅1067mmの長い線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+],
+"future": "線路を直す工事が進められています。"
+},
+"Itakpe - Ajaokuta - Warri Standard Gauge": {
+"name": "ワリ〜アジャオクタ〜イタクペ線",
+"color": "#6a5a8a",
+"text": "鉄の鉱山と製鉄所、海の港を結ぶ線です。1987年に造りはじめ、33年かかって、2020年に開業しました。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"Lagos–Ibadan SGR": {
+"name": "ラゴス〜イバダン線（標準の幅の新しい線）",
+"color": "#2a8a4a",
+"text": "2021年6月に開業した、中国の会社が造った新しい線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"Rail line": {
+"name": "短い線（ナイジェリア）",
+"color": "#8a96a0",
+"text": "名前だけではどこの線か分からない線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"West Line": {
+"name": "ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+"color": "#c0502a",
+"text": "1898年に造りはじめ、1912年にカノまでつながった、線路の幅1067mmの線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"Western Line": {
+"name": "ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+"color": "#c0502a",
+"text": "1898年に造りはじめ、1912年にカノまでつながった、線路の幅1067mmの線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"ARMT Yellow Line": {
+"name": "短い線・近道の線（ナイジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Bauchi Light Railway": {
+"name": "バウチ軽便鉄道（ザリア〜ブクル・廃止）",
+"color": "#8a7a5a",
+"text": "すずの鉱山へ行った、線路の幅762mmの鉄道です。1957年ごろになくなりました。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"Calabar Monorail": {
+"name": "短い線・近道の線（ナイジェリア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Green Line Rail Line": {
+"name": "ラゴス グリーンライン（工事中）",
+"color": "#3a9a5a",
+"text": "東のレッキの方へ行く、新しい電車の計画と工事です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"Kaduna-Kano SGR": {
+"name": "カドゥナ〜カノ線（標準の幅の新しい線・工事中）",
+"color": "#b0a03a",
+"text": "ラゴス〜カノの新しい線の一部です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"Kano-Dutse SGR": {
+"name": "カノ〜カツィナ〜マラディ線（標準の幅の新しい線・工事中）",
+"color": "#d08a2a",
+"text": "となりの国ニジェールのマラディへ行く新しい線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+],
+"future": "2026年11月の時点で、工事は約70%進んでいます。"
+},
+"Kano-Maradi SGR": {
+"name": "カノ〜カツィナ〜マラディ線（標準の幅の新しい線・工事中）",
+"color": "#d08a2a",
+"text": "となりの国ニジェールのマラディへ行く新しい線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+],
+"future": "2026年11月の時点で、工事は約70%進んでいます。"
+},
+"LRMT Blue Line": {
+"name": "ラゴス ブルーライン",
+"color": "#1a5ac0",
+"text": "2023年9月に開業した、アフリカでもとくに人の多い街ラゴスの電車です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+],
+"future": "西のオココマイコまで延ばす工事が進んでいます。"
+},
+"Linking Line": {
+"name": "ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）",
+"color": "#8a6a2a",
+"text": "1916年から造られた、線路の幅1067mmの長い線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+],
+"future": "線路を直す工事が進められています。"
+},
+"Port Harcourt Monorail": {
+"name": "ポート・ハーコートのモノレール（造りかけ）",
+"color": "#8a8a9a",
+"text": "造っている途中で止まった、短いモノレールです。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"Rivers State Monorail": {
+"name": "計画・工事中の短い線（ナイジェリア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"West Line Branch": {
+"name": "ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+"color": "#c0502a",
+"text": "1898年に造りはじめ、1912年にカノまでつながった、線路の幅1067mmの線です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"アブジャ|light_rail|Blue": {
+"name": "アブジャ・ライトレール",
+"color": "#2a7ac0",
+"text": "2018年に開業し、2020年に止まったあと、2024年にもどった、首都の電車です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"アブジャ|light_rail|Yellow": {
+"name": "アブジャ・ライトレール",
+"color": "#2a7ac0",
+"text": "2018年に開業し、2020年に止まったあと、2024年にもどった、首都の電車です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+]
+},
+"ラゴス|subway|Blue": {
+"name": "ラゴス ブルーライン",
+"color": "#1a5ac0",
+"text": "2023年9月に開業した、アフリカでもとくに人の多い街ラゴスの電車です。",
+"src": [
+[
+"Rail transport in Nigeria - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Nigeria"
+]
+],
+"future": "西のオココマイコまで延ばす工事が進んでいます。"
+}
+},
+"stations": {
+"Baba": {
+"name": "ババ"
+},
+"Gerti": {
+"name": "ゲルティ"
+},
+"Heipang": {
+"name": "ヘイパング"
+},
+"Hoss": {
+"name": "ホス"
+},
+"Jagindi": {
+"name": "ジャギンディ"
+},
+"Kafanchan": {
+"name": "カファンチャン"
+},
+"Kagoro": {
+"name": "カゴロ"
+},
+"Kogum River": {
+"name": "コグム・リバー"
+},
+"Kuru": {
+"name": "クル"
+},
+"Kwakwasa": {
+"name": "クワクワサ"
+},
+"Kwakwi": {
+"name": "クワクイ"
+},
+"Manchok": {
+"name": "マンチョク"
+},
+"Tilegu": {
+"name": "ティレグ"
+},
+"Zaria": {
+"name": "ザリア"
+},
+"Makurdi": {
+"name": "マクルディ"
+},
+"Otukpo": {
+"name": "オトゥクポ"
+},
+"Otobi": {
+"name": "オトビ"
+},
+"Utonkon": {
+"name": "ウトンコン"
+},
+"Enugu": {
+"name": "エヌグ"
+},
+"Omoba Station": {
+"name": "オモバ駅"
+},
+"Umuahia - Ibeku Station": {
+"name": "ウムアヒア・イベク駅"
+},
+"Ujevwu Station": {
+"name": "ウジェヴー駅"
+},
+"Agbarho Station": {
+"name": "アグバルホ駅"
+},
+"Okpara Station": {
+"name": "オクパラ駅"
+},
+"Abraka Station": {
+"name": "アブラカ駅"
+},
+"Agbor Station": {
+"name": "アグボル駅"
+},
+"Igbanke Station": {
+"name": "イグバンケ駅"
+},
+"Igueben-Ekhen Station": {
+"name": "イグエベン・エケン駅"
+},
+"Uromi Station": {
+"name": "ウロミ駅"
+},
+"Agenebode Station": {
+"name": "アゲネボデ駅"
+},
+"Itogbo Station": {
+"name": "イトグボ駅"
+},
+"Itakpe Station": {
+"name": "イタクペ駅"
+},
+"Eganyi Station": {
+"name": "エガニ駅"
+},
+"Adogo Station": {
+"name": "アドゴ駅"
+},
+"Ajaokuta Station": {
+"name": "アジャオクタ駅"
+},
+"Agbado": {
+"name": "アグバド"
+},
+"Agege": {
+"name": "アゲゲ"
+},
+"Agege LRMT Station": {
+"name": "アゲゲ・LRMT駅"
+},
+"Asiwaju Bola Tinubu Station": {
+"name": "アシワジュ・ボラ・ティヌブ駅"
+},
+"Iju": {
+"name": "イジュ"
+},
+"Ikeja": {
+"name": "イケジャ"
+},
+"Kajola Station": {
+"name": "カジョラ駅"
+},
+"Mobolaji Johnson Station": {
+"name": "モボラジ・ジョンソン駅"
+},
+"Mushin": {
+"name": "ムシン"
+},
+"Oshodi": {
+"name": "オショディ"
+},
+"Yaba": {
+"name": "ヤバ"
+},
+"Papalanto Station": {
+"name": "パパラント駅"
+},
+"Professor Wole Shoyinka Station, Laderin": {
+"name": "プロフェッサー・ウォレ・ショインカ・駅・ラデリン"
+},
+"Omi-Adio Station": {
+"name": "オミ・アディオ駅"
+},
+"Obafemi Awolowo Station": {
+"name": "オバフェミ・アウォロウォ駅"
+},
+"Aba Railway Station": {
+"name": "アバ・鉄道駅"
+},
+"Gimi Station": {
+"name": "ギミ駅"
+},
+"Kano": {
+"name": "カノ"
+},
+"Jogana": {
+"name": "ジョガナ"
+},
+"Zakirai": {
+"name": "ザキライ"
+},
+"Dabi": {
+"name": "ダビ"
+},
+"Ringim": {
+"name": "リンギム"
+},
+"Gagarwa": {
+"name": "ガガロワ"
+},
+"Kaugama": {
+"name": "カウガマ"
+},
+"Malam-Maduri": {
+"name": "マラム・マドゥリ"
+},
+"Garun Gabbas": {
+"name": "ガルン・ガバス"
+},
+"Nguru": {
+"name": "ングル"
+},
+"Abuja Metro": {
+"name": "アブジャ・メトロ"
+},
+"Calabar International Convention Centre": {
+"name": "カラバル・インターナショナル・コンベンション・中心"
+},
+"Tinapa Lakeside Hotel": {
+"name": "ティナパ・レイクサイド・ホテル"
+},
+"Tinapa Business and Resort": {
+"name": "ティナパ・ビジネス・・リゾート"
+},
+"Marina": {
+"name": "マリナ"
+},
+"Marina Train Station": {
+"name": "マリナ・トレイン駅"
+},
+"Kankada": {
+"name": "カンカダ"
+},
+"Zenkuwa": {
+"name": "ゼンクワ"
+},
+"Kamuru": {
+"name": "カムル"
+},
+"Iri": {
+"name": "イリ"
+},
+"Kurmin Biri": {
+"name": "クルミン・ビリ"
+},
+"Kutura": {
+"name": "クトゥラ"
+},
+"Kajuru": {
+"name": "カジュル"
+},
+"Sharks Park": {
+"name": "シャークス・パーク"
+},
+"Azikiwe": {
+"name": "アジキウェ"
+},
+"UTC": {
+"name": "UTC"
+},
+"UTC Station": {
+"name": "UTC駅"
+},
+"Kaura-Namoda": {
+"name": "カウラ・ナモダ"
+},
+"Lango": {
+"name": "ランゴ"
+},
+"Gusau": {
+"name": "グサウ"
+},
+"Kutcheri": {
+"name": "クチェリ"
+},
+"Shemi": {
+"name": "シェミ"
+},
+"Tafoki": {
+"name": "タフォキ"
+},
+"Funtua": {
+"name": "フントゥア"
+},
+"Guga": {
+"name": "グガ"
+},
+"Gbazango": {
+"name": "グバザンゴ"
+},
+"Kagini": {
+"name": "カギニ"
+},
+"Deidei": {
+"name": "デイデイ"
+},
+"Gwagwa": {
+"name": "グワグワ"
+},
+"Idu": {
+"name": "イドゥ"
+},
+"Stadium": {
+"name": "スタジアム"
+},
+"Kukwaba I": {
+"name": "ククワバ・イ"
+},
+"Kukwaba II": {
+"name": "ククワバ・II"
+},
+"Wupa": {
+"name": "ウパ"
+},
+"Bassanjiwa": {
+"name": "バサンジワ"
+},
+"Airport": {
+"name": "空港"
+},
+"Mile 2": {
+"name": "マイル・2"
+},
+"Alaba": {
+"name": "アラバ"
+},
+"Iganmu": {
+"name": "イガンム"
+},
+"National Theatre": {
+"name": "ナショナル・シアートル"
+},
+"Gombe": {
+"name": "ゴンベ"
+},
+"Maiduguri": {
+"name": "マイドゥグリ"
+},
+"Bodija Train Station": {
+"name": "ボディジャ・トレイン駅"
+},
+"Eruwa Railway Station": {
+"name": "エルワ・鉄道駅"
+},
+"Eruwa Road Station": {
+"name": "エルワ・通り駅"
+},
+"Itori": {
+"name": "イトリ"
+},
+"Oyingbo": {
+"name": "オイングボ"
+},
+"Iwo Station": {
+"name": "イウォ駅"
+},
+"Ile Igbo Station": {
+"name": "イレ・イグボ駅"
+},
+"Origo Station": {
+"name": "オリゴ駅"
+},
+"Ede Station": {
+"name": "エード駅"
+},
+"Port Harcourt": {
+"name": "ハーコート港"
+},
+"Osogbo": {
+"name": "オソグボ"
+},
+"Okuku Railway Station": {
+"name": "オクク・鉄道駅"
+},
+"Offa Railway": {
+"name": "オファ・鉄道"
+},
+"Ila Market Railway Station": {
+"name": "イラ・市場・鉄道駅"
+},
+"Gamo Railway Station": {
+"name": "ガモ・鉄道駅"
+},
+"Tabu Station": {
+"name": "タブ駅"
+},
+"Wushishi Station": {
+"name": "ウシシ駅"
+},
+"Zungeru": {
+"name": "ズンゲル"
+},
+"Gidan Mata Station": {
+"name": "ギダン・マタ駅"
+},
+"Shakwata Station": {
+"name": "シャクワタ駅"
+},
+"Kubwa": {
+"name": "クボワ"
+},
+"Jere": {
+"name": "ジャー"
+},
+"Rijana": {
+"name": "リジャナ"
+},
+"Godani Station": {
+"name": "ゴダニ駅"
+},
+"Gogwada": {
+"name": "ゴグワダ"
+},
+"Kakau": {
+"name": "カカウ"
+},
+"Kankomi": {
+"name": "カンコミ"
+},
+"Maijuju": {
+"name": "マイジュジュ"
+},
+"Tafawa-Balewa": {
+"name": "タファワ・バレワ"
+},
+"Tsofo": {
+"name": "ツォフォ"
+},
+"Kaduna Junction": {
+"name": "カドゥナ・ジャンクション"
+},
+"Kaduna - Rigasa": {
+"name": "カドゥナ・リガサ"
+},
+"Auchan Station": {
+"name": "アウチャン駅"
+},
+"Bajoga": {
+"name": "バジョガ"
+},
+"Bauchi": {
+"name": "バウチ"
+},
+"Buni Yadi": {
+"name": "ブニ・ヤディ"
+},
+"Deba Fulani": {
+"name": "デバ・フラニ"
+},
+"Kaduna North": {
+"name": "カドゥナ・北"
+},
+"Liman Katagum": {
+"name": "リマン・カタグム"
+},
+"Tongo": {
+"name": "トンゴ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（ナイジェリア）",
+"radius": 2.5,
+"other": "名前の登録がない鉄道（ナイジェリア）",
+"cities": [
+[
+"ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+3.6,
+7.0
+],
+[
+"ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+4.3,
+8.2
+],
+[
+"ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+5.0,
+9.2
+],
+[
+"ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+6.3,
+10.0
+],
+[
+"ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+7.5,
+10.7
+],
+[
+"ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+8.4,
+11.7
+],
+[
+"ラゴス〜イバダン〜カドゥナ〜カノ線（西の線）",
+5.0,
+8.9
+],
+[
+"ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）",
+7.3,
+5.5
+],
+[
+"ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）",
+8.4,
+7.5
+],
+[
+"ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）",
+8.7,
+9.3
+],
+[
+"ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）",
+10.0,
+10.3
+],
+[
+"ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）",
+11.5,
+11.3
+],
+[
+"ポート・ハーコート〜マクルディ〜ジョス〜マイドゥグリ線（東の線）",
+13.0,
+11.8
+],
+[
+"アブジャ〜カドゥナ線（標準の幅の新しい線）",
+7.3,
+9.3
+],
+[
+"アブジャ〜カドゥナ線（標準の幅の新しい線）",
+7.4,
+9.8
+],
+[
+"アブジャ〜カドゥナ線（標準の幅の新しい線）",
+7.4,
+10.2
+]
+]
+}
+]
+}

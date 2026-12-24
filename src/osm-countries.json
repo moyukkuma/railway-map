@@ -888,5 +888,313 @@
   "spurs": true,
   "routes": true,
   "areaStations": true
+ },
+ "eg": {
+  "name": "エジプト",
+  "url": "https://download.geofabrik.de/africa/egypt-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "sdn": {
+  "name": "スーダン",
+  "url": "https://download.geofabrik.de/africa/sudan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ly": {
+  "name": "リビア",
+  "url": "https://download.geofabrik.de/africa/libya-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "tn": {
+  "name": "チュニジア",
+  "url": "https://download.geofabrik.de/africa/tunisia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "dz": {
+  "name": "アルジェリア",
+  "url": "https://download.geofabrik.de/africa/algeria-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ma": {
+  "name": "モロッコ",
+  "url": "https://download.geofabrik.de/africa/morocco-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "za": {
+  "name": "南アフリカ",
+  "url": "https://download.geofabrik.de/africa/south-africa-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "et": {
+  "name": "エチオピア",
+  "url": "https://download.geofabrik.de/africa/ethiopia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "er": {
+  "name": "エリトリア",
+  "url": "https://download.geofabrik.de/africa/eritrea-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "dj": {
+  "name": "ジブチ",
+  "url": "https://download.geofabrik.de/africa/djibouti-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ke": {
+  "name": "ケニア",
+  "url": "https://download.geofabrik.de/africa/kenya-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ug": {
+  "name": "ウガンダ",
+  "url": "https://download.geofabrik.de/africa/uganda-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "tz": {
+  "name": "タンザニア",
+  "url": "https://download.geofabrik.de/africa/tanzania-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "mw": {
+  "name": "マラウイ",
+  "url": "https://download.geofabrik.de/africa/malawi-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "zm": {
+  "name": "ザンビア",
+  "url": "https://download.geofabrik.de/africa/zambia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "zw": {
+  "name": "ジンバブエ",
+  "url": "https://download.geofabrik.de/africa/zimbabwe-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "bw": {
+  "name": "ボツワナ",
+  "url": "https://download.geofabrik.de/africa/botswana-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "na": {
+  "name": "ナミビア",
+  "url": "https://download.geofabrik.de/africa/namibia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ao": {
+  "name": "アンゴラ",
+  "url": "https://download.geofabrik.de/africa/angola-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "mz": {
+  "name": "モザンビーク",
+  "url": "https://download.geofabrik.de/africa/mozambique-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "cd": {
+  "name": "コンゴ民主共和国",
+  "url": "https://download.geofabrik.de/africa/congo-democratic-republic-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "cg": {
+  "name": "コンゴ共和国",
+  "url": "https://download.geofabrik.de/africa/congo-brazzaville-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ga": {
+  "name": "ガボン",
+  "url": "https://download.geofabrik.de/africa/gabon-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "cm": {
+  "name": "カメルーン",
+  "url": "https://download.geofabrik.de/africa/cameroon-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ng": {
+  "name": "ナイジェリア",
+  "url": "https://download.geofabrik.de/africa/nigeria-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ne": {
+  "name": "ニジェール",
+  "url": "https://download.geofabrik.de/africa/niger-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ben": {
+  "name": "ベナン",
+  "url": "https://download.geofabrik.de/africa/benin-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "tg": {
+  "name": "トーゴ",
+  "url": "https://download.geofabrik.de/africa/togo-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "gh": {
+  "name": "ガーナ",
+  "url": "https://download.geofabrik.de/africa/ghana-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ci": {
+  "name": "コートジボワール",
+  "url": "https://download.geofabrik.de/africa/ivory-coast-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "bf": {
+  "name": "ブルキナファソ",
+  "url": "https://download.geofabrik.de/africa/burkina-faso-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ml": {
+  "name": "マリ",
+  "url": "https://download.geofabrik.de/africa/mali-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "sen": {
+  "name": "セネガル",
+  "url": "https://download.geofabrik.de/africa/senegal-and-gambia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "gn": {
+  "name": "ギニア",
+  "url": "https://download.geofabrik.de/africa/guinea-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "sl": {
+  "name": "シエラレオネ",
+  "url": "https://download.geofabrik.de/africa/sierra-leone-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "lr": {
+  "name": "リベリア",
+  "url": "https://download.geofabrik.de/africa/liberia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "mr": {
+  "name": "モーリタニア",
+  "url": "https://download.geofabrik.de/africa/mauritania-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "mg": {
+  "name": "マダガスカル",
+  "url": "https://download.geofabrik.de/africa/madagascar-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "mu": {
+  "name": "モーリシャス",
+  "url": "https://download.geofabrik.de/africa/mauritius-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "re": {
+  "name": "レユニオン",
+  "url": "https://download.geofabrik.de/europe/france/reunion-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "swz": {
+  "name": "エスワティニ",
+  "url": "https://download.geofabrik.de/africa/swaziland-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ls": {
+  "name": "レソト",
+  "url": "https://download.geofabrik.de/africa/lesotho-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "so": {
+  "name": "ソマリア",
+  "url": "https://download.geofabrik.de/africa/somalia-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
+ },
+ "ss": {
+  "name": "南スーダン",
+  "url": "https://download.geofabrik.de/africa/south-sudan-latest.osm.pbf",
+  "spurs": true,
+  "routes": true,
+  "areaStations": true
  }
 }

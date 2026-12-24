@@ -1,0 +1,371 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"マダガスカルの昔の線路": {
+"name": "マダガスカルの昔の線路",
+"color": "#8a8a6a",
+"text": "付けかえや廃止で、使われなくなった線路です。",
+"src": [
+[
+"Rail transport in Madagascar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Madagascar"
+]
+]
+},
+"FCE": {
+"name": "短い線・近道の線（マダガスカル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Fianarantsoa-Côte Est": {
+"name": "フィアナランツォア〜マナカラ線（FCE・ジャングル列車）",
+"color": "#2a8a4a",
+"text": "熱帯の森を下りて海へ行く、1936年に開業した線です。道のない村の人の、大切な足です。途中で、空港の滑走路を横切ります。",
+"src": [
+[
+"Rail transport in Madagascar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Madagascar"
+]
+]
+},
+"TCE": {
+"name": "アンタナナリボ〜トアマシナ線（TCE）",
+"color": "#c0502a",
+"text": "高い山の首都と、東の海の港を結ぶ、1913年に全部がつながった線です。",
+"src": [
+[
+"Rail transport in Madagascar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Madagascar"
+]
+]
+},
+"TCE - Pangalanes": {
+"name": "短い線・近道の線（マダガスカル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"TCE - Rianila": {
+"name": "短い線・近道の線（マダガスカル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"TCE Ivondro": {
+"name": "短い線・近道の線（マダガスカル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tananarive Côte Est": {
+"name": "アンタナナリボ〜トアマシナ線（TCE）",
+"color": "#c0502a",
+"text": "高い山の首都と、東の海の港を結ぶ、1913年に全部がつながった線です。",
+"src": [
+[
+"Rail transport in Madagascar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Madagascar"
+]
+]
+},
+"DMSA": {
+"name": "モラマンガ〜アラオトラ湖線",
+"color": "#6a8a3a",
+"text": "国でいちばんの米の産地と、クロムの鉱山へ行く線です。",
+"src": [
+[
+"Rail transport in Madagascar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Madagascar"
+]
+]
+},
+"DMSA Ambatovy": {
+"name": "モラマンガ〜アラオトラ湖線",
+"color": "#6a8a3a",
+"text": "国でいちばんの米の産地と、クロムの鉱山へ行く線です。",
+"src": [
+[
+"Rail transport in Madagascar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Madagascar"
+]
+]
+},
+"Moramanga Lac Alaotra": {
+"name": "モラマンガ〜アラオトラ湖線",
+"color": "#6a8a3a",
+"text": "国でいちばんの米の産地と、クロムの鉱山へ行く線です。",
+"src": [
+[
+"Rail transport in Madagascar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Madagascar"
+]
+]
+},
+"TCE Rafinerie": {
+"name": "短い線・近道の線（マダガスカル）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tananarive Antsirabe": {
+"name": "アンタナナリボ〜アンツィラベ線",
+"color": "#7a6a9a",
+"text": "高原の温泉の街へ行く、1923年に開業した線です。",
+"src": [
+[
+"Rail transport in Madagascar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Madagascar"
+]
+]
+},
+"Vohidiala Morarano Chrome": {
+"name": "モラマンガ〜アラオトラ湖線",
+"color": "#6a8a3a",
+"text": "国でいちばんの米の産地と、クロムの鉱山へ行く線です。",
+"src": [
+[
+"Rail transport in Madagascar - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Madagascar"
+]
+]
+}
+},
+"stations": {
+"Manakara": {
+"name": "マナカラ"
+},
+"Marofarihy": {
+"name": "マロファリヒ"
+},
+"Ambila": {
+"name": "アンビラ"
+},
+"Mizilo": {
+"name": "ミジロ"
+},
+"Antsaka": {
+"name": "アンツァカ"
+},
+"Sahasinaka": {
+"name": "サハシナカ"
+},
+"Fenomby": {
+"name": "フェノンビ"
+},
+"Mahabako": {
+"name": "マハバコ"
+},
+"Vatomasina": {
+"name": "ヴァトマシナ"
+},
+"Ionilahy": {
+"name": "イオニラヒ"
+},
+"Ambinany Manampatrana": {
+"name": "アンビナニ・マナンパトラナ"
+},
+"Amboanjobe": {
+"name": "アンボアンジョベ"
+},
+"Volohosy": {
+"name": "ヴォロホシ"
+},
+"Tolongoina": {
+"name": "トロンゴイナ"
+},
+"Gare de Tolongoina": {
+"name": "ド・トロンゴイナ駅"
+},
+"Madiorano": {
+"name": "マディオラノ"
+},
+"Andrambovato": {
+"name": "アンドランボヴァト"
+},
+"Ranomena": {
+"name": "ラノメナ"
+},
+"Ampitambe": {
+"name": "アンピタンベ"
+},
+"Sahambavy": {
+"name": "サハンバヴィ"
+},
+"Vohimasina": {
+"name": "ヴォヒマシナ"
+},
+"Fianarantsoa": {
+"name": "フィアナランツォア"
+},
+"Ambatovola": {
+"name": "アンバトヴォラ"
+},
+"Ambila Lemaitso": {
+"name": "アンビラ・レマイツォ"
+},
+"Ampanotoamaizina": {
+"name": "アンパノトアマイジナ"
+},
+"Andekaleka": {
+"name": "アンデカレカ"
+},
+"Andranokoditra": {
+"name": "アンドラノコディトラ"
+},
+"Anivorano": {
+"name": "アニヴォラノ"
+},
+"Brickaville": {
+"name": "ブリッカビル"
+},
+"Fanasana": {
+"name": "ファナサナ"
+},
+"Fanovana": {
+"name": "ファノヴァナ"
+},
+"Lohariandava": {
+"name": "ロハリアンダヴァ"
+},
+"Mangabe": {
+"name": "マンガベ"
+},
+"Tampina": {
+"name": "タンピナ"
+},
+"Vohipeno Razanaka": {
+"name": "ヴォヒペノ・ラザナカ"
+},
+"Ampasimpotsy": {
+"name": "アンパシンポツィ"
+},
+"Moramanga": {
+"name": "モラマンガ"
+},
+"Antsirinala": {
+"name": "アンツィリナラ"
+},
+"Mangoro": {
+"name": "マンゴロ"
+},
+"Anjiro": {
+"name": "アンジロ"
+},
+"Ambatolaona": {
+"name": "アンバトラオナ"
+},
+"Manjakandriana": {
+"name": "マンジャカンドリアナ"
+},
+"Ambohimanambola": {
+"name": "アンボヒマナンボラ"
+},
+"Amoronakona": {
+"name": "アモロナコナ"
+},
+"Androndrakely": {
+"name": "アンドロンドラケリ"
+},
+"Mandroseza": {
+"name": "マンドロセザ"
+},
+"Soanierana": {
+"name": "ソアニエラナ"
+},
+"Soarano": {
+"name": "ソアラノ"
+},
+"Ambohidray": {
+"name": "アンボヒドライ"
+},
+"Amboasary": {
+"name": "アンボアサリ"
+},
+"Ankodahoto": {
+"name": "アンコダホト"
+},
+"Andaingo": {
+"name": "アンダインゴ"
+},
+"Anoairoa": {
+"name": "アノアイロア"
+},
+"Andilanatoby": {
+"name": "アンディラナトビ"
+},
+"Vohidiala": {
+"name": "ヴォヒディアラ"
+},
+"Manakambahiny": {
+"name": "マナカンバヒニ"
+},
+"Ambatondrazaka": {
+"name": "アンバトンドラザカ"
+},
+"Andreba": {
+"name": "アンドレバ"
+},
+"Lac Alaotra": {
+"name": "ラック・アラオトラ"
+},
+"Tsinjony": {
+"name": "ツィンジョニ"
+},
+"Ambatofotsy": {
+"name": "アンバトフォツィ"
+},
+"Behenjy": {
+"name": "ベヘンジ"
+},
+"Ambatolampy": {
+"name": "アンバトランピ"
+},
+"Ambohimandroso": {
+"name": "アンボヒマンドロソ"
+},
+"Ilempona": {
+"name": "イレンポナ"
+},
+"Sambaina": {
+"name": "サンバイナ"
+},
+"Andranomanelatra": {
+"name": "アンドラノマネラトラ"
+},
+"Antsirabe": {
+"name": "アンツィラベ"
+},
+"Vinaninkarena": {
+"name": "ヴィナニンカレナ"
+},
+"Andasibe": {
+"name": "アンダシベ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（マダガスカル）",
+"radius": 1.5,
+"other": "名前の登録がない廃線（マダガスカル）",
+"cities": [
+[
+"マダガスカルの昔の線路",
+48.0,
+-18.8
+],
+[
+"マダガスカルの昔の線路",
+47.5,
+-19.0
+],
+[
+"マダガスカルの昔の線路",
+48.3,
+-17.8
+]
+]
+}
+]
+}

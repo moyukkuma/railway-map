@@ -1,0 +1,830 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ヴォイ〜タヴェタ線・マガディ線": {
+"name": "ヴォイ〜タヴェタ線・マガディ線",
+"color": "#8a7a9a",
+"text": "タンザニアの方へ行くヴォイ〜タヴェタ線と、ソーダの湖へ行くマガディ線です。マガディ線は、いまも石けんやガラスの材料になるソーダ灰を運びます。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"ケニア西部の支線（キタレ・ソライほか）": {
+"name": "ケニア西部の支線（キタレ・ソライほか）",
+"color": "#7a8a5a",
+"text": "西の高い土地の農園へのびた線です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"ナイバシャ〜キスム〜マラバ線（標準の幅の新しい線・工事中）": {
+"name": "ナイバシャ〜キスム〜マラバ線（標準の幅の新しい線・工事中）",
+"color": "#c08a5a",
+"text": "新しい線を、ヴィクトリア湖のキスムと、ウガンダとの国境まで延ばす工事です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+],
+"future": "2026年に工事が始まりました。"
+},
+"Mombasa-Nairobi SGR": {
+"name": "モンバサ〜ナイロビ線（標準の幅の新しい線・マダラカ急行）",
+"color": "#d0302a",
+"text": "2017年5月31日に開業した、線路の幅1435mm、約470kmの新しい線です。中国の会社が造りました。国立公園の中を、動物がくぐれる高い橋で通ります。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Mombasa-Nairobi Standard Gauge Railway": {
+"name": "モンバサ〜ナイロビ線（標準の幅の新しい線・マダラカ急行）",
+"color": "#d0302a",
+"text": "2017年5月31日に開業した、線路の幅1435mm、約470kmの新しい線です。中国の会社が造りました。国立公園の中を、動物がくぐれる高い橋で通ります。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Nairobi - Mombasa Railway": {
+"name": "モンバサ〜ナイロビ線（ウガンダ鉄道の昔の線）",
+"color": "#8a5a3a",
+"text": "1896年から、イギリスが造った線路の幅1000mmの鉄道です。人を食べるライオンが出たツァボの橋の工事の話で知られ「ルナティック・エクスプレス」とも呼ばれました。1899年にナイロビへ着き、そこに街ができました。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Nairobi-Naivasha SGR": {
+"name": "ナイロビ〜ススワ（ナイバシャ）線（標準の幅の新しい線）",
+"color": "#d06a3a",
+"text": "2019年に開業した、新しい線の続きです。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Nairobi-Nakuru MGR": {
+"name": "ナイロビ〜ナクル〜キスム線（ウガンダ鉄道）",
+"color": "#a0702a",
+"text": "大地溝帯の深い谷を下りて登り、ヴィクトリア湖のキスムへ行く線です。1901年に着きました。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Nairobi-Nanyuki Railway": {
+"name": "ナイロビ〜ナニュキ線",
+"color": "#3a8a5a",
+"text": "ケニア山のふもとの町へ行く線です。1930年に開業し、2020年に列車がもどりました。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Naivasha–Kisumu SGR": {
+"name": "ナイバシャ〜キスム〜マラバ線（標準の幅の新しい線・工事中）",
+"color": "#c08a5a",
+"text": "新しい線を、ヴィクトリア湖のキスムと、ウガンダとの国境まで延ばす工事です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+],
+"future": "2026年に工事が始まりました。",
+"status": "construction"
+},
+"Nakuru-Kisumu MGR": {
+"name": "ナイロビ〜ナクル〜キスム線（ウガンダ鉄道）",
+"color": "#a0702a",
+"text": "大地溝帯の深い谷を下りて登り、ヴィクトリア湖のキスムへ行く線です。1901年に着きました。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Nakuru-Malaba MGR": {
+"name": "ナクル〜エルドレット〜マラバ線（ウガンダ方面）",
+"color": "#7a7a3a",
+"text": "赤道をこえて、ウガンダへ行く線です。途中のティンボロア駅は標高約2,740mで、昔のイギリス帝国でいちばん高い駅でした。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Uganda Railway": {
+"name": "短い線・近道の線（ケニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Gilgil-Nyahururu MGR": {
+"name": "ギルギル〜ニャフルル線",
+"color": "#8a8a5a",
+"text": "高い土地の農園の町ニャフルルへ行く線です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Kisumu-Butere Railway": {
+"name": "キスム〜ブテレ線",
+"color": "#5a8a8a",
+"text": "ヴィクトリア湖の近くの村をつなぐ、1930年に開業した線です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"NICD - Longonot Railway Link": {
+"name": "新しい線と昔の線をつなぐ線（ナイバシャほか）",
+"color": "#7a8a9a",
+"text": "貨物を、新しい線から昔の線へ積みかえるための線です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Riruta Ngong MGR (indicative alignment)": {
+"name": "リルタ〜ンゴング線（工事中）",
+"color": "#8a8ab0",
+"text": "ナイロビの西の郊外へ、新しい通勤の列車を走らせる工事です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Riruta Ngong MGR (rough indicative alignment)": {
+"name": "リルタ〜ンゴング線（工事中）",
+"color": "#8a8ab0",
+"text": "ナイロビの西の郊外へ、新しい通勤の列車を走らせる工事です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"Riruta-Ngong MGR Railway": {
+"name": "リルタ〜ンゴング線（工事中）",
+"color": "#8a8ab0",
+"text": "ナイロビの西の郊外へ、新しい通勤の列車を走らせる工事です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"SGR Naivasha–Kisumu (Phase 2B)": {
+"name": "ナイバシャ〜キスム〜マラバ線（標準の幅の新しい線・工事中）",
+"color": "#c08a5a",
+"text": "新しい線を、ヴィクトリア湖のキスムと、ウガンダとの国境まで延ばす工事です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+],
+"future": "2026年に工事が始まりました。"
+},
+"SGR-MGR Passenger Rail Link": {
+"name": "新しい線と昔の線をつなぐ線（ナイバシャほか）",
+"color": "#7a8a9a",
+"text": "貨物を、新しい線から昔の線へ積みかえるための線です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+},
+"SGR-MRG Link": {
+"name": "新しい線と昔の線をつなぐ線（ナイバシャほか）",
+"color": "#7a8a9a",
+"text": "貨物を、新しい線から昔の線へ積みかえるための線です。",
+"src": [
+[
+"Rail transport in Kenya - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Kenya"
+]
+]
+}
+},
+"stations": {
+"Athi River (SGR)": {
+"name": "アティ・リバー"
+},
+"Athi River Station": {
+"name": "アティ・リバー駅"
+},
+"Kima": {
+"name": "キマ"
+},
+"Sultan Hamud": {
+"name": "サルタン・ハムド"
+},
+"Emali": {
+"name": "エマリ"
+},
+"Emali Station": {
+"name": "エマリ駅"
+},
+"Simba": {
+"name": "シンバ"
+},
+"Kiboko": {
+"name": "キボコ"
+},
+"Makindu": {
+"name": "マキンドゥ"
+},
+"Mbuinzau": {
+"name": "ンブインザウ"
+},
+"Kibwezi Station": {
+"name": "キブウェジ駅"
+},
+"Bachuma": {
+"name": "バチュマ"
+},
+"Kanga": {
+"name": "カンガ"
+},
+"Kyulu": {
+"name": "キュル"
+},
+"Manyani": {
+"name": "マニャニ"
+},
+"Mariakani": {
+"name": "マリアカニ"
+},
+"Mariakani Station": {
+"name": "マリアカニ駅"
+},
+"Maungu": {
+"name": "マウング"
+},
+"Mbololo": {
+"name": "ンボロロ"
+},
+"Mombasa SGR Terminus": {
+"name": "モンバサ・SGR・ターミナル"
+},
+"Mtito Andei SGR Station": {
+"name": "ムティト・アンデイ・SGR駅"
+},
+"NDI Station": {
+"name": "NDI駅"
+},
+"New NDI Station": {
+"name": "ニュー・NDI駅"
+},
+"Ngadini": {
+"name": "ンガディニ"
+},
+"Ngwata": {
+"name": "ングワタ"
+},
+"Old Irima Station": {
+"name": "旧・イリマ駅"
+},
+"Old Ndara Station": {
+"name": "旧・ンダラ駅"
+},
+"Old Ndi Station": {
+"name": "旧・ンディ駅"
+},
+"Tsavo": {
+"name": "ツァヴォ"
+},
+"Voi Station": {
+"name": "ヴォイ駅"
+},
+"Wangala": {
+"name": "ワンガラ"
+},
+"Embakasi (former station)": {
+"name": "エンバカシ"
+},
+"Mlolongo": {
+"name": "ムロロンゴ"
+},
+"Nairobi Terminus": {
+"name": "ナイロビ・ターミナル"
+},
+"Kitengela": {
+"name": "キテンゲラ"
+},
+"Lukenya": {
+"name": "ルケニャ"
+},
+"Konza": {
+"name": "コンザ"
+},
+"Ulu": {
+"name": "ウル"
+},
+"Kiu": {
+"name": "キウ"
+},
+"Kalembwani": {
+"name": "カレンボワニ"
+},
+"Kibwezi": {
+"name": "キブウェジ"
+},
+"Kikumbulyu": {
+"name": "キクンブリュ"
+},
+"Masongaleni": {
+"name": "マソンガレニ"
+},
+"Darajani": {
+"name": "ダラジャニ"
+},
+"Mtito Andei": {
+"name": "ムティト・アンデイ"
+},
+"Voi": {
+"name": "ヴォイ"
+},
+"Ongata Rongai Train Station": {
+"name": "オンガタ・ロンガイ・トレイン駅"
+},
+"Ngong": {
+"name": "ンゴング"
+},
+"Maai Mahiu": {
+"name": "マアイ・マヒウ"
+},
+"Suswa": {
+"name": "ススワ"
+},
+"Nakuru": {
+"name": "ナクル"
+},
+"Gilgil": {
+"name": "ギルギル"
+},
+"Ilkek": {
+"name": "イルケク"
+},
+"Morendat": {
+"name": "モレンダト"
+},
+"Naivasha Railway Station": {
+"name": "ナイヴァシャ・鉄道駅"
+},
+"Munyu": {
+"name": "ムニ"
+},
+"Longonot town": {
+"name": "ロンゴノト・タウン"
+},
+"Kijabe": {
+"name": "キジャベ"
+},
+"Matathia": {
+"name": "マタティア"
+},
+"Uplands (Lari)": {
+"name": "アップランド"
+},
+"Limuru Train Station": {
+"name": "リムル・トレイン駅"
+},
+"Muguga": {
+"name": "ムグガ"
+},
+"Kikuyu": {
+"name": "キクユ"
+},
+"Kikuyu Train Station": {
+"name": "キクユ・トレイン駅"
+},
+"Gitaru": {
+"name": "ギタル"
+},
+"Thogoto": {
+"name": "トゴト"
+},
+"Dagoretti Market": {
+"name": "ダゴレティ市場"
+},
+"Dagoretti Station": {
+"name": "ダゴレティ駅"
+},
+"Mutuini": {
+"name": "ムトゥイニ"
+},
+"Lenana Halt": {
+"name": "レナナ停留所"
+},
+"Satellite": {
+"name": "サテライト"
+},
+"Jamuhuri railways": {
+"name": "ジャムフリ・レールウェイズ"
+},
+"Kibera Train station": {
+"name": "キベラ・トレイン駅"
+},
+"Kibera": {
+"name": "キベラ"
+},
+"Laini Saba Railway Halt": {
+"name": "ライニ・サバ・鉄道停留所"
+},
+"Nairobi Central Railway Station": {
+"name": "ナイロビ・中央・鉄道駅"
+},
+"Makadara Railway Station": {
+"name": "マカダラ・鉄道駅"
+},
+"Mutindwa Railway Station": {
+"name": "ムティンドワ・鉄道駅"
+},
+"Kariobangi South": {
+"name": "カリオバンギ・南"
+},
+"Dandora Train Station": {
+"name": "ダンドラ・トレイン駅"
+},
+"Mwiki": {
+"name": "ムウィキ"
+},
+"Mwiki Railway Station": {
+"name": "ムウィキ・鉄道駅"
+},
+"Githurai Railway Station": {
+"name": "ギトゥライ・鉄道駅"
+},
+"Kahawa West Railway Station": {
+"name": "カハワ・西・鉄道駅"
+},
+"Kenyatta University": {
+"name": "ケニャタ大学"
+},
+"Membley/ Gitambaya": {
+"name": "メンブレイ・ギタンバヤ"
+},
+"Ruiru": {
+"name": "ルイル"
+},
+"Ruiru Railway Station": {
+"name": "ルイル・鉄道駅"
+},
+"Thika": {
+"name": "ティカ"
+},
+"Thika Railway station": {
+"name": "ティカ・鉄道駅"
+},
+"Mitubiri": {
+"name": "ミトゥビリ"
+},
+"Makuyu": {
+"name": "マクユ"
+},
+"Maragua": {
+"name": "マラグア"
+},
+"Sagana": {
+"name": "サガナ"
+},
+"Karatina": {
+"name": "カラティナ"
+},
+"Chaka Railway Station": {
+"name": "チャカ・鉄道駅"
+},
+"Kisumu Railway Station": {
+"name": "キスム・鉄道駅"
+},
+"Kibos": {
+"name": "キボス"
+},
+"Miwani": {
+"name": "ミワニ"
+},
+"Kibigori": {
+"name": "キビゴリ"
+},
+"Chemelil": {
+"name": "チェメリル"
+},
+"Muhoroni": {
+"name": "ムホロニ"
+},
+"Koru": {
+"name": "コル"
+},
+"Fort Ternan": {
+"name": "フォート・テルナン"
+},
+"Kipkelion": {
+"name": "キプケリオン"
+},
+"Lumbwa": {
+"name": "ルンボワ"
+},
+"Kedowa": {
+"name": "ケドワ"
+},
+"Londiani Railway Station": {
+"name": "ロンディアニ・鉄道駅"
+},
+"Londiani": {
+"name": "ロンディアニ"
+},
+"Mau summit": {
+"name": "マウ・サミット"
+},
+"Molo": {
+"name": "モロ"
+},
+"Elburgon": {
+"name": "エルブルゴン"
+},
+"Njoro": {
+"name": "ンジョロ"
+},
+"Bungoma": {
+"name": "ブンゴマ"
+},
+"Kipkarren": {
+"name": "キプカレン"
+},
+"Leseru/Kitale Junction": {
+"name": "レセル・キタレ・ジャンクション"
+},
+"Malaba": {
+"name": "マラバ"
+},
+"Turbo": {
+"name": "トゥルボ"
+},
+"Webuye": {
+"name": "ウェブイェ"
+},
+"Eldoret": {
+"name": "エルドレト"
+},
+"Sosian": {
+"name": "ソシアン"
+},
+"Plateau": {
+"name": "プラテアウ"
+},
+"Kaptagat": {
+"name": "カプタガト"
+},
+"Kipkabus": {
+"name": "キプカブス"
+},
+"Tumeiyo": {
+"name": "トゥメイヨ"
+},
+"Ainabkoi": {
+"name": "アイナブコイ"
+},
+"Timboroa": {
+"name": "ティンボロア"
+},
+"Makutano": {
+"name": "マクタノ"
+},
+"Maji Mazuri": {
+"name": "マジ・マズリ"
+},
+"Sabatia": {
+"name": "サバティア"
+},
+"Esageri": {
+"name": "エサゲリ"
+},
+"Visoi": {
+"name": "ヴィソイ"
+},
+"Rongai": {
+"name": "ロンガイ"
+},
+"Menengai": {
+"name": "メネンガイ"
+},
+"Ol Kalou": {
+"name": "オル・カル"
+},
+"Nyahururu": {
+"name": "ニャフルル"
+},
+"Butere": {
+"name": "ブテレ"
+},
+"Namasoli": {
+"name": "ナマソリ"
+},
+"Yala": {
+"name": "ヤラ"
+},
+"Luanda": {
+"name": "ルアンダ"
+},
+"Maseno": {
+"name": "マセノ"
+},
+"Lela": {
+"name": "レラ"
+},
+"Kisian": {
+"name": "キシアン"
+},
+"Miritini MGR Station": {
+"name": "ミリティニ・MGR駅"
+},
+"Athi River": {
+"name": "アティ・リバー"
+},
+"Soy": {
+"name": "ソイ"
+},
+"Moi's Bridge": {
+"name": "モイス橋"
+},
+"Kitale": {
+"name": "キタレ"
+},
+"Maktau": {
+"name": "マクタウ"
+},
+"Bura Station": {
+"name": "ブラ駅"
+},
+"Mwatate": {
+"name": "ムワタテ"
+},
+"Changamwe East": {
+"name": "チャンガムウェ・東"
+},
+"Changamwe West": {
+"name": "チャンガムウェ・西"
+},
+"Mazeras": {
+"name": "マゼラス"
+},
+"Mombasa Central MGR Station": {
+"name": "モンバサ・中央・MGR駅"
+},
+"Nanyuki": {
+"name": "ナニュキ"
+},
+"Samburu": {
+"name": "サンブル"
+},
+"Taru": {
+"name": "タル"
+},
+"Nano Moru": {
+"name": "ナノ・モル"
+},
+"Aviation": {
+"name": "アビエーション"
+},
+"Donholm Railway Station": {
+"name": "ドンホルム・鉄道駅"
+},
+"Embakasi Village Railway Station": {
+"name": "エンバカシ・ヴィレッジ・鉄道駅"
+},
+"Pipeline Railway Station": {
+"name": "パイプライン・鉄道駅"
+},
+"Syokimau Railway Station": {
+"name": "ショキマウ・鉄道駅"
+},
+"Imara Daima": {
+"name": "イマラ・ダイマ"
+},
+"Mukuru": {
+"name": "ムクル"
+},
+"Kajiado Railway Station": {
+"name": "カジアド・鉄道駅"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（ケニア）",
+"radius": 1.6,
+"other": "名前の登録がない鉄道（ケニア）",
+"cities": [
+[
+"ヴォイ〜タヴェタ線・マガディ線",
+38.2,
+-3.4
+],
+[
+"ヴォイ〜タヴェタ線・マガディ線",
+37.8,
+-3.4
+],
+[
+"ヴォイ〜タヴェタ線・マガディ線",
+36.6,
+-1.7
+],
+[
+"ヴォイ〜タヴェタ線・マガディ線",
+36.3,
+-1.9
+],
+[
+"ヴォイ〜タヴェタ線・マガディ線",
+37.0,
+-1.6
+],
+[
+"ケニア西部の支線（キタレ・ソライほか）",
+35.0,
+0.95
+],
+[
+"ケニア西部の支線（キタレ・ソライほか）",
+35.1,
+0.6
+],
+[
+"ケニア西部の支線（キタレ・ソライほか）",
+36.0,
+0.0
+]
+]
+},
+{
+"match": "名前の登録がない計画・建設中の線（ケニア）",
+"radius": 1.5,
+"other": "名前の登録がない計画・建設中の線（ケニア）",
+"cities": [
+[
+"ナイバシャ〜キスム〜マラバ線（標準の幅の新しい線・工事中）",
+35.5,
+-0.3
+],
+[
+"ナイバシャ〜キスム〜マラバ線（標準の幅の新しい線・工事中）",
+34.7,
+0.0
+],
+[
+"ナイバシャ〜キスム〜マラバ線（標準の幅の新しい線・工事中）",
+36.0,
+-0.7
+],
+[
+"ナイバシャ〜キスム〜マラバ線（標準の幅の新しい線・工事中）",
+34.4,
+0.5
+]
+]
+}
+]
+}

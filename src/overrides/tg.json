@@ -1,0 +1,125 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"トーゴのりん鉱石・セメントの線": {
+"name": "トーゴのりん鉱石・セメントの線",
+"color": "#7a7a6a",
+"text": "りん鉱石やセメントの材料を、海の港へ運ぶ線です。",
+"src": [
+[
+"Rail transport in Togo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Togo"
+]
+]
+},
+"Aflao-Lomé railway": {
+"name": "アフラオ〜ロメ線（ガーナ方面）",
+"color": "#7a8a9a",
+"text": "ガーナとの国境をこえる短い線です。",
+"src": [
+[
+"Rail transport in Togo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Togo"
+]
+]
+},
+"Voie ferrée Lomé-Blitta": {
+"name": "ロメ〜アタクパメ〜ブリッタ線",
+"color": "#a0502a",
+"text": "ドイツが治めていた1909年から造られた線です。いまは、列車がほとんど走っていません。",
+"src": [
+[
+"Rail transport in Togo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Togo"
+]
+]
+},
+"Voie ferrée Lomé-Aného": {
+"name": "ロメ〜アネホ線（ココヤシの線・廃止）",
+"color": "#5a8a7a",
+"text": "1905年に開業した、海岸を走る国で最初の鉄道です。",
+"src": [
+[
+"Rail transport in Togo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Togo"
+]
+]
+},
+"Voie Ferrée Agbonou-Atakpamé": {
+"name": "そのほかの廃線（トーゴ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Voie Ferrée Lomé-Blitta": {
+"name": "ロメ〜アタクパメ〜ブリッタ線",
+"color": "#a0502a",
+"text": "ドイツが治めていた1909年から造られた線です。いまは、列車がほとんど走っていません。",
+"src": [
+[
+"Rail transport in Togo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Togo"
+]
+]
+},
+"Voie Ferrée Lomé-Kpalimé": {
+"name": "ロメ〜パリメ線（カカオの線・廃止）",
+"color": "#7a5a3a",
+"text": "1907年に開業した、カカオとコーヒーを運んだ線です。",
+"src": [
+[
+"Rail transport in Togo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Togo"
+]
+]
+},
+"Voie ferrée Agbonou-Atakpamé": {
+"name": "そのほかの廃線（トーゴ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+}
+},
+"stations": {
+"Gare Ferroviaire Centrale du Togo": {
+"name": "フェロヴィエル・中央・デュ・トゴ駅"
+},
+"Lomé": {
+"name": "ロメ"
+},
+"Atakpamé": {
+"name": "アタクパメ"
+},
+"Lome - Aneho": {
+"name": "ロム・アネホ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（トーゴ）",
+"radius": 1.5,
+"other": "名前の登録がない鉄道（トーゴ）",
+"cities": [
+[
+"トーゴのりん鉱石・セメントの線",
+1.4,
+6.4
+],
+[
+"トーゴのりん鉱石・セメントの線",
+1.5,
+6.6
+],
+[
+"トーゴのりん鉱石・セメントの線",
+1.2,
+6.8
+]
+]
+}
+]
+}

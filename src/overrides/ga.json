@@ -1,0 +1,119 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Agoula": {
+"name": "短い線・近道の線（ガボン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Assengo": {
+"name": "短い線・近道の線（ガボン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pont": {
+"name": "短い線・近道の線（ガボン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pont Lébombi": {
+"name": "短い線・近道の線（ガボン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Transgabonais": {
+"name": "ガボン縦貫鉄道（オウェンド〜フランスヴィル）",
+"color": "#2a7a3a",
+"text": "熱帯の森を通って、首都のとなりの港と、内陸のマンガンの鉱山を結ぶ、約650kmの線です。1978年から1986年に開業しました。",
+"src": [
+[
+"Rail transport in Gabon - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Gabon"
+]
+]
+},
+"Tunnel de Junkville": {
+"name": "短い線・近道の線（ガボン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+}
+},
+"stations": {
+"Franceville": {
+"name": "フランスヴィル"
+},
+"Moanda": {
+"name": "モアンダ"
+},
+"Gare de Mboungou-Mbadouma": {
+"name": "ンブング・ンバドゥマ駅"
+},
+"Lifouta": {
+"name": "リフタ"
+},
+"Doumé": {
+"name": "ドゥメ"
+},
+"Lastourville": {
+"name": "ラストゥルヴィル"
+},
+"Milolé": {
+"name": "ミロレ"
+},
+"Mouyabi": {
+"name": "ムヤビ"
+},
+"Ivindo": {
+"name": "イヴィンド"
+},
+"Abanga": {
+"name": "アバンガ"
+},
+"Alembé": {
+"name": "アレンベ"
+},
+"Andem": {
+"name": "アンデム"
+},
+"Ayem": {
+"name": "アイェム"
+},
+"Bissouma": {
+"name": "ビスマ"
+},
+"Booué": {
+"name": "ボウエ"
+},
+"Lopé": {
+"name": "ロペ"
+},
+"M'Bel": {
+"name": "ンベル"
+},
+"Ndjolé": {
+"name": "ンジョレ"
+},
+"Ntoum": {
+"name": "ントゥム"
+},
+"Offoué": {
+"name": "オフエ"
+},
+"Otoumbi": {
+"name": "オトゥンビ"
+},
+"Owendo Viré": {
+"name": "オウェンド・ヴィレ"
+},
+"Oyan": {
+"name": "オヤン"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

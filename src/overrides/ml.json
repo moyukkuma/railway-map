@@ -1,0 +1,134 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ダカール・ニジェール鉄道の昔の線": {
+"name": "ダカール・ニジェール鉄道の昔の線",
+"color": "#9a7a5a",
+"text": "カイェスからの、最初の道すじや付けかえで残った線の跡です。",
+"src": [
+[
+"Rail transport in Mali - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mali"
+]
+]
+},
+"Chemin de fer de Dakar au Niger": {
+"name": "カイェス〜バマコ〜クリコロ線（ダカール・ニジェール鉄道）",
+"color": "#b0502a",
+"text": "フランスが、セネガル川とニジェール川を結ぶために造った線です。1904年にクリコロへ着き、1924年にダカールからつながりました。2023年に、バマコ〜カイェスのお客さんの列車がもどりました。",
+"src": [
+[
+"Rail transport in Mali - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mali"
+]
+]
+}
+},
+"stations": {
+"Ambidedi Poste": {
+"name": "アンビデディ・郵便局"
+},
+"Diamou": {
+"name": "ディアム"
+},
+"Gare de Kayes": {
+"name": "カイェス駅"
+},
+"Kayes": {
+"name": "カイェス"
+},
+"Mahina": {
+"name": "マヒナ"
+},
+"Tintiba": {
+"name": "ティンティバ"
+},
+"Kalé/Bérémassou": {
+"name": "カレ・ベレマス"
+},
+"Dioubéba": {
+"name": "ディウベバ"
+},
+"Solinta": {
+"name": "ソリンタ"
+},
+"Oualia": {
+"name": "ワリア"
+},
+"Soukoutali": {
+"name": "スクタリ"
+},
+"Badumbé": {
+"name": "バドゥンベ"
+},
+"Fangala": {
+"name": "ファンガラ"
+},
+"Toukoto": {
+"name": "トゥコト"
+},
+"Boulouli": {
+"name": "ブルリ"
+},
+"Kita": {
+"name": "キタ"
+},
+"Badinko": {
+"name": "バディンコ"
+},
+"Sebekoro": {
+"name": "セベコロ"
+},
+"Kassaro": {
+"name": "カサロ"
+},
+"Nafadji Koura": {
+"name": "ナファジ・クラ"
+},
+"Djinina": {
+"name": "ジニナ"
+},
+"Dio Gare": {
+"name": "ディオ駅"
+},
+"Kati": {
+"name": "カティ"
+},
+"Bamako": {
+"name": "バマコ"
+},
+"Koulikoro": {
+"name": "クリコロ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（マリ）",
+"radius": 2.5,
+"other": "名前の登録がない廃線（マリ）",
+"cities": [
+[
+"ダカール・ニジェール鉄道の昔の線",
+-11.0,
+14.2
+],
+[
+"ダカール・ニジェール鉄道の昔の線",
+-10.0,
+13.8
+],
+[
+"ダカール・ニジェール鉄道の昔の線",
+-8.5,
+12.8
+]
+]
+}
+]
+}

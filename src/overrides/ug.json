@@ -1,0 +1,195 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"カンパラ〜カセセ線（西の線）": {
+"name": "カンパラ〜カセセ線（西の線）",
+"color": "#a06a3a",
+"text": "銅の鉱山のあるカセセへ行った、1956年に開業した線です。1990年代の終わりから、列車が走っていません。",
+"src": [
+[
+"Rail transport in Uganda - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uganda"
+]
+]
+},
+"ウガンダ鉄道（マラバ〜ジンジャ〜カンパラ）": {
+"name": "ウガンダ鉄道（マラバ〜ジンジャ〜カンパラ）",
+"color": "#a0502a",
+"text": "ケニアから首都カンパラへ行く、1931年に全部がつながった線です。ジンジャでナイル川をわたります。",
+"src": [
+[
+"Rail transport in Uganda - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uganda"
+]
+],
+"future": "標準の幅の新しい線を造る計画があります。"
+},
+"Tororo - Pakwach (- Arua)": {
+"name": "トロロ〜グル〜パクワチ線（北の線）",
+"color": "#6a8a4a",
+"text": "北の街グルを通って、ナイル川のほとりへ行く線です。グルまでの線路を直す工事が進められてきました。",
+"src": [
+[
+"Rail transport in Uganda - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uganda"
+]
+]
+},
+"Uganda Railway": {
+"name": "ウガンダ鉄道（マラバ〜ジンジャ〜カンパラ）",
+"color": "#a0502a",
+"text": "ケニアから首都カンパラへ行く、1931年に全部がつながった線です。ジンジャでナイル川をわたります。",
+"src": [
+[
+"Rail transport in Uganda - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Uganda"
+]
+],
+"future": "標準の幅の新しい線を造る計画があります。"
+},
+"Ntake Bakery track": {
+"name": "短い線・近道の線（ウガンダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pakwach - Arua": {
+"name": "そのほかの廃線（ウガンダ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"Roadmaster Cycles track": {
+"name": "短い線・近道の線（ウガンダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"WFP - United Nations World Food Programme Warehouse track": {
+"name": "短い線・近道の線（ウガンダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"local street": {
+"name": "短い線・近道の線（ウガンダ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+}
+},
+"stations": {
+"Lira": {
+"name": "リラ"
+},
+"Mbale": {
+"name": "ンバレ"
+},
+"Railway Line": {
+"name": "鉄道・線"
+},
+"Otwal": {
+"name": "オトワル"
+},
+"Gulu": {
+"name": "グル"
+},
+"Jinja": {
+"name": "ジンジャ"
+},
+"Kampala": {
+"name": "カンパラ"
+},
+"Namanve": {
+"name": "ナマンヴェ"
+},
+"Namboole": {
+"name": "ナンブーレ"
+},
+"Kasese": {
+"name": "カセーズ"
+},
+"Kamwenge": {
+"name": "カムウェンゲ"
+},
+"Kabuga": {
+"name": "カブガ"
+},
+"Bihanga": {
+"name": "ビハンガ"
+},
+"Kabagole": {
+"name": "カバゴレ"
+},
+"Nkonge": {
+"name": "ンコンゲ"
+},
+"Kasambia": {
+"name": "カサンビア"
+},
+"Musozi": {
+"name": "ムソジ"
+},
+"Myanzi": {
+"name": "ミャンジ"
+},
+"Mpanga": {
+"name": "ンパンガ"
+},
+"Iganga": {
+"name": "イガンガ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ウガンダ）",
+"radius": 2.0,
+"other": "名前の登録がない廃線（ウガンダ）",
+"cities": [
+[
+"カンパラ〜カセセ線（西の線）",
+31.5,
+0.2
+],
+[
+"カンパラ〜カセセ線（西の線）",
+30.5,
+0.2
+],
+[
+"カンパラ〜カセセ線（西の線）",
+30.1,
+0.2
+]
+]
+},
+{
+"match": "名前の登録がない鉄道（ウガンダ）",
+"radius": 1.5,
+"other": "名前の登録がない鉄道（ウガンダ）",
+"cities": [
+[
+"ウガンダ鉄道（マラバ〜ジンジャ〜カンパラ）",
+33.5,
+0.6
+],
+[
+"ウガンダ鉄道（マラバ〜ジンジャ〜カンパラ）",
+33.1,
+0.5
+],
+[
+"ウガンダ鉄道（マラバ〜ジンジャ〜カンパラ）",
+32.6,
+0.35
+],
+[
+"ウガンダ鉄道（マラバ〜ジンジャ〜カンパラ）",
+34.2,
+0.65
+]
+]
+}
+]
+}

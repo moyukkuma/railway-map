@@ -1,0 +1,561 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ドイツ時代の昔の線（ナミビア）": {
+"name": "ドイツ時代の昔の線（ナミビア）",
+"color": "#9a8a5a",
+"text": "ドイツが治めていた時代に造られた、線路の幅600mmの線の跡です。スワコプムント〜ウィントフックは1902年に、ツメブへの線は1906年に開業しました。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+},
+"De Aar–Ariamsvlei": {
+"name": "シーハイム〜アリアムスフレイ線（南アフリカ方面）",
+"color": "#8a7a8a",
+"text": "第一次世界大戦のときに、南アフリカの軍が急いで造ってつないだ線です。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+},
+"Kranzberg–Tsumeb": {
+"name": "クランツベルク〜ツメブ線",
+"color": "#8a5a3a",
+"text": "銅の鉱山の町ツメブへ行く線です。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+},
+"Lüderitz–Keetmanshoop": {
+"name": "リューデリッツ〜キートマンスフープ線",
+"color": "#b08a3a",
+"text": "砂にうもれた町のある海岸の砂漠を通る、1908年に開業した線です。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+},
+"Seeheim–Ariamsvlei": {
+"name": "シーハイム〜アリアムスフレイ線（南アフリカ方面）",
+"color": "#8a7a8a",
+"text": "第一次世界大戦のときに、南アフリカの軍が急いで造ってつないだ線です。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+},
+"Tsumeb–Oshikango": {
+"name": "ツメブ〜オシカンゴ線（北の線）",
+"color": "#5a8a5a",
+"text": "アンゴラとの国境へ行く、2000年代に造られた新しい線です。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+},
+"Walvis Bay–Windhoek": {
+"name": "ウォルビス・ベイ〜スワコプムント〜ウィントフック線",
+"color": "#2a7ab0",
+"text": "砂漠を通って、海の港と首都を結ぶ線です。豪華な観光の列車「デザート・エクスプレス」が走りました。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+},
+"Windhoek–Gobabis": {
+"name": "ウィントフック〜ゴバビス線",
+"color": "#7a8a4a",
+"text": "東の牛の牧場の町へ行く線です。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+},
+"Windhoek–Keetmanshoop": {
+"name": "ウィントフック〜キートマンスフープ線",
+"color": "#c0702a",
+"text": "国の真ん中を南北に走る、1912年に開業した線です。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+},
+"Air Force Base Rail Line": {
+"name": "短い線（ナミビア）",
+"color": "#8a96a0",
+"text": "短い区間です。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+},
+"Otavi–Grootfontein": {
+"name": "オタヴィ〜フルートフォンテイン線",
+"color": "#9a7a3a",
+"text": "農園の町へ行く線です。",
+"src": [
+[
+"Rail transport in Namibia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Namibia"
+]
+]
+}
+},
+"stations": {
+"Nakop": {
+"name": "ナーコプ"
+},
+"Ariamsvlei": {
+"name": "アーリアムスフレイ"
+},
+"Tsumeb": {
+"name": "ツメブ"
+},
+"Bobos": {
+"name": "ボーボス"
+},
+"Jakalsberg": {
+"name": "ヤーカルスベルフ"
+},
+"Tsobis": {
+"name": "ツォビス"
+},
+"Ohorongo": {
+"name": "オホロンゴ"
+},
+"Schumannsthal": {
+"name": "スクマンスタル"
+},
+"Otavi": {
+"name": "オタヴィ"
+},
+"Elefantenberg": {
+"name": "エーレファンテンベルフ"
+},
+"Hohental": {
+"name": "ホヘンタル"
+},
+"Okomukandi": {
+"name": "オコムカンディ"
+},
+"Platveld": {
+"name": "プラトヴェルド"
+},
+"Okaputa": {
+"name": "オカプタ"
+},
+"Otjikango": {
+"name": "オチカンゴ"
+},
+"Okave": {
+"name": "オカヴェ"
+},
+"Heuningberg": {
+"name": "ヘーニングベルフ"
+},
+"Otjiwarongo": {
+"name": "オチワロンゴ"
+},
+"Parasis": {
+"name": "パラシス"
+},
+"Erundu": {
+"name": "エルンドゥ"
+},
+"Avond": {
+"name": "アヴォンド"
+},
+"Kameelberg": {
+"name": "カーメールベルフ"
+},
+"Kalkfeld": {
+"name": "カルクフェルド"
+},
+"Kaalkop": {
+"name": "カールコプ"
+},
+"Otuwe": {
+"name": "オトゥウェ"
+},
+"Okozongoro": {
+"name": "オコゾンゴロ"
+},
+"Epako": {
+"name": "エパコ"
+},
+"Okaombo": {
+"name": "オカオンボ"
+},
+"Omaruru": {
+"name": "オマルル"
+},
+"Okanono": {
+"name": "オカノノ"
+},
+"Etiro": {
+"name": "エティロ"
+},
+"Kranzberg": {
+"name": "クランスベルフ"
+},
+"Lüderitz": {
+"name": "リューデリッツ"
+},
+"Burenkamp": {
+"name": "ブレンカンプ"
+},
+"Kolmannskuppe": {
+"name": "コルマンスクッペ"
+},
+"Grasplatz": {
+"name": "グラスプラトズ"
+},
+"Haalenberg": {
+"name": "ハーレンベルフ"
+},
+"Irsugab": {
+"name": "イルスガブ"
+},
+"Garub": {
+"name": "ガルブ"
+},
+"Aus": {
+"name": "アウス"
+},
+"Schakalskuppe": {
+"name": "スハーカルスクッペ"
+},
+"Guibis": {
+"name": "ハイビス"
+},
+"Buchholzbrunn": {
+"name": "ブチホルズブルン"
+},
+"Goageb": {
+"name": "ゴアゲブ"
+},
+"Feldschuhhorn": {
+"name": "フェルドスクッホルン"
+},
+"Seeheim": {
+"name": "シーヘイム"
+},
+"Seeheim Noord": {
+"name": "シーヘイム・北"
+},
+"Gobas": {
+"name": "ゴバス"
+},
+"Keetmanshoop": {
+"name": "キートマンシュープ"
+},
+"Noute": {
+"name": "ヌテ"
+},
+"Gawachab": {
+"name": "ガワチャブ"
+},
+"Chamieites": {
+"name": "チャミエイテス"
+},
+"Holoog": {
+"name": "ホーローフ"
+},
+"Gorges": {
+"name": "ゴージ"
+},
+"Klein Karas": {
+"name": "クレイン・カラス"
+},
+"Grabwasser": {
+"name": "グラボワセル"
+},
+"Grünau": {
+"name": "グルナウ"
+},
+"Gemsvlakte": {
+"name": "ヘムスフラクテ"
+},
+"Kanus": {
+"name": "カヌス"
+},
+"Satco": {
+"name": "サトコ"
+},
+"Karasburg": {
+"name": "カーラスブルフ"
+},
+"Wolplaas": {
+"name": "ウォルプラース"
+},
+"Nieuwefontein": {
+"name": "ニウェフォンテイン"
+},
+"Groendoring": {
+"name": "フルンドーリング"
+},
+"Kokerboom": {
+"name": "コケルブーム"
+},
+"Kums": {
+"name": "クムス"
+},
+"Oshikango": {
+"name": "オシカンゴ"
+},
+"Ohangwena": {
+"name": "オハングウェナ"
+},
+"Ongha": {
+"name": "オンガ"
+},
+"Ondangwa": {
+"name": "オンダングワ"
+},
+"Onyaanya": {
+"name": "オニャーニアー"
+},
+"Onankali": {
+"name": "オナンカリ"
+},
+"Omuthiya": {
+"name": "オムティヤ"
+},
+"Andoni": {
+"name": "アンドニ"
+},
+"Oshivelo": {
+"name": "オシヴェロ"
+},
+"Kuiseb": {
+"name": "カイゼプ"
+},
+"Rand Rifles": {
+"name": "ラント・ライフルス"
+},
+"Swakopmund": {
+"name": "スワコプムント"
+},
+"Nonidas Railway Siding": {
+"name": "ノニダス・鉄道・側線"
+},
+"Rössing": {
+"name": "ロシング"
+},
+"Arandis": {
+"name": "アランディス"
+},
+"Usakos": {
+"name": "ウサコス"
+},
+"Karibib": {
+"name": "カリビブ"
+},
+"Albrecht Railway Station": {
+"name": "アルブレヒット・鉄道駅"
+},
+"Okahandja Station": {
+"name": "オカハンドジャ駅"
+},
+"Okapuka": {
+"name": "オカプカ"
+},
+"Gobabis": {
+"name": "ゴバビス"
+},
+"Ninette": {
+"name": "ニネット"
+},
+"Gerard": {
+"name": "ジェラード"
+},
+"Margaretental": {
+"name": "マルガレテンタル"
+},
+"Witvlei": {
+"name": "ウィトフレイ"
+},
+"Grünental": {
+"name": "グルネンタル"
+},
+"Eintracht": {
+"name": "エイントラチト"
+},
+"Diana": {
+"name": "ディアナ"
+},
+"Altenstein": {
+"name": "アルテンステイン"
+},
+"Zomba": {
+"name": "ゾンバ"
+},
+"Omitara": {
+"name": "オミタラ"
+},
+"Otjivero": {
+"name": "オチヴェロ"
+},
+"Nossob": {
+"name": "ノソブ"
+},
+"Seeis": {
+"name": "シーイス"
+},
+"Neudamm (Ondekaremba)": {
+"name": "ネウダム"
+},
+"Kapps": {
+"name": "カプス"
+},
+"Hoffnung": {
+"name": "ホフヌング"
+},
+"Windhoek": {
+"name": "ウィントフック"
+},
+"Gammams": {
+"name": "ガマムス"
+},
+"Omeya": {
+"name": "オメヤ"
+},
+"Rehoboth": {
+"name": "レホボト"
+},
+"Gebiet": {
+"name": "ゲビエト"
+},
+"Lekkerwater": {
+"name": "レッケロワーテル"
+},
+"Tsumis Park": {
+"name": "ツミス・パーク"
+},
+"Duineveld": {
+"name": "ダイネフェルト"
+},
+"Kalkrand": {
+"name": "カルクラント"
+},
+"Twilight": {
+"name": "ツーイライト"
+},
+"Salzbrunn": {
+"name": "サルズブルン"
+},
+"Hardap": {
+"name": "ハルダプ"
+},
+"Mariental": {
+"name": "マリエンタル"
+},
+"Ebene Erde": {
+"name": "エベネ・エルデ"
+},
+"Die Kalk": {
+"name": "ディー・コーク"
+},
+"Gibeon": {
+"name": "ギベオン"
+},
+"Asab": {
+"name": "アサブ"
+},
+"Tses": {
+"name": "ツェス"
+},
+"Tsawisis": {
+"name": "ツァウィシス"
+},
+"Gariganus": {
+"name": "ガリガヌス"
+},
+"Uchab": {
+"name": "ウチャブ"
+},
+"Grootfontein": {
+"name": "フロートフォンテイン"
+},
+"Vrindskap": {
+"name": "フリンドスカプ"
+},
+"Hartseer": {
+"name": "ハルツィール"
+},
+"Gerus": {
+"name": "ヘルス"
+},
+"Omatjenne": {
+"name": "オマチェネ"
+},
+"Otjitasu": {
+"name": "オチタス"
+},
+"Walvis Bay": {
+"name": "ウォルビス・ベイ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ナミビア）",
+"radius": 2.5,
+"other": "名前の登録がない廃線（ナミビア）",
+"cities": [
+[
+"ドイツ時代の昔の線（ナミビア）",
+15.5,
+-22.3
+],
+[
+"ドイツ時代の昔の線（ナミビア）",
+16.0,
+-21.5
+],
+[
+"ドイツ時代の昔の線（ナミビア）",
+14.8,
+-22.6
+],
+[
+"ドイツ時代の昔の線（ナミビア）",
+17.0,
+-20.5
+],
+[
+"ドイツ時代の昔の線（ナミビア）",
+16.0,
+-27.0
+]
+]
+}
+]
+}

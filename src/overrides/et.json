@@ -1,0 +1,475 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"イタリア時代の線（エリトリア〜ゴンダールほか・造りかけ）": {
+"name": "イタリア時代の線（エリトリア〜ゴンダールほか・造りかけ）",
+"color": "#8a7a5a",
+"text": "1930年代に、イタリアが造ろうとした線などです。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"エチオピア・ジブチ鉄道（昔の線）": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が1897年から造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。いまはほとんど使われていません。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"Addis Ababa – Djibouti Railway": {
+"name": "アディスアベバ〜ジブチ鉄道",
+"color": "#2a8a4a",
+"text": "海のないエチオピアとジブチの港を結ぶ、約750kmの電気の鉄道です。中国の会社が造り、2016年に開業式をして、2018年から営業しています。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"Awash-Weldiya Railway Phase 1": {
+"name": "アワシュ〜コンボルチャ〜ウォルディア線",
+"color": "#c08a2a",
+"text": "392kmの新しい電気の鉄道です。戦争などで、長い間止まっていました。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+],
+"future": "2026年5月に、工事がもう一度始まりました。",
+"status": "construction"
+},
+"Awash–Weldiya Railway": {
+"name": "アワシュ〜コンボルチャ〜ウォルディア線",
+"color": "#c08a2a",
+"text": "392kmの新しい電気の鉄道です。戦争などで、長い間止まっていました。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+],
+"future": "2026年5月に、工事がもう一度始まりました。"
+},
+"አዲስ አበባ - ጅቡቲ ባቡር": {
+"name": "アディスアベバ〜ジブチ鉄道",
+"color": "#2a8a4a",
+"text": "海のないエチオピアとジブチの港を結ぶ、約750kmの電気の鉄道です。中国の会社が造り、2016年に開業式をして、2018年から営業しています。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"አዲስ አበባ–ጅቡቲ የባቡር መስመር سكة حديد أديس أبابا - جيبوتي": {
+"name": "アディスアベバ〜ジブチ鉄道",
+"color": "#2a8a4a",
+"text": "海のないエチオピアとジブチの港を結ぶ、約750kmの電気の鉄道です。中国の会社が造り、2016年に開業式をして、2018年から営業しています。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"Ethio-Djibouti Railway سكة حديد أديس أبابا - جيبوتي": {
+"name": "アディスアベバ〜ジブチ鉄道",
+"color": "#2a8a4a",
+"text": "海のないエチオピアとジブチの港を結ぶ、約750kmの電気の鉄道です。中国の会社が造り、2016年に開業式をして、2018年から営業しています。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"Awash Bridge": {
+"name": "そのほかの廃線（エチオピア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Awash–Weldiya Railway (under construction)": {
+"name": "アワシュ〜コンボルチャ〜ウォルディア線",
+"color": "#c08a2a",
+"text": "392kmの新しい電気の鉄道です。戦争などで、長い間止まっていました。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+],
+"future": "2026年5月に、工事がもう一度始まりました。"
+},
+"Ethio-Djibouti Railways": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が1897年から造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。いまはほとんど使われていません。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"Ethio-Djibouti Railways سكة حديد أديس أبابا - جيبوتي": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が1897年から造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。いまはほとんど使われていません。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"Harr Tunnel": {
+"name": "そのほかの廃線（エチオピア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Piazza Kality Line": {
+"name": "短い線・近道の線（エチオピア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Piazza-Kality line": {
+"name": "短い線・近道の線（エチオピア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Weldiya–Mekelle Railway": {
+"name": "ウォルディア〜メケレ線（工事中）",
+"color": "#8a8a4a",
+"text": "北のティグライ地方のメケレへ行く、造りかけの線です。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"old rail route": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が1897年から造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。いまはほとんど使われていません。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"old route": {
+"name": "そのほかの廃線（エチオピア）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"アディスアベバ|light_rail|E-W": {
+"name": "アディスアベバ・ライトレール",
+"color": "#2a7ac0",
+"text": "2015年9月に開業した、街を東西と南北に走る電車です。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+},
+"アディスアベバ|light_rail|S-N": {
+"name": "アディスアベバ・ライトレール",
+"color": "#2a7ac0",
+"text": "2015年9月に開業した、街を東西と南北に走る電車です。",
+"src": [
+[
+"Rail transport in Ethiopia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ethiopia"
+]
+]
+}
+},
+"stations": {
+"Bishoftu Railway Station": {
+"name": "ビショフトゥ・鉄道駅"
+},
+"Amibara": {
+"name": "アミバラ"
+},
+"Awash": {
+"name": "アウォッシュ"
+},
+"Shewa Robit": {
+"name": "シェワ・ロビト"
+},
+"Senbeta": {
+"name": "センベタ"
+},
+"Karakore": {
+"name": "カラコレ"
+},
+"Mekoy": {
+"name": "メコイ"
+},
+"Sebeta Railway Station": {
+"name": "セベタ・鉄道駅"
+},
+"Furi-Labu": {
+"name": "フリ・ラブ"
+},
+"Furi-Labu Railway Station": {
+"name": "フリ・ラブ・鉄道駅"
+},
+"Gare des douanes et de l'immigration de Dewele": {
+"name": "デ・ドゥアネス・・ド・リミグラティオン・ド・デウェレ駅"
+},
+"Dewele customs and imigration": {
+"name": "デウェレ・カスタムズ・・イミグラティオン"
+},
+"Dewele": {
+"name": "デウェレ"
+},
+"Ayesha": {
+"name": "アイェシャ"
+},
+"Adagalla": {
+"name": "アダガラ"
+},
+"Dire Dawa": {
+"name": "ディレ・ダワ"
+},
+"Erer Railway Station": {
+"name": "エレル・鉄道駅"
+},
+"Bike Railway Station": {
+"name": "バイク・鉄道駅"
+},
+"Mullu Railway Station": {
+"name": "ムル・鉄道駅"
+},
+"Mieso": {
+"name": "ミエソ"
+},
+"Asebot": {
+"name": "アセボト"
+},
+"Metehara": {
+"name": "メテハラ"
+},
+"Metehara Railway Station": {
+"name": "メテハラ・鉄道駅"
+},
+"Dera Railway Station": {
+"name": "デラ・鉄道駅"
+},
+"Adama": {
+"name": "アダマ"
+},
+"Addis Ababa-Kality Railway Station": {
+"name": "アディス・アベバ・カリティ・鉄道駅"
+},
+"Mojo Railway Station": {
+"name": "モジョ・鉄道駅"
+},
+"Weldiya Station": {
+"name": "ウェルディヤ駅"
+},
+"railway station Dewele": {
+"name": "レールウェイ・駅・デウェレ"
+},
+"Kality": {
+"name": "カリティ"
+},
+"Tor Hailoch": {
+"name": "ター・ハイロチ"
+},
+"Cocacola": {
+"name": "コカコラ"
+},
+"St. Lideta": {
+"name": "セント・リデタ"
+},
+"Tegbared": {
+"name": "テグバレド"
+},
+"Mexico": {
+"name": "メクシコ"
+},
+"Leghar": {
+"name": "レガル"
+},
+"Stadium": {
+"name": "スタジアム"
+},
+"St. Estifanos": {
+"name": "セント・エスティファノス"
+},
+"Bambis": {
+"name": "バンビス"
+},
+"St. Urael": {
+"name": "セント・ウラエル"
+},
+"Hayahulet 2": {
+"name": "ハヤフレト・2"
+},
+"ሃያ ሁለት 1": {
+"name": "ハヤフレト・1"
+},
+"Lem Hotel": {
+"name": "レム・ホテル"
+},
+"Megenagna": {
+"name": "メゲナグナ"
+},
+"Gurd Sholla 2": {
+"name": "グルド・ショラ・2"
+},
+"Gurd Sholla 1": {
+"name": "グルド・ショラ・1"
+},
+"Management Institute": {
+"name": "マネージメント・インスティチュート"
+},
+"Civil Service College": {
+"name": "シビル・サービス・カレッジ"
+},
+"St. Michael": {
+"name": "セント・ミチェル"
+},
+"C.M.C": {
+"name": "クムク"
+},
+"Meri": {
+"name": "メリ"
+},
+"Ayat": {
+"name": "アヤト"
+},
+"Abo Junction": {
+"name": "アボ・ジャンクション"
+},
+"Saris": {
+"name": "サリス"
+},
+"Adey Abeba": {
+"name": "アディー・アベバ"
+},
+"Nifas Silk 1": {
+"name": "ニファス・シルク・1"
+},
+"Nifas Silk 2": {
+"name": "ニファス・シルク・2"
+},
+"Lancha": {
+"name": "ランチャ"
+},
+"Temenja Yazh": {
+"name": "テメンジャ・ヤズフ"
+},
+"Riche": {
+"name": "リッシュ"
+},
+"Meshwalekya": {
+"name": "メシュワレキャ"
+},
+"Darmar": {
+"name": "ダルマル"
+},
+"Abnet": {
+"name": "アブネト"
+},
+"Sebategna": {
+"name": "セバテグナ"
+},
+"Autobus Tera": {
+"name": "アウトブス・テラ"
+},
+"Gojam Berenda": {
+"name": "ゴジャム・ベレンダ"
+},
+"Atikilt Tera": {
+"name": "アティキルト・テラ"
+},
+"Menelik II Square": {
+"name": "メネリク・II広場"
+},
+"Chenele": {
+"name": "チェネレ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（エチオピア）",
+"radius": 2.0,
+"other": "名前の登録がない廃線（エチオピア）",
+"cities": [
+[
+"エチオピア・ジブチ鉄道（昔の線）",
+42.0,
+10.5
+],
+[
+"エチオピア・ジブチ鉄道（昔の線）",
+41.5,
+9.6
+],
+[
+"エチオピア・ジブチ鉄道（昔の線）",
+40.0,
+9.0
+],
+[
+"エチオピア・ジブチ鉄道（昔の線）",
+39.0,
+8.7
+],
+[
+"エチオピア・ジブチ鉄道（昔の線）",
+41.0,
+9.2
+],
+[
+"イタリア時代の線（エリトリア〜ゴンダールほか・造りかけ）",
+37.5,
+13.0
+],
+[
+"イタリア時代の線（エリトリア〜ゴンダールほか・造りかけ）",
+39.0,
+14.0
+]
+]
+},
+{
+"match": "名前の登録がない鉄道（エチオピア）",
+"radius": 2.0,
+"other": "名前の登録がない鉄道（エチオピア）",
+"cities": [
+[
+"エチオピア・ジブチ鉄道（昔の線）",
+42.0,
+10.0
+],
+[
+"エチオピア・ジブチ鉄道（昔の線）",
+41.8,
+9.6
+]
+]
+}
+]
+}

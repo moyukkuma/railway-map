@@ -1,0 +1,46 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"(Yekepa) Tokadeh - Buchanan": {
+"name": "イェケパ〜ブキャナン線（ラムコ鉄道）",
+"color": "#8a4a3a",
+"text": "ニンバ山の鉄の石を、港のブキャナンへ運ぶ、1963年に開業した線です。内戦のあと、2011年にもどりました。",
+"src": [
+[
+"Rail transport in Liberia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Liberia"
+]
+]
+},
+"Bong Railroad Line": {
+"name": "ボン鉱山〜モンロビア線",
+"color": "#7a7a5a",
+"text": "ボンの鉄の鉱山と、首都の港を結ぶ、1965年ごろに開業した線です。",
+"src": [
+[
+"Rail transport in Liberia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Liberia"
+]
+]
+},
+"Yekepa - Buchanan": {
+"name": "イェケパ〜ブキャナン線（ラムコ鉄道）",
+"color": "#8a4a3a",
+"text": "ニンバ山の鉄の石を、港のブキャナンへ運ぶ、1963年に開業した線です。内戦のあと、2011年にもどりました。",
+"src": [
+[
+"Rail transport in Liberia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Liberia"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

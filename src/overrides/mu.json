@@ -1,0 +1,139 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"モーリシャスの昔の鉄道": {
+"name": "モーリシャスの昔の鉄道",
+"color": "#a08a4a",
+"text": "1864年に開業した鉄道の跡です。さとうきびと人を運び、1964年になくなりました。",
+"src": [
+[
+"Rail transport in Mauritius - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mauritius"
+]
+]
+},
+"Metro Express": {
+"name": "短い線・近道の線（モーリシャス）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Midland Line": {
+"name": "モーリシャスの昔の鉄道",
+"color": "#a08a4a",
+"text": "1864年に開業した鉄道の跡です。さとうきびと人を運び、1964年になくなりました。",
+"src": [
+[
+"Rail transport in Mauritius - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mauritius"
+]
+]
+},
+"モーリシャス|light_rail|Metro Express": {
+"name": "モーリシャス・メトロ・エクスプレス",
+"color": "#e07a2a",
+"text": "2019年に走りはじめた、首都ポートルイスとキュールピップを結ぶ電車です。昔の鉄道の跡を使っています。",
+"src": [
+[
+"Rail transport in Mauritius - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mauritius"
+]
+]
+}
+},
+"stations": {
+"Mahatma Gandhi": {
+"name": "マハトマ・ガンディ"
+},
+"Rose Hill Central": {
+"name": "ローズ・ヒル・中央"
+},
+"Place d'Armes": {
+"name": "ダルメス広場"
+},
+"Curepipe Central": {
+"name": "クレピペ・中央"
+},
+"Curepipe North": {
+"name": "クレピペ・北"
+},
+"Floreal": {
+"name": "フロレアル"
+},
+"Sadally": {
+"name": "サダリ"
+},
+"Vacoas Central": {
+"name": "ヴァコアス・中央"
+},
+"Palmerstone": {
+"name": "パルマーストーン"
+},
+"Phoenix Mall": {
+"name": "フェニックス・モール"
+},
+"Phoenix": {
+"name": "フェニックス"
+},
+"Trianon": {
+"name": "トリアノン"
+},
+"St. Jean": {
+"name": "セント・ジーン"
+},
+"Quatre Bornes Central": {
+"name": "クワトレ・ボルネス・中央"
+},
+"Belle Rose": {
+"name": "ベル・ローズ"
+},
+"Rose Hill": {
+"name": "ローズ・ヒル"
+},
+"Vandermeersch": {
+"name": "ヴァンデルミールスク"
+},
+"Beau Bassin": {
+"name": "ベアウ・バッシン"
+},
+"Barkly": {
+"name": "バルクリ"
+},
+"Coromandel": {
+"name": "コロマンデル"
+},
+"St Louis": {
+"name": "セント・ルイズ"
+},
+"Port Louis Victoria": {
+"name": "ルイズ・ヴィクトリア港"
+},
+"Ébène Cybercity": {
+"name": "エベネ・シベルシティ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（モーリシャス）",
+"radius": 0.6,
+"other": "名前の登録がない廃線（モーリシャス）",
+"cities": [
+[
+"モーリシャスの昔の鉄道",
+57.6,
+-20.2
+],
+[
+"モーリシャスの昔の鉄道",
+57.5,
+-20.35
+]
+]
+}
+]
+}

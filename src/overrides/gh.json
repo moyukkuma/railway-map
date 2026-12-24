@@ -1,0 +1,331 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ガーナ東部線（アクラ〜クマシ）の昔の線": {
+"name": "ガーナ東部線（アクラ〜クマシ）の昔の線",
+"color": "#a0703a",
+"text": "アクラからカカオの地方を通って、クマシまで行った、1923年に全部がつながった線です。多くの区間に列車が走らなくなりました。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+]
+},
+"ガーナ西部線の昔の線路": {
+"name": "ガーナ西部線の昔の線路",
+"color": "#8a7a5a",
+"text": "1901年に、金の鉱山のタルクワへ開業した、国で最初の線の跡などです。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+]
+},
+"Dunkwa-Awaso Railway": {
+"name": "ガーナ西部線（タコラディ〜タルクワ〜クマシ・アワソ）",
+"color": "#c0702a",
+"text": "金とボーキサイト、マンガンを港へ運ぶ線です。1903年に、アシャンティの都クマシへ着きました。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+],
+"future": "標準の幅の線路に造り直す工事が進められています。"
+},
+"Eastern Line": {
+"name": "アクラ〜テマ・ンサワム線（東の線）",
+"color": "#3a7a9a",
+"text": "首都アクラのまわりの、通勤の列車のための線です。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+]
+},
+"Eastern Railway Extension": {
+"name": "テマ〜ンパカダン線（標準の幅の新しい線）",
+"color": "#d0402a",
+"text": "港のテマと、ヴォルタ湖の近くを結ぶ、約97kmの新しい線です。2024年の終わりごろに開業しました。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+]
+},
+"Eastern Railway Line": {
+"name": "アクラ〜テマ・ンサワム線（東の線）",
+"color": "#3a7a9a",
+"text": "首都アクラのまわりの、通勤の列車のための線です。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+]
+},
+"Kojokrom Sekondi line": {
+"name": "ガーナ西部線（タコラディ〜タルクワ〜クマシ・アワソ）",
+"color": "#c0702a",
+"text": "金とボーキサイト、マンガンを港へ運ぶ線です。1903年に、アシャンティの都クマシへ着きました。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+],
+"future": "標準の幅の線路に造り直す工事が進められています。"
+},
+"Kojokrom-Tarkwa Railway": {
+"name": "ガーナ西部線（タコラディ〜タルクワ〜クマシ・アワソ）",
+"color": "#c0702a",
+"text": "金とボーキサイト、マンガンを港へ運ぶ線です。1903年に、アシャンティの都クマシへ着きました。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+],
+"future": "標準の幅の線路に造り直す工事が進められています。"
+},
+"Takoradi - Tarkwa - Dunkwa - Kumasi": {
+"name": "ガーナ西部線（タコラディ〜タルクワ〜クマシ・アワソ）",
+"color": "#c0702a",
+"text": "金とボーキサイト、マンガンを港へ運ぶ線です。1903年に、アシャンティの都クマシへ着きました。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+],
+"future": "標準の幅の線路に造り直す工事が進められています。"
+},
+"Tema Branch Line": {
+"name": "アクラ〜テマ・ンサワム線（東の線）",
+"color": "#3a7a9a",
+"text": "首都アクラのまわりの、通勤の列車のための線です。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+]
+},
+"Aflao-Lomé railway": {
+"name": "アフラオ〜ロメ線（トーゴ方面）",
+"color": "#7a8a9a",
+"text": "トーゴとの国境をこえる短い線です。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+]
+},
+"Old Central Line": {
+"name": "ガーナ中央線（フニ・バレー〜アキム・オダ〜コトク・廃止）",
+"color": "#8a8a5a",
+"text": "西の線と東の線をつないでいた、1956年に全部が開業した線です。",
+"src": [
+[
+"Rail transport in Ghana - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Ghana"
+]
+]
+},
+"Sekondi-Tarkwa Railway": {
+"name": "そのほかの廃線（ガーナ）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+}
+},
+"stations": {
+"Wompam": {
+"name": "ウォンパム"
+},
+"Accra": {
+"name": "アクラ"
+},
+"Achimota Junction": {
+"name": "アチモタ・ジャンクション"
+},
+"Dome": {
+"name": "ドーム"
+},
+"Amasaman": {
+"name": "アマサマン"
+},
+"Adjen Kotoku": {
+"name": "アドジェン・コトク"
+},
+"Nsawam": {
+"name": "ンサワム"
+},
+"Kpong Train Station": {
+"name": "クポング・トレイン駅"
+},
+"Shai Hills Train Station": {
+"name": "シャイ・ヒルズ・トレイン駅"
+},
+"Afienya Train Station": {
+"name": "アフィエニャ・トレイン駅"
+},
+"Ashaiman Train Station": {
+"name": "アシャイマン・トレイン駅"
+},
+"Community 1 Train Station": {
+"name": "コミュニティー・1・トレイン駅"
+},
+"Baatsona": {
+"name": "バアツォナ"
+},
+"Addogonno": {
+"name": "アドゴノ"
+},
+"Asaprochona": {
+"name": "アサプロチョナ"
+},
+"Tema Harbour": {
+"name": "テマ港"
+},
+"Sekondi": {
+"name": "セコンディ"
+},
+"Kaase": {
+"name": "カアセ"
+},
+"Eduadin": {
+"name": "エドゥアディン"
+},
+"Kansare": {
+"name": "カンサレ"
+},
+"Akrokerri": {
+"name": "アクロケリ"
+},
+"Obuasi": {
+"name": "オブアシ"
+},
+"Mempeasem": {
+"name": "メンペアセム"
+},
+"Buaben": {
+"name": "ブアベン"
+},
+"Imbraim": {
+"name": "インブライム"
+},
+"Kyebi": {
+"name": "キエビ"
+},
+"Opong Valley": {
+"name": "オポング・バレー"
+},
+"Pemeso Halt": {
+"name": "ペメソ停留所"
+},
+"Insu": {
+"name": "インス"
+},
+"Kuranti": {
+"name": "クランティ"
+},
+"Huni Valley": {
+"name": "フニ・バレー"
+},
+"Bompieso": {
+"name": "ボンピエソ"
+},
+"Tarkwa": {
+"name": "タルクワ"
+},
+"Amantin": {
+"name": "アマンティン"
+},
+"Bakado": {
+"name": "バカド"
+},
+"Bonsawire": {
+"name": "ボンサウィレ"
+},
+"Essaman": {
+"name": "エサマン"
+},
+"Ketan": {
+"name": "ケタン"
+},
+"Kojokrom Station": {
+"name": "コジョクロム駅"
+},
+"New Takoradi": {
+"name": "ニュー・タコラディ"
+},
+"Takoradi Railway Station": {
+"name": "タコラディ・鉄道駅"
+},
+"Koforidua": {
+"name": "コフォリドゥア"
+},
+"Bosuso": {
+"name": "ボスソ"
+},
+"Wireso": {
+"name": "ウィレソ"
+},
+"Baonkra": {
+"name": "バオンクラ"
+},
+"Ejisu": {
+"name": "エジス"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ガーナ）",
+"radius": 1.5,
+"other": "名前の登録がない廃線（ガーナ）",
+"cities": [
+[
+"ガーナ東部線（アクラ〜クマシ）の昔の線",
+-0.3,
+5.9
+],
+[
+"ガーナ東部線（アクラ〜クマシ）の昔の線",
+-0.5,
+6.3
+],
+[
+"ガーナ東部線（アクラ〜クマシ）の昔の線",
+-1.0,
+6.6
+],
+[
+"ガーナ西部線の昔の線路",
+-1.8,
+5.2
+],
+[
+"ガーナ西部線の昔の線路",
+-1.9,
+5.9
+],
+[
+"ガーナ西部線の昔の線路",
+-1.7,
+6.4
+]
+]
+}
+]
+}

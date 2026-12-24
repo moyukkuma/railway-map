@@ -1,0 +1,652 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ベイラ〜マチパンダ線（ジンバブエ方面）": {
+"name": "ベイラ〜マチパンダ線（ジンバブエ方面）",
+"color": "#3a7aa0",
+"text": "港町ベイラと、ジンバブエのハラレの方を結ぶ、1898年に開業した線です。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"マプト〜チクアラクアラ線（リンポポ線）": {
+"name": "マプト〜チクアラクアラ線（リンポポ線）",
+"color": "#8a5a3a",
+"text": "リンポポ川に沿って、ジンバブエへ行く線です。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"インハンバネ・シャイシャイなどの昔の線（モザンビーク）": {
+"name": "インハンバネ・シャイシャイなどの昔の線（モザンビーク）",
+"color": "#9a8a6a",
+"text": "海岸の町から内陸へのびた、短い鉄道の跡です。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"セナ線（ベイラ〜モアティーゼ）": {
+"name": "セナ線（ベイラ〜モアティーゼ）",
+"color": "#8a5a2a",
+"text": "港町ベイラと、北西の炭鉱モアティーゼを結ぶ線です。ザンベジ川の「ドナ・アナ橋」は、1934年にできたときアフリカでいちばん長い鉄道の橋で、約3.7kmあります。内戦でこわされて、2010年ごろまでに直されました。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Chicualacuala–Gweru": {
+"name": "マプト〜チクアラクアラ線（リンポポ線）",
+"color": "#8a5a3a",
+"text": "リンポポ川に沿って、ジンバブエへ行く線です。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Cuamba-Lichinga": {
+"name": "クアンバ〜リシンガ線",
+"color": "#5a8a6a",
+"text": "北西の高原の町リシンガへ行く線です。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Goba–Mpaka": {
+"name": "短い線・近道の線（モザンビーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Linha Beira - Marromeu": {
+"name": "セナ線（ベイラ〜モアティーゼ）",
+"color": "#8a5a2a",
+"text": "港町ベイラと、北西の炭鉱モアティーゼを結ぶ線です。ザンベジ川の「ドナ・アナ橋」は、1934年にできたときアフリカでいちばん長い鉄道の橋で、約3.7kmあります。内戦でこわされて、2010年ごろまでに直されました。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Linha Ferrea Maputo - Ressano": {
+"name": "マプト〜ヘサノ・ガルシア線（南アフリカ方面）",
+"color": "#c0392b",
+"text": "1895年に、南アフリカの金の街とつながった線です。首都のマプト中央駅は、世界でもとくに美しい駅の1つといわれます。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Linha de Sena": {
+"name": "セナ線（ベイラ〜モアティーゼ）",
+"color": "#8a5a2a",
+"text": "港町ベイラと、北西の炭鉱モアティーゼを結ぶ線です。ザンベジ川の「ドナ・アナ橋」は、1934年にできたときアフリカでいちばん長い鉄道の橋で、約3.7kmあります。内戦でこわされて、2010年ごろまでに直されました。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Maputo–Goba": {
+"name": "マプト〜ゴバ線・サラマンガ線",
+"color": "#3a8a8a",
+"text": "エスワティニへ行く線と、石灰石の町への支線です。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Tete–Nacala": {
+"name": "ナカラ線（ナカラ〜ナンプラ〜クアンバ〜マラウイ）",
+"color": "#7a4a8a",
+"text": "深い港のナカラから、内陸へ行く線です。モアティーゼの石炭を、マラウイを通って運ぶ、長い貨物列車が走ります。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Boane–Salamanga": {
+"name": "マプト〜ゴバ線・サラマンガ線",
+"color": "#3a8a8a",
+"text": "エスワティニへ行く線と、石灰石の町への支線です。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Nova Ponte sobre o Rio Tembe": {
+"name": "短い線・近道の線（モザンビーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ponte antiga em betão": {
+"name": "そのほかの廃線（モザンビーク）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"Ponte sobre o Rio Matola": {
+"name": "短い線・近道の線（モザンビーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Pêra Ferroviária": {
+"name": "石炭の積み込みの線（モザンビーク）",
+"color": "#6a6a6a",
+"text": "炭鉱や港で、列車が回りながら石炭を積み下ろしする線です。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Rectificação do Traçado": {
+"name": "短い線・近道の線（モザンビーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Rectificação do traçado": {
+"name": "短い線・近道の線（モザンビーク）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Segunda Linha Ferrea Maputo - Ressano": {
+"name": "マプト〜ヘサノ・ガルシア線（南アフリカ方面）",
+"color": "#c0392b",
+"text": "1895年に、南アフリカの金の街とつながった線です。首都のマプト中央駅は、世界でもとくに美しい駅の1つといわれます。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Tissue Railroad": {
+"name": "インハンバネ・シャイシャイなどの昔の線（モザンビーク）",
+"color": "#9a8a6a",
+"text": "海岸の町から内陸へのびた、短い鉄道の跡です。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Vila Nova da Fronteira branch of the Sena Line": {
+"name": "セナ線（ベイラ〜モアティーゼ）",
+"color": "#8a5a2a",
+"text": "港町ベイラと、北西の炭鉱モアティーゼを結ぶ線です。ザンベジ川の「ドナ・アナ橋」は、1934年にできたときアフリカでいちばん長い鉄道の橋で、約3.7kmあります。内戦でこわされて、2010年ごろまでに直されました。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+},
+"Xai Xai - Manjacaze (Gaza Railway)": {
+"name": "インハンバネ・シャイシャイなどの昔の線（モザンビーク）",
+"color": "#9a8a6a",
+"text": "海岸の町から内陸へのびた、短い鉄道の跡です。",
+"src": [
+[
+"Rail transport in Mozambique - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mozambique"
+]
+]
+}
+},
+"stations": {
+"Chicualacuala": {
+"name": "シクアラクアラ"
+},
+"Lichinga": {
+"name": "リシンガ"
+},
+"Itepela": {
+"name": "イテペラ"
+},
+"Belém": {
+"name": "ベレン"
+},
+"Beira": {
+"name": "ベイラ"
+},
+"Dondo": {
+"name": "ドンド"
+},
+"Savane": {
+"name": "サヴァネ"
+},
+"Samacuenza": {
+"name": "サマクエンザ"
+},
+"Derunde": {
+"name": "デルンデ"
+},
+"Muanza": {
+"name": "ムアンザ"
+},
+"Cundué": {
+"name": "クンドゥエ"
+},
+"Mazamba": {
+"name": "マザンバ"
+},
+"Inhaminga": {
+"name": "イニャミンガ"
+},
+"Inhamitanga": {
+"name": "イニャミタンガ"
+},
+"Kilómetro 70": {
+"name": "キロメトロ・70"
+},
+"Marromeu": {
+"name": "マロメウ"
+},
+"Daniel": {
+"name": "ダニエル"
+},
+"Nangue": {
+"name": "ナンゲ"
+},
+"Caia": {
+"name": "カイア"
+},
+"Murraça": {
+"name": "ムラサ"
+},
+"Magagade": {
+"name": "マガガデ"
+},
+"Sena": {
+"name": "セナ"
+},
+"Bairro da Liberdade": {
+"name": "バイロ・ダ・リベルダデ"
+},
+"Beluluane": {
+"name": "ベルルアネ"
+},
+"Boane": {
+"name": "ボアネ"
+},
+"Goba": {
+"name": "ゴバ"
+},
+"Cuamba": {
+"name": "クアンバ"
+},
+"Entre Lagos": {
+"name": "エントレ・ラゴス"
+},
+"Iapala": {
+"name": "イアパラ"
+},
+"Lurio": {
+"name": "ルリオ"
+},
+"Malema": {
+"name": "マレマ"
+},
+"Mutuali": {
+"name": "ムトゥアリ"
+},
+"Namecuna": {
+"name": "ナメクナ"
+},
+"Nataleia": {
+"name": "ナタレイア"
+},
+"Negururo": {
+"name": "ネグルロ"
+},
+"Outeiro": {
+"name": "オウテイロ"
+},
+"Rente": {
+"name": "レンテ"
+},
+"Riane": {
+"name": "リアネ"
+},
+"Tui": {
+"name": "トゥイ"
+},
+"Namina": {
+"name": "ナミナ"
+},
+"Muapaliua": {
+"name": "ムアパリウア"
+},
+"Meconta": {
+"name": "メコンタ"
+},
+"Multivaze": {
+"name": "ムルティヴァゼ"
+},
+"Rapale": {
+"name": "ラパレ"
+},
+"Nampula": {
+"name": "ナンプラ"
+},
+"Anchilo": {
+"name": "アンシロ"
+},
+"Nacavala": {
+"name": "ナカヴァラ"
+},
+"Namialo": {
+"name": "ナミアロ"
+},
+"Metocheria": {
+"name": "メトシェリア"
+},
+"Carapira": {
+"name": "カラピラ"
+},
+"Monapo, Estação Nova": {
+"name": "モナポ・駅・ノヴァ"
+},
+"Namarral": {
+"name": "ナマラル"
+},
+"Nacala Muchilipo": {
+"name": "ナカラ・ムシリポ"
+},
+"Mutarara": {
+"name": "ムタララ"
+},
+"Vila Nova da Fronteira": {
+"name": "ヴィラ・ノヴァ・ダ・フロンテイラ"
+},
+"CFM": {
+"name": "クフン"
+},
+"Camocolo": {
+"name": "カモコロ"
+},
+"Charamba": {
+"name": "シャランバ"
+},
+"Chókwè": {
+"name": "ショクウェ"
+},
+"Comboios": {
+"name": "コンボイオス"
+},
+"Garuso": {
+"name": "ガルゾ"
+},
+"Gondola": {
+"name": "ゴンドラ"
+},
+"Inchope": {
+"name": "インショペ"
+},
+"Macarretane": {
+"name": "マカレタネ"
+},
+"Machava": {
+"name": "マシャヴァ"
+},
+"Magude": {
+"name": "マグデ"
+},
+"Manica": {
+"name": "マニカ"
+},
+"Mapai": {
+"name": "マパイ"
+},
+"Moamba": {
+"name": "モアンバ"
+},
+"Saude de Pessene": {
+"name": "サウデ・デ・ペセネ"
+},
+"Tica": {
+"name": "ティカ"
+},
+"Cabine \"B\"": {
+"name": "カビネ・ブ"
+},
+"Chicabele": {
+"name": "シカベレ"
+},
+"Dona Alice": {
+"name": "ドナ・アリセ"
+},
+"Estação de Gare de Mercadorias": {
+"name": "ガレ・デ・メルカドリアス駅"
+},
+"Infulene Station": {
+"name": "インフレネ・スタティオン"
+},
+"Mabalane": {
+"name": "マバラネ"
+},
+"Manga": {
+"name": "マンガ"
+},
+"Manhiça": {
+"name": "マニサ"
+},
+"Maputo Central Railway Station": {
+"name": "マプト・セントラル・ライロワイ・スタティオン"
+},
+"Marracuene": {
+"name": "マラクエネ"
+},
+"Pelane": {
+"name": "ペラネ"
+},
+"Ressano García": {
+"name": "レサノ・ガルシア"
+},
+"Xinavane": {
+"name": "シナヴァネ"
+},
+"Liala": {
+"name": "リアラ"
+},
+"Ponte do Púnguè": {
+"name": "ポンテ・ド・プンゲ"
+},
+"Nhamatanda": {
+"name": "ニャマタンダ"
+},
+"Chavundira": {
+"name": "シャヴンディラ"
+},
+"Nharichonga": {
+"name": "ニャリションガ"
+},
+"Montes do Siluvu (Xiluvo)": {
+"name": "モンテス・ド・シルヴ"
+},
+"Jasse": {
+"name": "ジャセ"
+},
+"Sinjal": {
+"name": "シンジャル"
+},
+"Doa": {
+"name": "ドア"
+},
+"Amatongas": {
+"name": "アマトンガス"
+},
+"Chueza": {
+"name": "シュエザ"
+},
+"Mecondezi": {
+"name": "メコンデジ"
+},
+"Necungas": {
+"name": "ネクンガス"
+},
+"Bengo": {
+"name": "ベンゴ"
+},
+"Cafumpe": {
+"name": "カフンペ"
+},
+"Tembe": {
+"name": "テンベ"
+},
+"Almada": {
+"name": "アルマダ"
+},
+"Cambulatsisse": {
+"name": "カンブラトシセ"
+},
+"Cateme": {
+"name": "カテメ"
+},
+"Matsinho (Nova Vanduzi)": {
+"name": "マトシニョ"
+},
+"Belas": {
+"name": "ベラス"
+},
+"Moatize": {
+"name": "モアティゼ"
+},
+"Bandula": {
+"name": "バンドゥラ"
+},
+"Elvas": {
+"name": "エルヴァス"
+},
+"Revue": {
+"name": "レヴエ"
+},
+"Chainca": {
+"name": "シャインカ"
+},
+"Munene": {
+"name": "ムネネ"
+},
+"Machipanda": {
+"name": "マシパンダ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（モザンビーク）",
+"radius": 1.8,
+"other": "名前の登録がない鉄道（モザンビーク）",
+"cities": [
+[
+"ベイラ〜マチパンダ線（ジンバブエ方面）",
+34.5,
+-19.6
+],
+[
+"ベイラ〜マチパンダ線（ジンバブエ方面）",
+33.5,
+-19.1
+],
+[
+"ベイラ〜マチパンダ線（ジンバブエ方面）",
+33.0,
+-19.0
+],
+[
+"マプト〜チクアラクアラ線（リンポポ線）",
+32.8,
+-25.0
+],
+[
+"マプト〜チクアラクアラ線（リンポポ線）",
+32.8,
+-24.0
+],
+[
+"マプト〜チクアラクアラ線（リンポポ線）",
+32.0,
+-22.8
+],
+[
+"マプト〜チクアラクアラ線（リンポポ線）",
+33.0,
+-24.5
+],
+[
+"セナ線（ベイラ〜モアティーゼ）",
+35.0,
+-18.5
+],
+[
+"セナ線（ベイラ〜モアティーゼ）",
+35.0,
+-17.5
+],
+[
+"セナ線（ベイラ〜モアティーゼ）",
+34.2,
+-16.6
+],
+[
+"セナ線（ベイラ〜モアティーゼ）",
+33.8,
+-16.2
+]
+]
+},
+{
+"match": "名前の登録がない廃線（モザンビーク）",
+"radius": 2.0,
+"other": "名前の登録がない廃線（モザンビーク）",
+"cities": [
+[
+"インハンバネ・シャイシャイなどの昔の線（モザンビーク）",
+35.3,
+-23.9
+],
+[
+"インハンバネ・シャイシャイなどの昔の線（モザンビーク）",
+33.7,
+-24.7
+],
+[
+"インハンバネ・シャイシャイなどの昔の線（モザンビーク）",
+36.9,
+-17.5
+]
+]
+}
+]
+}

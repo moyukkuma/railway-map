@@ -1,0 +1,66 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"سكك حديد موريتانيا": {
+"name": "モーリタニア鉄道（ヌアディブー〜ズエラット）",
+"color": "#c0803a",
+"text": "サハラ砂漠の鉄の石を、大西洋の港へ運ぶ、約700kmの線です。1963年に開業しました。長さ2.5kmほどの、世界でもとくに長くて重い列車が走り、鉄の石の上に乗る旅行の人もいます。",
+"src": [
+[
+"Rail transport in Mauritania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mauritania"
+]
+]
+},
+"名前の登録がない鉄道（モーリタニア）": {
+"name": "モーリタニア鉄道（ヌアディブー〜ズエラット）",
+"color": "#c0803a",
+"text": "サハラ砂漠の鉄の石を、大西洋の港へ運ぶ、約700kmの線です。1963年に開業しました。長さ2.5kmほどの、世界でもとくに長くて重い列車が走り、鉄の石の上に乗る旅行の人もいます。",
+"src": [
+[
+"Rail transport in Mauritania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Mauritania"
+]
+]
+}
+},
+"stations": {
+"Gare de passagers Fdérick": {
+"name": "パサジェル・フデリク駅"
+},
+"Touâjîl اتواجيل": {
+"name": "トゥワイイル"
+},
+"Choum شوم": {
+"name": "シュム"
+},
+"Ben Amera بن أميرة": {
+"name": "ベン・アメラ"
+},
+"Tmeimichat اتميمشات": {
+"name": "トメイミシャト"
+},
+"Inal إنال": {
+"name": "イナル"
+},
+"Oum Gredat أم غريدات": {
+"name": "ウム・グレダト"
+},
+"Nouadhibou نواذيبو": {
+"name": "ヌアディブー"
+},
+"محطة المسافرين": {
+"name": "旅客駅"
+},
+"Gare de Zouératte محطة الزويرات": {
+"name": "ズウェラト駅"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

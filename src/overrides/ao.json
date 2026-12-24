@@ -1,0 +1,753 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ルアンダ鉄道・モサメデス鉄道などの昔の線（アンゴラ）": {
+"name": "ルアンダ鉄道・モサメデス鉄道などの昔の線（アンゴラ）",
+"color": "#8a7a5a",
+"text": "長い戦争でこわれたり、造り直して使わなくなったりした線です。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+},
+"Benguela Railway": {
+"name": "ベンゲラ鉄道（ロビト〜ウアンボ〜ルアウ・ロビト回廊）",
+"color": "#c0702a",
+"text": "大西洋の港ロビトと、コンゴ民主共和国の銅の鉱山を結ぶ、約1,340kmの線です。1902年から1929年に造られ、内戦でこわされて、2014〜15年に直されました。いまは銅やコバルトを運ぶ「ロビト回廊」として、世界から注目されています。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+],
+"future": "ザンビアまで新しい線を延ばす計画があります。"
+},
+"Caminho de Ferro de Luanda": {
+"name": "ルアンダ鉄道（ルアンダ〜マランジェ）",
+"color": "#8a4a5a",
+"text": "1888年に開業した、国で最初の鉄道です。首都の通勤の列車も走ります。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+},
+"Caminho de Ferro de Moçâmedes (CFM)": {
+"name": "モサメデス鉄道（モサメデス〜ルバンゴ〜メノンゲ）",
+"color": "#3a7a9a",
+"text": "南の砂漠の港から、高い山の坂を登って内陸へ行く線です。1905年から造られ、2010年代に直されました。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+},
+"Caminhos de Ferro de Benguela": {
+"name": "ベンゲラ鉄道（ロビト〜ウアンボ〜ルアウ・ロビト回廊）",
+"color": "#c0702a",
+"text": "大西洋の港ロビトと、コンゴ民主共和国の銅の鉱山を結ぶ、約1,340kmの線です。1902年から1929年に造られ、内戦でこわされて、2014〜15年に直されました。いまは銅やコバルトを運ぶ「ロビト回廊」として、世界から注目されています。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+],
+"future": "ザンビアまで新しい線を延ばす計画があります。"
+},
+"Zenza Do Itombe to Dondo": {
+"name": "ルアンダ鉄道（ルアンダ〜マランジェ）",
+"color": "#8a4a5a",
+"text": "1888年に開業した、国で最初の鉄道です。首都の通勤の列車も走ります。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+},
+"Caminhos de Ferro de Luanda": {
+"name": "ルアンダ鉄道（ルアンダ〜マランジェ）",
+"color": "#8a4a5a",
+"text": "1888年に開業した、国で最初の鉄道です。首都の通勤の列車も走ります。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+},
+"Cuima Branch": {
+"name": "ベンゲラ鉄道（ロビト〜ウアンボ〜ルアウ・ロビト回廊）",
+"color": "#c0702a",
+"text": "大西洋の港ロビトと、コンゴ民主共和国の銅の鉱山を結ぶ、約1,340kmの線です。1902年から1929年に造られ、内戦でこわされて、2014〜15年に直されました。いまは銅やコバルトを運ぶ「ロビト回廊」として、世界から注目されています。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+],
+"future": "ザンビアまで新しい線を延ばす計画があります。"
+},
+"Linha Férria": {
+"name": "短い線・近道の線（アンゴラ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ponte do Comboio do Aeroporto": {
+"name": "短い線・近道の線（アンゴラ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Porto Amboin - Gabele": {
+"name": "ポルト・アンボイン〜ガベラ鉄道（廃止）",
+"color": "#8a7a4a",
+"text": "コーヒーを運んだ、線路の幅600mmの鉄道です。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+},
+"Ramal da Chela - Caminho de Ferro de Moçâmedes (CFM)": {
+"name": "モサメデス鉄道（モサメデス〜ルバンゴ〜メノンゲ）",
+"color": "#3a7a9a",
+"text": "南の砂漠の港から、高い山の坂を登って内陸へ行く線です。1905年から造られ、2010年代に直されました。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+},
+"Ramal da Chibia - Caminho de Ferro de Moçâmedes (CFM)": {
+"name": "モサメデス鉄道（モサメデス〜ルバンゴ〜メノンゲ）",
+"color": "#3a7a9a",
+"text": "南の砂漠の港から、高い山の坂を登って内陸へ行く線です。1905年から造られ、2010年代に直されました。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+},
+"Ramal da Jamba-Chamutete (CFM)": {
+"name": "モサメデス鉄道（モサメデス〜ルバンゴ〜メノンゲ）",
+"color": "#3a7a9a",
+"text": "南の砂漠の港から、高い山の坂を登って内陸へ行く線です。1905年から造られ、2010年代に直されました。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+},
+"Ramal do Porto do Namibe (CFM)": {
+"name": "短い線・近道の線（アンゴラ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Ramal do Terminal de Combustíveis do menongue": {
+"name": "モサメデス鉄道（モサメデス〜ルバンゴ〜メノンゲ）",
+"color": "#3a7a9a",
+"text": "南の砂漠の港から、高い山の坂を登って内陸へ行く線です。1905年から造られ、2010年代に直されました。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+},
+"Troço Desativado-Caminho de Ferro de Moçâmedes (CFM)": {
+"name": "モサメデス鉄道（モサメデス〜ルバンゴ〜メノンゲ）",
+"color": "#3a7a9a",
+"text": "南の砂漠の港から、高い山の坂を登って内陸へ行く線です。1905年から造られ、2010年代に直されました。",
+"src": [
+[
+"Rail transport in Angola - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Angola"
+]
+]
+}
+},
+"stations": {
+"Bairro da Luz": {
+"name": "バイロ・ダ・ルス"
+},
+"Santa Cruz": {
+"name": "サンタ・クルス"
+},
+"Catumbela": {
+"name": "カトゥンベラ"
+},
+"Luongo": {
+"name": "ルオンゴ"
+},
+"Mina": {
+"name": "鉱山"
+},
+"Cango": {
+"name": "カンゴ"
+},
+"Ombe": {
+"name": "オンベ"
+},
+"Cábio": {
+"name": "カビオ"
+},
+"Ciambambo": {
+"name": "シアンバンボ"
+},
+"Calenguer": {
+"name": "カレンゲル"
+},
+"Cubal": {
+"name": "クバル"
+},
+"Chimboa": {
+"name": "シンボア"
+},
+"Ganda": {
+"name": "ガンダ"
+},
+"Alto Catumbela": {
+"name": "アルト・カトゥンベラ"
+},
+"Babaera": {
+"name": "ババエラ"
+},
+"Chinjenje": {
+"name": "シンジェンジェ"
+},
+"Ukuma": {
+"name": "ウクマ"
+},
+"Longonjo": {
+"name": "ロンゴンジョ"
+},
+"Lépi": {
+"name": "レピ"
+},
+"Calenga": {
+"name": "カレンガ"
+},
+"Caála": {
+"name": "カラ"
+},
+"Dango": {
+"name": "ダンゴ"
+},
+"São Pedro": {
+"name": "サン・ペドロ"
+},
+"Huambo": {
+"name": "ウアンボ"
+},
+"Santa Iria": {
+"name": "サンタ・イリア"
+},
+"Santo Amaro": {
+"name": "サント・アマロ"
+},
+"Boas Águas": {
+"name": "ボアス・アグアス"
+},
+"Chicala-Choloanga": {
+"name": "シカラ・ショロアンガ"
+},
+"Cachiungo": {
+"name": "カシウンゴ"
+},
+"Chinguar": {
+"name": "シングアル"
+},
+"Cutato": {
+"name": "クタト"
+},
+"Capeio": {
+"name": "カペイオ"
+},
+"Kunhinga": {
+"name": "クニンガ"
+},
+"Cuíto": {
+"name": "クイト"
+},
+"Chipeta": {
+"name": "シペタ"
+},
+"Cachipoque": {
+"name": "カシポケ"
+},
+"Caifuche": {
+"name": "カイフシェ"
+},
+"Camacupa": {
+"name": "カマクパ"
+},
+"Cangonga": {
+"name": "カンゴンガ"
+},
+"Cangumbe": {
+"name": "カングンベ"
+},
+"Cassai": {
+"name": "カサイ"
+},
+"Cavimbe": {
+"name": "カヴィンベ"
+},
+"Chicala": {
+"name": "シカラ"
+},
+"Cuanza": {
+"name": "クアンザ"
+},
+"Cueli": {
+"name": "クエリ"
+},
+"Cuemba": {
+"name": "クエンバ"
+},
+"Cuiva": {
+"name": "クイヴァ"
+},
+"Luacano": {
+"name": "ルアカノ"
+},
+"Luau": {
+"name": "ルアウ"
+},
+"Luculo": {
+"name": "ルクロ"
+},
+"Luena": {
+"name": "ルエナ"
+},
+"Lumeje": {
+"name": "ルメジェ"
+},
+"Léua": {
+"name": "レウア"
+},
+"Mucussueje": {
+"name": "ムクスエジェ"
+},
+"Munhango": {
+"name": "ムニャンゴ"
+},
+"Sandando": {
+"name": "サンダンド"
+},
+"Savinguila": {
+"name": "サヴィンギラ"
+},
+"Malanje": {
+"name": "マランジェ"
+},
+"Lombe": {
+"name": "ロンベ"
+},
+"Zanga": {
+"name": "ザンガ"
+},
+"Matete": {
+"name": "マテテ"
+},
+"Cacuso": {
+"name": "カクゾ"
+},
+"Cambunze": {
+"name": "カンブンゼ"
+},
+"Quizenga": {
+"name": "キゼンガ"
+},
+"Lucala": {
+"name": "ルカラ"
+},
+"N'dalantando": {
+"name": "ンダランタンド"
+},
+"Canhoca": {
+"name": "カニョカ"
+},
+"Luinha": {
+"name": "ルイニャ"
+},
+"N'dalahui": {
+"name": "ンダラウイ"
+},
+"Zenza do Itombe": {
+"name": "ゼンザ・ド・イトンベ"
+},
+"Barraca": {
+"name": "バラカ"
+},
+"Catete": {
+"name": "カテテ"
+},
+"Hia": {
+"name": "イア"
+},
+"Baía": {
+"name": "バイア"
+},
+"Entroncamento": {
+"name": "エントロンカメント"
+},
+"Capalanca": {
+"name": "カパランカ"
+},
+"Viana": {
+"name": "ヴィアナ"
+},
+"Comarca": {
+"name": "コマルカ"
+},
+"Estalagem": {
+"name": "エスタラジェン"
+},
+"Gamek": {
+"name": "ガメク"
+},
+"Filda": {
+"name": "フィルダ"
+},
+"Muceques": {
+"name": "ムセケス"
+},
+"Rotunda": {
+"name": "ロトゥンダ"
+},
+"Textang": {
+"name": "テシュタング"
+},
+"Bungo": {
+"name": "ブンゴ"
+},
+"Bungo - Estação Central de Luanda": {
+"name": "ブンゴ・駅・セントラル・デ・ルアンダ"
+},
+"Moçâmedes (Km 0)": {
+"name": "モサメデス"
+},
+"Estação 1º de Maio": {
+"name": "1º・デ・マイオ駅"
+},
+"Cambongue (Km 6)": {
+"name": "カンボンゲ"
+},
+"Estação do Sacomar": {
+"name": "サコマル駅"
+},
+"Saco-Mar (Km 10)": {
+"name": "サコ・マル"
+},
+"Giraúl (Km 16)": {
+"name": "ジラウル"
+},
+"Mira-Praia (Km 32)": {
+"name": "ミラ・プライア"
+},
+"Campo Livre (Km 48)": {
+"name": "カンポ・リヴレ"
+},
+"Raposeira (Km 59)": {
+"name": "ラポゼイラ"
+},
+"Dois Irmãos (Km 70)": {
+"name": "ドイス・イルマン"
+},
+"Caraculo (Km 76)": {
+"name": "カラクロ"
+},
+"Capangombe (Km 93)": {
+"name": "カパンゴンベ"
+},
+"Xutama (Km 104)": {
+"name": "シュタマ"
+},
+"Munhino (Km 111)": {
+"name": "ムニノ"
+},
+"Kilómetro 116 (Km 116)": {
+"name": "キロメトロ・116"
+},
+"Munhengo (Km 122)": {
+"name": "ムニェンゴ"
+},
+"Assunção (Km 130)": {
+"name": "アスンサン"
+},
+"Garganta (Km 140)": {
+"name": "ガルガンタ"
+},
+"Aguada (Km 147)": {
+"name": "アグアダ"
+},
+"Cacanda (Km 152)": {
+"name": "カカンダ"
+},
+"Bibala (Km162)": {
+"name": "ビバラ"
+},
+"Estação da Bibala": {
+"name": "ビバラ駅"
+},
+"Humbia (Km180)": {
+"name": "ウンビア"
+},
+"Tolundo (Km 192)": {
+"name": "トルンド"
+},
+"Serra (Km 198)": {
+"name": "セラ"
+},
+"Bember (Km 402)": {
+"name": "ベンベル"
+},
+"Cabanas (Km 480)": {
+"name": "カバナス"
+},
+"Calheta (km 408)": {
+"name": "カリエタ"
+},
+"Capunda": {
+"name": "カプンダ"
+},
+"Colui (Km 543)": {
+"name": "コルイ"
+},
+"Cuchi": {
+"name": "クシ"
+},
+"Cuvango (Km 579)": {
+"name": "クヴァンゴ"
+},
+"Dongo (Km 508)": {
+"name": "ドンゴ"
+},
+"Entroncamento (Km 516)": {
+"name": "エントロンカメント"
+},
+"Gunda": {
+"name": "グンダ"
+},
+"Gungo (Km 378)": {
+"name": "グンゴ"
+},
+"Kuelei": {
+"name": "クエレイ"
+},
+"Laceiras (Km 452)": {
+"name": "ラセイラス"
+},
+"Leça (Km 499)": {
+"name": "レサ"
+},
+"Liunda": {
+"name": "リウンダ"
+},
+"Luasenha": {
+"name": "ルアゼニャ"
+},
+"Maquelo (Km 436)": {
+"name": "マケロ"
+},
+"Matala (Km 424)": {
+"name": "マタラ"
+},
+"Menongue (Km 756)": {
+"name": "メノンゲ"
+},
+"Micosse (Km 466)": {
+"name": "ミコセ"
+},
+"Nompeto (Km 391)": {
+"name": "ノンペト"
+},
+"Quipungo (Km 369)": {
+"name": "キプンゴ"
+},
+"Riunda (Km 531)": {
+"name": "リウンダ"
+},
+"Trindade (Km 496)": {
+"name": "トリンダデ"
+},
+"Kilómetro 362 (Km 362)": {
+"name": "キロメトロ・362"
+},
+"Sanzala (Km 357)": {
+"name": "サンザラ"
+},
+"Tontum (Km 349)": {
+"name": "トントゥン"
+},
+"Chela (Km 211)": {
+"name": "シェラ"
+},
+"Quilemba (Km 218)": {
+"name": "キレンバ"
+},
+"Bindassa (Km 296)": {
+"name": "ビンダサ"
+},
+"Capembe (Km 319)": {
+"name": "カペンベ"
+},
+"Chicungo (Km 329)": {
+"name": "シクンゴ"
+},
+"Kilómetro 333/Toty (Km 333)": {
+"name": "キロメトロ・333・トティ"
+},
+"Olivença(Km 303)": {
+"name": "オリヴェンサ"
+},
+"Caculuvar (Km 274)": {
+"name": "カクルヴァル"
+},
+"Chanja (Km 280)": {
+"name": "シャンジャ"
+},
+"Nangombe (Km 227)": {
+"name": "ナンゴンベ"
+},
+"Apeadeiro da Tchavola": {
+"name": "トシャヴォラ停留所"
+},
+"Tchavola (Km 232)": {
+"name": "トシャヴォラ"
+},
+"Poiares (Km 264)": {
+"name": "ポイアレス"
+},
+"Arimba (Km 256)": {
+"name": "アリンバ"
+},
+"Estação da Arimba": {
+"name": "アリンバ駅"
+},
+"Mukanka (Km 251)": {
+"name": "ムカンカ"
+},
+"Lubango (Km 246)": {
+"name": "ルバンゴ"
+},
+"Rio Capitão (Km 248)": {
+"name": "リオ・カピタン"
+},
+"Apeadeiro de Nanguluve": {
+"name": "ナングルヴェ停留所"
+},
+"Nanguluve (Km 234)": {
+"name": "ナングルヴェ"
+},
+"Mapunda (Km 239)": {
+"name": "マプンダ"
+},
+"Lobito": {
+"name": "ロビト"
+},
+"Aeroporto": {
+"name": "空港"
+},
+"Cavaco": {
+"name": "カヴァコ"
+},
+"Damba Maria": {
+"name": "ダンバ・マリア"
+},
+"Nossa Senhora da Graça": {
+"name": "ノサ・セニョラ・ダ・グラサ"
+},
+"Dondo": {
+"name": "ドンド"
+},
+"Kilómetro 34": {
+"name": "キロメトロ・34"
+},
+"Cassoalala": {
+"name": "カソアララ"
+},
+"Carvalhais": {
+"name": "カルヴァリャイス"
+},
+"Chamutete Cidade": {
+"name": "シャムテテ・シダデ"
+},
+"Chamutete Minas": {
+"name": "シャムテテ・ミナス"
+},
+"Jamba (Km 43)": {
+"name": "ジャンバ"
+},
+"Estação de Comboio": {
+"name": "コンボイオ駅"
+},
+"Aeroporto Internacional Dr. António Agostinho Neto": {
+"name": "インテルナシオナル・ドトール・アントニオ・アゴスティニョ・ネト空港"
+},
+"Catabola": {
+"name": "カタボラ"
+},
+"Bimbas": {
+"name": "ビンバス"
+},
+"Caponte": {
+"name": "カポンテ"
+},
+"Tombua": {
+"name": "トンブア"
+},
+"Benguela": {
+"name": "ベンゲラ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（アンゴラ）",
+"radius": 2.0,
+"other": "名前の登録がない廃線（アンゴラ）",
+"cities": [
+[
+"ルアンダ鉄道・モサメデス鉄道などの昔の線（アンゴラ）",
+14.0,
+-9.2
+],
+[
+"ルアンダ鉄道・モサメデス鉄道などの昔の線（アンゴラ）",
+15.0,
+-9.3
+],
+[
+"ルアンダ鉄道・モサメデス鉄道などの昔の線（アンゴラ）",
+13.5,
+-15.0
+],
+[
+"ルアンダ鉄道・モサメデス鉄道などの昔の線（アンゴラ）",
+14.5,
+-14.9
+],
+[
+"ルアンダ鉄道・モサメデス鉄道などの昔の線（アンゴラ）",
+13.8,
+-12.5
+]
+]
+}
+]
+}

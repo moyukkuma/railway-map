@@ -1,0 +1,138 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Chemins de fer Abidjan-Niger": {
+"name": "アビジャン〜ボボ・ディウラッソ〜ワガドゥグー線（ブルキナファソの区間）",
+"color": "#c06a2a",
+"text": "1954年に首都ワガドゥグーへ着いた線です。その先のカヤまでは、1980年代に、国の人たちが自分たちの手で線路を敷く「レールの戦い」で造られました。",
+"src": [
+[
+"Rail transport in Burkina Faso - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Burkina_Faso"
+]
+]
+},
+"Route Ouaga Bénin": {
+"name": "短い線（ブルキナファソ）",
+"color": "#8a96a0",
+"text": "短い区間です。",
+"src": [
+[
+"Rail transport in Burkina Faso - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Burkina_Faso"
+]
+]
+}
+},
+"stations": {
+"Diarrabakoko": {
+"name": "ディアラバココ"
+},
+"Gare de Diarrabakoko": {
+"name": "ディアラバココ駅"
+},
+"Gare de Niangoloko": {
+"name": "ニアンゴロコ駅"
+},
+"Niangoloko": {
+"name": "ニアンゴロコ"
+},
+"Gare de Banfora": {
+"name": "バンフォラ駅"
+},
+"Gare de Bérégadougou": {
+"name": "ベレガドゥグ駅"
+},
+"Bérégadougou": {
+"name": "ベレガドゥグ"
+},
+"Toussiana": {
+"name": "トゥシアナ"
+},
+"Péni": {
+"name": "ペニ"
+},
+"Gare de Darsalamy": {
+"name": "ダルサラミ駅"
+},
+"Sitarail": {
+"name": "シタレル"
+},
+"Bobo-Dioulasso": {
+"name": "ボボ・ディウラソ"
+},
+"Batondo": {
+"name": "バトンド"
+},
+"Dorrossiamasso": {
+"name": "ドロシアマソ"
+},
+"Gare de Beréba": {
+"name": "ベレバ駅"
+},
+"Gare de Bingo": {
+"name": "ビンゴ駅"
+},
+"Gare de Bounou": {
+"name": "ブヌ駅"
+},
+"Gare de Dafinso": {
+"name": "ダフィンソ駅"
+},
+"Gare de Dorrossiamasso": {
+"name": "ドロシアマソ駅"
+},
+"Gare de Grand Bale": {
+"name": "グラン・バル駅"
+},
+"Gare de Koudougou": {
+"name": "クドゥグ駅"
+},
+"Gare de Kouentou": {
+"name": "クウェントゥ駅"
+},
+"Gare de Maro": {
+"name": "マロ駅"
+},
+"Gare de Ouagadougou": {
+"name": "ワガドゥグー駅"
+},
+"Gare de Pompoï": {
+"name": "ポンポイ駅"
+},
+"Gare de Saria": {
+"name": "サリア駅"
+},
+"Gare de Siby": {
+"name": "シビ駅"
+},
+"Gare de Zamo": {
+"name": "ザモ駅"
+},
+"Gare de Zitenga": {
+"name": "ジテンガ駅"
+},
+"Grand Bale": {
+"name": "グラン・バル"
+},
+"Kouentou": {
+"name": "クウェントゥ"
+},
+"Siby": {
+"name": "シビ"
+},
+"Zamo": {
+"name": "ザモ"
+},
+"Gare de Kaya": {
+"name": "カヤ駅"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

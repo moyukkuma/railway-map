@@ -1,0 +1,1120 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ヴィシコンゴ鉄道（アケティ〜イシロ〜ムングベレ）": {
+"name": "ヴィシコンゴ鉄道（アケティ〜イシロ〜ムングベレ）",
+"color": "#6a8a4a",
+"text": "北の森の中を走った、線路の幅600mmの、とても長い鉄道です。綿やコーヒーを運びました。いまは使われていません。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"マタディ〜キンシャサ鉄道の昔の線": {
+"name": "マタディ〜キンシャサ鉄道の昔の線",
+"color": "#a0703a",
+"text": "1898年に開業した、最初の狭い線路の道すじなどです。造るときに、多くの働く人が亡くなりました。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"マタディ〜キンシャサ鉄道": {
+"name": "マタディ〜キンシャサ鉄道",
+"color": "#c0392b",
+"text": "急な流れで船の通れないコンゴ川をよけるために造られた、1898年に開業した鉄道です。海の港マタディと、首都キンシャサを結びます。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"キサンガニ〜ウブンドゥ線と、北の線": {
+"name": "キサンガニ〜ウブンドゥ線と、北の線",
+"color": "#7a8a3a",
+"text": "コンゴ川の滝をよける、キサンガニ〜ウブンドゥの1906年に開業した線などです。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"カタンガの銅の鉱山の線（ルブンバシ〜リカシ〜テンケ〜コルウェジ）": {
+"name": "カタンガの銅の鉱山の線（ルブンバシ〜リカシ〜テンケ〜コルウェジ）",
+"color": "#a06a2a",
+"text": "銅とコバルトの鉱山の街をつなぐ線です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Benguela Railway": {
+"name": "短い線・近道の線（コンゴ民主共和国）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Kabalo-Kalemie": {
+"name": "キンドゥ〜カバロ〜カレミエ線（大湖の線）",
+"color": "#2a8a9a",
+"text": "コンゴ川の港キンドゥと、タンガニーカ湖のカレミエを結ぶ線です。1915年ごろまでに造られました。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Kabalo-Kindu": {
+"name": "キンドゥ〜カバロ〜カレミエ線（大湖の線）",
+"color": "#2a8a9a",
+"text": "コンゴ川の港キンドゥと、タンガニーカ湖のカレミエを結ぶ線です。1915年ごろまでに造られました。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Kamina-Ilebo": {
+"name": "カミナ〜カナンガ〜イレボ線",
+"color": "#3a7a4a",
+"text": "カタンガの鉱山と、カサイ川の港イレボを結ぶ、1928年に開業した長い線です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Kamina-Kabalo": {
+"name": "テンケ〜カミナ〜カバロ線",
+"color": "#8a7a3a",
+"text": "国の南東を南北につなぐ線です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Ligne urbaine de Kintambo": {
+"name": "短い線・近道の線（コンゴ民主共和国）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Lubumbashi-Sakania": {
+"name": "ルブンバシ〜サカニア線（ザンビア方面）",
+"color": "#a04a3a",
+"text": "1910年にルブンバシへ着いた、南アフリカの方からのびてきた線です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Lusaka-Sakania": {
+"name": "ルブンバシ〜サカニア線（ザンビア方面）",
+"color": "#a04a3a",
+"text": "1910年にルブンバシへ着いた、南アフリカの方からのびてきた線です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Mbanza-Ngungu - Marchal": {
+"name": "短い線（コンゴ民主共和国）",
+"color": "#8a96a0",
+"text": "短い区間です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Pont N'djili": {
+"name": "短い線・近道の線（コンゴ民主共和国）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Rail": {
+"name": "短い線（コンゴ民主共和国）",
+"color": "#8a96a0",
+"text": "短い区間です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Tenke-Dilolo": {
+"name": "テンケ〜コルウェジ〜ディロロ線（ロビト回廊）",
+"color": "#c0702a",
+"text": "銅とコバルトの街コルウェジを通って、アンゴラのベンゲラ鉄道へつながる、1931年に開業した線です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Tenke-Kamina": {
+"name": "テンケ〜カミナ〜カバロ線",
+"color": "#8a7a3a",
+"text": "国の南東を南北につなぐ線です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Aketi - Bondo": {
+"name": "ヴィシコンゴ鉄道（アケティ〜イシロ〜ムングベレ）",
+"color": "#6a8a4a",
+"text": "北の森の中を走った、線路の幅600mmの、とても長い鉄道です。綿やコーヒーを運びました。いまは使われていません。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Ancien chemin de fer Boma - Tshela": {
+"name": "ボマ〜チェラ鉄道（マユンベ鉄道・廃止）",
+"color": "#8a8a5a",
+"text": "カカオと木を運んだ、線路の幅610mmの鉄道です。1984年になくなりました。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Boma - Tshela": {
+"name": "ボマ〜チェラ鉄道（マユンベ鉄道・廃止）",
+"color": "#8a8a5a",
+"text": "カカオと木を運んだ、線路の幅610mmの鉄道です。1984年になくなりました。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Chemin de fer de l'Urua": {
+"name": "ウルア鉄道（廃止）",
+"color": "#8a7a6a",
+"text": "短い間だけあった、内陸の鉄道の跡です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Isiro (Paulis) - Mungbere": {
+"name": "ヴィシコンゴ鉄道（アケティ〜イシロ〜ムングベレ）",
+"color": "#6a8a4a",
+"text": "北の森の中を走った、線路の幅600mmの、とても長い鉄道です。綿やコーヒーを運びました。いまは使われていません。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Lubumbashi - Étoile": {
+"name": "ルブンバシ〜サカニア線（ザンビア方面）",
+"color": "#a04a3a",
+"text": "1910年にルブンバシへ着いた、南アフリカの方からのびてきた線です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"Lubumbashi-Kipushi": {
+"name": "ルブンバシ〜サカニア線（ザンビア方面）",
+"color": "#a04a3a",
+"text": "1910年にルブンバシへ着いた、南アフリカの方からのびてきた線です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"RR2": {
+"name": "短い線（コンゴ民主共和国）",
+"color": "#8a96a0",
+"text": "短い区間です。",
+"src": [
+[
+"Rail transport in the Democratic Republic of the Congo - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Democratic_Republic_of_the_Congo"
+]
+]
+},
+"TUNNEL 17ème": {
+"name": "そのほかの廃線（コンゴ民主共和国）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+}
+},
+"stations": {
+"Yauri": {
+"name": "ヤウリ"
+},
+"Luizi": {
+"name": "ルイジ"
+},
+"Banza-Moke": {
+"name": "バンザ・モーク"
+},
+"Nyunzu": {
+"name": "ニンズ"
+},
+"Mayi ya Baridi": {
+"name": "マイ・ヤ・バリディ"
+},
+"Kilima": {
+"name": "キリマ"
+},
+"Niemba": {
+"name": "ニエンバ"
+},
+"Muswaki": {
+"name": "ムスワキ"
+},
+"Kindu": {
+"name": "キンドゥ"
+},
+"Lubelenge": {
+"name": "ルベレンゲ"
+},
+"Bilundu": {
+"name": "ビルンドゥ"
+},
+"Lweki": {
+"name": "ルウェキ"
+},
+"Lowe": {
+"name": "ロー"
+},
+"Kibombo": {
+"name": "キボンボ"
+},
+"Lokenie": {
+"name": "ロケニエ"
+},
+"Kiyungi": {
+"name": "キユンギ"
+},
+"Nganze": {
+"name": "ンガンゼ"
+},
+"Likeri": {
+"name": "リケリ"
+},
+"Malela": {
+"name": "マレラ"
+},
+"Lubao": {
+"name": "ルバオ"
+},
+"Scimemas": {
+"name": "シメマス"
+},
+"Samba": {
+"name": "サンバ"
+},
+"Lubunda": {
+"name": "ルブンダ"
+},
+"Kalambi": {
+"name": "カランビ"
+},
+"Kongolo North": {
+"name": "コンゴロ・北"
+},
+"Luvilo": {
+"name": "ルヴィロ"
+},
+"Mbila": {
+"name": "ンビラ"
+},
+"Zanza": {
+"name": "ザンザ"
+},
+"Kabalo": {
+"name": "カバロ"
+},
+"Kikoko": {
+"name": "キココ"
+},
+"Kasao": {
+"name": "カサオ"
+},
+"Katongola": {
+"name": "カトンゴラ"
+},
+"Muleba": {
+"name": "ムレバ"
+},
+"Tshipasa": {
+"name": "チパサ"
+},
+"Kabwe": {
+"name": "カブウェ"
+},
+"Kimpanga": {
+"name": "キンパンガ"
+},
+"Kimanda": {
+"name": "キマンダ"
+},
+"Musaka": {
+"name": "ムサカ"
+},
+"Kaniama": {
+"name": "カニアマ"
+},
+"Mwadi Kayembe": {
+"name": "ムワディ・カイェンベ"
+},
+"Kisamba": {
+"name": "キサンバ"
+},
+"Lusuku": {
+"name": "ルスク"
+},
+"Tshabebo": {
+"name": "チャベボ"
+},
+"Luputa": {
+"name": "ルプタ"
+},
+"Kalenda": {
+"name": "カレンダ"
+},
+"Mwene-Ditu": {
+"name": "ムウェネ・ディトゥ"
+},
+"Lukola": {
+"name": "ルコラ"
+},
+"Kele": {
+"name": "ケレ"
+},
+"Lubi": {
+"name": "ルビ"
+},
+"Kaulu": {
+"name": "カウル"
+},
+"Tshimbulu": {
+"name": "チンブル"
+},
+"Fwamba": {
+"name": "フォワンバ"
+},
+"Kakunda": {
+"name": "カクンダ"
+},
+"Mutefu": {
+"name": "ムテフ"
+},
+"Kamwandu": {
+"name": "カモワンドゥ"
+},
+"Kalumba": {
+"name": "カルンバ"
+},
+"Katumanga": {
+"name": "カトゥマンガ"
+},
+"Kananga": {
+"name": "カナンガ"
+},
+"Tshitenge": {
+"name": "チテンゲ"
+},
+"Tshibungu": {
+"name": "チブング"
+},
+"Demba": {
+"name": "デンバ"
+},
+"Tshibumbula": {
+"name": "チブンブラ"
+},
+"Bena-Leka": {
+"name": "ベナ・レカ"
+},
+"Beya-Bwanga": {
+"name": "ベヤ・ブワンガ"
+},
+"Katanga": {
+"name": "カタンガ"
+},
+"Bakwa-Kenge": {
+"name": "バクワ・ケンゲ"
+},
+"Kakenge": {
+"name": "カケンゲ"
+},
+"Kinda": {
+"name": "キンダ"
+},
+"Bakwa-Mwanza": {
+"name": "バクワ・ムワンザ"
+},
+"Mweka": {
+"name": "ムウェカ"
+},
+"Bulongo": {
+"name": "ブロンゴ"
+},
+"Bongo": {
+"name": "ボンゴ"
+},
+"Domiongo": {
+"name": "ドミオンゴ"
+},
+"Pamba": {
+"name": "パンバ"
+},
+"Banwa-Balamba": {
+"name": "バノワ・バランバ"
+},
+"Pebeangu": {
+"name": "ペベアング"
+},
+"Kabote": {
+"name": "カボテ"
+},
+"Bakwa-Wodi": {
+"name": "バクワ・ウォディ"
+},
+"Bakwa-Mukana": {
+"name": "バクワ・ムカナ"
+},
+"Ilebo": {
+"name": "イレボ"
+},
+"Katanda": {
+"name": "カタンダ"
+},
+"Gwena": {
+"name": "グウェナ"
+},
+"Kitanda": {
+"name": "キタンダ"
+},
+"Kasumpa": {
+"name": "カスンパ"
+},
+"Makena": {
+"name": "マケナ"
+},
+"Kitenge": {
+"name": "キテンゲ"
+},
+"Kamunza": {
+"name": "カムンザ"
+},
+"Lenge": {
+"name": "レンゲ"
+},
+"Kabongo": {
+"name": "カボンゴ"
+},
+"Lubudu": {
+"name": "ルブドゥ"
+},
+"Lusenji": {
+"name": "ルセンジ"
+},
+"Kipukwe": {
+"name": "キプクウェ"
+},
+"Fukui": {
+"name": "フクイ"
+},
+"Sakania": {
+"name": "サカニア"
+},
+"Kabumba": {
+"name": "カブンバ"
+},
+"Lumina": {
+"name": "ルミナ"
+},
+"Mokambo": {
+"name": "モカンボ"
+},
+"Mafuta": {
+"name": "マフタ"
+},
+"Kabemba": {
+"name": "カベンバ"
+},
+"Tshinsenda": {
+"name": "チンセンダ"
+},
+"Kawimba": {
+"name": "カウィンバ"
+},
+"Kasumbalesa": {
+"name": "カスンバレサ"
+},
+"Musoshi": {
+"name": "ムソシ"
+},
+"Lumata": {
+"name": "ルマタ"
+},
+"Baya": {
+"name": "バヤ"
+},
+"Lubumbashi": {
+"name": "ルブンバシ"
+},
+"Mbanza-Ngungu": {
+"name": "ンバンザ・ングング"
+},
+"Dilolo": {
+"name": "ディロロ"
+},
+"Katshilao": {
+"name": "カチラオ"
+},
+"Kahundu": {
+"name": "カフンドゥ"
+},
+"Sambembe": {
+"name": "サンベンベ"
+},
+"Divuma": {
+"name": "ディヴマ"
+},
+"Malonga": {
+"name": "マロンガ"
+},
+"Kasaji": {
+"name": "カサジ"
+},
+"Kakopa": {
+"name": "カコパ"
+},
+"Mungulunga": {
+"name": "ムングルンガ"
+},
+"Mutwila": {
+"name": "ムトゥイラ"
+},
+"Lungenda": {
+"name": "ルンゲンダ"
+},
+"Mutshatsha": {
+"name": "ムチャチャ"
+},
+"Kayembe": {
+"name": "カイェンベ"
+},
+"Lufupa": {
+"name": "ルフパ"
+},
+"Kyabuymbi": {
+"name": "キャブインビ"
+},
+"Kiala": {
+"name": "キアラ"
+},
+"Kolwezi": {
+"name": "コルウェジ"
+},
+"Kazembe": {
+"name": "カゼンベ"
+},
+"Lualaba": {
+"name": "ルアラバ"
+},
+"Kisenda": {
+"name": "キセンダ"
+},
+"Kisanfu": {
+"name": "キサンフ"
+},
+"Pumpi": {
+"name": "プンピ"
+},
+"Tenke": {
+"name": "テンケ"
+},
+"Kamina": {
+"name": "カミナ"
+},
+"Luvua": {
+"name": "ルヴア"
+},
+"Kibula": {
+"name": "キブラ"
+},
+"Kabondo-Dianda": {
+"name": "カボンド・ディアンダ"
+},
+"Tshyafwe": {
+"name": "チャフウェ"
+},
+"Kilenge": {
+"name": "キレンゲ"
+},
+"Bukama": {
+"name": "ブカマ"
+},
+"Kisulu": {
+"name": "キスル"
+},
+"Luena": {
+"name": "ルエナ"
+},
+"Makulakulu": {
+"name": "マクラクル"
+},
+"Kalule": {
+"name": "カルレ"
+},
+"Lubudi": {
+"name": "ルブディ"
+},
+"Kalenga": {
+"name": "カレンガ"
+},
+"Biano": {
+"name": "ビアノ"
+},
+"Kansenia": {
+"name": "カンセニア"
+},
+"Dilongo Yulu": {
+"name": "ディロンゴ・ユル"
+},
+"Tshilongo": {
+"name": "チロンゴ"
+},
+"Bondo": {
+"name": "ボンド"
+},
+"Sungo": {
+"name": "スンゴ"
+},
+"Zongao": {
+"name": "ゾンガオ"
+},
+"Magumbu": {
+"name": "マグンブ"
+},
+"Muyumba": {
+"name": "ムユンバ"
+},
+"Manono": {
+"name": "マノノ"
+},
+"Mungbere": {
+"name": "ムングベレ"
+},
+"Kaponda": {
+"name": "カポンダ"
+},
+"Kipushi": {
+"name": "キプシ"
+},
+"Aketi": {
+"name": "アケティ"
+},
+"Ango-Ango": {
+"name": "アンゴ・アンゴ"
+},
+"Bumba": {
+"name": "ブンバ"
+},
+"Buta Ville": {
+"name": "ブタ・市内"
+},
+"Charlesville": {
+"name": "チャールスビル"
+},
+"Djete Moridila": {
+"name": "ドジェテ・モリディラ"
+},
+"Dulia": {
+"name": "ドゥリア"
+},
+"Ebonda": {
+"name": "エボンダ"
+},
+"Gombo": {
+"name": "ゴンボ"
+},
+"Guma": {
+"name": "グマ"
+},
+"Kinsuka Pompe": {
+"name": "キンスカ・ポンペ"
+},
+"Komba": {
+"name": "コンバ"
+},
+"Kotili": {
+"name": "コティリ"
+},
+"Kotili-Malikuta": {
+"name": "コティリ・マリクタ"
+},
+"Kulu": {
+"name": "クル"
+},
+"Lalu": {
+"name": "ラル"
+},
+"Libongo": {
+"name": "リボンゴ"
+},
+"Likati": {
+"name": "リカティ"
+},
+"Nzongia": {
+"name": "ンゾンギア"
+},
+"Petrocongo": {
+"name": "ペトロコンゴ"
+},
+"Yamaluka": {
+"name": "ヤマルカ"
+},
+"Yamisiko": {
+"name": "ヤミシコ"
+},
+"Yangunda": {
+"name": "ヤングンダ"
+},
+"Buta Triangle": {
+"name": "ブタ・トライアングル"
+},
+"Andoma": {
+"name": "アンドマ"
+},
+"Titulé": {
+"name": "ティトゥレ"
+},
+"Benge": {
+"name": "ベンジ"
+},
+"Zobia gauche": {
+"name": "ゾビア・ガウチ"
+},
+"Zobia droite": {
+"name": "ゾビア・ドロイテ"
+},
+"Kana": {
+"name": "カナ"
+},
+"Nemanzi": {
+"name": "ネマンジ"
+},
+"Mawa": {
+"name": "マワ"
+},
+"Egbunda": {
+"name": "エグブンダ"
+},
+"Neisu": {
+"name": "ネイス"
+},
+"Yambongu": {
+"name": "ヤンボング"
+},
+"Yalingimba": {
+"name": "ヤリンギンバ"
+},
+"Yandjombo": {
+"name": "ヤンドジョンボ"
+},
+"Kiluba": {
+"name": "キルバ"
+},
+"Kisangani": {
+"name": "キサンガニ"
+},
+"Mokobe": {
+"name": "モコベ"
+},
+"Ubundu": {
+"name": "ウブンドゥ"
+},
+"Fungurume": {
+"name": "フングルメ"
+},
+"Gare centrale": {
+"name": "セントレール駅"
+},
+"Kasangulu": {
+"name": "カサングル"
+},
+"Matadi": {
+"name": "マタディ"
+},
+"Kenge": {
+"name": "ケンゲ"
+},
+"Kimpese": {
+"name": "キンペセ"
+},
+"Lukala": {
+"name": "ルカラ"
+},
+"Kisenge": {
+"name": "キセンゲ"
+},
+"Mwala GTrain Station": {
+"name": "ムワラ・グトライン駅"
+},
+"Kisantu–Inkisi": {
+"name": "キサントゥ・インキシ"
+},
+"Kawama": {
+"name": "カワマ"
+},
+"Munama": {
+"name": "ムナマ"
+},
+"Sofumwango": {
+"name": "ソフモワンゴ"
+},
+"Buluo": {
+"name": "ブルオ"
+},
+"Kambove": {
+"name": "カンボヴェ"
+},
+"Kapolowe": {
+"name": "カポロウェ"
+},
+"Kwatebala": {
+"name": "クワテバラ"
+},
+"Likasi": {
+"name": "リカシ"
+},
+"Luambo": {
+"name": "ルアンボ"
+},
+"Lwishia": {
+"name": "ルウィシア"
+},
+"Mulungwishi": {
+"name": "ムルングイシ"
+},
+"Nguba": {
+"name": "ングバ"
+},
+"Nkubitwe": {
+"name": "ンクビトゥウェ"
+},
+"Lwila": {
+"name": "ルウィラ"
+},
+"Kilunga": {
+"name": "キルンガ"
+},
+"Bloc 329": {
+"name": "ブロック・329"
+},
+"Kimwenza": {
+"name": "キムウェンザ"
+},
+"Kilembo": {
+"name": "キレンボ"
+},
+"Kisenso / Riflart": {
+"name": "キセンソ"
+},
+"Kalémié centrale": {
+"name": "カレミエ・セントレール"
+},
+"Kambi ya Wima": {
+"name": "カンビ・ヤ・ウィマ"
+},
+"Kongolo": {
+"name": "コンゴロ"
+},
+"Ndjili Aéroport": {
+"name": "ンドジリ空港"
+},
+"Masina Mapela": {
+"name": "マシナ・マペラ"
+},
+"Gare de Matete": {
+"name": "ド・マテテ駅"
+},
+"Limete Amicongo": {
+"name": "リメテ・アミコンゴ"
+},
+"Ndolo": {
+"name": "ンドロ"
+},
+"Biaro": {
+"name": "ビアロ"
+},
+"Kabeta": {
+"name": "カベタ"
+},
+"Kisesa": {
+"name": "キセサ"
+},
+"Lula": {
+"name": "ルラ"
+},
+"Maliabo": {
+"name": "マリアボ"
+},
+"Ubundu Village": {
+"name": "ウブンドゥ・ヴィレッジ"
+},
+"Kinshasa Est": {
+"name": "キンシャサ・東"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（コンゴ民主共和国）",
+"radius": 2.0,
+"other": "名前の登録がない廃線（コンゴ民主共和国）",
+"cities": [
+[
+"ヴィシコンゴ鉄道（アケティ〜イシロ〜ムングベレ）",
+24.0,
+2.8
+],
+[
+"ヴィシコンゴ鉄道（アケティ〜イシロ〜ムングベレ）",
+25.5,
+2.8
+],
+[
+"ヴィシコンゴ鉄道（アケティ〜イシロ〜ムングベレ）",
+27.6,
+2.8
+],
+[
+"ヴィシコンゴ鉄道（アケティ〜イシロ〜ムングベレ）",
+28.5,
+2.7
+],
+[
+"マタディ〜キンシャサ鉄道の昔の線",
+14.0,
+-5.5
+],
+[
+"マタディ〜キンシャサ鉄道の昔の線",
+15.0,
+-4.9
+],
+[
+"マタディ〜キンシャサ鉄道の昔の線",
+13.6,
+-5.8
+]
+]
+},
+{
+"match": "名前の登録がない鉄道（コンゴ民主共和国）",
+"radius": 2.5,
+"other": "名前の登録がない鉄道（コンゴ民主共和国）",
+"cities": [
+[
+"マタディ〜キンシャサ鉄道",
+14.0,
+-5.6
+],
+[
+"マタディ〜キンシャサ鉄道",
+15.0,
+-5.0
+],
+[
+"マタディ〜キンシャサ鉄道",
+15.3,
+-4.4
+],
+[
+"マタディ〜キンシャサ鉄道",
+13.6,
+-5.8
+],
+[
+"キサンガニ〜ウブンドゥ線と、北の線",
+25.4,
+0.1
+],
+[
+"キサンガニ〜ウブンドゥ線と、北の線",
+25.4,
+-0.3
+],
+[
+"キサンガニ〜ウブンドゥ線と、北の線",
+24.0,
+2.5
+],
+[
+"キサンガニ〜ウブンドゥ線と、北の線",
+23.0,
+2.0
+],
+[
+"カタンガの銅の鉱山の線（ルブンバシ〜リカシ〜テンケ〜コルウェジ）",
+27.0,
+-11.0
+],
+[
+"カタンガの銅の鉱山の線（ルブンバシ〜リカシ〜テンケ〜コルウェジ）",
+26.3,
+-10.7
+],
+[
+"カタンガの銅の鉱山の線（ルブンバシ〜リカシ〜テンケ〜コルウェジ）",
+25.5,
+-10.6
+],
+[
+"カタンガの銅の鉱山の線（ルブンバシ〜リカシ〜テンケ〜コルウェジ）",
+27.5,
+-11.7
+]
+]
+}
+]
+}

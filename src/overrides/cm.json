@@ -1,0 +1,325 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ドゥアラ〜ンコンサンバ線の昔の区間": {
+"name": "ドゥアラ〜ンコンサンバ線の昔の区間",
+"color": "#8a7a5a",
+"text": "1911年に、ドイツが造った最初の線の、いまは使われていない先の区間です。",
+"src": [
+[
+"Rail transport in Cameroon - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cameroon"
+]
+]
+},
+"ドゥアラ〜ヤウンデ〜ンガウンデレ線（カムレール）": {
+"name": "ドゥアラ〜ヤウンデ〜ンガウンデレ線（カムレール）",
+"color": "#c0502a",
+"text": "港のドゥアラと首都ヤウンデ、北のンガウンデレを結ぶ線です。首都までは1927年、北までは1974年に開業しました。夜行列車が走ります。",
+"src": [
+[
+"Rail transport in Cameroon - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cameroon"
+]
+]
+},
+"Yaoundé-Ngaoundéré": {
+"name": "ドゥアラ〜ヤウンデ〜ンガウンデレ線（カムレール）",
+"color": "#c0502a",
+"text": "港のドゥアラと首都ヤウンデ、北のンガウンデレを結ぶ線です。首都までは1927年、北までは1974年に開業しました。夜行列車が走ります。",
+"src": [
+[
+"Rail transport in Cameroon - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cameroon"
+]
+]
+},
+"Ligne de l'Ouest : Douala-Mbanga": {
+"name": "ドゥアラ〜ンバンガ〜クンバ線（西の線）",
+"color": "#3a8a6a",
+"text": "バナナの農園の地方へ行く線です。",
+"src": [
+[
+"Rail transport in Cameroon - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cameroon"
+]
+]
+},
+"Mbanga - Kumba mixed passenger and freight train": {
+"name": "ドゥアラ〜ンバンガ〜クンバ線（西の線）",
+"color": "#3a8a6a",
+"text": "バナナの農園の地方へ行く線です。",
+"src": [
+[
+"Rail transport in Cameroon - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cameroon"
+]
+]
+},
+"Pont Ferroviaire du Wouri": {
+"name": "短い線・近道の線（カメルーン）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Yapoma bridge": {
+"name": "そのほかの廃線（カメルーン）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"chemin de fer pour Mbanga": {
+"name": "ドゥアラ〜ンバンガ〜クンバ線（西の線）",
+"color": "#3a8a6a",
+"text": "バナナの農園の地方へ行く線です。",
+"src": [
+[
+"Rail transport in Cameroon - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Cameroon"
+]
+]
+}
+},
+"stations": {
+"Gaza Gazade": {
+"name": "ガザ・ガザド"
+},
+"Pangar": {
+"name": "パンガル"
+},
+"Mbanga": {
+"name": "ンバンガ"
+},
+"Gare de Kumba": {
+"name": "クンバ駅"
+},
+"Barombi": {
+"name": "バロンビ"
+},
+"Mabondji": {
+"name": "マボンジ"
+},
+"Station de Mbalmayo": {
+"name": "ンバルマヨ駅"
+},
+"Gare de Mvolyé": {
+"name": "ムヴォリエ駅"
+},
+"Bawa": {
+"name": "バワ"
+},
+"Makor": {
+"name": "マコル"
+},
+"Ngaoundal": {
+"name": "ンゴンダル"
+},
+"Ngaoundéré": {
+"name": "ンガウンデレ"
+},
+"Mbitom": {
+"name": "ンビトム"
+},
+"Tête d'Éléphant": {
+"name": "テト・デレファント"
+},
+"Liguim": {
+"name": "リギム"
+},
+"Lom": {
+"name": "ロム"
+},
+"Goyoum": {
+"name": "ゴユム"
+},
+"Belabo": {
+"name": "ベラボ"
+},
+"Mbargué": {
+"name": "ンバルグエ"
+},
+"Zing": {
+"name": "ジング"
+},
+"Gare de Mengue Bibey": {
+"name": "メング・ビベイ駅"
+},
+"Ouassa Bamvele": {
+"name": "ワサ・バムヴェル"
+},
+"Kaa": {
+"name": "カア"
+},
+"Nanga Eboko": {
+"name": "ナンガ・エボコ"
+},
+"Tabene": {
+"name": "タベン"
+},
+"Mbandjock": {
+"name": "ンバンジョク"
+},
+"Batchenga": {
+"name": "バチェンガ"
+},
+"Gare d'Obala": {
+"name": "オバラ駅"
+},
+"Ediki": {
+"name": "エディキ"
+},
+"Bassa": {
+"name": "バサ"
+},
+"Dibamba": {
+"name": "ディバンバ"
+},
+"Douala Bessengué": {
+"name": "ドゥアラ・ベセングエ"
+},
+"Japoma": {
+"name": "ジャポマ"
+},
+"Kendeck": {
+"name": "ケンデク"
+},
+"Logbadjeck": {
+"name": "ログバジェク"
+},
+"Lungahé": {
+"name": "ルンガヘ"
+},
+"Nkondjock": {
+"name": "ンコンジョク"
+},
+"Pitti": {
+"name": "ピティ"
+},
+"Binguela": {
+"name": "ビンゲラ"
+},
+"Edéa Croisement": {
+"name": "エデア・交差"
+},
+"Edéa voyageurs": {
+"name": "エデア・ヴォヤグル"
+},
+"Eséka": {
+"name": "エセカ"
+},
+"Gare de Badjob": {
+"name": "バジョブ駅"
+},
+"Gare de Binguela": {
+"name": "ビンゲラ駅"
+},
+"Gare voyageur de Messondo": {
+"name": "ヴォヤグル・ド・メソンド駅"
+},
+"Makak": {
+"name": "マカク"
+},
+"Makondo": {
+"name": "マコンド"
+},
+"Malimba I": {
+"name": "マリンバ・イ"
+},
+"Malimba II": {
+"name": "マリンバ・II"
+},
+"Mandjak": {
+"name": "マンジャク"
+},
+"Mbalngong": {
+"name": "ンバルンゴング"
+},
+"Minloh-Maloume": {
+"name": "ミンロ・マルム"
+},
+"Mom": {
+"name": "モム"
+},
+"Ngoumou": {
+"name": "ングム"
+},
+"Nguibassal": {
+"name": "ンギバサル"
+},
+"Ngwate": {
+"name": "ングワト"
+},
+"Nkolngong": {
+"name": "ンコルンゴング"
+},
+"Otélé": {
+"name": "オテレ"
+},
+"Oweng": {
+"name": "オウェング"
+},
+"Yaoundé": {
+"name": "ヤウンデ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（カメルーン）",
+"radius": 2.5,
+"other": "名前の登録がない鉄道（カメルーン）",
+"cities": [
+[
+"ドゥアラ〜ヤウンデ〜ンガウンデレ線（カムレール）",
+10.5,
+3.9
+],
+[
+"ドゥアラ〜ヤウンデ〜ンガウンデレ線（カムレール）",
+11.5,
+3.9
+],
+[
+"ドゥアラ〜ヤウンデ〜ンガウンデレ線（カムレール）",
+13.0,
+4.8
+],
+[
+"ドゥアラ〜ヤウンデ〜ンガウンデレ線（カムレール）",
+13.4,
+6.0
+],
+[
+"ドゥアラ〜ヤウンデ〜ンガウンデレ線（カムレール）",
+13.5,
+7.2
+]
+]
+},
+{
+"match": "名前の登録がない廃線（カメルーン）",
+"radius": 1.5,
+"other": "名前の登録がない廃線（カメルーン）",
+"cities": [
+[
+"ドゥアラ〜ンコンサンバ線の昔の区間",
+9.8,
+4.8
+],
+[
+"ドゥアラ〜ンコンサンバ線の昔の区間",
+9.9,
+4.95
+],
+[
+"ドゥアラ〜ンコンサンバ線の昔の区間",
+11.5,
+3.6
+]
+]
+}
+]
+}

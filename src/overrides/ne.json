@@ -1,0 +1,45 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Chémin de Fer Parakou-Niamey": {
+"name": "ニアメ〜ドッソ線",
+"color": "#8a8a5a",
+"text": "首都ニアメとベナンの方をつなぐために、2014〜16年に造られた線です。計画が止まり、いまは列車が走っていません。",
+"src": [
+[
+"Rail transport in Niger - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Niger"
+]
+]
+},
+"名前の登録がない廃線（ニジェール）": {
+"name": "ニアメ〜ドッソ線",
+"color": "#8a8a5a",
+"text": "首都ニアメとベナンの方をつなぐために、2014〜16年に造られた線です。計画が止まり、いまは列車が走っていません。",
+"src": [
+[
+"Rail transport in Niger - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Niger"
+]
+]
+}
+},
+"stations": {
+"Gare Voyageurs de Niamey": {
+"name": "旅客・ド・ニアメイ駅"
+},
+"Gare de Dosso": {
+"name": "ドソ駅"
+},
+"Guessel Bodi": {
+"name": "ゲセル・ボディ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

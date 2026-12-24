@@ -1,0 +1,307 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ティエス〜サン・ルイ線（西アフリカ最初の鉄道）": {
+"name": "ティエス〜サン・ルイ線（西アフリカ最初の鉄道）",
+"color": "#c08a1a",
+"text": "1885年に開業した、ダカールと、昔の都サン・ルイを結ぶ、西アフリカで最初の鉄道です。いまは列車が走りません。",
+"src": [
+[
+"Rail transport in Senegal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Senegal"
+]
+]
+},
+"ダカール〜タンバクンダ〜キディラ線（ダカール・ニジェール鉄道）": {
+"name": "ダカール〜タンバクンダ〜キディラ線（ダカール・ニジェール鉄道）",
+"color": "#b0502a",
+"text": "マリのバマコまで行く、1924年に全部がつながった、線路の幅1000mmの鉄道です。作家センベーヌ・ウスマンの小説「神の森の木々」は、1947年のこの鉄道のストライキの話です。",
+"src": [
+[
+"Rail transport in Senegal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Senegal"
+]
+],
+"future": "線路を直して、もう一度列車を走らせる計画があります。"
+},
+"Chemin de fer de Dakar au Niger": {
+"name": "ダカール〜タンバクンダ〜キディラ線（ダカール・ニジェール鉄道）",
+"color": "#b0502a",
+"text": "マリのバマコまで行く、1924年に全部がつながった、線路の幅1000mmの鉄道です。作家センベーヌ・ウスマンの小説「神の森の木々」は、1947年のこの鉄道のストライキの話です。",
+"src": [
+[
+"Rail transport in Senegal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Senegal"
+]
+],
+"future": "線路を直して、もう一度列車を走らせる計画があります。"
+},
+"Train Express Régional Dakar": {
+"name": "ダカール近郊急行（TER）",
+"color": "#2a7ac0",
+"text": "2021年12月に開業した、首都ダカールと新しい町ディアムニアジョを結ぶ、標準の幅の新しい電車です。",
+"src": [
+[
+"Rail transport in Senegal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Senegal"
+]
+],
+"future": "国際空港まで延ばす工事が進んでいます。"
+},
+"TER Dakar-AIBD": {
+"name": "ダカール近郊急行（TER）",
+"color": "#2a7ac0",
+"text": "2021年12月に開業した、首都ダカールと新しい町ディアムニアジョを結ぶ、標準の幅の新しい電車です。",
+"src": [
+[
+"Rail transport in Senegal - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Senegal"
+]
+],
+"future": "国際空港まで延ばす工事が進んでいます。"
+}
+},
+"stations": {
+"Dakar": {
+"name": "ダカール"
+},
+"Gare de Dakar": {
+"name": "ダカール駅"
+},
+"Colobane": {
+"name": "コロバン"
+},
+"Hann": {
+"name": "ハン"
+},
+"Dalifort": {
+"name": "ダリフォルト"
+},
+"Baux Maraîchers": {
+"name": "ボクス・野菜農園"
+},
+"Pikine": {
+"name": "ピキン"
+},
+"Thiaroye": {
+"name": "ティアロイ"
+},
+"Yeumbeul": {
+"name": "イェウンベウル"
+},
+"Mbao": {
+"name": "ンバオ"
+},
+"PNR": {
+"name": "PNR"
+},
+"Rufisque": {
+"name": "リュフィスク"
+},
+"Bargny": {
+"name": "バルニ"
+},
+"Diamniadio": {
+"name": "ディアムニアディオ"
+},
+"Pout": {
+"name": "プト"
+},
+"Thiès": {
+"name": "ティエス"
+},
+"Gare de Tivaouane": {
+"name": "ティヴァワン駅"
+},
+"Tivaouane": {
+"name": "ティヴァワン"
+},
+"Tiéna Gare": {
+"name": "ティエナ駅"
+},
+"Khombole": {
+"name": "ホンボル"
+},
+"Ndie Ngom": {
+"name": "ンディエ・ンゴム"
+},
+"Kaba Fandène": {
+"name": "カバ・ファンデン"
+},
+"Ndangalma": {
+"name": "ンダンガルマ"
+},
+"Bambey": {
+"name": "バンベイ"
+},
+"Diourbel": {
+"name": "ディウルベル"
+},
+"Gare de Tambacounda": {
+"name": "タンバクンダ駅"
+},
+"Kidira": {
+"name": "キディラ"
+},
+"Tambacounda": {
+"name": "タンバクンダ"
+},
+"Aérogare Blaise Diagne": {
+"name": "空港ターミナル・ブレス・ディアニ"
+},
+"Saint-Louis": {
+"name": "サン・ルイ"
+},
+"Rao": {
+"name": "ラオ"
+},
+"Mpal": {
+"name": "ンパル"
+},
+"Sakal": {
+"name": "サカル"
+},
+"Linguère": {
+"name": "リンゲル"
+},
+"Louga": {
+"name": "ルガ"
+},
+"Gare de Louga": {
+"name": "ルガ駅"
+},
+"Boulal": {
+"name": "ブラル"
+},
+"Goudiri": {
+"name": "グディリ"
+},
+"Loumène": {
+"name": "ルメン"
+},
+"Mouk Mouk": {
+"name": "ムク・ムク"
+},
+"Thiamène": {
+"name": "ティアメン"
+},
+"Koki": {
+"name": "コキ"
+},
+"Kébémer": {
+"name": "ケベメル"
+},
+"Ndande": {
+"name": "ンダンド"
+},
+"Kelle": {
+"name": "ケル"
+},
+"Gare ferroviaire de GUINGUINEO": {
+"name": "鉄道・ド・ギンギネオ駅"
+},
+"Guinguinéo": {
+"name": "ギンギネオ"
+},
+"Mékhé": {
+"name": "メヘ"
+},
+"Mbacké": {
+"name": "ンバケ"
+},
+"Ndoulo": {
+"name": "ンドゥロ"
+},
+"Ndia": {
+"name": "ンディア"
+},
+"Pire Gourey": {
+"name": "ピル・グレイ"
+},
+"Toki Gare": {
+"name": "トキ駅"
+},
+"Gossas": {
+"name": "ゴサス"
+},
+"Gagnik": {
+"name": "ガニク"
+},
+"Gare de Kaffrine": {
+"name": "カフリン駅"
+},
+"Kaffrine": {
+"name": "カフリン"
+},
+"Malem Hoddar": {
+"name": "マレム・ホダル"
+},
+"Por Dramé": {
+"name": "ポル・ドラメ"
+},
+"Maka Yop": {
+"name": "マカ・ヨプ"
+},
+"Koungheul": {
+"name": "クンゲウル"
+},
+"Koumpentoum": {
+"name": "クンペントゥム"
+},
+"Sinthiou Maleme": {
+"name": "シンティウ・マレム"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（セネガル）",
+"radius": 2.5,
+"other": "名前の登録がない鉄道（セネガル）",
+"cities": [
+[
+"ダカール〜タンバクンダ〜キディラ線（ダカール・ニジェール鉄道）",
+-16.0,
+14.6
+],
+[
+"ダカール〜タンバクンダ〜キディラ線（ダカール・ニジェール鉄道）",
+-14.5,
+14.0
+],
+[
+"ダカール〜タンバクンダ〜キディラ線（ダカール・ニジェール鉄道）",
+-13.0,
+14.2
+]
+]
+},
+{
+"match": "名前の登録がない廃線（セネガル）",
+"radius": 2.0,
+"other": "名前の登録がない廃線（セネガル）",
+"cities": [
+[
+"ティエス〜サン・ルイ線（西アフリカ最初の鉄道）",
+-16.6,
+15.2
+],
+[
+"ティエス〜サン・ルイ線（西アフリカ最初の鉄道）",
+-16.4,
+15.8
+],
+[
+"ティエス〜サン・ルイ線（西アフリカ最初の鉄道）",
+-15.7,
+15.5
+]
+]
+}
+]
+}

@@ -1,0 +1,33 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Marseilles–Maseru": {
+"name": "マセル線",
+"color": "#8a6a4a",
+"text": "国の中にはわずか約1.6kmしかない、世界でもとくに短い、国の鉄道です。1905年に開業し、南アフリカの線とつながっています。",
+"src": [
+[
+"Rail transport in Lesotho - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Lesotho"
+]
+]
+},
+"Maseru Branch Line": {
+"name": "短い線・近道の線（レソト）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+}
+},
+"stations": {
+"Maseru": {
+"name": "マセル"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

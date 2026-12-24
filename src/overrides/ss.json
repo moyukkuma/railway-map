@@ -1,0 +1,31 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"Babanusa-Wau railway": {
+"name": "バーバヌーサ〜ワーウ線（南スーダン）",
+"color": "#6a7a5a",
+"text": "1962年に開業した、国でただ1つの鉄道です。戦争で長い間使えなくなり、いまは列車が走っていません。",
+"src": [
+[
+"Rail transport in South Sudan - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_South_Sudan"
+]
+]
+}
+},
+"stations": {
+"واو": {
+"name": "ワーウ"
+},
+"Aweil": {
+"name": "アウェイル"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": []
+}

@@ -1,0 +1,152 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ポベ・セグボルーエの昔の線（ベナン）": {
+"name": "ポベ・セグボルーエの昔の線（ベナン）",
+"color": "#9a7a5a",
+"text": "フランスの時代の、短い支線の跡です。",
+"src": [
+[
+"Rail transport in Benin - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Benin"
+]
+]
+},
+"ベナン鉄道（コトヌー〜パラク）": {
+"name": "ベナン鉄道（コトヌー〜パラク）",
+"color": "#a0602a",
+"text": "1900年に造りはじめ、1936年にパラクへ着いた、線路の幅1000mmの線です。いまはお客さんの列車がなく、貨物もほとんど止まっています。",
+"src": [
+[
+"Rail transport in Benin - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Benin"
+]
+]
+},
+"Voie Ferrée Béninoise": {
+"name": "ベナン鉄道（コトヌー〜パラク）",
+"color": "#a0602a",
+"text": "1900年に造りはじめ、1936年にパラクへ着いた、線路の幅1000mmの線です。いまはお客さんの列車がなく、貨物もほとんど止まっています。",
+"src": [
+[
+"Rail transport in Benin - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Benin"
+]
+]
+},
+"Eastern Line": {
+"name": "コトヌー〜ポルト・ノヴォ線（東の線）",
+"color": "#5a8a9a",
+"text": "首都のポルト・ノヴォへ行く線です。",
+"src": [
+[
+"Rail transport in Benin - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Benin"
+]
+]
+}
+},
+"stations": {
+"Toui": {
+"name": "トゥウィ"
+},
+"Kilibo": {
+"name": "キリボ"
+},
+"Kokoro": {
+"name": "ココロ"
+},
+"Savè": {
+"name": "サヴ"
+},
+"Cotonou": {
+"name": "コトヌー"
+},
+"Ouidah": {
+"name": "ウィダ"
+},
+"Porto-Novo": {
+"name": "ポルト・ノヴォ"
+},
+"Parakou": {
+"name": "パラク"
+},
+"Tchaourou": {
+"name": "チョル"
+},
+"Tchatchou": {
+"name": "チャチュ"
+},
+"Setto": {
+"name": "セト"
+},
+"Dan": {
+"name": "ダン"
+},
+"Bohicon": {
+"name": "ボヒコン"
+},
+"Houègbo": {
+"name": "フウェグボ"
+},
+"Allada": {
+"name": "アラダ"
+},
+"Tori-Bossito": {
+"name": "トリ・ボシト"
+},
+"Pahou": {
+"name": "パフ"
+},
+"Godomey": {
+"name": "ゴドメイ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（ベナン）",
+"radius": 2.0,
+"other": "名前の登録がない鉄道（ベナン）",
+"cities": [
+[
+"ベナン鉄道（コトヌー〜パラク）",
+2.3,
+7.0
+],
+[
+"ベナン鉄道（コトヌー〜パラク）",
+2.3,
+8.0
+],
+[
+"ベナン鉄道（コトヌー〜パラク）",
+2.5,
+9.0
+]
+]
+},
+{
+"match": "名前の登録がない廃線（ベナン）",
+"radius": 1.5,
+"other": "名前の登録がない廃線（ベナン）",
+"cities": [
+[
+"ポベ・セグボルーエの昔の線（ベナン）",
+2.6,
+6.8
+],
+[
+"ポベ・セグボルーエの昔の線（ベナン）",
+1.9,
+6.5
+]
+]
+}
+]
+}

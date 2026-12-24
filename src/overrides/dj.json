@@ -1,0 +1,137 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"エチオピア・ジブチ鉄道（昔の線）": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。",
+"src": [
+[
+"Rail transport in Djibouti - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Djibouti"
+]
+]
+},
+"አዲስ አበባ–ጅቡቲ የባቡር መስመር سكة حديد أديس أبابا - جيبوتي": {
+"name": "アディスアベバ〜ジブチ鉄道（ジブチの区間）",
+"color": "#2a8a4a",
+"text": "海のないエチオピアとジブチの港を結ぶ、約750kmの電気の鉄道です。2017年1月に、ジブチの側の開業式がありました。",
+"src": [
+[
+"Rail transport in Djibouti - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Djibouti"
+]
+]
+},
+"Chemin de fer Djibouto-Ethiopien سكة حديد أديس أبابا - جيبوتي": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。",
+"src": [
+[
+"Rail transport in Djibouti - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Djibouti"
+]
+]
+},
+"Chemin de fer d'Addis-Abeba - Djibouti / سكة حديد أديس أبابا - جيبوتي": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。",
+"src": [
+[
+"Rail transport in Djibouti - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Djibouti"
+]
+]
+},
+"Ligne d'Addis-Abeba à Djibouti سكة حديد أديس أبابا - جيبوتي": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。",
+"src": [
+[
+"Rail transport in Djibouti - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Djibouti"
+]
+]
+},
+"Pont Eiffel": {
+"name": "そのほかの廃線（ジブチ）",
+"color": "#8a8078",
+"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+},
+"ancienne Voie ferrée désaffectée السكك الحديدية الأثيوبية جيبوتي": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。",
+"src": [
+[
+"Rail transport in Djibouti - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Djibouti"
+]
+]
+},
+"ancienne Voie ferrée désaffectée خط سكة حديد قديم مهجور": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。",
+"src": [
+[
+"Rail transport in Djibouti - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Djibouti"
+]
+]
+},
+"سكة حديد أديس أبابا - جيبوتي": {
+"name": "エチオピア・ジブチ鉄道（昔の線）",
+"color": "#a0703a",
+"text": "フランスの会社が造り、1917年にアディスアベバへ着いた、線路の幅1000mmの鉄道です。",
+"src": [
+[
+"Rail transport in Djibouti - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Djibouti"
+]
+]
+}
+},
+"stations": {
+"Gare de Nagâd محطة نقاذ القطار": {
+"name": "ナガド駅"
+},
+"Holl-Holl": {
+"name": "ホル・ホル"
+},
+"Gare d'Ali-sabieh": {
+"name": "アリ・サビエ駅"
+},
+"Ancienne Gare d'Ali Sabieh": {
+"name": "旧・駅・ダリ・サビエ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ジブチ）",
+"radius": 1.5,
+"other": "名前の登録がない廃線（ジブチ）",
+"cities": [
+[
+"エチオピア・ジブチ鉄道（昔の線）",
+43.0,
+11.5
+],
+[
+"エチオピア・ジブチ鉄道（昔の線）",
+42.7,
+11.1
+]
+]
+}
+]
+}

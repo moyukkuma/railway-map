@@ -1,0 +1,63 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"シエラレオネ政府鉄道の跡（フリータウン〜ボー〜ペンデンブ）": {
+"name": "シエラレオネ政府鉄道の跡（フリータウン〜ボー〜ペンデンブ）",
+"color": "#9a7a4a",
+"text": "1897年から開業した、線路の幅762mmの鉄道です。1974年になくなりました。",
+"src": [
+[
+"Rail transport in Sierra Leone - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sierra_Leone"
+]
+]
+},
+"Pepel Railway": {
+"name": "ペペル鉄道（マランパ・トンコリリ〜ペペル）",
+"color": "#8a4a3a",
+"text": "鉄の石を、海の港ペペルへ運ぶ線です。1933年に開業し、2011年に長く延ばされました。",
+"src": [
+[
+"Rail transport in Sierra Leone - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Sierra_Leone"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（シエラレオネ）",
+"radius": 2.0,
+"other": "名前の登録がない廃線（シエラレオネ）",
+"cities": [
+[
+"シエラレオネ政府鉄道の跡（フリータウン〜ボー〜ペンデンブ）",
+-13.0,
+8.4
+],
+[
+"シエラレオネ政府鉄道の跡（フリータウン〜ボー〜ペンデンブ）",
+-12.0,
+8.2
+],
+[
+"シエラレオネ政府鉄道の跡（フリータウン〜ボー〜ペンデンブ）",
+-11.5,
+7.9
+],
+[
+"シエラレオネ政府鉄道の跡（フリータウン〜ボー〜ペンデンブ）",
+-11.0,
+8.0
+]
+]
+}
+]
+}

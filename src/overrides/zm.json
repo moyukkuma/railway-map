@@ -1,0 +1,452 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"チパタ〜ムチンジ線": {
+"name": "チパタ〜ムチンジ線",
+"color": "#7a8a9a",
+"text": "マラウイの鉄道とつながる、2010年に開業した短い線です。",
+"src": [
+[
+"Rail transport in Zambia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zambia"
+]
+]
+},
+"ザンビア鉄道（リビングストン〜ルサカ〜ンドラ・銅地帯）": {
+"name": "ザンビア鉄道（リビングストン〜ルサカ〜ンドラ・銅地帯）",
+"color": "#c0702a",
+"text": "ヴィクトリアの滝のリビングストンから、首都ルサカと、北の銅の鉱山の街へ行く線です。1905〜09年に造られました。",
+"src": [
+[
+"Rail transport in Zambia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zambia"
+]
+]
+},
+"Lusaka-Sakania": {
+"name": "ザンビア鉄道（リビングストン〜ルサカ〜ンドラ・銅地帯）",
+"color": "#c0702a",
+"text": "ヴィクトリアの滝のリビングストンから、首都ルサカと、北の銅の鉱山の街へ行く線です。1905〜09年に造られました。",
+"src": [
+[
+"Rail transport in Zambia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zambia"
+]
+]
+},
+"Mosetse–Kazungula–Livingstone": {
+"name": "短い線（ザンビア）",
+"color": "#8a96a0",
+"text": "短い区間です。",
+"src": [
+[
+"Rail transport in Zambia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zambia"
+]
+]
+},
+"Tazara": {
+"name": "タンザン鉄道（カピリ・ンポシ〜トゥンドゥマ〜タンザニア）",
+"color": "#2a7a3a",
+"text": "中国の助けで造られ、1975〜76年に開業した、タンザニアの港ダルエスサラームへ行く約1,860kmの鉄道です。",
+"src": [
+[
+"Rail transport in Zambia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zambia"
+]
+],
+"future": "中国の会社が、線路を直して運営する計画が進んでいます。"
+},
+"Aberdeen Road": {
+"name": "短い線（ザンビア）",
+"color": "#8a96a0",
+"text": "短い区間です。",
+"src": [
+[
+"Rail transport in Zambia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zambia"
+]
+]
+},
+"Choma–Masuku": {
+"name": "チョマ〜マスク線",
+"color": "#6a6a6a",
+"text": "炭鉱へ行った線です。",
+"src": [
+[
+"Rail transport in Zambia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zambia"
+]
+]
+},
+"Mulobezi Railway": {
+"name": "ムロベジ鉄道（リビングストン〜ムロベジ）",
+"color": "#7a6a3a",
+"text": "チークの木を運ぶために、1920年代に造られた森の鉄道です。道の悪い村の人たちの足にもなっています。",
+"src": [
+[
+"Rail transport in Zambia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zambia"
+]
+]
+},
+"Zambia Railways": {
+"name": "ザンビア鉄道（リビングストン〜ルサカ〜ンドラ・銅地帯）",
+"color": "#c0702a",
+"text": "ヴィクトリアの滝のリビングストンから、首都ルサカと、北の銅の鉱山の街へ行く線です。1905〜09年に造られました。",
+"src": [
+[
+"Rail transport in Zambia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zambia"
+]
+]
+}
+},
+"stations": {
+"Lusaka": {
+"name": "ルサカ"
+},
+"Ngwerere Siding": {
+"name": "ングウェレレ・側線"
+},
+"Karubwe": {
+"name": "カルブウェ"
+},
+"Chisamba": {
+"name": "チサンバ"
+},
+"Miswa": {
+"name": "ミスワ"
+},
+"Chikonkomene": {
+"name": "チコンコメネ"
+},
+"Nyama": {
+"name": "ニャマ"
+},
+"Kasavasa": {
+"name": "カサヴァサ"
+},
+"Kangomba": {
+"name": "カンゴンバ"
+},
+"Kabwe": {
+"name": "カブウェ"
+},
+"Kabwe North": {
+"name": "カブウェ・北"
+},
+"Chankwakwa": {
+"name": "チャンクワクワ"
+},
+"Lwanshimba": {
+"name": "ルワンシンバ"
+},
+"Kapiri Mposhi": {
+"name": "カピリ・ンポシ"
+},
+"Kashitu": {
+"name": "カシトゥ"
+},
+"Walamba": {
+"name": "ワランバ"
+},
+"Kafulafuta": {
+"name": "カフラフタ"
+},
+"Ndola": {
+"name": "ンドラ"
+},
+"Nakonde": {
+"name": "ナコンデ"
+},
+"Mwenzo": {
+"name": "ムウェンゾ"
+},
+"Msanza": {
+"name": "ムサンザ"
+},
+"Kapwila": {
+"name": "カプイラ"
+},
+"Chozi": {
+"name": "チョジ"
+},
+"Luchewe": {
+"name": "ルチェウェ"
+},
+"Kalulu": {
+"name": "カルル"
+},
+"Makasa": {
+"name": "マカサ"
+},
+"Chandaweyaya": {
+"name": "チャンダウェヤヤ"
+},
+"Chimba": {
+"name": "チンバ"
+},
+"Nseluka": {
+"name": "ンセルカ"
+},
+"Kungu": {
+"name": "クング"
+},
+"Kasama": {
+"name": "カサマ"
+},
+"Nkolemfumu": {
+"name": "ンコレムフム"
+},
+"Ishitu": {
+"name": "イシトゥ"
+},
+"Chambeshi": {
+"name": "チャンベシ"
+},
+"Mpepo": {
+"name": "ンペポ"
+},
+"Kasongo": {
+"name": "カソンゴ"
+},
+"Kabuka": {
+"name": "カブカ"
+},
+"Sabwa": {
+"name": "サボワ"
+},
+"Mpika": {
+"name": "ンピカ"
+},
+"Chilonga": {
+"name": "チロンガ"
+},
+"Kapoko": {
+"name": "カポコ"
+},
+"Kalonje": {
+"name": "カロンジェ"
+},
+"Salamo": {
+"name": "サラモ"
+},
+"Mununga": {
+"name": "ムヌンガ"
+},
+"Finkuli": {
+"name": "フィンクリ"
+},
+"Lukulu": {
+"name": "ルクル"
+},
+"Lusiwasi": {
+"name": "ルシワシ"
+},
+"Kanona": {
+"name": "カノナ"
+},
+"Chakalamo": {
+"name": "チャカラモ"
+},
+"Kawaluma": {
+"name": "カワルマ"
+},
+"Serenje": {
+"name": "セレンジェ"
+},
+"Chisangwa": {
+"name": "チサングワ"
+},
+"Ndabala": {
+"name": "ンダバラ"
+},
+"Mkushi River": {
+"name": "ムクシ・リバー"
+},
+"Nkolonga": {
+"name": "ンコロンガ"
+},
+"Mkushi": {
+"name": "ムクシ"
+},
+"Katuba": {
+"name": "カトゥバ"
+},
+"Lunsemfwa": {
+"name": "ルンセムフォワ"
+},
+"Luanshimba": {
+"name": "ルアンシンバ"
+},
+"Kitwe": {
+"name": "キトウェ"
+},
+"Choma": {
+"name": "チョマ"
+},
+"Simonga": {
+"name": "シモンガ"
+},
+"Ndreve": {
+"name": "ンドレヴェ"
+},
+"Kalamba": {
+"name": "カランバ"
+},
+"Makunka": {
+"name": "マクンカ"
+},
+"Kawayo": {
+"name": "カワヨ"
+},
+"Ngwezi": {
+"name": "ングウェジ"
+},
+"Kanema": {
+"name": "カネマ"
+},
+"Manzianzena": {
+"name": "マンジアンゼナ"
+},
+"Saala": {
+"name": "サアラ"
+},
+"Bombwe": {
+"name": "ボンブウェ"
+},
+"Katemwa": {
+"name": "カテモワ"
+},
+"Mulanga": {
+"name": "ムランガ"
+},
+"Situmpa": {
+"name": "シトゥンパ"
+},
+"Mulobezi": {
+"name": "ムロベジ"
+},
+"Lilayi": {
+"name": "リライ"
+},
+"Kaniki": {
+"name": "カニキ"
+},
+"Garneton": {
+"name": "ガーネトン"
+},
+"Mufulira": {
+"name": "ムフリラ"
+},
+"Chililabombwe": {
+"name": "チリラボンブウェ"
+},
+"Chingola": {
+"name": "チンゴラ"
+},
+"Batoka": {
+"name": "バトカ"
+},
+"Chipata": {
+"name": "チパタ"
+},
+"Kalomo": {
+"name": "カロモ"
+},
+"Natebe": {
+"name": "ナテベ"
+},
+"Livingstone": {
+"name": "リビングストン"
+},
+"Senkobo": {
+"name": "センコボ"
+},
+"Kabuyu Siding": {
+"name": "カブユ・側線"
+},
+"Zimba": {
+"name": "ジンバ"
+},
+"Sibanyati": {
+"name": "シバニャティ"
+},
+"Pemba": {
+"name": "ペンバ"
+},
+"Monze": {
+"name": "モンゼ"
+},
+"Tambero": {
+"name": "タンベロ"
+},
+"Magoye": {
+"name": "マゴイェ"
+},
+"Mazabuka": {
+"name": "マザブカ"
+},
+"Lubombo": {
+"name": "ルボンボ"
+},
+"Nega Nega": {
+"name": "ネガ・ネガ"
+},
+"Kafue": {
+"name": "カフエ"
+},
+"Chipongwe": {
+"name": "チポングウェ"
+},
+"New Kapiri Mposhi": {
+"name": "ニュー・カピリ・ンポシ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（ザンビア）",
+"radius": 2.5,
+"other": "名前の登録がない鉄道（ザンビア）",
+"cities": [
+[
+"ザンビア鉄道（リビングストン〜ルサカ〜ンドラ・銅地帯）",
+26.5,
+-17.2
+],
+[
+"ザンビア鉄道（リビングストン〜ルサカ〜ンドラ・銅地帯）",
+27.5,
+-16.3
+],
+[
+"ザンビア鉄道（リビングストン〜ルサカ〜ンドラ・銅地帯）",
+28.2,
+-14.8
+],
+[
+"ザンビア鉄道（リビングストン〜ルサカ〜ンドラ・銅地帯）",
+28.6,
+-13.0
+],
+[
+"ザンビア鉄道（リビングストン〜ルサカ〜ンドラ・銅地帯）",
+28.0,
+-12.7
+],
+[
+"チパタ〜ムチンジ線",
+32.7,
+-13.7
+]
+]
+}
+]
+}

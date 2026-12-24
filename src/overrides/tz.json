@@ -1,0 +1,904 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"タンガ〜モシ〜アルーシャ線（ウサンバラ線）": {
+"name": "タンガ〜モシ〜アルーシャ線（ウサンバラ線）",
+"color": "#8a5a9a",
+"text": "キリマンジャロの山のふもとへ行く線です。1893年からドイツが造りはじめ、2019年ごろに、モシへの列車がもどりました。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"タボラ〜ムワンザ・ムパンダ線など、中央線の支線": {
+"name": "タボラ〜ムワンザ・ムパンダ線など、中央線の支線",
+"color": "#7a8a3a",
+"text": "ヴィクトリア湖のムワンザや、西のムパンダ、シンギダへ行く線です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"ムトワラ〜ナチングウェア線（落花生計画の線）": {
+"name": "ムトワラ〜ナチングウェア線（落花生計画の線）",
+"color": "#a08a5a",
+"text": "第二次世界大戦のあと、イギリスが落花生を大きく育てる計画のために造った鉄道です。計画はうまくいかず、1960年代のはじめになくなりました。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"Dar es Salaam - Morogoro SGR": {
+"name": "短い線・近道の線（タンザニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Kigoma–Dar Es Salaam": {
+"name": "ダルエスサラーム〜ドドマ〜タボラ〜キゴマ線（中央線）",
+"color": "#8a5a2a",
+"text": "ドイツが治めていた1905年から1914年に造られた、線路の幅1000mmの線です。タンガニーカ湖のキゴマまで行きます。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"Mwanza–Dar Es Salaam": {
+"name": "タボラ〜ムワンザ・ムパンダ線など、中央線の支線",
+"color": "#7a8a3a",
+"text": "ヴィクトリア湖のムワンザや、西のムパンダ、シンギダへ行く線です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"Tanzania SGR": {
+"name": "ダルエスサラーム〜モロゴロ〜ドドマ線（標準の幅の新しい線）",
+"color": "#d0302a",
+"text": "2024年8月1日に全部の区間の開業式をした、時速160kmの電気の新しい線です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"Tanzania–Zambia-Railway": {
+"name": "短い線・近道の線（タンザニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道をまとめたものです。"
+},
+"Tazara": {
+"name": "タンザン鉄道（ダルエスサラーム〜トゥンドゥマ〜ザンビア）",
+"color": "#2a7a3a",
+"text": "海のないザンビアの銅を運ぶために、中国の助けで造られ、1975〜76年に開業した、約1,860kmの鉄道です。動物のいる自然の公園を通ります。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+],
+"future": "中国の会社が、線路を直して運営する計画が進んでいます。"
+},
+"Train bridge WAMI River": {
+"name": "短い線・近道の線（タンザニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"BR30A": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR31": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR32": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR35": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR36": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR37": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR38": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR39": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR40": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR42": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR43": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"BR44": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Isaka - Mwanza SGR": {
+"name": "マクトゥポラ〜タボラ〜イサカ〜ムワンザ線（標準の幅の新しい線・工事中）",
+"color": "#d06a4a",
+"text": "新しい線を、ヴィクトリア湖のムワンザまで延ばす工事です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"Makutopora - Isaka SGR": {
+"name": "マクトゥポラ〜タボラ〜イサカ〜ムワンザ線（標準の幅の新しい線・工事中）",
+"color": "#d06a4a",
+"text": "新しい線を、ヴィクトリア湖のムワンザまで延ばす工事です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"Makutopora - Isaka mm": {
+"name": "マクトゥポラ〜タボラ〜イサカ〜ムワンザ線（標準の幅の新しい線・工事中）",
+"color": "#d06a4a",
+"text": "新しい線を、ヴィクトリア湖のムワンザまで延ばす工事です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"Mambrui Street": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"Morogoro - Makutopora SGR": {
+"name": "ダルエスサラーム〜モロゴロ〜ドドマ線（標準の幅の新しい線）",
+"color": "#d0302a",
+"text": "2024年8月1日に全部の区間の開業式をした、時速160kmの電気の新しい線です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"Morogoro - Makutupora SGR": {
+"name": "ダルエスサラーム〜モロゴロ〜ドドマ線（標準の幅の新しい線）",
+"color": "#d0302a",
+"text": "2024年8月1日に全部の区間の開業式をした、時速160kmの電気の新しい線です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"Port Link": {
+"name": "港への線（タンザニア）",
+"color": "#7a7a7a",
+"text": "ダルエスサラームの港への線です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"Railway": {
+"name": "短い線・近道の線（タンザニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+},
+"Tambora - Kigoma SGR": {
+"name": "タボラ〜キゴマ線（標準の幅の新しい線・工事中）",
+"color": "#c08a4a",
+"text": "タンガニーカ湖のキゴマまで延ばす、411kmの新しい線です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+],
+"future": "2026年11月に、造るお金の契約が結ばれました。"
+},
+"UP30": {
+"name": "計画・工事中の短い線（タンザニア）",
+"color": "#8a8aa8",
+"text": "線路を増やしたり、付けかえたり、近道を造ったりする計画と工事をまとめたものです。"
+},
+"abandoned railway Msagali - Hogoro": {
+"name": "ムサガリ〜ホゴロ線（落花生計画の線・廃止）",
+"color": "#a08a5a",
+"text": "第二次世界大戦のあとの、落花生を大きく育てる計画の鉄道です。",
+"src": [
+[
+"Rail transport in Tanzania - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Tanzania"
+]
+]
+},
+"abandoned railway Msagi - Hogoro": {
+"name": "そのほかの廃線（タンザニア）",
+"color": "#8a8078",
+"text": "短い廃線をまとめたものです。"
+},
+"rail": {
+"name": "短い線・近道の線（タンザニア）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+}
+},
+"stations": {
+"Dodoma": {
+"name": "ドドマ"
+},
+"Godegode": {
+"name": "ゴデゴデ"
+},
+"Gongo la Mboto": {
+"name": "ゴンゴ・ラ・ンボト"
+},
+"Gulwe": {
+"name": "グルウェ"
+},
+"Igandu": {
+"name": "イガンドゥ"
+},
+"Kamata": {
+"name": "カマタ"
+},
+"Kamata Kariakoo": {
+"name": "カマタ・カリアクー"
+},
+"Kidete": {
+"name": "キデテ"
+},
+"Kidugalo": {
+"name": "キドゥガロ"
+},
+"Kikombo": {
+"name": "キコンボ"
+},
+"Kikundi": {
+"name": "キクンディ"
+},
+"Kilosa": {
+"name": "キロサ"
+},
+"Kimamba": {
+"name": "キマンバ"
+},
+"Kinonko": {
+"name": "キノンコ"
+},
+"Kwala": {
+"name": "クワラ"
+},
+"Mikese": {
+"name": "ミケセ"
+},
+"Mkata": {
+"name": "ムカタ"
+},
+"Mkata Station": {
+"name": "ムカタ駅"
+},
+"Morogoro": {
+"name": "モロゴロ"
+},
+"Mpiji": {
+"name": "ンピジ"
+},
+"Munisagara": {
+"name": "ムニサガラ"
+},
+"Ngerengere": {
+"name": "ンゲレンゲレ"
+},
+"Ngeta": {
+"name": "ンゲタ"
+},
+"Pugu": {
+"name": "プグ"
+},
+"Ruvu": {
+"name": "ルヴ"
+},
+"Soga": {
+"name": "ソガ"
+},
+"Zuzu": {
+"name": "ズズ"
+},
+"Kigwe": {
+"name": "キグウェ"
+},
+"Bahi": {
+"name": "バヒ"
+},
+"Kintinku": {
+"name": "キンティンク"
+},
+"Makutupora": {
+"name": "マクトゥポラ"
+},
+"Makutopora": {
+"name": "マクトポラ"
+},
+"Saranda": {
+"name": "サランダ"
+},
+"Manyoni": {
+"name": "マニョニ"
+},
+"Aghondi": {
+"name": "アゴンディ"
+},
+"Itigi": {
+"name": "イティギ"
+},
+"Kazi-Kazi": {
+"name": "カジ・カジ"
+},
+"Karangazi": {
+"name": "カランガジ"
+},
+"Tura": {
+"name": "トゥラ"
+},
+"Malongwe": {
+"name": "マロングウェ"
+},
+"Goweko": {
+"name": "ゴウェコ"
+},
+"Igalula": {
+"name": "イガルラ"
+},
+"Itulu": {
+"name": "イトゥル"
+},
+"Tabora": {
+"name": "タボラ"
+},
+"Ilolanguru": {
+"name": "イロラングル"
+},
+"Mabama": {
+"name": "マバマ"
+},
+"Usoke": {
+"name": "ウソケ"
+},
+"Urambo": {
+"name": "ウランボ"
+},
+"Kaliua": {
+"name": "カリウア"
+},
+"Kombe": {
+"name": "コンベ"
+},
+"Usinge": {
+"name": "ウシンゲ"
+},
+"Nguruka": {
+"name": "ングルカ"
+},
+"Malagarasi": {
+"name": "マラガラシ"
+},
+"Uvinza": {
+"name": "ウヴィンザ"
+},
+"Kazuramimba": {
+"name": "カズラミンバ"
+},
+"Kalenge": {
+"name": "カレンゲ"
+},
+"Kasuku": {
+"name": "カスク"
+},
+"Kigoma": {
+"name": "キゴマ"
+},
+"Mwanza": {
+"name": "ムワンザ"
+},
+"Mwanza South": {
+"name": "ムワンザ・南"
+},
+"Fella": {
+"name": "フェラ"
+},
+"Mantare": {
+"name": "マンタレ"
+},
+"Bukwimba": {
+"name": "ブクインバ"
+},
+"Malya": {
+"name": "マリャ"
+},
+"Malampaka": {
+"name": "マランパカ"
+},
+"Seke": {
+"name": "セケ"
+},
+"Songwa": {
+"name": "ソングワ"
+},
+"Shinyanga": {
+"name": "シニャンガ"
+},
+"Isaka": {
+"name": "イサカ"
+},
+"Isaka Dry Port": {
+"name": "イサカ・ドライ港"
+},
+"Bukene": {
+"name": "ブケネ"
+},
+"Nkindu": {
+"name": "ンキンドゥ"
+},
+"Nzubaka": {
+"name": "ンズバカ"
+},
+"Kakola": {
+"name": "カコラ"
+},
+"Dar es Salaam Central station": {
+"name": "ダル・エス・サラーム・中央駅"
+},
+"New Central Railway Station": {
+"name": "ニュー・中央・鉄道駅"
+},
+"Old Central Railway Station": {
+"name": "旧・中央・鉄道駅"
+},
+"Morogoro SGR": {
+"name": "モロゴロ・SGR"
+},
+"Dodoma SGR": {
+"name": "ドドマ・SGR"
+},
+"Kisaki": {
+"name": "キサキ"
+},
+"Tunduma": {
+"name": "トゥンドゥマ"
+},
+"Mpemba": {
+"name": "ンペンバ"
+},
+"Vwawa": {
+"name": "ヴォワワ"
+},
+"Mlowo": {
+"name": "ムロウォ"
+},
+"Chikola": {
+"name": "チコラ"
+},
+"Idiga": {
+"name": "イディガ"
+},
+"Mbalizi": {
+"name": "ンバリジ"
+},
+"Mbeya": {
+"name": "ンベヤ"
+},
+"Uyole": {
+"name": "ウヨレ"
+},
+"Inyala": {
+"name": "イニャラ"
+},
+"Lumba": {
+"name": "ルンバ"
+},
+"Malamba": {
+"name": "マランバ"
+},
+"Ilongo": {
+"name": "イロンゴ"
+},
+"Igurusi": {
+"name": "イグルシ"
+},
+"Chimala": {
+"name": "チマラ"
+},
+"Msesule": {
+"name": "ムセスレ"
+},
+"Rujewa": {
+"name": "ルジェワ"
+},
+"Kangaga": {
+"name": "カンガガ"
+},
+"Wanging’mbe": {
+"name": "ワンギングンベ"
+},
+"Makambako": {
+"name": "マカンバコ"
+},
+"Mahongole": {
+"name": "マホンゴレ"
+},
+"Kitandalila": {
+"name": "キタンダリラ"
+},
+"Kiyowela": {
+"name": "キヨウェラ"
+},
+"Uchindile": {
+"name": "ウチンディレ"
+},
+"Kitete": {
+"name": "キテテ"
+},
+"Mpanga": {
+"name": "ンパンガ"
+},
+"Lumumwe": {
+"name": "ルムムウェ"
+},
+"Mlimba": {
+"name": "ムリンバ"
+},
+"Chita": {
+"name": "チタ"
+},
+"Ikule": {
+"name": "イクレ"
+},
+"Mngeta": {
+"name": "ムンゲタ"
+},
+"Mbingu": {
+"name": "ンビング"
+},
+"Ruipa": {
+"name": "ルイパ"
+},
+"Ifakara": {
+"name": "イファカラ"
+},
+"Kiberege": {
+"name": "キベレゲ"
+},
+"Mang’ula": {
+"name": "マングラ"
+},
+"Msolwa": {
+"name": "ムソロワ"
+},
+"Dar es Salaam": {
+"name": "ダル・エス・サラーム"
+},
+"Fuga": {
+"name": "フガ"
+},
+"Gwata": {
+"name": "グワタ"
+},
+"Kidunda": {
+"name": "キドゥンダ"
+},
+"Kifuru": {
+"name": "キフル"
+},
+"Kinyanguru": {
+"name": "キニャングル"
+},
+"Kipunguni B": {
+"name": "キプングニ・ブ"
+},
+"Kitunda": {
+"name": "キトゥンダ"
+},
+"Kwa Fundi Umeme": {
+"name": "クワ・フンディ・ウメメ"
+},
+"Kwa Limboa": {
+"name": "クワ・リンボア"
+},
+"Lumo (Kigilagila)": {
+"name": "ルモ"
+},
+"Magnus Secondary": {
+"name": "マグヌス・二次線"
+},
+"Majohe": {
+"name": "マジョヘ"
+},
+"Matambwe": {
+"name": "マタンブウェ"
+},
+"Moshi Bar": {
+"name": "モシ・バー"
+},
+"Mwakanga": {
+"name": "ムワカンガ"
+},
+"Mzenga": {
+"name": "ムゼンガ"
+},
+"Songosongo": {
+"name": "ソンゴソンゴ"
+},
+"Veta": {
+"name": "ヴェタ"
+},
+"Yombo": {
+"name": "ヨンボ"
+},
+"Ugalla": {
+"name": "ウガラ"
+},
+"Ndui": {
+"name": "ンドゥイ"
+},
+"Tabata Mwananchi": {
+"name": "タバタ・ムワナンチ"
+},
+"Moshi": {
+"name": "モシ"
+},
+"Arusha": {
+"name": "アルーシャ"
+},
+"Kikuletwa": {
+"name": "キクレトワ"
+},
+"Usa River, Arusha": {
+"name": "ウサ・リバー・アルーシャ"
+},
+"Kangeme": {
+"name": "カンゲメ"
+},
+"Lumbe": {
+"name": "ルンベ"
+},
+"Usinga": {
+"name": "ウシンガ"
+},
+"Uyumbu": {
+"name": "ウユンブ"
+},
+"Mpanda": {
+"name": "ンパンダ"
+},
+"Puma": {
+"name": "プマ"
+},
+"Singida": {
+"name": "シンギダ"
+},
+"Kahe": {
+"name": "カヘ"
+},
+"Kisangiro": {
+"name": "キサンギロ"
+},
+"Lembeni": {
+"name": "レンベニ"
+},
+"Ikungi": {
+"name": "イクンギ"
+},
+"Same": {
+"name": "セーム"
+},
+"Issuna": {
+"name": "イスナ"
+},
+"Makanya": {
+"name": "マカニャ"
+},
+"Hedaru": {
+"name": "ヘダル"
+},
+"Bwiko": {
+"name": "ブウィコ"
+},
+"Mkomazi": {
+"name": "ムコマジ"
+},
+"Mkumbara": {
+"name": "ムクンバラ"
+},
+"Mazinde": {
+"name": "マジンデ"
+},
+"Mombo": {
+"name": "モンボ"
+},
+"Makuyuni": {
+"name": "マクユニ"
+},
+"Maurui": {
+"name": "マウルイ"
+},
+"Korogwe": {
+"name": "コログウェ"
+},
+"Mnyusi": {
+"name": "ムニュシ"
+},
+"Buguruni Mny Mnyamani": {
+"name": "ブグルニ・ムニ・ムニャマニ"
+},
+"Kidomole": {
+"name": "キドモレ"
+},
+"Kihuhwi": {
+"name": "キフフイ"
+},
+"Matipwili Village": {
+"name": "マティプイリ・ヴィレッジ"
+},
+"Mtambani Train Stop": {
+"name": "ムタンバニ・トレイン・ストップ"
+},
+"Muheza": {
+"name": "ムヘザ"
+},
+"Mvave": {
+"name": "ムヴァヴェ"
+},
+"Ngomeni": {
+"name": "ンゴメニ"
+},
+"Pongwe": {
+"name": "ポングウェ"
+},
+"Tabata Matumbi": {
+"name": "タバタ・マトゥンビ"
+},
+"Tanga": {
+"name": "タンガ"
+},
+"Tengeni, Muheza": {
+"name": "テンゲニ・ムヘザ"
+},
+"Ubungo Maziwa": {
+"name": "ウブンゴ・マジワ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（タンザニア）",
+"radius": 2.5,
+"other": "名前の登録がない鉄道（タンザニア）",
+"cities": [
+[
+"タンガ〜モシ〜アルーシャ線（ウサンバラ線）",
+38.8,
+-5.2
+],
+[
+"タンガ〜モシ〜アルーシャ線（ウサンバラ線）",
+38.0,
+-4.6
+],
+[
+"タンガ〜モシ〜アルーシャ線（ウサンバラ線）",
+37.4,
+-3.5
+],
+[
+"タンガ〜モシ〜アルーシャ線（ウサンバラ線）",
+36.8,
+-3.4
+],
+[
+"タンガ〜モシ〜アルーシャ線（ウサンバラ線）",
+38.5,
+-5.6
+],
+[
+"タボラ〜ムワンザ・ムパンダ線など、中央線の支線",
+33.0,
+-3.3
+],
+[
+"タボラ〜ムワンザ・ムパンダ線など、中央線の支線",
+32.9,
+-4.2
+],
+[
+"タボラ〜ムワンザ・ムパンダ線など、中央線の支線",
+31.5,
+-6.0
+],
+[
+"タボラ〜ムワンザ・ムパンダ線など、中央線の支線",
+32.0,
+-5.5
+],
+[
+"タボラ〜ムワンザ・ムパンダ線など、中央線の支線",
+34.7,
+-5.2
+]
+]
+},
+{
+"match": "名前の登録がない廃線（タンザニア）",
+"radius": 1.5,
+"other": "名前の登録がない廃線（タンザニア）",
+"cities": [
+[
+"ムトワラ〜ナチングウェア線（落花生計画の線）",
+39.5,
+-10.2
+],
+[
+"ムトワラ〜ナチングウェア線（落花生計画の線）",
+38.8,
+-10.4
+],
+[
+"ムトワラ〜ナチングウェア線（落花生計画の線）",
+39.7,
+-10.0
+]
+]
+}
+]
+}

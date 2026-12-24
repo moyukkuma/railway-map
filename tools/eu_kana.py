@@ -509,6 +509,92 @@ def bulgarian(q):
     m=re.match(r'(?:бул\.|ул\.|пл\.|ж\.к\.|жк|булевард|улица|площад|МБАЛ|Стадион)\s*(.+)$',q);q=m[1]+' '+re.match(r'\S+?(?=\s|$|(?<=\.))',q)[0].rstrip('.') if m else q
     return simple(q,XBG,bgk,'[а-яА-Я]')
 TL+=['環状通り','海水浴場','街道','大通り'];
+
+# ---- アフリカ・中東など（英語・フランス語・ポルトガル語・アラビア語のつづりが混ざる所） ----
+XF=_t("""Souk=スーク|Saida=サイダ|Saïda=サイダ|Dubreucq=デュブルク|Kef=ケフ|Ksar=クサール|Kebir=ケビール|Nador=ナドール|Taza=タザ|Hai=地区|Haï=地区|Hay=地区|Cité=シテ|Ras=ラース|Oum=ウム|Boumerdès=ブーメルデス|Boumediene=ブーメディエン|Boumédiène=ブーメディエン|Houari=ウアリ|Tizi=ティジ|Ouzou=ウズ|Touggourt=トゥグルト|Didouche=ディドゥシュ|DIDOUCHE=ディドゥシュ|Mourad=ムラド|MOURAD=ムラド|BEN=ベン|LAID=ライド|LARBI=ラルビ|KRIM=クリム|MED=モハメド|SAID=サイド|SAAL=サール|LES=|Les=|les=|Campus=キャンパス|Carrières=採石場|Cascade=滝|Ceinture=環状線|Centrales=発電所|Civile=市民|Cliniques=病院|Clubs=クラブ|Colonel=大佐|Docteur=博士|Droit=法学部|Eiffel=エッフェル|Fatima=ファーティマ|Financière=金融|Forces=軍|Frères=兄弟|frères=兄弟|Garage=車庫|Glacière=グラシエール|Hauts=オー|Plateaux=プラトー|Horloges=時計|Trois=3|Hôpitaux=病院|Institut=研究所|Libération=解放|Littoral=海岸|Maintenance=整備場|Marchandise=貨物|Maternité=産院|Médecine=医学部|Méditerranée=地中海|Nationale=国立|Opéra=オペラ|Panoramique=パノラミック|Physique=物理|Pépinière=苗園|Protection=防災|Résistance=レジスタンス|Routière=バスターミナル|routière=バスターミナル|Gare Routière=バスターミナル|Russie=ロシア|Salamandre=サラマンドル|Soleil=太陽|Sportive=スポーツ|Sports=スポーツ|Sûreté=警察|Technopark=テクノパーク|Tennis=テニス|Tombeau=墓|Train=列車|Tramway=路面電車|Transport=交通|Universitaire=大学|universitaire=大学|Victoire=勝利|Vitesse=速度|Voie=線路|voie=線路|Volontaire=ヴォロンテール|Zenith=ゼニット|cargaison=貨物|cimenterie=セメント工場|construction=工事中|industrielle=工業|juillet=7月|mai=5月|l'Oasis=オアシス|L'Hermitage=エルミタージュ|L'environnement=環境|l'Air=空軍|d'Alger=アルジェ|pharmacie=薬局|port=港|retour=帰り|viaduc=高架橋|vue=ヴュ|ferree=鉄道|ferrée=鉄道|ferroviaire=鉄道|fer=フェール|ligne=線|France=フランス|French=フレンチ|Milan=ミラノ|Projet=計画|Retour=帰り|Médina=メディナ|Medina=メディナ|Tangier=タンジェ|Tanger=タンジェ|International=国際|international=国際|Maraîchers=野菜農園|Construction=工事|Junkville=ジャンクヴィル|Limete=リメテ|Pointe=ポワント|Noire=ノワール|Louise=ルイーズ|Colobane=コロバン|Rufisque=リュフィスク|Ateliers=アトリエ|Atelier=アトリエ|Chemin=シュマン|Chemins=シュマン|Fer=フェール|Ancien=旧|Ancienne=旧|Anciens=旧|Cité=シテ|Université=大学|Bibliothèque=図書館|Abattoirs=食肉処理場|Administrative=行政|Algeria=アルジェリア|Armée=軍|Aérogare=空港ターミナル|Aeroport=空港|Bataille=バタイユ|Beauséjour=ボーセジュール|Belle=ベル|Bifurcation=分岐点|Cimenterie=セメント工場|Construction=工事|Lac=湖|Mall=モール|Croisement=交差|Côte=海岸|Triage=操車場|Voyageurs=旅客|Marchandises=貨物|Ville=ヴィル|Vieux=旧|Vieille=旧|Nouveau=新|Nouvelle=新|Nouveaux=新|Rouge=ルージュ|Blanc=ブラン|Blanche=ブランシュ|Noir=ノワール|Vert=ヴェール|Bleu=ブルー|Saint=サン|Sainte=サント|Place=広場|Palais=宮殿|Justice=司法|Jardin=庭園|Jardins=庭園|Parc=公園|Quartier=地区|Faculté=学部|Facultés=学部|Lycée=高校|École=学校|Ecole=学校|Grande=グランド|Grand=グラン|Petit=プティ|Petite=プティット|Rue=通り|Boulevard=大通り|Bd=大通り|Ligne=線|Zone=地区|Industrielle=工業|Résidence=住宅|Résidences=住宅|Cimetière=墓地|Église=教会|Mosquée=モスク|Musée=博物館|Théâtre=劇場|Poste=郵便局|Plage=浜|Mer=海|Rivière=川|Fleuve=川|Colline=丘|Forêt=森|Carrière=採石場|Usine=工場|Dépôt=車庫|Entrée=入口|Sortie=出口|Polyclinique=総合病院|Clinique=病院|Préfecture=県庁|Wilaya=県庁|Hôtel=ホテル|Tour=塔|Tours=塔|Phare=灯台|Indépendance=独立|République=共和国|Liberté=自由|Nations=国連|Unies=|Martyrs=殉難者|Mohamed=モハメド|Mohammed=モハメド|Ahmed=アハメド|Abdelkader=アブデルカーデル|Abdelaziz=アブデルアジズ|Bou=ブー|bou=ブー|Aïn=アイン|Aîn=アイン|AIN=アイン|Ain=アイン|Oued=ウェド|OUED=ウェド|Hassi=ハシ|Belkacem=ベルカセム|Ali=アリ|Hassan=ハッサン|Hussein=フセイン|Casa=カサ|Sud=南|Nord=北|Mall=モール|Internationale=国際|International=国際|Railway=鉄道|du=デュ|aux=オ|sur=シュル|sous=スー|Extension=延伸|Provisoire=仮|Technologie=技術|Technologies=技術|Affaires=ビジネス|Center=センター|City=シティ|Louis=ルイ|Jean=ジャン|Beau=ボー|Bassin=バッサン|Rose=ローズ|Port=港|Hill=ヒル|Curepipe=キュールピップ|Vacoas=ヴァコア|Phoenix=フェニックス|Quatre=カトル|Bornes=ボルヌ|Barkly=バークリー|Coromandel=コロマンデル|Ebène=エベーヌ|Réduit=レデュイ|Cybercity=サイバーシティ|Trianon=トリアノン|Floreal=フロレアル|Floréal=フロレアル|Pailles=パイユ|Richelieu=リシュリュー|Franceville=フランスヴィル|Libreville=リーブルヴィル|Guinéen=ギニア|Orangers=オレンジ|Oranger=オレンジ|Oliviers=オリーブ|Pins=松|Palmiers=やし|Fontaine=噴水|Hippodrome=競馬場|Sportif=スポーツ|Complexe=センター|Stade=スタジアム|Piscine=プール|Foire=見本市|Exposition=展示|Commissariat=警察署|Mairie=市役所|Tribunal=裁判所|Fusillés=銃殺された人たち|Moulin=水車|Usines=工場|Ruisseau=リュイソー|Bananiers=バナニエ|Caroubier=カルビエ|Mimouni=ミムーニ|Cinq=5|Trois=3|Deux=2|Mai=5月|Juillet=7月|Novembre=11月|Mars=3月|Juin=6月|Janvier=1月|Décembre=12月|Août=8月|Septembre=9月|Octobre=10月|Avril=4月|Février=2月""")
+XA=_t("""Van=ファン|Alpha=アルファ|Botha=ボータ|Bothas=ボータズ|Sky=スカイ|Fairy=フェアリー|Oasis=オアシス|Pinetown=パインタウン|Marseilles=マルセイユ|Roux=ルー|Rouxville=ルーヴィル|Marais=マレ|Piet=ピート|Pieter=ピーター|Petrus=ペトルス|Britten=ブリテン|Highlands=ハイランズ|Greenlands=グリーンランズ|Redlands=レッドランズ|Headlands=ヘッドランズ|Grasslands=グラスランズ|Pinelands=パインランズ|Foxhill=フォックスヒル|Oakhill=オークヒル|Fernhill=ファーンヒル|Kingshill=キングスヒル|Muthill=ムットヒル|Carthill=カートヒル|Blackhill=ブラックヒル|Hillcrest=ヒルクレスト|Thornhill=ソーンヒル|Thornville=ソーンヴィル|Thornwood=ソーンウッド|Thorngrove=ソーングローブ|Hermitage=ハーミテージ|Hercules=ハーキュリーズ|Horseshoe=ホースシュー|Robertson=ロバートソン|Cottondale=コットンデール|Connaught=コノート|Umhlanga=ウムシュランガ|Bethlehem=ベスレヘム|Rust=ルスト|Die=ディー|Diep=ディープ|Koster=コスター|Klerk=クラーク|Rubbervale=ラバーヴェール|Fourteen=フォーティーン|Glencoe=グレンコー|Ladysmith=レディスミス|Harrismith=ハリスミス|Emmaus=エマウス|Kliptown=クリップタウン|Geduld=ヘドゥルト|Drummond=ドラモンド|Express=急行|Museum=博物館|Mossel=モッセル|Durban=ダーバン|Paarl=パール|Beaufort=ボーフォート|Said=サイド|Saïd=サイド|Klerksdorp=クラークスドープ|Kairouan=ケルアン|Germiston=ジャーミストン|Simons=サイモンズ|Pointe=ポワント|Noire=ノワール|Taourirt=タウリルト|Vereeniging=フェリーニヒング|Springs=スプリングス|Bellville=ベルヴィル|Queenstown=クイーンズタウン|Suef=スエフ|Souef=スエフ|Kolwezi=コルウェジ|Mwanza=ムワンザ|Matruh=マトルーフ|Obeid=オベイド|Thiès=ティエス|Bejaïa=ベジャイア|Béjaïa=ベジャイア|Ngaoundéré=ンガウンデレ|Hluhluwe=シュルシュルウェ|Station=駅|station=駅|Gare=駅|gare=駅|Railway=鉄道|Junction=ジャンクション|Jct=ジャンクション|Terminus=ターミナル|Terminal=ターミナル|Halt=停留所|Halte=停留所|Airport=空港|Aéroport=空港|Port=港|Harbour=港|University=大学|Université=大学|Hospital=病院|Hôpital=病院|Stadium=スタジアム|Stade=スタジアム|Road=通り|Rd=通り|Street=通り|Avenue=大通り|Square=広場|Place=広場|Marché=市場|Market=市場|Central=中央|Centrale=中央|Centre=中心|North=北|Nord=北|South=南|Sud=南|East=東|Est=東|West=西|Ouest=西|New=ニュー|Old=旧|Siding=側線|Yard=操車場|Mine=鉱山|Mines=鉱山|Bridge=橋|Pont=橋|Lake=湖|de=ド|du=デュ|des=デ|la=ラ|le=ル|Le=ル|La=ラ|et=・|and=・|of=オブ|Al=アル|El=エル|al=アル|el=エル|Ain=アイン|Sidi=シディ|Beni=ベニ|Bir=ビル|Abu=アブー|Abou=アブー|Bab=バブ|Kafr=カフル|Tel=テル|Tell=テル|Ville=市内|City=シティ|Town=タウン|Hill=ヒル|Park=パーク|Bay=ベイ|River=リバー|Saint=サン|St=セント|km=km|Km=km|PK=PK|Cairo=カイロ|Alexandria=アレクサンドリア|Giza=ギザ|Aswan=アスワン|Luxor=ルクソール|Suez=スエズ|Ismailia=イスマイリア|Mansoura=マンスーラ|Tanta=タンタ|Damanhur=ダマンフール|Asyut=アシュート|Sohag=ソハーグ|Qena=ケナ|Minya=ミニヤ|Khartoum=ハルツーム|Atbara=アトバラ|Halfa=ハルファ|Tunis=チュニス|Tunisie=チュニス|Sfax=スファックス|Sousse=スース|Gabès=ガベス|Gabes=ガベス|Alger=アルジェ|Algiers=アルジェ|Oran=オラン|Constantine=コンスタンティーヌ|Annaba=アンナバ|Casablanca=カサブランカ|Casa=カサ|Rabat=ラバト|Tanger=タンジェ|Fès=フェズ|Meknès=メクネス|Marrakech=マラケシュ|Kénitra=ケニトラ|Oujda=ウジダ|Agadir=アガディール|Nairobi=ナイロビ|Mombasa=モンバサ|Kampala=カンパラ|Kisumu=キスム|Nakuru=ナクル|Dar=ダル|es=エス|Salaam=サラーム|Dodoma=ドドマ|Arusha=アルーシャ|Moshi=モシ|Lagos=ラゴス|Ibadan=イバダン|Abuja=アブジャ|Kano=カノ|Kaduna=カドゥナ|Accra=アクラ|Kumasi=クマシ|Takoradi=タコラディ|Abidjan=アビジャン|Bouaké=ブアケ|Ouagadougou=ワガドゥグー|Dakar=ダカール|Bamako=バマコ|Conakry=コナクリ|Douala=ドゥアラ|Yaoundé=ヤウンデ|Libreville=リーブルヴィル|Brazzaville=ブラザヴィル|Kinshasa=キンシャサ|Matadi=マタディ|Lubumbashi=ルブンバシ|Luanda=ルアンダ|Lobito=ロビト|Benguela=ベンゲラ|Huambo=ウアンボ|Lusaka=ルサカ|Livingstone=リビングストン|Kitwe=キトウェ|Ndola=ンドラ|Harare=ハラレ|Bulawayo=ブラワヨ|Hwange=ワンゲ|Victoria=ヴィクトリア|Falls=フォールズ|Beira=ベイラ|Maputo=マプト|Nampula=ナンプラ|Nacala=ナカラ|Blantyre=ブランタイヤ|Lilongwe=リロングウェ|Gaborone=ハボローネ|Francistown=フランシスタウン|Windhoek=ウィントフック|Walvis=ウォルビス|Swakopmund=スワコプムント|Lüderitz=リューデリッツ|Lüderitzbucht=リューデリッツブーフト|Tsumeb=ツメブ|Johannesburg=ヨハネスブルク|Pretoria=プレトリア|Cape=ケープ|Durban=ダーバン|Bloemfontein=ブルームフォンテーン|Kimberley=キンバリー|Mafikeng=マフィケン|Mahikeng=マヒケン|Soweto=ソウェト|Stellenbosch=ステレンボッシュ|Worcester=ウスター|Pietermaritzburg=ピーターマリッツバーグ|Ladysmith=レディスミス|Newcastle=ニューカッスル|Elizabeth=エリザベス|Gqeberha=ケベハ|London=ロンドン|Richards=リチャーズ|Polokwane=ポロクワネ|Mbombela=ンボンベラ|Sandton=サントン|Rosebank=ローズバンク|Hatfield=ハットフィールド|Midrand=ミッドランド|Centurion=センチュリオン|Kruger=クルーガー|Krugersdorp=クルーガーズドープ|Umlazi=ウムラジ|KwaMashu=クワマシュ|Khayelitsha=カエリチャ|Antananarivo=アンタナナリボ|Toamasina=トアマシナ|Fianarantsoa=フィアナランツォア|Manakara=マナカラ|Addis=アディス|Ababa=アベバ|Djibouti=ジブチ|Dire=ディレ|Dawa=ダワ|Asmara=アスマラ|Massawa=マッサワ|Mekele=メケレ|Nouadhibou=ヌアディブー|Zouérat=ズエラット|Freetown=フリータウン|Monrovia=モンロビア|Lomé=ロメ|Cotonou=コトヌー|Porto=ポルト|Novo=ノヴォ|Tripoli=トリポリ|Benghazi=ベンガジ""")
+_AC2=str.maketrans('áàâäãåéèêëíìîïóòôöõúùûüçñýÿšžčģāēīōūḥṭḍṣẓ',  'aaaaaaeeeeiiiiooooouuuucnyyszcgaeiouhtdsz')
+def _gen(w,m):
+    if w.isupper() and 1<len(w)<5: return w      # 略号はそのまま
+    w=w.lower().replace('aï','aj').replace('oï','oj');w=re.sub('é(?=e?s?$)','E',w.replace('ñ','N').replace('ç','$')).translate(_AC2)
+    w=re.sub("[’'ʿʾ`]",'',w)
+    if m in('fr','ar'):
+        R=[('aj(?=[aeiou])','aj'),('aj','a%'),('oj','o%'),('eur(?![aeiou])','ur'),('oua','wa'),('oue(?!$)','we'),('oui','wi'),('ou','u'),('eau$|eau','o'),('au','o'),('ai(?=[^aeiou]|$)','e'),('tch','C'),('sch|ch|sh','S'),('dj','Z'),('gn','N'),('qu','k'),('gu(?=[ei])','G'),('g(?=[eiy])','Z'),('c(?=[eiy])','$'),('ph','f'),('kh','h'),('gh','G'),('th','t'),('dh','z')]
+        if m=='fr': R+=[('(?<=[^aeiou])e$','_'),('(?<=[bcdfgjklmnpqrtvzS])s$',''),('(?<=[aeiou])s$','s')]
+    else:
+        R=[('hl','Sl'),('sch','sk'),('tsh|tch|ch','C'),('sh','S'),('oo','U'),('ee','I'),('ou','u'),('ph','p' if m=='za' else 'f'),('kh','k'),('gh','G'),('th','t'),('dh','d'),('bh','b'),('ck','k'),('c(?=[eiy])','$'),('qu','kw'),('gc|nq|[cq]','k'),('tj','C')]
+    for a,b in R: w=re.sub(a,b,w)
+    w=w.replace('E','e').replace('c','k');w=re.sub('^([mkbtl])w(?=[aeio])',r'\1uw',w)
+    for a,b in (('ng(?=[aeiou])','ng'),('ny(?=[aeiou])','N'),('ts','c'),('dz','z'),('(?<=[aeiou])h$',''),('ah$','a'),('j','Z'),('y(?=[aeiou])','j'),('y','i'),('x','ks'),('q','k'),('G','g'),('[$]','s'),('%','i'),('_','')): w=re.sub(a,b,w)
+    L=[]
+    for c in re.sub(r'([bcdfgklmnprstvzZSC])\1',r'\1',w):
+        if c=='U': L.append(('u',1,0))
+        elif c=='I': L.append(('i',1,0))
+        elif c in 'aeiou': L.append((c,0,0))
+        elif c in ROW: L.append(c)
+    r=syl(L,'x');return re.sub('ニュ$|ニュ(?=[^ァ-ョー])','ニ',r)
+_EN=None
+def _en(w):
+    global _EN
+    if _EN is None:
+        import uk_kana;_EN=dict(uk_kana.D)
+        f=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/en-places.txt'
+        for l in open(f):
+            if l[0]!='#':
+                for a in l.strip().split('|'):
+                    if '=' in a: _EN.setdefault(*a.split('=',1))
+    return _EN.get(w)
+XAR=_t("""محطة=駅|المحطة=駅|سيدي=シディ|عين=アイン|بئر=ビル|بير=ビル|بني=ベニ|أبو=アブー|ابو=アブー|بو=ブー|أم=ウンム|كفر=カフル|تل=タル|الجديدة=アル・ジャディーダ|الجديد=ジャディード|الجامعة=大学|جامعة=大学|المستشفى=病院|مستشفى=病院|المطار=空港|مطار=空港|الميناء=港|ميناء=港|ساحة=広場|شارع=通り|نهج=通り|حي=地区|الحي=地区|مدينة=市|الجمهورية=共和国|الحرية=自由|الاستقلال=独立|السلام=サラーム|الثورة=革命|تونس=チュニス|القاهرة=カイロ|الإسكندرية=アレクサンドリア|بغداد=バグダード|البصرة=バスラ|دمشق=ダマスカス|حلب=アレッポ|مكة=メッカ|الرياض=リヤド|محمد=ムハンマド|عبد=アブド|الله=アッラー|بن=ベン|ابن=イブン|الشمالية=北|الجنوبية=南|الشرقية=東|الغربية=西|المركزية=中央""")
+import os as _os
+ARN=dict(l.rstrip('\n').split('=',1) for l in open(_os.path.join(_os.path.dirname(__file__),'../src/ar-names.txt'),encoding='utf-8') if '=' in l and l[0]!='#')
+def arabic(q):
+    k=re.sub(r'\s*\[.*','',q,flags=re.S).strip()
+    if k in ARN: return ARN[k]
+    q=re.sub('[\u064b-\u0652\u0640]','',q);o=[]
+    for w in re.split(r'[\s\-–/_]+',q):
+        if not w: continue
+        r=XAR.get(w) or (None if re.search('[\u0600-\u06ff]',w) else w)
+        if not r: return None      # 母音が書かれないので、知らない語は読みを作らない
+        o.append(r)
+    if len(o)>1 and o[0] in('駅','大学','病院','空港','港','広場','通り','地区','市'): return '・'.join(o[1:])+o[0]
+    return '・'.join(o) or None
+_CM=None
+def _cmu(w):
+    """英語の発音辞書（pip install cmudict）にある語か、英語らしい終わり方の語"""
+    global _CM
+    if _CM is None:
+        import cmudict;_CM=set(cmudict.dict())
+    l=w.lower().replace('’',"'");return len(l)>2 and (l in _CM or l[-2:]=="'s" and l[:-2] in _CM or bool(re.search('(?:.{3}(?:ton|ville|field|wood|vale|view|dale|town|ford|brook|worth|land|lands|hurst|mead|stone|side|cliffe?|ridge|heath|haven|ington|combe|grove|leigh|hill|moor|bourne|burn|glen|mere)|^glen.+|^mc.+|^fort.+)$',l)))
+def _ew(w):
+    import en_kana;r=en_kana.word(w)
+    for a,b,c in (('dale','ダ[ーァ]*[ルレ]$','デール'),('vale','[バヴ]ァ?ー?ル$','ヴェール'),('grove','グルーブ$','グローブ')):
+        if w.endswith(a): r=re.sub(b,c,r)
+    return r
+def africa(q,m='en'):
+    """m: en 英語 za 南アフリカ fr フランス語 ar アラビア語のローマ字 pt ポルトガル語"""
+    q=re.split(r'\s+/\s+|\s*;\s*',q)[0];q=re.sub(r'\(.*?\)|\[.*?\]','',q).strip()
+    if re.search('[\u0600-\u06ff]',q):
+        l=re.sub('[\u0600-\u06ff][\u0600-\u06ff\\s/|()-]*','',q).strip(' -/')
+        if not re.search('[A-Za-z]{3}',l): return None
+        q=l
+    if re.search('[\u1200-\u137f]',q): return None
+    if m=='pt': return portug(q)
+    k=re.fullmatch(r'(?i)(?:p\.?k\.?|km)\.? ?(\d+(?:[.,]\d+)?)|(\d+(?:[.,]\d+)?) ?km',q)
+    if k: return (k[1] or k[2])+'km地点'
+    q=_pre(q,"Gare|Halte|Station|Aéroport|Port|Hôpital|Université|Stade|Marché|Pont|Place|Avenue") if m=='fr' else q
+    if m=='fr' and re.match("(?:[A-ZÉ][a-zéèêëïîôûç'-]+ ?){1,3}$",q) and re.search("ville$|court$|mont$|fontaine$|bourg$|Saint",q): return fr(q)
+    def f(w):
+        if m=='fr' and (w in XF or w.isupper() and w.capitalize() in XF): return XF.get(w) or XF.get(w.capitalize()) or ''
+        r=XA.get(w) or XA.get(w.capitalize() if w.isupper() else w)
+        if r: return r
+        if m in('en','za'):
+            r=_en(w) or _en(w.capitalize())
+            if r: return r
+            if m=='za' and re.search('hoek|rivier|water$|skop$|kop$|klip|puts?$|bosch?$|brug$|weg$|hout|[bl]lou|eeu|ieu|heuwel|lands[a-z]|doorn|wag$|drift?$|hoogte|spoor|(?<![aeo])(?:een|eel|oor|oord)$|^vry|^wel[gv]|^groot|^klein|^swart|^wit(?!b)|^rooi|^blesb|^drie|^eer|^vaal|kuil|kuilen|dal$|sig$|tjie|mans?kop|nek$|straat$|plaas$|jag|lust$|stroom$|vlakte$|eind$|hof$|wen[dt]$|geluk$|goed|duin|ryk',w.lower()) and not re.match('water',w.lower()): return nl(w)
+            if m=='za' and re.search('fontein$|burg$|dorp$|berg$|kraal$|rand$|spruit$|drif$|vlei$|bos$|kop$|laagte$|poort$|kloof$|stad$|rus$|oog$|pan$|ui|ij|uu|oe|aa|sk',w.lower()): return nl(w)
+            if _cmu(w) and (w[-1] not in 'aiou' or w.lower() in('extra','area')): return _ew(w)
+        return _gen(w,m)
+    return simple(re.sub(r"[’']",'',q.replace('–','-')),XA,f,"[A-Za-zÀ-žḀ-ỿ]")
 if __name__=='__main__':
     import random,sys
     random.seed(int(sys.argv[2]) if len(sys.argv)>2 else 3);R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'

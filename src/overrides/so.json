@@ -1,0 +1,42 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"モガディシュ〜ヴィッラブルッツィ鉄道（イタリア時代・廃止）": {
+"name": "モガディシュ〜ヴィッラブルッツィ鉄道（イタリア時代・廃止）",
+"color": "#9a7a5a",
+"text": "イタリアが造った、線路の幅950mmの鉄道です。第二次世界大戦の時に、線路がはずされてなくなりました。",
+"src": [
+[
+"Rail transport in Somalia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Somalia"
+]
+]
+}
+},
+"stations": {},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない廃線（ソマリア）",
+"radius": 2.0,
+"other": "名前の登録がない廃線（ソマリア）",
+"cities": [
+[
+"モガディシュ〜ヴィッラブルッツィ鉄道（イタリア時代・廃止）",
+45.2,
+2.2
+],
+[
+"モガディシュ〜ヴィッラブルッツィ鉄道（イタリア時代・廃止）",
+45.5,
+2.8
+]
+]
+}
+]
+}

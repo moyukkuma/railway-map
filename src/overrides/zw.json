@@ -1,0 +1,484 @@
+{
+"script": "en",
+"native": "現地の表記",
+"clipShrink": 0,
+"lines": {
+"ブラワヨ〜ワンゲ〜ヴィクトリアの滝線": {
+"name": "ブラワヨ〜ワンゲ〜ヴィクトリアの滝線",
+"color": "#2a7a4a",
+"text": "世界遺産の大きな滝へ行く、1904年に開業した線です。途中に、約114kmもまっすぐな区間があります。1905年にできた滝の前の橋をわたって、ザンビアへ続きます。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"ハラレのまわりの支線（チノイ・ザウィほか）": {
+"name": "ハラレのまわりの支線（チノイ・ザウィほか）",
+"color": "#8a7a4a",
+"text": "鉱山と農園の町へのびた線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Beitbridge–Bulawayo": {
+"name": "ブラワヨ〜ベイトブリッジ線",
+"color": "#5a7a9a",
+"text": "南アフリカへの近道として、1999年に開業した線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Beitbridge–Rutenga": {
+"name": "ルテンガ〜ベイトブリッジ線（南アフリカ方面）",
+"color": "#a04a5a",
+"text": "南アフリカへつなぐために、1974年に、とても短い期間で造られた線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Bulawayo–Harare railway": {
+"name": "ブラワヨ〜グウェル〜ハラレ線",
+"color": "#c0392b",
+"text": "2つの大きな街を結ぶ、1902年に全部がつながった線です。一部は電気になりましたが、いまは使われていません。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Chicualacuala–Gweru": {
+"name": "グウェル〜ルテンガ〜チクアラクアラ線（モザンビーク方面）",
+"color": "#8a5a3a",
+"text": "モザンビークの港マプトへ行く、1955年に開業した線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Harare–Mutare railway": {
+"name": "ハラレ〜ムタレ線（ベイラ方面）",
+"color": "#3a7aa0",
+"text": "モザンビークの港ベイラへつながる、1899年に開業した線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Mahikeng–Bulawayo": {
+"name": "ブラワヨ〜プラムツリー線（ボツワナ方面）",
+"color": "#6a5a9a",
+"text": "1897年にブラワヨへ着いた、国で最初の鉄道です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Mbizi–Chiredzi": {
+"name": "ムビジ〜チレジ線",
+"color": "#8a9a4a",
+"text": "さとうきびの農園へ行く線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Pretoria–Beit Bridge": {
+"name": "ルテンガ〜ベイトブリッジ線（南アフリカ方面）",
+"color": "#a04a5a",
+"text": "南アフリカへつなぐために、1974年に、とても短い期間で造られた線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Bannockburn–Zvishavane": {
+"name": "鉱山への支線（ジンバブエ）",
+"color": "#7a7a7a",
+"text": "クロムやアスベストの鉱山への線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Gweru–Masvingo railway": {
+"name": "グウェル〜マスヴィンゴ線",
+"color": "#7a8a4a",
+"text": "石の遺跡グレート・ジンバブエの近くの町へ行く線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Gweru–Shurugwi": {
+"name": "鉱山への支線（ジンバブエ）",
+"color": "#7a7a7a",
+"text": "クロムやアスベストの鉱山への線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+},
+"Harare–Shamva railway": {
+"name": "ハラレ〜ビンドゥラ〜シャムヴァ線",
+"color": "#8a7a3a",
+"text": "鉱山の町へ行く線です。",
+"src": [
+[
+"Rail transport in Zimbabwe - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Zimbabwe"
+]
+]
+}
+},
+"stations": {
+"Heany": {
+"name": "ヘアニ"
+},
+"Esigodini": {
+"name": "エシゴディニ"
+},
+"Mbalabala": {
+"name": "ンバラバラ"
+},
+"Stanmore": {
+"name": "スタンモア"
+},
+"Gwanda Train Crosing": {
+"name": "グワンダ・トレイン・クロシング"
+},
+"Mpopoma": {
+"name": "ンポポマ"
+},
+"Shangani": {
+"name": "シャンガニ"
+},
+"Somabhula": {
+"name": "ソマブラ"
+},
+"Gweru": {
+"name": "グウェル"
+},
+"Chegutu": {
+"name": "チェグトゥ"
+},
+"Harare": {
+"name": "ハラレ"
+},
+"Kadoma": {
+"name": "カドマ"
+},
+"Kwekwe": {
+"name": "クウェクウェ"
+},
+"Munyati": {
+"name": "ムニャティ"
+},
+"Norton": {
+"name": "ノートン"
+},
+"Mbizi": {
+"name": "ンビジ"
+},
+"Ngezi": {
+"name": "ンゲジ"
+},
+"Bannochburn": {
+"name": "バノッチバーン"
+},
+"Marondera": {
+"name": "マロンデラ"
+},
+"Macheke": {
+"name": "マチェケ"
+},
+"Headlands": {
+"name": "ヘッドランズ"
+},
+"Rusape": {
+"name": "ルサペ"
+},
+"Nyazura": {
+"name": "ニャズラ"
+},
+"Tsungwezi": {
+"name": "ツングウェジ"
+},
+"Odzi": {
+"name": "オジ"
+},
+"Plumtree": {
+"name": "プルムトリー"
+},
+"Marula": {
+"name": "マルラ"
+},
+"Figtree": {
+"name": "フィグトリー"
+},
+"Beitbridge": {
+"name": "ベイトブリッジ"
+},
+"Indiva": {
+"name": "インディヴァ"
+},
+"Lalapansi": {
+"name": "ララパンシ"
+},
+"Fairfield": {
+"name": "フェアフィールド"
+},
+"Masvingo": {
+"name": "マスヴィンゴ"
+},
+"Chartsworth": {
+"name": "チャーツワース"
+},
+"Zimuto": {
+"name": "ジムト"
+},
+"Mount Hampdon Junction": {
+"name": "マウント・ハンプドン・ジャンクション"
+},
+"Concession": {
+"name": "コンセッション"
+},
+"Glendale": {
+"name": "グレンデール"
+},
+"Bindura": {
+"name": "ビンドゥラ"
+},
+"Shamva": {
+"name": "シャムヴァ"
+},
+"Chinhoyi": {
+"name": "チンホイ"
+},
+"Maryland": {
+"name": "メリーランド"
+},
+"NRZ": {
+"name": "NRZ"
+},
+"Nyabira": {
+"name": "ニャビラ"
+},
+"Railway station": {
+"name": "鉄道駅"
+},
+"Hwange": {
+"name": "ワンゲ"
+},
+"Mutare": {
+"name": "ムタレ"
+},
+"Mvuma": {
+"name": "ムヴマ"
+},
+"Dete": {
+"name": "デテ"
+},
+"Gwaai": {
+"name": "グワアイ"
+},
+"Ingusi": {
+"name": "イングシ"
+},
+"Kennedy": {
+"name": "ケンネディー"
+},
+"Mpindo": {
+"name": "ンピンド"
+},
+"Ngamo": {
+"name": "ンガモ"
+},
+"Nyamandolovu": {
+"name": "ニャマンドロヴ"
+},
+"Sawmill": {
+"name": "ソーミル"
+},
+"Bulawayo": {
+"name": "ブラワヨ"
+},
+"Inyantue": {
+"name": "イニャントゥエ"
+},
+"Tshotanda": {
+"name": "チョタンダ"
+},
+"Lukosi": {
+"name": "ルコシ"
+},
+"Hwange - Thomson Junction": {
+"name": "ワンゲ・トムソン・ジャンクション"
+},
+"Dibangombie": {
+"name": "ディバンゴンビエ"
+},
+"Masuwe": {
+"name": "マスウェ"
+},
+"Deka": {
+"name": "デカ"
+},
+"Matetsi": {
+"name": "マテツィ"
+},
+"Zanguja": {
+"name": "ザングジャ"
+},
+"Maringove": {
+"name": "マリンゴヴェ"
+},
+"Luveve": {
+"name": "ルヴェヴェ"
+},
+"Banket": {
+"name": "バンケト"
+},
+"Grants": {
+"name": "グランツ"
+},
+"Umzibani": {
+"name": "ウムジバニ"
+},
+"Umgusa": {
+"name": "ウムグサ"
+},
+"Teakland": {
+"name": "ティークランド"
+},
+"Matupula": {
+"name": "マトゥプラ"
+},
+"Mlagisa": {
+"name": "ムラギサ"
+},
+"Guswini": {
+"name": "グスイニ"
+},
+"Ingwe": {
+"name": "イングウェ"
+},
+"Inthundla": {
+"name": "イントゥンドラ"
+},
+"Mukwa Siding": {
+"name": "ムクワ・側線"
+},
+"Malindi": {
+"name": "マリンディ"
+},
+"Nengasha": {
+"name": "ネンガシャ"
+},
+"Mambanje": {
+"name": "マンバンジェ"
+},
+"Nchokomela": {
+"name": "ンチョコメラ"
+},
+"Mbala": {
+"name": "ンバラ"
+},
+"Entuba": {
+"name": "エントゥバ"
+},
+"Sambawizi": {
+"name": "サンバウィジ"
+},
+"Lobangwe": {
+"name": "ロバングウェ"
+},
+"Kalala": {
+"name": "カララ"
+},
+"Mubiya": {
+"name": "ムビヤ"
+},
+"Jafuta": {
+"name": "ジャフタ"
+},
+"Victoria Falls": {
+"name": "ヴィクトリア・フォールズ"
+}
+},
+"dropStations": [],
+"assign": [],
+"drop": [],
+"addRaw": [],
+"near": [
+{
+"match": "名前の登録がない鉄道（ジンバブエ）",
+"radius": 2.5,
+"other": "名前の登録がない鉄道（ジンバブエ）",
+"cities": [
+[
+"ブラワヨ〜ワンゲ〜ヴィクトリアの滝線",
+28.0,
+-19.5
+],
+[
+"ブラワヨ〜ワンゲ〜ヴィクトリアの滝線",
+27.0,
+-18.7
+],
+[
+"ブラワヨ〜ワンゲ〜ヴィクトリアの滝線",
+26.2,
+-18.1
+],
+[
+"ハラレのまわりの支線（チノイ・ザウィほか）",
+30.3,
+-17.4
+],
+[
+"ハラレのまわりの支線（チノイ・ザウィほか）",
+30.2,
+-17.0
+],
+[
+"ハラレのまわりの支線（チノイ・ザウィほか）",
+31.5,
+-17.2
+],
+[
+"ハラレのまわりの支線（チノイ・ザウィほか）",
+32.5,
+-18.8
+]
+]
+}
+]
+}
