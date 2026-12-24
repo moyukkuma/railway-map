@@ -42,7 +42,7 @@ for r in JP:
                     if hi: X=[kks(hi)[0]]
                     elif en: X=[]
                     elif not c: X=[k]
-                    else: X=sorted({o[2] or kks(o[3])[0] for o in c})[:4]
+                    else: X=sorted({o[2] or kks(o[3])[0] for o in c if (o[0]<123)==(x<123)})[:4] or [k]
                     if r=='taiwan' and not en: X.append(''.join(lazy_pinyin(base(n) or n)))
                     if not en and hi: en=kks(hi)[0].capitalize()
                     if not en: g=1;st['guess']+=1
