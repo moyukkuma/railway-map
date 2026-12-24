@@ -59,7 +59,8 @@ def load(A):
     return T,bad
 SKIP='路面電車|地下鉄|モノレール|ケーブルカー|引込線|[Тт]рамва|ВСМ|ВСЖМ|[Уу]зкокол|УЖД|[Дд]етская|горизонт|отвал|тупик'
 AP='線と駅の位置はおおよそです。'
-RAW=[dict(r='rfe',name='大陸〜サハリン連絡線（セリヒン〜間宮海峡〜ヌィシ・計画と造りかけ）',operator='',color='#8a3a4a',status='planned',text='バム鉄道のセリヒンから、間宮海峡のいちばん狭い所（約7km）を渡って、サハリンのヌィシへつなぐ、約580kmの線の計画です。スターリンの命令で1950年に海の下のトンネルの工事が始まり、2万人をこえる人が働きましたが、1953年にスターリンが亡くなると止まりました。セリヒンからアムール川の岸まで敷かれた線路は、いまも一部が残っています。橋をかける計画が何度も発表されましたが、始まっていません。'+AP,src=[WP('Sakhalin Tunnel','Sakhalin%E2%80%93Hokkaido_Tunnel')],stations=[['セリヒン',[137.55,50.37]],['チョールヌィ・ムィス',[138.55,51.3]],['デ・カストリ付近',[140.6,51.55]],['ラザレフ岬',[141.52,52.2]],['ポギビ岬',[141.85,52.22]],['ヌィシ',[142.9,51.55]]]),
+RAW=[dict(r='rce',name='モスクワ・モノレール（終了）',operator='',color='#5a7ac0',status='abolished',text='博覧会場VDNKhのそばを走った約4.7kmのモノレールです。2004年に開業し、2025年に運転を終えました。'+AP,src=[WP('Moscow Monorail','Moscow_Monorail')],stations=[['ティミリャーゼフスカヤ',[37.5748,55.8186]],['ミラーシェンコフ通り',[37.5913,55.8219]],['テレツェントル',[37.6094,55.8221]],['アカデミカ・コロリョーヴァ通り',[37.6272,55.8218]],['ヴィスタヴォーチヌィ・ツェントル',[37.6384,55.8241]],['セルゲイ・エイゼンシュテイン通り',[37.645,55.8294]]]),
+dict(r='rfe',name='大陸〜サハリン連絡線（セリヒン〜間宮海峡〜ヌィシ・計画と造りかけ）',operator='',color='#8a3a4a',status='planned',text='バム鉄道のセリヒンから、間宮海峡のいちばん狭い所（約7km）を渡って、サハリンのヌィシへつなぐ、約580kmの線の計画です。スターリンの命令で1950年に海の下のトンネルの工事が始まり、2万人をこえる人が働きましたが、1953年にスターリンが亡くなると止まりました。セリヒンからアムール川の岸まで敷かれた線路は、いまも一部が残っています。橋をかける計画が何度も発表されましたが、始まっていません。'+AP,src=[WP('Sakhalin Tunnel','Sakhalin%E2%80%93Hokkaido_Tunnel')],stations=[['セリヒン',[137.55,50.37]],['チョールヌィ・ムィス',[138.55,51.3]],['デ・カストリ付近',[140.6,51.55]],['ラザレフ岬',[141.52,52.2]],['ポギビ岬',[141.85,52.22]],['ヌィシ',[142.9,51.55]]]),
 dict(r='rnw',name='北極圏の港への線「ベルコムール」北の延長とインディガ港線（計画）',operator='',color='#4a6a9a',status='planned',text='コミ共和国のソスノゴルスクから、バレンツ海の凍らない港インディガへ向かう、約600kmの計画の線です。北極海航路の荷物を運ぶために考えられていますが、工事は始まっていません。'+AP,src=[RW],stations=[['ソスノゴルスク',[53.88,63.6]],['ウスチ・ツィリマ付近',[52.2,65.4]],['インディガ',[48.7,67.7]]])]
 def main(rs):
     A={r:json.load(open(R+f'regions/{r}.osm.json')) for r in Z};pk='/tmp/ruways.pkl'
@@ -95,11 +96,12 @@ def main(rs):
         for l in X:
             for b in l['branches']:
                 for s in b['stations']:
-                    q=s.get('native') or s['name'];n=K(q)
+                    q=s.get('native') or s['name'];n={'Rassoloda':'ラッソロダ','Arsenyeva':'アルセーニエヴァ'}.get(q) or K(q)
+                    if r=='rkg' and re.search('[a-z]{3}',q): import eu_kana;n=eu_kana.polish(q.split('/')[0]) if 'Szcz' in q else eu_kana.german(q)
                     if n: S[q]=dict(name=n)
                     else: ng.add(q)
         tc=[t for t in TR];tm='(.*[Тт]рамва.*|.*登録がない(路面電車|ライトレール).*|\\d+: .*|2С|(Бештау|Белая ромашка|улица Георгиевская) - .*|.*(Маяковского|Западное кольцо).*)';ot=f'そのほかの路面電車（{Z[r]}）'
-        for t in tc: n=f'{t[0]}の路面電車';L[n]=dict(name=n,color=col(n),text=f'{t[0]}の街を走る路面電車です。'+t[3],src=[RT])
+        for t in tc: n=f'{t[0]}の路面電車';L[n]=dict(name=n,color=col(n),text=f'{t[0]}の街を走る路面電車です。'.replace('走る','走っていた' if '年に廃止されました' in t[3] else '走る')+t[3],src=[RT],**({'status':'dead'} if '年に廃止されました' in t[3] else {}))
         L[ot]=dict(name=ot,color='#8a5a4a',text='街の路面電車のうち、上のどれにも入らないものです。')
         bb=[q for l in X for p in l['paths'] for q in p['coords']];B=box(min(x for x,_ in bb),min(y for _,y in bb),max(x for x,_ in bb),max(y for _,y in bb))
         q=[k for l in X for k in [l.get('native') or l['name']] if k in sp or l.get('route') or '登録がない' in l['name'] and not re.search('登録がない(鉄道|計画)',l['name'])]+[t[0]+'の路面電車' for t in tc]+[ot]

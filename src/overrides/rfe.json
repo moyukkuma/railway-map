@@ -2761,7 +2761,7 @@
 "サンクトペテルブルク〜セストロレツク線": {
 "name": "サンクトペテルブルク〜セストロレツク線",
 "color": "#1a9379",
-"text": "フィンランド湾の海水浴場を通る線です。1870〜90年代に開業しました。1921年に、ソ連が捕まえた船の事件で知られるクロンシュタットの島が見えます。",
+"text": "フィンランド湾の海水浴場を通る線です。1870〜90年代に開業しました。途中から、1921年に水兵たちが反乱を起こした、クロンシュタットの島の方が見えます。",
 "src": [
 [
 "Russian Railways - Wikipedia",
@@ -3719,13 +3719,14 @@
 "コムソモリスク・ナ・アムーレの路面電車": {
 "name": "コムソモリスク・ナ・アムーレの路面電車",
 "color": "#219f8c",
-"text": "コムソモリスク・ナ・アムーレの街を走る路面電車です。1957年に開業し、2018年に廃止されました。",
+"text": "コムソモリスク・ナ・アムーレの街を走っていた路面電車です。1957年に開業し、2018年に廃止されました。",
 "src": [
 [
 "Trams in Russia - Wikipedia",
 "https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
 ]
-]
+],
+"status": "dead"
 },
 "ウラン・ウデの路面電車": {
 "name": "ウラン・ウデの路面電車",
@@ -4126,13 +4127,14 @@
 "ジェルジンスクの路面電車": {
 "name": "ジェルジンスクの路面電車",
 "color": "#71287a",
-"text": "ジェルジンスクの街を走る路面電車です。1933年に開業し、2015年に廃止されました。",
+"text": "ジェルジンスクの街を走っていた路面電車です。1933年に開業し、2015年に廃止されました。",
 "src": [
 [
 "Trams in Russia - Wikipedia",
 "https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
 ]
-]
+],
+"status": "dead"
 },
 "オルスクの路面電車": {
 "name": "オルスクの路面電車",
@@ -4192,13 +4194,14 @@
 "アルハンゲリスクの路面電車": {
 "name": "アルハンゲリスクの路面電車",
 "color": "#7d3e2f",
-"text": "アルハンゲリスクの街を走る路面電車です。1916年に開業した、世界でいちばん北の路面電車の1つでした。2004年に廃止されました。",
+"text": "アルハンゲリスクの街を走っていた路面電車です。1916年に開業した、世界でいちばん北の路面電車の1つでした。2004年に廃止されました。",
 "src": [
 [
 "Trams in Russia - Wikipedia",
 "https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
 ]
-]
+],
+"status": "dead"
 },
 "モスクワの路面電車": {
 "name": "モスクワの路面電車",
@@ -4225,13 +4228,14 @@
 "トヴェリの路面電車": {
 "name": "トヴェリの路面電車",
 "color": "#82502b",
-"text": "トヴェリの街を走る路面電車です。1901年に開業し、2018年に廃止されました。",
+"text": "トヴェリの街を走っていた路面電車です。1901年に開業し、2018年に廃止されました。",
 "src": [
 [
 "Trams in Russia - Wikipedia",
 "https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
 ]
-]
+],
+"status": "dead"
 },
 "スモレンスクの路面電車": {
 "name": "スモレンスクの路面電車",
@@ -4313,13 +4317,14 @@
 "イヴァノヴォの路面電車": {
 "name": "イヴァノヴォの路面電車",
 "color": "#659720",
-"text": "イヴァノヴォの街を走る路面電車です。1934年に開業し、2008年に廃止されました。",
+"text": "イヴァノヴォの街を走っていた路面電車です。1934年に開業し、2008年に廃止されました。",
 "src": [
 [
 "Trams in Russia - Wikipedia",
 "https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
 ]
-]
+],
+"status": "dead"
 },
 "ヤロスラヴリの路面電車": {
 "name": "ヤロスラヴリの路面電車",
@@ -4335,24 +4340,26 @@
 "リャザンの路面電車": {
 "name": "リャザンの路面電車",
 "color": "#722668",
-"text": "リャザンの街を走る路面電車です。1963年に開業し、2010年に廃止されました。",
+"text": "リャザンの街を走っていた路面電車です。1963年に開業し、2010年に廃止されました。",
 "src": [
 [
 "Trams in Russia - Wikipedia",
 "https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
 ]
-]
+],
+"status": "dead"
 },
 "ヴォロネジの路面電車": {
 "name": "ヴォロネジの路面電車",
 "color": "#993265",
-"text": "ヴォロネジの街を走る路面電車です。1926年に開業し、2009年に廃止されました。",
+"text": "ヴォロネジの街を走っていた路面電車です。1926年に開業し、2009年に廃止されました。",
 "src": [
 [
 "Trams in Russia - Wikipedia",
 "https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
 ]
-]
+],
+"status": "dead"
 },
 "クラスノダールの路面電車": {
 "name": "クラスノダールの路面電車",
@@ -4401,13 +4408,14 @@
 "シャフトゥイの路面電車": {
 "name": "シャフトゥイの路面電車",
 "color": "#269b56",
-"text": "シャフトゥイの街を走る路面電車です。1932年に開業し、2001年に廃止されました。",
+"text": "シャフトゥイの街を走っていた路面電車です。1932年に開業し、2001年に廃止されました。",
 "src": [
 [
 "Trams in Russia - Wikipedia",
 "https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
 ]
-]
+],
+"status": "dead"
 },
 "ヴォルゴグラードの路面電車": {
 "name": "ヴォルゴグラードの路面電車",
@@ -4434,13 +4442,14 @@
 "アストラハンの路面電車": {
 "name": "アストラハンの路面電車",
 "color": "#935438",
-"text": "アストラハンの街を走る路面電車です。1900年に開業し、2007年に廃止されました。",
+"text": "アストラハンの街を走っていた路面電車です。1900年に開業し、2007年に廃止されました。",
 "src": [
 [
 "Trams in Russia - Wikipedia",
 "https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
 ]
-]
+],
+"status": "dead"
 },
 "ピャチゴルスクの路面電車": {
 "name": "ピャチゴルスクの路面電車",
@@ -4478,13 +4487,14 @@
 "ノヴォロシースクの路面電車": {
 "name": "ノヴォロシースクの路面電車",
 "color": "#741e8f",
-"text": "ノヴォロシースクの街を走る路面電車です。1934年に開業し、1968年に廃止されました。",
+"text": "ノヴォロシースクの街を走っていた路面電車です。1934年に開業し、1968年に廃止されました。",
 "src": [
 [
 "Trams in Russia - Wikipedia",
 "https://en.wikipedia.org/wiki/List_of_town_tramway_systems_in_Russia"
 ]
-]
+],
+"status": "dead"
 },
 "そのほかの路面電車（ロシア極東）": {
 "name": "そのほかの路面電車（ロシア極東）",
@@ -4834,7 +4844,7 @@
 "name": "ケルデム"
 },
 "Rassoloda": {
-"name": "Rassoloda"
+"name": "ラッソロダ"
 },
 "Нижний Бестях": {
 "name": "ニジニー・ベスチャフ"
@@ -6793,7 +6803,7 @@
 "name": "40km地点"
 },
 "Arsenyeva": {
-"name": "Arsenyeva"
+"name": "アルセーニエヴァ"
 },
 "Автобаза": {
 "name": "アフトバザ"

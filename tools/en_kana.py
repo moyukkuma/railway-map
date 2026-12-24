@@ -7,6 +7,15 @@ X=dict(x.split('=') for x in '''Street=ストリート|St=ストリート|St.=�
 |San=サン|Francisco=フランシスコ|José=ノゼ|Jose=ノゼ|Santa=サンタ|Rosa=ローザ|Cruz=クルーズ|Clara=クララ|Oakland=オークランド|Berkeley=バークレー|Richmond=リッチモンド|Fremont=フリーモント|Millbrae=ミルブレー|Embarcadero=エンバーカデロ|Montgomery=モンゴメリー|Powell=パウエル|Civic=シビック|Mission=ミッション|Balboa=バルボア|Daly=デイリー|Colma=コルマ|Bruno=ブルーノ|Caltrain=カルトレイン|Berryessa=ベリエッサ|Milpitas=ミルピタス|Dublin=ダブリン|Pleasanton=プレザントン|Antioch=アンティオック|Pittsburg=ピッツバーグ|Concord=コンコード|Walnut=ウォルナット|Orinda=オリンダ|Rockridge=ロックリッジ|MacArthur=マッカーサー|Fruitvale=フルートベール|Coliseum=コロシアム|Leandro=レアンドロ|Hayward=ヘイワード|Palo=パロ|Alto=アルト|Mountain=マウンテン|View=ビュー|Sunnyvale=サニーベール|Cupertino=クパチーノ|Gilroy=ギルロイ|Mateo=マテオ|Redwood=レッドウッド|Menlo=メンロ|Burlingame=バーリンゲーム|Belmont=ベルモント|Hillsdale=ヒルズデール|Sacramento=サクラメント|Stockton=ストックトン|Napa=ナパ|Martinez=マルティネス|Fairfield=フェアフィールド|Suisun=スイスン|Vallejo=バレーホ|Petaluma=ペタルマ|Rafael=ラファエル|Larkspur=ラークスパー|Novato=ノバト|Wharf=ワーフ|Fisherman's=フィッシャーマンズ|Castro=カストロ|Judah=ジュダ|Taraval=タラバル|Noe=ノエ|Geary=ギアリー|Haight=ヘイト|Tenderloin=テンダーロイン|Chinatown=チャイナタウン|Moscone=モスコーニ|Alameda=アラメダ|Almaden=アルマデン|Alum=アラム|Diridon=ディリドン|Winchester=ウィンチェスター|Chynoweth=チャイノウェス|Contra=コントラ|Costa=コスタ|Del=デル|Norte=ノルテ|Pajaro=パハロ|Los=ロス|Gatos=ガトス|Altos=アルトス|Bayshore=ベイショア|Sunol=スノール|Niles=ナイルズ|Livermore=リバモア|Tracy=トレーシー|Lathrop=レイスロップ|Manteca=マンテカ|Lodi=ローダイ|Modesto=モデスト|Muni=ミュニ|Metro=メトロ
 |Auckland=オークランド|Wellington=ウェリントン|Christchurch=クライストチャーチ|Dunedin=ダニーデン|Hamilton=ハミルトン|Tauranga=タウランガ|Palmerston=パーマストン|Napier=ネーピア|Hastings=ヘイスティングス|Gisborne=ギズボーン|Whangārei=ファンガレイ|Whangarei=ファンガレイ|Invercargill=インバーカーギル|Bluff=ブラフ|Picton=ピクトン|Blenheim=ブレナム|Kaikōura=カイコウラ|Kaikoura=カイコウラ|Greymouth=グレイマウス|Westport=ウェストポート|Hokitika=ホキティカ|Timaru=ティマル|Oamaru=オアマル|Ashburton=アッシュバートン|Gore=ゴア|Levin=レビン|Masterton=マスタートン|Upper=アッパー|Hutt=ハット|Porirua=ポリルア|Johnsonville=ジョンソンビル|Rotorua=ロトルア|Taupo=タウポ|Taihape=タイハペ|Ohakune=オハクネ|Marton=マートン|Feilding=フィールディング|Stratford=ストラトフォード|Plymouth=プリマス|Thames=テムズ|Rolleston=ロールストン|Lyttelton=リトルトン|Newmarket=ニューマーケット|Britomart=ブリトマート|Penrose=ペンローズ|Swanson=スワンソン|Henderson=ヘンダーソン|Papakura=パパクラ|Pukekohe=プケコヘ|Arthur's=アーサーズ|Pass=パス|Otira=オティラ|Springfield=スプリングフィールド|Middlemarch=ミドルマーチ|Taieri=タイエリ|Kingston=キングストン|Featherston=フェザーストン|Carterton=カータートン|Kinleith=キンリース
 |Sydney=シドニー|Parramatta=パラマタ|Strathfield=ストラスフィールド|Redfern=レッドファーン|Burwood=バーウッド|Ashfield=アッシュフィールド|Newtown=ニュータウン|Circular=サーキュラー|Quay=キー|Wynyard=ウィンヤード|Martin=マーティン|Bondi=ボンダイ|Edgecliff=エッジクリフ|Kings=キングス|Cross=クロス|Chatswood=チャッツウッド|Hornsby=ホーンズビー|Epping=エッピング|Macquarie=マッコーリー|Castle=キャッスル|Rouse=ラウズ|Tallawong=タラワン|Bankstown=バンクスタウン|Sydenham=シデナム|Hurstville=ハーストビル|Sutherland=サザランド|Cronulla=クロヌラ|Wollongong=ウロンゴン|Kembla=ケンブラ|Penrith=ペンリス|Blacktown=ブラックタウン|Katoomba=カトゥーンバ|Lithgow=リスゴー|Campbelltown=キャンベルタウン|Macarthur=マッカーサー|Liverpool=リバプール|Cabramatta=カブラマッタ|Lidcombe=リッドカム|Auburn=オーバーン|Olympic=オリンピック|Central=セントラル|Newcastle=ニューカッスル|Gosford=ゴスフォード|Wyong=ワイオン|Maitland=メイトランド|Mascot=マスコット|Wolli=ウォーリー|Randwick=ランドウィック|Kingsford=キングスフォード|Dulwich=ダルウィッチ|Lilyfield=リリーフィールド|Lithgow=リスゴー|Glenfield=グレンフィールド|Leppington=レッピントン|Merrylands=メリーランズ|Granville=グランビル|Clyde=クライド|Kiama=カイアマ|Nowra=ナウラ|Bomaderry=ボマデリー|Moss=モス|Vale=ベール|Mittagong=ミッタゴン|Bowral=バウラル|Woy=ウォイ'''.replace('\n','').split('|'))
+import os
+_f=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/en-places.txt';PL2={};PL1={}
+def places():   # 北アメリカ・オーストラリアの地名の表を使う（make_am_overrides.py から呼ぶ）
+    for l in open(_f):
+        if l[0]!='#':
+            for x in l.strip().split('|'):
+                a,b=x.split('=',1);(PL2 if ' ' in a or '-' in a else PL1)[a]=b
+    global PR;PR=re.compile(r'(?<![A-Za-z])('+'|'.join(map(re.escape,sorted(PL2,key=len,reverse=True)))+')(?![A-Za-z])');X.update(PL1)
+PR=None
 _e=None;NS=set('Street|Avenue|Ave|St|Boulevard|Road'.split('|'))
 def mao(w):
     """マオリ語などのローマ字読み"""
@@ -38,6 +47,7 @@ def name(k,maori=False):
     q=re.sub(r'\b(West|East|W|E|North|South)\.? (\d+)(st|nd|rd|th) (Street|St)\b\.?',lambda m:{'W':'西','West':'西','E':'東','East':'東','North':'北','South':'南'}[m[1]]+m[2]+'丁目',q)
     q=re.sub(r'\b(\d+)(st|nd|rd|th) (Street|St)\b\.?',r'\1丁目',q);q=re.sub(r'\b(\d+)(st|nd|rd|th) (Avenue|Ave|Av)\b\.?',r'\1番街',q)
     for i,n in enumerate('First Second Third Fourth Fifth Sixth Seventh Eighth'.split(),1): q=re.sub(rf'\b{n} (Avenue|Ave)\b',f'{i}番街',q);q=re.sub(rf'\b{n} (Street|St)\b',f'{i}丁目',q)
+    if PR: q=PR.sub(lambda m:' '+PL2[m[1]]+' ',q).strip()
     q=re.sub(r'\bSt\.? (?=[A-Z])','セント ',q)
     if q in X: return X[q] or None
     o=[]
