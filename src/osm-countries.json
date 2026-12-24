@@ -852,8 +852,7 @@
   "url": "https://download.geofabrik.de/south-america/ecuador-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "areaStations": true,
-  "hold": true
+  "areaStations": true
  },
  "co": {
   "name": "コロンビア",
