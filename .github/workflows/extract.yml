@@ -14,12 +14,12 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -yq osmium-tool
           mkdir -p extract
           UA="railway-map import (github.com/moyukkuma/railway-map)"
-          for r in europe/france/guyane:Q3769; do
+          for r in north-america/mexico:Q96 central-america:Q774,Q242,Q792,Q783,Q811,Q800,Q804,Q241,Q790,Q786,Q766,Q778,Q244,Q754,Q763 north-america/us/puerto-rico:Q1183 europe/denmark:Q35,Q756617 europe/norway:Q20 europe/sweden:Q34 europe/finland:Q33 europe/estonia:Q191 europe/latvia:Q211 europe/lithuania:Q37 europe/moldova:Q217 europe/iceland:Q189 europe/cyprus:Q229 europe/isle-of-man:Q9676 europe/georgia:Q230 asia/armenia:Q399 asia/azerbaijan:Q227 asia/kazakhstan:Q232 asia/uzbekistan:Q265 asia/turkmenistan:Q874 asia/kyrgyzstan:Q813 asia/tajikistan:Q863 asia/mongolia:Q711 asia/afghanistan:Q889 asia/pakistan:Q843 asia/nepal:Q837 asia/iran:Q794 asia/iraq:Q796 asia/syria:Q858 asia/lebanon:Q822 asia/jordan:Q810 asia/israel-and-palestine:Q801,Q219060 asia/gcc-states:Q851,Q878,Q846,Q817,Q398,Q842 asia/yemen:Q805 africa/egypt:Q79 africa/sudan:Q1049 africa/libya:Q1016 africa/tunisia:Q948 africa/algeria:Q262 africa/morocco:Q1028 africa/south-africa:Q258 africa:Q115,Q986,Q114,Q1036,Q924,Q1020,Q953,Q954,Q963,Q1030,Q916,Q974,Q971,Q1009,Q1033,Q962,Q945,Q117,Q1008,Q965,Q912,Q1041,Q1006,Q1044,Q1014,Q1025,Q1019,Q1027,Q17070,Q977,Q1045,Q1050,Q1013,Q967,Q1037,Q1007,Q1032,Q657,Q929,Q1000,Q983; do
             u=${r%%:*}; q=${r##*:}; n=$(basename $u)
             curl -4 -fsSL --retry 6 --retry-delay 15 --retry-all-errors -A "$UA" -o x.pbf https://download.geofabrik.de/$u-latest.osm.pbf
             osmium tags-filter -O -o extract/w-$n.osm.pbf x.pbf nwr/railway r/wikidata=$q r/ISO3166-2 nwr/disused:railway nwr/abandoned:railway nwr/razed:railway nwr/historic:railway nwr/construction:railway nwr/proposed:railway nwr/public_transport=stop_position,station r/route=railway,tracks,subway,light_rail,tram,monorail,funicular,train
             osmium tags-filter -O -o extract/$n-place.osm.pbf x.pbf n/place=city,town,municipality,suburb,village
-            ls -la extract/w-$n.osm.pbf extract/$n-place.osm.pbf; rm x.pbf
+            ls -la extract/w-$n.osm.pbf extract/$n-place.osm.pbf; rm x.pbf; df -h . | tail -1
           done
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f extract/*.osm.pbf; git commit -m "作業用の抜き出し"; git push
