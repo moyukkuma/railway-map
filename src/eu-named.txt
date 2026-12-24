@@ -506,3 +506,8 @@ it~(Ferrovia Centrale Toscana)~中央トスカーナ線（エンポリ〜シエ�
 it~(Linea di cintura di Bologna)~ボローニャを回る線~#6a7a9a~街の北をぐるりと回って、いろいろな線をつなぐ、おもに貨物の線です。
 it~(Ferrovia Meridionale)~フィレンツェ〜アレッツォ〜キウージ〜ローマ線（在来線の区間）~#7a7a3a~高速線ができる前から、フィレンツェとローマを結んできた線です。
 it~(Villach – Arnoldstein.*)~フィラッハ〜タルヴィジオ線~#5a7a3a~オーストリアのフィラッハと、イタリアのタルヴィジオを結ぶ線です。
+cz~(Linia kolejowa.*|KBS .*|Mittelherwigsdorf.*|Wien Meidling.*|Aš - Selb.*|ehemalige Bahnstrecke.*|Bahnstrecke Asch.*)~となりの国の線が入ってくる区間（チェコ）~#7a8aa0~ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。
+cz~(Vlak S5.*|Z20.*|line Praha.*|Praha-Libeň.*|Line .*)~短い線・近道の線（チェコ）~#8a96a0~短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。
+it~(Interconnessione AV/AC Vercellese.*)~高速線 トリノ〜ミラノ~~
+it~(Tratto comune LMV.*)~高速線 ナポリ〜サレルノ~~
+it~(Strada Provinciale 22b.*|Canale .*|Trazzera.*|Via .*|Viale .*)~道や水路になった廃線（イタリア）~#8a8078~線路の跡が、道や水路のそばの道になっている所です。

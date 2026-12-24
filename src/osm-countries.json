@@ -663,12 +663,122 @@
     "url": "https://download.geofabrik.de/europe/czech-republic-latest.osm.pbf",
     "spurs": true,
     "routes": true,
-    "areaStations": true,
-    "hold": true
+    "areaStations": true
   },
   "it": {
     "name": "イタリア",
     "url": "https://download.geofabrik.de/europe/italy-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true
+  },
+  "es": {
+    "name": "スペイン",
+    "url": "https://download.geofabrik.de/europe/spain-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "esc": {
+    "name": "カナリア諸島",
+    "url": "https://download.geofabrik.de/africa/canary-islands-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "pt": {
+    "name": "ポルトガル",
+    "url": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "si": {
+    "name": "スロベニア",
+    "url": "https://download.geofabrik.de/europe/slovenia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "hr": {
+    "name": "クロアチア",
+    "url": "https://download.geofabrik.de/europe/croatia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "ba": {
+    "name": "ボスニア・ヘルツェゴビナ",
+    "url": "https://download.geofabrik.de/europe/bosnia-herzegovina-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "me": {
+    "name": "モンテネグロ",
+    "url": "https://download.geofabrik.de/europe/montenegro-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "gl": {
+    "name": "グリーンランド",
+    "url": "https://download.geofabrik.de/north-america/greenland-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "sj": {
+    "name": "スヴァールバル諸島",
+    "url": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "al": {
+    "name": "アルバニア",
+    "url": "https://download.geofabrik.de/europe/albania-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "gr": {
+    "name": "ギリシャ",
+    "url": "https://download.geofabrik.de/europe/greece-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "xk": {
+    "name": "コソボ",
+    "url": "https://download.geofabrik.de/europe/kosovo-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "mk": {
+    "name": "北マケドニア",
+    "url": "https://download.geofabrik.de/europe/macedonia-latest.osm.pbf",
+    "spurs": true,
+    "routes": true,
+    "areaStations": true,
+    "hold": true
+  },
+  "rs": {
+    "name": "セルビア",
+    "url": "https://download.geofabrik.de/europe/serbia-latest.osm.pbf",
     "spurs": true,
     "routes": true,
     "areaStations": true,

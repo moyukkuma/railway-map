@@ -291,6 +291,8 @@ def main(rs):
                     if m=='S': t='街と郊外を結ぶ近郊電車「Sバーン」の線です。'
                     if c=='フランクフルト' and ref[0]=='U': t=v[0]
                     if c=='ヴッパータール': t='1901年3月に開業した、ヴッパー川の上にぶら下がって走る「空中鉄道（シュヴェーベバーン）」です。約13.3kmの線を、毎日たくさんの人が使います。';mm='空中鉄道';nn=''
+                    if c=='ナポリ' and m=='light_rail': mm='郊外の電車（EAV）';t='ヴェスヴィオ山のまわりや、西の海岸を走る、州の会社EAVの電車です。'
+                    if r=='at' and k=='|subway|U': c='ゼルファウス';mm='小さな地下鉄';nn='';t='スキーの村ゼルファウスの下を走る、1985年に開業した、空気の力で浮いて進む小さな地下鉄です。'
                     L[k]=dict(name=f"{c or Z[r]} {mm} {nn}",color=l['color'] if l['colorSource']=='osm' and l['color'].upper()!='#FFFFFF' else col(c+ref),text=e+t+(WAR if r=='ua' else ''),src=SRC[r]);sp.add(k);continue
                 if l.get('route'):
                     n=re.sub(r'^(FUN(?: [A-Z]+|:? ?[\d.]*):?|Funiculaire( de)?( :)?|Funicolare)\s*','',k);n=n.split(':')[0] if re.match('^[^:→]*bahn:',n) else n

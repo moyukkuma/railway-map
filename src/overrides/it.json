@@ -138,9 +138,9 @@
 ]
 },
 "Tratto comune LMV / Salerno-Caserta": {
-"name": "トラット・コムネ・LMV・サレルノ〜カゼルタ線",
-"color": "#1a1f93",
-"text": "トラット・コムネ・LMV・サレルノとカゼルタを結ぶ線です。",
+"name": "高速線 ナポリ〜サレルノ",
+"color": "#c00020",
+"text": "ヴェスヴィオ山のふもとを通る、2008年に開業した高速線です。",
 "src": [
 [
 "Rail transport in Italy - Wikipedia",
@@ -1478,9 +1478,15 @@
 ]
 },
 "Via Bastioni": {
-"name": "短い線・近道の線（イタリア）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"name": "道や水路になった廃線（イタリア）",
+"color": "#8a8078",
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Villach – Arnoldstein – Hermagor / Tarvisio": {
 "name": "フィラッハ〜タルヴィジオ線",
@@ -2437,14 +2443,26 @@
 ]
 },
 "Canale LEB": {
-"name": "そのほかの廃線（イタリア）",
+"name": "道や水路になった廃線（イタリア）",
 "color": "#8a8078",
-"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Canale Principale dell'Attenuatore alla Strada della Giovannina": {
-"name": "そのほかの廃線（イタリア）",
+"name": "道や水路になった廃線（イタリア）",
 "color": "#8a8078",
-"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Casarsa - Portogruaro C.": {
 "name": "カサルサ〜ポルトグルアーロ線",
@@ -4485,9 +4503,9 @@
 ]
 },
 "Strada Provinciale 22b San Lorenzo - Banditelle": {
-"name": "プロヴィンチャーレ・ブ・サン・ロレンツォ〜バンディテッレ線",
-"color": "#27865a",
-"text": "プロヴィンチャーレ・ブ・サン・ロレンツォとバンディテッレを結んでいた、いまはなくなった線です。",
+"name": "道や水路になった廃線（イタリア）",
+"color": "#8a8078",
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
 "src": [
 [
 "Rail transport in Italy - Wikipedia",
@@ -8267,9 +8285,9 @@
 "text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
 },
 "Interconnessione AV/AC Vercellese Ovest": {
-"name": "インテルコンネッシオーネ・AV〜AC・ヴェルチェッレーセ・西線",
-"color": "#569130",
-"text": "インテルコンネッシオーネ・AVとAC・ヴェルチェッレーセ・西を結ぶ線です。",
+"name": "高速線 トリノ〜ミラノ",
+"color": "#c00020",
+"text": "長さ約125kmの高速線です。2006年のトリノのオリンピックに合わせてノヴァーラまで、2009年12月にミラノまで開業しました。時速300kmで走ります。",
 "src": [
 [
 "Rail transport in Italy - Wikipedia",
@@ -11737,9 +11755,15 @@
 "text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
 },
 "Trazzera Poi": {
-"name": "そのほかの廃線（イタリア）",
+"name": "道や水路になった廃線（イタリア）",
 "color": "#8a8078",
-"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "T1 Favaro Veneto - Piazzale Roma": {
 "name": "短い線・近道の線（イタリア）",
@@ -12925,44 +12949,92 @@
 ]
 },
 "Via Agricola": {
-"name": "そのほかの廃線（イタリア）",
+"name": "道や水路になった廃線（イタリア）",
 "color": "#8a8078",
-"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Via Madonna del Carmelo": {
-"name": "そのほかの廃線（イタリア）",
+"name": "道や水路になった廃線（イタリア）",
 "color": "#8a8078",
-"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Via Cappuccina": {
-"name": "短い線・近道の線（イタリア）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"name": "道や水路になった廃線（イタリア）",
+"color": "#8a8078",
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Via di Casale": {
-"name": "そのほかの廃線（イタリア）",
+"name": "道や水路になった廃線（イタリア）",
 "color": "#8a8078",
-"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Via Arnaldo Fusinato": {
-"name": "そのほかの廃線（イタリア）",
+"name": "道や水路になった廃線（イタリア）",
 "color": "#8a8078",
-"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Via San Donà": {
-"name": "短い線・近道の線（イタリア）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"name": "道や水路になった廃線（イタリア）",
+"color": "#8a8078",
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Via Sommergibile": {
-"name": "短い線・近道の線（イタリア）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"name": "道や水路になった廃線（イタリア）",
+"color": "#8a8078",
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Via Sussidiaria": {
-"name": "短い線・近道の線（イタリア）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"name": "道や水路になった廃線（イタリア）",
+"color": "#8a8078",
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Viadotto Busa del Cristo": {
 "name": "そのほかの廃線（イタリア）",
@@ -13010,9 +13082,15 @@
 "text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
 },
 "Viale Conte Ruggero": {
-"name": "そのほかの廃線（イタリア）",
+"name": "道や水路になった廃線（イタリア）",
 "color": "#8a8078",
-"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+"text": "線路の跡が、道や水路のそばの道になっている所です。",
+"src": [
+[
+"Rail transport in Italy - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Italy"
+]
+]
 },
 "Viareggio - Lucca - Pistoia - Prato": {
 "name": "短い線・近道の線（イタリア）",
@@ -14075,9 +14153,9 @@
 ]
 },
 "ナポリ|light_rail|12": {
-"name": "ナポリ ライトレール 12号線",
+"name": "ナポリ 郊外の電車（EAV） 12号線",
 "color": "#f799b5",
-"text": "ナポリ・ポルタ・ノラーナ〜サルノを走ります。1875年に始まった路面電車です。",
+"text": "ナポリ・ポルタ・ノラーナ〜サルノを走ります。ヴェスヴィオ山のまわりや、西の海岸を走る、州の会社EAVの電車です。",
 "src": [
 [
 "Rail transport in Italy - Wikipedia",
@@ -14086,9 +14164,9 @@
 ]
 },
 "ナポリ|light_rail|13": {
-"name": "ナポリ ライトレール 13号線",
+"name": "ナポリ 郊外の電車（EAV） 13号線",
 "color": "#751056",
-"text": "ナポリ・ポルタ・ノラーナ〜ソレントを走ります。1875年に始まった路面電車です。",
+"text": "ナポリ・ポルタ・ノラーナ〜ソレントを走ります。ヴェスヴィオ山のまわりや、西の海岸を走る、州の会社EAVの電車です。",
 "src": [
 [
 "Rail transport in Italy - Wikipedia",
@@ -14097,9 +14175,9 @@
 ]
 },
 "ナポリ|light_rail|14": {
-"name": "ナポリ ライトレール 14号線",
+"name": "ナポリ 郊外の電車（EAV） 14号線",
 "color": "#8480d7",
-"text": "ナポリ・ポルタ・ノラーナ〜ポッジョマリーノを走ります。1875年に始まった路面電車です。",
+"text": "ナポリ・ポルタ・ノラーナ〜ポッジョマリーノを走ります。ヴェスヴィオ山のまわりや、西の海岸を走る、州の会社EAVの電車です。",
 "src": [
 [
 "Rail transport in Italy - Wikipedia",
@@ -14108,9 +14186,9 @@
 ]
 },
 "ナポリ|light_rail|7": {
-"name": "ナポリ ライトレール 7号線",
+"name": "ナポリ 郊外の電車（EAV） 7号線",
 "color": "#EB262B",
-"text": "ナポリ・ポルタ・ノラーナ〜サン・ジョルジョ・ア・クレマーノを走ります。1875年に始まった路面電車です。",
+"text": "ナポリ・ポルタ・ノラーナ〜サン・ジョルジョ・ア・クレマーノを走ります。ヴェスヴィオ山のまわりや、西の海岸を走る、州の会社EAVの電車です。",
 "src": [
 [
 "Rail transport in Italy - Wikipedia",
@@ -14119,9 +14197,9 @@
 ]
 },
 "ナポリ|light_rail|9": {
-"name": "ナポリ ライトレール 9号線",
+"name": "ナポリ 郊外の電車（EAV） 9号線",
 "color": "#771E1B",
-"text": "ナポリ・ポルタ・ノラーナ〜バイアーノを走ります。1875年に始まった路面電車です。",
+"text": "ナポリ・ポルタ・ノラーナ〜バイアーノを走ります。ヴェスヴィオ山のまわりや、西の海岸を走る、州の会社EAVの電車です。",
 "src": [
 [
 "Rail transport in Italy - Wikipedia",

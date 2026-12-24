@@ -1230,9 +1230,9 @@
 "text": "短い区間や、駅を通らない近道をまとめたものです。"
 },
 "KBS 860 Nürnberg - Cheb": {
-"name": "クプス・860・ニュルンベルク〜ヘプ線",
-"color": "#926224",
-"text": "クプス・860・ニュルンベルクとヘプを結ぶ線です。",
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
 "src": [
 [
 "Rail transport in the Czech Republic - Wikipedia",
@@ -1241,14 +1241,20 @@
 ]
 },
 "Linia kolejowa nr 291 Boguszów Gorce Wschód - Mieroszów": {
-"name": "短い線・近道の線（チェコ）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "Linia kolejowa nr 333 Głuchołazy - Pokrzywna": {
-"name": "リニア・コレヨヴァ・ンル・333・グホアジ〜ポクルジヴナ線",
-"color": "#18798a",
-"text": "リニア・コレヨヴァ・ンル・333・グホアジとポクルジヴナを結ぶ線です。",
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
 "src": [
 [
 "Rail transport in the Czech Republic - Wikipedia",
@@ -1257,14 +1263,20 @@
 ]
 },
 "Linia kolejowa nr 484: Jindřichov ve Slezsku - Granica Państwa (Głuchołazy)": {
-"name": "短い線・近道の線（チェコ）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "Linia kolejowa nr 486: Višňová - Granica Państwa (Zawidów)": {
-"name": "リニア・コレヨヴァ・ンル・486・ヴィシュニョヴァー〜グラニツァ・パストヴァ線",
-"color": "#24925f",
-"text": "リニア・コレヨヴァ・ンル・486・ヴィシュニョヴァーとグラニツァ・パストヴァを結ぶ線です。",
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
 "src": [
 [
 "Rail transport in the Czech Republic - Wikipedia",
@@ -1273,9 +1285,15 @@
 ]
 },
 "Linia kolejowa nr 592: Bohumín-Vrbice - Granica Państwa (Chałupki)": {
-"name": "短い線・近道の線（チェコ）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "Posázavský pacifik": {
 "name": "短い線・近道の線（チェコ）",
@@ -1285,7 +1303,13 @@
 "Praha-Libeň - Praha-Hostivař": {
 "name": "短い線・近道の線（チェコ）",
 "color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道をまとめたものです。"
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "První železniční koridor": {
 "name": "短い線・近道の線（チェコ）",
@@ -1303,9 +1327,9 @@
 "text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
 },
 "Wien Meidling – Gänserndorf – Břeclav / Marchegg": {
-"name": "ウィーン・マイドリング〜ゲンセルンドルフ〜ブジェツラフ・マルヘグク線",
-"color": "#5b962b",
-"text": "ウィーン・マイドリングとブジェツラフ・マルヘグクを結ぶ線です。",
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
 "src": [
 [
 "Rail transport in the Czech Republic - Wikipedia",
@@ -1314,9 +1338,9 @@
 ]
 },
 "Wien Meidling – Stockerau – Absdorf-Hippersdorf / Znojmo": {
-"name": "ウィーン・マイドリング〜シュトッケラウ〜アプスドルフ・ヒッペルスドルフ・ズノイモ線",
-"color": "#2c2f76",
-"text": "ウィーン・マイドリングとアプスドルフ・ヒッペルスドルフ・ズノイモを結ぶ線です。",
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
 "src": [
 [
 "Rail transport in the Czech Republic - Wikipedia",
@@ -1327,12 +1351,24 @@
 "line Praha-Běchovice - Praha-Vyšehrad": {
 "name": "短い線・近道の線（チェコ）",
 "color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "line Praha-Libeň - Praha-Bubeneč": {
 "name": "短い線・近道の線（チェコ）",
 "color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "Ústecko-teplická dráha (ATE)": {
 "name": "炭鉱の会社の昔の線（ウースティー・テプリツェ・ジェチーン）",
@@ -2066,9 +2102,9 @@
 ]
 },
 "176 – Chrást u Plzně – Radnice": {
-"name": "フラースト・ウ・プルズニェ〜市役所線",
-"color": "#962b74",
-"text": "フラースト・ウ・プルズニェと市役所を結ぶ線です。チェコの時刻表の176番です。",
+"name": "フラースト・ウ・プルズニェ〜ラドニツェ線",
+"color": "#86269b",
+"text": "フラースト・ウ・プルズニェとラドニツェを結ぶ線です。チェコの時刻表の176番です。",
 "src": [
 [
 "Rail transport in the Czech Republic - Wikipedia",
@@ -3294,14 +3330,26 @@
 ]
 },
 "Aš - Selb-Plößberg": {
-"name": "短い線・近道の線（チェコ）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道をまとめたものです。"
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "Bahnstrecke Asch-Roßbach 1885 - 1906": {
-"name": "そのほかの廃線（チェコ）",
-"color": "#8a8078",
-"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "Bobová dráha": {
 "name": "短い線・近道の線（チェコ）",
@@ -3756,9 +3804,9 @@
 "text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
 },
 "KBS 858 Marktredwitz - Cheb - Aš - Rehau - Hof": {
-"name": "クプス・858・マルクトレドヴィッツ〜アシュ〜ホーフ線",
-"color": "#282da3",
-"text": "クプス・858・マルクトレドヴィッツとホーフを結ぶ線です。",
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
 "src": [
 [
 "Rail transport in the Czech Republic - Wikipedia",
@@ -3887,17 +3935,29 @@
 "Line 536(726C)": {
 "name": "短い線・近道の線（チェコ）",
 "color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。"
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "Linia kolejowa nr 483: Královec - Granica Państwa (Lubawka)": {
-"name": "短い線・近道の線（チェコ）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道をまとめたものです。"
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "Linia kolejowa nr 590: Tanvald - Granica Państwa (Jakuszyce)": {
-"name": "リニア・コレヨヴァ・ンル・590・タンヴァルト〜グラニツァ・パストヴァ線",
-"color": "#242276",
-"text": "リニア・コレヨヴァ・ンル・590・タンヴァルトとグラニツァ・パストヴァを結ぶ線です。",
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
 "src": [
 [
 "Rail transport in the Czech Republic - Wikipedia",
@@ -3944,9 +4004,15 @@
 "future": "はじめの区間のパンクラーツ〜ノヴェー・ドヴォリは、2032年の後半に開業する予定です。そのあと、南のピースニツェと、北のナームニェスティー・ミールへ延ばします。"
 },
 "Mittelherwigsdorf (S) - Eibau": {
-"name": "短い線・近道の線（チェコ）",
-"color": "#8a96a0",
-"text": "短い区間や、駅を通らない近道をまとめたものです。"
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "Mladějovská průmyslová dráha": {
 "name": "工場の跡を走る保存鉄道（ムラジェヨフなど）",
@@ -4833,9 +4899,9 @@
 ]
 },
 "Vlak S5: Staré Město => Kunovice": {
-"name": "ヴラク・ス5・スタレー・ムニェスト〜クノヴィツェ線",
-"color": "#358f1e",
-"text": "ヴラク・ス5・スタレー・ムニェストとクノヴィツェを結ぶ線です。",
+"name": "短い線・近道の線（チェコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。",
 "src": [
 [
 "Rail transport in the Czech Republic - Wikipedia",
@@ -5125,9 +5191,9 @@
 ]
 },
 "Z20 - Vojkovice nad Ohří – Kyselka": {
-"name": "ス20〜ヴォイコヴィツェ・ナド・オフジー〜キセルカ線",
-"color": "#2b8e29",
-"text": "ス20とキセルカを結ぶ線です。",
+"name": "短い線・近道の線（チェコ）",
+"color": "#8a96a0",
+"text": "短い区間や、駅を通らない近道、名前だけではどこからどこまでか分からない線をまとめたものです。",
 "src": [
 [
 "Rail transport in the Czech Republic - Wikipedia",
@@ -5338,9 +5404,15 @@
 ]
 },
 "ehemalige Bahnstrecke Nossen–Moldau": {
-"name": "そのほかの廃線（チェコ）",
-"color": "#8a8078",
-"text": "短い廃線や、名前だけではどこからどこまでか分からない廃線をまとめたものです。"
+"name": "となりの国の線が入ってくる区間（チェコ）",
+"color": "#7a8aa0",
+"text": "ポーランド、ドイツ、オーストリアの線が、国境をこえてチェコへ入ってくる所です。ポーランドの列車が、チェコの町を通りぬける区間もあります。",
+"src": [
+[
+"Rail transport in the Czech Republic - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_the_Czech_Republic"
+]
+]
 },
 "ex úzkokolejka KBK": {
 "name": "畑や森や工場の小さな鉄道（チェコ）",
@@ -12866,7 +12938,7 @@
 "name": "ブジャシ"
 },
 "Radnice": {
-"name": "市役所"
+"name": "ラドニツェ"
 },
 "Stupno": {
 "name": "ストゥプノ"
@@ -17333,7 +17405,7 @@
 "name": "ゲネラーラ・ピーキ広場"
 },
 "Radnice Slovany": {
-"name": "スロヴァニ市役所"
+"name": "ラドニツェ・スロヴァニ"
 },
 "Brojova": {
 "name": "ブロヨヴァ"
@@ -17812,7 +17884,7 @@
 ],
 "assign": [
 {
-"match": "(?!(?:\"Kokonínská\\ podkova\"|010\\ \\-\\ nákladní\\ tratě\\ Česká\\ Třebová|011\\ –\\ Praha\\ –\\ Kolín|012\\ Pečky\\ \\-\\ Kouřim|014\\ –\\ Kolín\\ –\\ Ledečko|016\\ Chrudim\\ –\\ Holice|017\\ –\\ Chrudim\\ město\\ –\\ Heřmanův\\ Městec|018\\ –\\ Choceň\\ –\\ Litomyšl|020\\ –\\ Velký\\ Osek\\ –\\ Choceň|021\\ –\\ Týniště\\ nad\\ Orlicí\\ –\\ Letohrad|022\\ –\\ Častolovice\\ –\\ Solnice|023\\ –\\ Doudleby\\ nad\\ Orlicí\\ –\\ Rokytnice\\ v\\ Orlických\\ horách|024\\ Ústí\\ nad\\ Orlicí\\ \\-\\ Mlýnický\\ Dvůr|028\\ –\\ Opočno\\ pod\\ Orlickými\\ horami\\ –\\ Dobruška|030\\ –\\ Jaroměř\\ –\\ Turnov\\ –\\ Liberec|031\\ –\\ Pardubice\\ –\\ Hradec\\ Králové\\ –\\ Jaroměř|032\\ –\\ Jaroměř\\ –\\ Trutnov|033\\ –\\ Starkoč\\ –\\ Václavice|034\\ –\\ Smržovka\\ –\\ Josefův\\ Důl|035\\ –\\ Železný\\ Brod\\ –\\ Tanvald|036\\ –\\ Liberec\\ –\\ Tanvald\\ –\\ Harrachov|037\\ –\\ Liberec\\ –\\ Zawidów|038\\ –\\ Raspenava\\ –\\ Bílý\\ Potok\\ pod\\ Smrkem|039\\ –\\ Frýdlant\\ v\\ Čechách\\ –\\ Jindřichovice\\ pod\\ Smrkem|040\\ \\-\\ Trutnov\\ \\-\\ Chlumec\\ nad\\ Cidlinou|041\\ –\\ Hradec\\ Králové\\ –\\ Jičín\\ –\\ Turnov|042\\ –\\ Martinice\\ v\\ Krkonoších\\ –\\ Rokytnice\\ nad\\ Jizerou|044\\ –\\ Kunčice\\ nad\\ Labem\\ –\\ Vrchlabí|045\\ –\\ Trutnov\\ –\\ Svoboda\\ nad\\ Úpou|046\\ \\-\\ Hněvčeves\\ –\\ Smiřice|047\\ –\\ Trutnov\\ –\\ Teplice\\ nad\\ Metují|060\\ –\\ Poříčany\\ –\\ Nymburk|061\\ –\\ Nymburk\\ –\\ Jičín|062\\ –\\ Chlumec\\ nad\\ Cidlinou\\ –\\ Křinec|063\\ –\\ Bakov\\ nad\\ Jizerou\\ –\\ Kopidlno|064\\ \\-\\ Mladá\\ Boleslav\\ \\-\\ Stará\\ Paka|070\\ –\\ Praha\\ –\\ Turnov|071\\ –\\ Nymburk\\ –\\ Mladá\\ Boleslav|072\\ –\\ Lysá\\ nad\\ Labem\\ –\\ Ústí\\ nad\\ Labem|073\\ –\\ Ústí\\ nad\\ Labem\\ –\\ Děčín\\ východ|074\\ –\\ Čelákovice\\ –\\ Neratovice|076\\ –\\ Mladá\\ Boleslav\\ –\\ Mělník|080\\ –\\ Bakov\\ nad\\ Jizerou\\ –\\ Jedlová|081\\ –\\ Děčín\\ –\\ Benešov\\ nad\\ Ploučnicí\\ –\\ Rumburk/Česká\\ Lípa|083\\ \\-\\ Rumburk\\ \\-\\ Dolní\\ Poustevna|084\\ –\\ Rumburk\\ –\\ Panský\\ –\\ Mikulášovice|085\\ –\\ Krásná\\ Lípa\\ –\\ Panský|086\\ –\\ Liberec\\ –\\ Česká\\ Lípa|087\\ –\\ Lovosice\\ –\\ Česká\\ Lípa|088\\ –\\ Rumburk\\ –\\ Ebersbach|089\\ –\\ Liberec\\ –\\ Rybniště|090\\ \\-\\ Ústí\\ nad\\ Labem\\ jih\\ \\-\\ Ústí\\ nad\\ Labem\\ západ|090\\ –\\ Kralupy\\ nad\\ Vltavou\\ \\-\\ Děčín|091\\ –\\ Praha\\ –\\ Kralupy\\ nad\\ Vltavou|092\\ –\\ Neratovice\\ –\\ Kralupy\\ nad\\ Vltavou|093\\ –\\ Kralupy\\ nad\\ Vltavou\\ –\\ Kladno|094\\ –\\ Vraňany\\ –\\ Lužec\\ nad\\ Vltavou|095\\ –\\ Vraňany\\ –\\ Libochovice|096\\ –\\ Roudnice\\ nad\\ Labem\\ –\\ Zlonice|097\\ –\\ Lovosice\\ –\\ Teplice\\ v\\ Čechách|100\\ Plzeň\\ hlavní\\ nádraží\\ \\-\\ Cheb|110\\ –\\ Kralupy\\ nad\\ Vltavou\\ –\\ Louny|111\\ –\\ Kralupy\\ nad\\ Vltavou\\ –\\ Velvary|113\\ –\\ Čížkovice\\ –\\ Obrnice|114\\ \\-\\ odb\\.\\ Vrbka\\ \\-\\ odb\\.\\ Bažantnice|114\\ 01|114\\ –\\ Lovosice\\ –\\ Postoloprty|120\\ –\\ Praha\\ –\\ Rakovník|121\\ –\\ Hostivice\\ –\\ Podlešín|122\\ –\\ Praha\\ –\\ Hostivice\\ –\\ Rudná\\ u\\ Prahy|123\\ –\\ Žatec\\ –\\ Obrnice|124\\ Krásný\\ Jez\\ \\-\\ Nové\\ Sedlo\\ u\\ Lokte|124\\ –\\ Lužná\\ u\\ Rakovníka\\ –\\ Chomutov|125\\ Chodov\\ \\-\\ Nová\\ Role|125\\ –\\ Krupá\\ –\\ Kolešovice|126\\ –\\ Most\\ –\\ Rakovník|129\\ Kaštice\\ \\-\\ Kadaň\\-Předměstí|130\\ –\\ Ústí\\ nad\\ Labem\\ –\\ Chomutov|131\\ \\-\\ Obrnice\\ \\-\\ odb\\.\\ České\\ Zlatníky|131\\ –\\ Ústí\\ nad\\ Labem\\ –\\ Bílina|132\\ Chomutov\\ \\-\\ Vejprty\\ státní\\ hranice|132\\ –\\ Děčín\\ –\\ Oldřichov\\ u\\ Duchcova|133\\ Droužkovice\\ \\-\\ odb\\.\\ Dubina|133\\ –\\ Chomutov\\ –\\ Jirkov|134\\ –\\ Teplice\\ v\\ Čechách\\ –\\ Litvínov|135\\ \\-\\ Třebušice\\ \\-\\ Most\\ nové\\ nádr\\.|135\\ –\\ Most\\ –\\ Moldava|137\\ –\\ Chomutov\\ –\\ Vejprty|140\\ \\-\\ Chomutov\\ –\\ Karlovy\\ Vary\\ –\\ Cheb|141\\ Chomutov\\ město\\ \\-\\ Chomutov\\ seř\\.n\\.|141\\ –\\ Karlovy\\ Vary\\ –\\ Merklín|142\\ –\\ Karlovy\\ Vary\\ –\\ Johanngeorgenstadt|143\\ –\\ Chodov\\ –\\ Nová\\ Role|144\\ –\\ Nové\\ Sedlo\\ u\\ Lokte\\ –\\ Krásný\\ Jez|145\\ \\-\\ Falkenau\\ –\\ Graslitz\\ –\\ Zwotental|146\\ \\-\\ Cheb\\ –\\ Luby\\ u\\ Chebu|147\\ –\\ Franzensbad\\ –\\ Bad\\ Brambach|148\\ –\\ Cheb\\ –\\ Hranice\\ v\\ Čechách|149\\ –\\ Karlovy\\ Vary\\ –\\ Mariánské\\ Lázně|160\\ Ústí\\ nad\\ Labem\\ hlavní\\ nádraží\\ \\-\\ Most|160\\ –\\ Plzeň\\ –\\ Žatec|161\\ –\\ Rakovník\\ –\\ Bečov\\ nad\\ Teplou|162\\ –\\ Rakovník\\ –\\ Mladotice|163\\ –\\ Protivec\\ –\\ Bochov|164\\ –\\ Kadaň\\ –\\ Vilémov\\ u\\ Kadaně\\ –\\ Kaštice|165\\ –\\ Kadaňský\\ Rohozec\\ –\\ Vilémov\\ u\\ Kadaně|168\\ Ústí\\ nad\\ Labem\\ západ\\ výh\\.852\\ \\-\\ Ústí\\ nad\\ Labem\\ západ\\ st\\.5|171\\ \\-\\ Praha\\-Vršovice\\ vjezd\\.\\ n\\.\\ \\-\\ Praha\\-Radotín|171\\ –\\ Souhrnná\\ doprava\\ Praha\\ –\\ Beroun|172\\ –\\ Zadní\\ Třebaň\\ –\\ Lochovice|173\\ –\\ Praha\\-Smíchov\\ –\\ Rudná\\ u\\ Prahy\\ –\\ Beroun|174\\ –\\ Beroun\\ –\\ Rakovník|175\\ –\\ Rokycany\\ –\\ Nezvěstice|176\\ –\\ Chrást\\ u\\ Plzně\\ –\\ Radnice|177\\ –\\ Pňovany\\ –\\ Bezdružice|180\\ Plzeň\\ hlavní\\ nádraží\\ \\-\\ Žatec|180\\ –\\ Plzeň\\ –\\ Furth\\ im\\ Wald|181\\ –\\ Nýřany\\ –\\ Heřmanova\\ Huť|182\\ –\\ Staňkov\\ –\\ Poběžovice|183\\ –\\ Plzeň\\ –\\ Klatovy\\ –\\ Železná\\ Ruda|184\\ \\-\\ Domažlice\\ –\\ Planá\\ u\\ Mariánských\\ Lázní|184\\ Žatec\\-západ\\ \\-\\ Žatec\\-Velichov|185\\ –\\ Horažďovice\\ předměstí\\ –\\ Domažlice|186\\ \\-\\ Svojšín\\ –\\ Bor|186\\ Lužná\\ u\\ Rakovníka\\ \\-\\ Žatec|187\\ Žatec\\ \\-\\ Obrnice|190\\ –\\ Plzeň\\ –\\ České\\ Budějovice|192\\ –\\ Nepomuk\\ –\\ Blatná|192\\ –\\ Číčenice\\ –\\ Týn\\ nad\\ Vltavou|193\\ –\\ Dívčice\\ –\\ Netolice|194\\ –\\ České\\ Budějovice\\ –\\ Volary,\\ Nové\\ Údolí\\ –\\ Černý\\ Kříž|195\\ –\\ Rybník\\ –\\ Lipno\\ nad\\ Vltavou|196\\ –\\ České\\ Budějovice\\ –\\ Summerau|197\\ –\\ Číčenice\\ –\\ Volary|198\\ –\\ Strakonice\\ –\\ Volary|199\\ –\\ České\\ Budějovice\\ –\\ České\\ Velenice\\ –\\ Gmünd\\ NÖ|200\\ –\\ Zdice\\ –\\ Protivín|201\\ –\\ Tábor\\ –\\ Ražice|202\\ Janovice\\ nad\\ Úhlavou\\ \\-\\ Domažlice|202\\ –\\ Tábor\\ –\\ Bechyně|203\\ –\\ Březnice\\ –\\ Strakonice|204\\ –\\ Březnice\\ –\\ Rožmitál\\ pod\\ Třemšínem|210\\ –\\ Praha\\ –\\ Vrané\\ nad\\ Vltavou\\ –\\ Čerčany,\\ Vrané\\ nad\\ Vltavou\\ –\\ Dobříš|212\\ –\\ Čerčany\\ –\\ Světlá\\ nad\\ Sázavou|213\\ \\-\\ Praha\\-Libeň\\ \\-\\ Praha\\-Vysočany|222\\ –\\ Benešov\\ u\\ Prahy\\ –\\ Trhový\\ Štěpánov|223\\ –\\ Olbramovice\\ –\\ Sedlčany|224\\ –\\ Tábor\\ –\\ Horní\\ Cerekev|225\\ –\\ Havlíčkův\\ Brod\\ –\\ Veselí\\ nad\\ Lužnicí|226\\ –\\ Veselí\\ nad\\ Lužnicí\\ –\\ Gmünd\\ NÖ|227\\ –\\ Kostelec\\ u\\ Jihlavy\\ –\\ Slavonice|228\\ JMHD\\ Jindřichův\\ Hradec\\ \\-\\ Obrataň|229\\ JMHD\\ Jindřichův\\ Hradec\\ \\-\\ Nová\\ Bystřice|230\\ –\\ Kolín\\ –\\ Havlíčkův\\ Brod|231\\ –\\ Praha\\ –\\ Lysá\\ nad\\ Labem\\ –\\ Kolín|232\\ –\\ Lysá\\ nad\\ Labem\\ –\\ Milovice|233\\ –\\ Čelákovice\\ –\\ Mochov|235\\ \\-\\ Kutná\\ Hora\\ –\\ Zruč\\ nad\\ Sázavou|236\\ \\-\\ Čáslav\\ –\\ Třemošnice|237\\ –\\ Havlíčkův\\ Brod\\ –\\ Humpolec|238\\ –\\ Pardubice\\ –\\ Havlíčkův\\ Brod|240\\ –\\ Brno\\ –\\ Jihlava|241\\ –\\ Znojmo\\ –\\ Okříšky|242\\ Černý\\ Kříž\\ \\-\\ Nové\\ Údolí|242\\ –\\ Dobronín\\ –\\ Polná|243\\ –\\ Moravské\\ Budějovice\\ –\\ Jemnice|244\\ –\\ Brno\\ –\\ Moravské\\ Bránice\\ –\\ \\(Oslavany\\)\\ –\\ Hrušovany\\ nad\\ Jevišovkou|245\\ –\\ Hrušovany\\ nad\\ Jevišovkou\\-Šanov\\ –\\ Hevlín|246\\ –\\ Břeclav\\ –\\ Znojmo|247\\ \\-\\ Břeclav\\ \\-\\ Lednice|248\\ –\\ Znojmo\\ –\\ Retz|250\\ \\-\\ Havlíčkův\\ Brod\\ \\-\\ Brno\\ \\-\\ Břeclav\\ \\-\\ Kúty|251\\ \\-\\ Hrušovany\\ u\\ Brna\\ –\\ Židlochovice|251\\ \\-\\ Šakvice\\ \\-\\ Hustopeče\\ u\\ Brna|251\\ \\-\\ Žďár\\ nad\\ Sázavou\\ \\-\\ Nové\\ Město\\ na\\ Moravě\\ \\-\\ Tišnov|253\\ –\\ Vranovice\\ –\\ Pohořelice|255\\ \\-\\ Hodonín\\ \\-\\ Zaječí|257\\ –\\ Křižanov\\ –\\ Studenec|260\\ \\-\\ Brno\\ –\\ Česká\\ Třebová|261\\ –\\ Svitavy\\ –\\ Žďárec\\ u\\ Skutče|262\\ \\-\\ Chornice\\ \\-\\ Skalice\\ nad\\ Svitavou\\ \\(provozovaná\\ část\\)|270\\ \\-\\ spojka\\ Drahotuše\\ \\-\\ Hranice\\ na\\ Moravě|270\\ \\-\\ Česká\\ Třebová\\ –\\ Přerov\\ –\\ Bohumín|271\\ –\\ Prostějov\\ –\\ Chornice|272\\ –\\ Rudoltice\\ v\\ Čechách\\ –\\ Lanškroun|273\\ –\\ Červenka\\ –\\ Senice\\ na\\ Hané|275\\ –\\ Prostějov\\ –\\ Kostelec\\ na\\ Hané\\ –\\ Olomouc|276\\ \\-\\ Suchdol\\ nad\\ Odrou\\ \\-\\ Budišov\\ nad\\ Budišovkou|277\\ \\-\\ Suchdol\\ nad\\ Odrou\\ –\\ Fulnek|278\\ –\\ Suchdol\\ nad\\ Odrou\\ –\\ Nový\\ Jičín|279\\ \\-\\ Studénka\\ \\-\\ Bílovec|280\\ \\-\\ Hranice\\ na\\ Moravě\\ \\-\\ Valašské\\ Meziříčí\\ \\-\\ Střelná\\ \\(\\-\\ Púchov\\)|281\\ \\-\\ Valašské\\ Meziříčí\\ –\\ Rožnov\\ pod\\ Radhoštěm|282\\ \\-\\ Vsetín\\ –\\ Velké\\ Karlovice|283\\ \\-\\ Horní\\ Lideč\\ \\-\\ Bylnice|283\\ Horní\\ Cerekev\\ \\-\\ Tábor|290\\ –\\ Olomouc\\ –\\ Šumperk|291\\ –\\ Zábřeh\\ na\\ Moravě\\ –\\ Šumperk|292\\ –\\ Šumperk\\ –\\ Krnov|293\\ ŽD\\ Železnice\\ Desná|294\\ –\\ Hanušovice\\ –\\ Staré\\ Město\\ pod\\ Sněžníkem|295\\ –\\ Lipová\\ Lázně\\ –\\ Javorník\\ ve\\ Slezsku|296\\ –\\ Velká\\ Kraš\\ –\\ Vidnava|298\\ –\\ Třemešná\\ ve\\ Slezsku\\ –\\ Osoblaha|300\\ –\\ Brno\\ –\\ Přerov|301\\ –\\ Nezamyslice\\ –\\ Olomouc|302\\ –\\ Nezamyslice\\ –\\ Morkovice|303\\ Čerčany\\ \\-\\ Praha\\-Krč|303\\ –\\ Kojetín\\ –\\ Valašské\\ Meziříčí|305\\ \\-\\ Kroměříž\\ \\-\\ Zborovice|308\\ \\-\\ Litovel\\ předměstí\\ –\\ Mladeč|310\\ –\\ Olomouc\\ –\\ Opava|311\\ –\\ Valšov\\ –\\ Rýmařov|312\\ –\\ Bruntál\\ –\\ Malá\\ Morávka|313\\ –\\ Milotice\\ nad\\ Opavou\\ –\\ Vrbno\\ pod\\ Pradědem|314\\ –\\ Opava\\ východ\\ –\\ Svobodné\\ Heřmanice|315\\ –\\ Opava\\ východ\\ –\\ Hradec\\ nad\\ Moravicí|317\\ –\\ Opava\\ východ\\ –\\ Hlučín|318\\ –\\ Kravaře\\ ve\\ Slezsku\\ –\\ Chuchelná|321\\ \\-\\ Opava\\ východ\\ \\-\\ Ostrava\\-Svinov\\ \\-\\ Ostrava\\-Kunčice\\ \\-\\ Český\\ Těšín|321\\ Praha\\-Libeň\\ \\-\\ Praha\\-Holešovice\\ Stromovka|322\\ Praha\\ Masarykovo\\ nádraží\\-Hrabovka\\ \\-\\ Praha\\ Masarykovo\\ nádraží\\-viadukt|323\\ \\-\\ Ostrava\\ hlavní\\ nádraží\\ \\-\\ Valašské\\ Meziříčí|324\\ –\\ Frýdlant\\ nad\\ Ostravicí\\ –\\ Ostravice|325\\ \\-\\ Studénka\\ \\-\\ Veřovice|326\\ Praha\\-Vršovice\\ \\-\\ Praha\\ hl\\.n\\.|328\\ Praha\\-Libeň\\ \\-\\ Praha\\-Vysočany|330\\ –\\ Přerov\\ –\\ Břeclav|331\\ \\-\\ Otrokovice\\ \\-\\ Vizovice|332\\ –\\ Hodonín\\ –\\ Holíč|334\\ \\-\\ Kojetín\\ \\-\\ Tovačov|335\\ Praha\\-Vršovice\\ \\-\\ Praha\\-Vyšehrad\\ výhybna|336\\ Praha\\-Vršovice\\ \\-\\ DKV\\ Praha\\ PP\\ Praha\\ jih|340\\ \\-\\ Brno\\ \\-\\ Veselí\\ nad\\ Moravou\\ \\-\\ Uherské\\ Hradiště|341\\ \\-\\ Staré\\ Město\\ u\\ Uherského\\ Hradiště\\ –\\ Vlárský\\ průsmyk\\ \\(–\\ Trenčianska\\ Teplá\\)|342\\ –\\ Bzenec\\ –\\ Moravský\\ Písek|343\\ \\-\\ Hodonín\\ \\-\\ Veselí\\ nad\\ Moravou\\ \\-\\ Vrbovce\\ \\(\\-\\ Nové\\ Mesto\\ nad\\ Váhom\\)|343\\ Praha\\ Smíchov\\ společné\\ nádraží\\ \\-\\ Hostivice|345\\ –\\ Nemotice\\ –\\ Koryčany|346\\ \\-\\ Újezdec\\ u\\ Luhačovic\\ \\-\\ Luhačovice|348\\ Praha\\-Zahradni\\ Město\\ \\-\\ Odbočka\\ Závodiště|383\\ Praha\\-Bubny\\ \\-\\ Kladno|422\\ Děčín\\ východ\\ dolní\\ nádraží\\ \\-\\ Děčín\\-Prostřední\\ Žleb|440\\ Nymburk\\ hlavní\\ nádraží\\ \\-\\ Ústí\\ nad\\ Labem\\-Střekov|441\\ Ústí\\ nad\\ Labem\\-Střekov\\ \\-\\ Děčín\\ východ|443\\ Žalhostice\\ \\-\\ Velké\\ Žernoseky|446\\ Lysá\\ nad\\ Labem\\ \\-\\ Praha\\-Vysočany|464\\ Benešov\\ nad\\ Ploučnicí\\ \\-\\ Jedlová|465\\ Česká\\ Lípa\\ hlavní\\ nádraží\\ \\-\\ Rumburk|466\\ Rumburk\\ \\-\\ Rumburk\\ státní\\ hranice|467\\ Mikulášovice\\ dolní\\ nádraží\\ \\-\\ Rumburk|471\\ Rybniště\\ \\-\\ Varnsdorf\\ státní\\ hranice|472\\ Varnsdorf\\ \\-\\ Varnsdorf\\ staré\\ nádraží\\ státní\\ hranice|473\\ Srní\\ u\\ České\\ Lípy\\ \\-\\ Žízníkov|474\\ Mimoň\\ \\-\\ Mimoň\\ staré\\ nádraží|486\\ Mladá\\ Boleslav\\ město\\ \\-\\ Stará\\ Paka|488\\ Bakov\\ nad\\ Jizerou\\-Zálučí\\ odbočka\\ \\-\\ Dolní\\ Bousov|500\\ 02\\ Liberec\\ \\-\\ Liberec\\ výhybka\\ č\\.\\ 453|500\\ 03\\ Liberec\\ \\-\\ Liberec\\ výhybka\\ č\\.\\ 453|500\\ 04\\ Liberec\\ výhybka\\ č\\.\\ 451\\ \\-\\ Liberec\\ dolní\\ nádraží|502\\ Liberec\\ \\-\\ Frýdlant\\ v\\ Čechách\\ státní\\ hranice|505\\ Liberec\\ \\-\\ Tanvald|523\\ Bošice\\ \\-\\ Bečváry|542\\ Heřmanův\\ Městec\\ \\-\\ Borohrádek|546\\ Lichkov\\ státní\\ hranice\\ \\-\\ Letohrad|551\\ Hanušovice\\ \\-\\ Lichkov|552\\ Štíty\\ \\-\\ Dolní\\ Lipka|560\\ Kolín\\ \\-\\ Nymburk\\ hlavní\\ nádraží|561\\ Babín\\ odbočka\\ \\-\\ Nymburk\\ hlavní\\ nádraží|564\\ Kolín\\-Hradišťko\\ \\-\\ Prům\\.zóna\\ TPCA\\ Kolín|580\\ Pardubice\\ hlavní\\ nádraží\\ \\-\\ Hradec\\ Králové\\ hlavní\\ nádraží|581\\ Opatovice\\ nad\\ Labem\\-Pohřebačka\\ \\-\\ Plačice\\ odbočka|6215\\ Abzw\\ Oberoderwitz\\ \\-\\ Wilthen|625\\ Trutnov\\-Poříčí\\ \\-\\ Královec\\ státní\\ hranice|626\\ Královec\\ \\-\\ Žacléř|627\\ Teplice\\ nad\\ Metují\\ \\-\\ Trutnov\\ střed|628\\ 01\\ Meziměstí\\ výhybka\\ číslo\\ 1\\ \\-\\ Meziměstí|628\\ Týniště\\ nad\\ Orlicí\\ \\-\\ Meziměstí\\ státní\\ hranice|629\\ Meziměstí\\ \\-\\ Otovice\\ zastávka|631\\ Václavice\\ \\-\\ Starkoč|660\\ Jihlava\\ \\-\\ Havlíčkův\\ Brod|680\\ Havlíčkův\\ Brod\\ \\-\\ Kolín|702\\ 90\\ Oslavice\\ \\-\\ Velké\\ Meziříčí\\ staré\\ nádraží|722\\ Brno\\-Horní\\ Heršpice\\ modřické\\ zhl\\.\\ \\-\\ Brno\\ Maloměřice\\ st\\.6|723\\ Modřice\\ \\-\\ Brno\\-Horní\\ Heršpice\\ modřické\\ zhl\\.|724\\ Brno\\-Horní\\ Heršpice\\ Státní\\ silnice\\ \\-\\ Brno\\-Horní\\ Heršpice\\ výhybka\\ č\\.\\ 651|725\\ Brno\\-Černovice\\ odbočka\\ \\-\\ Brno\\-Černovice\\ zhl\\.\\ Táborská|737\\ Moravské\\ Bránice\\ \\-\\ Oslavany|754\\ Kojetín\\ \\-\\ Tovačov|768\\ Senice\\ na\\ Hané\\ \\-\\ Olomouc\\ hlavní\\ nádraží|772\\ Bludov\\-Sudkov\\ \\-\\ Bludov\\-Chromeč|774\\ Mikulovice\\ státní\\ hranice\\ \\-\\ Hanušovice|777\\ Zlaté\\ Hory\\ \\-\\ Mikulovice|780\\ Bohumín\\ \\-\\ Přerov|792\\ Ostrava\\ hlavní\\ nádraží\\ \\-\\ Vratimov|793\\ Bohumín\\-Vrbice\\ státní\\ hranice\\ \\-\\ Bohumín\\-Vrbice|794\\ Bohumín\\ státní\\ hranice\\ \\-\\ Bohumín|800\\ Přerov\\ \\-\\ Břeclav|802\\ Rohatec\\ \\-\\ Veselí\\ nad\\ Moravou|804\\ Sudoměřice\\ nad\\ Moravou\\ \\-\\ Sudoměřice\\ nad\\ Moravou\\ státní\\ hranice|806\\ Blažovice\\ \\-\\ Brno\\-Černovice\\ odbočka|840\\ Opava\\ východ\\ \\-\\ Olomouc\\ hlavní\\ nádraží|860\\ 00\\ Dětmarovice\\ \\-\\ Bohumín|861\\ 00\\ Petrovice\\ u\\ Karviné\\ státní\\ hranice\\ \\-\\ Dětmarovice|862\\ 00\\ Karviná\\ město\\ \\-\\ Petrovice\\ u\\ Karviné|880\\ 00\\ Chotěbuz\\ \\-\\ Dětmarovice|881\\ 00\\ Koukolná\\ odbočka\\ \\-\\ Závada\\ odbočka|882\\ 00:\\ Český\\ Těšín\\ \\-\\ Ostrava\\-Kunčice|884\\ 00\\ Mosty\\ u\\ Jablunkova\\ státní\\ hranice\\ \\-\\ Chotěbuz|885\\ 00\\ Český\\ Těšín\\ \\-\\ Frýdek\\-Místek|886\\ 00:\\ Český\\ Těšín\\ státní\\ hranice\\ \\-\\ Český\\ Těšín|901\\ –\\ Česká\\ Kamenice\\ –\\ Česká\\ Lípa|Bahnstrecke\\ Asch\\-Roßbach\\ 1885\\ \\-\\ 1906|Boskovická\\ spojka|Báňská\\ dráha|Býv\\.\\ Vlečka\\ Sellier\\ a\\ Bellot|Býv\\.\\ vlečka\\ k\\ lomům\\ v\\ Černé\\ Vodě|Býv\\.\\ úzkokolejka\\ pro\\ přepravu\\ kaolinu|Bývalá\\ důlní\\ dráha\\ Brant|Bývalá\\ koněspřežná\\ železnice|Bývalá\\ lesní\\ železnice|Bývalá\\ lokální\\ trať\\ Olomouc\\ \\-\\ Čelechovice|Bývalá\\ stavební\\ dráha\\ Šumná\\ \\-\\ Vranov\\ \\(Schönwald\\ \\-\\ Frain\\)\\ 1930\\ \\-\\ 1935|Bývalá\\ svážná\\ z\\ lomu\\ Na\\ Horečkách|Bývalá\\ trať\\ Velké\\ Březno\\ \\-\\ Lovečkovice\\ \\-\\ Verneřice\\ \\-\\ Úštěk|Bývalá\\ trať\\ Číčenice\\ \\-\\ Týn\\ nad\\ Vltavou|Bývalá\\ vlečka\\ a\\ zkušební\\ trať\\ Bartošovice|Bývalá\\ vlečka\\ do\\ kunínské\\ cihelny|Bývalá\\ vlečka\\ do\\ mlýna|Bývalá\\ vlečka\\ do\\ pivovaru|Bývalá\\ vlečka\\ do\\ průmyslové\\ zóny\\ Běchovice|Bývalá\\ vlečka\\ k\\ VÚ\\ Běchovice|Bývalá\\ vlečka\\ k\\ pile\\ a\\ drátovně|Bývalá\\ úzkokolejka\\ KBK|Bývalá\\ úzkokolejka\\ z\\ lomu\\ Na\\ Horečkách|Bývalá\\ úzkokolejka\\ z\\ lomů\\ Dolní\\ a\\ Horní\\ Kamenárka|Bývalá\\ železniční\\ trať\\ Krnov\\-Hlubčice|Doupovská\\ dráha|Dráha\\ továrny\\ Diana|Drážka\\ po\\ továrně\\ DIANA|Drážka\\ továrny\\ DIANA|Drážky\\ továrny\\ Diana|Dymokurská\\ řepařská\\ železnička|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Chotěšice|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Kněžice|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Malá\\ Strana|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Meziháj|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Sekeřice|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Velenice|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Záhornice|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ pískovna|Hlízovská\\ spojka|Jahodnická\\ spojka|Kantorská\\ dráha|Kladensko\\-Nučická\\ dráha|Kladensko\\-nučická\\ dráha|Kolínská\\ řepařská\\ drážka|Koněspřežka\\ Velký\\ Osek\\ nádraží\\-Karlín\\ dvůr|Koněspřežná\\ dráha\\ České\\ Budějovice\\ –\\ Linec|Koněspřežná\\ dráha\\ České\\ Budějovice–Linec–Gmunden|Koridor\\ D204\\ /\\ JK4|Lanová\\ dráha\\ na\\ Letnou|Libeňský\\ most|Libeňský\\ přesmyk|Linka\\ do\\ Doudlevcí|Linka\\ na\\ Lochotín|Lánská\\ koněspřežka|Metro\\ D|Mladějovská\\ průmyslová\\ dráha|Modernizace\\ trati\\ 300:\\ Brno\\ \\-\\ Přerov\\ \\(\\-\\ Bohumín\\)|Most\\ Dymokurské\\ řepařské\\ železničky|Most\\ Josefovské\\ svážnice\\ přes\\ Hučavu|Most\\ býv\\.\\ josefovské\\ svážnice\\ přes\\ silnici|Most\\ bývalé\\ Polní\\ dráhy|Most\\ dráhy\\ továrny\\ Diana|Muniční\\ dráha\\ \"Trastil\"\\ \\-\\ \"Baraba\"|Muzejní\\ úzkorozchodná\\ dráha\\ Kateřina|Muzejní\\ úzkorozchodná\\ dráha\\ kateřina|Muzeální\\ dráha\\ DIOSS\\ Nýřany|Nedokončený\\ přesmyk\\ Chalupki\\ \\-\\ Ostrava|Nedostavěná\\ železniční\\ trať\\ Opava\\ \\-\\ Fulnek\\ 1873\\ \\-\\ 74|Negrelliho\\ viadukt|Nákladiště\\ dráhy\\ Diana|Památník\\ místní\\ dráhy|Petřín\\ \\-\\ Újezd|Plzeňská\\ pionýrská\\ železnice|Posvitavský\\ vlečkový\\ systém|Pozůstaek\\ po\\ továrně\\ Diana|Pozůstatek\\ Lesní\\ železnice\\ Branná–Čerňava|Pozůstatek\\ neznámé\\ vlečky\\ Pivovar\\ Litovel\\ a\\.s\\.|Pozůstatek\\ pílíře\\ mostu|Pozůstatek\\ Úzkokolejky\\ cihelny\\ v\\ Polomi|Pozůstatek\\ úzkokolejky\\ strojírna|Poříčí|Přeložka\\ koridoru|RS\\ 1\\ VRT\\ Brodek\\ u\\ Přerova\\ \\-\\ Prosenice|RS\\ 1\\ VRT\\ Brodek\\ u\\ Přerova\\ \\-\\ Prosenice\\ \\(sjezd\\ Olomouc\\)|RS\\ 1\\ VRT\\ Hranice\\ na\\ Moravě\\ \\(mimo\\)\\ \\-\\ Ostrava\\-Svinov|RS\\ 1\\ VRT\\ Poříčany\\ \\-\\ Přeložka|RS\\ 1\\ VRT\\ Poříčany\\ \\-\\ Světlá\\ nad\\ Sázavou|RS\\ 1\\ VRT\\ Praha\\-Běchovice\\ \\-\\ Poříčany|RS\\ 1\\ VRT\\ Praha\\-Zahradní\\ Město\\ \\-\\ odb\\.\\ Xaverov|RS\\ 1\\ VRT\\ Prosenice\\ \\-\\ Hranice\\ na\\ Moravě\\ \\(včetně\\)|RS\\ 1\\ VRT\\ Prosenice\\ \\-\\ Hranice\\ na\\ Moravě\\ \\(včetně\\)\\ \\-\\ sjezd\\ Hranice|RS\\ 1\\ VRT\\ Střední\\ Čechy\\ \\(Poříčany\\ \\-\\ Světlá\\ nad\\ Sázavou\\)|RS\\ 1\\ VRT\\ Vysočina|RS\\ 1\\ VRT\\ Vysočina\\ I|RS\\ 1\\ VRT\\ Vysočina\\ II|RS\\ 1\\ VRT\\ Vysočina\\ II\\ \\-\\ sjezd\\ Jihlava|RS\\ 2\\ VRT\\ Brno\\ \\(Modřice\\)\\ \\-\\ Šakvice|RS\\ 2\\ VRT\\ Šakvice\\ \\-\\ Rakvice|RS\\ 2a\\ VRT\\ Brno\\ \\-\\ Znojmo|RS\\ 4\\ VRT\\ Praha\\-Balabenka\\ \\-\\ Sjezd\\ Lovosice|RS\\ 4\\ VRT\\ Praha\\-Balabenka\\ \\-\\ Sjezd\\ Lovosice\\ \\(Ledčický\\ tunel\\)|RS\\ 4\\ VRT\\ Praha\\-Balabenka\\ \\-\\ Sjezd\\ Lovosice\\ \\(Líbeznický\\ tunel\\)|RS\\ 4\\ VRT\\ Praha\\-Balabenka\\ \\-\\ Sjezd\\ Lovosice\\ \\(Střížkovský\\ tunel\\)|RS\\ 4\\ VRT\\ Středohorský\\ tunel|RS\\ 5\\ Hradec\\ Králové\\ \\-\\ Jaroměř|RS\\ 5\\ Jaroměř\\ \\-\\ Náchod|RS\\ 5\\ VRT\\ Jaroměř\\ \\-\\ Trutnov|RS\\ 5\\ VRT\\ Praha\\ –\\ Hradec\\ Králové|RS\\ 5\\ VRT\\ Praha\\ –\\ Pardubice|RS1\\ \\-\\ Přestavba\\ stanice\\ Praha\\-Běchovice|Rajnochovická\\ lesní\\ železnice|Rašelinová\\ drážka|Rečkovská\\ lesní\\ dráha|Rohanský\\ most|Rybník–Lipno|SJKD|Slavkovská\\ dráha|Stanice\\ Praha\\-východ\\ \\(RS\\ 1\\ VRT\\ Praha\\-Běchovice\\ \\-\\ Poříčany\\)|Stará\\ Tišnovka|Stavební\\ dráha\\ Šumná\\ \\-\\ Vranov\\ \\(Schönwald\\ \\-\\ Frain\\)|Strousbergova\\ železnice|TT\\ Chodovec\\ \\-\\ Háje|TT\\ Dvorce\\ \\-\\ Budějovická\\ \\-\\ Michle|TT\\ Malovanka\\ \\-\\ Stadion\\ Strahov|TT\\ Motol\\-Vypich|TT\\ Plynárna\\ Michle\\ \\-\\ Nádraží\\ Slavia\\ Eden|TT\\ Plynárna\\ Michle\\ \\-\\ Slavia\\ Nádraží\\ Eden|TT\\ Teplárna\\ Michle\\ \\-\\ Chodovec|TT\\ Teplárna\\ Michle\\ \\-\\ Slavia\\ Nádraží\\ Eden|Tachlovický\\ tunel|Tišická\\ spojka|Tramvaj\\ v\\ Těšíně|Trasa\\ původní\\ Polanecké\\ spojky|Trasa\\ vlečky\\ do\\ stáčírny\\ Mattoni|Trať\\ 162\\ Kralovice\\ \\-\\ Mladotice|Trať\\ Podmokly\\ –\\ Osek\\ –\\ Chomutov|Tunel\\ Běchovice\\ jih\\ \\(RS\\ 1\\ VRT\\ Praha\\-Běchovice\\ \\-\\ Poříčany\\)|Tunel\\ Běchovice\\ sever\\ \\(RS\\ 1\\ VRT\\ Praha\\-Běchovice\\ \\-\\ Poříčany\\)|Třebovický\\ tunel|VRT\\ Slezsko|Velim\\ large\\ railway\\ test\\ circuit|Vlečka\\ \\ K\\+S\\ Czech\\ Republic\\ a\\.s\\.|Vlečka\\ AŽD\\ Praha\\ s\\.r\\.o,\\ montážní\\ závod|Vlečka\\ AŽD\\ Praha\\ s\\.r\\.o\\.,\\ montážní\\ závod|Vlečka\\ Cukrovar|Vlečka\\ Gypstrend|Vlečka\\ JUTA,\\ a\\.s\\.|Vlečka\\ K\\+S\\ Czech\\ Republic\\ a\\.s\\.|Vlečka\\ Kaolinka\\ Horní\\ Bříza|Vlečka\\ Morseva\\ s\\.r\\.o\\.|Vlečka\\ Pivovar\\ Litovel\\ a\\.s\\.|Vlečka\\ Teplárna\\ Olomouc|Vlečka\\ Thermo|Vlečka\\ Variel|Vlečka\\ bývalé\\ továrny\\ MILO|Vlečka\\ bývalý\\ Cukrovar|Vlečka\\ do\\ cihelny|Vlečka\\ k\\ muničním\\ skladům\\ Sedlnice\\ \\-\\ Skotnice|Vlečka\\ pro\\ stavbu\\ RS\\ 1\\ VRT\\ Praha\\-Běchovice\\ \\-\\ Poříčany|Vlečka\\ č\\.\\ 2027|Vlečka\\ č\\.\\ 2101|Vlečka\\ č\\.\\ 2291|Vlečka\\ č\\.\\ 5039|Vlečka\\ č\\.\\ 5046|Vlečka\\ Škoda\\ JS\\ Třemošná|Vlěcka\\ Moravamalt\\ s\\.r\\.o\\.|Vysokovská\\ spojka|Zaniklá\\ Tlumačovská\\ úzkokolejka|Zbýšovská\\ dráha|Zbýšovská\\ úzkokolejka|Zlivská\\ úzkokolejka|Zruš\\.\\ tram\\.\\ trať\\ Svinov\\ \\-\\ Polanka\\ \\-\\ Klimkovice|Zruš\\.\\ tram\\.\\ trať\\ Svinov\\ \\-\\ Polanka\\ \\-\\ Klimkovice\\ \\(nepřístupné\\)|Zrušená\\ trať\\ Duchcovsko\\-podmokelské\\ dráhy|Zrušená\\ trať\\ Ostravice\\-Bílá|Zrušená\\ železniční\\ trať\\ Chomutov\\-\\-Reitzenhain|býv\\.\\ Josefovská\\ svážnice|býv\\.\\ vlečka\\ Hrdly\\ \\-\\ cukrovar\\ Doksany|býv\\.\\ vlečka\\ Tochovice\\-Orlík|bývalá\\ německá\\ vlečka\\ k\\ muničnímu\\ skladu|bývalá\\ vlečka\\ Tochovice\\-Orlík|bývalé\\ koleje\\ na\\ Wilsonově\\ mostě|dráha\\-vlečka\\ LASSELSBERGER\\ Kaznějov|dráha\\-vlečka\\ OMGD\\ Kaznějov|ehemalige\\ Bahnstrecke\\ Nossen–Moldau|ex\\ úzkokolejka\\ KBK|lesní\\ úzkokolejka|lomová\\ drážka\\ cihelny\\ Časy|památník\\ tramvajové\\ dopravy\\ v\\ Ústí\\ nad\\ Labem|přeložka\\ tratě\\ 041|přesmyk|původní\\ trať\\ Kojice\\ \\-\\ Záboří\\ nad\\ Labem|původní\\ trať\\ N\\.\\ Brod\\ \\-\\ Brno|původní\\ trať\\ Pardubice\\ \\-\\ Semtín|původní\\ trať\\ Č\\.\\ Budějovice\\ \\-\\ Plzeň|původní\\ vedení\\ trati|rozestavěná\\ lanová\\ dráha\\ \\ Tži\\ kříže|rozestavěná\\ lanová\\ dráha\\ Tži\\ kříže|starý\\ ivančický\\ viadukt|trasa\\ zrušené\\ Arcibiskupské\\ lesní\\ železnice\\ Podhradní\\ Lhota\\ \\-\\ \\ Rajnochovice|ukázková\\ lomová\\ drážka\\ v\\ muzeu\\ Skuteč|vlečka\\ DŘEVO\\ TRUST,\\ a\\.\\ s\\.|vlečka\\ Elektrárna\\ Chvaletice|vlečka\\ IDS\\ lococare\\ Děčín|vlečka\\ JE\\ Dukovany|vlečka\\ Kordárna|vlečka\\ Pivovar\\ Velké\\ Popovice|vlečka\\ TMMCZ|vlečka\\ TPCA|vlečka\\ cukrovar\\ Hostačov|vlečka\\ cukrovar\\ Ovčáry|vlečka\\ cukrovaru\\ Brodce|vlečka\\ cukrovaru\\ Obora|vlečka\\ cukrovaru\\ Prosenice|vlečka\\ do\\ betonárky|vlečka\\ do\\ lihovaru|vlečka\\ do\\ závodu\\ Škoda\\ Ostrov|vlečka\\ do\\ Žulové\\ lomy\\ Skuteč\\ –\\ „Mikšov\\ \\-\\ Kaňon“|vlečka\\ důl\\ Medard|vlečka\\ kamenolom\\ Zárubka|vlečka\\ lomu|vlečka\\ ČKD\\ Blansko|vlečka\\ ČKD\\ Kutná\\ Hora|vlečka\\ č\\.\\ 5311|vlečka\\ č\\.\\ 5312|vlečka\\ č\\.\\ 5313|vlečka\\ Šamotka|vlečka\\ Škoda\\ JS\\ Tremošná|vlečka\\ ŽZO|zaniklá\\ trať\\ Slaný\\-Kačice|zkušební\\ kolej\\ metra|zkušební\\ kolej\\ Škodovky|zkušební\\ trať|zkušební\\ trať\\ metra|Újezd\\ \\-\\ Nebozízek\\ \\-\\ Petřín|Ústecko\\-teplická\\ dráha\\ \\(ATE\\)|Úzkokolejka\\ Olfedo\\ Olomouc|Úzkokolejka\\ na\\ Vlhké\\ ulici|Úzkorozchodná\\ dráha\\ Solvayovy\\ lomy|Úzkorozchodná\\ lesní\\ železnice\\ Řevničov\\ \\-\\ Motolka\\ \\-\\ Černý\\ les|Řepařská\\ dráha\\ Libněves|Řepařská\\ dráha\\ Libněves\\ \\-\\ nákladiště\\ Korce|Řepařská\\ dráha\\ Libněves\\ \\-\\ nákladiště\\ Radovesnice|Řepařská\\ dráha\\ Libněves\\ \\-\\ nákladiště\\ Žehuň|Železniční\\ trať\\ Chomutov\\-\\-Reitzenhain|Železniční\\ vlečka\\ Kámen\\ a\\ písek\\ Prachatice|Železniční\\ zkušební\\ okruh\\ VÚŽ|オストラヴァ\\|tram\\|1|オストラヴァ\\|tram\\|10|オストラヴァ\\|tram\\|11|オストラヴァ\\|tram\\|12|オストラヴァ\\|tram\\|14|オストラヴァ\\|tram\\|15|オストラヴァ\\|tram\\|17|オストラヴァ\\|tram\\|18|オストラヴァ\\|tram\\|19|オストラヴァ\\|tram\\|2|オストラヴァ\\|tram\\|3|オストラヴァ\\|tram\\|4|オストラヴァ\\|tram\\|5|オストラヴァ\\|tram\\|6|オストラヴァ\\|tram\\|7|オストラヴァ\\|tram\\|8|オロモウツ\\|tram\\|1|オロモウツ\\|tram\\|2|オロモウツ\\|tram\\|3|オロモウツ\\|tram\\|4|オロモウツ\\|tram\\|5|オロモウツ\\|tram\\|6|オロモウツ\\|tram\\|7|ブルノ\\|tram\\|1|ブルノ\\|tram\\|10|ブルノ\\|tram\\|12|ブルノ\\|tram\\|2|ブルノ\\|tram\\|3|ブルノ\\|tram\\|4|ブルノ\\|tram\\|5|ブルノ\\|tram\\|6|ブルノ\\|tram\\|7|ブルノ\\|tram\\|8|ブルノ\\|tram\\|9|プラハ\\|subway\\|A|プラハ\\|subway\\|B|プラハ\\|subway\\|C|プラハ\\|tram\\|1|プラハ\\|tram\\|10|プラハ\\|tram\\|11|プラハ\\|tram\\|12|プラハ\\|tram\\|13|プラハ\\|tram\\|15|プラハ\\|tram\\|16|プラハ\\|tram\\|17|プラハ\\|tram\\|18|プラハ\\|tram\\|19|プラハ\\|tram\\|2|プラハ\\|tram\\|20|プラハ\\|tram\\|21|プラハ\\|tram\\|22|プラハ\\|tram\\|23|プラハ\\|tram\\|24|プラハ\\|tram\\|25|プラハ\\|tram\\|26|プラハ\\|tram\\|3|プラハ\\|tram\\|31|プラハ\\|tram\\|35|プラハ\\|tram\\|4|プラハ\\|tram\\|41|プラハ\\|tram\\|42|プラハ\\|tram\\|5|プラハ\\|tram\\|6|プラハ\\|tram\\|7|プラハ\\|tram\\|8|プラハ\\|tram\\|9|プラハ\\|tram\\|91|プラハ\\|tram\\|92|プラハ\\|tram\\|93|プラハ\\|tram\\|94|プラハ\\|tram\\|95|プラハ\\|tram\\|96|プラハ\\|tram\\|97|プラハ\\|tram\\|98|プラハ\\|tram\\|99|プルゼニ\\|tram\\|1|プルゼニ\\|tram\\|1X|プルゼニ\\|tram\\|2|プルゼニ\\|tram\\|4|プルゼニ\\|tram\\|4X|プルゼニ\\|tram\\|Konečná\\ trasa\\ z\\ vozovny\\ Slovany|モスト・リトヴィーノフ\\|tram\\|1|モスト・リトヴィーノフ\\|tram\\|2|モスト・リトヴィーノフ\\|tram\\|3|モスト・リトヴィーノフ\\|tram\\|4|リベレツ\\|tram\\|11|リベレツ\\|tram\\|2|リベレツ\\|tram\\|3|リベレツ\\|tram\\|5|名前の登録がないモノレール（チェコ）|名前の登録がない地下鉄（チェコ）|名前の登録がない廃線（チェコ）|名前の登録がない引込線・専用線（チェコ）|名前の登録がない計画・建設中の線（チェコ）|名前の登録がない路面電車（チェコ）)$).*",
+"match": "(?!(?:010\\ \\-\\ nákladní\\ tratě\\ Česká\\ Třebová|011\\ –\\ Praha\\ –\\ Kolín|012\\ Pečky\\ \\-\\ Kouřim|014\\ –\\ Kolín\\ –\\ Ledečko|016\\ Chrudim\\ –\\ Holice|017\\ –\\ Chrudim\\ město\\ –\\ Heřmanův\\ Městec|018\\ –\\ Choceň\\ –\\ Litomyšl|020\\ –\\ Velký\\ Osek\\ –\\ Choceň|021\\ –\\ Týniště\\ nad\\ Orlicí\\ –\\ Letohrad|022\\ –\\ Častolovice\\ –\\ Solnice|023\\ –\\ Doudleby\\ nad\\ Orlicí\\ –\\ Rokytnice\\ v\\ Orlických\\ horách|024\\ Ústí\\ nad\\ Orlicí\\ \\-\\ Mlýnický\\ Dvůr|028\\ –\\ Opočno\\ pod\\ Orlickými\\ horami\\ –\\ Dobruška|030\\ –\\ Jaroměř\\ –\\ Turnov\\ –\\ Liberec|031\\ –\\ Pardubice\\ –\\ Hradec\\ Králové\\ –\\ Jaroměř|032\\ –\\ Jaroměř\\ –\\ Trutnov|033\\ –\\ Starkoč\\ –\\ Václavice|034\\ –\\ Smržovka\\ –\\ Josefův\\ Důl|035\\ –\\ Železný\\ Brod\\ –\\ Tanvald|036\\ –\\ Liberec\\ –\\ Tanvald\\ –\\ Harrachov|037\\ –\\ Liberec\\ –\\ Zawidów|038\\ –\\ Raspenava\\ –\\ Bílý\\ Potok\\ pod\\ Smrkem|039\\ –\\ Frýdlant\\ v\\ Čechách\\ –\\ Jindřichovice\\ pod\\ Smrkem|040\\ \\-\\ Trutnov\\ \\-\\ Chlumec\\ nad\\ Cidlinou|041\\ –\\ Hradec\\ Králové\\ –\\ Jičín\\ –\\ Turnov|042\\ –\\ Martinice\\ v\\ Krkonoších\\ –\\ Rokytnice\\ nad\\ Jizerou|044\\ –\\ Kunčice\\ nad\\ Labem\\ –\\ Vrchlabí|045\\ –\\ Trutnov\\ –\\ Svoboda\\ nad\\ Úpou|046\\ \\-\\ Hněvčeves\\ –\\ Smiřice|047\\ –\\ Trutnov\\ –\\ Teplice\\ nad\\ Metují|060\\ –\\ Poříčany\\ –\\ Nymburk|061\\ –\\ Nymburk\\ –\\ Jičín|062\\ –\\ Chlumec\\ nad\\ Cidlinou\\ –\\ Křinec|063\\ –\\ Bakov\\ nad\\ Jizerou\\ –\\ Kopidlno|064\\ \\-\\ Mladá\\ Boleslav\\ \\-\\ Stará\\ Paka|070\\ –\\ Praha\\ –\\ Turnov|071\\ –\\ Nymburk\\ –\\ Mladá\\ Boleslav|072\\ –\\ Lysá\\ nad\\ Labem\\ –\\ Ústí\\ nad\\ Labem|073\\ –\\ Ústí\\ nad\\ Labem\\ –\\ Děčín\\ východ|074\\ –\\ Čelákovice\\ –\\ Neratovice|076\\ –\\ Mladá\\ Boleslav\\ –\\ Mělník|080\\ –\\ Bakov\\ nad\\ Jizerou\\ –\\ Jedlová|081\\ –\\ Děčín\\ –\\ Benešov\\ nad\\ Ploučnicí\\ –\\ Rumburk/Česká\\ Lípa|083\\ \\-\\ Rumburk\\ \\-\\ Dolní\\ Poustevna|084\\ –\\ Rumburk\\ –\\ Panský\\ –\\ Mikulášovice|085\\ –\\ Krásná\\ Lípa\\ –\\ Panský|086\\ –\\ Liberec\\ –\\ Česká\\ Lípa|087\\ –\\ Lovosice\\ –\\ Česká\\ Lípa|088\\ –\\ Rumburk\\ –\\ Ebersbach|089\\ –\\ Liberec\\ –\\ Rybniště|090\\ \\-\\ Ústí\\ nad\\ Labem\\ jih\\ \\-\\ Ústí\\ nad\\ Labem\\ západ|090\\ –\\ Kralupy\\ nad\\ Vltavou\\ \\-\\ Děčín|091\\ –\\ Praha\\ –\\ Kralupy\\ nad\\ Vltavou|092\\ –\\ Neratovice\\ –\\ Kralupy\\ nad\\ Vltavou|093\\ –\\ Kralupy\\ nad\\ Vltavou\\ –\\ Kladno|094\\ –\\ Vraňany\\ –\\ Lužec\\ nad\\ Vltavou|095\\ –\\ Vraňany\\ –\\ Libochovice|096\\ –\\ Roudnice\\ nad\\ Labem\\ –\\ Zlonice|097\\ –\\ Lovosice\\ –\\ Teplice\\ v\\ Čechách|100\\ Plzeň\\ hlavní\\ nádraží\\ \\-\\ Cheb|110\\ –\\ Kralupy\\ nad\\ Vltavou\\ –\\ Louny|111\\ –\\ Kralupy\\ nad\\ Vltavou\\ –\\ Velvary|113\\ –\\ Čížkovice\\ –\\ Obrnice|114\\ \\-\\ odb\\.\\ Vrbka\\ \\-\\ odb\\.\\ Bažantnice|114\\ 01|114\\ –\\ Lovosice\\ –\\ Postoloprty|120\\ –\\ Praha\\ –\\ Rakovník|121\\ –\\ Hostivice\\ –\\ Podlešín|122\\ –\\ Praha\\ –\\ Hostivice\\ –\\ Rudná\\ u\\ Prahy|123\\ –\\ Žatec\\ –\\ Obrnice|124\\ Krásný\\ Jez\\ \\-\\ Nové\\ Sedlo\\ u\\ Lokte|124\\ –\\ Lužná\\ u\\ Rakovníka\\ –\\ Chomutov|125\\ Chodov\\ \\-\\ Nová\\ Role|125\\ –\\ Krupá\\ –\\ Kolešovice|126\\ –\\ Most\\ –\\ Rakovník|129\\ Kaštice\\ \\-\\ Kadaň\\-Předměstí|130\\ –\\ Ústí\\ nad\\ Labem\\ –\\ Chomutov|131\\ \\-\\ Obrnice\\ \\-\\ odb\\.\\ České\\ Zlatníky|131\\ –\\ Ústí\\ nad\\ Labem\\ –\\ Bílina|132\\ Chomutov\\ \\-\\ Vejprty\\ státní\\ hranice|132\\ –\\ Děčín\\ –\\ Oldřichov\\ u\\ Duchcova|133\\ Droužkovice\\ \\-\\ odb\\.\\ Dubina|133\\ –\\ Chomutov\\ –\\ Jirkov|134\\ –\\ Teplice\\ v\\ Čechách\\ –\\ Litvínov|135\\ \\-\\ Třebušice\\ \\-\\ Most\\ nové\\ nádr\\.|135\\ –\\ Most\\ –\\ Moldava|137\\ –\\ Chomutov\\ –\\ Vejprty|140\\ \\-\\ Chomutov\\ –\\ Karlovy\\ Vary\\ –\\ Cheb|141\\ Chomutov\\ město\\ \\-\\ Chomutov\\ seř\\.n\\.|141\\ –\\ Karlovy\\ Vary\\ –\\ Merklín|142\\ –\\ Karlovy\\ Vary\\ –\\ Johanngeorgenstadt|143\\ –\\ Chodov\\ –\\ Nová\\ Role|144\\ –\\ Nové\\ Sedlo\\ u\\ Lokte\\ –\\ Krásný\\ Jez|145\\ \\-\\ Falkenau\\ –\\ Graslitz\\ –\\ Zwotental|146\\ \\-\\ Cheb\\ –\\ Luby\\ u\\ Chebu|147\\ –\\ Franzensbad\\ –\\ Bad\\ Brambach|148\\ –\\ Cheb\\ –\\ Hranice\\ v\\ Čechách|149\\ –\\ Karlovy\\ Vary\\ –\\ Mariánské\\ Lázně|160\\ Ústí\\ nad\\ Labem\\ hlavní\\ nádraží\\ \\-\\ Most|160\\ –\\ Plzeň\\ –\\ Žatec|161\\ –\\ Rakovník\\ –\\ Bečov\\ nad\\ Teplou|162\\ –\\ Rakovník\\ –\\ Mladotice|163\\ –\\ Protivec\\ –\\ Bochov|164\\ –\\ Kadaň\\ –\\ Vilémov\\ u\\ Kadaně\\ –\\ Kaštice|165\\ –\\ Kadaňský\\ Rohozec\\ –\\ Vilémov\\ u\\ Kadaně|168\\ Ústí\\ nad\\ Labem\\ západ\\ výh\\.852\\ \\-\\ Ústí\\ nad\\ Labem\\ západ\\ st\\.5|171\\ \\-\\ Praha\\-Vršovice\\ vjezd\\.\\ n\\.\\ \\-\\ Praha\\-Radotín|171\\ –\\ Souhrnná\\ doprava\\ Praha\\ –\\ Beroun|172\\ –\\ Zadní\\ Třebaň\\ –\\ Lochovice|173\\ –\\ Praha\\-Smíchov\\ –\\ Rudná\\ u\\ Prahy\\ –\\ Beroun|174\\ –\\ Beroun\\ –\\ Rakovník|175\\ –\\ Rokycany\\ –\\ Nezvěstice|176\\ –\\ Chrást\\ u\\ Plzně\\ –\\ Radnice|177\\ –\\ Pňovany\\ –\\ Bezdružice|180\\ Plzeň\\ hlavní\\ nádraží\\ \\-\\ Žatec|180\\ –\\ Plzeň\\ –\\ Furth\\ im\\ Wald|181\\ –\\ Nýřany\\ –\\ Heřmanova\\ Huť|182\\ –\\ Staňkov\\ –\\ Poběžovice|183\\ –\\ Plzeň\\ –\\ Klatovy\\ –\\ Železná\\ Ruda|184\\ \\-\\ Domažlice\\ –\\ Planá\\ u\\ Mariánských\\ Lázní|184\\ Žatec\\-západ\\ \\-\\ Žatec\\-Velichov|185\\ –\\ Horažďovice\\ předměstí\\ –\\ Domažlice|186\\ \\-\\ Svojšín\\ –\\ Bor|186\\ Lužná\\ u\\ Rakovníka\\ \\-\\ Žatec|187\\ Žatec\\ \\-\\ Obrnice|190\\ –\\ Plzeň\\ –\\ České\\ Budějovice|192\\ –\\ Nepomuk\\ –\\ Blatná|192\\ –\\ Číčenice\\ –\\ Týn\\ nad\\ Vltavou|193\\ –\\ Dívčice\\ –\\ Netolice|194\\ –\\ České\\ Budějovice\\ –\\ Volary,\\ Nové\\ Údolí\\ –\\ Černý\\ Kříž|195\\ –\\ Rybník\\ –\\ Lipno\\ nad\\ Vltavou|196\\ –\\ České\\ Budějovice\\ –\\ Summerau|197\\ –\\ Číčenice\\ –\\ Volary|198\\ –\\ Strakonice\\ –\\ Volary|199\\ –\\ České\\ Budějovice\\ –\\ České\\ Velenice\\ –\\ Gmünd\\ NÖ|200\\ –\\ Zdice\\ –\\ Protivín|201\\ –\\ Tábor\\ –\\ Ražice|202\\ Janovice\\ nad\\ Úhlavou\\ \\-\\ Domažlice|202\\ –\\ Tábor\\ –\\ Bechyně|203\\ –\\ Březnice\\ –\\ Strakonice|204\\ –\\ Březnice\\ –\\ Rožmitál\\ pod\\ Třemšínem|210\\ –\\ Praha\\ –\\ Vrané\\ nad\\ Vltavou\\ –\\ Čerčany,\\ Vrané\\ nad\\ Vltavou\\ –\\ Dobříš|212\\ –\\ Čerčany\\ –\\ Světlá\\ nad\\ Sázavou|213\\ \\-\\ Praha\\-Libeň\\ \\-\\ Praha\\-Vysočany|222\\ –\\ Benešov\\ u\\ Prahy\\ –\\ Trhový\\ Štěpánov|223\\ –\\ Olbramovice\\ –\\ Sedlčany|224\\ –\\ Tábor\\ –\\ Horní\\ Cerekev|225\\ –\\ Havlíčkův\\ Brod\\ –\\ Veselí\\ nad\\ Lužnicí|226\\ –\\ Veselí\\ nad\\ Lužnicí\\ –\\ Gmünd\\ NÖ|227\\ –\\ Kostelec\\ u\\ Jihlavy\\ –\\ Slavonice|228\\ JMHD\\ Jindřichův\\ Hradec\\ \\-\\ Obrataň|229\\ JMHD\\ Jindřichův\\ Hradec\\ \\-\\ Nová\\ Bystřice|230\\ –\\ Kolín\\ –\\ Havlíčkův\\ Brod|231\\ –\\ Praha\\ –\\ Lysá\\ nad\\ Labem\\ –\\ Kolín|232\\ –\\ Lysá\\ nad\\ Labem\\ –\\ Milovice|233\\ –\\ Čelákovice\\ –\\ Mochov|235\\ \\-\\ Kutná\\ Hora\\ –\\ Zruč\\ nad\\ Sázavou|236\\ \\-\\ Čáslav\\ –\\ Třemošnice|237\\ –\\ Havlíčkův\\ Brod\\ –\\ Humpolec|238\\ –\\ Pardubice\\ –\\ Havlíčkův\\ Brod|240\\ –\\ Brno\\ –\\ Jihlava|241\\ –\\ Znojmo\\ –\\ Okříšky|242\\ Černý\\ Kříž\\ \\-\\ Nové\\ Údolí|242\\ –\\ Dobronín\\ –\\ Polná|243\\ –\\ Moravské\\ Budějovice\\ –\\ Jemnice|244\\ –\\ Brno\\ –\\ Moravské\\ Bránice\\ –\\ \\(Oslavany\\)\\ –\\ Hrušovany\\ nad\\ Jevišovkou|245\\ –\\ Hrušovany\\ nad\\ Jevišovkou\\-Šanov\\ –\\ Hevlín|246\\ –\\ Břeclav\\ –\\ Znojmo|247\\ \\-\\ Břeclav\\ \\-\\ Lednice|248\\ –\\ Znojmo\\ –\\ Retz|250\\ \\-\\ Havlíčkův\\ Brod\\ \\-\\ Brno\\ \\-\\ Břeclav\\ \\-\\ Kúty|251\\ \\-\\ Hrušovany\\ u\\ Brna\\ –\\ Židlochovice|251\\ \\-\\ Šakvice\\ \\-\\ Hustopeče\\ u\\ Brna|251\\ \\-\\ Žďár\\ nad\\ Sázavou\\ \\-\\ Nové\\ Město\\ na\\ Moravě\\ \\-\\ Tišnov|253\\ –\\ Vranovice\\ –\\ Pohořelice|255\\ \\-\\ Hodonín\\ \\-\\ Zaječí|257\\ –\\ Křižanov\\ –\\ Studenec|260\\ \\-\\ Brno\\ –\\ Česká\\ Třebová|261\\ –\\ Svitavy\\ –\\ Žďárec\\ u\\ Skutče|262\\ \\-\\ Chornice\\ \\-\\ Skalice\\ nad\\ Svitavou\\ \\(provozovaná\\ část\\)|270\\ \\-\\ spojka\\ Drahotuše\\ \\-\\ Hranice\\ na\\ Moravě|270\\ \\-\\ Česká\\ Třebová\\ –\\ Přerov\\ –\\ Bohumín|271\\ –\\ Prostějov\\ –\\ Chornice|272\\ –\\ Rudoltice\\ v\\ Čechách\\ –\\ Lanškroun|273\\ –\\ Červenka\\ –\\ Senice\\ na\\ Hané|275\\ –\\ Prostějov\\ –\\ Kostelec\\ na\\ Hané\\ –\\ Olomouc|276\\ \\-\\ Suchdol\\ nad\\ Odrou\\ \\-\\ Budišov\\ nad\\ Budišovkou|277\\ \\-\\ Suchdol\\ nad\\ Odrou\\ –\\ Fulnek|278\\ –\\ Suchdol\\ nad\\ Odrou\\ –\\ Nový\\ Jičín|279\\ \\-\\ Studénka\\ \\-\\ Bílovec|280\\ \\-\\ Hranice\\ na\\ Moravě\\ \\-\\ Valašské\\ Meziříčí\\ \\-\\ Střelná\\ \\(\\-\\ Púchov\\)|281\\ \\-\\ Valašské\\ Meziříčí\\ –\\ Rožnov\\ pod\\ Radhoštěm|282\\ \\-\\ Vsetín\\ –\\ Velké\\ Karlovice|283\\ \\-\\ Horní\\ Lideč\\ \\-\\ Bylnice|283\\ Horní\\ Cerekev\\ \\-\\ Tábor|290\\ –\\ Olomouc\\ –\\ Šumperk|291\\ –\\ Zábřeh\\ na\\ Moravě\\ –\\ Šumperk|292\\ –\\ Šumperk\\ –\\ Krnov|293\\ ŽD\\ Železnice\\ Desná|294\\ –\\ Hanušovice\\ –\\ Staré\\ Město\\ pod\\ Sněžníkem|295\\ –\\ Lipová\\ Lázně\\ –\\ Javorník\\ ve\\ Slezsku|296\\ –\\ Velká\\ Kraš\\ –\\ Vidnava|298\\ –\\ Třemešná\\ ve\\ Slezsku\\ –\\ Osoblaha|300\\ –\\ Brno\\ –\\ Přerov|301\\ –\\ Nezamyslice\\ –\\ Olomouc|302\\ –\\ Nezamyslice\\ –\\ Morkovice|303\\ Čerčany\\ \\-\\ Praha\\-Krč|303\\ –\\ Kojetín\\ –\\ Valašské\\ Meziříčí|305\\ \\-\\ Kroměříž\\ \\-\\ Zborovice|308\\ \\-\\ Litovel\\ předměstí\\ –\\ Mladeč|310\\ –\\ Olomouc\\ –\\ Opava|311\\ –\\ Valšov\\ –\\ Rýmařov|312\\ –\\ Bruntál\\ –\\ Malá\\ Morávka|313\\ –\\ Milotice\\ nad\\ Opavou\\ –\\ Vrbno\\ pod\\ Pradědem|314\\ –\\ Opava\\ východ\\ –\\ Svobodné\\ Heřmanice|315\\ –\\ Opava\\ východ\\ –\\ Hradec\\ nad\\ Moravicí|317\\ –\\ Opava\\ východ\\ –\\ Hlučín|318\\ –\\ Kravaře\\ ve\\ Slezsku\\ –\\ Chuchelná|321\\ \\-\\ Opava\\ východ\\ \\-\\ Ostrava\\-Svinov\\ \\-\\ Ostrava\\-Kunčice\\ \\-\\ Český\\ Těšín|321\\ Praha\\-Libeň\\ \\-\\ Praha\\-Holešovice\\ Stromovka|322\\ Praha\\ Masarykovo\\ nádraží\\-Hrabovka\\ \\-\\ Praha\\ Masarykovo\\ nádraží\\-viadukt|323\\ \\-\\ Ostrava\\ hlavní\\ nádraží\\ \\-\\ Valašské\\ Meziříčí|324\\ –\\ Frýdlant\\ nad\\ Ostravicí\\ –\\ Ostravice|325\\ \\-\\ Studénka\\ \\-\\ Veřovice|326\\ Praha\\-Vršovice\\ \\-\\ Praha\\ hl\\.n\\.|328\\ Praha\\-Libeň\\ \\-\\ Praha\\-Vysočany|330\\ –\\ Přerov\\ –\\ Břeclav|331\\ \\-\\ Otrokovice\\ \\-\\ Vizovice|332\\ –\\ Hodonín\\ –\\ Holíč|334\\ \\-\\ Kojetín\\ \\-\\ Tovačov|335\\ Praha\\-Vršovice\\ \\-\\ Praha\\-Vyšehrad\\ výhybna|336\\ Praha\\-Vršovice\\ \\-\\ DKV\\ Praha\\ PP\\ Praha\\ jih|340\\ \\-\\ Brno\\ \\-\\ Veselí\\ nad\\ Moravou\\ \\-\\ Uherské\\ Hradiště|341\\ \\-\\ Staré\\ Město\\ u\\ Uherského\\ Hradiště\\ –\\ Vlárský\\ průsmyk\\ \\(–\\ Trenčianska\\ Teplá\\)|342\\ –\\ Bzenec\\ –\\ Moravský\\ Písek|343\\ \\-\\ Hodonín\\ \\-\\ Veselí\\ nad\\ Moravou\\ \\-\\ Vrbovce\\ \\(\\-\\ Nové\\ Mesto\\ nad\\ Váhom\\)|343\\ Praha\\ Smíchov\\ společné\\ nádraží\\ \\-\\ Hostivice|345\\ –\\ Nemotice\\ –\\ Koryčany|346\\ \\-\\ Újezdec\\ u\\ Luhačovic\\ \\-\\ Luhačovice|348\\ Praha\\-Zahradni\\ Město\\ \\-\\ Odbočka\\ Závodiště|383\\ Praha\\-Bubny\\ \\-\\ Kladno|422\\ Děčín\\ východ\\ dolní\\ nádraží\\ \\-\\ Děčín\\-Prostřední\\ Žleb|440\\ Nymburk\\ hlavní\\ nádraží\\ \\-\\ Ústí\\ nad\\ Labem\\-Střekov|441\\ Ústí\\ nad\\ Labem\\-Střekov\\ \\-\\ Děčín\\ východ|443\\ Žalhostice\\ \\-\\ Velké\\ Žernoseky|446\\ Lysá\\ nad\\ Labem\\ \\-\\ Praha\\-Vysočany|464\\ Benešov\\ nad\\ Ploučnicí\\ \\-\\ Jedlová|465\\ Česká\\ Lípa\\ hlavní\\ nádraží\\ \\-\\ Rumburk|466\\ Rumburk\\ \\-\\ Rumburk\\ státní\\ hranice|467\\ Mikulášovice\\ dolní\\ nádraží\\ \\-\\ Rumburk|471\\ Rybniště\\ \\-\\ Varnsdorf\\ státní\\ hranice|472\\ Varnsdorf\\ \\-\\ Varnsdorf\\ staré\\ nádraží\\ státní\\ hranice|473\\ Srní\\ u\\ České\\ Lípy\\ \\-\\ Žízníkov|474\\ Mimoň\\ \\-\\ Mimoň\\ staré\\ nádraží|486\\ Mladá\\ Boleslav\\ město\\ \\-\\ Stará\\ Paka|488\\ Bakov\\ nad\\ Jizerou\\-Zálučí\\ odbočka\\ \\-\\ Dolní\\ Bousov|500\\ 02\\ Liberec\\ \\-\\ Liberec\\ výhybka\\ č\\.\\ 453|500\\ 03\\ Liberec\\ \\-\\ Liberec\\ výhybka\\ č\\.\\ 453|500\\ 04\\ Liberec\\ výhybka\\ č\\.\\ 451\\ \\-\\ Liberec\\ dolní\\ nádraží|502\\ Liberec\\ \\-\\ Frýdlant\\ v\\ Čechách\\ státní\\ hranice|505\\ Liberec\\ \\-\\ Tanvald|523\\ Bošice\\ \\-\\ Bečváry|542\\ Heřmanův\\ Městec\\ \\-\\ Borohrádek|546\\ Lichkov\\ státní\\ hranice\\ \\-\\ Letohrad|551\\ Hanušovice\\ \\-\\ Lichkov|552\\ Štíty\\ \\-\\ Dolní\\ Lipka|560\\ Kolín\\ \\-\\ Nymburk\\ hlavní\\ nádraží|561\\ Babín\\ odbočka\\ \\-\\ Nymburk\\ hlavní\\ nádraží|564\\ Kolín\\-Hradišťko\\ \\-\\ Prům\\.zóna\\ TPCA\\ Kolín|580\\ Pardubice\\ hlavní\\ nádraží\\ \\-\\ Hradec\\ Králové\\ hlavní\\ nádraží|581\\ Opatovice\\ nad\\ Labem\\-Pohřebačka\\ \\-\\ Plačice\\ odbočka|6215\\ Abzw\\ Oberoderwitz\\ \\-\\ Wilthen|625\\ Trutnov\\-Poříčí\\ \\-\\ Královec\\ státní\\ hranice|626\\ Královec\\ \\-\\ Žacléř|627\\ Teplice\\ nad\\ Metují\\ \\-\\ Trutnov\\ střed|628\\ 01\\ Meziměstí\\ výhybka\\ číslo\\ 1\\ \\-\\ Meziměstí|628\\ Týniště\\ nad\\ Orlicí\\ \\-\\ Meziměstí\\ státní\\ hranice|629\\ Meziměstí\\ \\-\\ Otovice\\ zastávka|631\\ Václavice\\ \\-\\ Starkoč|660\\ Jihlava\\ \\-\\ Havlíčkův\\ Brod|680\\ Havlíčkův\\ Brod\\ \\-\\ Kolín|702\\ 90\\ Oslavice\\ \\-\\ Velké\\ Meziříčí\\ staré\\ nádraží|722\\ Brno\\-Horní\\ Heršpice\\ modřické\\ zhl\\.\\ \\-\\ Brno\\ Maloměřice\\ st\\.6|723\\ Modřice\\ \\-\\ Brno\\-Horní\\ Heršpice\\ modřické\\ zhl\\.|724\\ Brno\\-Horní\\ Heršpice\\ Státní\\ silnice\\ \\-\\ Brno\\-Horní\\ Heršpice\\ výhybka\\ č\\.\\ 651|725\\ Brno\\-Černovice\\ odbočka\\ \\-\\ Brno\\-Černovice\\ zhl\\.\\ Táborská|737\\ Moravské\\ Bránice\\ \\-\\ Oslavany|754\\ Kojetín\\ \\-\\ Tovačov|768\\ Senice\\ na\\ Hané\\ \\-\\ Olomouc\\ hlavní\\ nádraží|772\\ Bludov\\-Sudkov\\ \\-\\ Bludov\\-Chromeč|774\\ Mikulovice\\ státní\\ hranice\\ \\-\\ Hanušovice|777\\ Zlaté\\ Hory\\ \\-\\ Mikulovice|780\\ Bohumín\\ \\-\\ Přerov|792\\ Ostrava\\ hlavní\\ nádraží\\ \\-\\ Vratimov|793\\ Bohumín\\-Vrbice\\ státní\\ hranice\\ \\-\\ Bohumín\\-Vrbice|794\\ Bohumín\\ státní\\ hranice\\ \\-\\ Bohumín|800\\ Přerov\\ \\-\\ Břeclav|802\\ Rohatec\\ \\-\\ Veselí\\ nad\\ Moravou|804\\ Sudoměřice\\ nad\\ Moravou\\ \\-\\ Sudoměřice\\ nad\\ Moravou\\ státní\\ hranice|806\\ Blažovice\\ \\-\\ Brno\\-Černovice\\ odbočka|840\\ Opava\\ východ\\ \\-\\ Olomouc\\ hlavní\\ nádraží|860\\ 00\\ Dětmarovice\\ \\-\\ Bohumín|861\\ 00\\ Petrovice\\ u\\ Karviné\\ státní\\ hranice\\ \\-\\ Dětmarovice|862\\ 00\\ Karviná\\ město\\ \\-\\ Petrovice\\ u\\ Karviné|880\\ 00\\ Chotěbuz\\ \\-\\ Dětmarovice|881\\ 00\\ Koukolná\\ odbočka\\ \\-\\ Závada\\ odbočka|882\\ 00:\\ Český\\ Těšín\\ \\-\\ Ostrava\\-Kunčice|884\\ 00\\ Mosty\\ u\\ Jablunkova\\ státní\\ hranice\\ \\-\\ Chotěbuz|885\\ 00\\ Český\\ Těšín\\ \\-\\ Frýdek\\-Místek|886\\ 00:\\ Český\\ Těšín\\ státní\\ hranice\\ \\-\\ Český\\ Těšín|901\\ –\\ Česká\\ Kamenice\\ –\\ Česká\\ Lípa|Aš\\ \\-\\ Selb\\-Plößberg|Bahnstrecke\\ Asch\\-Roßbach\\ 1885\\ \\-\\ 1906|Boskovická\\ spojka|Báňská\\ dráha|Býv\\.\\ Vlečka\\ Sellier\\ a\\ Bellot|Býv\\.\\ vlečka\\ k\\ lomům\\ v\\ Černé\\ Vodě|Býv\\.\\ úzkokolejka\\ pro\\ přepravu\\ kaolinu|Bývalá\\ lesní\\ železnice|Bývalá\\ stavební\\ dráha\\ Šumná\\ \\-\\ Vranov\\ \\(Schönwald\\ \\-\\ Frain\\)\\ 1930\\ \\-\\ 1935|Bývalá\\ vlečka\\ a\\ zkušební\\ trať\\ Bartošovice|Bývalá\\ vlečka\\ do\\ kunínské\\ cihelny|Bývalá\\ vlečka\\ do\\ mlýna|Bývalá\\ vlečka\\ do\\ pivovaru|Bývalá\\ vlečka\\ do\\ průmyslové\\ zóny\\ Běchovice|Bývalá\\ vlečka\\ k\\ VÚ\\ Běchovice|Bývalá\\ vlečka\\ k\\ pile\\ a\\ drátovně|Bývalá\\ úzkokolejka\\ KBK|Bývalá\\ úzkokolejka\\ z\\ lomu\\ Na\\ Horečkách|Bývalá\\ úzkokolejka\\ z\\ lomů\\ Dolní\\ a\\ Horní\\ Kamenárka|Drážka\\ po\\ továrně\\ DIANA|Drážka\\ továrny\\ DIANA|Drážky\\ továrny\\ Diana|Dymokurská\\ řepařská\\ železnička|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Chotěšice|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Kněžice|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Malá\\ Strana|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Meziháj|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Sekeřice|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Velenice|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ Záhornice|Dymokurská\\ řepařská\\ železnička\\ \\-\\ nákladiště\\ pískovna|KBS\\ 858\\ Marktredwitz\\ \\-\\ Cheb\\ \\-\\ Aš\\ \\-\\ Rehau\\ \\-\\ Hof|KBS\\ 860\\ Nürnberg\\ \\-\\ Cheb|Kladensko\\-Nučická\\ dráha|Kladensko\\-nučická\\ dráha|Kolínská\\ řepařská\\ drážka|Koněspřežka\\ Velký\\ Osek\\ nádraží\\-Karlín\\ dvůr|Koněspřežná\\ dráha\\ České\\ Budějovice\\ –\\ Linec|Koněspřežná\\ dráha\\ České\\ Budějovice–Linec–Gmunden|Koridor\\ D204\\ /\\ JK4|Libeňský\\ přesmyk|Line\\ 536\\(726C\\)|Linia\\ kolejowa\\ nr\\ 291\\ Boguszów\\ Gorce\\ Wschód\\ \\-\\ Mieroszów|Linia\\ kolejowa\\ nr\\ 333\\ Głuchołazy\\ \\-\\ Pokrzywna|Linia\\ kolejowa\\ nr\\ 483:\\ Královec\\ \\-\\ Granica\\ Państwa\\ \\(Lubawka\\)|Linia\\ kolejowa\\ nr\\ 484:\\ Jindřichov\\ ve\\ Slezsku\\ \\-\\ Granica\\ Państwa\\ \\(Głuchołazy\\)|Linia\\ kolejowa\\ nr\\ 486:\\ Višňová\\ \\-\\ Granica\\ Państwa\\ \\(Zawidów\\)|Linia\\ kolejowa\\ nr\\ 590:\\ Tanvald\\ \\-\\ Granica\\ Państwa\\ \\(Jakuszyce\\)|Linia\\ kolejowa\\ nr\\ 592:\\ Bohumín\\-Vrbice\\ \\-\\ Granica\\ Państwa\\ \\(Chałupki\\)|Lánská\\ koněspřežka|Metro\\ D|Mittelherwigsdorf\\ \\(S\\)\\ \\-\\ Eibau|Mladějovská\\ průmyslová\\ dráha|Modernizace\\ trati\\ 300:\\ Brno\\ \\-\\ Přerov\\ \\(\\-\\ Bohumín\\)|Most\\ Dymokurské\\ řepařské\\ železničky|Muzejní\\ úzkorozchodná\\ dráha\\ Kateřina|Muzejní\\ úzkorozchodná\\ dráha\\ kateřina|Muzeální\\ dráha\\ DIOSS\\ Nýřany|Nedostavěná\\ železniční\\ trať\\ Opava\\ \\-\\ Fulnek\\ 1873\\ \\-\\ 74|Petřín\\ \\-\\ Újezd|Plzeňská\\ pionýrská\\ železnice|Posvitavský\\ vlečkový\\ systém|Pozůstatek\\ Lesní\\ železnice\\ Branná–Čerňava|Pozůstatek\\ neznámé\\ vlečky\\ Pivovar\\ Litovel\\ a\\.s\\.|Pozůstatek\\ Úzkokolejky\\ cihelny\\ v\\ Polomi|Pozůstatek\\ úzkokolejky\\ strojírna|Praha\\-Libeň\\ \\-\\ Praha\\-Hostivař|Přeložka\\ koridoru|RS\\ 1\\ VRT\\ Brodek\\ u\\ Přerova\\ \\-\\ Prosenice|RS\\ 1\\ VRT\\ Brodek\\ u\\ Přerova\\ \\-\\ Prosenice\\ \\(sjezd\\ Olomouc\\)|RS\\ 1\\ VRT\\ Hranice\\ na\\ Moravě\\ \\(mimo\\)\\ \\-\\ Ostrava\\-Svinov|RS\\ 1\\ VRT\\ Poříčany\\ \\-\\ Přeložka|RS\\ 1\\ VRT\\ Poříčany\\ \\-\\ Světlá\\ nad\\ Sázavou|RS\\ 1\\ VRT\\ Praha\\-Běchovice\\ \\-\\ Poříčany|RS\\ 1\\ VRT\\ Praha\\-Zahradní\\ Město\\ \\-\\ odb\\.\\ Xaverov|RS\\ 1\\ VRT\\ Prosenice\\ \\-\\ Hranice\\ na\\ Moravě\\ \\(včetně\\)|RS\\ 1\\ VRT\\ Prosenice\\ \\-\\ Hranice\\ na\\ Moravě\\ \\(včetně\\)\\ \\-\\ sjezd\\ Hranice|RS\\ 1\\ VRT\\ Střední\\ Čechy\\ \\(Poříčany\\ \\-\\ Světlá\\ nad\\ Sázavou\\)|RS\\ 1\\ VRT\\ Vysočina|RS\\ 1\\ VRT\\ Vysočina\\ I|RS\\ 1\\ VRT\\ Vysočina\\ II|RS\\ 1\\ VRT\\ Vysočina\\ II\\ \\-\\ sjezd\\ Jihlava|RS\\ 2\\ VRT\\ Brno\\ \\(Modřice\\)\\ \\-\\ Šakvice|RS\\ 2\\ VRT\\ Šakvice\\ \\-\\ Rakvice|RS\\ 2a\\ VRT\\ Brno\\ \\-\\ Znojmo|RS\\ 4\\ VRT\\ Praha\\-Balabenka\\ \\-\\ Sjezd\\ Lovosice|RS\\ 4\\ VRT\\ Praha\\-Balabenka\\ \\-\\ Sjezd\\ Lovosice\\ \\(Ledčický\\ tunel\\)|RS\\ 4\\ VRT\\ Praha\\-Balabenka\\ \\-\\ Sjezd\\ Lovosice\\ \\(Líbeznický\\ tunel\\)|RS\\ 4\\ VRT\\ Praha\\-Balabenka\\ \\-\\ Sjezd\\ Lovosice\\ \\(Střížkovský\\ tunel\\)|RS\\ 4\\ VRT\\ Středohorský\\ tunel|RS\\ 5\\ Hradec\\ Králové\\ \\-\\ Jaroměř|RS\\ 5\\ Jaroměř\\ \\-\\ Náchod|RS\\ 5\\ VRT\\ Jaroměř\\ \\-\\ Trutnov|RS\\ 5\\ VRT\\ Praha\\ –\\ Hradec\\ Králové|RS\\ 5\\ VRT\\ Praha\\ –\\ Pardubice|RS1\\ \\-\\ Přestavba\\ stanice\\ Praha\\-Běchovice|Rajnochovická\\ lesní\\ železnice|Rašelinová\\ drážka|Rečkovská\\ lesní\\ dráha|Rybník–Lipno|SJKD|Stanice\\ Praha\\-východ\\ \\(RS\\ 1\\ VRT\\ Praha\\-Běchovice\\ \\-\\ Poříčany\\)|Stavební\\ dráha\\ Šumná\\ \\-\\ Vranov\\ \\(Schönwald\\ \\-\\ Frain\\)|Strousbergova\\ železnice|TT\\ Chodovec\\ \\-\\ Háje|TT\\ Dvorce\\ \\-\\ Budějovická\\ \\-\\ Michle|TT\\ Malovanka\\ \\-\\ Stadion\\ Strahov|TT\\ Motol\\-Vypich|TT\\ Plynárna\\ Michle\\ \\-\\ Nádraží\\ Slavia\\ Eden|TT\\ Plynárna\\ Michle\\ \\-\\ Slavia\\ Nádraží\\ Eden|TT\\ Teplárna\\ Michle\\ \\-\\ Chodovec|TT\\ Teplárna\\ Michle\\ \\-\\ Slavia\\ Nádraží\\ Eden|Tachlovický\\ tunel|Trasa\\ vlečky\\ do\\ stáčírny\\ Mattoni|VRT\\ Slezsko|Velim\\ large\\ railway\\ test\\ circuit|Vlak\\ S5:\\ Staré\\ Město\\ =>\\ Kunovice|Vlečka\\ \\ K\\+S\\ Czech\\ Republic\\ a\\.s\\.|Vlečka\\ AŽD\\ Praha\\ s\\.r\\.o,\\ montážní\\ závod|Vlečka\\ AŽD\\ Praha\\ s\\.r\\.o\\.,\\ montážní\\ závod|Vlečka\\ Cukrovar|Vlečka\\ Gypstrend|Vlečka\\ JUTA,\\ a\\.s\\.|Vlečka\\ K\\+S\\ Czech\\ Republic\\ a\\.s\\.|Vlečka\\ Kaolinka\\ Horní\\ Bříza|Vlečka\\ Morseva\\ s\\.r\\.o\\.|Vlečka\\ Pivovar\\ Litovel\\ a\\.s\\.|Vlečka\\ Teplárna\\ Olomouc|Vlečka\\ Thermo|Vlečka\\ Variel|Vlečka\\ bývalé\\ továrny\\ MILO|Vlečka\\ bývalý\\ Cukrovar|Vlečka\\ do\\ cihelny|Vlečka\\ k\\ muničním\\ skladům\\ Sedlnice\\ \\-\\ Skotnice|Vlečka\\ pro\\ stavbu\\ RS\\ 1\\ VRT\\ Praha\\-Běchovice\\ \\-\\ Poříčany|Vlečka\\ č\\.\\ 2027|Vlečka\\ č\\.\\ 2101|Vlečka\\ č\\.\\ 2291|Vlečka\\ č\\.\\ 5039|Vlečka\\ č\\.\\ 5046|Vlečka\\ Škoda\\ JS\\ Třemošná|Vysokovská\\ spojka|Wien\\ Meidling\\ –\\ Gänserndorf\\ –\\ Břeclav\\ /\\ Marchegg|Wien\\ Meidling\\ –\\ Stockerau\\ –\\ Absdorf\\-Hippersdorf\\ /\\ Znojmo|Z20\\ \\-\\ Vojkovice\\ nad\\ Ohří\\ –\\ Kyselka|Zaniklá\\ Tlumačovská\\ úzkokolejka|Zbýšovská\\ dráha|Zbýšovská\\ úzkokolejka|Zlivská\\ úzkokolejka|býv\\.\\ vlečka\\ Hrdly\\ \\-\\ cukrovar\\ Doksany|býv\\.\\ vlečka\\ Tochovice\\-Orlík|bývalá\\ německá\\ vlečka\\ k\\ muničnímu\\ skladu|bývalá\\ vlečka\\ Tochovice\\-Orlík|dráha\\-vlečka\\ LASSELSBERGER\\ Kaznějov|dráha\\-vlečka\\ OMGD\\ Kaznějov|ehemalige\\ Bahnstrecke\\ Nossen–Moldau|ex\\ úzkokolejka\\ KBK|lesní\\ úzkokolejka|line\\ Praha\\-Běchovice\\ \\-\\ Praha\\-Vyšehrad|line\\ Praha\\-Libeň\\ \\-\\ Praha\\-Bubeneč|lomová\\ drážka\\ cihelny\\ Časy|trasa\\ zrušené\\ Arcibiskupské\\ lesní\\ železnice\\ Podhradní\\ Lhota\\ \\-\\ \\ Rajnochovice|ukázková\\ lomová\\ drážka\\ v\\ muzeu\\ Skuteč|vlečka\\ DŘEVO\\ TRUST,\\ a\\.\\ s\\.|vlečka\\ Elektrárna\\ Chvaletice|vlečka\\ IDS\\ lococare\\ Děčín|vlečka\\ JE\\ Dukovany|vlečka\\ Kordárna|vlečka\\ Pivovar\\ Velké\\ Popovice|vlečka\\ TMMCZ|vlečka\\ TPCA|vlečka\\ cukrovar\\ Hostačov|vlečka\\ cukrovar\\ Ovčáry|vlečka\\ cukrovaru\\ Brodce|vlečka\\ cukrovaru\\ Obora|vlečka\\ cukrovaru\\ Prosenice|vlečka\\ do\\ betonárky|vlečka\\ do\\ lihovaru|vlečka\\ do\\ závodu\\ Škoda\\ Ostrov|vlečka\\ do\\ Žulové\\ lomy\\ Skuteč\\ –\\ „Mikšov\\ \\-\\ Kaňon“|vlečka\\ důl\\ Medard|vlečka\\ kamenolom\\ Zárubka|vlečka\\ lomu|vlečka\\ ČKD\\ Blansko|vlečka\\ ČKD\\ Kutná\\ Hora|vlečka\\ č\\.\\ 5311|vlečka\\ č\\.\\ 5312|vlečka\\ č\\.\\ 5313|vlečka\\ Šamotka|vlečka\\ Škoda\\ JS\\ Tremošná|vlečka\\ ŽZO|zaniklá\\ trať\\ Slaný\\-Kačice|zkušební\\ kolej\\ metra|zkušební\\ kolej\\ Škodovky|zkušební\\ trať|zkušební\\ trať\\ metra|Újezd\\ \\-\\ Nebozízek\\ \\-\\ Petřín|Úzkokolejka\\ Olfedo\\ Olomouc|Úzkokolejka\\ na\\ Vlhké\\ ulici|Úzkorozchodná\\ dráha\\ Solvayovy\\ lomy|Úzkorozchodná\\ lesní\\ železnice\\ Řevničov\\ \\-\\ Motolka\\ \\-\\ Černý\\ les|Řepařská\\ dráha\\ Libněves|Řepařská\\ dráha\\ Libněves\\ \\-\\ nákladiště\\ Korce|Řepařská\\ dráha\\ Libněves\\ \\-\\ nákladiště\\ Radovesnice|Řepařská\\ dráha\\ Libněves\\ \\-\\ nákladiště\\ Žehuň|Železniční\\ vlečka\\ Kámen\\ a\\ písek\\ Prachatice|Železniční\\ zkušební\\ okruh\\ VÚŽ|オストラヴァ\\|tram\\|1|オストラヴァ\\|tram\\|10|オストラヴァ\\|tram\\|11|オストラヴァ\\|tram\\|12|オストラヴァ\\|tram\\|14|オストラヴァ\\|tram\\|15|オストラヴァ\\|tram\\|17|オストラヴァ\\|tram\\|18|オストラヴァ\\|tram\\|19|オストラヴァ\\|tram\\|2|オストラヴァ\\|tram\\|3|オストラヴァ\\|tram\\|4|オストラヴァ\\|tram\\|5|オストラヴァ\\|tram\\|6|オストラヴァ\\|tram\\|7|オストラヴァ\\|tram\\|8|オロモウツ\\|tram\\|1|オロモウツ\\|tram\\|2|オロモウツ\\|tram\\|3|オロモウツ\\|tram\\|4|オロモウツ\\|tram\\|5|オロモウツ\\|tram\\|6|オロモウツ\\|tram\\|7|ブルノ\\|tram\\|1|ブルノ\\|tram\\|10|ブルノ\\|tram\\|12|ブルノ\\|tram\\|2|ブルノ\\|tram\\|3|ブルノ\\|tram\\|4|ブルノ\\|tram\\|5|ブルノ\\|tram\\|6|ブルノ\\|tram\\|7|ブルノ\\|tram\\|8|ブルノ\\|tram\\|9|プラハ\\|subway\\|A|プラハ\\|subway\\|B|プラハ\\|subway\\|C|プラハ\\|tram\\|1|プラハ\\|tram\\|10|プラハ\\|tram\\|11|プラハ\\|tram\\|12|プラハ\\|tram\\|13|プラハ\\|tram\\|15|プラハ\\|tram\\|16|プラハ\\|tram\\|17|プラハ\\|tram\\|18|プラハ\\|tram\\|19|プラハ\\|tram\\|2|プラハ\\|tram\\|20|プラハ\\|tram\\|21|プラハ\\|tram\\|22|プラハ\\|tram\\|23|プラハ\\|tram\\|24|プラハ\\|tram\\|25|プラハ\\|tram\\|26|プラハ\\|tram\\|3|プラハ\\|tram\\|31|プラハ\\|tram\\|35|プラハ\\|tram\\|4|プラハ\\|tram\\|41|プラハ\\|tram\\|42|プラハ\\|tram\\|5|プラハ\\|tram\\|6|プラハ\\|tram\\|7|プラハ\\|tram\\|8|プラハ\\|tram\\|9|プラハ\\|tram\\|91|プラハ\\|tram\\|92|プラハ\\|tram\\|93|プラハ\\|tram\\|94|プラハ\\|tram\\|95|プラハ\\|tram\\|96|プラハ\\|tram\\|97|プラハ\\|tram\\|98|プラハ\\|tram\\|99|プルゼニ\\|tram\\|1|プルゼニ\\|tram\\|1X|プルゼニ\\|tram\\|2|プルゼニ\\|tram\\|4|プルゼニ\\|tram\\|4X|プルゼニ\\|tram\\|Konečná\\ trasa\\ z\\ vozovny\\ Slovany|モスト・リトヴィーノフ\\|tram\\|1|モスト・リトヴィーノフ\\|tram\\|2|モスト・リトヴィーノフ\\|tram\\|3|モスト・リトヴィーノフ\\|tram\\|4|リベレツ\\|tram\\|11|リベレツ\\|tram\\|2|リベレツ\\|tram\\|3|リベレツ\\|tram\\|5|名前の登録がないモノレール（チェコ）|名前の登録がない地下鉄（チェコ）|名前の登録がない廃線（チェコ）|名前の登録がない引込線・専用線（チェコ）|名前の登録がない計画・建設中の線（チェコ）|名前の登録がない路面電車（チェコ）)$).*",
 "lines": [
 [
 "プラハ〜ジェチーン線（エルベ川の線）",
@@ -25591,7 +25663,12 @@
 ]
 ]
 ],
-"tol": 0.012
+"tol": 0.012,
+"skip": [
+"abolished",
+"planned",
+"construction"
+]
 }
 ],
 "drop": [],
