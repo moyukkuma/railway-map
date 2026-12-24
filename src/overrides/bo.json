@@ -36,6 +36,28 @@
 ]
 ]
 },
+"オルロ〜コチャバンバ線（廃止）": {
+"name": "オルロ〜コチャバンバ線（廃止）",
+"color": "#9a7a4a",
+"text": "1917年に開業した、高原から谷へ下りる山の線です。大雨の被害などで、列車が走らなくなりました。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
+"スクレ〜タラブコ〜ボユイベ線（途中まで・廃止）": {
+"name": "スクレ〜タラブコ〜ボユイベ線（途中まで・廃止）",
+"color": "#8a6a5a",
+"text": "西の高原の線路と東の平野の線路をつなぐために造られ、全部はつながらなかった線です。",
+"src": [
+[
+"Rail transport in Bolivia - Wikipedia",
+"https://en.wikipedia.org/wiki/Rail_transport_in_Bolivia"
+]
+]
+},
 "Ferrocarril Ramal Itacamba Cemento": {
 "name": "鉱山・工場・港への支線（ボリビア）",
 "color": "#7a7a7a",
@@ -1404,6 +1426,21 @@
 "オルロ・ポトシの鉱山の昔の線",
 -66,
 -21
+],
+[
+"オルロ〜コチャバンバ線（廃止）",
+-66.6,
+-17.85
+],
+[
+"オルロ〜コチャバンバ線（廃止）",
+-66.4,
+-17.5
+],
+[
+"スクレ〜タラブコ〜ボユイベ線（途中まで・廃止）",
+-64.5,
+-19.2
 ],
 [
 "マデイラ・マモレ鉄道のボリビア側の線",

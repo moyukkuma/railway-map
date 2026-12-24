@@ -845,8 +845,7 @@
   "url": "https://download.geofabrik.de/south-america/peru-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "areaStations": true,
-  "hold": true
+  "areaStations": true
  },
  "ec": {
   "name": "エクアドル",

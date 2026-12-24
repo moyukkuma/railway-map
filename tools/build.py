@@ -28,7 +28,7 @@ def merged(paths):
 NE={}
 def local(region,f,ls):
     """日本語名を付ける処理は長いので、元のデータと表が同じなら前の結果を使う"""
-    ps=[f,ROOT+'/tools/localize.py',*[x for x in(SRC+f'overrides/{region}.json',SRC+f'clip/{region}.geojson') if os.path.exists(x)]]
+    ps=[f,ROOT+'/tools/localize.py',*sorted(glob.glob(SRC+f'overrides/{region}[.-]*')),*[x for x in(SRC+f'clip/{region}.geojson',) if os.path.exists(x)]]
     c=f'/tmp/railmap-tilecache/l-{region}-{HS(*ps)}-{len(ls)}';os.makedirs('/tmp/railmap-tilecache',exist_ok=True)
     if not os.path.exists(c):
         with open(c+'.tmp','wb') as h: pickle.dump(localize.apply(ROOT,region,ls),h,4)
