@@ -789,8 +789,7 @@
   "url": "https://download.geofabrik.de/europe/romania-latest.osm.pbf",
   "spurs": true,
   "routes": true,
-  "areaStations": true,
-  "hold": true
+  "areaStations": true
  },
  "bg": {
   "name": "ブルガリア",
