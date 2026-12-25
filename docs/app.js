@@ -204,6 +204,8 @@ async function search(more){
 }
 
 /* ---- 線路のつくり（トンネル・橋・速度・線路の数） ---- */
+/* 別に公開しているツール（rail-blueprint）で、この路線を選んだ状態で開く */
+const toGame=(id,L)=>byId.get(id)?.geo&&!L.name.includes('登録がない')&&(L.branches||[]).flatMap(b=>b.stations).filter(s=>s.ll).length>1?`<p class="game"><a href="https://moyukkuma.github.io/rail-blueprint/#line=${encodeURIComponent(id)}" target="_blank" rel="noopener">ゲームに送る</a><span>trainsworldの「計画」にするツールが開きます</span></p>`:'';
 const geo=async id=>{const m=byId.get(id);if(!m?.geo)return null;const d=await getJSON(`data/geo/${m.key}.${m.shard}.json?v=${m.geo}`);return d.v===1?d.lines[id]:null};
 const mt=c=>{const o=[0];for(let i=1;i<c.length;i++){const k=Math.cos(c[i][1]*Math.PI/180);o.push(o[i-1]+Math.hypot((c[i][0]-c[i-1][0])*k,c[i][1]-c[i-1][1])*111320)}return o};
 function cut(c,M,a,b){const at=m=>{let i=1;while(i<M.length-1&&M[i]<m)i++;const f=(m-M[i-1])/((M[i]-M[i-1])||1),p=c[i-1],q=c[i];return[p[0]+(q[0]-p[0])*f,p[1]+(q[1]-p[1])*f]};return[at(a),...c.filter((_,i)=>M[i]>a&&M[i]<b),at(b)]}
@@ -239,7 +241,7 @@ async function select(id,go=true){
  let L;try{L=await detail(id)}catch(e){toast('この路線のデータを読み込めませんでした');return}
  const rel=lines.filter(l=>l.parent===id||l.id===L.parent);
  open(`<div class="head"><i style="background:${esc(L.color)}"></i><div><h2>${esc(L.name)}</h2><span class="meta">${esc([L.nickname,L.operator,(STATUS[L.hsr&&L.status==='active'?'hsr':L.status]||'')+(L.also?.length?`（一部は${L.also.join('・')}）`:'')].filter(Boolean).join('　'))}</span></div></div>
- ${soloBtn('s','この路線だけ表示')}<p>${esc(L.summary)}</p>${(L.future||[]).length?`<h3>今後の予定</h3><ul>${L.future.map(f=>`<li><b>${esc(f.when)}</b>　${esc(f.text)}</li>`).join('')}</ul>`:''}
+ ${soloBtn('s','この路線だけ表示')}${toGame(id,L)}<p>${esc(L.summary)}</p>${(L.future||[]).length?`<h3>今後の予定</h3><ul>${L.future.map(f=>`<li><b>${esc(f.when)}</b>　${esc(f.text)}</li>`).join('')}</ul>`:''}
  ${rel.length?`<div class="chips">${rel.map(r=>`<button type="button" data-line="${esc(r.id)}">${esc(r.name)}を見る</button>`).join('')}</div>`:''}
  <div id="tk"></div>${(L.branches||[]).map(b=>diagram(L,b)).join('')}${(L.notes||[]).map(n=>`<div class="card"${n.status==='reused'?` style="border-color:${esc(L.color)}"`:''}><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}${hist(L)}
  <h3>出典</h3><p class="small">${(L.sources||[]).map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('、')}<br>線の色：${esc(COLOR_SRC[L.colorSource]||'このマップで決めた色')}</p>`);
