@@ -13,6 +13,7 @@ STEP=int(os.environ.get('STEP',10));NEAR=60;V={'rail','light_rail','subway','tra
 core=lambda n:re.sub(r'（.*?）|^JR|^東京メトロ|^都営地下鉄|^都営|^Osaka Metro|^大阪メトロ|^大阪市営地下鉄|鉄道$|\s|　','',n or '')
 num=lambda s:int(m[0]) if (m:=re.match(r'\d+',s or '')) else None
 kmh=lambda s:round(num(s)*1.609344) if num(s) and 'mph' in s else num(s)   # 英米は時速マイル
+lay=lambda s:int(m[0]) if (m:=re.match(r'-?\d+',(s or '').strip())) and int(m[0]) else None if not m else 0
 def ecef(x,y):
     x,y=np.radians(x),np.radians(y);return 6371000*np.c_[np.cos(y)*np.cos(x),np.cos(y)*np.sin(x),np.sin(y)]
 def ways(pbfs):
@@ -27,7 +28,7 @@ def ways(pbfs):
         q=[(n.lon,n.lat) for n in w.nodes if n.location.valid()]
         if len(q)<2: continue
         tn=t.get('tunnel');br=t.get('bridge');k='t' if tn and tn not in('no','avalanche_protector') else 'b' if br and br!='no' else None
-        i=len(T);T.append(dict(k=k,l=num(t.get('layer','').lstrip('-')) and int(float(t['layer'].split(';')[0])),v=kmh(t.get('maxspeed')),g=num(t.get('gauge')),h=t.get('highspeed')=='yes',st=st,nm=core(t.get('name')),sv=1 if t.get('service') else 0,r=r))
+        i=len(T);T.append(dict(k=k,l=lay(t.get('layer')),v=kmh(t.get('maxspeed')),g=num(t.get('gauge')),h=t.get('highspeed')=='yes',st=st,nm=core(t.get('name')),sv=1 if t.get('service') else 0,r=r))
         for a,b in zip(q,q[1:]):
             c=math.cos(math.radians(a[1]));dx=(b[0]-a[0])*c*111320;dy=(b[1]-a[1])*111320;L=math.hypot(dx,dy)
             if not L: continue
@@ -57,8 +58,10 @@ def main(pbf,regions):
     os.makedirs(R+'track-info',exist_ok=True)
     for r in regions:
         O={};S=collections.Counter()
-        for f in sorted(glob.glob(R+f'regions/{r}.*.json')):
-            for l in json.load(open(f)):
+        # LOCAL=1：国境や州境で切り分けたあとの線（build.py が前に作ったもの）を使う。香港など、切り分けのある地域で要る
+        import pickle;c=sorted(glob.glob(f'/tmp/railmap-tilecache/t-{r}-*'),key=os.path.getmtime)[-1:] if os.environ.get('LOCAL') else []
+        for LS in ([pickle.load(open(x,'rb')) for x in c] if c else [json.load(open(f)) for f in sorted(glob.glob(R+f'regions/{r}.*.json'))]):
+            for l in LS:
                 hs=bool(l.get('hsr')) or any(p['status']=='hsr' for p in l['paths']);nm=core(l['name'])
                 for s,a,cs in merged(l['paths']):
                     if a or s in('planned','unbuilt'): continue

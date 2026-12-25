@@ -10,6 +10,7 @@ import localize,tidy
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SRC=ROOT+'/src/';OUT=ROOT+'/docs/'
 cfg=json.load(open(SRC+'config.json'));SHARD=40
 J=lambda o,p:(os.makedirs(os.path.dirname(p),exist_ok=True),json.dump(o,open(p,'w'),ensure_ascii=False,separators=(',',':')))
+from gaps import fill   # 線の途切れをつなぐ
 from geomlib import merged,rd,key as gkey   # 線をつなぐ処理
 def LP(L):   # 建設中・計画の区間の長さ(km)。長い線は、引いた地図でも出す
     if '_lp' not in LPC.setdefault(L['id'],{}): LPC[L['id']]['_lp']=sum((((a[0]-b[0])*.85)**2+(a[1]-b[1])**2)**.5*111 for p in L['paths'] if p['status'] in('construction','planned') for a,b in zip(p['coords'],p['coords'][1:]))
@@ -81,12 +82,13 @@ for f in files:
         if L['id'] in JT:
             t=L.get('summary') or '';i=t.find('（ラインカラー');i=len(t) if i<0 else i;L['summary']=t[:i]+JT[L['id']]+t[i:]
         ids.add(L['id']);bb=[180,90,-180,-90];tr=1 if L.get('trunk') else 0;brt=L['kind']=='brt'
-        for s,a,cs in merged(L['paths']):
+        parts=list(merged(L['paths']));np_=len(parts);parts+=fill(L['name'],parts)
+        for k_,(s,a,cs) in enumerate(parts):
             for x,y in cs: bb=[min(bb[0],x),min(bb[1],y),max(bb[2],x),max(bb[3],y)]
-            if TI is not None:
+            if TI is not None and '登録がない' not in L['name']:
                 o=TI.get(gkey(cs))
-                if not a and s not in('planned','unbuilt'): gk+=1;gm+=o is not None
-                gp.append({'s':s,**({'a':1} if a else {}),'c':cs,**{q:o[q] for q in 'kvngm' if o and q in o}})
+                if k_<np_ and not a and s not in('planned','unbuilt'): gk+=1;gm+=o is not None
+                gp.append({'s':s,**({'j':1} if k_>=np_ else {}),**({'a':1} if a else {}),'c':cs,**{q:o[q] for q in 'kvngm' if o and q in o}})
             g='b' if brt else 'h' if s=='hsr' or L.get('hsr') and s=='active' else GROUP[s]
             pr=dict(id=L['id'],n=L['name'].replace('（廃止区間）',''),s='hsr' if L.get('hsr') and s=='active' else s,c=L['color'],g=g,t=tr)
             if a: pr['a']=1
@@ -96,7 +98,7 @@ for f in files:
         for b in D.get('branches',[]):
             for s in b['stations']: s['ll']=rd(s['ll'])
         sh[n][L['id']]=D
-        if TI is not None: gh[n][L['id']]=gp
+        if gp: gh[n][L['id']]=gp
         ln.append((L['name'],L['id'],L.pop('_x',[])));cat.append([L['id'],L['name'],L['status'],L['color'],n]+([L.get('parent') or 0,1 if L.get('hsr') else 0] if L.get('parent') or L.get('hsr') else []))
         tot[ts]+=1
     for n,d in sh.items(): J(d,OUT+f'data/detail/{region}.{ts}.{n}.json')
