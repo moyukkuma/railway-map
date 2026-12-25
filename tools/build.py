@@ -6,7 +6,7 @@ import hashlib,pickle,json,os,glob,subprocess,tempfile,collections,math,datetime
 from shapely.geometry import LineString,MultiLineString
 from shapely.ops import linemerge
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import localize
+import localize,tidy
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SRC=ROOT+'/src/';OUT=ROOT+'/docs/'
 cfg=json.load(open(SRC+'config.json'));SHARD=40
 J=lambda o,p:(os.makedirs(os.path.dirname(p),exist_ok=True),json.dump(o,open(p,'w'),ensure_ascii=False,separators=(',',':')))
@@ -33,7 +33,13 @@ def local(region,f,ls):
     if not os.path.exists(c):
         with open(c+'.tmp','wb') as h: pickle.dump(localize.apply(ROOT,region,ls),h,4)
         os.replace(c+'.tmp',c)
-    return pickle.load(open(c,'rb'))
+    ls=pickle.load(open(c,'rb'));J={r['id']:r['country'] for r in cfg['regions']}
+    if J.get(region) in('日本','台湾'): return ls
+    k=hashlib.sha1((json.dumps([tidy.MG.get(region),sorted(tidy.FP.get(region,()))])+open(ROOT+'/tools/tidy.py').read()).encode()).hexdigest()[:12];t=c.replace('/l-','/t-')+'-'+k   # 種別と重複を直した結果
+    if not os.path.exists(t):
+        with open(t+'.tmp','wb') as h: pickle.dump(tidy.apply(region,ls)[0],h,4)
+        os.replace(t+'.tmp',t)
+    return pickle.load(open(t,'rb'))
 def stations(lines):
     """同じ名前でほぼ同じ場所（約500m以内）の駅を1つにまとめる"""
     by=collections.defaultdict(list);out=[];pr=dict(active=4,freight=3,suspended=2.5,abolished=2,brt=1)
@@ -47,7 +53,7 @@ def stations(lines):
                 m['sx']+=x;m['sy']+=y;m['n']+=1;m['x'],m['y']=m['sx']/m['n'],m['sy']/m['n'];m['rank']=min(m['rank'],s.get('rank',2));m['kana']=m['kana'] or s.get('kana')
                 for k,v in zip(('native','en'),NE.get(id(s),())): m[k]=m[k] or v
                 if L['id'] not in m['ids']: m['ids'].append(L['id'])
-                if s['status'] in('active','hsr'): m.setdefault('hs',set()).add('h' if L.get('hsr') and L['status']=='active' else 'a')   # 高速鉄道の駅か、在来線の駅か（両方もある）
+                if s['status'] in('active','hsr'): m.setdefault('hs',set()).add('h' if L.get('hsr') else 'f' if L['status']=='freight' else 'a')   # 高速鉄道・貨物線・在来線のどの駅か（両方もある）
                 if m['st'] is None or pr.get(s['status'],0)>pr.get(m['st'],0): m['st']=s['status'];m['label']=s.get('label') or m['label'];m['c']=L['color']
     return out
 _h=SRC+'osm-countries.json';HOLD={k for k,v in json.load(open(_h)).items() if v.get('hold')} if os.path.exists(_h) else set()   # 準備中の国は公開しない

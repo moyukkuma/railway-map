@@ -204,7 +204,7 @@ const COLOR_SRC={station_database:'駅データに収録されている色',cust
 async function select(id,go=true){
  let L;try{L=await detail(id)}catch(e){toast('この路線のデータを読み込めませんでした');return}
  const rel=lines.filter(l=>l.parent===id||l.id===L.parent);
- open(`<div class="head"><i style="background:${esc(L.color)}"></i><div><h2>${esc(L.name)}</h2><span class="meta">${esc([L.nickname,L.operator,STATUS[L.hsr&&L.status==='active'?'hsr':L.status]].filter(Boolean).join('　'))}</span></div></div>
+ open(`<div class="head"><i style="background:${esc(L.color)}"></i><div><h2>${esc(L.name)}</h2><span class="meta">${esc([L.nickname,L.operator,(STATUS[L.hsr&&L.status==='active'?'hsr':L.status]||'')+(L.also?.length?`（一部は${L.also.join('・')}）`:'')].filter(Boolean).join('　'))}</span></div></div>
  <p>${esc(L.summary)}</p>${(L.future||[]).length?`<h3>今後の予定</h3><ul>${L.future.map(f=>`<li><b>${esc(f.when)}</b>　${esc(f.text)}</li>`).join('')}</ul>`:''}
  ${rel.length?`<div class="chips">${rel.map(r=>`<button type="button" data-line="${esc(r.id)}">${esc(r.name)}を見る</button>`).join('')}</div>`:''}
  ${(L.branches||[]).map(b=>diagram(L,b)).join('')}${(L.notes||[]).map(n=>`<div class="card"${n.status==='reused'?` style="border-color:${esc(L.color)}"`:''}><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}${hist(L)}

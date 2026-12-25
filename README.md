@@ -246,6 +246,12 @@ OpenStreetMap の別の書き方の廃駅（`historic=railway_station`、古い�
 
 `osm2src.py` で取り込みなおしたときも自動で割り当てます。Wikidata に日本語名がある駅は、その名前を使います。
 
+## 種別と重複の直し方
+- `tools/tidy.py` が、海外の線を日本語にしたあとで直します（種別は長さがいちばん長いもの、残りは「一部は…」）。
+- 旅客列車の系統が通らない線は貨物線にします（`tools/find_freight.py` → `src/freight-paths.json`）。
+- 2つの名前で入っている線は `src/merge.txt` でまとめます。
+- 点検は `python3 tools/build.py` のあとで `TIDY=1 python3 tools/audit_lines.py`。
+
 ## 島と小さな国
 - 記号は `x` で始めます（`xfj` フィジー、`xnr` ナウル など）。OpenStreetMap に線がある所は、ほかの国と同じように取り込んでいます。
 - 線の登録がない島と国の廃線・計画線は `tools/make_island_lines.py` の表から `src/regions/<記号>.own.json` に書き出します。資料にある駅や町を結んだ、おおよその位置です。
