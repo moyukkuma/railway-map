@@ -267,3 +267,5 @@ OpenStreetMap の別の書き方の廃駅（`historic=railway_station`、古い�
   - `v` `[始m, 終m, 最高速度km/h]`、`n` `[始m, 終m, 並ぶ線路の数]`、`g` 線路の幅mm
 - どのファイルかは `data/index.json` の `catalogs`（`geo` があるもの）と `data/cat.json` の5番目の値（番号）で分かります。形を変えるときは `v` を上げます。
 - 標高と、計画線・未成線のトンネルなどは入れていません。ゲーム用の高さも入れません（ツール側で決める）。
+- 選ぶモード：`?pick` を付けて別のページの中に表示すると、タッチした路線・駅を親のページに `postMessage` で知らせ、親から送られた線を重ねます（同じサイトの rail-blueprint だけが使う）。
+- 日本以外は `tools/track_info_all.py <pbfのフォルダー>` でまとめて作ります。

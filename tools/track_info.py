@@ -1,19 +1,23 @@
 """線路のつくり（トンネル・橋/高架・重なりの順・最高速度・線路の本数・線路の幅）を、OpenStreetMapの線から位置で写して
-src/track-info/<地域>.json に書く。python3 tools/track_info.py <pbf> <地域…>
+src/track-info/<地域>.json に書く。python3 tools/track_info.py <pbf[,pbf…]> <地域…>（地域がどのpbfに入るかは tools/track_info_all.py が調べる）
 値は {線の番号: {k:[[始点からm,終点m,'t'トンネル|'b'橋・高架,重なりの順か null]…], v:[[m,m,km/h]…], n:[[m,m,本数]…]（並ぶ線を数えたもの。駅や操車場の中は多めに出る）, g:線路の幅mm, m:写せた割合}}。
 標高は入れない。計画線・未成線は登録がないので何も付かない。"""
 import collections,glob,json,math,os,re,sys
+from array import array
 import numpy as np,osmium
 from scipy.spatial import cKDTree
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from geomlib import merged,key
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/src/'
-STEP=10;NEAR=60;V={'rail','light_rail','subway','tram','narrow_gauge','monorail','funicular'};DEAD=('disused','abandoned','razed','dismantled','demolished','historic','removed')
+STEP=int(os.environ.get('STEP',10));NEAR=60;V={'rail','light_rail','subway','tram','narrow_gauge','monorail','funicular'};DEAD=('disused','abandoned','razed','dismantled','demolished','historic','removed')
 core=lambda n:re.sub(r'（.*?）|^JR|^東京メトロ|^都営地下鉄|^都営|^Osaka Metro|^大阪メトロ|^大阪市営地下鉄|鉄道$|\s|　','',n or '')
 num=lambda s:int(m[0]) if (m:=re.match(r'\d+',s or '')) else None
-def ways(pbf):
-    X=[];Y=[];W=[];A=[];T=[]
-    for w in osmium.FileProcessor(pbf,osmium.osm.NODE|osmium.osm.WAY).with_locations():
+kmh=lambda s:round(num(s)*1.609344) if num(s) and 'mph' in s else num(s)   # 英米は時速マイル
+def ecef(x,y):
+    x,y=np.radians(x),np.radians(y);return 6371000*np.c_[np.cos(y)*np.cos(x),np.cos(y)*np.sin(x),np.sin(y)]
+def ways(pbfs):
+    X=array('d');Y=array('d');W=array('i');A=array('f');T=[]
+    for w in (w for pbf in pbfs for w in osmium.FileProcessor(pbf,osmium.osm.NODE|osmium.osm.WAY).with_locations()):
         if not w.is_way(): continue
         t=w.tags;r=t.get('railway');st='live'
         if r in V: pass
@@ -23,7 +27,7 @@ def ways(pbf):
         q=[(n.lon,n.lat) for n in w.nodes if n.location.valid()]
         if len(q)<2: continue
         tn=t.get('tunnel');br=t.get('bridge');k='t' if tn and tn not in('no','avalanche_protector') else 'b' if br and br!='no' else None
-        i=len(T);T.append(dict(k=k,l=num(t.get('layer','').lstrip('-')) and int(float(t['layer'].split(';')[0])),v=num(t.get('maxspeed')),g=num(t.get('gauge')),h=t.get('highspeed')=='yes',st=st,nm=core(t.get('name')),sv=1 if t.get('service') else 0,r=r))
+        i=len(T);T.append(dict(k=k,l=num(t.get('layer','').lstrip('-')) and int(float(t['layer'].split(';')[0])),v=kmh(t.get('maxspeed')),g=num(t.get('gauge')),h=t.get('highspeed')=='yes',st=st,nm=core(t.get('name')),sv=1 if t.get('service') else 0,r=r))
         for a,b in zip(q,q[1:]):
             c=math.cos(math.radians(a[1]));dx=(b[0]-a[0])*c*111320;dy=(b[1]-a[1])*111320;L=math.hypot(dx,dy)
             if not L: continue
@@ -49,7 +53,7 @@ def smooth(v,mn):
         i=j+1
     return v
 def main(pbf,regions):
-    X,Y,A,W,T=ways(pbf);c0=math.cos(math.radians(36));P=np.c_[X*c0*111320,Y*111320];tree=cKDTree(P);print('点',len(P))
+    X,Y,A,W,T=ways(pbf.split(','));tree=cKDTree(ecef(X,Y));print('点',len(X))
     os.makedirs(R+'track-info',exist_ok=True)
     for r in regions:
         O={};S=collections.Counter()
@@ -62,8 +66,7 @@ def main(pbf,regions):
                     q=np.array(cs);k=np.cos(np.radians(q[:,1]));d=np.hypot(np.diff(q[:,0])*k[:-1],np.diff(q[:,1]))*111320;C=np.r_[0,np.cumsum(d)];L=C[-1]
                     if L<30: continue
                     n=max(2,int(L//STEP)+1);at=np.linspace(0,L,n);px=np.interp(at,C,q[:,0]);py=np.interp(at,C,q[:,1]);gx=np.gradient(px)*np.cos(np.radians(py));hd=np.arctan2(np.gradient(py),gx)
-                    # 東西の縮みを木の作りに合わせる（北緯36度で作った。日本の中なら 60m の円のずれは数m）
-                    B=tree.query_ball_point(np.c_[px*c0*111320,py*111320],NEAR);pick=[-1]*n;cnt=[None]*n;prev=-1
+                    B=tree.query_ball_point(ecef(px,py),NEAR);pick=[-1]*n;cnt=[None]*n;prev=-1
                     for i,b in enumerate(B):
                         best=None
                         if b:

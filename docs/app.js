@@ -2,6 +2,10 @@
    データはすべて tools/build.py が src/ から作る。国や地域を足しても、このファイルの変更はいらない。 */
 import * as maplibregl from './vendor/maplibre-gl.mjs';
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* 「選ぶモード」：計画ツール（rail-blueprint）の中に ?pick で表示されたとき。路線と駅をタッチすると、ツールに知らせる */
+const PICK=parent!==window&&new URLSearchParams(location.search).has('pick'),post=m=>parent.postMessage({rail:1,...m},location.origin);
+if(PICK)document.body.classList.add('pick');
+let ext={type:'FeatureCollection',features:[]};
 const LAND='#f7f8f5',INK='#14211f',FONT=['Noto Sans Bold'];
 /* ---- 線の描き方。[色, 太さ, 破線(px), 丸い端]。色 null は路線の色 ---- */
 const STYLE={
@@ -115,6 +119,7 @@ function railLayers(){
    'circle-stroke-width':['interpolate',['linear'],['zoom'],5.4,1,12,2.4]}});
  if(over.has('w'))for(const s of ORDER)if(STYLE[s]){const [,,da]=STYLE[s].find(x=>!x[0]);L.unshift({id:'w-'+s,type:'line',source:'world','source-layer':'lines',maxzoom:5,filter:['all',['==',['get','s'],s],kindF()],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':['get','c'],'line-width':['interpolate',['linear'],['zoom'],0,.5,3,1,5,1.8],...(da?{'line-dasharray':[2.5,2]}:{})}})}
  L.push({id:'tun',type:'line',source:'tun',layout:{'line-cap':'butt'},paint:{'line-color':'#fff','line-width':width(3.4),'line-dasharray':[1.6,1.6]}});
+ if(PICK)L.push({id:'ext-0',type:'line',source:'ext',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#fff','line-width':width(13)}},{id:'ext-1',type:'line',source:'ext',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':['get','c'],'line-width':width(8)}},{id:'ext-2',type:'circle',source:'ext',filter:['==',['geometry-type'],'Point'],paint:{'circle-radius':7,'circle-color':'#fff','circle-stroke-color':['get','c'],'circle-stroke-width':4}});
  L.push({id:'sel',type:'circle',source:'sel',paint:{'circle-radius':14,'circle-color':'#ffd400','circle-opacity':.35,'circle-stroke-color':'#d39a00','circle-stroke-width':3}});
  /* 文字は上のレイヤーほど先に場所を取る：主要駅 → 路線名 → そのほかの駅 */
  const stName=(t,k,f,z,size)=>({id:`${k}-${t}`,type:'symbol',...ss(t),minzoom:z,filter:['all',f,stF()],layout:{'text-field':['get','l'],'text-font':FONT,'text-size':size,'text-variable-anchor':['left','right','bottom','top'],'text-radial-offset':.75,'text-justify':'auto','text-padding':3,'text-max-width':20,'symbol-sort-key':['get','r']},paint:{'text-color':['match',['get','s'],'brt',['get','c'],'abolished','#51605d',INK],'text-halo-color':'#fff','text-halo-width':1.8}});
@@ -126,7 +131,7 @@ function railLayers(){
 }
 let selPt={type:'FeatureCollection',features:[]};
 async function applyStyle(){
- const b=await baseStyle();borders(b);const src={...b.sources,sel:{type:'geojson',data:selPt},tun:{type:'geojson',data:tunD()}};
+ const b=await baseStyle();borders(b);const src={...b.sources,...(PICK?{ext:{type:'geojson',data:ext}}:{}),sel:{type:'geojson',data:selPt},tun:{type:'geojson',data:tunD()}};
  for(const t of I.tilesets)if(live.has(t.id))src['r-'+t.id]=railSrc(t);
  if(over.has('w'))src.world={type:'vector',url:pm('tiles/world.pmtiles',I.worldv)};
  label0=b.labels[0]?.id||'';const rl=railLayers(),k=rl.findIndex(l=>l.id.startsWith('st-'));if(k<0)rl.push(...b.labels);else rl.splice(k,0,...b.labels);
@@ -140,7 +145,7 @@ async function restyle(){map.setStyle(await applyStyle(),{diff:true})}
 function open(html,p,tall){panel=p||'';$('body').innerHTML=html;$('body').scrollTop=0;$('sheet').hidden=false;size(!!tall);document.body.classList.add('open');$('menu').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===panel))}
 function size(t){$('sheet').classList.toggle('tall',t);document.body.classList.toggle('tall',t)}
 function close(){$('sheet').hidden=true;panel='';document.body.classList.remove('open','tall');$('menu').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',false));setLine('');setSel(null)}
-const pad=()=>innerWidth>860?{top:70,bottom:40,left:$('sheet').hidden?40:440,right:70}:{top:130,bottom:($('sheet').hidden?.04:.46)*innerHeight+20,left:30,right:60};
+const pad=()=>PICK?{top:120,bottom:40,left:36,right:64}:innerWidth>860?{top:70,bottom:40,left:$('sheet').hidden?40:440,right:70}:{top:130,bottom:($('sheet').hidden?.04:.46)*innerHeight+20,left:30,right:60};
 /* easeTo の padding は地図に残り、引いたときに地球の中心がずれる。その場かぎりの offset でパネルをよける */
 const goTo=ll=>{const p=pad(),n=v=>typeof p==='number'?p:p[v]||0;map.easeTo({center:ll,zoom:Math.max(map.getZoom(),13),offset:[(n('left')-n('right'))/2,(n('top')-n('bottom'))/2]})};
 const fit=bb=>(ensure(bb,9),map).fitBounds([[bb[0],bb[1]],[bb[2],bb[3]]],{padding:pad(),maxZoom:15,duration:matchMedia('(prefers-reduced-motion:reduce)').matches?0:900});
@@ -237,7 +242,12 @@ function diagram(L,br){
   return `<li><svg viewBox="0 0 44 42" preserveAspectRatio="xMidYMid slice" fill="none">${up?seg(up,L.color,-80,21):''}${dn?seg(dn,L.color,21,122):''}<circle cx="22" cy="21" r="6.5" fill="${ab?'var(--ink)':'var(--bg)'}" stroke="${s.status==='brt'?L.color:'var(--ink)'}" stroke-width="3"/></svg>${km?`<span class="k">${s.km==null?'−':s.km.toFixed(1)}</span>`:''}<div><button type="button" data-ll="${s.ll}">${esc(s.label||s.name)}</button>${sub||ft?`<small>${esc(sub)}${sub&&ft?'<br>':''}${ft?'この先に '+esc(ft):''}</small>`:''}</div></li>`}).join('')}</ol>`}
 function hist(L){const h=L.history;if(!h)return'';const p=x=>x/h.total*100;return `<h3>開業の歩み　${esc(h.title)}</h3><div class="op">${h.items.map(([d,a,b,t,s])=>`<div><span>${esc(d)}</span><div><span class="t" style="display:block"><i style="left:${p(a)}%;width:${p(b-a)}%;background:${s==='active'?L.color:'var(--ink)'}"></i></span>${esc(t)} ${(b-a).toFixed(1)}km</div></div>`).join('')}</div><p class="small">色つきは現役、黒は廃止された区間。${esc(h.note||'')}</p>`}
 const COLOR_SRC={station_database:'駅データに収録されている色',custom:'公式の色が見つからないため、このマップで決めた色',parent:'元の鉄道路線と同じ色',osm:'OpenStreetMapに登録されている色'};
+async function pickLine(id,go,tell){
+ try{await cat()}catch(_){return}const l=byId.get(id);if(!l)return;close();setLine(id);setOnly({ids:[id],name:l.name});if(tell)post({type:'line',id,ok:!!l.geo,name:l.name});
+ if(go){const L=await detail(id).catch(()=>null);if(L&&curLine===id)fit(L.bbox)}
+}
 async function select(id,go=true){
+ if(PICK)return pickLine(id,go,true);
  let L;try{L=await detail(id)}catch(e){toast('この路線のデータを読み込めませんでした');return}
  const rel=lines.filter(l=>l.parent===id||l.id===L.parent);
  open(`<div class="head"><i style="background:${esc(L.color)}"></i><div><h2>${esc(L.name)}</h2><span class="meta">${esc([L.nickname,L.operator,(STATUS[L.hsr&&L.status==='active'?'hsr':L.status]||'')+(L.also?.length?`（一部は${L.also.join('・')}）`:'')].filter(Boolean).join('　'))}</span></div></div>
@@ -249,6 +259,7 @@ async function select(id,go=true){
  geo(id).then(ps=>{const r=ps&&curLine===id&&build(L,ps);if(!r)return;const e=$('tk');if(e)e.innerHTML=r.h;setTun(r.g)}).catch(()=>{});
 }
 async function station(label,ll,ids){
+ if(PICK&&only&&ids.includes(only.ids[0])){setSel(ll);return post({type:'station',name:label,ll})}
  const Ls=(await Promise.allSettled(ids.map(detail))).filter(r=>r.value).map(r=>r.value);let kana='',h='';
  for(const L of Ls){let best=null,bd=1;for(const b of L.branches||[])for(const s of b.stations){const d=Math.hypot(s.ll[0]-ll[0],s.ll[1]-ll[1]);if((s.name===label||s.label===label)&&d<bd||d<.0008&&d<bd){bd=d;best=s}}
   kana=kana||best?.kana||'';const i=[best&&STATUS[best.status],best?.opened&&best.opened+'開業',best?.closed&&best.closed+'廃止',best?.note].filter((x,j,a)=>x&&!(x==='現役')&&a.indexOf(x)===j).join('、');
@@ -297,8 +308,13 @@ $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
  else if(D.view){size(false);fit(I.views.find(v=>v[0]===D.view)[2])}
  else if(D.st){const s=JSON.parse(D.st);station(s[0],[s[1],s[2]],s[5].split(',')).then(()=>goTo([s[1],s[2]]))}
  else if(D.ll){const ll=D.ll.split(',').map(Number);setSel(ll);size(false);goTo(ll)}});
+if(PICK)addEventListener('message',e=>{
+ if(e.origin!==location.origin||e.source!==parent||!e.data?.rail||!I||!map)return;const m=e.data;
+ if(m.type==='line')m.id?pickLine(m.id,true,false):(setOnly(null),close());
+ if(m.type==='draw'){ext=m.data;map.getSource('ext')?.setData(ext);if(m.bbox)fit(m.bbox)}
+});
 $('menu').addEventListener('click',e=>{const p=e.target.dataset.p;if(!p||!I||!map)return;if(p===panel)return close();setLine('');({list:pList,views:pViews,layers:pLayers})[p]()});
-$('solo').onclick=()=>{setOnly(null);close()};$('close').onclick=close;addEventListener('keydown',e=>{if(e.key==='Escape'&&map)close()});
+$('solo').onclick=()=>{setOnly(null);close();if(PICK)post({type:'clear'})};$('close').onclick=close;addEventListener('keydown',e=>{if(e.key==='Escape'&&map)close()});
 let qt;$('q').oninput=()=>{clearTimeout(qt);qt=setTimeout(search,180)};$('q').onfocus=()=>{if(I)loadSt().catch(()=>{});if($('q').value)search()};
 $('bar').onsubmit=e=>{e.preventDefault();$('q').blur()};
 {let y0=null,mv=0;const g=$('grab');g.onpointerdown=e=>{y0=e.clientY;mv=0;g.setPointerCapture(e.pointerId)};g.onpointermove=e=>{if(y0!=null)mv=e.clientY-y0};
@@ -334,7 +350,7 @@ async function start(){
  window.railmap=map;map.touchZoomRotate.disableRotation();
  map.addControl(new maplibregl.AttributionControl({compact:true}),'bottom-left');
  map.addControl(new maplibregl.NavigationControl({showCompass:false}),'bottom-right');map.addControl(new maplibregl.GeolocateControl({trackUserLocation:true}),'bottom-right');map.addControl(new maplibregl.ScaleControl(),'bottom-right');
- map.on('click',click);map.once('load',()=>document.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
+ map.on('click',click);if(PICK)map.once('load',()=>post({type:'ready'}));map.once('load',()=>document.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
  let mt=0;map.on('move',()=>{const n=performance.now();if(n-mt>250){mt=n;ensure()}});map.on('moveend',()=>ensure());map.on('style.load',()=>ensure());map.on('idle',cnt);
  if(!line)await new Promise(r=>{map.once('idle',r);setTimeout(r,6000)});setTimeout(tidy,8000);
  try{await cat()}catch(_){return}
