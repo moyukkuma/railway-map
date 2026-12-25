@@ -16,7 +16,7 @@ def LP(L):   # 建設中・計画の区間の長さ(km)。長い線は、引い�
     return LPC[L['id']]['_lp']
 LPC={}
 HS=lambda *ps:(lambda h:([h.update(open(p,'rb').read()) for p in ps],h.hexdigest()[:10])[1])(hashlib.md5())   # 中身が変わったときだけ変わる番号（ブラウザに保存したものを使い回すため）
-GROUP=dict(active='a',hsr='a',freight='f',suspended='a',former='a',dedicated='b',road='b',reused='b',abolished='x',construction='p',planned='p',unbuilt='p')
+GROUP=dict(active='a',hsr='h',freight='f',suspended='a',former='a',dedicated='b',road='b',reused='b',abolished='x',construction='p',planned='p',unbuilt='p')
 def merged(paths):
     """同じ種類の細切れの線をつなぐ（破線の乱れと路線名の途切れを防ぐ）"""
     g=collections.OrderedDict()
@@ -47,7 +47,7 @@ def stations(lines):
                 m['sx']+=x;m['sy']+=y;m['n']+=1;m['x'],m['y']=m['sx']/m['n'],m['sy']/m['n'];m['rank']=min(m['rank'],s.get('rank',2));m['kana']=m['kana'] or s.get('kana')
                 for k,v in zip(('native','en'),NE.get(id(s),())): m[k]=m[k] or v
                 if L['id'] not in m['ids']: m['ids'].append(L['id'])
-                if s['status']=='active': m.setdefault('hs',set()).add('h' if L.get('hsr') and L['status']=='active' else 'a')   # 高速鉄道の駅か、在来線の駅か（両方もある）
+                if s['status'] in('active','hsr'): m.setdefault('hs',set()).add('h' if L.get('hsr') and L['status']=='active' else 'a')   # 高速鉄道の駅か、在来線の駅か（両方もある）
                 if m['st'] is None or pr.get(s['status'],0)>pr.get(m['st'],0): m['st']=s['status'];m['label']=s.get('label') or m['label'];m['c']=L['color']
     return out
 _h=SRC+'osm-countries.json';HOLD={k for k,v in json.load(open(_h)).items() if v.get('hold')} if os.path.exists(_h) else set()   # 準備中の国は公開しない
@@ -77,12 +77,13 @@ for f in files:
     for i,L in enumerate(ls):
         if not all(isinstance(x,dict) and 'text' in x for x in L.get('future') or []): sys.exit('future は {when,text} の並びにしてください: '+L['name'])
         if L['id'] in ids: sys.exit('路線idが重複しています: '+L['id'])
+        if L['id'] in('narita-shinkansen','kousou-joetsu-shinjuku','kousou-linear-osaka','kousou-dangan'): L['hsr']=True   # 計画・未成の新幹線も一覧の「高速鉄道」に入れる
         if L['id'] in JT:
             t=L.get('summary') or '';i=t.find('（ラインカラー');i=len(t) if i<0 else i;L['summary']=t[:i]+JT[L['id']]+t[i:]
         ids.add(L['id']);bb=[180,90,-180,-90];tr=1 if L.get('trunk') else 0;brt=L['kind']=='brt'
         for s,a,cs in merged(L['paths']):
             for x,y in cs: bb=[min(bb[0],x),min(bb[1],y),max(bb[2],x),max(bb[3],y)]
-            g='b' if brt else 'h' if L.get('hsr') and s=='active' else GROUP[s]
+            g='b' if brt else 'h' if s=='hsr' or L.get('hsr') and s=='active' else GROUP[s]
             pr=dict(id=L['id'],n=L['name'].replace('（廃止区間）',''),s='hsr' if L.get('hsr') and s=='active' else s,c=L['color'],g=g,t=tr)
             if a: pr['a']=1
             if '登録がない' in L['name']: pr['u']=1
