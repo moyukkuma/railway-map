@@ -76,6 +76,18 @@ function need(w,s,e,n,z){
  for(let x=x0;x<=x1;x++)for(let y=Y(n+py);y<=Y(s-py);y++)c.add(((x%32)+32)%32*32+y);
  return I.tilesets.filter(t=>t.cells.some(k=>c.has(k)));
 }
+/* 選んだ路線・駅の路線だけを出す。設定は over の s（路線）と t（駅）、いましぼっている中身が only */
+let only=null;
+function setOnly(o){
+ const same=(only?.ids.join()||'')===(o?.ids.join()||'');only=o;const e=$('solo');e.hidden=!o;if(o)e.innerHTML=`<span>${esc(o.name)}だけ表示中</span><b>全部に戻す</b>`;
+ if(same||!map?.style)return;
+ for(const l of railLayers())if(l.filter&&map.getLayer(l.id))map.setFilter(l.id,l.filter);
+ count();
+}
+/* 設定がオフでも、しぼった中の路線や駅を見ているあいだは、そのままにする */
+const solo=(k,ids,name)=>over.has(k)?setOnly({ids,name}):only&&!ids.some(i=>only.ids.includes(i))&&setOnly(null);
+let cur=null;
+const soloBtn=(k,t)=>`<div class="chips solo"><button type="button" data-solo="${k}" aria-pressed="${over.has(k)}">${t}</button></div>`;
 let label0='';
 function ensure(b,z){
  if(!map||!map.style)return;if(!b){const m=map.getBounds();b=[m.getWest(),m.getSouth(),m.getEast(),m.getNorth()];z=map.getZoom()}
@@ -88,8 +100,8 @@ function ensure(b,z){
 }
 const railSrc=t=>({type:'vector',url:pm(t.file,t.v),attribution:t.attribution});
 const width=w=>['interpolate',['linear'],['zoom'],3,w*.24,6,w*.42,9,w*.75,12,w,16,w*1.5];
-const kindF=()=>{const f=['in',['get','g'],['literal',[...on,'-']]];return on.has('u')?f:['all',f,['!',['has','u']]]};
-const stF=()=>['any',...[...on].map(k=>['in',k,['get','g']]),false];
+const kindF=()=>{if(only)return ['in',['get','id'],['literal',only.ids]];const f=['in',['get','g'],['literal',[...on,'-']]];return on.has('u')?f:['all',f,['!',['has','u']]]};
+const stF=()=>only?['any',...only.ids.map(i=>['in',`,${i},`,['concat',',',['get','i'],',']])]:['any',...[...on].map(k=>['in',k,['get','g']]),false];
 const NAME=['concat',['get','n'],['match',['get','s'],'abolished','（廃止）','freight',['case',['in','貨物',['get','n']],'','（貨物）'],'construction','（建設中）','planned','（計画）','unbuilt','（未成）','']];
 function railLayers(){
  const L=[],T=act(),src=t=>({source:'r-'+t,'source-layer':'lines'}),ss=t=>({source:'r-'+t,'source-layer':'stations'});
@@ -143,7 +155,7 @@ const REG=id=>I.regions.find(r=>r.id===id)||{name:id,country:''};
 
 function samp(st){return `<svg width="46" height="14" viewBox="0 0 46 14">${STYLE[st].map(([c,w,d,r])=>c&&st!=='hsr'&&!['reused','dedicated','construction'].includes(st)?'':`<path d="M3 7H43" stroke="${c?'var(--bg)':'var(--sub)'}" stroke-width="${w}"${d?` stroke-dasharray="${d}"`:''}${r?' stroke-linecap="round"':''}/>`).join('')}</svg>`}
 function pLayers(){open(`<h2>地図と線の種類</h2><h3>背景</h3><div class="chips">${BASES.map(([k,t])=>`<button type="button" data-base="${k}" aria-pressed="${k===base}">${t}</button>`).join('')}</div>
- <h3>表示</h3><div class="chips">${[['w','引いても全部の国の線を出す'],['k','路線数と駅数']].map(([k,t])=>`<button type="button" data-over="${k}" aria-pressed="${over.has(k)}">${t}</button>`).join('')}</div><p class="small" style="margin-top:8px">「引いても全部の国の線を出す」は、世界や大陸を見わたすときに使います。オフのときは、引くと主な線だけになります。</p>
+ <h3>表示</h3><div class="chips">${[['w','引いても全部の国の線を出す'],['k','路線数と駅数']].map(([k,t])=>`<button type="button" data-over="${k}" aria-pressed="${over.has(k)}">${t}</button>`).join('')}${[['s','選んだ路線だけ'],['t','選んだ駅の路線だけ']].map(([k,t])=>`<button type="button" data-solo="${k}" aria-pressed="${over.has(k)}">${t}</button>`).join('')}</div><p class="small" style="margin-top:8px">「選んだ路線だけ」「選んだ駅の路線だけ」をオンにすると、地図で路線や駅をタッチしたとき、ほかの路線が消えます。</p><p class="small">「引いても全部の国の線を出す」は、世界や大陸を見わたすときに使います。オフのときは、引くと主な線だけになります。</p>
  <h3>写真と白地図に重ねるもの</h3><div class="chips">${[['b','国境線'],['n','国名'],['a','地域名（県・州・省）'],['c','都市名']].map(([k,t])=>`<button type="button" data-over="${k}" aria-pressed="${over.has(k)}">${t}</button>`).join('')}</div><p class="small" style="margin-top:8px">点線は、国どうしの話し合いが決着していない境目や停戦の線です。国境の引き方は元データ（Natural Earth・OpenStreetMap）によるもので、特定の主張を支持するものではありません。</p>
  <p class="small" style="margin-top:8px">昔の写真は日本だけで、写真が残っている所を拡大すると出ます。</p>
  <h3>表示する線</h3><div class="chips">${KINDS.map(([k,t])=>`<button type="button" data-on="${k}" aria-pressed="${on.has(k)}">${t}</button>`).join('')}</div>
@@ -227,11 +239,11 @@ async function select(id,go=true){
  let L;try{L=await detail(id)}catch(e){toast('この路線のデータを読み込めませんでした');return}
  const rel=lines.filter(l=>l.parent===id||l.id===L.parent);
  open(`<div class="head"><i style="background:${esc(L.color)}"></i><div><h2>${esc(L.name)}</h2><span class="meta">${esc([L.nickname,L.operator,(STATUS[L.hsr&&L.status==='active'?'hsr':L.status]||'')+(L.also?.length?`（一部は${L.also.join('・')}）`:'')].filter(Boolean).join('　'))}</span></div></div>
- <p>${esc(L.summary)}</p>${(L.future||[]).length?`<h3>今後の予定</h3><ul>${L.future.map(f=>`<li><b>${esc(f.when)}</b>　${esc(f.text)}</li>`).join('')}</ul>`:''}
+ ${soloBtn('s','この路線だけ表示')}<p>${esc(L.summary)}</p>${(L.future||[]).length?`<h3>今後の予定</h3><ul>${L.future.map(f=>`<li><b>${esc(f.when)}</b>　${esc(f.text)}</li>`).join('')}</ul>`:''}
  ${rel.length?`<div class="chips">${rel.map(r=>`<button type="button" data-line="${esc(r.id)}">${esc(r.name)}を見る</button>`).join('')}</div>`:''}
  <div id="tk"></div>${(L.branches||[]).map(b=>diagram(L,b)).join('')}${(L.notes||[]).map(n=>`<div class="card"${n.status==='reused'?` style="border-color:${esc(L.color)}"`:''}><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}${hist(L)}
  <h3>出典</h3><p class="small">${(L.sources||[]).map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('、')}<br>線の色：${esc(COLOR_SRC[L.colorSource]||'このマップで決めた色')}</p>`);
- setSel(null);setLine(id);if(go)fit(L.bbox);
+ setSel(null);setLine(id);cur=['s',[id],L.name];solo(...cur);if(go)fit(L.bbox);
  geo(id).then(ps=>{const r=ps&&curLine===id&&build(L,ps);if(!r)return;const e=$('tk');if(e)e.innerHTML=r.h;setTun(r.g)}).catch(()=>{});
 }
 async function station(label,ll,ids){
@@ -239,13 +251,13 @@ async function station(label,ll,ids){
  for(const L of Ls){let best=null,bd=1;for(const b of L.branches||[])for(const s of b.stations){const d=Math.hypot(s.ll[0]-ll[0],s.ll[1]-ll[1]);if((s.name===label||s.label===label)&&d<bd||d<.0008&&d<bd){bd=d;best=s}}
   kana=kana||best?.kana||'';const i=[best&&STATUS[best.status],best?.opened&&best.opened+'開業',best?.closed&&best.closed+'廃止',best?.note].filter((x,j,a)=>x&&!(x==='現役')&&a.indexOf(x)===j).join('、');
   h+=`<button class="row" type="button" data-line="${esc(L.id)}"><i style="background:${esc(L.color)}"></i><span>${esc(L.name)}${i?`<br><small>${esc(i)}</small>`:''}</span></button>`}
- setLine('');open(`<h2>${esc(label)}</h2><p class="meta">${esc(kana)}</p>${h}`);setSel(ll);
+ setLine('');open(`<h2>${esc(label)}</h2><p class="meta">${esc(kana)}</p>${soloBtn('t','この駅の路線だけ表示')}${h}`);setSel(ll);cur=['t',ids,`「${label}」の${ids.length}路線`];solo(...cur);
 }
 
 /* ---- 画面に出ている路線と駅を数える ---- */
 const GK={abolished:'x',reused:'x',freight:'f',construction:'p',planned:'p',unbuilt:'p',brt:'b'};let nt,nseq=0;const cnt=()=>{clearTimeout(nt);nt=setTimeout(count,350)};
 async function count(){
- const el=$('num');el.hidden=!over.has('k');if(el.hidden||!map?.style)return;
+ const el=$('num');el.hidden=!over.has('k')||!!only;if(el.hidden||!map?.style)return;
  const T=act(),f=n=>n.toLocaleString('ja'),z=map.getZoom(),me=++nseq;let a=0,b=0;
  if(z<5.4){   // 引いた画面では、場所ごとの集計から数える
   const [C]=await Promise.all([getJSON('data/count.json?v='+I.countv),cat()]).catch(()=>[]);if(!C||me!==nseq)return;
@@ -277,13 +289,14 @@ async function click(e){
 $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
  if(D.line)select(D.line);
  else if(D.base){base=D.base;store.set('base',base);restyle();pLayers()}
+ else if(D.solo){const k=D.solo,o=!over.has(k);o?over.add(k):over.delete(k);store.set('over3',[...over].join(''));b.setAttribute('aria-pressed',o);if(!o)setOnly(null);else if(cur?.[0]===k&&panel==='')solo(...cur)}
  else if(D.over){over.has(D.over)?over.delete(D.over):over.add(D.over);store.set('over3',[...over].join(''));D.over==='k'?count():restyle();b.setAttribute('aria-pressed',over.has(D.over))}
  else if(D.on){on.has(D.on)?on.delete(D.on):on.add(D.on);store.set('on4',[...on].join(''));restyle();b.setAttribute('aria-pressed',on.has(D.on))}
  else if(D.view){size(false);fit(I.views.find(v=>v[0]===D.view)[2])}
  else if(D.st){const s=JSON.parse(D.st);station(s[0],[s[1],s[2]],s[5].split(',')).then(()=>goTo([s[1],s[2]]))}
  else if(D.ll){const ll=D.ll.split(',').map(Number);setSel(ll);size(false);goTo(ll)}});
 $('menu').addEventListener('click',e=>{const p=e.target.dataset.p;if(!p||!I||!map)return;if(p===panel)return close();setLine('');({list:pList,views:pViews,layers:pLayers})[p]()});
-$('close').onclick=close;addEventListener('keydown',e=>{if(e.key==='Escape'&&map)close()});
+$('solo').onclick=()=>{setOnly(null);close()};$('close').onclick=close;addEventListener('keydown',e=>{if(e.key==='Escape'&&map)close()});
 let qt;$('q').oninput=()=>{clearTimeout(qt);qt=setTimeout(search,180)};$('q').onfocus=()=>{if(I)loadSt().catch(()=>{});if($('q').value)search()};
 $('bar').onsubmit=e=>{e.preventDefault();$('q').blur()};
 {let y0=null,mv=0;const g=$('grab');g.onpointerdown=e=>{y0=e.clientY;mv=0;g.setPointerCapture(e.pointerId)};g.onpointermove=e=>{if(y0!=null)mv=e.clientY-y0};
