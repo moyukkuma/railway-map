@@ -10,21 +10,13 @@ import localize,tidy
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SRC=ROOT+'/src/';OUT=ROOT+'/docs/'
 cfg=json.load(open(SRC+'config.json'));SHARD=40
 J=lambda o,p:(os.makedirs(os.path.dirname(p),exist_ok=True),json.dump(o,open(p,'w'),ensure_ascii=False,separators=(',',':')))
-rd=lambda p:[round(p[0],5),round(p[1],5)]
+from geomlib import merged,rd,key as gkey   # 線をつなぐ処理
 def LP(L):   # 建設中・計画の区間の長さ(km)。長い線は、引いた地図でも出す
     if '_lp' not in LPC.setdefault(L['id'],{}): LPC[L['id']]['_lp']=sum((((a[0]-b[0])*.85)**2+(a[1]-b[1])**2)**.5*111 for p in L['paths'] if p['status'] in('construction','planned') for a,b in zip(p['coords'],p['coords'][1:]))
     return LPC[L['id']]['_lp']
 LPC={}
 HS=lambda *ps:(lambda h:([h.update(open(p,'rb').read()) for p in ps],h.hexdigest()[:10])[1])(hashlib.md5())   # 中身が変わったときだけ変わる番号（ブラウザに保存したものを使い回すため）
 GROUP=dict(active='a',hsr='h',freight='f',suspended='a',former='a',dedicated='b',road='b',reused='b',abolished='x',construction='p',planned='p',unbuilt='p')
-def merged(paths):
-    """同じ種類の細切れの線をつなぐ（破線の乱れと路線名の途切れを防ぐ）"""
-    g=collections.OrderedDict()
-    for p in paths:
-        if len(p['coords'])>1: g.setdefault((p['status'],bool(p.get('approx'))),[]).append(LineString(p['coords']))
-    for (s,a),ls in g.items():
-        m=linemerge(MultiLineString(ls)) if len(ls)>1 else ls[0]
-        for q in (m.geoms if m.geom_type=='MultiLineString' else [m]): yield s,a,[rd(c) for c in q.coords]
 NE={}
 def local(region,f,ls):
     """日本語名を付ける処理は長いので、元のデータと表が同じなら前の結果を使う"""
@@ -79,8 +71,10 @@ for f in files:
             for s in b['stations']:
                 x=s.pop('_x',None)
                 if x: NE[id(s)]=x
+    _t=SRC+f'track-info/{region}.json';TI=json.load(open(_t)) if os.path.exists(_t) else None;gh=collections.defaultdict(dict);gm=gk=0   # 線路のつくり（tools/track_info.py）
     sh=collections.defaultdict(dict)
-    for i,L in enumerate(ls):
+    for i0,L in enumerate(ls):
+        i=i0;gp=[]
         if not all(isinstance(x,dict) and 'text' in x for x in L.get('future') or []): sys.exit('future は {when,text} の並びにしてください: '+L['name'])
         if L['id'] in ids: sys.exit('路線idが重複しています: '+L['id'])
         if L['id'] in('narita-shinkansen','kousou-joetsu-shinjuku','kousou-linear-osaka','kousou-dangan'): L['hsr']=True   # 計画・未成の新幹線も一覧の「高速鉄道」に入れる
@@ -89,21 +83,28 @@ for f in files:
         ids.add(L['id']);bb=[180,90,-180,-90];tr=1 if L.get('trunk') else 0;brt=L['kind']=='brt'
         for s,a,cs in merged(L['paths']):
             for x,y in cs: bb=[min(bb[0],x),min(bb[1],y),max(bb[2],x),max(bb[3],y)]
+            if TI is not None:
+                o=TI.get(gkey(cs))
+                if not a and s not in('planned','unbuilt'): gk+=1;gm+=o is not None
+                gp.append({'s':s,**({'a':1} if a else {}),'c':cs,**{q:o[q] for q in 'kvngm' if o and q in o}})
             g='b' if brt else 'h' if s=='hsr' or L.get('hsr') and s=='active' else GROUP[s]
             pr=dict(id=L['id'],n=L['name'].replace('（廃止区間）',''),s='hsr' if L.get('hsr') and s=='active' else s,c=L['color'],g=g,t=tr)
             if a: pr['a']=1
             if '登録がない' in L['name']: pr['u']=1
             feats[tk(ts,region)]['lines'].append(dict(type='Feature',properties=pr,tippecanoe=dict(minzoom=2 if tr and s!='abolished' else 3 if s in('construction','planned') and LP(L)>150 else 5),geometry=dict(type='LineString',coordinates=cs)))
-        n=i//SHARD;D={k:v for k,v in L.items() if k not in('paths','trunk','_x')};D['bbox']=[round(v,4) for v in bb]
+        n=i0//SHARD;D={k:v for k,v in L.items() if k not in('paths','trunk','_x')};D['bbox']=[round(v,4) for v in bb]
         for b in D.get('branches',[]):
             for s in b['stations']: s['ll']=rd(s['ll'])
         sh[n][L['id']]=D
+        if TI is not None: gh[n][L['id']]=gp
         ln.append((L['name'],L['id'],L.pop('_x',[])));cat.append([L['id'],L['name'],L['status'],L['color'],n]+([L.get('parent') or 0,1 if L.get('hsr') else 0] if L.get('parent') or L.get('hsr') else []))
         tot[ts]+=1
     for n,d in sh.items(): J(d,OUT+f'data/detail/{region}.{ts}.{n}.json')
+    for n,d in gh.items(): J(dict(v=1,lines=d),OUT+f'data/geo/{region}.{ts}.{n}.json')
+    if TI is not None and gm<.5*gk: print('線路のつくりが合わない地域です。tools/track_info.py をやり直してください:',f,gm,gk)
     CAT.append(cat);LNM.append(ln)
     allst+=[dict(m,region=region,ts=ts) for m in stations(ls)]
-    cats.append(dict(key=region+'.'+ts,region=region,ts=ts,count=len(ls),v=HS(*[OUT+f'data/detail/{region}.{ts}.{n}.json' for n in sorted(sh)])))
+    cats.append(dict(key=region+'.'+ts,region=region,ts=ts,count=len(ls),v=HS(*[OUT+f'data/detail/{region}.{ts}.{n}.json' for n in sorted(sh)]),**(dict(geo=HS(*[OUT+f'data/geo/{region}.{ts}.{n}.json' for n in sorted(gh)])) if gh else {})))
 # 地域やデータの種類をまたいで同じ駅があるときは、現役の駅を代表にして1つだけ描く
 PR=dict(active=0,freight=1,suspended=2,brt=3,abolished=4);SG=dict(brt='b',freight='f',abolished='x',construction='p',planned='p',unbuilt='p')
 by=collections.defaultdict(list);keep=[]

@@ -102,6 +102,7 @@ function railLayers(){
    'circle-stroke-color':['match',['get','s'],['brt','freight'],['get','c'],['abolished','suspended','planned','construction','unbuilt'],'#fff',INK],
    'circle-stroke-width':['interpolate',['linear'],['zoom'],5.4,1,12,2.4]}});
  if(over.has('w'))for(const s of ORDER)if(STYLE[s]){const [,,da]=STYLE[s].find(x=>!x[0]);L.unshift({id:'w-'+s,type:'line',source:'world','source-layer':'lines',maxzoom:5,filter:['all',['==',['get','s'],s],kindF()],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':['get','c'],'line-width':['interpolate',['linear'],['zoom'],0,.5,3,1,5,1.8],...(da?{'line-dasharray':[2.5,2]}:{})}})}
+ L.push({id:'tun',type:'line',source:'tun',layout:{'line-cap':'butt'},paint:{'line-color':'#fff','line-width':width(3.4),'line-dasharray':[1.6,1.6]}});
  L.push({id:'sel',type:'circle',source:'sel',paint:{'circle-radius':14,'circle-color':'#ffd400','circle-opacity':.35,'circle-stroke-color':'#d39a00','circle-stroke-width':3}});
  /* 文字は上のレイヤーほど先に場所を取る：主要駅 → 路線名 → そのほかの駅 */
  const stName=(t,k,f,z,size)=>({id:`${k}-${t}`,type:'symbol',...ss(t),minzoom:z,filter:['all',f,stF()],layout:{'text-field':['get','l'],'text-font':FONT,'text-size':size,'text-variable-anchor':['left','right','bottom','top'],'text-radial-offset':.75,'text-justify':'auto','text-padding':3,'text-max-width':20,'symbol-sort-key':['get','r']},paint:{'text-color':['match',['get','s'],'brt',['get','c'],'abolished','#51605d',INK],'text-halo-color':'#fff','text-halo-width':1.8}});
@@ -113,7 +114,7 @@ function railLayers(){
 }
 let selPt={type:'FeatureCollection',features:[]};
 async function applyStyle(){
- const b=await baseStyle();borders(b);const src={...b.sources,sel:{type:'geojson',data:selPt}};
+ const b=await baseStyle();borders(b);const src={...b.sources,sel:{type:'geojson',data:selPt},tun:{type:'geojson',data:tunD()}};
  for(const t of I.tilesets)if(live.has(t.id))src['r-'+t.id]=railSrc(t);
  if(over.has('w'))src.world={type:'vector',url:pm('tiles/world.pmtiles',I.worldv)};
  label0=b.labels[0]?.id||'';const rl=railLayers(),k=rl.findIndex(l=>l.id.startsWith('st-'));if(k<0)rl.push(...b.labels);else rl.splice(k,0,...b.labels);
@@ -131,8 +132,11 @@ const pad=()=>innerWidth>860?{top:70,bottom:40,left:$('sheet').hidden?40:440,rig
 /* easeTo の padding は地図に残り、引いたときに地球の中心がずれる。その場かぎりの offset でパネルをよける */
 const goTo=ll=>{const p=pad(),n=v=>typeof p==='number'?p:p[v]||0;map.easeTo({center:ll,zoom:Math.max(map.getZoom(),13),offset:[(n('left')-n('right'))/2,(n('top')-n('bottom'))/2]})};
 const fit=bb=>(ensure(bb,9),map).fitBounds([[bb[0],bb[1]],[bb[2],bb[3]]],{padding:pad(),maxZoom:15,duration:matchMedia('(prefers-reduced-motion:reduce)').matches?0:900});
-function setLine(id){curLine=id;for(const t of I.tilesets)if(map.getLayer('hi-'+t.id))map.setFilter('hi-'+t.id,['==',['get','id'],id]);
+function setLine(id){curLine=id;setTun([]);for(const t of I.tilesets)if(map.getLayer('hi-'+t.id))map.setFilter('hi-'+t.id,['==',['get','id'],id]);
  const h=new URLSearchParams(location.hash.slice(1));id?h.set('line',id):h.delete('line');history.replaceState(null,'','#'+h.toString().replace(/%2F/g,'/'))}
+let tunG=[];
+const tunD=()=>({type:'FeatureCollection',features:tunG.map(c=>({type:'Feature',properties:{},geometry:{type:'LineString',coordinates:c}}))});
+function setTun(g){if(!g.length&&!tunG.length)return;tunG=g;map?.getSource('tun')?.setData(tunD())}
 function setSel(ll){selPt={type:'FeatureCollection',features:ll?[{type:'Feature',properties:{},geometry:{type:'Point',coordinates:ll}}]:[]};map.getSource('sel')?.setData(selPt)}
 const lineRow=l=>`<button class="row" type="button" data-line="${esc(l.id)}"><i style="background:${esc(l.color)}"></i><span>${esc(l.name)}</span><small>${esc(l.status==='active'?'':(STATUS[l.status]||'').replace(/（.+/,''))}</small></button>`;
 const REG=id=>I.regions.find(r=>r.id===id)||{name:id,country:''};
@@ -157,7 +161,7 @@ async function pList(){
 
 /* ---- 検索 ---- */
 /* 路線の一覧は地図が出てから読む。検索や路線の詳細など、必要になったら先に読む */
-let catP;const cat=()=>catP||=getJSON('data/cat.json?v='+I.catv).then(C=>{C.forEach((a,n)=>{const c=I.catalogs[n];for(const [id,name,status,color,shard,parent,hsr] of a){const l={id,name,status,color,shard,parent,hsr:!!hsr,region:c.region,key:c.key,v:c.v,k:norm(name)};lines.push(l);byId.set(id,l)}})}).catch(e=>{catP=null;toast('路線の一覧を読み込めませんでした');throw e});
+let catP;const cat=()=>catP||=getJSON('data/cat.json?v='+I.catv).then(C=>{C.forEach((a,n)=>{const c=I.catalogs[n];for(const [id,name,status,color,shard,parent,hsr] of a){const l={id,name,status,color,shard,parent,hsr:!!hsr,region:c.region,key:c.key,v:c.v,geo:c.geo,k:norm(name)};lines.push(l);byId.set(id,l)}})}).catch(e=>{catP=null;toast('路線の一覧を読み込めませんでした');throw e});
 const norm=s=>latin(s.normalize('NFKC')).replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[\s　]/g,'').replace(/[ケヶヵ]/g,'が').replace(/駅$/,'');
 /* つづり字の印（ō é ł など）を外し、小文字にそろえる。かなの濁点はそのまま */
 const latin=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').normalize('NFC').toLowerCase().replace(/[łøđßæœıðþ]/g,c=>({ł:'l',ø:'o',đ:'d',ß:'ss',æ:'ae',œ:'oe',ı:'i',ð:'d',þ:'th'})[c]);
@@ -187,6 +191,24 @@ async function search(more){
  open(`<h2>「${esc(raw)}」</h2>${!l.length&&!s.length?wait?'<p>さがしています…</p>':'<p>見つかりませんでした。別の書き方でも試してみてください。</p>':(s[0]?.[0]===0||en?[st&&stH,ln&&lsH]:[ln&&lsH,st&&stH]).join('')}`,'search',true);$('body').scrollTop=top;
 }
 
+/* ---- 線路のつくり（トンネル・橋・速度・線路の数） ---- */
+const geo=async id=>{const m=byId.get(id);if(!m?.geo)return null;const d=await getJSON(`data/geo/${m.key}.${m.shard}.json?v=${m.geo}`);return d.v===1?d.lines[id]:null};
+const mt=c=>{const o=[0];for(let i=1;i<c.length;i++){const k=Math.cos(c[i][1]*Math.PI/180);o.push(o[i-1]+Math.hypot((c[i][0]-c[i-1][0])*k,c[i][1]-c[i-1][1])*111320)}return o};
+function cut(c,M,a,b){const at=m=>{let i=1;while(i<M.length-1&&M[i]<m)i++;const f=(m-M[i-1])/((M[i]-M[i-1])||1),p=c[i-1],q=c[i];return[p[0]+(q[0]-p[0])*f,p[1]+(q[1]-p[1])*f]};return[at(a),...c.filter((_,i)=>M[i]>a&&M[i]<b),at(b)]}
+function build(L,ps){
+ const dead=L.status==='abolished',P=ps.filter(p=>!p.a&&(p.s==='abolished')===dead&&!['planned','unbuilt'].includes(p.s)&&p.m!=null);let T=0,hit=0,t=0,b=0,mx=0,v=0,g=[];const n={},w={};
+ for(const p of P){const M=mt(p.c),l=M[M.length-1];T+=l;hit+=l*p.m;let e=null;if(p.g)w[p.g]=(w[p.g]||0)+l;
+  for(const [x,y,k] of p.k||[]){if(k==='b'){b+=y-x;e=null;continue}t+=y-x;if(e&&x-e[1]<=25)e[1]=y;else{e=[x,y];(p.ts||=[]).push(e)}mx=Math.max(mx,e[1]-e[0])}
+  for(const [x,y] of p.ts||[])g.push(cut(p.c,M,x,y));
+  for(const [,,z] of p.v||[])v=Math.max(v,z);for(const [x,y,z] of p.n||[])n[z>2?3:z]=(n[z>2?3:z]||0)+y-x}
+ if(!T||hit/T<.8)return null;
+ const f=m=>m<1000?Math.round(m/10)*10+'m':(m/1000).toFixed(m<1e4?1:0)+'km',pc=m=>Math.round(m/T*100),q=Object.values(n).reduce((x,y)=>x+y,0),r=[['トンネル',t>50?`${f(t)}（全体の${pc(t)||'1未満'}%）・いちばん長い区間は${f(mx)}`:'なし'],['橋・高架',b>50?`${f(b)}（全体の${pc(b)||'1未満'}%）`:'なし']];
+ if(v&&!dead)r.push(['最高速度',`時速${v}km（登録のある区間でいちばん速い所）`]);
+ if(q>T*.6&&!dead){const s=(n[1]||0)/q;r.push(['線路の数',s>.95?'単線':s<.05?((n[3]||0)/q>.3?'複線と、3本以上の区間':'複線'):`単線が約${Math.round(s*100)}%、残りは複線など`])}
+ const G=Object.keys(w).sort((x,y)=>w[y]-w[x])[0];if(G)r.push(['線路の幅',G+'mm']);
+ return{g,h:`<h3>線路のつくり</h3><dl class="tk">${r.map(([a,x])=>`<dt>${a}</dt><dd>${x}</dd>`).join('')}</dl><p class="small">OpenStreetMapの登録を、線の位置から写したものです。地図の白い点線がトンネルです。</p>`};
+}
+
 /* ---- 路線の詳細 ---- */
 const detail=async id=>{await cat();const m=byId.get(id);if(!m)throw new Error(id);return (await getJSON(`data/detail/${m.key}.${m.shard}.json?v=${m.v}`))[id]};
 const seg=(st,c,y1,y2)=>(STYLE[st]||STYLE.active).filter(x=>!(x[0]&&['active','abolished','freight','former','suspended','planned','unbuilt','road'].includes(st))).map(([l,w,d,r])=>`<path d="M22 ${y1}V${y2}" stroke="${l?'var(--bg)':c}" stroke-width="${w+1}"${d?` stroke-dasharray="${d}"`:''}${r?' stroke-linecap="round"':''}/>`).join('');
@@ -207,9 +229,10 @@ async function select(id,go=true){
  open(`<div class="head"><i style="background:${esc(L.color)}"></i><div><h2>${esc(L.name)}</h2><span class="meta">${esc([L.nickname,L.operator,(STATUS[L.hsr&&L.status==='active'?'hsr':L.status]||'')+(L.also?.length?`（一部は${L.also.join('・')}）`:'')].filter(Boolean).join('　'))}</span></div></div>
  <p>${esc(L.summary)}</p>${(L.future||[]).length?`<h3>今後の予定</h3><ul>${L.future.map(f=>`<li><b>${esc(f.when)}</b>　${esc(f.text)}</li>`).join('')}</ul>`:''}
  ${rel.length?`<div class="chips">${rel.map(r=>`<button type="button" data-line="${esc(r.id)}">${esc(r.name)}を見る</button>`).join('')}</div>`:''}
- ${(L.branches||[]).map(b=>diagram(L,b)).join('')}${(L.notes||[]).map(n=>`<div class="card"${n.status==='reused'?` style="border-color:${esc(L.color)}"`:''}><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}${hist(L)}
+ <div id="tk"></div>${(L.branches||[]).map(b=>diagram(L,b)).join('')}${(L.notes||[]).map(n=>`<div class="card"${n.status==='reused'?` style="border-color:${esc(L.color)}"`:''}><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}${hist(L)}
  <h3>出典</h3><p class="small">${(L.sources||[]).map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('、')}<br>線の色：${esc(COLOR_SRC[L.colorSource]||'このマップで決めた色')}</p>`);
  setSel(null);setLine(id);if(go)fit(L.bbox);
+ geo(id).then(ps=>{const r=ps&&curLine===id&&build(L,ps);if(!r)return;const e=$('tk');if(e)e.innerHTML=r.h;setTun(r.g)}).catch(()=>{});
 }
 async function station(label,ll,ids){
  const Ls=(await Promise.allSettled(ids.map(detail))).filter(r=>r.value).map(r=>r.value);let kana='',h='';
