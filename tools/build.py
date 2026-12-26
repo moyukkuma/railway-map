@@ -61,11 +61,16 @@ TS={t['id'] for t in cfg['tilesets']};RG=[r['id'] for r in cfg['regions']]
 # 同じ地域の中もファイル名の順にそろえる（置き場所によって順番が変わると、一覧と目次の番号がずれる）
 files=sorted([f for f in sorted(glob.glob(SRC+'regions/*.json')) if os.path.basename(f).split('.')[0] not in HOLD],key=lambda f:RG.index(os.path.basename(f).split('.')[0]) if os.path.basename(f).split('.')[0] in RG else sys.exit(f'config.json の regions に無い地域です: {f}'))
 JT=dict(l.rstrip('\n').split('|',1) for l in open(SRC+'jp-text.txt') if l.strip() and l[0]!='#') if os.path.exists(SRC+'jp-text.txt') else {}   # 日本の路線の説明の書き足し
+TM=json.load(open(SRC+'terminals.json')) if os.path.exists(SRC+'terminals.json') else {}
 for f in files:
     region,ts=os.path.basename(f)[:-5].split('.')
     if ts not in TS: sys.exit(f'config.json の tilesets に無い種類です: {f}')
     ls=[L for L in json.load(open(f)) if ts=='osm' or L['id'] not in MOVED];cat=[];ln=[]
     if ts=='osm': ls=local(region,f,ls)
+    for L in ls:   # 端の駅が別の路線と共用で抜けている所（tools/terminals.py）
+        for bi,at,x in TM.get(region,{}).get(L['id'],[]):
+            st=L['branches'][bi]['stations'] if bi<len(L.get('branches',[])) else None
+            if st is not None and x['name'] not in {q['name'] for q in st}: st.insert(0 if at==0 else len(st),dict(x))
     NE.clear()   # 現地名と英語名は検索の一覧だけに入れ、路線の詳細には入れない
     for L in ls:
         for b in L.get('branches',[]):
