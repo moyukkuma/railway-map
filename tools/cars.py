@@ -13,6 +13,25 @@ CARS={k:v for k,v in CARS.items() if not k.endswith('x')}
 # 名前で決めるもの（番号の取りちがえを防ぐ）
 NAME={'東京メトロ銀座線':(6,1),'東京メトロ丸ノ内線':(6,1),'東京メトロ日比谷線':(7,1),'東京メトロ東西線':(10,1),'東京メトロ千代田線':(10,1),'東京メトロ有楽町線':(10,1),'東京メトロ半蔵門線':(10,1),'東京メトロ南北線':(8,1),'東京メトロ副都心線':(10,1),'都営浅草線':(8,1),'都営三田線':(8,1),'都営新宿線':(10,1),'都営大江戸線':(8,1),'つくばエクスプレス':(8,1),'京王井の頭線':(5,1),'東急目黒線':(8,1),'東急大井町線':(7,1),'東急東横線':(10,1),'東急田園都市線':(10,1),'みなとみらい線':(10,1),'りんかい線':(10,1),'東葉高速鉄道':(10,1),'埼玉高速鉄道線':(8,1),'小田急江ノ島線':(10,0),'小田急多摩線':(10,1),'相鉄本線':(10,1),'相鉄いずみ野線':(10,1),'近鉄大阪線':(10,0),'近鉄奈良線':(10,0),'近鉄名古屋線':(8,0),'阪神本線':(6,0),'横浜市営地下鉄ブルーライン':(6,1),'横浜市営地下鉄グリーンライン':(6,1),'Osaka Metro 長堀鶴見緑地線':(4,1)}
 LEN=[('京急',18),('京成',18),('都営浅草',18),('北総',18),('銀座線',16),('丸ノ内',18),('大江戸',16.5),('阪急',19),('京阪',18.7),('阪神',19),('山陽電',19),('名鉄',19),('西鉄',19.5),('近鉄',20.7),('相鉄',20),('東山線',15.6),('名城線',15.6),('名港線',15.6),('Osaka Metro',18.7),('横浜市営',18),('神戸市営',19)]
+KEY=lambda ll:(round(ll[0],4),round(ll[1],4))
+def place(PF,region,src):
+    """駅の位置→{線の番号:長さ}。海外の線は、取りこんだあとで駅の名前や線の番号が変わるため、位置でさがす"""
+    import glob,json;o={}
+    for f in sorted(glob.glob(src+f'regions/{region}.*.json')) if PF else []:
+        for l in json.load(open(f)):
+            q=PF.get(l['id'])
+            if not q: continue
+            for b in l['branches']:
+                for s in b['stations']:
+                    if s['name'] in q: o.setdefault(KEY(s['ll']),{})[l['id']]=q[s['name']]
+    return o
+def pick(L,P):
+    r={}
+    for b in L['branches']:
+        for s in b['stations']:
+            q=P.get(KEY(s['ll']))
+            if q: r[s['name']]=q.get(L['id']) or max(q.values())
+    return r
 def apply(L,pl):
     """L の駅に c（両数）、路線に cars（最大の両数）を入れる"""
     st=[s for b in L['branches'] for s in b['stations'] if s.get('status')!='abolished'];hs=bool(L.get('hsr'));jp=L['region'] in('hokkaido','tohoku','kanto','chubu','kinki','chugoku','shikoku','kyushu')
