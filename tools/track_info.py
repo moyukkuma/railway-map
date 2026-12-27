@@ -22,7 +22,8 @@ def ways(pbfs):
     for w in (w for pbf in pbfs for w in osmium.FileProcessor(pbf,osmium.osm.NODE|osmium.osm.WAY).with_locations()):
         if not w.is_way(): continue
         t=w.tags;r=t.get('railway');st='live'
-        if r in V: pass
+        if '山梨リニア実験線' in (t.get('name') or ''): st='build'   # 建設中の中央新幹線の一部になる
+        elif r in V: pass
         elif r=='construction': st='build'
         elif r in DEAD or any(t.get(d+':railway') for d in DEAD): st='dead'
         else: continue
@@ -67,7 +68,7 @@ def main(pbf,regions):
             for l in LS:
                 hs=bool(l.get('hsr')) or any(p['status']=='hsr' for p in l['paths']);nm=core(l['name'])
                 for s,a,cs in merged(l['paths']):
-                    if a or s in('planned','unbuilt'): continue
+                    if a and s!='construction' or s in('planned','unbuilt'): continue   # 建設中の線は、建設中として登録された線路から写す
                     want='dead' if s in('abolished','reused') else 'build' if s=='construction' else 'live'
                     q=np.array(cs);k=np.cos(np.radians(q[:,1]));d=np.hypot(np.diff(q[:,0])*k[:-1],np.diff(q[:,1]))*111320;C=np.r_[0,np.cumsum(d)];L=C[-1]
                     if L<30: continue
@@ -94,7 +95,7 @@ def main(pbf,regions):
                                 la=np.sort(la[np.abs(al)<7])
                                 if len(la): cnt[i]=int(1+(np.diff(la)>2.4).sum())
                             # 上りと下りが別の名前・はなれた所・上下の段にあるときは、向きの決まり（oneway など）で複線と分かる
-                            if w0['two'] and l['name'] not in LOOP and w0['st']=='live' and not w0['sv']: cnt[i]=max(cnt[i] or 0,2)
+                            if w0['two'] and l['name'] not in LOOP and w0['st']!='dead' and not w0['sv']: cnt[i]=max(cnt[i] or 0,2)
                     g=lambda k:[T[w][k] if w>=0 else None for w in pick]
                     kd=smooth([(T[w]['k'],T[w]['l']) if w>=0 and T[w]['k'] else None if w>=0 else '?' for w in pick],3);kd=smooth(kd,2)
                     o={};x=[[u,v,*z] for u,v,z in runs(kd,lambda z:isinstance(z,tuple),L)]
