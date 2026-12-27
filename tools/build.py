@@ -6,7 +6,7 @@ import hashlib,pickle,json,os,glob,subprocess,tempfile,collections,math,datetime
 from shapely.geometry import LineString,MultiLineString
 from shapely.ops import linemerge
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import localize,tidy,structure
+import localize,tidy,structure,cars
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SRC=ROOT+'/src/';OUT=ROOT+'/docs/'
 cfg=json.load(open(SRC+'config.json'));SHARD=40
 J=lambda o,p:(os.makedirs(os.path.dirname(p),exist_ok=True),json.dump(o,open(p,'w'),ensure_ascii=False,separators=(',',':')))
@@ -79,6 +79,7 @@ for f in files:
                 if x: NE[id(s)]=x
     _t=SRC+f'track-info/{region}.json';TI=json.load(open(_t)) if os.path.exists(_t) else None;gh=collections.defaultdict(dict);gm=gk=0   # 線路のつくり（tools/track_info.py）
     sh=collections.defaultdict(dict)
+    _p=SRC+f'platforms/{region}.json';PF=json.load(open(_p)) if os.path.exists(_p) else {}
     for i0,L in enumerate(ls):
         i=i0;gp=[]
         if not all(isinstance(x,dict) and 'text' in x for x in L.get('future') or []): sys.exit('future は {when,text} の並びにしてください: '+L['name'])
@@ -99,6 +100,7 @@ for f in files:
             if a: pr['a']=1
             if '登録がない' in L['name']: pr['u']=1
             feats[tk(ts,region)]['lines'].append(dict(type='Feature',properties=pr,tippecanoe=dict(minzoom=2 if tr and s!='abolished' else 3 if s in('construction','planned') and LP(L)>150 else 5),geometry=dict(type='LineString',coordinates=cs)))
+        if L['status'] not in('abolished','reused'): L.setdefault('region',region);cars.apply(L,PF.get(L['id'],{}))   # 駅ごとの両数
         n=i0//SHARD;D={k:v for k,v in L.items() if k not in('paths','trunk','_x')};D['bbox']=[round(v,4) for v in bb]
         for b in D.get('branches',[]):
             for s in b['stations']: s['ll']=rd(s['ll'])
