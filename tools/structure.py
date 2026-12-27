@@ -40,10 +40,20 @@ def at(c,q):
     for u,v in zip(c,c[1:]):
         k=math.cos(math.radians(q[1]))*111320;bx,by=(v[0]-u[0])*k,(v[1]-u[1])*111320;x,y=(q[0]-u[0])*k,(q[1]-u[1])*111320;L=bx*bx+by*by;t=max(0,min(1,(x*bx+y*by)/L)) if L else 0;b=min(b,(math.hypot(x-t*bx,y-t*by),s+t*L**.5));s+=L**.5
     return b,s
+# 並んで走る別の路線（地図に別の線がある）の線路まで数えている所は、複線にする。値は当てはまる場所
+CAP={**{k:lambda x,y:True for k in 'kt-11308 kt-11323 tohoku kk-11605 kk-11629 cg-11716 kk-34001 kk-32007 kt-28006'.split()},'kt-11301':lambda x,y:x>138.9,'kk-32001':lambda x,y:y>34.629}
+def cap(c,n,f):
+    m=[0]
+    for a,b in zip(c,c[1:]): m.append(m[-1]+D(a,b))
+    o=[]
+    for a,b,z in n:
+        t=(a+b)/2;i=min(range(len(c)),key=lambda i:abs(m[i]-t));o.append([a,b,min(z,2) if z>2 and f(*c[i][:2]) else z])
+    return o
 def apply(L,gp):
     """gp：build.py が作る線の並び。足りないところにだけ足す。q は根拠、u は路線の最高速度"""
     P=PLAN.get(L['id']);u=SPEED.get(L['id']);st=[s for b in L['branches'] for s in b['stations']]
     for p in gp:
+        if p.get('n') and L['id'] in CAP: p['n']=cap(p['c'],p['n'],CAP[L['id']])
         if u and p['s'] not in('abolished',): p['u']=u
         if not P or p['s']=='abolished' and L['status']!='abolished' or p.get('m',0)>=.8: continue
         c=p['c'];T=at(c,c[0])[1];K,n,q=P[:3];cut=[]
