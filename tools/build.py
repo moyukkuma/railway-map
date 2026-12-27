@@ -6,7 +6,7 @@ import hashlib,pickle,json,os,glob,subprocess,tempfile,collections,math,datetime
 from shapely.geometry import LineString,MultiLineString
 from shapely.ops import linemerge
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import localize,tidy
+import localize,tidy,structure
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SRC=ROOT+'/src/';OUT=ROOT+'/docs/'
 cfg=json.load(open(SRC+'config.json'));SHARD=40
 J=lambda o,p:(os.makedirs(os.path.dirname(p),exist_ok=True),json.dump(o,open(p,'w'),ensure_ascii=False,separators=(',',':')))
@@ -103,7 +103,7 @@ for f in files:
         for b in D.get('branches',[]):
             for s in b['stations']: s['ll']=rd(s['ll'])
         sh[n][L['id']]=D
-        if gp: gh[n][L['id']]=gp
+        if gp: structure.apply(L,gp);gh[n][L['id']]=gp
         ln.append((L['name'],L['id'],L.pop('_x',[])));cat.append([L['id'],L['name'],L['status'],L['color'],n]+([L.get('parent') or 0,1 if L.get('hsr') else 0] if L.get('parent') or L.get('hsr') else []))
         tot[ts]+=1
     for n,d in sh.items(): J(d,OUT+f'data/detail/{region}.{ts}.{n}.json')

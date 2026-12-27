@@ -83,7 +83,7 @@ def main(pbf,regions):
                                 for w,e in zip(W[b],D):
                                     if e<m.get(w,1e9): m[w]=e
                                 for w,e in m.items():
-                                    t=T[w];z=e+(0 if t['st']==want else 200 if want!='dead' else 45)+(35 if t['h']!=hs else 0)+(8 if t['sv'] else 0)-(3 if w==prev else 0)
+                                    t=T[w];z=e+(0 if t['st']==want else 20 if want=='live' and t['st']=='dead' else 200 if want!='dead' else 45)+(35 if t['h']!=hs else 0)+(8 if t['sv'] else 0)-(3 if w==prev else 0)
                                     if t['nm'] and nm and (t['nm'] in nm or nm in t['nm']): z-=30
                                     if best is None or z<best[0]: best=(z,w)
                         if best and best[0]<NEAR:

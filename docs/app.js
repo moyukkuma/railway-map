@@ -215,14 +215,17 @@ const geo=async id=>{const m=byId.get(id);if(!m?.geo)return null;const d=await g
 const mt=c=>{const o=[0];for(let i=1;i<c.length;i++){const k=Math.cos(c[i][1]*Math.PI/180);o.push(o[i-1]+Math.hypot((c[i][0]-c[i-1][0])*k,c[i][1]-c[i-1][1])*111320)}return o};
 function cut(c,M,a,b){const at=m=>{let i=1;while(i<M.length-1&&M[i]<m)i++;const f=(m-M[i-1])/((M[i]-M[i-1])||1),p=c[i-1],q=c[i];return[p[0]+(q[0]-p[0])*f,p[1]+(q[1]-p[1])*f]};return[at(a),...c.filter((_,i)=>M[i]>a&&M[i]<b),at(b)]}
 function build(L,ps){
- const dead=L.status==='abolished',P=ps.filter(p=>!p.a&&(p.s==='abolished')===dead&&!['planned','unbuilt'].includes(p.s)&&p.m!=null);let T=0,hit=0,t=0,b=0,mx=0,v=0,g=[];const n={},w={};
+ const Q=ps.filter(p=>p.q);if(Q.length&&Q.length>=ps.filter(p=>!p.j).length/2){let T=0,t=0,b=0;const n=Q[0].n[0][2];for(const p of Q){const M=mt(p.c);T+=M[M.length-1];for(const [x,y,k] of p.k||[])k==='t'?t+=y-x:b+=y-x}
+  const h=t>T*.9?'地下・トンネル':b>T*.9?'高架':t+b<T*.1?'地上':[t&&'地下・トンネル',b&&'高架',T-t-b>T*.05&&'地上'].filter(Boolean).join('と');
+  return{g:[],h:`<h3>線路のつくり（${Q.some(p=>p.q===2)?'推定':'計画'}）</h3><dl class="tk"><dt>つくり</dt><dd>${h}</dd><dt>線路の数</dt><dd>${n>1?'複線':'単線'}</dd>${Q[0].u?`<dt>最高速度</dt><dd>時速${Q[0].u}km（計画の設計速度）</dd>`:''}</dl><p class="small">${Q.some(p=>p.q===2)?'決まっていないため、線の種類から推定したものです。':'計画や構想で示されている形です。くわしい区間分けは概略です。'}</p>`}}
+ const dead=L.status==='abolished',P=ps.filter(p=>(!p.a||p.s==='construction')&&(p.s==='abolished')===dead&&!['planned','unbuilt'].includes(p.s)&&p.m!=null);let T=0,hit=0,t=0,b=0,mx=0,v=0,g=[];const n={},w={};
  for(const p of P){const M=mt(p.c),l=M[M.length-1];T+=l;hit+=l*p.m;let e=null;if(p.g)w[p.g]=(w[p.g]||0)+l;
   for(const [x,y,k] of p.k||[]){if(k==='b'){b+=y-x;e=null;continue}if(k!=='t')continue;t+=y-x;if(e&&x-e[1]<=25)e[1]=y;else{e=[x,y];(p.ts||=[]).push(e)}mx=Math.max(mx,e[1]-e[0])}
   for(const [x,y] of p.ts||[])g.push(cut(p.c,M,x,y));
   for(const [,,z] of p.v||[])v=Math.max(v,z);for(const [x,y,z] of p.n||[])n[z>2?3:z]=(n[z>2?3:z]||0)+y-x}
  if(!T||hit/T<.8)return null;
  const f=m=>m<1000?Math.round(m/10)*10+'m':(m/1000).toFixed(m<1e4?1:0)+'km',pc=m=>Math.round(m/T*100),q=Object.values(n).reduce((x,y)=>x+y,0),r=[['トンネル',t>50?`${f(t)}（全体の${pc(t)||'1未満'}%）・いちばん長い区間は${f(mx)}`:'なし'],['橋・高架',b>50?`${f(b)}（全体の${pc(b)||'1未満'}%）`:'なし']];
- if(v&&!dead)r.push(['最高速度',`時速${v}km（登録のある区間でいちばん速い所）`]);
+ const u=P.reduce((x,p)=>Math.max(x,p.u||0),0);if((v||u)&&!dead)r.push(['最高速度',u>=v?`時速${u}km（路線の最高速度）`:`時速${v}km（登録のある区間でいちばん速い所）`]);
  if(q>T*.6&&!dead){const s=(n[1]||0)/q;r.push(['線路の数',s>.95?'単線':s<.05?((n[3]||0)/q>.3?'複線と、3本以上の区間':'複線'):`単線が約${Math.round(s*100)}%、残りは複線など`])}
  const G=Object.keys(w).sort((x,y)=>w[y]-w[x])[0];if(G)r.push(['線路の幅',G+'mm']);
  return{g,h:`<h3>線路のつくり</h3><dl class="tk">${r.map(([a,x])=>`<dt>${a}</dt><dd>${x}</dd>`).join('')}</dl><p class="small">OpenStreetMapの登録を、線の位置から写したものです。地図の白い点線がトンネルです。</p>`};
