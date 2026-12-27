@@ -196,3 +196,4 @@ J(dict(cfg,tilesets=used,catalogs=cats,catv=HS(OUT+'data/cat.json'),countv=HS(OU
 print('路線',sum(tot.values()),dict(tot),'駅',sum(c['stations'] for c in cats))
 for f in sorted(glob.glob(OUT+'tiles/*')):
     mb=os.path.getsize(f)/1e6;print(f'{os.path.basename(f)} {mb:.2f}MB'+('  ← GitHubに置ける1ファイル100MBを超えています' if mb>100 else ''))
+sys.stdout.flush();os.execv(sys.executable,[sys.executable,ROOT+'/tools/crossings.py',OUT])   # 交わる所の上下（メモリを空けてから）
