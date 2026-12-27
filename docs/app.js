@@ -217,7 +217,7 @@ function cut(c,M,a,b){const at=m=>{let i=1;while(i<M.length-1&&M[i]<m)i++;const 
 function build(L,ps){
  const dead=L.status==='abolished',P=ps.filter(p=>!p.a&&(p.s==='abolished')===dead&&!['planned','unbuilt'].includes(p.s)&&p.m!=null);let T=0,hit=0,t=0,b=0,mx=0,v=0,g=[];const n={},w={};
  for(const p of P){const M=mt(p.c),l=M[M.length-1];T+=l;hit+=l*p.m;let e=null;if(p.g)w[p.g]=(w[p.g]||0)+l;
-  for(const [x,y,k] of p.k||[]){if(k==='b'){b+=y-x;e=null;continue}t+=y-x;if(e&&x-e[1]<=25)e[1]=y;else{e=[x,y];(p.ts||=[]).push(e)}mx=Math.max(mx,e[1]-e[0])}
+  for(const [x,y,k] of p.k||[]){if(k==='b'){b+=y-x;e=null;continue}if(k!=='t')continue;t+=y-x;if(e&&x-e[1]<=25)e[1]=y;else{e=[x,y];(p.ts||=[]).push(e)}mx=Math.max(mx,e[1]-e[0])}
   for(const [x,y] of p.ts||[])g.push(cut(p.c,M,x,y));
   for(const [,,z] of p.v||[])v=Math.max(v,z);for(const [x,y,z] of p.n||[])n[z>2?3:z]=(n[z>2?3:z]||0)+y-x}
  if(!T||hit/T<.8)return null;
