@@ -32,7 +32,7 @@ p{margin:0 0 12px}.meta,.small{color:var(--sub);font-size:14px}
 #body details{border-bottom:1px solid var(--rule)}#body summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;font-weight:700;cursor:pointer}#body summary small{color:var(--sub);font-weight:400}
 .key{list-style:none;margin:0;padding:0;font-size:15px}.key li{display:flex;gap:12px;align-items:center;padding:5px 0}.key svg,.st svg{flex:none}
 .st{list-style:none;margin:0;padding:0}.st li{display:grid;grid-template-columns:44px 1fr 44px;column-gap:8px;align-items:center;min-height:42px}.st.km li{grid-template-columns:44px 44px 1fr 44px}
-.st li>svg{width:44px;height:100%;min-height:42px;overflow:visible}.st li{overflow:clip}.st .k{color:var(--sub);font-size:14px;text-align:right}.st small{display:block;color:var(--sub);line-height:1.45}
+.st li>svg{width:44px;height:42px;overflow:visible}.st li{overflow:clip}.st .k{color:var(--sub);font-size:14px;text-align:right}.st small{display:block;color:var(--sub);line-height:1.45}
 .st div button{border:0;background:none;padding:4px 0;text-align:left;font-weight:700}
 .card{border-top:3px solid var(--ink);padding:8px 0 4px;margin-top:12px}.card h4{margin:0 0 2px;font-size:16px}
 .op{display:grid;gap:6px;font-size:14px}.op>div{display:grid;grid-template-columns:104px 1fr;gap:8px}.op .t{position:relative;height:22px}.op .t i{position:absolute;top:5px;height:12px;border-radius:3px}
