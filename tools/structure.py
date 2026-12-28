@@ -42,6 +42,21 @@ def at(c,q):
     return b,s
 # 並んで走る別の路線（地図に別の線がある）の線路まで数えている所は、複線にする。値は当てはまる場所
 CAP={**{k:lambda x,y:True for k in 'kt-11308 kt-11323 tohoku kk-11605 kk-11629 cg-11716 kk-34001 kk-32007 kt-28006'.split()},'kt-11301':lambda x,y:x>138.9,'kk-32001':lambda x,y:y>34.629}
+# 複線なのに、登録の線を1本と数えてしまった線。値は、両端で1線の終点駅として残す長さ(m)。
+# 日本は資料で確かめたもの（京王動物園線・こどもの国線などは本当に単線なので入れない）。海外は地下鉄・高架鉄道の本線
+DOUBLE={'kt-26007':45,**{k:0 for k in 'kt-24004 kt-26009 kt-99305 kk-31002 cb-99509'.split()},
+ **{k:0 for k in '''ah-af96384e ah-348e7604 js-b3370c23 js-7cbceb95 gx-a7fca785 ha-3d06b801 ha-ecada465 ha-2961e4ab ha-16904852 xj-61ac9a34 jx-02f04ff2 hb-acc45979 hn-9061da98 tj-f8487c73 kr-020e080e th-e9424f49
+ cae-73e4e381 cae-5570f29b cae-39744590 inw-09cb1b30 ins-49aa4738 ir-2d5068a7 ir-05915c40 ir-de7f4bf5 ir-69e00244 ir-bfff84e2 ir-3c5f5f71 ir-bc00d936 sa-ba381de1 sa-c9114f2e sa-636b1971 sa-9026ae9c ae-f8ee2e95
+ az-1494d546 az-be10d23c eg-fddc1f68 eg-8714c3c6 eg-b3fcd37c eg-a854e7e2 dz-b3292549 ec-6f96e71c fr-9014d768 fr-08ee57ea fr-884d0df1 fr-72b64f46 fr-3da642e2 fr-76bec1e0 fr-5e9bd14b'''.split()}}
+def double(n,e):
+    T=n[-1][1];o=[]
+    for a,b,z in n:
+        w=[(a,min(b,e),1),(max(a,e),min(b,T-e),2),(max(a,T-e),b,1)] if z==1 and e else [(a,b,2 if z==1 else z)]
+        for u,v,z in w:
+            if v<=u: continue
+            if o and o[-1][2]==z and u-o[-1][1]<=30: o[-1][1]=v
+            else: o.append([u,v,z])
+    return o
 def cap(c,n,f):
     m=[0]
     for a,b in zip(c,c[1:]): m.append(m[-1]+D(a,b))
@@ -54,6 +69,7 @@ def apply(L,gp):
     P=PLAN.get(L['id']);u=SPEED.get(L['id']);st=[s for b in L['branches'] for s in b['stations']]
     for p in gp:
         if p.get('n') and L['id'] in CAP: p['n']=cap(p['c'],p['n'],CAP[L['id']])
+        if p.get('n') and L['id'] in DOUBLE and p['s']!='abolished': p['n']=double(p['n'],DOUBLE[L['id']])
         if u and p['s'] not in('abolished',): p['u']=u
         if not P or p['s']=='abolished' and L['status']!='abolished' or p.get('m',0)>=.8: continue
         c=p['c'];T=at(c,c[0])[1];K,n,q=P[:3];cut=[]
