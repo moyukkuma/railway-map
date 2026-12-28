@@ -262,13 +262,23 @@ async function pickLine(id,go,tell){
  if(go){const L=await detail(id).catch(()=>null);if(L&&curLine===id)fit(L.bbox)}
 }
 /* 直通運転の相手（tools/through.py が作る through.json）。いまは日本だけ。返すのは [{id, k:区間の番号（空なら全線）, t:区間の名前}] */
-let thr,cuts;const partners=async id=>{thr||=fetch('through.json?6').then(r=>r.ok?r.json():{r:[],x:{},t:[]}).catch(()=>{thr=null;return{r:[],x:{},t:[]}});const[T]=await Promise.all([thr,cat()]),M=new Map(),i=x=>Array.isArray(x)?x[0]:x;
+let thr,cuts;const partners=async id=>{thr||=fetch('through.json?7').then(r=>r.ok?r.json():{r:[],x:{},t:[]}).catch(()=>{thr=null;return{r:[],x:{},t:[]}});const[T]=await Promise.all([thr,cat()]),M=new Map(),i=x=>Array.isArray(x)?x[0]:x;
  for(const r of T.r)if(r.some(x=>i(x)===id))for(const x of r){const j=i(x);if(j===id||!byId.has(j))continue;if(!M.has(j))M.set(j,new Set());const s=M.get(j);Array.isArray(x)?s.add(x[1]):s.add(-1)}
  return [...M].map(([id,s])=>{const k=s.has(-1)?[]:[...s].filter(n=>!(T.x?.[n]||[]).some(m=>s.has(m)));return{id,k,t:k.map(n=>T.t[n]).join('、')}})};
+/* 運転系統と種別ごとの停車駅（tools/services.py が作る services.json）。いまは日本だけ */
+let svc;async function services(id){
+ svc||=fetch('services.json?1').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{svc=null;return{s:[],t:{}}});const[J]=await Promise.all([svc,cat()]);
+ const S=J.s.filter(x=>x[2].includes(id)),nm=i=>esc(byId.get(i)?.name||''),row=([a,b,L,n])=>{const o=[...new Set(L)].filter(i=>i!==id).map(nm);
+  return `<li><b>${a===b?`${esc(a)}（環状運転）`:`${esc(a)}〜${esc(b)}`}</b>${n||o.length?`<small>${[esc(n),o.length&&'直通：'+o.join('、')].filter(Boolean).join('<br>')}</small>`:''}</li>`};
+ const list=(t,x)=>!x.length?'':`<h4>${t}</h4><ul class="sv">${x.slice(0,6).map(row).join('')}</ul>${x.length>6?`<details class="sv"><summary>ほか${x.length-6}系統</summary><ul class="sv">${x.slice(6).map(row).join('')}</ul></details>`:''}`;
+ const own=x=>new Set(x[2]).size===1,T=J.t[id]||[];
+ return (S.length?`<h3>運転系統</h3>${list('この路線の中だけ',S.filter(own))}${list('ほかの路線に直通',S.filter(x=>!own(x)))}`:'')
+  +(T.length?`<h3>種別と停車駅</h3>${T.map(([t,v,q])=>`<details class="sv"><summary>${esc(t)}<small>${v.length}駅${q?'・未確認':''}</small></summary><p>${v.map(esc).join('・')}</p></details>`).join('')}<p class="small">各駅停車・普通は、全部の駅に止まります。「未確認」は、停車駅の一覧などで確かめていない種別です。</p>`:'')
+  +(S.length||T.length?'<p class="small">毎日走るおもな列車だけです。早朝・深夜だけの区間は入れていません。時刻表で確かめていない系統もあり、ダイヤ改正で変わっていることがあります。</p>':'')}
 /* 選んだ路線の絞りこみ。d がオンなら、直通先もいっしょに、直通の列車が走る区間だけ出す */
 async function showLine(id,name,P,go){
  if(!over.has('d')||!P.length)return solo('s',[id],name);
- cuts||=fetch('through-cut.json?1').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{cuts=null;return null});
+ cuts||=fetch('through-cut.json?2').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{cuts=null;return null});
  const C=await cuts;if(curLine!==id||!over.has('d'))return;
  const ids=[id],cut=[];for(const p of P)if(p.k.length&&C)for(const k of p.k)cut.push({k,...C[k]});else ids.push(p.id);
  setOnly({ids,cut,name:name+'と直通先'});if(go)fitNet(ids,cut);
@@ -283,11 +293,12 @@ async function select(id,go=true){
  <div class="copy">${copyBtn(L.name,'路線名')}${copyBtn(L.color.toUpperCase(),L.color.toUpperCase(),L.color)}</div>
  <div class="chips solo"><button type="button" data-solo="s" aria-pressed="${over.has('s')}">この路線だけ表示</button><span id="thb"></span></div>${toGame(id,L)}<p>${esc(L.summary)}</p>${(L.future||[]).length?`<h3>今後の予定</h3><ul>${L.future.map(f=>`<li><b>${esc(f.when)}</b>　${esc(f.text)}</li>`).join('')}</ul>`:''}
  ${rel.length?`<div class="chips">${rel.map(r=>`<button type="button" data-line="${esc(r.id)}">${esc(r.name)}を見る</button>`).join('')}</div>`:''}
- <div id="thl"></div><div id="tk"></div>${(L.branches||[]).map(b=>diagram(L,b)).join('')}${(L.notes||[]).map(n=>`<div class="card"${n.status==='reused'?` style="border-color:${esc(L.color)}"`:''}><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}${hist(L)}
+ <div id="svl"></div><div id="thl"></div><div id="tk"></div>${(L.branches||[]).map(b=>diagram(L,b)).join('')}${(L.notes||[]).map(n=>`<div class="card"${n.status==='reused'?` style="border-color:${esc(L.color)}"`:''}><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}${hist(L)}
  <h3>出典</h3><p class="small">${(L.sources||[]).map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('、')}<br>線の色：${esc(COLOR_SRC[L.colorSource]||'このマップで決めた色')}</p>`);
  setSel(null);setLine(id);cur=['s',[id],L.name];if(!over.has('d'))solo(...cur);if(go)fit(L.bbox);
  partners(id).then(P=>{if(curLine!==id)return;cur.P=P;showLine(id,L.name,P);if(!P.length)return;
   $('thb').innerHTML=`<button type="button" data-net aria-pressed="${over.has('d')}">直通先も表示</button>`;$('thl').innerHTML=`<h3>直通する路線</h3>${P.map(p=>lineRow(byId.get(p.id),p.t)).join('')}`}).catch(()=>{});
+ services(id).then(h=>{if(curLine===id&&$('svl'))$('svl').innerHTML=h}).catch(()=>{});
  geo(id).then(ps=>{const r=ps&&curLine===id&&build(L,ps);if(!r)return;const e=$('tk');if(e)e.innerHTML=r.h;setTun(r.g)}).catch(()=>{});
 }
 async function station(label,ll,ids){
