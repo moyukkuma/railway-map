@@ -1,5 +1,5 @@
 """別の路線と交わる所の上下を、OpenStreetMapの重なりの順（layer）から求め、data/geo の線に x として足す。build.py が最後に呼ぶ。
-x=[[始点からm, 1 こちらが上 | -1 こちらが下, 目標の高さ（段。0は変えなくてよい）]…]
+x=[[始点からm, 1 こちらが上 | -1 こちらが下, 目標の高さ（段。0は変えなくてよい）, 相手の線の向き（北から時計回りの度、0〜179）]…]
 src/layout（tools/layout.py）の、渡り線の場所と駅のホームの並びも入れる。線の w=[[始点からm, 1 左の線路から右へ | 2 右から左へ]…]、y={線の番号:{駅名:[並び,向き]}}"""
 import bisect,collections,glob,json,math
 import numpy as np,shapely
@@ -13,6 +13,19 @@ def meters(c):
     o=[0]
     for a,b in zip(c,c[1:]): o.append(o[-1]+math.hypot((b[0]-a[0])*math.cos(math.radians(b[1]))*111320,(b[1]-a[1])*111320))
     return o
+# 大深度地下の区間：線の番号→(始めから何mまで, 終わりから何mまで)。重なりの順を -3 にする（計画ツールは、ふつうの地下より1段深くする）
+# リニア：品川〜町田市小野路 約33km、春日井市坂下〜名古屋 約17km（JR東海の大深度地下使用の認可区間）
+DEEP={'chuo-shinkansen':(33300,17000)}
+def deep(i,ps):
+    for p in ps:
+        if i not in DEEP or p['s']!='construction' or not p.get('k'): continue
+        L=meters(p['c'])[-1];a,b=DEEP[i]
+        if L<2e5: continue
+        o=[]
+        for u,v,t,z in p['k']:
+            c=sorted({u,v,*[x for x in(a,round(L-b)) if u<x<v]})
+            for x,y in zip(c,c[1:]): o.append([x,y,t,-3 if t=='t' and (y<=a or x>=L-b-1) else z])
+        p['k']=o
 def layouts(out,F):
     R=out+'../src/layout/' if glob.glob(out+'../src/layout/*.json') else __import__('os').path.dirname(__file__)+'/../src/layout/';Y={};n=0
     for f,d in F.items():
@@ -43,6 +56,7 @@ def run(out):
     F={f:json.load(open(f)) for f in sorted(glob.glob(out+'data/geo/*.json'))};L=[]
     for f,d in F.items():
         for i,ps in d['lines'].items():
+            deep(i,ps)
             for p in ps:
                 p.pop('x',None)
                 if p['s'] in('active','hsr','construction','freight','suspended') and not p.get('j') and p.get('m',0)>.3 and len(p['c'])>1: L.append((i,p,meters(p['c'])))
@@ -62,7 +76,8 @@ def run(out):
             x=P[2][j]+(P[2][j+1]-P[2][j])*r[e];y=Q[2][h]+(Q[2][h+1]-Q[2][h])*s[e];(la,sa),(lb,sb)=level(P[1].get('k'),x),level(Q[1].get('k'),y)
             if la==lb: continue
             seen+=1;up=la>lb
-            X[n].append([round(x),1 if up else -1,2 if up and sa==sb==1 else -2 if not up and sa==sb==-1 else 0]);X[o].append([round(y),-1 if up else 1,2 if not up and sa==sb==1 else -2 if up and sa==sb==-1 else 0])
+            br=lambda w:round(math.degrees(math.atan2(w[0],w[1])))%180
+            X[n].append([round(x),1 if up else -1,2 if up and sa==sb==1 else -2 if not up and sa==sb==-1 else 0,br(v[e])]);X[o].append([round(y),-1 if up else 1,2 if not up and sa==sb==1 else -2 if up and sa==sb==-1 else 0,br(u[e])])
     for n,v in X.items():
         o=[]
         for x in sorted(v):
