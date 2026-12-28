@@ -257,7 +257,7 @@ async function pickLine(id,go,tell){
  if(go){const L=await detail(id).catch(()=>null);if(L&&curLine===id)fit(L.bbox)}
 }
 /* 直通運転の相手（tools/through.py が作る through.json）。いまは日本だけ */
-let thr;const partners=async id=>{thr||=fetch('through.json?4').then(r=>r.ok?r.json():[]).catch(()=>{thr=null;return[]});const[T]=await Promise.all([thr,cat()]);return [...new Set(T.filter(r=>r.includes(id)).flat())].filter(x=>x!==id&&byId.has(x))};
+let thr;const partners=async id=>{thr||=fetch('through.json?5').then(r=>r.ok?r.json():[]).catch(()=>{thr=null;return[]});const[T]=await Promise.all([thr,cat()]);return [...new Set(T.filter(r=>r.includes(id)).flat())].filter(x=>x!==id&&byId.has(x))};
 /* 選んだ路線の絞りこみ。d がオンなら、直通先もいっしょに出す */
 const showLine=(id,name,P)=>over.has('d')&&P.length?setOnly({ids:[id,...P],name:name+'と直通先'}):solo('s',[id],name);
 async function fitNet(ids){const B=(await Promise.allSettled(ids.map(detail))).filter(r=>r.value?.bbox).map(r=>r.value.bbox);if(B.length)fit([Math.min(...B.map(b=>b[0])),Math.min(...B.map(b=>b[1])),Math.max(...B.map(b=>b[2])),Math.max(...B.map(b=>b[3]))])}
