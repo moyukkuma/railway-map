@@ -51,3 +51,11 @@ body.pick #bar,body.pick [data-p=list]{display:none}body.pick #menu{top:var(--to
 /* 運転系統・種別と停車駅 */
 #svl h4{margin:12px 0 4px;font-size:14px;color:var(--sub)}ul.sv{list-style:none;margin:0;padding:0}ul.sv li{padding:8px 0;border-bottom:1px solid var(--rule)}ul.sv small{display:block;margin-top:2px;color:var(--sub);font-size:13px;line-height:1.5}
 details.sv>summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;border-bottom:1px solid var(--rule)}details.sv>summary::after{content:"＋";color:var(--sub);order:3}details.sv[open]>summary::after{content:"−"}details.sv>summary small{margin-left:auto;color:var(--sub);font-size:13px}details.sv p{margin:8px 0 12px;line-height:1.8}
+
+/* 駅の並びの、種別ごとの停車駅の列 */
+.st.ty li{grid-template-columns:44px 1fr calc(var(--n)*20px) 36px}.st.ty.km li{grid-template-columns:44px 44px 1fr calc(var(--n)*20px) 36px}.st.ty .cp{width:36px}
+.tyh{position:sticky;top:0;z-index:1;display:grid;grid-template-columns:repeat(var(--n),20px);justify-content:end;align-items:end;padding:8px 44px 6px 0;background:var(--bg);border-bottom:1px solid var(--rule)}
+.tyh b{writing-mode:vertical-rl;justify-self:center;font-size:13px;line-height:20px;letter-spacing:.02em;border-bottom:3px solid var(--c);padding-bottom:4px;text-orientation:mixed}
+.tc{align-self:stretch;display:grid;grid-template-columns:repeat(var(--n),20px)}.tc i{position:relative;display:block}
+.tc i.in::before{content:"";position:absolute;left:8.5px;width:3px;top:0;bottom:0;background:var(--c);opacity:.45}.tc i.a::before{top:50%}.tc i.z::before{bottom:50%}
+.tc i.on::after{content:"";position:absolute;left:4px;top:calc(50% - 6px);width:12px;height:12px;border-radius:50%;background:var(--c)}

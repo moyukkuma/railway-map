@@ -249,12 +249,27 @@ const seg=(st,c,y1,y2)=>(STYLE[st]||STYLE.active).filter(x=>!(x[0]&&['active','a
 function stAt(dg,km,def){if(km==null)return def;for(const [a,b,s] of dg||[])if((a??-1e9)<=km&&km<=b)return s;return def}
 function diagram(L,br){
  const def=L.kind==='brt'?'dedicated':L.hsr&&L.status==='active'?'hsr':L.status==='partial'?'active':L.status,ss=br.stations,km=ss.some(s=>s.km!=null);
- return `<h3>${esc(br.title)}</h3>${ss.length>1?`<div class="copy">${copyBtn(ss.map(s=>s.label||s.name).join('\n'),'駅名を全部')}</div>`:''}${br.lead?`<p class="small">${esc(br.lead)}</p>`:''}<ol class="st${km?' km':''}">${ss.map((s,i)=>{
+ return `<h3>${esc(br.title)}</h3><div class="stw">${ss.length>1?`<div class="copy">${copyBtn(ss.map(s=>s.label||s.name).join('\n'),'駅名を全部')}</div>`:''}${br.lead?`<p class="small">${esc(br.lead)}</p>`:''}<ol class="st${km?' km':''}">${ss.map((s,i)=>{
   const pv=ss[i-1],nx=ss[i+1],mid=(a,b)=>a.km==null&&b.km==null?null:((a.km??b.km)+(b.km??a.km))/2,dead=(a,b)=>!br.diagram&&(a.status==='abolished'&&b.status==='abolished')?'abolished':null;
   const up=pv&&(dead(pv,s)||stAt(br.diagram,mid(pv,s),def)),dn=nx&&(dead(s,nx)||stAt(br.diagram,mid(s,nx),def)),ab=s.status==='abolished';
   const sub=[s.opened&&s.opened+(s.new?'新設':'開業'),ab&&(s.closed?s.closed+'廃止':'廃止'),s.exchange&&'列車交換可',s.note].filter(Boolean).join('、');
   const ft=nx&&s.km!=null?(L.features||[]).filter(f=>f.km===s.km).map(f=>f.text).join('、'):'';
-  return `<li><svg viewBox="0 0 44 42" preserveAspectRatio="xMidYMid slice" fill="none">${up?seg(up,L.color,-80,21):''}${dn?seg(dn,L.color,21,122):''}<circle cx="22" cy="21" r="6.5" fill="${ab?'var(--ink)':'var(--bg)'}" stroke="${s.status==='brt'?L.color:'var(--ink)'}" stroke-width="3"/></svg>${km?`<span class="k">${s.km==null?'−':s.km.toFixed(1)}</span>`:''}<div><button type="button" data-ll="${s.ll}">${esc(s.label||s.name)}</button>${sub||ft?`<small>${esc(sub)}${sub&&ft?'<br>':''}${ft?'この先に '+esc(ft):''}</small>`:''}</div><button class="cp" type="button" data-copy="${esc(s.label||s.name)}" aria-label="${esc(s.label||s.name)}をコピー">${CP}</button></li>`}).join('')}</ol>`}
+  return `<li><svg viewBox="0 0 44 42" preserveAspectRatio="xMidYMid slice" fill="none">${up?seg(up,L.color,-80,21):''}${dn?seg(dn,L.color,21,122):''}<circle cx="22" cy="21" r="6.5" fill="${ab?'var(--ink)':'var(--bg)'}" stroke="${s.status==='brt'?L.color:'var(--ink)'}" stroke-width="3"/></svg>${km?`<span class="k">${s.km==null?'−':s.km.toFixed(1)}</span>`:''}<div><button type="button" data-ll="${s.ll}">${esc(s.label||s.name)}</button>${sub||ft?`<small>${esc(sub)}${sub&&ft?'<br>':''}${ft?'この先に '+esc(ft):''}</small>`:''}</div><button class="cp" type="button" data-copy="${esc(s.label||s.name)}" aria-label="${esc(s.label||s.name)}をコピー">${CP}</button></li>`}).join('')}</ol></div>`}
+/* 駅の並びの右に、種別ごとの列を足す。T：[[種別, [停車駅…], 未確認なら1, 補足]…] */
+const TYC=['#e5383b','#1c7ed6','#f08c00','#2f9e44','#a349c9','#0c8599'];
+function typeCols(T){
+ for(const w of $('body').querySelectorAll('.stw')){
+  const li=[...w.querySelectorAll('ol.st>li')],nm=li.map(l=>l.querySelector('[data-ll]')?.textContent||''),C=[];
+  for(const [t,v,q,e] of T){const S=new Set(v),h=nm.map(n=>S.has(n)),a=h.indexOf(true),z=h.lastIndexOf(true);if(h.filter(Boolean).length>1)C.push({t,q,e,h,a,z,s:t.replace(/（.*?）/g,'').split('・')[0]})}
+  if(!C.length)continue;
+  const ol=w.querySelector('ol.st');ol.style.setProperty('--n',C.length);ol.classList.add('ty');
+  li.forEach((l,i)=>{const on=C.filter(c=>c.h[i]).map(c=>c.t),d=document.createElement('div');d.className='tc';d.setAttribute('role','img');d.setAttribute('aria-label',on.length?'止まる種別：'+on.join('、'):'各駅停車だけ');
+   d.innerHTML=C.map((c,k)=>`<i style="--c:${TYC[k%6]}" class="${i<c.a||i>c.z?'':[c.h[i]&&'on',i===c.a&&'a',i===c.z&&'z','in'].filter(Boolean).join(' ')}"></i>`).join('');l.insertBefore(d,l.lastElementChild)});
+  const H=document.createElement('div');H.className='tyh';H.style.setProperty('--n',C.length);H.setAttribute('aria-hidden','true');H.innerHTML=C.map((c,k)=>`<b style="--c:${TYC[k%6]}">${esc(c.s)}</b>`).join('');ol.before(H);
+  const F=C.filter(c=>c.e||c.q||c.s!==c.t.replace(/（(東海|西日本)）$/,''));
+  const p=document.createElement('p');p.className='small';p.innerHTML='右の列の丸が、その種別の止まる駅です。各駅停車は全部の駅に止まります。'+F.map(c=>`<br><b>${esc(c.t)}</b>：${[c.e&&esc(c.e),c.q&&'停車駅は未確認'].filter(Boolean).join('。')||`「${esc(c.s)}」の列`}`).join('');H.before(p);
+ }
+}
 function hist(L){const h=L.history;if(!h)return'';const p=x=>x/h.total*100;return `<h3>開業の歩み　${esc(h.title)}</h3><div class="op">${h.items.map(([d,a,b,t,s])=>`<div><span>${esc(d)}</span><div><span class="t" style="display:block"><i style="left:${p(a)}%;width:${p(b-a)}%;background:${s==='active'?L.color:'var(--ink)'}"></i></span>${esc(t)} ${(b-a).toFixed(1)}km</div></div>`).join('')}</div><p class="small">色つきは現役、黒は廃止された区間。${esc(h.note||'')}</p>`}
 const COLOR_SRC={station_database:'駅データに収録されている色',custom:'公式の色が見つからないため、このマップで決めた色',parent:'元の鉄道路線と同じ色',osm:'OpenStreetMapに登録されている色'};
 async function pickLine(id,go,tell){
@@ -267,14 +282,13 @@ let thr,cuts;const partners=async id=>{thr||=fetch('through.json?7').then(r=>r.o
  return [...M].map(([id,s])=>{const k=s.has(-1)?[]:[...s].filter(n=>!(T.x?.[n]||[]).some(m=>s.has(m)));return{id,k,t:k.map(n=>T.t[n]).join('、')}})};
 /* 運転系統と種別ごとの停車駅（tools/services.py が作る services.json）。いまは日本だけ */
 let svc;async function services(id){
- svc||=fetch('services.json?2').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{svc=null;return{s:[],t:{}}});const[J]=await Promise.all([svc,cat()]);
+ svc||=fetch('services.json?3').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{svc=null;return{s:[],t:{}}});const[J]=await Promise.all([svc,cat()]);
  const S=J.s.filter(x=>x[2].includes(id)),nm=i=>esc(byId.get(i)?.name||''),row=([a,b,L,n])=>{const o=[...new Set(L)].filter(i=>i!==id).map(nm);
   return `<li><b>${a===b?`${esc(a)}（環状運転）`:`${esc(a)}〜${esc(b)}`}</b>${n||o.length?`<small>${[esc(n),o.length&&'直通：'+o.join('、')].filter(Boolean).join('<br>')}</small>`:''}</li>`};
  const list=(t,x)=>!x.length?'':`<h4>${t}</h4><ul class="sv">${x.slice(0,6).map(row).join('')}</ul>${x.length>6?`<details class="sv"><summary>ほか${x.length-6}系統</summary><ul class="sv">${x.slice(6).map(row).join('')}</ul></details>`:''}`;
  const own=x=>new Set(x[2]).size===1,T=J.t[id]||[];
- return (S.length?`<h3>運転系統</h3>${list('この路線の中だけ',S.filter(own))}${list('ほかの路線に直通',S.filter(x=>!own(x)))}`:'')
-  +(T.length?`<h3>種別と停車駅</h3>${T.map(([t,v,q,e])=>`<details class="sv"><summary>${esc(t)}<small>${v.length}駅${q?'・未確認':''}</small></summary><p>${v.map(esc).join('・')}</p>${e?`<p class="small">${esc(e)}</p>`:''}</details>`).join('')}<p class="small">各駅停車・普通は、全部の駅に止まります。「未確認」は、停車駅の一覧などで確かめていない種別です。</p>`:'')
-  +(S.length||T.length?'<p class="small">毎日走るおもな列車だけです。早朝・深夜だけの区間は入れていません。時刻表で確かめていない系統もあり、ダイヤ改正で変わっていることがあります。</p>':'')}
+ return [T,(S.length?`<h3>運転系統</h3>${list('この路線の中だけ',S.filter(own))}${list('ほかの路線に直通',S.filter(x=>!own(x)))}`:'')
+  +(S.length?'<p class="small">'+(T.length?'種別ごとの停車駅は、下の駅の並びの右側にあります。':'')+'毎日走るおもな列車だけです。早朝・深夜だけの区間は入れていません。時刻表で確かめていない系統もあり、ダイヤ改正で変わっていることがあります。</p>':'')]}
 /* 選んだ路線の絞りこみ。d がオンなら、直通先もいっしょに、直通の列車が走る区間だけ出す */
 async function showLine(id,name,P,go){
  if(!over.has('d')||!P.length)return solo('s',[id],name);
@@ -298,7 +312,7 @@ async function select(id,go=true){
  setSel(null);setLine(id);cur=['s',[id],L.name];if(!over.has('d'))solo(...cur);if(go)fit(L.bbox);
  partners(id).then(P=>{if(curLine!==id)return;cur.P=P;showLine(id,L.name,P);if(!P.length)return;
   $('thb').innerHTML=`<button type="button" data-net aria-pressed="${over.has('d')}">直通先も表示</button>`;$('thl').innerHTML=`<h3>直通する路線</h3>${P.map(p=>lineRow(byId.get(p.id),p.t)).join('')}`}).catch(()=>{});
- services(id).then(h=>{if(curLine===id&&$('svl'))$('svl').innerHTML=h}).catch(()=>{});
+ services(id).then(([T,h])=>{if(curLine!==id||!$('svl'))return;$('svl').innerHTML=h;typeCols(T)}).catch(()=>{});
  geo(id).then(ps=>{const r=ps&&curLine===id&&build(L,ps);if(!r)return;const e=$('tk');if(e)e.innerHTML=r.h;setTun(r.g)}).catch(()=>{});
 }
 async function station(label,ll,ids){
