@@ -1,5 +1,6 @@
 """別の路線と交わる所の上下を、OpenStreetMapの重なりの順（layer）から求め、data/geo の線に x として足す。build.py が最後に呼ぶ。
-x=[[始点からm, 1 こちらが上 | -1 こちらが下, 目標の高さ（段。0は変えなくてよい）]…]"""
+x=[[始点からm, 1 こちらが上 | -1 こちらが下, 目標の高さ（段。0は変えなくてよい）]…]
+src/layout（tools/layout.py）の、渡り線の場所と駅のホームの並びも入れる。線の w=[[始点からm, 1 左の線路から右へ | 2 右から左へ]…]、y={線の番号:{駅名:[並び,向き]}}"""
 import bisect,collections,glob,json,math
 import numpy as np,shapely
 from shapely import STRtree
@@ -12,6 +13,32 @@ def meters(c):
     o=[0]
     for a,b in zip(c,c[1:]): o.append(o[-1]+math.hypot((b[0]-a[0])*math.cos(math.radians(b[1]))*111320,(b[1]-a[1])*111320))
     return o
+def layouts(out,F):
+    R=out+'../src/layout/' if glob.glob(out+'../src/layout/*.json') else __import__('os').path.dirname(__file__)+'/../src/layout/';Y={};n=0
+    for f,d in F.items():
+        r=f.split('/')[-1].split('.')[0]
+        if r not in Y:
+            try: Y[r]=json.load(open(R+r+'.json'))
+            except FileNotFoundError: Y[r]={}
+        d.pop('y',None);y={}
+        for i,ps in d['lines'].items():
+            for p in ps: p.pop('w',None)
+            q=Y[r].get(i)
+            if not q: continue
+            if q.get('y'): y[i]=q['y']
+            C=[(p,shapely.linestrings(p['c']),meters(p['c'])) for p in ps if p['s'] in('active','hsr','freight','suspended') and len(p['c'])>1]
+            for x,z,k in q.get('w',[]) if C else []:
+                t=shapely.Point(x,z);p,g,m=min(C,key=lambda c:c[1].distance(t))
+                if g.distance(t)>3e-4: continue
+                a=g.project(t);j=0;c=p['c'];s=0   # 度の長さから m へ
+                for j in range(len(c)-1):
+                    l=math.hypot(c[j+1][0]-c[j][0],c[j+1][1]-c[j][1])
+                    if s+l>=a or j==len(c)-2: p.setdefault('w',[]).append([round(m[j]+(m[j+1]-m[j])*min(1,(a-s)/(l or 1))),k]);n+=1;break
+                    s+=l
+            for p in ps:
+                if 'w' in p: p['w'].sort()
+        if y: d['y']=y
+    print('渡り線',n,'並びの分かる駅',sum(len(v) for d in F.values() for v in d.get('y',{}).values()))
 def run(out):
     F={f:json.load(open(f)) for f in sorted(glob.glob(out+'data/geo/*.json'))};L=[]
     for f,d in F.items():
@@ -42,6 +69,7 @@ def run(out):
             if o and x[0]-o[-1][0]<15 and x[1:]==o[-1][1:]: continue
             o.append(x)
         L[n][1]['x']=o
+    layouts(out,F)
     for f,d in F.items(): json.dump(d,open(f,'w'),ensure_ascii=False,separators=(',',':'))
     print('上下の分かる交わり',seen)
 if __name__=='__main__':
