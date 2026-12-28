@@ -256,17 +256,24 @@ async function pickLine(id,go,tell){
  try{await cat()}catch(_){return}const l=byId.get(id);if(!l)return;close();setLine(id);setOnly({ids:[id],name:l.name});if(tell)post({type:'line',id,ok:!!l.geo,name:l.name});
  if(go){const L=await detail(id).catch(()=>null);if(L&&curLine===id)fit(L.bbox)}
 }
+/* 直通運転の相手（tools/through.py が作る through.json）。いまは日本だけ */
+let thr;const partners=async id=>{thr||=fetch('through.json?1').then(r=>r.ok?r.json():[]).catch(()=>{thr=null;return[]});const[T]=await Promise.all([thr,cat()]);return [...new Set(T.filter(r=>r.includes(id)).flat())].filter(x=>x!==id&&byId.has(x))};
+/* 選んだ路線の絞りこみ。d がオンなら、直通先もいっしょに出す */
+const showLine=(id,name,P)=>over.has('d')&&P.length?setOnly({ids:[id,...P],name:name+'と直通先'}):solo('s',[id],name);
+async function fitNet(ids){const B=(await Promise.allSettled(ids.map(detail))).filter(r=>r.value?.bbox).map(r=>r.value.bbox);if(B.length)fit([Math.min(...B.map(b=>b[0])),Math.min(...B.map(b=>b[1])),Math.max(...B.map(b=>b[2])),Math.max(...B.map(b=>b[3]))])}
 async function select(id,go=true){
  if(PICK)return pickLine(id,go,true);
  let L;try{L=await detail(id)}catch(e){toast('この路線のデータを読み込めませんでした');return}
  const rel=lines.filter(l=>l.parent===id||l.id===L.parent);
  open(`<div class="head"><i style="background:${esc(L.color)}"></i><div><h2>${esc(L.name)}</h2><span class="meta">${esc([L.nickname,L.operator,(STATUS[L.hsr&&L.status==='active'?'hsr':L.status]||'')+(L.also?.length?`（一部は${L.also.join('・')}）`:'')].filter(Boolean).join('　'))}</span></div></div>
  <div class="copy">${copyBtn(L.name,'路線名')}${copyBtn(L.color.toUpperCase(),L.color.toUpperCase(),L.color)}</div>
- ${soloBtn('s','この路線だけ表示')}${toGame(id,L)}<p>${esc(L.summary)}</p>${(L.future||[]).length?`<h3>今後の予定</h3><ul>${L.future.map(f=>`<li><b>${esc(f.when)}</b>　${esc(f.text)}</li>`).join('')}</ul>`:''}
+ <div class="chips solo"><button type="button" data-solo="s" aria-pressed="${over.has('s')}">この路線だけ表示</button><span id="thb"></span></div>${toGame(id,L)}<p>${esc(L.summary)}</p>${(L.future||[]).length?`<h3>今後の予定</h3><ul>${L.future.map(f=>`<li><b>${esc(f.when)}</b>　${esc(f.text)}</li>`).join('')}</ul>`:''}
  ${rel.length?`<div class="chips">${rel.map(r=>`<button type="button" data-line="${esc(r.id)}">${esc(r.name)}を見る</button>`).join('')}</div>`:''}
- <div id="tk"></div>${(L.branches||[]).map(b=>diagram(L,b)).join('')}${(L.notes||[]).map(n=>`<div class="card"${n.status==='reused'?` style="border-color:${esc(L.color)}"`:''}><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}${hist(L)}
+ <div id="thl"></div><div id="tk"></div>${(L.branches||[]).map(b=>diagram(L,b)).join('')}${(L.notes||[]).map(n=>`<div class="card"${n.status==='reused'?` style="border-color:${esc(L.color)}"`:''}><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}${hist(L)}
  <h3>出典</h3><p class="small">${(L.sources||[]).map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('、')}<br>線の色：${esc(COLOR_SRC[L.colorSource]||'このマップで決めた色')}</p>`);
- setSel(null);setLine(id);cur=['s',[id],L.name];solo(...cur);if(go)fit(L.bbox);
+ setSel(null);setLine(id);cur=['s',[id],L.name];if(!over.has('d'))solo(...cur);if(go)fit(L.bbox);
+ partners(id).then(P=>{if(curLine!==id)return;cur.P=P;showLine(id,L.name,P);if(!P.length)return;
+  $('thb').innerHTML=`<button type="button" data-net aria-pressed="${over.has('d')}">直通先も表示</button>`;$('thl').innerHTML=`<h3>直通する路線</h3>${P.map(i=>lineRow(byId.get(i))).join('')}`}).catch(()=>{});
  geo(id).then(ps=>{const r=ps&&curLine===id&&build(L,ps);if(!r)return;const e=$('tk');if(e)e.innerHTML=r.h;setTun(r.g)}).catch(()=>{});
 }
 async function station(label,ll,ids){
@@ -317,7 +324,8 @@ $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
  if(D.copy!=null)copy(b);
  else if(D.line)select(D.line);
  else if(D.base){base=D.base;store.set('base',base);restyle();pLayers()}
- else if(D.solo){const k=D.solo,o=!over.has(k);o?over.add(k):over.delete(k);store.set('over3',[...over].join(''));b.setAttribute('aria-pressed',o);if(!o)setOnly(null);else if(cur?.[0]===k&&panel==='')solo(...cur)}
+ else if(D.net!=null){const o=!over.has('d');if(o){over.add('d');over.delete('s')}else over.delete('d');store.set('over3',[...over].join(''));b.setAttribute('aria-pressed',o);$('body').querySelector('[data-solo=s]')?.setAttribute('aria-pressed',over.has('s'));setOnly(null);showLine(cur[1][0],cur[2],cur.P||[]);if(o)fitNet([cur[1][0],...cur.P])}
+ else if(D.solo){const k=D.solo,o=!over.has(k);o?over.add(k):over.delete(k);if(k==='s'&&o){over.delete('d');$('body').querySelector('[data-net]')?.setAttribute('aria-pressed',false)}store.set('over3',[...over].join(''));b.setAttribute('aria-pressed',o);if(!o)setOnly(null);else if(cur?.[0]===k&&panel==='')solo(...cur)}
  else if(D.over){over.has(D.over)?over.delete(D.over):over.add(D.over);store.set('over3',[...over].join(''));D.over==='k'?count():restyle();b.setAttribute('aria-pressed',over.has(D.over))}
  else if(D.on){on.has(D.on)?on.delete(D.on):on.add(D.on);store.set('on4',[...on].join(''));restyle();b.setAttribute('aria-pressed',on.has(D.on))}
  else if(D.view){size(false);fit(I.views.find(v=>v[0]===D.view)[2])}
