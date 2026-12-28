@@ -292,7 +292,9 @@ async function count(){
 }
 
 /* ---- 操作 ---- */
+let off;
 async function click(e){
+ clearTimeout(off);
  const r=innerWidth>860?7:14,box=[[e.point.x-r,e.point.y-r],[e.point.x+r,e.point.y+r]],T=act(),d=f=>{const p=map.project(f.geometry.coordinates);return Math.hypot(p.x-e.point.x,p.y-e.point.y)};
  const st=map.queryRenderedFeatures(box,{layers:T.map(t=>'st-'+t)}).sort((a,b)=>d(a)-d(b))[0];
  if(st)return station(st.properties.l,st.geometry.coordinates,st.properties.i.split(','));
@@ -300,7 +302,8 @@ async function click(e){
  if(ids.length>1)await cat();
  if(ids.length===1)return select(ids[0],false);
  if(ids.length){setSel(null);setLine('');return open(`<h2>ここを通る路線</h2>${ids.map(i=>byId.get(i)).filter(Boolean).map(lineRow).join('')}`)}
- if(panel!=='list')close();
+ /* 線も駅もない所を押したら、選ぶのをやめて全部の路線に戻す。2回押し（拡大）のときは戻さない */
+ clearTimeout(off);off=setTimeout(()=>{const was=!!only;setOnly(null);if(panel!=='list')close();else{setLine('');setSel(null)}if(was&&PICK)post({type:'clear'})},only||curLine?260:0);
 }
 $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
  if(D.line)select(D.line);
@@ -353,7 +356,7 @@ async function start(){
  window.railmap=map;map.touchZoomRotate.disableRotation();
  map.addControl(new maplibregl.AttributionControl({compact:true}),'bottom-left');
  map.addControl(new maplibregl.NavigationControl({showCompass:false}),'bottom-right');map.addControl(new maplibregl.GeolocateControl({trackUserLocation:true}),'bottom-right');map.addControl(new maplibregl.ScaleControl(),'bottom-right');
- map.on('click',click);if(PICK)map.once('load',()=>post({type:'ready'}));map.once('load',()=>document.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
+ map.on('click',click);map.on('dblclick',()=>clearTimeout(off));if(PICK)map.once('load',()=>post({type:'ready'}));map.once('load',()=>document.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
  let mt=0;map.on('move',()=>{const n=performance.now();if(n-mt>250){mt=n;ensure()}});map.on('moveend',()=>ensure());map.on('style.load',()=>ensure());map.on('idle',cnt);
  if(!line)await new Promise(r=>{map.once('idle',r);setTimeout(r,6000)});setTimeout(tidy,8000);
  try{await cat()}catch(_){return}
