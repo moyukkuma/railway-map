@@ -267,13 +267,13 @@ let thr,cuts;const partners=async id=>{thr||=fetch('through.json?7').then(r=>r.o
  return [...M].map(([id,s])=>{const k=s.has(-1)?[]:[...s].filter(n=>!(T.x?.[n]||[]).some(m=>s.has(m)));return{id,k,t:k.map(n=>T.t[n]).join('、')}})};
 /* 運転系統と種別ごとの停車駅（tools/services.py が作る services.json）。いまは日本だけ */
 let svc;async function services(id){
- svc||=fetch('services.json?1').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{svc=null;return{s:[],t:{}}});const[J]=await Promise.all([svc,cat()]);
+ svc||=fetch('services.json?2').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{svc=null;return{s:[],t:{}}});const[J]=await Promise.all([svc,cat()]);
  const S=J.s.filter(x=>x[2].includes(id)),nm=i=>esc(byId.get(i)?.name||''),row=([a,b,L,n])=>{const o=[...new Set(L)].filter(i=>i!==id).map(nm);
   return `<li><b>${a===b?`${esc(a)}（環状運転）`:`${esc(a)}〜${esc(b)}`}</b>${n||o.length?`<small>${[esc(n),o.length&&'直通：'+o.join('、')].filter(Boolean).join('<br>')}</small>`:''}</li>`};
  const list=(t,x)=>!x.length?'':`<h4>${t}</h4><ul class="sv">${x.slice(0,6).map(row).join('')}</ul>${x.length>6?`<details class="sv"><summary>ほか${x.length-6}系統</summary><ul class="sv">${x.slice(6).map(row).join('')}</ul></details>`:''}`;
  const own=x=>new Set(x[2]).size===1,T=J.t[id]||[];
  return (S.length?`<h3>運転系統</h3>${list('この路線の中だけ',S.filter(own))}${list('ほかの路線に直通',S.filter(x=>!own(x)))}`:'')
-  +(T.length?`<h3>種別と停車駅</h3>${T.map(([t,v,q])=>`<details class="sv"><summary>${esc(t)}<small>${v.length}駅${q?'・未確認':''}</small></summary><p>${v.map(esc).join('・')}</p></details>`).join('')}<p class="small">各駅停車・普通は、全部の駅に止まります。「未確認」は、停車駅の一覧などで確かめていない種別です。</p>`:'')
+  +(T.length?`<h3>種別と停車駅</h3>${T.map(([t,v,q,e])=>`<details class="sv"><summary>${esc(t)}<small>${v.length}駅${q?'・未確認':''}</small></summary><p>${v.map(esc).join('・')}</p>${e?`<p class="small">${esc(e)}</p>`:''}</details>`).join('')}<p class="small">各駅停車・普通は、全部の駅に止まります。「未確認」は、停車駅の一覧などで確かめていない種別です。</p>`:'')
   +(S.length||T.length?'<p class="small">毎日走るおもな列車だけです。早朝・深夜だけの区間は入れていません。時刻表で確かめていない系統もあり、ダイヤ改正で変わっていることがあります。</p>':'')}
 /* 選んだ路線の絞りこみ。d がオンなら、直通先もいっしょに、直通の列車が走る区間だけ出す */
 async function showLine(id,name,P,go){
