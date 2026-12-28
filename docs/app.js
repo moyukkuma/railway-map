@@ -80,17 +80,19 @@ function need(w,s,e,n,z){
  for(let x=x0;x<=x1;x++)for(let y=Y(n+py);y<=Y(s-py);y++)c.add(((x%32)+32)%32*32+y);
  return I.tilesets.filter(t=>t.cells.some(k=>c.has(k)));
 }
-/* 選んだ路線・駅の路線だけを出す。設定は over の s（路線）と t（駅）、いましぼっている中身が only */
+/* 選んだ路線・駅の路線だけを出す。設定は over の s（路線）と t（駅）、いましぼっている中身が only（ids：全線を出す路線、cut：一部の区間だけ出す路線） */
 let only=null;
 function setOnly(o){
- const same=(only?.ids.join()||'')===(o?.ids.join()||'');only=o;const e=$('solo');e.hidden=!o;if(o)e.innerHTML=`<span>${esc(o.name)}だけ表示中</span><b>全部に戻す</b>`;
- if(same||!map?.style)return;
+ const K=x=>x?x.ids+'|'+(x.cut||[]).map(c=>c.k):'',same=K(only)===K(o);only=o;const e=$('solo');e.hidden=!o;if(o)e.innerHTML=`<span>${esc(o.name)}だけ表示中</span><b>全部に戻す</b>`;
+ if(same||!map?.style)return;map.getSource('cut')?.setData(cutD());
  for(const l of railLayers())if(l.filter&&map.getLayer(l.id))map.setFilter(l.id,l.filter);
  count();
 }
 /* 設定がオフでも、しぼった中の路線や駅を見ているあいだは、そのままにする */
 const solo=(k,ids,name)=>over.has(k)?setOnly({ids,name}):only&&!ids.some(i=>only.ids.includes(i))&&setOnly(null);
 let cur=null;
+/* 直通先の、列車が走る区間の線。駅はタイルの駅を名前でしぼって出す */
+const cutD=()=>({type:'FeatureCollection',features:(only?.cut||[]).map(c=>({type:'Feature',properties:{id:c.id,c:byId.get(c.id)?.color||'#666',n:byId.get(c.id)?.name||''},geometry:{type:'MultiLineString',coordinates:c.c}}))});
 /* コピーのボタン。t：写す文字、n：ボタンの名前、c：見本の色 */
 const CP='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V4h11v1"/></svg>';
 const copyBtn=(t,n,c)=>`<button type="button" data-copy="${esc(t)}" aria-label="${esc(n)}をコピー">${c?`<i style="background:${esc(c)}"></i>`:''}<span>${esc(n)}</span>${CP}</button>`;
@@ -112,13 +114,15 @@ function ensure(b,z){
 const railSrc=t=>({type:'vector',url:pm(t.file,t.v),attribution:t.attribution});
 const width=w=>['interpolate',['linear'],['zoom'],3,w*.24,6,w*.42,9,w*.75,12,w,16,w*1.5];
 const kindF=()=>{if(only)return ['in',['get','id'],['literal',only.ids]];const f=['in',['get','g'],['literal',[...on,'-']]];return on.has('u')?f:['all',f,['!',['has','u']]]};
-const stF=()=>only?['any',...only.ids.map(i=>['in',`,${i},`,['concat',',',['get','i'],',']])]:['any',...[...on].map(k=>['in',k,['get','g']]),false];
+const hasL=i=>['in',`,${i},`,['concat',',',['get','i'],',']];
+const stF=()=>only?['any',...only.ids.map(hasL),...(only.cut||[]).map(c=>['all',hasL(c.id),['in',['get','l'],['literal',c.s]]])]:['any',...[...on].map(k=>['in',k,['get','g']]),false];
 const NAME=['concat',['get','n'],['match',['get','s'],'abolished','（廃止）','freight',['case',['in','貨物',['get','n']],'','（貨物）'],'construction','（建設中）','planned','（計画）','unbuilt','（未成）','']];
 function railLayers(){
  const L=[],T=act(),src=t=>({source:'r-'+t,'source-layer':'lines'}),ss=t=>({source:'r-'+t,'source-layer':'stations'});
  for(const t of T)L.push({id:'hi-'+t,type:'line',...src(t),filter:['==',['get','id'],curLine],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#ffd400','line-width':width(17),'line-opacity':.85}});
  for(const s of ORDER)STYLE[s].forEach(([c,w,da,round],i)=>{for(const t of T)L.push({id:`l-${s}-${i}-${t}`,type:'line',...src(t),filter:['all',['==',['get','s'],s],kindF()],
    layout:{'line-cap':da&&!round?'butt':'round','line-join':'round','line-sort-key':['case',['has','u'],0,1]},paint:{'line-color':c||['get','c'],'line-width':width(w),...(da?{'line-dasharray':da.map(v=>v/w)}:{}),...(c?{}:{'line-opacity':['case',['has','a'],.75,1]})}})});
+ STYLE.active.forEach(([c,w],i)=>L.push({id:'cut-'+i,type:'line',source:'cut',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':c||['get','c'],'line-width':width(w)}}));
  for(const t of T)L.push({id:'st-'+t,type:'circle',...ss(t),minzoom:5.4,filter:stF(),paint:{
    'circle-radius':['interpolate',['linear'],['zoom'],5.4,['match',['get','r'],0,3,1.5],9,['match',['get','r'],0,5.5,1,4,2.6],13,['match',['get','r'],0,8,1,6.5,5]],
    'circle-color':['match',['get','s'],'abolished',INK,['suspended','planned','construction','unbuilt'],'#7b8886','#fff'],
@@ -133,12 +137,13 @@ function railLayers(){
  for(const t of T)L.push(stName(t,'n3',['==',['get','r'],3],13.4,12));
  for(const t of T)L.push(stName(t,'n2',['==',['get','r'],2],9.6,['interpolate',['linear'],['zoom'],9.6,11.5,14,14.5]));
  for(const t of T)L.push({id:'ln-'+t,type:'symbol',...src(t),minzoom:7.2,filter:['all',kindF(),['!=',['get','s'],'road'],['!',['has','u']]],layout:{'symbol-placement':'line','symbol-spacing':330,'text-field':NAME,'text-font':FONT,'text-size':12.5,'text-max-angle':32,'text-padding':6},paint:{'text-color':['get','c'],'text-halo-color':'#fff','text-halo-width':2}});
+ L.push({id:'cut-n',type:'symbol',source:'cut',minzoom:7.2,layout:{'symbol-placement':'line','symbol-spacing':330,'text-field':['get','n'],'text-font':FONT,'text-size':12.5,'text-max-angle':32,'text-padding':6},paint:{'text-color':['get','c'],'text-halo-color':'#fff','text-halo-width':2}});
  for(const t of T)L.push(stName(t,'n1',['<',['get','r'],2],5.6,['interpolate',['linear'],['zoom'],5.6,['match',['get','r'],0,12,11],12,['match',['get','r'],0,17,15]]));
  return L;
 }
 let selPt={type:'FeatureCollection',features:[]};
 async function applyStyle(){
- const b=await baseStyle();borders(b);const src={...b.sources,...(PICK?{ext:{type:'geojson',data:ext}}:{}),sel:{type:'geojson',data:selPt},tun:{type:'geojson',data:tunD()}};
+ const b=await baseStyle();borders(b);const src={...b.sources,...(PICK?{ext:{type:'geojson',data:ext}}:{}),sel:{type:'geojson',data:selPt},tun:{type:'geojson',data:tunD()},cut:{type:'geojson',data:cutD()}};
  for(const t of I.tilesets)if(live.has(t.id))src['r-'+t.id]=railSrc(t);
  if(over.has('w'))src.world={type:'vector',url:pm('tiles/world.pmtiles',I.worldv)};
  label0=b.labels[0]?.id||'';const rl=railLayers(),k=rl.findIndex(l=>l.id.startsWith('st-'));if(k<0)rl.push(...b.labels);else rl.splice(k,0,...b.labels);
@@ -162,7 +167,7 @@ let tunG=[];
 const tunD=()=>({type:'FeatureCollection',features:tunG.map(c=>({type:'Feature',properties:{},geometry:{type:'LineString',coordinates:c}}))});
 function setTun(g){if(!g.length&&!tunG.length)return;tunG=g;map?.getSource('tun')?.setData(tunD())}
 function setSel(ll){selPt={type:'FeatureCollection',features:ll?[{type:'Feature',properties:{},geometry:{type:'Point',coordinates:ll}}]:[]};map.getSource('sel')?.setData(selPt)}
-const lineRow=l=>`<button class="row" type="button" data-line="${esc(l.id)}"><i style="background:${esc(l.color)}"></i><span>${esc(l.name)}</span><small>${esc(l.status==='active'?'':(STATUS[l.status]||'').replace(/（.+/,''))}</small></button>`;
+const lineRow=(l,t)=>`<button class="row" type="button" data-line="${esc(l.id)}"><i style="background:${esc(l.color)}"></i><span>${esc(l.name)}${typeof t==='string'&&t?`<br><small>${esc(t)}</small>`:''}</span><small>${esc(l.status==='active'?'':(STATUS[l.status]||'').replace(/（.+/,''))}</small></button>`;
 const REG=id=>I.regions.find(r=>r.id===id)||{name:id,country:''};
 
 function samp(st){return `<svg width="46" height="14" viewBox="0 0 46 14">${STYLE[st].map(([c,w,d,r])=>c&&st!=='hsr'&&!['reused','dedicated','construction'].includes(st)?'':`<path d="M3 7H43" stroke="${c?'var(--bg)':'var(--sub)'}" stroke-width="${w}"${d?` stroke-dasharray="${d}"`:''}${r?' stroke-linecap="round"':''}/>`).join('')}</svg>`}
@@ -256,11 +261,20 @@ async function pickLine(id,go,tell){
  try{await cat()}catch(_){return}const l=byId.get(id);if(!l)return;close();setLine(id);setOnly({ids:[id],name:l.name});if(tell)post({type:'line',id,ok:!!l.geo,name:l.name});
  if(go){const L=await detail(id).catch(()=>null);if(L&&curLine===id)fit(L.bbox)}
 }
-/* 直通運転の相手（tools/through.py が作る through.json）。いまは日本だけ */
-let thr;const partners=async id=>{thr||=fetch('through.json?5').then(r=>r.ok?r.json():[]).catch(()=>{thr=null;return[]});const[T]=await Promise.all([thr,cat()]);return [...new Set(T.filter(r=>r.includes(id)).flat())].filter(x=>x!==id&&byId.has(x))};
-/* 選んだ路線の絞りこみ。d がオンなら、直通先もいっしょに出す */
-const showLine=(id,name,P)=>over.has('d')&&P.length?setOnly({ids:[id,...P],name:name+'と直通先'}):solo('s',[id],name);
-async function fitNet(ids){const B=(await Promise.allSettled(ids.map(detail))).filter(r=>r.value?.bbox).map(r=>r.value.bbox);if(B.length)fit([Math.min(...B.map(b=>b[0])),Math.min(...B.map(b=>b[1])),Math.max(...B.map(b=>b[2])),Math.max(...B.map(b=>b[3]))])}
+/* 直通運転の相手（tools/through.py が作る through.json）。いまは日本だけ。返すのは [{id, k:区間の番号（空なら全線）, t:区間の名前}] */
+let thr,cuts;const partners=async id=>{thr||=fetch('through.json?6').then(r=>r.ok?r.json():{r:[],x:{},t:[]}).catch(()=>{thr=null;return{r:[],x:{},t:[]}});const[T]=await Promise.all([thr,cat()]),M=new Map(),i=x=>Array.isArray(x)?x[0]:x;
+ for(const r of T.r)if(r.some(x=>i(x)===id))for(const x of r){const j=i(x);if(j===id||!byId.has(j))continue;if(!M.has(j))M.set(j,new Set());const s=M.get(j);Array.isArray(x)?s.add(x[1]):s.add(-1)}
+ return [...M].map(([id,s])=>{const k=s.has(-1)?[]:[...s].filter(n=>!(T.x?.[n]||[]).some(m=>s.has(m)));return{id,k,t:k.map(n=>T.t[n]).join('、')}})};
+/* 選んだ路線の絞りこみ。d がオンなら、直通先もいっしょに、直通の列車が走る区間だけ出す */
+async function showLine(id,name,P,go){
+ if(!over.has('d')||!P.length)return solo('s',[id],name);
+ cuts||=fetch('through-cut.json?1').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{cuts=null;return null});
+ const C=await cuts;if(curLine!==id||!over.has('d'))return;
+ const ids=[id],cut=[];for(const p of P)if(p.k.length&&C)for(const k of p.k)cut.push({k,...C[k]});else ids.push(p.id);
+ setOnly({ids,cut,name:name+'と直通先'});if(go)fitNet(ids,cut);
+}
+async function fitNet(ids,cut){const B=(await Promise.allSettled(ids.map(detail))).filter(r=>r.value?.bbox).map(r=>r.value.bbox);for(const c of cut)for(const l of c.c)for(const p of l)B.push([p[0],p[1],p[0],p[1]]);
+ if(B.length)fit(B.reduce((a,b)=>[Math.min(a[0],b[0]),Math.min(a[1],b[1]),Math.max(a[2],b[2]),Math.max(a[3],b[3])]))}
 async function select(id,go=true){
  if(PICK)return pickLine(id,go,true);
  let L;try{L=await detail(id)}catch(e){toast('この路線のデータを読み込めませんでした');return}
@@ -273,7 +287,7 @@ async function select(id,go=true){
  <h3>出典</h3><p class="small">${(L.sources||[]).map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('、')}<br>線の色：${esc(COLOR_SRC[L.colorSource]||'このマップで決めた色')}</p>`);
  setSel(null);setLine(id);cur=['s',[id],L.name];if(!over.has('d'))solo(...cur);if(go)fit(L.bbox);
  partners(id).then(P=>{if(curLine!==id)return;cur.P=P;showLine(id,L.name,P);if(!P.length)return;
-  $('thb').innerHTML=`<button type="button" data-net aria-pressed="${over.has('d')}">直通先も表示</button>`;$('thl').innerHTML=`<h3>直通する路線</h3>${P.map(i=>lineRow(byId.get(i))).join('')}`}).catch(()=>{});
+  $('thb').innerHTML=`<button type="button" data-net aria-pressed="${over.has('d')}">直通先も表示</button>`;$('thl').innerHTML=`<h3>直通する路線</h3>${P.map(p=>lineRow(byId.get(p.id),p.t)).join('')}`}).catch(()=>{});
  geo(id).then(ps=>{const r=ps&&curLine===id&&build(L,ps);if(!r)return;const e=$('tk');if(e)e.innerHTML=r.h;setTun(r.g)}).catch(()=>{});
 }
 async function station(label,ll,ids){
@@ -313,7 +327,7 @@ async function click(e){
  const r=innerWidth>860?7:14,box=[[e.point.x-r,e.point.y-r],[e.point.x+r,e.point.y+r]],T=act(),d=f=>{const p=map.project(f.geometry.coordinates);return Math.hypot(p.x-e.point.x,p.y-e.point.y)};
  const st=map.queryRenderedFeatures(box,{layers:T.map(t=>'st-'+t)}).sort((a,b)=>d(a)-d(b))[0];
  if(st)return station(st.properties.l,st.geometry.coordinates,st.properties.i.split(','));
- const ids=[...new Map(map.queryRenderedFeatures(box,{layers:ORDER.flatMap(s=>STYLE[s].flatMap((_,i)=>T.map(t=>`l-${s}-${i}-${t}`)))}).map(f=>[f.properties.id,f])).keys()];
+ const ids=[...new Map(map.queryRenderedFeatures(box,{layers:ORDER.flatMap(s=>STYLE[s].flatMap((_,i)=>T.map(t=>`l-${s}-${i}-${t}`))).concat(map.getLayer('cut-0')?'cut-0':[])}).map(f=>[f.properties.id,f])).keys()];
  if(ids.length>1)await cat();
  if(ids.length===1)return select(ids[0],false);
  if(ids.length){setSel(null);setLine('');return open(`<h2>ここを通る路線</h2>${ids.map(i=>byId.get(i)).filter(Boolean).map(lineRow).join('')}`)}
@@ -324,7 +338,7 @@ $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
  if(D.copy!=null)copy(b);
  else if(D.line)select(D.line);
  else if(D.base){base=D.base;store.set('base',base);restyle();pLayers()}
- else if(D.net!=null){const o=!over.has('d');if(o){over.add('d');over.delete('s')}else over.delete('d');store.set('over3',[...over].join(''));b.setAttribute('aria-pressed',o);$('body').querySelector('[data-solo=s]')?.setAttribute('aria-pressed',over.has('s'));setOnly(null);showLine(cur[1][0],cur[2],cur.P||[]);if(o)fitNet([cur[1][0],...cur.P])}
+ else if(D.net!=null){const o=!over.has('d');if(o){over.add('d');over.delete('s')}else over.delete('d');store.set('over3',[...over].join(''));b.setAttribute('aria-pressed',o);$('body').querySelector('[data-solo=s]')?.setAttribute('aria-pressed',over.has('s'));setOnly(null);showLine(cur[1][0],cur[2],cur.P||[],o)}
  else if(D.solo){const k=D.solo,o=!over.has(k);o?over.add(k):over.delete(k);if(k==='s'&&o){over.delete('d');$('body').querySelector('[data-net]')?.setAttribute('aria-pressed',false)}store.set('over3',[...over].join(''));b.setAttribute('aria-pressed',o);if(!o)setOnly(null);else if(cur?.[0]===k&&panel==='')solo(...cur)}
  else if(D.over){over.has(D.over)?over.delete(D.over):over.add(D.over);store.set('over3',[...over].join(''));D.over==='k'?count():restyle();b.setAttribute('aria-pressed',over.has(D.over))}
  else if(D.on){on.has(D.on)?on.delete(D.on):on.add(D.on);store.set('on4',[...on].join(''));restyle();b.setAttribute('aria-pressed',on.has(D.on))}
