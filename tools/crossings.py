@@ -13,7 +13,7 @@ def meters(c):
     o=[0]
     for a,b in zip(c,c[1:]): o.append(o[-1]+math.hypot((b[0]-a[0])*math.cos(math.radians(b[1]))*111320,(b[1]-a[1])*111320))
     return o
-# 大深度地下の区間：線の番号→(始めから何mまで, 終わりから何mまで)。重なりの順を -3 にする（計画ツールは、ふつうの地下より1段深くする）
+# 大深度地下の区間：線の番号→(始めから何mまで, 終わりから何mまで)。重なりの順を -9 にする（計画ツールは、ふつうの地下より1段深くする）
 # リニア：品川〜町田市小野路 約33km、春日井市坂下〜名古屋 約17km（JR東海の大深度地下使用の認可区間）
 DEEP={'chuo-shinkansen':(33300,17000)}
 def deep(i,ps):
@@ -24,7 +24,7 @@ def deep(i,ps):
         o=[]
         for u,v,t,z in p['k']:
             c=sorted({u,v,*[x for x in(a,round(L-b)) if u<x<v]})
-            for x,y in zip(c,c[1:]): o.append([x,y,t,-3 if t=='t' and (y<=a or x>=L-b-1) else z])
+            for x,y in zip(c,c[1:]): o.append([x,y,t,-9 if t=='t' and (y<=a or x>=L-b-1) else z])
         p['k']=o
 def layouts(out,F):
     R=out+'../src/layout/' if glob.glob(out+'../src/layout/*.json') else __import__('os').path.dirname(__file__)+'/../src/layout/';Y={};n=0
