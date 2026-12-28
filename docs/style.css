@@ -20,6 +20,10 @@ button,input{font:inherit;color:var(--ink)}button{cursor:pointer}a{color:var(--a
 h2{font-size:23px;line-height:1.3;font-weight:900;margin:0;padding-right:44px}h3{font-size:16px;margin:24px 0 6px}
 p{margin:0 0 12px}.meta,.small{color:var(--sub);font-size:14px}
 .head{display:flex;gap:12px;margin-bottom:12px}.head>i{width:8px;border-radius:4px;flex:none}
+/* コピーのボタン */
+.copy{display:flex;flex-wrap:wrap;gap:4px 8px;margin:0 0 8px -8px}.copy button{min-height:44px;padding:4px 8px;border:0;background:none;color:inherit;font:inherit;font-size:14px;display:inline-flex;align-items:center;gap:6px;border-radius:8px}.copy button svg{opacity:.65}.copy i{width:16px;height:16px;border-radius:4px;box-shadow:inset 0 0 0 1px rgb(0 0 0/.2)}
+.st .cp{padding:0;width:44px;height:42px;flex:none;border:0;background:none;color:inherit;opacity:.5;display:grid;place-items:center}.st .cp:focus-visible{opacity:1}
+@media(hover:hover){.st .cp:hover{opacity:1}.copy button:hover{background:color-mix(in srgb,currentColor 8%,transparent)}}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips button,.act button{min-height:44px;padding:4px 14px;border:1.5px solid var(--rule);background:var(--bg);border-radius:22px;font-size:15px;font-weight:500;display:inline-flex;align-items:center;gap:8px;text-align:left}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -27,9 +31,9 @@ p{margin:0 0 12px}.meta,.small{color:var(--sub);font-size:14px}
 .row>i{width:12px;height:12px;border-radius:50%;flex:none}.row span{flex:1;overflow-wrap:anywhere}.row span i{display:block;font-style:normal;font-size:12px;color:var(--sub);line-height:1.35}.row small{color:var(--sub);flex:none}
 #body details{border-bottom:1px solid var(--rule)}#body summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;font-weight:700;cursor:pointer}#body summary small{color:var(--sub);font-weight:400}
 .key{list-style:none;margin:0;padding:0;font-size:15px}.key li{display:flex;gap:12px;align-items:center;padding:5px 0}.key svg,.st svg{flex:none}
-.st{list-style:none;margin:0;padding:0}.st li{display:grid;grid-template-columns:44px 1fr;column-gap:8px;align-items:center;min-height:42px}.st.km li{grid-template-columns:44px 44px 1fr}
-.st svg{width:44px;height:100%;min-height:42px;overflow:visible}.st li{overflow:clip}.st .k{color:var(--sub);font-size:14px;text-align:right}.st small{display:block;color:var(--sub);line-height:1.45}
-.st button{border:0;background:none;padding:4px 0;text-align:left;font-weight:700}
+.st{list-style:none;margin:0;padding:0}.st li{display:grid;grid-template-columns:44px 1fr 44px;column-gap:8px;align-items:center;min-height:42px}.st.km li{grid-template-columns:44px 44px 1fr 44px}
+.st li>svg{width:44px;height:100%;min-height:42px;overflow:visible}.st li{overflow:clip}.st .k{color:var(--sub);font-size:14px;text-align:right}.st small{display:block;color:var(--sub);line-height:1.45}
+.st div button{border:0;background:none;padding:4px 0;text-align:left;font-weight:700}
 .card{border-top:3px solid var(--ink);padding:8px 0 4px;margin-top:12px}.card h4{margin:0 0 2px;font-size:16px}
 .op{display:grid;gap:6px;font-size:14px}.op>div{display:grid;grid-template-columns:104px 1fr;gap:8px}.op .t{position:relative;height:22px}.op .t i{position:absolute;top:5px;height:12px;border-radius:3px}
 .maplibregl-ctrl-group button{width:44px;height:44px}.maplibregl-map{font-family:inherit}.maplibregl-ctrl-attrib{color:#222;font-size:11px}.maplibregl-ctrl-attrib a{color:#222}

@@ -91,6 +91,13 @@ function setOnly(o){
 /* 設定がオフでも、しぼった中の路線や駅を見ているあいだは、そのままにする */
 const solo=(k,ids,name)=>over.has(k)?setOnly({ids,name}):only&&!ids.some(i=>only.ids.includes(i))&&setOnly(null);
 let cur=null;
+/* コピーのボタン。t：写す文字、n：ボタンの名前、c：見本の色 */
+const CP='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V4h11v1"/></svg>';
+const copyBtn=(t,n,c)=>`<button type="button" data-copy="${esc(t)}" aria-label="${esc(n)}をコピー">${c?`<i style="background:${esc(c)}"></i>`:''}<span>${esc(n)}</span>${CP}</button>`;
+async function copy(b){
+ const t=b.dataset.copy;let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(_){const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch(_){}a.remove()}
+ const n=t.split('\n').length;toast(ok?n>1?`${n}駅の名前をコピーしました`:`「${t}」をコピーしました`:'コピーできませんでした。文字を長押しして選んでください');
+}
 const soloBtn=(k,t)=>`<div class="chips solo"><button type="button" data-solo="${k}" aria-pressed="${over.has(k)}">${t}</button></div>`;
 let label0='';
 function ensure(b,z){
@@ -237,12 +244,12 @@ const seg=(st,c,y1,y2)=>(STYLE[st]||STYLE.active).filter(x=>!(x[0]&&['active','a
 function stAt(dg,km,def){if(km==null)return def;for(const [a,b,s] of dg||[])if((a??-1e9)<=km&&km<=b)return s;return def}
 function diagram(L,br){
  const def=L.kind==='brt'?'dedicated':L.hsr&&L.status==='active'?'hsr':L.status==='partial'?'active':L.status,ss=br.stations,km=ss.some(s=>s.km!=null);
- return `<h3>${esc(br.title)}</h3>${br.lead?`<p class="small">${esc(br.lead)}</p>`:''}<ol class="st${km?' km':''}">${ss.map((s,i)=>{
+ return `<h3>${esc(br.title)}</h3>${ss.length>1?`<div class="copy">${copyBtn(ss.map(s=>s.label||s.name).join('\n'),'駅名を全部')}</div>`:''}${br.lead?`<p class="small">${esc(br.lead)}</p>`:''}<ol class="st${km?' km':''}">${ss.map((s,i)=>{
   const pv=ss[i-1],nx=ss[i+1],mid=(a,b)=>a.km==null&&b.km==null?null:((a.km??b.km)+(b.km??a.km))/2,dead=(a,b)=>!br.diagram&&(a.status==='abolished'&&b.status==='abolished')?'abolished':null;
   const up=pv&&(dead(pv,s)||stAt(br.diagram,mid(pv,s),def)),dn=nx&&(dead(s,nx)||stAt(br.diagram,mid(s,nx),def)),ab=s.status==='abolished';
   const sub=[s.opened&&s.opened+(s.new?'新設':'開業'),ab&&(s.closed?s.closed+'廃止':'廃止'),s.exchange&&'列車交換可',s.note].filter(Boolean).join('、');
   const ft=nx&&s.km!=null?(L.features||[]).filter(f=>f.km===s.km).map(f=>f.text).join('、'):'';
-  return `<li><svg viewBox="0 0 44 42" preserveAspectRatio="xMidYMid slice" fill="none">${up?seg(up,L.color,-80,21):''}${dn?seg(dn,L.color,21,122):''}<circle cx="22" cy="21" r="6.5" fill="${ab?'var(--ink)':'var(--bg)'}" stroke="${s.status==='brt'?L.color:'var(--ink)'}" stroke-width="3"/></svg>${km?`<span class="k">${s.km==null?'−':s.km.toFixed(1)}</span>`:''}<div><button type="button" data-ll="${s.ll}">${esc(s.label||s.name)}</button>${sub||ft?`<small>${esc(sub)}${sub&&ft?'<br>':''}${ft?'この先に '+esc(ft):''}</small>`:''}</div></li>`}).join('')}</ol>`}
+  return `<li><svg viewBox="0 0 44 42" preserveAspectRatio="xMidYMid slice" fill="none">${up?seg(up,L.color,-80,21):''}${dn?seg(dn,L.color,21,122):''}<circle cx="22" cy="21" r="6.5" fill="${ab?'var(--ink)':'var(--bg)'}" stroke="${s.status==='brt'?L.color:'var(--ink)'}" stroke-width="3"/></svg>${km?`<span class="k">${s.km==null?'−':s.km.toFixed(1)}</span>`:''}<div><button type="button" data-ll="${s.ll}">${esc(s.label||s.name)}</button>${sub||ft?`<small>${esc(sub)}${sub&&ft?'<br>':''}${ft?'この先に '+esc(ft):''}</small>`:''}</div><button class="cp" type="button" data-copy="${esc(s.label||s.name)}" aria-label="${esc(s.label||s.name)}をコピー">${CP}</button></li>`}).join('')}</ol>`}
 function hist(L){const h=L.history;if(!h)return'';const p=x=>x/h.total*100;return `<h3>開業の歩み　${esc(h.title)}</h3><div class="op">${h.items.map(([d,a,b,t,s])=>`<div><span>${esc(d)}</span><div><span class="t" style="display:block"><i style="left:${p(a)}%;width:${p(b-a)}%;background:${s==='active'?L.color:'var(--ink)'}"></i></span>${esc(t)} ${(b-a).toFixed(1)}km</div></div>`).join('')}</div><p class="small">色つきは現役、黒は廃止された区間。${esc(h.note||'')}</p>`}
 const COLOR_SRC={station_database:'駅データに収録されている色',custom:'公式の色が見つからないため、このマップで決めた色',parent:'元の鉄道路線と同じ色',osm:'OpenStreetMapに登録されている色'};
 async function pickLine(id,go,tell){
@@ -254,6 +261,7 @@ async function select(id,go=true){
  let L;try{L=await detail(id)}catch(e){toast('この路線のデータを読み込めませんでした');return}
  const rel=lines.filter(l=>l.parent===id||l.id===L.parent);
  open(`<div class="head"><i style="background:${esc(L.color)}"></i><div><h2>${esc(L.name)}</h2><span class="meta">${esc([L.nickname,L.operator,(STATUS[L.hsr&&L.status==='active'?'hsr':L.status]||'')+(L.also?.length?`（一部は${L.also.join('・')}）`:'')].filter(Boolean).join('　'))}</span></div></div>
+ <div class="copy">${copyBtn(L.name,'路線名')}${copyBtn(L.color.toUpperCase(),L.color.toUpperCase(),L.color)}</div>
  ${soloBtn('s','この路線だけ表示')}${toGame(id,L)}<p>${esc(L.summary)}</p>${(L.future||[]).length?`<h3>今後の予定</h3><ul>${L.future.map(f=>`<li><b>${esc(f.when)}</b>　${esc(f.text)}</li>`).join('')}</ul>`:''}
  ${rel.length?`<div class="chips">${rel.map(r=>`<button type="button" data-line="${esc(r.id)}">${esc(r.name)}を見る</button>`).join('')}</div>`:''}
  <div id="tk"></div>${(L.branches||[]).map(b=>diagram(L,b)).join('')}${(L.notes||[]).map(n=>`<div class="card"${n.status==='reused'?` style="border-color:${esc(L.color)}"`:''}><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}${hist(L)}
@@ -267,7 +275,7 @@ async function station(label,ll,ids){
  for(const L of Ls){let best=null,bd=1;for(const b of L.branches||[])for(const s of b.stations){const d=Math.hypot(s.ll[0]-ll[0],s.ll[1]-ll[1]);if((s.name===label||s.label===label)&&d<bd||d<.0008&&d<bd){bd=d;best=s}}
   kana=kana||best?.kana||'';const i=[best&&STATUS[best.status],best?.opened&&best.opened+'開業',best?.closed&&best.closed+'廃止',best?.note].filter((x,j,a)=>x&&!(x==='現役')&&a.indexOf(x)===j).join('、');
   h+=`<button class="row" type="button" data-line="${esc(L.id)}"><i style="background:${esc(L.color)}"></i><span>${esc(L.name)}${i?`<br><small>${esc(i)}</small>`:''}</span></button>`}
- setLine('');open(`<h2>${esc(label)}</h2><p class="meta">${esc(kana)}</p>${soloBtn('t','この駅の路線だけ表示')}${h}`);setSel(ll);cur=['t',ids,`「${label}」の${ids.length}路線`];solo(...cur);
+ setLine('');open(`<h2>${esc(label)}</h2><p class="meta">${esc(kana)}</p><div class="copy">${copyBtn(label,'駅名')}</div>${soloBtn('t','この駅の路線だけ表示')}${h}`);setSel(ll);cur=['t',ids,`「${label}」の${ids.length}路線`];solo(...cur);
 }
 
 /* ---- 画面に出ている路線と駅を数える ---- */
@@ -306,7 +314,8 @@ async function click(e){
  clearTimeout(off);off=setTimeout(()=>{const was=!!only;setOnly(null);if(panel!=='list')close();else{setLine('');setSel(null)}if(was&&PICK)post({type:'clear'})},only||curLine?260:0);
 }
 $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
- if(D.line)select(D.line);
+ if(D.copy!=null)copy(b);
+ else if(D.line)select(D.line);
  else if(D.base){base=D.base;store.set('base',base);restyle();pLayers()}
  else if(D.solo){const k=D.solo,o=!over.has(k);o?over.add(k):over.delete(k);store.set('over3',[...over].join(''));b.setAttribute('aria-pressed',o);if(!o)setOnly(null);else if(cur?.[0]===k&&panel==='')solo(...cur)}
  else if(D.over){over.has(D.over)?over.delete(D.over):over.add(D.over);store.set('over3',[...over].join(''));D.over==='k'?count():restyle();b.setAttribute('aria-pressed',over.has(D.over))}

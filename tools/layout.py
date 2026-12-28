@@ -20,8 +20,9 @@ def read(pbfs):
             if not pf and r not in V: continue
             q=[(n.lon,n.lat) for n in w.nodes if n.location.valid()]
             if len(q)<2 or len(q)!=len(w.nodes): continue
-            if pf: P.append((q,lay(t.get('layer'))));continue
-            T.append(dict(q=q,n=[n.ref for n in w.nodes],nm=core(t.get('name')),sv=t.get('service'),l=lay(t.get('layer')),h=t.get('highspeed')=='yes',tn=t.get('tunnel') not in(None,'no')))
+            lv=t.get('level')
+            if pf: P.append((q,lay(t.get('layer')) or 0,lv));continue
+            T.append(dict(q=q,n=[n.ref for n in w.nodes],nm=core(t.get('name')),sv=t.get('service'),l=lay(t.get('layer')) or 0,lv=t.get('level'),h=t.get('highspeed')=='yes',tn=t.get('tunnel') not in(None,'no')))
     return T,P
 def hd(a,b): return math.atan2((b[0]-a[0])*math.cos(math.radians(a[1])),b[1]-a[1])
 def ds(a,b): return math.hypot((b[0]-a[0])*math.cos(math.radians(a[1])),b[1]-a[1])*M
@@ -53,9 +54,11 @@ def switches(T):
             key=(min(n,k),max(n,k))
             if key not in o: o[key]=((p[0]+x[0])/2,(p[1]+x[1])/2,h%math.pi,1 if side>0 else 2,T[i]['nm'],T[j]['nm'],D)
     return list(o.values())
+# 登録の名前だけでは分けられない駅（調べて書いたもの）。日比谷線の北千住は、東武と同じ名前で登録された3階のホーム
+OVER={('東京メトロ日比谷線','北千住'):['tptpt',14]}
 def main(pbf,regions):
     T,P=read(pbf.split(','));S=switches(T);print('線',len(T),'ホーム',len(P),'渡り線',len(S))
-    G=[shapely.linestrings(t['q']) for t in T];tt=STRtree(G);PG=[shapely.linestrings(q) for q,_ in P];pt=STRtree(PG);st=STRtree(shapely.points([(s[0],s[1]) for s in S])) if S else None
+    G=[shapely.linestrings(t['q']) for t in T];tt=STRtree(G);PG=[shapely.linestrings(q) for q,*_ in P];pt=STRtree(PG);st=STRtree(shapely.points([(s[0],s[1]) for s in S])) if S else None
     I=json.load(open(R+'/docs/data/index.json'));C=json.load(open(R+'/docs/data/cat.json'));k0=0
     for r in regions:
         O={};cnt=collections.Counter()
@@ -89,14 +92,14 @@ def main(pbf,regions):
                         if s.get('status')=='abolished' or not s.get('ll') or s['name'] in Y: continue
                         cnt['駅']+=1;pp=shapely.Point(s['ll']);d,g=min(((g.distance(pp),k) for k,g in enumerate(LG)));g=LG[g]
                         if d>.003: continue
-                        v=section(g,g.project(pp),T,P,G,tt,PG,pt,same,hs)
+                        v=OVER.get((l[1],s['name'])) or section(g,g.project(pp),T,P,G,tt,PG,pt,same,hs,c['key'].endswith('.jp'))
                         if v: Y[s['name']]=v;cnt['並び']+=1;cnt[v[0]]+=1
                 if Y: o['y']=Y
                 if o: O[l[0]]=o
         json.dump(O,open(f'{R}/src/layout/{r}.json','w'),ensure_ascii=False,separators=(',',':'),sort_keys=True);print(r,len(O),cnt.most_common(16),flush=True)
-def section(g,at,T,P,G,tt,PG,pt,same,hs):
+def section(g,at,T,P,G,tt,PG,pt,same,hs,strict=False):
     """駅の前後120mを20mごとに横に切り、いちばん多い並びを選ぶ"""
-    vote=collections.Counter();c0=g.interpolate(at);k=math.cos(math.radians(c0.y));a=g.interpolate(max(0,at-5e-4));b=g.interpolate(at+5e-4)
+    noname=[0];vote=collections.Counter();c0=g.interpolate(at);k=math.cos(math.radians(c0.y));a=g.interpolate(max(0,at-5e-4));b=g.interpolate(at+5e-4)
     if (a.x,a.y)==(b.x,b.y): return None
     h=hd((a.x,a.y),(b.x,b.y))
     if h<0: h+=math.pi
@@ -116,7 +119,20 @@ def section(g,at,T,P,G,tt,PG,pt,same,hs):
                 t=hd((e.x,e.y),(w.x,w.y))
                 if min(dif(t,h),dif(t,h+math.pi))<.3: X.append((lat(p),i))
         if not X: continue
-        X.sort();Q=[]
+        X.sort()
+        # 上下に重なった駅：同じ名前の線路が2つ以上の階にあり、横の間が線路1本分より近いときは、線路の多い階だけを数える
+        O=[x for x in X if same(T[x[1]]['nm']) and T[x[1]]['h']==hs] or X;g0=lambda x:(T[x[1]]['l'],T[x[1]]['lv']);GR=collections.defaultdict(list)
+        for x in O:
+            if abs(x[0])<45: GR[g0(x)].append(x[0])
+        if len(GR)>1:
+            L0={gk[0] for gk in GR}
+            if len(L0)>1 and any(ga[0]!=gb[0] and abs(u-w)<3.4 for ga,va in GR.items() for gb,vb in GR.items() if len(va)>1 and len(vb)>1 for u in va for w in vb):
+                cn=collections.Counter()
+                for gk,v in GR.items(): cn[gk[0]]+=len(v)
+                if O is X: pick=T[min(X,key=lambda x:abs(x[0]))[1]]['l']
+                else: pick=max(cn,key=lambda l:(cn[l],-abs(l)))
+                X=[x for x in X if T[x[1]]['l']==pick]
+        Q=[]
         for x in X:
             if Q and x[0]-Q[-1][0]<1.6: continue
             Q.append(x)
@@ -127,10 +143,14 @@ def section(g,at,T,P,G,tt,PG,pt,same,hs):
         lo=hi=seed
         while lo and X[lo][0]-X[lo-1][0]<18 and ok(lo-1): lo-=1
         while hi+1<len(X) and X[hi+1][0]-X[hi][0]<18 and ok(hi+1): hi+=1
-        pl=[]
+        pl=[];PL=[];sl,slv=s['l'],s['lv']
         for i in pt.query(cut,predicate='intersects'):
             z=PG[i].intersection(cut);v=[lat(p) for p in getattr(z,'geoms',[z]) if p.geom_type=='Point']
-            if v: pl.append((min(v),max(v)) if P[i][0][0]==P[i][0][-1] else (min(v)-.1,max(v)+.1))
+            if v: pl.append((min(v),max(v)) if P[i][0][0]==P[i][0][-1] else (min(v)-.1,max(v)+.1));PL.append((pl[-1],P[i][1],P[i][2]))
+        # ホームも、上下に重なっているときは線路と同じ階のものだけにする
+        if any(a[1]!=b[1] and a[0][0]<b[0][1]-2 and b[0][0]<a[0][1]-2 for a in PL for b in PL):
+            if slv and any(p[2]==slv for p in PL): pl=[p[0] for p in PL if p[2]==slv]
+            else: b0=min(abs(p[1]-sl) for p in PL);pl=[p[0] for p in PL if abs(p[1]-sl)==b0]
         between=lambda a,b:any(u>a-.8 and w<b+.8 and w>a and u<b for u,w in pl)
         while True:
             Z=X[lo:hi+1];q=[between(Z[0][0]-7,Z[0][0])]+[between(a[0],b[0]) for a,b in zip(Z,Z[1:])]+[between(Z[-1][0],Z[-1][0]+7)]
@@ -138,9 +158,12 @@ def section(g,at,T,P,G,tt,PG,pt,same,hs):
             if len(Z)>1 and not q[0] and not q[1] and T[Z[0][1]]['sv']: lo+=1;continue
             if len(Z)>1 and not q[-1] and not q[-2] and T[Z[-1][1]]['sv']: hi-=1;continue
             break
+        if any(q) and not own: noname[0]+=1
         if any(q): vote[''.join(('p' if q[i] else '')+'t' for i in range(len(Z)))+('p' if q[-1] else '')]+=1
     if not vote: return None
     # 同じくらい多いときは、ホームと線路の多いほう（ホームの中ほど）
     b=max(vote.values());v=max((v for v,c in vote.items() if c>=b*.75),key=len)
+    # 日本の線は名前で見分けられるので、名前の合う線路がなくて5線以上なら、となりの会社の線路まで数えている
+    if strict and noname[0]>sum(vote.values())/2 and v.count('t')>4: return None
     return [v,round(math.degrees(h))] if v.count('t')<=12 else None
 if __name__=='__main__': main(sys.argv[1],sys.argv[2:])

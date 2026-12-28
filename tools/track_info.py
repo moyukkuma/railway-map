@@ -61,13 +61,15 @@ def main(pbf,regions):
     X,Y,A,W,T=ways(pbf.split(','));tree=cKDTree(ecef(X,Y));print('点',len(X))
     os.makedirs(R+'track-info',exist_ok=True)
     for r in regions:
-        O={};S=collections.Counter()
+        O={};S=collections.Counter();miss=os.environ.get('MISS')   # MISS=1：まだ値のない線だけを調べて足す
+        if miss and os.path.exists(R+f'track-info/{r}.json'): O=json.load(open(R+f'track-info/{r}.json'))
         # LOCAL=1：国境や州境で切り分けたあとの線（build.py が前に作ったもの）を使う。香港など、切り分けのある地域で要る
         import pickle;c=sorted(glob.glob(f'/tmp/railmap-tilecache/t-{r}-*'),key=os.path.getmtime)[-1:] if os.environ.get('LOCAL') else []
         for LS in ([pickle.load(open(x,'rb')) for x in c] if c else [json.load(open(f)) for f in sorted(glob.glob(R+f'regions/{r}.*.json'))]):
             for l in LS:
                 hs=bool(l.get('hsr')) or any(p['status']=='hsr' for p in l['paths']);nm=core(l['name'])
                 for s,a,cs in merged(l['paths']):
+                    if miss and key(cs) in O: continue
                     if a and s!='construction' or s in('planned','unbuilt'): continue   # 建設中の線は、建設中として登録された線路から写す
                     want='dead' if s in('abolished','reused') else 'build' if s=='construction' else 'live'
                     q=np.array(cs);k=np.cos(np.radians(q[:,1]));d=np.hypot(np.diff(q[:,0])*k[:-1],np.diff(q[:,1]))*111320;C=np.r_[0,np.cumsum(d)];L=C[-1]
