@@ -7,6 +7,7 @@ from shapely.geometry import LineString,MultiLineString
 from shapely.ops import linemerge
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import localize,tidy,structure,cars
+import branches
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SRC=ROOT+'/src/';OUT=ROOT+'/docs/'
 cfg=json.load(open(SRC+'config.json'));SHARD=40
 J=lambda o,p:(os.makedirs(os.path.dirname(p),exist_ok=True),json.dump(o,open(p,'w'),ensure_ascii=False,separators=(',',':')))
@@ -71,6 +72,7 @@ for f in files:
         for bi,at,x in TM.get(region,{}).get(L['id'],[]):
             st=L['branches'][bi]['stations'] if bi<len(L.get('branches',[])) else None
             if st is not None and x['name'] not in {q['name'] for q in st}: st.insert(0 if at==0 else len(st),dict(x))
+    for L in ls: branches.apply(L)   # 本線と支線に分ける（src/branch-split.txt）
     NE.clear()   # 現地名と英語名は検索の一覧だけに入れ、路線の詳細には入れない
     for L in ls:
         for b in L.get('branches',[]):

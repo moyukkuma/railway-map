@@ -226,7 +226,7 @@ async function search(more){
 
 /* ---- 線路のつくり（トンネル・橋・速度・線路の数） ---- */
 /* 別に公開しているツール（rail-blueprint）で、この路線を選んだ状態で開く */
-const toGame=(id,L)=>byId.get(id)?.geo&&!L.name.includes('登録がない')&&(L.branches||[]).flatMap(b=>b.stations).filter(s=>s.ll).length>1?`<p class="game"><a href="https://moyukkuma.github.io/rail-blueprint/#line=${encodeURIComponent(id)}" target="_blank" rel="noopener">ゲームに送る</a><span>trainsworldの「計画」にするツールが開きます</span></p>`:'';
+const toGame=(id,L,ft='')=>byId.get(id)?.geo&&!L.name.includes('登録がない')&&(L.branches||[]).flatMap(b=>b.stations).filter(s=>s.ll).length>1?`<p class="game"><a href="https://moyukkuma.github.io/rail-blueprint/#line=${encodeURIComponent(id)}${ft}" target="_blank" rel="noopener">ゲームに送る</a><span>trainsworldの「計画」にするツールが開きます</span></p>`:'';
 const geo=async id=>{const m=byId.get(id);if(!m?.geo)return null;const d=await getJSON(`data/geo/${m.key}.${m.shard}.json?v=${m.geo}`);return d.v===1?d.lines[id]:null};
 const mt=c=>{const o=[0];for(let i=1;i<c.length;i++){const k=Math.cos(c[i][1]*Math.PI/180);o.push(o[i-1]+Math.hypot((c[i][0]-c[i-1][0])*k,c[i][1]-c[i-1][1])*111320)}return o};
 function cut(c,M,a,b){const at=m=>{let i=1;while(i<M.length-1&&M[i]<m)i++;const f=(m-M[i-1])/((M[i]-M[i-1])||1),p=c[i-1],q=c[i];return[p[0]+(q[0]-p[0])*f,p[1]+(q[1]-p[1])*f]};return[at(a),...c.filter((_,i)=>M[i]>a&&M[i]<b),at(b)]}
@@ -252,9 +252,9 @@ const detail=async id=>{await cat();const m=byId.get(id);if(!m)throw new Error(i
 const seg=(st,c,y1,y2)=>(STYLE[st]||STYLE.active).filter(x=>!(x[0]&&['active','abolished','freight','former','suspended','planned','unbuilt','road'].includes(st))).map(([l,w,d,r])=>`<path d="M22 ${y1}V${y2}" stroke="${l?'var(--bg)':c}" stroke-width="${w+1}"${d?` stroke-dasharray="${d}"`:''}${r?' stroke-linecap="round"':''}/>`).join('');
 function stAt(dg,km,def){if(km==null)return def;for(const [a,b,s] of dg||[])if((a??-1e9)<=km&&km<=b)return s;return def}
 function diagram(L,br){
- const def=L.kind==='brt'?'dedicated':L.hsr&&L.status==='active'?'hsr':L.status==='partial'?'active':L.status,ss=br.stations,km=ss.some(s=>s.km!=null);
+ const def=L.kind==='brt'?'dedicated':L.hsr&&L.status==='active'?'hsr':L.status==='partial'?'active':L.status,ss=br.stations,km=ss.some(s=>s.km!=null),gone=br.sub&&ss.some(s=>s.status==='abolished')&&ss.slice(1,-1).every(s=>s.status==='abolished');
  return `<h3>${esc(br.title)}</h3><div class="stw">${ss.length>1?`<div class="copy">${copyBtn(ss.map(s=>s.label||s.name).join('\n'),'駅名を全部')}</div>`:''}${br.lead?`<p class="small">${esc(br.lead)}</p>`:''}<ol class="st${km?' km':''}">${ss.map((s,i)=>{
-  const pv=ss[i-1],nx=ss[i+1],mid=(a,b)=>a.km==null&&b.km==null?null:((a.km??b.km)+(b.km??a.km))/2,dead=(a,b)=>!br.diagram&&(a.status==='abolished'&&b.status==='abolished')?'abolished':null;
+  const pv=ss[i-1],nx=ss[i+1],mid=(a,b)=>a.km==null&&b.km==null?null:((a.km??b.km)+(b.km??a.km))/2,dead=(a,b)=>!br.diagram&&(gone||a.status==='abolished'&&b.status==='abolished')?'abolished':null;
   const up=pv&&(dead(pv,s)||stAt(br.diagram,mid(pv,s),def)),dn=nx&&(dead(s,nx)||stAt(br.diagram,mid(s,nx),def)),ab=s.status==='abolished';
   const sub=[s.opened&&s.opened+(s.new?'新設':'開業'),ab&&(s.closed?s.closed+'廃止':'廃止'),s.exchange&&'列車交換可',s.note].filter(Boolean).join('、');
   const ft=nx&&s.km!=null?(L.features||[]).filter(f=>f.km===s.km).map(f=>f.text).join('、'):'';
@@ -323,6 +323,7 @@ function openPart(L,P,go){
  const t=P.B[0]?.title,km=P.len<1000?Math.round(P.len/10)*10+'m':(P.len/1000).toFixed(1)+'km',ab=P.s==='abolished';
  open(`<div class="head"><i style="background:${esc(L.color)}"></i><div><h2>${esc(L.name)}${t?`（${esc(t)}）`:''}</h2><span class="meta">${esc(L.operator||'')}　${SEC(P.s)}</span></div></div>
  <div class="chips"><button type="button" data-line="${esc(L.id)}">路線全体を見る</button></div>
+ ${P.B[0]?.stations.length>1?toGame(L.id,L,`&from=${encodeURIComponent(P.B[0].stations[0].name)}&to=${encodeURIComponent(P.B[0].stations.at(-1).name)}`):''}
  <p style="margin-top:12px">${SEC(P.s)}です。長さは約${km}。${ab&&P.closed.length?(P.closed.length<2?esc(P.closed[0])+'に廃止されました。':'廃止の時期は場所で違います。くわしくは下の駅の並びを見てください。'):''}</p>
  ${P.B.map(b=>diagram({...L,status:P.s,hsr:0},b)).join('')||'<p class="small">この区間の駅の記録はありません。</p>'}
  <h3>路線全体の説明</h3><p>${esc(L.summary)}</p>${(L.notes||[]).map(n=>`<div class="card"><h4>${esc(n.title)}</h4><p>${esc(n.text)}</p></div>`).join('')}
